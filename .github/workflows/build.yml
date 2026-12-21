@@ -1,0 +1,73 @@
+﻿name: Build TsukiMai (recovered)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Accept Android SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Ownership proof (keystore)
+        run: |
+          mkdir -p _recovery
+          {
+            echo "date: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "repo: $GITHUB_REPOSITORY"
+            echo "commit: $GITHUB_SHA"
+            echo "actor: $GITHUB_ACTOR"
+            echo "package: com.tsuki.mai"
+            echo "keystore: signing/tsukimai.jks (alias tsukimai)"
+            echo "--- keystore certificate ---"
+            keytool -list -v -keystore signing/tsukimai.jks -storepass tsukimai -alias tsukimai | grep -E "Alias name|Owner:|Issuer:|SHA256:|Signature algorithm|Valid from" || true
+          } > _recovery/ownership.txt
+          cat _recovery/ownership.txt
+
+      - name: Build APK
+        run: |
+          set -o pipefail
+          gradle :app:assembleRelease --stacktrace --no-daemon 2>&1 | tee build.log
+
+      - name: APK signer fingerprint
+        if: success()
+        run: |
+          APK=$(ls app/build/outputs/apk/release/*.apk | head -n1)
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | tail -n1)
+          "$APKSIGNER" verify --print-certs "$APK" | tee _recovery/apk-signer.txt
+
+      - name: Upload ownership proof
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ownership-proof
+          path: _recovery/
+
+      - name: Upload APK
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: TsukiMai-apk
+          path: app/build/outputs/apk/release/*.apk
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
