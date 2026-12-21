@@ -90,7 +90,7 @@ public final class AzScriptsOverlay {
     private final Runnable idleFadeRunnable = new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda24
         @Override // java.lang.Runnable
         public final void run() {
-            this.f$0.m143lambda$new$7$comallukaTsukixscriptsAzScriptsOverlay();
+            AzScriptsOverlay.this.m143lambda$new$7$comallukaTsukixscriptsAzScriptsOverlay();
         }
     };
     private final Runnable hideToastRunnable = new RunnableC01491();
@@ -409,7 +409,7 @@ public final class AzScriptsOverlay {
                 AzScriptsOverlay.this.toastView.animate().alpha(0.0f).translationY(AzScriptsOverlay.dpF(AzScriptsOverlay.this.f25dm, 10.0f)).setDuration(170L).withEndAction(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$1$$ExternalSyntheticLambda0
                     @Override // java.lang.Runnable
                     public final void run() {
-                        this.f$0.m144lambda$run$0$comallukaTsukixscriptsAzScriptsOverlay$1();
+                        RunnableC01491.this.m144lambda$run$0$comallukaTsukixscriptsAzScriptsOverlay$1();
                     }
                 }).start();
             }
@@ -448,7 +448,7 @@ public final class AzScriptsOverlay {
         this.rootOverlay.post(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda20
             @Override // java.lang.Runnable
             public final void run() {
-                this.f$0.m142lambda$attach$8$comallukaTsukixscriptsAzScriptsOverlay();
+                AzScriptsOverlay.this.m142lambda$attach$8$comallukaTsukixscriptsAzScriptsOverlay();
             }
         });
     }
@@ -480,7 +480,7 @@ public final class AzScriptsOverlay {
         this.rootOverlay.addOnLayoutChangeListener(new View.OnLayoutChangeListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda12
             @Override // android.view.View.OnLayoutChangeListener
             public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
-                this.f$0.m18x87a29daa(view, i, i2, i3, i4, i5, i6, i7, i8);
+                AzScriptsOverlay.this.m18x87a29daa(view, i, i2, i3, i4, i5, i6, i7, i8);
             }
         });
         this.edgeZone = new FrameLayout(activity);
@@ -536,7 +536,7 @@ public final class AzScriptsOverlay {
         this.railCloseBtn.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda14
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f$0.m15xccc37da3(view);
+                AzScriptsOverlay.this.m15xccc37da3(view);
             }
         });
         attachPressFeedback(this.railCloseBtn, true);
@@ -561,7 +561,7 @@ public final class AzScriptsOverlay {
         this.headerBackBtn.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda15
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f$0.m16x863b0b42(view);
+                AzScriptsOverlay.this.m16x863b0b42(view);
             }
         });
         attachPressFeedback(this.headerBackBtn, false);
@@ -591,7 +591,7 @@ public final class AzScriptsOverlay {
         this.feedScrollView.setOnScrollChangeListener(new View.OnScrollChangeListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda16
             @Override // android.view.View.OnScrollChangeListener
             public final void onScrollChange(View view, int i, int i2, int i3, int i4) {
-                this.f$0.m17x3fb298e1(view, i, i2, i3, i4);
+                AzScriptsOverlay.this.m17x3fb298e1(view, i, i2, i3, i4);
             }
         });
         this.feedContent = new LinearLayout(activity);
@@ -805,7 +805,7 @@ public final class AzScriptsOverlay {
         this.edgeZone.setOnTouchListener(new View.OnTouchListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda33
             @Override // android.view.View.OnTouchListener
             public final boolean onTouch(View view, MotionEvent motionEvent) {
-                return this.f$0.m30x274f1fcb(fArr, iArr, zArr, zArr2, fDpF2, fDpF, view, motionEvent);
+                return AzScriptsOverlay.this.m30x274f1fcb(fArr, iArr, zArr, zArr2, fDpF2, fDpF, view, motionEvent);
             }
         });
     }
@@ -873,7 +873,7 @@ public final class AzScriptsOverlay {
         this.railIsland.setOnTouchListener(new View.OnTouchListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda7
             @Override // android.view.View.OnTouchListener
             public final boolean onTouch(View view, MotionEvent motionEvent) {
-                return this.f$0.m31xf41900fd(fArr, zArr, fDpF, view, motionEvent);
+                return AzScriptsOverlay.this.m31xf41900fd(fArr, zArr, fDpF, view, motionEvent);
             }
         });
     }
@@ -941,7 +941,7 @@ public final class AzScriptsOverlay {
         this.workspace.animate().alpha(0.0f).translationX(dpF(this.f25dm, this.sideRight ? 8.0f : -8.0f)).setDuration(90L).setInterpolator(new DecelerateInterpolator()).withEndAction(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda32
             @Override // java.lang.Runnable
             public final void run() {
-                this.f$0.m29xe12aabc3();
+                AzScriptsOverlay.this.m29xe12aabc3();
             }
         }).start();
         this.edgeZone.setClickable(true);
@@ -1049,7 +1049,7 @@ public final class AzScriptsOverlay {
             linearLayout.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda26
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
-                    this.f$0.m25xc6b37c5d(scriptInfo3, view);
+                    AzScriptsOverlay.this.m25xc6b37c5d(scriptInfo3, view);
                 }
             });
             attachPressFeedback(linearLayout, false);
@@ -1095,7 +1095,7 @@ public final class AzScriptsOverlay {
             frameLayout2.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda27
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view2) {
-                    this.f$0.m26x802b09fc(scriptInfo4, view2);
+                    AzScriptsOverlay.this.m26x802b09fc(scriptInfo4, view2);
                 }
             });
             attachPressFeedback(frameLayout2, false);
@@ -1115,7 +1115,7 @@ public final class AzScriptsOverlay {
         frameLayout3.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda28
             @Override // android.view.View.OnClickListener
             public final void onClick(View view2) {
-                this.f$0.m27x707135a6(view2);
+                AzScriptsOverlay.this.m27x707135a6(view2);
             }
         });
         attachPressFeedback(frameLayout3, false);
@@ -1230,7 +1230,7 @@ public final class AzScriptsOverlay {
             handler.post(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$3$$ExternalSyntheticLambda0
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f$0.m34x871fa6ab(scriptInfo, activity, scriptPanelSession, z);
+                    C01513.this.m34x871fa6ab(scriptInfo, activity, scriptPanelSession, z);
                 }
             });
         }
@@ -1249,7 +1249,7 @@ public final class AzScriptsOverlay {
             handler.post(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$3$$ExternalSyntheticLambda3
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f$0.m35x20d749c4(scriptInfo, str, activity);
+                    C01513.this.m35x20d749c4(scriptInfo, str, activity);
                 }
             });
         }
@@ -1276,7 +1276,7 @@ public final class AzScriptsOverlay {
             handler.post(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$3$$ExternalSyntheticLambda1
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f$0.m33x958b4d1c(scriptInfo, activity);
+                    C01513.this.m33x958b4d1c(scriptInfo, activity);
                 }
             });
         }
@@ -1293,7 +1293,7 @@ public final class AzScriptsOverlay {
             viewBuildM3Button.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$3$$ExternalSyntheticLambda2
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
-                    this.f$0.m32x5bc0ab3d(view);
+                    C01513.this.m32x5bc0ab3d(view);
                 }
             });
             LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(0, AzScriptsOverlay.m13dp(AzScriptsOverlay.this.f25dm, 32.0f), 1.0f);
@@ -1367,7 +1367,7 @@ public final class AzScriptsOverlay {
         viewBuildM3Button.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda1
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f$0.m22x3672feb8(view);
+                AzScriptsOverlay.this.m22x3672feb8(view);
             }
         });
         linearLayoutBuildM3Card.addView(viewBuildM3Button, new LinearLayout.LayoutParams(-1, m13dp(this.f25dm, 32.0f)));
@@ -1415,7 +1415,7 @@ public final class AzScriptsOverlay {
         viewBuildM3Button2.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda6
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f$0.m24x724bfb33(editTextBuildM3Input, editTextBuildM3Input2, activity, view);
+                AzScriptsOverlay.this.m24x724bfb33(editTextBuildM3Input, editTextBuildM3Input2, activity, view);
             }
         });
         linearLayout.addView(viewBuildM3Button2, new LinearLayout.LayoutParams(0, m13dp(this.f25dm, 32.0f), 1.0f));
@@ -1450,7 +1450,7 @@ public final class AzScriptsOverlay {
             this.railScrollView.post(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda9
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f$0.m23xb8d46d94();
+                    AzScriptsOverlay.this.m23xb8d46d94();
                 }
             });
             showToastInternal("Added " + scriptInfoSaveAndApproveScript.name, false);
@@ -1478,7 +1478,7 @@ public final class AzScriptsOverlay {
         viewBuildM3Button.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda10
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f$0.m28xdccd28a2(activity, scriptInfo, view);
+                AzScriptsOverlay.this.m28xdccd28a2(activity, scriptInfo, view);
             }
         });
         LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(0, m13dp(this.f25dm, 32.0f), 1.0f);
@@ -1512,7 +1512,7 @@ public final class AzScriptsOverlay {
         viewBuildM3Button.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda18
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f$0.m19x926ebced(activity, scriptInfo, view);
+                AzScriptsOverlay.this.m19x926ebced(activity, scriptInfo, view);
             }
         });
         return viewBuildM3Button;
@@ -1682,7 +1682,7 @@ public final class AzScriptsOverlay {
         linearLayout.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda11
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f$0.m21xbf77ae78(linearLayout, activity, list, iArr, azMarqueeTextView, intCallback, view);
+                AzScriptsOverlay.this.m21xbf77ae78(linearLayout, activity, list, iArr, azMarqueeTextView, intCallback, view);
             }
         });
         return linearLayout;
@@ -1697,18 +1697,18 @@ public final class AzScriptsOverlay {
         this.activeDropdownTrigger = linearLayout;
         boolean z = true;
         updateDropdownTriggerStyle(linearLayout, true);
-        ?? linearLayout2 = new LinearLayout(activity);
+        LinearLayout linearLayout2 = new LinearLayout(activity);
         linearLayout2.setOrientation(1);
         GradientDrawable gradientDrawableRoundRect = roundRect(this.f25dm, this.theme.surfaceHighAlpha, 16.0f);
         gradientDrawableRoundRect.setStroke(m13dp(this.f25dm, 1.0f), AzTheme.withAlpha(this.theme.outlineVariant, 150));
         linearLayout2.setBackground(gradientDrawableRoundRect);
         linearLayout2.setPadding(m13dp(this.f25dm, 4.0f), m13dp(this.f25dm, 4.0f), m13dp(this.f25dm, 4.0f), m13dp(this.f25dm, 4.0f));
-        ?? scrollView = new ScrollView(activity);
+        ScrollView scrollView = new ScrollView(activity);
         int i = 0;
         scrollView.setVerticalScrollBarEnabled(false);
         int i2 = 2;
         scrollView.setOverScrollMode(2);
-        ?? linearLayout3 = new LinearLayout(activity);
+        LinearLayout linearLayout3 = new LinearLayout(activity);
         linearLayout3.setOrientation(1);
         scrollView.addView(linearLayout3);
         linearLayout2.addView(scrollView, new LinearLayout.LayoutParams(-1, -2));
@@ -1719,20 +1719,20 @@ public final class AzScriptsOverlay {
         popupWindow.setOnDismissListener(new PopupWindow.OnDismissListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda2
             @Override // android.widget.PopupWindow.OnDismissListener
             public final void onDismiss() {
-                this.f$0.m20x4c88933a(popupWindow);
+                AzScriptsOverlay.this.m20x4c88933a(popupWindow);
             }
         });
         int i3 = 0;
         while (i3 < list.size()) {
-            ?? r5 = i3 == iArr[i] ? z : i;
-            ?? linearLayout4 = new LinearLayout(activity);
+            int r5 = i3 == iArr[0] ? 1 : 0;
+            LinearLayout linearLayout4 = new LinearLayout(activity);
             linearLayout4.setOrientation(i);
             linearLayout4.setGravity(16);
             linearLayout4.setMinimumHeight(m13dp(this.f25dm, 30.0f));
             linearLayout4.setPadding(m13dp(this.f25dm, 10.0f), m13dp(this.f25dm, 4.0f), m13dp(this.f25dm, 8.0f), m13dp(this.f25dm, 4.0f));
             linearLayout4.setClickable(z);
             linearLayout4.setBackground(roundRect(this.f25dm, r5 != 0 ? this.theme.primaryContainer : 0, 11.0f));
-            ?? azMarqueeTextView = new AzMarqueeTextView(activity);
+            AzMarqueeTextView azMarqueeTextView = new AzMarqueeTextView(activity);
             azMarqueeTextView.setText((CharSequence) list.get(i3));
             AzTheme azTheme = this.theme;
             azMarqueeTextView.setTextColor(r5 != 0 ? azTheme.onPrimaryContainer : azTheme.onSurface);
@@ -1756,7 +1756,6 @@ public final class AzScriptsOverlay {
                 layoutParams.bottomMargin = m13dp(this.f25dm, 2.0f);
             }
             linearLayout3.addView(linearLayout4, layoutParams);
-            popupWindow = popupWindow2;
             i = 0;
             i2 = 2;
             i3 = i4 + 1;
@@ -2192,7 +2191,7 @@ public final class AzScriptsOverlay {
         view.setOnTouchListener(new View.OnTouchListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda23
             @Override // android.view.View.OnTouchListener
             public final boolean onTouch(View view2, MotionEvent motionEvent) {
-                return this.f$0.m14x5e1a9364(z, view2, motionEvent);
+                return AzScriptsOverlay.this.m14x5e1a9364(z, view2, motionEvent);
             }
         });
     }
@@ -2450,7 +2449,7 @@ public final class AzScriptsOverlay {
             this.fadeActive = new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$AzScrollThumb$$ExternalSyntheticLambda2
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f$0.m37xdb65bc20();
+                    AzScrollThumb.this.m37xdb65bc20();
                 }
             };
             this.f28dm = displayMetrics;
@@ -2467,7 +2466,7 @@ public final class AzScriptsOverlay {
             scrollView.setOnScrollChangeListener(new View.OnScrollChangeListener() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$AzScrollThumb$$ExternalSyntheticLambda0
                 @Override // android.view.View.OnScrollChangeListener
                 public final void onScrollChange(View view, int i, int i2, int i3, int i4) {
-                    this.f$0.m36xa637ef28(view, i, i2, i3, i4);
+                    AzScrollThumb.this.m36xa637ef28(view, i, i2, i3, i4);
                 }
             });
         }
@@ -2483,7 +2482,7 @@ public final class AzScriptsOverlay {
             post(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$AzScrollThumb$$ExternalSyntheticLambda1
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f$0.invalidate();
+                    AzScrollThumb.this.invalidate();
                 }
             });
         }
