@@ -8,7 +8,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -39,17 +39,28 @@ jobs:
           } > _recovery/ownership.txt
           cat _recovery/ownership.txt
 
+      - name: Fix raw numeric resource values
+        run: python3 tools/fix_res_values.py
+
       - name: Build APK
         run: |
           set -o pipefail
           gradle :app:assembleRelease --stacktrace --no-daemon 2>&1 | tee build.log
 
-      - name: APK signer fingerprint
+      - name: Align and sign APK with recovered keystore
         if: success()
         run: |
           APK=$(ls app/build/outputs/apk/release/*.apk | head -n1)
+          echo "Built APK: $APK"
+          ZIPALIGN=$(ls "$ANDROID_HOME"/build-tools/*/zipalign | tail -n1)
           APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | tail -n1)
-          "$APKSIGNER" verify --print-certs "$APK" | tee _recovery/apk-signer.txt
+          "$ZIPALIGN" -f 4 "$APK" app/build/outputs/apk/release/app-aligned.apk
+          "$APKSIGNER" sign \
+            --ks signing/tsukimai.jks --ks-pass pass:tsukimai \
+            --key-pass pass:tsukimai --ks-key-alias tsukimai \
+            --out app/build/outputs/apk/release/TsukiMai-release.apk \
+            app/build/outputs/apk/release/app-aligned.apk
+          "$APKSIGNER" verify --print-certs app/build/outputs/apk/release/TsukiMai-release.apk | tee _recovery/apk-signer.txt
 
       - name: Upload ownership proof
         if: always()
@@ -63,7 +74,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: TsukiMai-apk
-          path: app/build/outputs/apk/release/*.apk
+          path: app/build/outputs/apk/release/TsukiMai-release.apk
 
       - name: Upload build log
         if: always()
