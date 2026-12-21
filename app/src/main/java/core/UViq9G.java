@@ -1,0 +1,45 @@
+package core;
+
+import java.util.List;
+import java.util.Map;
+
+public abstract class UViq9G {
+    public static final List f6rOkeW;
+
+    static {
+        aEscxe1F aescxe1f = aEscxe1F.f6rOkeW;
+        k2pIL3F2 k2pil3f2 = k2pIL3F2.VISUAL;
+        List listLjzdkTaiR = xc1.LjzdkTaiR(new kGSD9xLP("mapLayer", "Take Matte From Layer", null, k2pil3f2, 52));
+        String str = "set_matte";
+        String str2 = "Set Matte";
+        String str3 = "Keying";
+        ObpsH obpsH = new ObpsH(str, str2, str3, oq9Xze3p.w1oFEcp8(eUIIUBuip.rj2oTU("channel", "Use For Matte", oq9Xze3p.w1oFEcp8("Alpha", "Red", "Green", "Blue", "Luminance", "Hue", "Lightness", "Saturation"), 0, null, 24), aEscxe1F.whjgU(aescxe1f, "invert", "Invert Matte", 12), aEscxe1F.whjgU(aescxe1f, "stretch", "Stretch Matte To Fit", 8), aEscxe1F.whjgU(aescxe1f, "composite", "Composite Matte With Original", 8), aEscxe1F.whjgU(aescxe1f, "premultiply", "Premultiply Matte Layer", 8)), xc1.LjzdkTaiR(new Rq51cP("\n        #ifdef GL_FRAGMENT_PRECISION_HIGH\n        precision highp float;\n        #else\n        precision mediump float;\n        #endif\n        varying vec2 vTex;\n        uniform sampler2D uTexture;\n        uniform vec2 uTexelSize, uSrcTexelSize, uCompSize;\n        vec4 readUv(vec2 p) {\n            if (p.x<0.0 || p.y<0.0 || p.x>1.0 || p.y>1.0) return vec4(0.0);\n            return texture2D(uTexture,clamp(p,0.5*uSrcTexelSize,1.0-0.5*uSrcTexelSize));\n        }\n        vec3 straight(vec4 c) { return c.a>0.00001 ? c.rgb/c.a : vec3(0.0); }\n        float luma(vec3 c) { return dot(c,vec3(0.2126,0.7152,0.0722)); }\n        float hash(vec2 p) { return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453); }\n        float noise(vec2 p) {\n            vec2 i=floor(p),f=fract(p); f=f*f*(3.0-2.0*f);\n            return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),\n                       mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);\n        }\n    \n        uniform mat3 uLayerToLocal, uLocalToUv;\n        bool outside(vec2 p) { return p.x<0.0 || p.y<0.0 || p.x>1.0 || p.y>1.0; }\n        vec2 local(vec2 p) { vec3 q=uLayerToLocal*vec3(p,1); return q.xy/max(abs(q.z),0.00001)*sign(q.z); }\n        vec2 uv(vec2 p) { vec3 q=uLocalToUv*vec3(p,1); return q.xy/max(abs(q.z),0.00001)*sign(q.z); }\n        vec2 localSize() {\n            return max(vec2(length((uv(vec2(1,0))-uv(vec2(0)))*uCompSize),\n                            length((uv(vec2(0,1))-uv(vec2(0)))*uCompSize)),vec2(0.001));\n        }\n    \n        uniform sampler2D uMap;\n        uniform float uMapOn;\n        uniform vec4 uMapRect;\n        vec4 mapAt(vec2 p, float placement) {\n            vec2 s=localSize(); vec2 ms=max((uMapRect.zw-uMapRect.xy)*uCompSize,vec2(0.001));\n            if (placement>1.5) p=fract((p-0.5)*s/ms+0.5);\n            else if (placement>0.5) p=(p-0.5)*s/ms+0.5;\n            if (outside(p)) return vec4(0);\n            vec2 m=mix(uMapRect.xy,uMapRect.zw,vec2(p.x,1.0-p.y));\n            if (outside(m)) return vec4(0);\n            return texture2D(uMap,m);\n        }\n    \n        uniform float uChannel,uInvert,uStretch,uComposite,uPremultiply;\n        float matte(vec4 c) {\n            if(uChannel<0.5) return c.a;\n            vec3 rgb=straight(c);if(uPremultiply>0.5) rgb*=c.a;\n            if(uChannel<1.5) return rgb.r;if(uChannel<2.5) return rgb.g;if(uChannel<3.5) return rgb.b;\n            if(uChannel<4.5) return luma(rgb);\n            float hi=max(rgb.r,max(rgb.g,rgb.b)),lo=min(rgb.r,min(rgb.g,rgb.b)),d=hi-lo;\n            if(uChannel>5.5 && uChannel<6.5) return (hi+lo)*0.5;\n            if(uChannel>6.5) return hi>0.00001 ? d/hi : 0.0;\n            if(d<0.00001) return 0.0;\n            float h=hi==rgb.r ? mod((rgb.g-rgb.b)/d,6.0) : hi==rgb.g ? (rgb.b-rgb.r)/d+2.0 : (rgb.r-rgb.g)/d+4.0;\n            return fract(h/6.0);\n        }\n        void main() {\n            vec4 b=texture2D(uTexture,vTex);vec3 q=uLayerToLocal*vec3(vTex,1);\n            if(uMapOn<0.5 || abs(q.z)<0.001) {gl_FragColor=b;return;}\n            vec2 p=q.xy/q.z;if(outside(p)) {gl_FragColor=b;return;}\n            float a=matte(mapAt(p,uStretch>0.5 ? 0.0 : 1.0));if(uInvert>0.5) a=1.0-a;\n            if(uComposite>0.5) a*=b.a;\n            // The scratch has no recoverable colour at zero original alpha.\n            vec3 rgb=straight(b);if(b.a<0.00001) a=0.0;\n            gl_FragColor=vec4(rgb*a,a);\n        }\n        ", 0.0f, null, null, 0.0f, false, null, false, 510)), null, null, null, 0.0f, null, null, null, null, null, listLjzdkTaiR, null, null, null, null, null, 0, null, null, null, 134184928);
+        List listLjzdkTaiR2 = xc1.LjzdkTaiR(new kGSD9xLP("mapLayer", "Gradient Layer", null, k2pil3f2, 52));
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8(aEscxe1F.UgSSdblux(aescxe1f, "completion", "Transition Completion", 0.0f, 12), aEscxe1F.UgSSdblux(aescxe1f, "softness", "Transition Softness", 0.0f, 12), eUIIUBuip.rj2oTU("placement", "Gradient Placement", oq9Xze3p.w1oFEcp8("Stretch Gradient To Fit", "Center Gradient", "Tile Gradient"), 0, null, 24), aEscxe1F.whjgU(aescxe1f, "invert", "Invert Gradient", 12));
+        Map mapVIhQS3 = P70L5.VIhQS3(new yluye("completion", Float.valueOf(0.5f)), new yluye("softness", Float.valueOf(0.12f)));
+        KdoVZ kdoVZ = new KdoVZ(23);
+        List listLjzdkTaiR3 = xc1.LjzdkTaiR(new Rq51cP("\n        #ifdef GL_FRAGMENT_PRECISION_HIGH\n        precision highp float;\n        #else\n        precision mediump float;\n        #endif\n        varying vec2 vTex;\n        uniform sampler2D uTexture;\n        uniform vec2 uTexelSize, uSrcTexelSize, uCompSize;\n        vec4 readUv(vec2 p) {\n            if (p.x<0.0 || p.y<0.0 || p.x>1.0 || p.y>1.0) return vec4(0.0);\n            return texture2D(uTexture,clamp(p,0.5*uSrcTexelSize,1.0-0.5*uSrcTexelSize));\n        }\n        vec3 straight(vec4 c) { return c.a>0.00001 ? c.rgb/c.a : vec3(0.0); }\n        float luma(vec3 c) { return dot(c,vec3(0.2126,0.7152,0.0722)); }\n        float hash(vec2 p) { return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453); }\n        float noise(vec2 p) {\n            vec2 i=floor(p),f=fract(p); f=f*f*(3.0-2.0*f);\n            return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),\n                       mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);\n        }\n    \n        uniform mat3 uLayerToLocal, uLocalToUv;\n        bool outside(vec2 p) { return p.x<0.0 || p.y<0.0 || p.x>1.0 || p.y>1.0; }\n        vec2 local(vec2 p) { vec3 q=uLayerToLocal*vec3(p,1); return q.xy/max(abs(q.z),0.00001)*sign(q.z); }\n        vec2 uv(vec2 p) { vec3 q=uLocalToUv*vec3(p,1); return q.xy/max(abs(q.z),0.00001)*sign(q.z); }\n        vec2 localSize() {\n            return max(vec2(length((uv(vec2(1,0))-uv(vec2(0)))*uCompSize),\n                            length((uv(vec2(0,1))-uv(vec2(0)))*uCompSize)),vec2(0.001));\n        }\n    \n        uniform sampler2D uMap;\n        uniform float uMapOn;\n        uniform vec4 uMapRect;\n        vec4 mapAt(vec2 p, float placement) {\n            vec2 s=localSize(); vec2 ms=max((uMapRect.zw-uMapRect.xy)*uCompSize,vec2(0.001));\n            if (placement>1.5) p=fract((p-0.5)*s/ms+0.5);\n            else if (placement>0.5) p=(p-0.5)*s/ms+0.5;\n            if (outside(p)) return vec4(0);\n            vec2 m=mix(uMapRect.xy,uMapRect.zw,vec2(p.x,1.0-p.y));\n            if (outside(m)) return vec4(0);\n            return texture2D(uMap,m);\n        }\n    \n        uniform float uCompletion,uSoftness,uPlacement,uInvert;\n        void main() {\n            vec4 b=texture2D(uTexture,vTex);vec3 q=uLayerToLocal*vec3(vTex,1);\n            if(uMapOn<0.5 || abs(q.z)<0.001) {gl_FragColor=b;return;}\n            if(uCompletion<=0.0) {gl_FragColor=b;return;}\n            if(uCompletion>=1.0) {gl_FragColor=vec4(0);return;}\n            vec4 m=mapAt(q.xy/q.z,uPlacement);float n=luma(straight(m))*m.a;if(uInvert>0.5)n=1.0-n;\n            float c=clamp(uCompletion,0.0,1.0),s=max(uSoftness,0.00001);\n            float edge=c*(1.0+s)-s*0.5;\n            float keep=smoothstep(edge-s*0.5,edge+s*0.5,n);\n            if(c<=0.0)keep=1.0;if(c>=1.0)keep=0.0;\n            gl_FragColor=b*keep;\n        }\n        ", 0.0f, null, null, 0.0f, false, null, false, 510));
+        String str4 = "gradient_wipe";
+        String str5 = "Gradient Wipe";
+        String str6 = "Transisi";
+        float f = 0.0f;
+        List list = null;
+        y40 y40Var = null;
+        rNQUL1DZ rnqul1dz = null;
+        List list2 = null;
+        int i = 0;
+        YngGl yngGl = null;
+        byte b = 0 == true ? 1 : 0;
+        byte b2 = 0 == true ? 1 : 0;
+        byte b3 = 0 == true ? 1 : 0;
+        byte b4 = 0 == true ? 1 : 0;
+        byte b5 = 0 == true ? 1 : 0;
+        byte b6 = 0 == true ? 1 : 0;
+        byte b7 = 0 == true ? 1 : 0;
+        f6rOkeW = oq9Xze3p.w1oFEcp8(obpsH, new ObpsH(str4, str5, str6, listW1oFEcp8, listLjzdkTaiR3, b3, mapVIhQS3, b, f, new wJmQWKH(24, 1200, kdoVZ, 12), list, b4, b5, b6, listLjzdkTaiR2, y40Var, rnqul1dz, list2, b7, b2, i, yngGl, null, null, 134183840));
+    }
+
+    public static List f6rOkeW() {
+        return f6rOkeW;
+    }
+}

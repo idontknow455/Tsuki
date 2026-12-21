@@ -1,0 +1,86 @@
+package core;
+
+import java.util.List;
+import java.util.Map;
+
+public abstract class hBCNOBVTp {
+    public static final ObpsH f6rOkeW;
+
+    static {
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("Front / Back", "Gradient Along");
+        List listW1oFEcp9 = oq9Xze3p.w1oFEcp8("Normal (over)", "Add", "Screen", "Ribbon Only");
+        List listW1oFEcp10 = oq9Xze3p.w1oFEcp8("Layer Box", "Layer Alpha", "Whole Frame");
+        YngGl yngGlF6rOkeW = yEC81i.f6rOkeW("ribbon");
+        List listW1oFEcp11 = oq9Xze3p.w1oFEcp8(new uPO8W("startX", "Start X", 0.05f, -1.0f, 2.0f, 100.0f, null, "Path", null, 0, false, null, false, null, null, 32576), new uPO8W("startY", "Start Y", 0.7f, -1.0f, 2.0f, 100.0f, null, "Path", null, 0, false, null, false, null, null, 32576), new uPO8W("endX", "End X", 0.95f, -1.0f, 2.0f, 100.0f, null, "Path", null, 0, false, null, false, null, null, 32576), new uPO8W("endY", "End Y", 0.3f, -1.0f, 2.0f, 100.0f, null, "Path", null, 0, false, null, false, null, null, 32576), new uPO8W("waviness", "Waviness", 0.18f, 0.0f, 1.0f, 100.0f, null, "Path", null, 0, false, null, false, null, null, 32576), new uPO8W("waveLength", "Wave Length", 0.8f, 0.05f, 4.0f, 100.0f, null, "Path", null, 0, false, null, false, null, null, 32576), new uPO8W("complexity", "Complexity", 2.0f, 1.0f, 4.0f, 10.0f, null, "Path", null, 1, false, null, false, null, null, 32064), new uPO8W("pinch", "End Pinch", 0.15f, 0.0f, 0.5f, 100.0f, null, "Path", null, 0, false, null, false, null, null, 32576), new uPO8W("seed", "Random Seed", 0.0f, 0.0f, 1000.0f, 0.0f, null, "Path", null, 0, false, null, false, null, null, 32608), new uPO8W("evolution", "Evolution", 0.0f, -1000.0f, 1000.0f, 100.0f, null, "Path", null, 2, false, null, false, null, null, 32064), new uPO8W("autoSpeed", "Auto Speed", 0.5f, -20.0f, 20.0f, 100.0f, null, "Path", null, 2, false, null, false, null, null, 32064), new uPO8W("width", "Width", 0.08f, 0.002f, 0.5f, 1000.0f, null, "Band", null, 0, false, null, false, null, null, 32576), new uPO8W("taperStart", "Taper Start", 0.6f, 0.0f, 1.0f, 100.0f, null, "Band", null, 0, false, null, false, null, null, 32576), new uPO8W("taperEnd", "Taper End", 0.6f, 0.0f, 1.0f, 100.0f, null, "Band", null, 0, false, null, false, null, null, 32576), new uPO8W("twist", "Twist", 1.0f, -10.0f, 10.0f, 100.0f, null, "Band", null, 0, false, null, false, null, null, 32576), new uPO8W("twistOffset", "Twist Offset", 0.0f, -100.0f, 100.0f, 100.0f, null, "Band", null, 2, false, null, false, null, null, 32064), new uPO8W("trimStart", "Trim Start", 0.0f, 0.0f, 1.0f, 100.0f, null, "Band", null, 0, false, null, false, null, null, 32576), new uPO8W("trimEnd", "Trim End", 1.0f, 0.0f, 1.0f, 100.0f, null, "Band", null, 0, false, null, false, null, null, 32576), new uPO8W("progress", "Progress", 1.0f, 0.0f, 1.0f, 100.0f, null, "Band", null, 0, false, null, false, null, null, 32576), eUIIUBuip.qLct9R1Ik(0, "colorMode", "Color Mode", "Look", listW1oFEcp8), new uPO8W("frontR", "Front R", 0.95f, 0.0f, 1.0f, 255.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("frontG", "Front G", 0.82f, 0.0f, 1.0f, 255.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("frontB", "Front B", 0.9f, 0.0f, 1.0f, 255.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("backR", "Back R", 0.6f, 0.0f, 1.0f, 255.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("backG", "Back G", 0.42f, 0.0f, 1.0f, 255.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("backB", "Back B", 0.65f, 0.0f, 1.0f, 255.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("backShade", "Back Shade", 0.25f, 0.0f, 1.0f, 100.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("sheen", "Sheen", 0.6f, 0.0f, 4.0f, 100.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("shininess", "Shininess", 24.0f, 1.0f, 256.0f, 0.0f, null, "Look", null, 0, false, null, false, null, null, 32608), new uPO8W("glowRadius", "Glow Radius", 0.04f, 0.02f, 0.3f, 1000.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("glowIntensity", "Glow Intensity", 0.0f, 0.0f, 4.0f, 100.0f, null, "Look", null, 0, false, null, false, null, null, 32576), new uPO8W("opacity", "Opacity", 1.0f, 0.0f, 1.0f, 100.0f, null, "Composite", null, 0, false, null, false, null, null, 32576), eUIIUBuip.qLct9R1Ik(0, "composite", "Composite", "Composite", listW1oFEcp9), eUIIUBuip.qLct9R1Ik(0, "clip", "Clip To", "Composite", listW1oFEcp10), new uPO8W("blendWithOriginal", "Blend With Original", 0.0f, 0.0f, 1.0f, 1000.0f, null, "Composite", null, 1, false, null, false, null, null, 32064));
+        List listW1oFEcp12 = oq9Xze3p.w1oFEcp8(new ka4UsLT1M("Front Color", "frontR", "frontG", "frontB", null, 0.0f, null, null, null, 1008), new ka4UsLT1M("Back Color", "backR", "backG", "backB", null, 0.0f, null, null, null, 1008));
+        List listW1oFEcp13 = oq9Xze3p.w1oFEcp8(new X9vc8t("Start", "startX", "startY", null), new X9vc8t("End", "endX", "endY", null));
+        Float fValueOf = Float.valueOf(0.15f);
+        yluye yluyeVar = new yluye("waviness", fValueOf);
+        Float fValueOf2 = Float.valueOf(1.0f);
+        yluye yluyeVar2 = new yluye("waveLength", fValueOf2);
+        Float fValueOf3 = Float.valueOf(0.1f);
+        yluye yluyeVar3 = new yluye("width", fValueOf3);
+        Float fValueOf4 = Float.valueOf(1.2f);
+        yluye yluyeVar4 = new yluye("twist", fValueOf4);
+        Float fValueOf5 = Float.valueOf(0.8f);
+        yluye yluyeVar5 = new yluye("sheen", fValueOf5);
+        yluye yluyeVar6 = new yluye("shininess", Float.valueOf(16.0f));
+        Float fValueOf6 = Float.valueOf(0.95f);
+        yluye yluyeVar7 = new yluye("frontR", fValueOf6);
+        Float fValueOf7 = Float.valueOf(0.85f);
+        yluye yluyeVar8 = new yluye("frontG", fValueOf7);
+        Float fValueOf8 = Float.valueOf(0.92f);
+        yluye yluyeVar9 = new yluye("frontB", fValueOf8);
+        yluye yluyeVar10 = new yluye("backR", Float.valueOf(0.75f));
+        yluye yluyeVar11 = new yluye("backG", Float.valueOf(0.6f));
+        Float fValueOf9 = Float.valueOf(0.78f);
+        yluye yluyeVar12 = new yluye("backB", fValueOf9);
+        Float fValueOf10 = Float.valueOf(0.3f);
+        uhcXuDzt0 uhcxudzt0 = new uhcXuDzt0("silk", "Silk", P70L5.VIhQS3(yluyeVar, yluyeVar2, yluyeVar3, yluyeVar4, yluyeVar5, yluyeVar6, yluyeVar7, yluyeVar8, yluyeVar9, yluyeVar10, yluyeVar11, yluyeVar12, new yluye("autoSpeed", fValueOf10)));
+        yluye yluyeVar13 = new yluye("width", Float.valueOf(0.01f));
+        Float fValueOf11 = Float.valueOf(0.0f);
+        yluye yluyeVar14 = new yluye("twist", fValueOf11);
+        yluye yluyeVar15 = new yluye("taperStart", fValueOf2);
+        yluye yluyeVar16 = new yluye("taperEnd", fValueOf10);
+        yluye yluyeVar17 = new yluye("sheen", fValueOf11);
+        yluye yluyeVar18 = new yluye("frontR", Float.valueOf(0.4f));
+        yluye yluyeVar19 = new yluye("frontG", fValueOf5);
+        yluye yluyeVar20 = new yluye("frontB", fValueOf2);
+        Float fValueOf12 = Float.valueOf(1.6f);
+        uhcXuDzt0 uhcxudzt1 = new uhcXuDzt0("light_trail", "Light Trail", P70L5.VIhQS3(yluyeVar13, yluyeVar14, yluyeVar15, yluyeVar16, yluyeVar17, yluyeVar18, yluyeVar19, yluyeVar20, new yluye("glowIntensity", fValueOf12), new yluye("glowRadius", Float.valueOf(0.05f)), new yluye("composite", fValueOf2), new yluye("autoSpeed", fValueOf2), new yluye("waviness", Float.valueOf(0.25f))));
+        yluye yluyeVar21 = new yluye("width", Float.valueOf(0.07f));
+        Float fValueOf13 = Float.valueOf(2.0f);
+        yluye yluyeVar22 = new yluye("twist", fValueOf13);
+        Float fValueOf14 = Float.valueOf(0.2f);
+        yluye yluyeVar23 = new yluye("taperStart", fValueOf14);
+        yluye yluyeVar24 = new yluye("taperEnd", fValueOf14);
+        yluye yluyeVar25 = new yluye("sheen", fValueOf12);
+        yluye yluyeVar26 = new yluye("shininess", Float.valueOf(40.0f));
+        yluye yluyeVar27 = new yluye("frontR", fValueOf2);
+        yluye yluyeVar28 = new yluye("frontG", fValueOf9);
+        yluye yluyeVar29 = new yluye("frontB", fValueOf10);
+        yluye yluyeVar30 = new yluye("backR", Float.valueOf(0.7f));
+        yluye yluyeVar31 = new yluye("backG", Float.valueOf(0.45f));
+        Float fValueOf15 = Float.valueOf(0.12f);
+        uhcXuDzt0 uhcxudzt2 = new uhcXuDzt0("gold_band", "Gold Band", P70L5.VIhQS3(yluyeVar21, yluyeVar22, yluyeVar23, yluyeVar24, yluyeVar25, yluyeVar26, yluyeVar27, yluyeVar28, yluyeVar29, yluyeVar30, yluyeVar31, new yluye("backB", fValueOf15), new yluye("waviness", fValueOf15)));
+        yluye yluyeVar32 = new yluye("width", Float.valueOf(0.025f));
+        Float fValueOf16 = Float.valueOf(1.5f);
+        yluye yluyeVar33 = new yluye("twist", fValueOf16);
+        yluye yluyeVar34 = new yluye("colorMode", fValueOf2);
+        yluye yluyeVar35 = new yluye("frontR", fValueOf2);
+        yluye yluyeVar36 = new yluye("frontG", fValueOf14);
+        yluye yluyeVar37 = new yluye("frontB", fValueOf5);
+        yluye yluyeVar38 = new yluye("backR", fValueOf14);
+        Float fValueOf17 = Float.valueOf(0.9f);
+        uhcXuDzt0 uhcxudzt3 = new uhcXuDzt0("neon_ribbon", "Neon Ribbon", P70L5.VIhQS3(yluyeVar32, yluyeVar33, yluyeVar34, yluyeVar35, yluyeVar36, yluyeVar37, yluyeVar38, new yluye("backG", fValueOf17), new yluye("backB", fValueOf2), new yluye("backShade", fValueOf11), new yluye("glowIntensity", fValueOf4), new yluye("glowRadius", Float.valueOf(0.04f)), new yluye("composite", fValueOf13), new yluye("autoSpeed", fValueOf5)));
+        Float fValueOf18 = Float.valueOf(0.18f);
+        List listW1oFEcp14 = oq9Xze3p.w1oFEcp8(uhcxudzt0, uhcxudzt1, uhcxudzt2, uhcxudzt3, new uhcXuDzt0("twisting_banner", "Twisting Banner", P70L5.VIhQS3(new yluye("width", fValueOf18), new yluye("twist", Float.valueOf(3.0f)), new yluye("taperStart", fValueOf11), new yluye("taperEnd", fValueOf11), new yluye("waviness", Float.valueOf(0.08f)), new yluye("waveLength", fValueOf16), new yluye("pinch", fValueOf11), new yluye("sheen", fValueOf2), new yluye("frontR", fValueOf17), new yluye("frontG", fValueOf), new yluye("frontB", fValueOf14), new yluye("backR", fValueOf6), new yluye("backG", fValueOf8), new yluye("backB", fValueOf7), new yluye("backShade", fValueOf3))));
+        String str = "ribbon";
+        String str2 = "Ribbon";
+        String str3 = "Generator";
+        Map map = null;
+        bS5Un bs5un = null;
+        float f = 0.0f;
+        f6rOkeW = new ObpsH(str, str2, str3, listW1oFEcp11, oq9Xze3p.w1oFEcp8(new Rq51cP("", 0.25f, null, null, 0.0f, false, null, false, 508), new Rq51cP("", 0.0f, null, null, 0.0f, false, null, false, 510)), map, P70L5.VIhQS3(new yluye("autoSpeed", fValueOf11), new yluye("width", fValueOf18), new yluye("twist", fValueOf16), new yluye("sheen", fValueOf2)), bs5un, f, new wJmQWKH(24, 1600, new kyv9TVr(7), 12), listW1oFEcp12, null, listW1oFEcp13, null, null, null, null, listW1oFEcp14, null, null, 0, yngGlF6rOkeW, null, null, 125555616);
+    }
+}

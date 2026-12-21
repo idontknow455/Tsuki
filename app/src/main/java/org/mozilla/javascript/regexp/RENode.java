@@ -1,0 +1,26 @@
+package org.mozilla.javascript.regexp;
+
+class RENode {
+    int bmsize;
+    char chr;
+    int flatIndex;
+    boolean greedy;
+    int index;
+    RENode kid;
+    RENode kid2;
+    int kidlen;
+    int length;
+    int max;
+    int min;
+    RENode next;
+
+    byte f199op;
+    int parenCount;
+    int parenIndex;
+    boolean sense;
+    int startIndex;
+
+    public RENode(byte b) {
+        this.f199op = b;
+    }
+}
