@@ -1,4 +1,4 @@
-﻿package com.tsuki.mai.security;
+package com.tsuki.mai.security;
 import android.content.Context;
 public final class DeviceCompat {
     public static final DeviceCompat f6rOkeW = new DeviceCompat();
