@@ -429,7 +429,7 @@ public final class Cttwo implements a3nCR {
                                                                     iAknp.wZgCypW(iaknp10, i8);
                                                                     iaknp10.getClass();
                                                                     if (GLES20.glCheckFramebufferStatus(36160) != 36053) {
-                                                                        l844Z(str10 + i3 + 
+                                                                        l844Z(str10 + i3 + "x" + i4, "depth of field target " + i3 + "x" + i4 + " incomplete; layer drawn sharp");
 //                                                                             jadx.core.utils.exceptions.CodegenException: Error generate insn: 0x0471: INVOKE 
 //                                                                               (r45v0 'this' Cttwo A[IMMUTABLE_TYPE, THIS])
                                                                               (wrap java.lang.String:STR_CONCAT (r27v2 'str10' java.lang.String), (r48v0 'i3' int), (r44v0 java.lang.String), (r49v0 'i4' int) A[Catch: all -> 0x0476, MD:():java.lang.String (c), SYNTHETIC, WRAPPED])
