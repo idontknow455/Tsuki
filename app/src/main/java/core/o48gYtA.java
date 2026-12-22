@@ -14,7 +14,7 @@ public final class o48gYtA implements dM6j60 {
         this.ezDzCv6 = xrwk4i;
     }
 
-    public static final Object whjgU(o48gYtA o48gyta, LFbKM lFbKM, float f, float f2, iE5F2RWH ie5f2rwh, ZoQjxgQI zoQjxgQI) {
+    public static final Object whjgU(o48gYtA o48gyta, LFbKM lFbKM, float f, float f2, dLG4I ie5f2rwh, ZoQjxgQI zoQjxgQI) {
         ad9KIOyx ad9kioyx;
         if (zoQjxgQI instanceof ad9KIOyx) {
             ad9kioyx = (ad9KIOyx) zoQjxgQI;
