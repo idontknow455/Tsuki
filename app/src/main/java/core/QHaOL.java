@@ -14,23 +14,23 @@ public abstract class QHaOL extends WPeoRG {
                 this.ETXmI = i;
             }
             boolean z2 = this.v1apS;
-//             ?? r2 = this;
+            WPeoRG r2 = this;
             if (z2) {
-                while (r2 != 0) {
+                while (r2 != null) {
                     i |= r2.QVd7WzeM;
                     r2.QVd7WzeM = i;
                     if (r2 == wPeoRG2) {
                         break;
                     } else {
-//                         r2 = r2.yzolvGg;
+                        r2 = r2.yzolvGg;
                     }
                 }
                 if (z && r2 == wPeoRG2) {
                     i = t4i8nQeR.UgSSdblux(wPeoRG2);
                     wPeoRG2.QVd7WzeM = i;
                 }
-                int i3 = i | ((r2 == 0 || (wPeoRG = r2.LyrUgTu) == null) ? 0 : wPeoRG.ETXmI);
-                for (?? r3 = r2; r3 != 0; r3 = r3.yzolvGg) {
+                int i3 = i | ((r2 == null || (wPeoRG = r2.LyrUgTu) == null) ? 0 : wPeoRG.ETXmI);
+                for (WPeoRG r3 = r2; r3 != null; r3 = r3.yzolvGg) {
                     i3 |= r3.QVd7WzeM;
                     r3.ETXmI = i3;
                 }
