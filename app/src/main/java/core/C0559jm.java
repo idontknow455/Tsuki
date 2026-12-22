@@ -120,20 +120,7 @@ public final class C0559jm implements m32, y71, h30, InterfaceC0036au, Rkbbp, dd
                 break;
         }
     }
-
-    @Override // core.o32
-    public Object ul9uLJUM() {
-        int i = this.ADIKda;
-        Object obj = this.AAWjF6fH;
-        switch (i) {
-            case 0:
-                return new C0449gl((Application) ((o32) obj).ul9uLJUM());
-            default:
-                return new C0384eu((Application) ((q20) obj).AAWjF6fH);
-        }
-    }
-
-    @Override // core.h30, core.a70
+@Override // core.h30, core.a70
     public /* synthetic */ void mo99wZgCypW(Object obj) {
         int i = this.ADIKda;
         Object obj2 = this.AAWjF6fH;
