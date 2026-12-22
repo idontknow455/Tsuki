@@ -11,7 +11,7 @@ package core;
 // 	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
 // 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
 //  */
-public final class PiPCnBQ {
+public enum PiPCnBQ {
     POSITION_X("Position X", "px", 0.0f, -2.1474836E9f, 2.1474836E9f, 1.0f),
     POSITION_Y("Position Y", "px", 0.0f, -2.1474836E9f, 2.1474836E9f, 1.0f),
     POSITION_Z("Position Z", "px", 0.0f, -2.1474836E9f, 2.1474836E9f, 1.0f),
@@ -24,7 +24,7 @@ public final class PiPCnBQ {
     ANCHOR_X("Anchor X", "%", 50.0f, -2.1474836E9f, 2.1474836E9f, 0.5f),
     ANCHOR_Y("Anchor Y", "%", 50.0f, -2.1474836E9f, 2.1474836E9f, 0.5f);
 
-    private static final /* synthetic */ Da39ps $ENTRIES;
+    private static final Da39ps $ENTRIES;
     private final float defaultValue;
     private final String displayName;
     private final float maxValue;
@@ -33,11 +33,10 @@ public final class PiPCnBQ {
     private final String unit;
 
     static {
-        $ENTRIES = new OymPr(piPCnBQArr);
+        $ENTRIES = new OymPr(values());
     }
 
-    public PiPCnBQ(String str, String str2, float f, float f2, float f3, float f4) {
-        super(str, i);
+    private PiPCnBQ(String str, String str2, float f, float f2, float f3, float f4) {
         this.displayName = str;
         this.unit = str2;
         this.defaultValue = f;
@@ -48,14 +47,6 @@ public final class PiPCnBQ {
 
     public static Da39ps ezDzCv6() {
         return $ENTRIES;
-    }
-
-    public static PiPCnBQ valueOf(String str) {
-        return (PiPCnBQ) Enum.valueOf(PiPCnBQ.class, str);
-    }
-
-    public static PiPCnBQ[] values() {
-        return (PiPCnBQ[]) $VALUES.clone();
     }
 
     public final String f6rOkeW() {
