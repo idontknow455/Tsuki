@@ -206,7 +206,4 @@ final class AutoValue_PoseLandmarker_PoseLandmarkerOptions extends PoseLandmarke
         return v9PYFr2V.K9OlLG(sb, this.errorListener, "}");
     }
 
-    public /* synthetic */ AutoValue_PoseLandmarker_PoseLandmarkerOptions(BaseOptions baseOptions, RunningMode runningMode, Optional optional, Optional optional2, Optional optional3, Optional optional4, boolean z, Optional optional5, Optional optional6) {
-        this(baseOptions, runningMode, optional, optional2, optional3, optional4, z, optional5, optional6);
-    }
 }
