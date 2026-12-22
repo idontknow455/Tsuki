@@ -1004,59 +1004,8 @@ public class yhKfRoIU implements hFrXrc7c, l3RCqHWn, RujTb, MQJI7Wx {
     }
 
     public static ib3rYY Kw4VCW3(hykPaUvU hykpauvu, String str, ib3rYY ib3ryy, long j, DK9QFO dk9qfo) {
-        Map mapU7AVZt5;
-        u6rhnCywH u6rhncywh;
-        float fFloatValue;
-        float fVqSO4Lt;
-        float fFloatValue2;
-        float fVqSO4Lt2;
-        u6rhnCywH u6rhncywhF6rOkeW;
-        List list = ib3ryy.pCMOplmOO;
-        if (!list.isEmpty()) {
-            ArrayList arrayList = null;
-            int i = 0;
-            for (Object obj : list) {
-                int i2 = i + 1;
-                if (i < 0) {
-                    oq9Xze3p.Je7HgT();
-                    throw null;
-                }
-                u6rhnCywH u6rhncywh2 = (u6rhnCywH) obj;
-                String str2 = u6rhncywh2.f6rOkeW;
-                Djsh1Uwy djsh1Uwy = u6rhncywh2.ezDzCv6;
-                yluye yluyeVarMGCpGuKJ = mGCpGuKJ(hykpauvu, str, str2, u6rhncywh2.UgSSdblux, u6rhncywh2.HFMOOd6dn, j, dk9qfo);
-                boolean z = yluyeVarMGCpGuKJ != null || LyrUgTu(dk9qfo, hykpauvu, str, H6OWkXZ5h.VqSO4Lt("pin:", str2, ":pos.x"));
-                boolean z2 = yluyeVarMGCpGuKJ != null || LyrUgTu(dk9qfo, hykpauvu, str, H6OWkXZ5h.VqSO4Lt("pin:", str2, ":pos.y"));
-                boolean z3 = djsh1Uwy == Djsh1Uwy.FRONT && LyrUgTu(dk9qfo, hykpauvu, str, H6OWkXZ5h.VqSO4Lt("pin:", str2, ":front"));
-                boolean z4 = djsh1Uwy == Djsh1Uwy.BEND || djsh1Uwy == Djsh1Uwy.FREE;
-                boolean z5 = z4 && LyrUgTu(dk9qfo, hykpauvu, str, H6OWkXZ5h.VqSO4Lt("pin:", str2, ":rot"));
-                boolean z6 = z4 && LyrUgTu(dk9qfo, hykpauvu, str, H6OWkXZ5h.VqSO4Lt("pin:", str2, ":scale"));
-                if (z || z2 || z3 || z5 || z6) {
-                    Map map = u6rhncywh2.ADIKda;
-                    if (z3) {
-                        u6rhncywh = u6rhncywh2;
-                        mapU7AVZt5 = H6OWkXZ5h.u7AVZt5("front", Float.valueOf(UhKhm3qDn(hykpauvu, str, u6rhncywh, j, dk9qfo)), map);
-                    } else {
-                        mapU7AVZt5 = map;
-                        u6rhncywh = u6rhncywh2;
-                    }
-                    if (z5) {
-                        mapU7AVZt5 = H6OWkXZ5h.u7AVZt5("rot", Float.valueOf(vw9q9qHLp(hykpauvu, str, u6rhncywh, j, dk9qfo)), mapU7AVZt5);
-                    }
-                    if (z6) {
-                        mapU7AVZt5 = H6OWkXZ5h.u7AVZt5("scale", Float.valueOf(jaf6vzc1U(hykpauvu, str, u6rhncywh, j, dk9qfo)), mapU7AVZt5);
-                    }
-                    Map map2 = mapU7AVZt5;
-                    if (
-//                         jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r18v0 ??
-//                         	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
-//                         */
-//                     /*
-//                         Method dump skipped, instruction units count: 398
-//                         To view this dump change 'Code comments level' option to 'DEBUG'
-//                     */
-//                     throw new UnsupportedOperationException("Not implemented: core.yhKfRoIU.Kw4VCW3(hykPaUvU, java.lang.String, ib3rYY, long, DK9QFO):ib3rYY");
-                }
+        throw new UnsupportedOperationException("Not implemented: core.yhKfRoIU.Kw4VCW3");
+    }
 
                 public static int LjzdkTaiR(double[] dArr, ArrayList arrayList, int i, int i2) {
                     int iIntValue = ((Number) arrayList.get(i)).intValue();
