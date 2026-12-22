@@ -776,7 +776,7 @@ public final class TUrrQLH {
                 }
             })) != null) {
                 int length = list.length;
-                for (?? r9 = z3; r9 < length; r9++) {
+                for (int r9 = 0; r9 < length; r9++) {
                     vXsn68o3.f6rOkeW(list[r9]);
                 }
             }
