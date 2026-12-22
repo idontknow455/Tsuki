@@ -363,7 +363,7 @@ public final class mH4x0fxI {
                 }
             }
             dArrNypfFTf = k91.NypfFTf(h2ruV3);
-            if (dLfEweIeJ < 4607182418800017408) {
+            if (dLfEweIeJ < 1.0d) {
                 if (dLfEweIeJ <= 0.0d) {
                     dArrNypfFTf = new double[]{0.0d, 0.0d, 0.0d, 1.0d};
                 } else {
@@ -416,13 +416,13 @@ public final class mH4x0fxI {
 //         if (r3.equals("r") == false) goto L24;
 //      */
     
-        return core.H2ruV.f6rOkeW(r5, r4, 0.0f, 0.0f, 6);
+// return core.H2ruV.f6rOkeW(r5, r4, 0.0f, 0.0f, 6);
 //      */
     
 //         if (r3.equals("g") == false) goto L24;
 //      */
     
-        return core.H2ruV.f6rOkeW(r5, 0.0f, r4, 0.0f, 5);
+// return core.H2ruV.f6rOkeW(r5, 0.0f, r4, 0.0f, 5);
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
