@@ -9,9 +9,6 @@ final class AutoValue_BaseOptions_DelegateOptions_CpuOptions extends BaseOptions
         }
     }
 
-    public /* synthetic */ AutoValue_BaseOptions_DelegateOptions_CpuOptions() {
-        this();
-    }
 
     public boolean equals(Object obj) {
         return obj == this || (obj instanceof BaseOptions.DelegateOptions.CpuOptions);
