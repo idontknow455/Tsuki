@@ -8441,7 +8441,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nlqKlak(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("辷ｬ・ｶ辷ｰ繝ｻ・ｦ・｡辷ｬ・ｿ辷ｬ繝ｻ", "辷ｬ・ｰ辷ｬ・ｿ辷ｬ繝ｻ, "辷ｬ繝ｻ・ｧ雋｡・ｦ・ｯ辷ｬ・ｾ辷ｬ・ｨ辷ｬ・ｿ辷ｬ・ｮ辷ｰ繝ｻ・ｦ・ｶ辷ｬ・ｨ").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("辷ｬ・ｶ辷ｰ繝ｻ・ｦ・｡辷ｬ・ｿ辷ｬ繝ｻ", "辷ｬ・ｰ辷ｬ・ｿ辷ｬ繝ｻ", "辷ｬ繝ｻ・ｧ雋｡・ｦ・ｯ辷ｬ・ｾ辷ｬ・ｨ辷ｬ・ｿ辷ｬ・ｮ辷ｰ繝ｻ・ｦ・ｶ辷ｬ・ｨ").get(i);
     }
 
     @Override // core.clnTCv2M
