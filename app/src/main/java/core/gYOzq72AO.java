@@ -925,9 +925,9 @@ public class gYOzq72AO implements e7PLrfMc0, TLzcRwqY, Lavgh, INDktqpx, TTD2x, e
 //         if (r1 == null) goto L28;
 //      */
     
-        r12.ADIKda = r11;
-        r12.AAWjF6fH = r3;
-        r12.ETXmI = 1;
+// Removed orphaned JADX exception-handler instruction: r12.ADIKda = r11;
+// Removed orphaned JADX exception-handler instruction: r12.AAWjF6fH = r3;
+// Removed orphaned JADX exception-handler instruction: r12.ETXmI = 1;
 //         r0 = core.vg0.nccOKIk2y(r3, r12);
 //         r1 = core.cHVQD.ADIKda;
 //      */
