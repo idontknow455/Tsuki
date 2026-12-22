@@ -1,7 +1,6 @@
 package com.google.android.gms.ads.mediation.rtb;
 
 import android.os.RemoteException;
-import javax.annotation.ParametersAreNonnullByDefault;
 import core.Aku6H;
 import core.DqmpEI;
 import core.KbpuTpgBQ;
@@ -12,7 +11,6 @@ import core.ZaS0FdG;
 import core.dPByL;
 import core.pXmDWxn;
 
-@ParametersAreNonnullByDefault
 public abstract class RtbAdapter extends Aku6H {
     public abstract void collectSignals(KbpuTpgBQ kbpuTpgBQ, NVwYL nVwYL);
 
