@@ -95,7 +95,4 @@ final class AutoValue_ImageSegmenter_SegmentationOptions extends ImageSegmenter.
         return "SegmentationOptions{outputWidth=" + this.outputWidth + ", outputHeight=" + this.outputHeight + ", imageProcessingOptions=" + this.imageProcessingOptions + "}";
     }
 
-    public /* synthetic */ AutoValue_ImageSegmenter_SegmentationOptions(int i, int i2, ImageProcessingOptions imageProcessingOptions) {
-        this(i, i2, imageProcessingOptions);
-    }
 }
