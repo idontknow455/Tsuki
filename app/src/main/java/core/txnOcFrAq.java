@@ -152,14 +152,14 @@ public final class txnOcFrAq implements WfVAZebBs {
                                     break;
                             }
                             switch (str) {
-                                case "{\an1}":
-                                case "{\an2}":
-                                case "{\an3}":
+                                case "{\\an1}":
+                                case "{\\an2}":
+                                case "{\\an3}":
                                     i4 = 2;
                                     break;
-                                case "{\an7}":
-                                case "{\an8}":
-                                case "{\an9}":
+                                case "{\\an7}":
+                                case "{\\an8}":
+                                case "{\\an9}":
                                     i4 = 0;
                                     break;
                                 default:
