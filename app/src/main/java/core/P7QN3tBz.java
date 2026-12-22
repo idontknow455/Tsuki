@@ -2726,6 +2726,10 @@ public abstract class P7QN3tBz {
 //                     throw new UnsupportedOperationException("Not implemented: core.P7QN3tBz.ul9uLJUM(eCfmV, java.lang.String, dLG4I, A9wpCYS, int):void");
                 }
 
+                }
+                }
+            }
+
                 public static FUSQDn v1apS(String str, hLre3N hlre3n) {
                     LGOwEirfL lGOwEirfLWhjgU = FUSQDn.whjgU(mwBAfJ.class);
                     lGOwEirfLWhjgU.AAWjF6fH = 1;
@@ -2734,8 +2738,6 @@ public abstract class P7QN3tBz {
                     return lGOwEirfLWhjgU.ezDzCv6();
                 }
 
-                
-                    return core.S4qHje.UCHAR;
 //                  */
                 
 //                     if (r1.equals("short") != false) goto L20;
@@ -2746,8 +2748,7 @@ public abstract class P7QN3tBz {
                 
 //                     if (r1.equals("int16") != false) goto L20;
 //                  */
-                
-                    return core.S4qHje.SHORT;
+
 //                  */
                 
 //                     if (r1.equals("float") != false) goto L44;
@@ -2761,14 +2762,12 @@ public abstract class P7QN3tBz {
                 
 //                     if (r1.equals("char") != false) goto L33;
 //                  */
-                
-                    return core.S4qHje.CHAR;
+
 //                  */
                 
 //                     if (r1.equals("int") != false) goto L37;
 //                  */
-                
-                    return core.S4qHje.INT;
+
 //                  */
                 
 //                     if (r1.equals("float64") != false) goto L59;
@@ -2776,8 +2775,7 @@ public abstract class P7QN3tBz {
                 
 //                     if (r1.equals("float32") != false) goto L44;
 //                  */
-                
-                    return core.S4qHje.FLOAT;
+
 //                  */
                 
 //                     if (r1.equals("ushort") != false) goto L55;
@@ -2785,20 +2783,17 @@ public abstract class P7QN3tBz {
                 
 //                     if (r1.equals("uint32") != false) goto L51;
 //                  */
-                
-                    return core.S4qHje.UINT;
+
 //                  */
                 
 //                     if (r1.equals("uint16") != false) goto L55;
 //                  */
-                
-                    return core.S4qHje.USHORT;
+
 //                  */
                 
 //                     if (r1.equals("double") != false) goto L59;
 //                  */
-                
-                    return core.S4qHje.DOUBLE;
+
 //                  */
                 
 //                     if (r1.equals("uint8") != false) goto L10;
