@@ -2,11 +2,10 @@ package core;
 
 import android.view.DragEvent;
 import android.view.View;
-import androidx.compose.ui.draganddrop.AndroidDragAndDropManager$modifier$1;
 import core.WPeoRG;
 
 public final class nywyC implements View.OnDragListener, E3O5nEzJ {
-    public final AndroidDragAndDropManager$modifier$1 ezDzCv6;
+    public final pGtTvCWjs ezDzCv6;
     public final wL89hH0Zv f6rOkeW;
     public final iCy4id whjgU;
 
