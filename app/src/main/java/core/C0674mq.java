@@ -1,12 +1,13 @@
 package core;
 
 import android.media.AudioFocusRequest;
+import android.media.AudioManager;
 import android.os.Handler;
 import java.util.Objects;
 
 public final class C0674mq {
     public final C0609kz ezDzCv6;
-    public final C0523im f6rOkeW;
+    public final AudioManager.OnAudioFocusChangeListener f6rOkeW;
     public final AudioFocusRequest ul9uLJUM;
     public final Handler whjgU;
 
