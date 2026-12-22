@@ -105,13 +105,7 @@ public abstract class G07r1S extends Pya3MTG {
     public G07r1S internalMergeFrom(V1u4irID v1u4irID) {
         return mergeFrom(v1u4irID);
     }
-
-@Override // core.Pya3MTG
-    public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
-        return mergeFrom(bArr, 0, i2, mKhzAcm);
-    }
-
-    public G07r1S mergeFrom(V1u4irID v1u4irID) {
+public G07r1S mergeFrom(V1u4irID v1u4irID) {
         if (getDefaultInstanceForType().equals(v1u4irID)) {
             return this;
         }
