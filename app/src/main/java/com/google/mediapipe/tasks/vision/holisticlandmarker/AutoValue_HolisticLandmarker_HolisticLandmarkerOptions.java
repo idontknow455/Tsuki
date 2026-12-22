@@ -273,7 +273,4 @@ final class AutoValue_HolisticLandmarker_HolisticLandmarkerOptions extends Holis
         return v9PYFr2V.K9OlLG(sb, this.errorListener, "}");
     }
 
-    public /* synthetic */ AutoValue_HolisticLandmarker_HolisticLandmarkerOptions(BaseOptions baseOptions, RunningMode runningMode, Optional optional, Optional optional2, Optional optional3, Optional optional4, Optional optional5, Optional optional6, Optional optional7, boolean z, boolean z2, Optional optional8, Optional optional9) {
-        this(baseOptions, runningMode, optional, optional2, optional3, optional4, optional5, optional6, optional7, z, z2, optional8, optional9);
-    }
 }
