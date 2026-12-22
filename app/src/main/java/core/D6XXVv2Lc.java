@@ -337,9 +337,8 @@ public abstract class D6XXVv2Lc {
                                     }
                                     int length = jArrEV98xC0.length;
                                     long jMax2 = j3;
-                                    for (?? r14 = z; r14 < length; r14++) {
+                                    for (int r14 = 1; r14 < length; r14++) {
                                         jMax2 = Math.max(jMax2, jArrEV98xC0[r14] - jArrEV98xC0[r14 - 1]);
-                                        iIntValue = iIntValue;
                                     }
                                     i3 = iIntValue;
                                     if (jArrEV98xC0.length == 0) {
