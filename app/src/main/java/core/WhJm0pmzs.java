@@ -151,9 +151,6 @@ public final class WhJm0pmzs implements r40 {
     public void LyrUgTu(tx1 tx1Var) {
         t52 t52Var = tx1Var.f6rOkeW;
         vx1 vx1Var = new x52() { // from class: vx1
-            public /* synthetic */ vx1() {
-            }
-
             @Override // core.x52
             public final void f6rOkeW(e52 e52Var, AbstractC0436g8 abstractC0436g8) {
                 rm0 rm0Var = ((yw1) this.f6rOkeW.wZgCypW).wZgCypW;
