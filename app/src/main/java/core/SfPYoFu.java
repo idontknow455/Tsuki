@@ -1045,7 +1045,7 @@ public final /* synthetic */ class SfPYoFu implements ZSskfUko, InterfaceC0573k,
         this.ADIKda = 27;
         this.ETXmI = gw1Var;
         this.AAWjF6fH = new WeakReference(context);
-//         ?? r0 = new IntConsumer() { // from class: cw1
+        IntConsumer r0 = new IntConsumer() { // from class: cw1
             @Override // java.util.function.IntConsumer
             public final /* synthetic */ void accept(int i) {
                 gw1 gw1Var2 = (gw1) this.f6rOkeW.ETXmI;
