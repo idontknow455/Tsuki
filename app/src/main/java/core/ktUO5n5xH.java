@@ -1088,9 +1088,6 @@ public class ktUO5n5xH implements osvhnIn, aeJj2uU, y71, r40, uo0 {
         Handler handlerK9OlLG = to0.K9OlLG();
         this.ETXmI = handlerK9OlLG;
         z22 z22Var = new AudioRouting.OnRoutingChangedListener() { // from class: z22
-            public /* synthetic */ z22() {
-            }
-
             @Override // android.media.AudioRouting.OnRoutingChangedListener
             public final /* synthetic */ void onRoutingChanged(AudioRouting audioRouting) {
                 ktUO5n5xH ktuo5n5xh = this.f6rOkeW;
