@@ -161,7 +161,4 @@ final class AutoValue_FaceDetector_FaceDetectorOptions extends FaceDetector.Face
         return v9PYFr2V.K9OlLG(sb, this.errorListener, "}");
     }
 
-    public /* synthetic */ AutoValue_FaceDetector_FaceDetectorOptions(BaseOptions baseOptions, RunningMode runningMode, float f, float f2, Optional optional, Optional optional2) {
-        this(baseOptions, runningMode, f, f2, optional, optional2);
-    }
 }
