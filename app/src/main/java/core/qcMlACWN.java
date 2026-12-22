@@ -13154,7 +13154,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
         wrzndvw.getClass();
         long j2 = wrzndvw.pCMOplmOO;
         R7ZJN r7zjnQVd7WzeM = AbstractC0638lr.QVd7WzeM(guo9vfan);
-//         if (r7zjnQVd7WzeM != null) {
+        if (r7zjnQVd7WzeM != null) {
             HsZSY hsZSY = guo9vfan.qLct9R1Ik;
             Float f2 = hsZSY.l844Z;
             float f3 = r7zjnQVd7WzeM.ezDzCv6;
@@ -14810,7 +14810,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
         long j2 = wrzndvw.pCMOplmOO;
         R7ZJN r7zjnQVd7WzeM = AbstractC0638lr.QVd7WzeM(guo9vfan5);
         x2H0KUDb1 x2h0kudb1JDp16 = null;
-//         if (r7zjnQVd7WzeM != null) {
+        if (r7zjnQVd7WzeM != null) {
             HsZSY hsZSY = guo9vfan5.qLct9R1Ik;
             Float f = hsZSY.l844Z;
             float f2 = r7zjnQVd7WzeM.ezDzCv6;

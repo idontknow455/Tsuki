@@ -553,12 +553,12 @@ public final class x32 {
         i42 i42Var3 = k12VarLyrUgTu.f6rOkeW;
         try {
             r12 r12VarWhjgU = p32Var.whjgU(k12VarLyrUgTu);
-//             if (r12VarWhjgU.f6rOkeW == 0) {
+            if (r12VarWhjgU.f6rOkeW == 0) {
                 StringBuilder sb = new StringBuilder(String.valueOf(false).length() + 36);
                 sb.append("Invalid output encoding (isOffload=false)");
                 throw new m22(sb.toString(), i42Var3);
             }
-//             if (r12VarWhjgU.ezDzCv6 == 0) {
+            if (r12VarWhjgU.ezDzCv6 == 0) {
                 StringBuilder sb2 = new StringBuilder(String.valueOf(false).length() + 42);
                 sb2.append("Invalid output channel config (isOffload=false)");
                 throw new m22(sb2.toString(), i42Var3);

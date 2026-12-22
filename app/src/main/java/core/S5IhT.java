@@ -816,7 +816,7 @@ public abstract class S5IhT extends v9ecn1GaI implements udNi3OR, HCC68jVF, bbtW
 //             ?? r4 = wPeoRG;
 //             ?? vu2eyto = 0;
             while (r4 != 0) {
-//                 if (r4 instanceof S75vzb) {
+                if (r4 instanceof S75vzb) {
                     long jQLct9R1Ik = ((S75vzb) r4).qLct9R1Ik();
                     int i4 = (int) (j >> 32);
                     float fIntBitsToFloat = Float.intBitsToFloat(i4);

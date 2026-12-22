@@ -544,7 +544,7 @@ public final class z32 extends z42 implements gx1 {
         }
         x32 x32Var = this.jaf6vzc1U;
         if (z) {
-//             if (r42Var != null) {
+            if (r42Var != null) {
                 r42Var.AAWjF6fH(i);
             }
             this.hnbcH.UgSSdblux += i3;
@@ -556,7 +556,7 @@ public final class z32 extends z42 implements gx1 {
                 this.MknLd6D = j3;
                 return false;
             }
-//             if (r42Var != null) {
+            if (r42Var != null) {
                 r42Var.AAWjF6fH(i);
             }
             this.hnbcH.l844Z += i3;
@@ -693,7 +693,7 @@ public final class z32 extends z42 implements gx1 {
             obj.getClass();
             this.SVzd8 = ((Integer) obj).intValue();
             r42 r42Var = this.EdgpIq;
-//             if (r42Var == null || Build.VERSION.SDK_INT < 35) {
+            if (r42Var == null || Build.VERSION.SDK_INT < 35) {
                 return;
             }
             Bundle bundle = new Bundle();

@@ -257,7 +257,7 @@ public final class u70 extends AbstractBinderC0693n8 implements InterfaceC0481hg
                 o50 o50Var5 = this.AAWjF6fH;
                 synchronized (o50Var5) {
                     r60 r60Var = o50Var5.LjzdkTaiR;
-//                     if (r60Var == null) {
+                    if (r60Var == null) {
                         int i4 = s90.whjgU;
                         s90.ezDzCv6("Ad should be associated with an ad view before calling recordCustomClickGesture()");
                     } else {

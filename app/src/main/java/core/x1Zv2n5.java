@@ -303,7 +303,7 @@ public abstract class x1Zv2n5 extends TextView {
         if (yAHK1u != null) {
             yAHK1u.f6rOkeW = i;
             R9YrybDi r9YrybDi = (R9YrybDi) yAHK1u.ezDzCv6;
-//             if (r9YrybDi != null) {
+            if (r9YrybDi != null) {
                 Context context = ((TextView) yAHK1u.whjgU).getContext();
                 synchronized (r9YrybDi) {
                     colorStateListHFMOOd6dn = r9YrybDi.f6rOkeW.HFMOOd6dn(context, i);

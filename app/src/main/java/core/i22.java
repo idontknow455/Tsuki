@@ -637,7 +637,7 @@ public abstract class i22 {
         r22 r22Var2 = ((q02) obj2).zzc;
         r22 r22Var3 = r22.l844Z;
         if (!r22Var3.equals(r22Var2)) {
-//             if (r22Var3.equals(r22Var)) {
+            if (r22Var3.equals(r22Var)) {
                 r22Var.getClass();
                 r22Var2.getClass();
                 int[] iArrCopyOf = Arrays.copyOf(r22Var.f6rOkeW, 0);

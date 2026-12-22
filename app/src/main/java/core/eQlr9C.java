@@ -51,7 +51,7 @@ public final class eQlr9C implements Serializable {
         matcher.getClass();
         int i = 0;
         R9L5E r9l5e = !matcher.find(0) ? null : new R9L5E(matcher, str);
-//         if (r9l5e == null) {
+        if (r9l5e == null) {
             return str.toString();
         }
         int length = str.length();

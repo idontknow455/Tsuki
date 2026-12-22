@@ -208,7 +208,7 @@ public final class lPdh0CpeE {
 //                     ?? r12 = wPeoRGEV98xC0;
 //                     ?? vu2eyto2 = 0;
                     while (r12 != 0) {
-//                         if (r12 instanceof zDXvvp) {
+                        if (r12 instanceof zDXvvp) {
                             ((zDXvvp) r12).K9OlLG((EK2o2) wcorn.ETXmI);
                         } else {
                             if ((r12.QVd7WzeM & Token.CATCH) != 0 && (r12 instanceof QHaOL)) {

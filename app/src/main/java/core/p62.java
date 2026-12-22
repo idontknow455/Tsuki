@@ -556,10 +556,10 @@ public final class p62 implements v52, eDfWaj {
                     obj2 = null;
                 } else if (z) {
                     obj2 = null;
-//                     if (r14 instanceof i62) {
+                    if (r14 instanceof i62) {
                     }
                 }
-//                 if (r14 instanceof i62) {
+                if (r14 instanceof i62) {
                     i62 i62Var = (i62) r14;
                     arrayList.remove(i62Var);
                     int i12 = i62Var.f6rOkeW.f6rOkeW;
@@ -746,7 +746,7 @@ public final class p62 implements v52, eDfWaj {
 //                     r4 = u62VarArr[i4];
                     if (r4 != 0) {
                         zArr2[i4] = true;
-//                         if (r4 instanceof i62) {
+                        if (r4 instanceof i62) {
                             i62 i62Var3 = (i62) r4;
                             i62Var3.l844Z.clear();
                             i62Var3.HFMOOd6dn = null;
@@ -820,7 +820,7 @@ public final class p62 implements v52, eDfWaj {
 //                 r4 = u62VarArr[i4];
                 if (r4 != 0) {
                     zArr2[i4] = true;
-//                     if (r4 instanceof i62) {
+                    if (r4 instanceof i62) {
                         i62 i62Var4 = (i62) r4;
                         i62Var4.l844Z.clear();
                         i62Var4.HFMOOd6dn = null;

@@ -283,7 +283,7 @@ public final /* synthetic */ class n50 implements Runnable {
             case 11:
                 cf0 cf0Var = (cf0) this.AAWjF6fH;
                 r1yAAYot r1yaayot = (r1yAAYot) cf0Var.f6rOkeW.get();
-//                 if (r1yaayot != null) {
+                if (r1yaayot != null) {
                     int iLyrUgTu = cf0Var.ezDzCv6.LyrUgTu();
                     O2Vci o2Vci = r1yaayot.f6rOkeW;
                     synchronized (o2Vci) {

@@ -1665,7 +1665,7 @@ public final class Yh9SB1 {
                             guo9vfan3.getClass();
                             long j7 = wrzndvw.pCMOplmOO;
                             R7ZJN r7zjnQVd7WzeM = AbstractC0638lr.QVd7WzeM(guo9vfan3);
-//                             if (r7zjnQVd7WzeM != null) {
+                            if (r7zjnQVd7WzeM != null) {
                                 HsZSY hsZSY = guo9vfan3.qLct9R1Ik;
                                 Float f5 = hsZSY.l844Z;
                                 float f6 = r7zjnQVd7WzeM.ezDzCv6;

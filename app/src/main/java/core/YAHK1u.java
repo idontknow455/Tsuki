@@ -1106,7 +1106,7 @@ public final class YAHK1u {
         PorterDuff.Mode mode = R9YrybDi.whjgU;
         synchronized (R9YrybDi.class) {
             try {
-//                 if (R9YrybDi.ezDzCv6 == null) {
+                if (R9YrybDi.ezDzCv6 == null) {
                     R9YrybDi.whjgU();
                 }
                 r9YrybDi = R9YrybDi.ezDzCv6;

@@ -176,7 +176,7 @@ public abstract class mQDkU {
                             str7 = "for loop header must have exactly init; condition; step";
                         } else {
                             R9L5E r9l5eEzDzCv6 = ezDzCv6.ezDzCv6((CharSequence) arrayList4.get(i8));
-//                             if (r9l5eEzDzCv6 == null) {
+                            if (r9l5eEzDzCv6 == null) {
                                 str7 = "for loop must start as 'int i = <constant>' or 'float i = <constant>'";
                             } else {
                                 boolean zEfpUr = kpF3wsvz.efpUr(((lfRFENUDn) r9l5eEzDzCv6.f6rOkeW()).get(i10), "float");
@@ -186,7 +186,7 @@ public abstract class mQDkU {
                                 if (dWG8XtF != null) {
                                     double dDoubleValue = dWG8XtF.doubleValue();
                                     R9L5E r9l5eEzDzCv7 = ul9uLJUM.ezDzCv6((CharSequence) arrayList4.get(i10));
-//                                     if (r9l5eEzDzCv7 == null) {
+                                    if (r9l5eEzDzCv7 == null) {
                                         strVqSO4Lt2 = H6OWkXZ5h.VqSO4Lt("for loop condition must compare '", str8, "' with a constant");
                                     } else if (kpF3wsvz.efpUr(((lfRFENUDn) r9l5eEzDzCv7.f6rOkeW()).get(i10), str8)) {
                                         String str9 = (String) ((lfRFENUDn) r9l5eEzDzCv7.f6rOkeW()).get(2);
@@ -196,7 +196,7 @@ public abstract class mQDkU {
                                             w4jPN9 = w4jPN11;
                                             double dDoubleValue2 = dWG8XtF2.doubleValue();
                                             R9L5E r9l5eEzDzCv8 = l844Z.ezDzCv6((CharSequence) arrayList4.get(2));
-//                                             if (r9l5eEzDzCv8 == null) {
+                                            if (r9l5eEzDzCv8 == null) {
                                                 strVqSO4Lt = x81uH1X.wZgCypW(H6OWkXZ5h.kYyJL6z("for loop step must be '", str8, "++', '", str8, "--', '"), str8, " += <constant>' or '", str8, " -= <constant>'");
                                             } else {
                                                 CharSequence charSequence = (CharSequence) ((lfRFENUDn) r9l5eEzDzCv8.f6rOkeW()).get(1);

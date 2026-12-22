@@ -899,7 +899,7 @@ public final class mNmFqkolS {
 //             return r3;
         }
         while (true) {
-//             if (r4[iIntValue2] == 0) {
+            if (r4[iIntValue2] == 0) {
                 if (iIntValue2 % 16 == 0) {
                     oeH2scV0n.f6rOkeW();
                 }
@@ -1652,7 +1652,7 @@ public final class mNmFqkolS {
             }
         }
         map.put(Integer.valueOf(i25), lEH3aiYWhjgU);
-        dlg4i.invoke("kf " + i25 + ": no track survives from kf " + i5 + " 鬩包ｽｯ繝ｻ・ｶ驛｢譎｢・ｽ・ｻcontinued from its camera");
+        dlg4i.invoke("kf " + i25 + ": no track survives from kf " + i5 + " 鬯ｩ蛹・ｽｽ・ｯ郢晢ｽｻ繝ｻ・ｶ鬩幢ｽ｢隴趣ｽ｢繝ｻ・ｽ繝ｻ・ｻcontinued from its camera");
         return true;
     }
 

@@ -455,7 +455,7 @@ public final class d22 {
             Iterator itQVd7WzeM = ((s21) jFQRMxL844Z.ETXmI).QVd7WzeM(jFQRMxL844Z, str);
             while (true) {
                 r21 r21Var = (r21) itQVd7WzeM;
-//                 if (r21Var.hasNext()) {
+                if (r21Var.hasNext()) {
                     try {
                         arrayList.add(Long.valueOf((String) r21Var.next()));
                     } catch (NumberFormatException unused) {

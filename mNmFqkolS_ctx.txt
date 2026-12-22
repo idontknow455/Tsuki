@@ -1,0 +1,52 @@
+﻿=== mNmFqkolS lines 970-1020 ===
+ 970:                                 double[] dArr3 = new double[size2];
+ 971:                                 for (int i5 = 0; i5 < size2; i5++) {
+ 972:                                     dArr3[i5] = qouehm2.whjgU(((Number) arrayList.get(i5)).intValue(), iIntValue2);
+ 973:                                 }
+ 974:                                 int size3 = arrayList.size();
+ 975:                                 double[] dArr4 = new double[size3];
+ 976:                                 for (int i6 = 0; i6 < size3; i6++) {
+ 977:                                     dArr4[i6] = qouehm2.ezDzCv6(((Number) arrayList.get(i6)).intValue(), iIntValue2);
+ 978:                                 }
+ 979:                                 double[] dArrHyZdy = lEaEuxc.HyZdy(lEH3aiYWhjgU, arrayList2, dArr3, dArr4, kt3dwk2.f6rOkeW, this.ul9uLJUM, kt3dwk2.l844Z, 12);
+ 980:                                 int i7 = 0;
+ 981:                                 for (double d3 : dArrHyZdy) {
+ 982:                                     if (d3 < this.ezDzCv6 * 3.0d) {
+ 983:                                         i7++;
+ 984:                                     }
+ 985:                                 }
+ 986:                                 r110[iIntValue2] = (i7 < 8 || ((double) i7) < ((double) arrayList.size()) * 0.4d) ? lEH3aiY3 : lEH3aiYWhjgU;
+ 987: //                                 r19 = r110;
+ 988:                                 break;
+ 989:                             }
+ 990:                             qouehm2 = qouehm;
+ 991:                             kt3dwk2 = kt3dwk;
+ 992:                         }
+ 993:                     } else {
+ 994:                         qouehm2 = qouehm;
+ 995:                         kt3dwk2 = kt3dwk;
+ 996:                     }
+ 997:                 }
+ 998:             } else {
+ 999: //                 r19 = r4;
+1000:                 map = map2;
+1001:             }
+1002:             if (iIntValue2 == iIntValue3) {
+1003: //                 return r19;
+1004:             }
+1005:             iIntValue2++;
+1006:             qouehm2 = qouehm;
+1007:             kt3dwk2 = kt3dwk;
+1008: //             r4 = r19;
+1009:             map2 = map;
+1010:         }
+1011:     }
+1012: 
+1013:     public final void K9OlLG(qoUEhM qouehm, int i, HashMap map, int[] iArr, ArrayList arrayList, ArrayList arrayList2, double d, boolean z) {
+1014:         int i2;
+1015:         qoUEhM qouehm2 = qouehm;
+1016:         HashMap map2 = map;
+1017:         LEH3aiY lEH3aiY = (LEH3aiY) map2.get(Integer.valueOf(i));
+1018:         if (lEH3aiY == null) {
+1019:             return;
+1020:         }

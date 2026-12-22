@@ -642,7 +642,7 @@ public final class q04aYW implements AutoCloseable {
             }
         }
         R6Iu8 r6Iu8 = uipun.pCMOplmOO;
-//         if (r6Iu8 == null) {
+        if (r6Iu8 == null) {
             r6Iu8 = new R6Iu8(list.size());
             uipun.pCMOplmOO = r6Iu8;
         }

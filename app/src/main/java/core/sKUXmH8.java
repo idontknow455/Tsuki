@@ -344,7 +344,7 @@ public final class sKUXmH8 {
         try {
             guo9vfan.getClass();
             R7ZJN r7zjnQVd7WzeM = AbstractC0638lr.QVd7WzeM(guo9vfan);
-//             if (r7zjnQVd7WzeM != null) {
+            if (r7zjnQVd7WzeM != null) {
                 HsZSY hsZSY = guo9vfan.qLct9R1Ik;
                 Float f = hsZSY.l844Z;
                 float f2 = r7zjnQVd7WzeM.ezDzCv6;

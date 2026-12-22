@@ -8,7 +8,7 @@ public final class s71 extends j71 {
     @Override // core.z61
     public final void ETXmI() {
         r71 r71Var = this.kYyJL6z;
-//         if (r71Var != null) {
+        if (r71Var != null) {
             r71Var.HFMOOd6dn();
         }
     }
@@ -28,7 +28,7 @@ public final class s71 extends j71 {
     @Override // core.j71
     public final void u7AVZt5() {
         r71 r71Var = this.kYyJL6z;
-//         if (r71Var != null) {
+        if (r71Var != null) {
             try {
                 r71Var.QVd7WzeM.execute(r71Var);
             } catch (RejectedExecutionException e) {

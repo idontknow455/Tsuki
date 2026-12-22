@@ -1656,7 +1656,7 @@ public abstract class Nah0nt {
     }
 
     public static final long udFZ2CUi(int i, r4kX6uByy r4kx6ubyy) {
-//         if (r4kx6ubyy.compareTo(r4kX6uByy.SECONDS) > 0) {
+        if (r4kx6ubyy.compareTo(r4kX6uByy.SECONDS) > 0) {
             return NypfFTf(i, r4kx6ubyy);
         }
         return wG8XtF(TimeUnit.NANOSECONDS.convert(i, r4kx6ubyy.ADIKda));

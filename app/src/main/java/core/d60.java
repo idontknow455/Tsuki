@@ -76,7 +76,7 @@ public final class d60 {
     }
 
     public final void f6rOkeW(r60 r60Var) {
-//         if (r60Var == null) {
+        if (r60Var == null) {
             return;
         }
         Context context = r60Var.VyNX2().getContext();
