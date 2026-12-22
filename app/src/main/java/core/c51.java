@@ -5,51 +5,6 @@ public final /* synthetic */ class c51 implements Runnable {
     public final /* synthetic */ int ADIKda;
     public final /* synthetic */ Object QVd7WzeM;
 
-    {
-        this.ADIKda = 3;
-        this.AAWjF6fH = w42Var;
-        this.QVd7WzeM = y41Var;
-    }
-
-    
-//         r0 = move-exception;
-//      */
-    
-//         r7 = core.k81.LyrUgTu.whjgU();
-//         r8 = java.util.logging.Level.SEVERE;
-//         r0 = java.lang.String.valueOf((java.lang.Runnable) r13.AAWjF6fH);
-//         r11 = new java.lang.StringBuilder(r0.length() + 35);
-//         r11.append("Exception while executing runnable ");
-//         r11.append(r0);
-//         r7.logp(r8, "com.google.common.util.concurrent.SequentialExecutor$QueueWorker", "workOnQueue", r11.toString(), (java.lang.Throwable) r0);
-//      */
-    
-        r13.AAWjF6fH = null;
-//      */
-    
-        r13.AAWjF6fH = null;
-//      */
-    
-//         throw r0;
-//      */
-    
-        return;
-//      */
-    
-//         if (r6 == false) goto L175;
-//      */
-    
-//         r6 = r6 | java.lang.Thread.interrupted();
-//      */
-    
-        ((java.lang.Runnable) r13.AAWjF6fH).run();
-//      */
-    
-        r13.AAWjF6fH = null;
-//      */
-    
-//         r0 = move-exception;
-//      */
     @Override // java.lang.Runnable
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
