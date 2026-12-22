@@ -2742,7 +2742,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static {v1, v2, v0, v3}, Lcom/tsuki/mai/ui/CreditsBridge;->syncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
+invoke-static {v1, v2, v0, v3}, Lcom/tsuki/mai/ui/CreditsBridge;->safeSyncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
 
     .line 194
     invoke-direct {p0}, Lcom/tsuki/mai/auth/AccountPolicyManager;->renderGateOnMain()V

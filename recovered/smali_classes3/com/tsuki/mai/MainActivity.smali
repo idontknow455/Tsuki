@@ -1035,7 +1035,7 @@
 
     invoke-virtual {v2, v9}, LYNwxC7nU;->setParentCompositionContext(LjzU7eHT;)V
 
-    invoke-static {v1, v2, v0}, Lcom/tsuki/mai/ui/CreditsBridge;->launch(Landroid/app/Activity;Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v2, v0}, Lcom/tsuki/mai/ui/CreditsBridge;->safeLaunch(Landroid/app/Activity;Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v3
 
@@ -1057,7 +1057,7 @@
 
     invoke-virtual {v2, v9}, LYNwxC7nU;->setParentCompositionContext(LjzU7eHT;)V
 
-    invoke-static {v1, v2, v0}, Lcom/tsuki/mai/ui/CreditsBridge;->launch(Landroid/app/Activity;Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v2, v0}, Lcom/tsuki/mai/ui/CreditsBridge;->safeLaunch(Landroid/app/Activity;Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v3
 
@@ -1244,7 +1244,7 @@
     goto :goto_3
 
     :cond_0
-    invoke-static {p0}, Lcom/tsuki/mai/ui/CreditsBridge;->resumeGate(Landroid/app/Activity;)Z
+    invoke-static {p0}, Lcom/tsuki/mai/ui/CreditsBridge;->safeResumeGate(Landroid/app/Activity;)Z
 
     move-result v1
 

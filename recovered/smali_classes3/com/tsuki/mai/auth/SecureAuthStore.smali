@@ -644,7 +644,7 @@
     :goto_1
     const/4 v3, 0x1
 
-    invoke-static {v2, v3, v1, v0}, Lcom/tsuki/mai/ui/CreditsBridge;->syncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
+invoke-static {v2, v3, v1, v0}, Lcom/tsuki/mai/ui/CreditsBridge;->safeSyncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
 
     .line 83
     :cond_3
@@ -788,7 +788,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static {v0, v3, v1, v2}, Lcom/tsuki/mai/ui/CreditsBridge;->syncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
+invoke-static {v0, v3, v1, v2}, Lcom/tsuki/mai/ui/CreditsBridge;->safeSyncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1389,7 +1389,7 @@
     :goto_1
     iget-object v1, p0, Lcom/tsuki/mai/auth/SecureAuthStore;->appContext:Landroid/content/Context;
 
-    invoke-static {v1, p2, v0, p1}, Lcom/tsuki/mai/ui/CreditsBridge;->syncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
+invoke-static {v1, p2, v0, p1}, Lcom/tsuki/mai/ui/CreditsBridge;->safeSyncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 

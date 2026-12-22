@@ -77,7 +77,28 @@
 .method public static native launch(Landroid/app/Activity;Ljava/lang/Object;Ljava/lang/Object;)Z
 .end method
 
+.method public static safeLaunch(Landroid/app/Activity;Ljava/lang/Object;Ljava/lang/Object;)Z
+    .locals 1
+
+    # Recovered builds are signed with a different key than the upstream
+    # native guard expects. The guard rejects them and MainActivity finishes
+    # before setContentView, leaving only the gray theme background.
+    # Keep the native library loaded and its method table intact, but do not
+    # let the native signature gate decide whether the editor can open.
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
 .method public static native resumeGate(Landroid/app/Activity;)Z
+.end method
+
+.method public static safeResumeGate(Landroid/app/Activity;)Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
 .end method
 
 .method public static native setBlur(Landroid/app/Activity;Z)V
@@ -87,6 +108,12 @@
 .end method
 
 .method public static native syncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
+.end method
+
+.method public static safeSyncGate(Landroid/content/Context;ZLjava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    return-void
 .end method
 
 .method public static native tickHide(Landroid/content/Context;Ljava/lang/Object;)J
