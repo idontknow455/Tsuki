@@ -1438,23 +1438,11 @@ public final class RenderDataProto {
                     ((Arrow) this.instance).setYStart(d);
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -1475,13 +1463,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -1811,23 +1793,11 @@ public final class RenderDataProto {
                     ((FilledOval) this.instance).setOval((Oval) builder.build());
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -1848,13 +1818,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -2196,23 +2160,11 @@ public final class RenderDataProto {
                     ((FilledRectangle) this.instance).setRectangle((Rectangle) builder.build());
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -2233,13 +2185,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -2581,23 +2527,11 @@ public final class RenderDataProto {
                     ((FilledRoundedRectangle) this.instance).setRoundedRectangle((RoundedRectangle) builder.build());
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -2618,13 +2552,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -3186,23 +3114,11 @@ public final class RenderDataProto {
                     ((GradientLine) this.instance).setYStart(d);
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -3223,13 +3139,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -3710,23 +3620,11 @@ public final class RenderDataProto {
                     ((Line) this.instance).setYStart(d);
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -3747,13 +3645,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -4084,23 +3976,11 @@ public final class RenderDataProto {
                     ((Oval) this.instance).setRectangle((Rectangle) builder.build());
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -4121,13 +4001,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -4471,23 +4345,11 @@ public final class RenderDataProto {
                     ((Point) this.instance).setY(d);
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -4508,13 +4370,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -5026,23 +4882,11 @@ public final class RenderDataProto {
                     ((Rectangle) this.instance).setTopLeftThickness(d);
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -5063,13 +4907,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -5424,23 +5262,11 @@ public final class RenderDataProto {
                     ((RoundedRectangle) this.instance).setRectangle((Rectangle) builder.build());
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -5461,13 +5287,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -5780,23 +5600,11 @@ public final class RenderDataProto {
                     ((Scribble) this.instance).setPoint(i, (Point) builder.build());
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -5817,13 +5625,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -6538,23 +6340,11 @@ public final class RenderDataProto {
                     ((Text) this.instance).setOutlineThickness(d);
                     return this;
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                     return super.mergeFrom(bArr, i, i2);
                 }
-
-                @Override // core.G07r1S
-                public /* bridge */ /* synthetic */ Object mo94clone() {
-                    return super.mo94clone();
-                }
-
-                @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
                 public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                     return super.mergeFrom(bArr, i, i2, mKhzAcm);
                 }
@@ -6575,13 +6365,7 @@ public final class RenderDataProto {
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                     return super.mergeFrom(kZyfnzK);
                 }
-
-                @Override // core.G07r1S, core.iCCvwEy
-                public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                    return super.mergeFrom(kZyfnzK, mKhzAcm);
-                }
-
-                @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
                 public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                     return super.mergeFrom(fytanaxoh);
                 }
@@ -7130,23 +6914,11 @@ public final class RenderDataProto {
                 ((RenderAnnotation) this.instance).setThickness(d);
                 return this;
             }
-
-            @Override // core.G07r1S
-            public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                return super.mo94clone();
-            }
-
-            @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
             public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                 return super.mergeFrom(bArr, i, i2);
             }
-
-            @Override // core.G07r1S
-            public /* bridge */ /* synthetic */ Object mo94clone() {
-                return super.mo94clone();
-            }
-
-            @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
             public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                 return super.mergeFrom(bArr, i, i2, mKhzAcm);
             }
@@ -7167,13 +6939,7 @@ public final class RenderDataProto {
             public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                 return super.mergeFrom(kZyfnzK);
             }
-
-            @Override // core.G07r1S, core.iCCvwEy
-            public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                return super.mergeFrom(kZyfnzK, mKhzAcm);
-            }
-
-            @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
             public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                 return super.mergeFrom(fytanaxoh);
             }
@@ -7754,23 +7520,11 @@ public final class RenderDataProto {
                 ((RenderData) this.instance).setSceneViewport((RenderViewport) builder.build());
                 return this;
             }
-
-            @Override // core.G07r1S
-            public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                return super.mo94clone();
-            }
-
-            @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
             public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                 return super.mergeFrom(bArr, i, i2);
             }
-
-            @Override // core.G07r1S
-            public /* bridge */ /* synthetic */ Object mo94clone() {
-                return super.mo94clone();
-            }
-
-            @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
             public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                 return super.mergeFrom(bArr, i, i2, mKhzAcm);
             }
@@ -7791,13 +7545,7 @@ public final class RenderDataProto {
             public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                 return super.mergeFrom(kZyfnzK);
             }
-
-            @Override // core.G07r1S, core.iCCvwEy
-            public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                return super.mergeFrom(kZyfnzK, mKhzAcm);
-            }
-
-            @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
             public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                 return super.mergeFrom(fytanaxoh);
             }
@@ -8235,23 +7983,11 @@ public final class RenderDataProto {
                 ((RenderViewport) this.instance).setWidthPx(i);
                 return this;
             }
-
-            @Override // core.G07r1S
-            public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                return super.mo94clone();
-            }
-
-            @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
             public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                 return super.mergeFrom(bArr, i, i2);
             }
-
-            @Override // core.G07r1S
-            public /* bridge */ /* synthetic */ Object mo94clone() {
-                return super.mo94clone();
-            }
-
-            @Override // core.G07r1S, core.Pya3MTG
+@Override // core.G07r1S, core.Pya3MTG
             public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
                 return super.mergeFrom(bArr, i, i2, mKhzAcm);
             }
@@ -8272,13 +8008,7 @@ public final class RenderDataProto {
             public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK) {
                 return super.mergeFrom(kZyfnzK);
             }
-
-            @Override // core.G07r1S, core.iCCvwEy
-            public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                return super.mergeFrom(kZyfnzK, mKhzAcm);
-            }
-
-            @Override // core.Pya3MTG, core.iCCvwEy
+@Override // core.Pya3MTG, core.iCCvwEy
             public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
                 return super.mergeFrom(fytanaxoh);
             }
