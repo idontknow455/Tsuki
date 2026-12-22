@@ -11,30 +11,21 @@ package core;
 // 	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
 // 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
 //  */
-public final class GQXct {
+public enum GQXct {
     ACTIVE_CAMERA(new VlEiRPE(0, 0, 100)),
     CUSTOM(new VlEiRPE(-35, 25, 160)),
     TOP(new VlEiRPE(0, 70, 160)),
     LEFT(new VlEiRPE(-70, 0, 160));
 
-    public static final /* synthetic */ OymPr yzolvGg;
+    private static final Da39ps yzolvGg;
     public final VlEiRPE ADIKda;
 
     static {
-        yzolvGg = new OymPr(gQXctArr);
+        yzolvGg = new OymPr(values());
     }
 
-    public GQXct(VlEiRPE vlEiRPE) {
-        super(str, i);
+    private GQXct(VlEiRPE vlEiRPE) {
         this.ADIKda = vlEiRPE;
-    }
-
-    public static GQXct valueOf(String str) {
-        return (GQXct) Enum.valueOf(GQXct.class, str);
-    }
-
-    public static GQXct[] values() {
-        return (GQXct[]) ETXmI.clone();
     }
 
     public final ixiNe f6rOkeW(float f, VlEiRPE vlEiRPE) {
