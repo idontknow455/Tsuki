@@ -1274,7 +1274,7 @@ public abstract class wMIEmhTEE {
                             // JADX could not reconstruct the remaining callback expression; preserve fail-fast behavior.
                             throw new UnsupportedOperationException("Not implemented: core.Kw4vBR.whjgU(java.lang.Object, java.lang.Object, java.lang.Object):java.lang.Object");
                         }
-                    }, a9wpCYS), a9wpCYS, ((i2 >> 6) & 14) | 3120, 4);
+                    } }, a9wpCYS), a9wpCYS, ((i2 >> 6) & 14) | 3120, 4);
                 } else {
                     a9wpCYS.VIhQS3();
                 }
@@ -1664,7 +1664,7 @@ public abstract class wMIEmhTEE {
                                 // JADX lost the generated change flags; use the default flags for this static spacer.
                                 wMIEmhTEE.EdgpIq(18.0f, 2.0f, a9wpCYS2, 0);
                             }
-                        }, a9wpCYS), a9wpCYS, 390, 2);
+                        } }, a9wpCYS), a9wpCYS, 390, 2);
                     } else {
                         a9wpCYS.VIhQS3();
                     }
