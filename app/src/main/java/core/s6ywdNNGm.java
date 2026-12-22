@@ -25,7 +25,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String qLct9R1Ik = "Atur ulang";
     public static final String rj2oTU = "Scene Lab";
     public static final String rGxYDgGQl = "Bebas";
-    public static final String O6GpiiET = "Ketuk objek untuk memilih ﾂｷ geser layar untuk memutar ﾂｷ dua jari untuk geser & zoom";
+    public static final String O6GpiiET = "Ketuk objek untuk memilih ・ゑｽｷ geser layar untuk memutar ・ゑｽｷ dua jari untuk geser & zoom";
     public static final String v1apS = "Scene 3D dibuat";
     public static final String LjzdkTaiR = "Hanya objek 3D, lampu, dan null yang bisa masuk Scene.";
     public static final String kYyJL6z = "Pilih objek 3D, lampu, atau null dulu.";
@@ -55,7 +55,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String ABtCvv = "Ikuti transparansi memotong objek 3D mengikuti area tembus pandang foto (logo, stiker, potongan). Kartu tebal mempertahankan seluruh gambar sebagai lempeng. Relief mengangkat bagian terang, seperti koin timbul.";
     public static final String A05T2PMh = "Tidak ada bagian foto ini yang cukup buram pada ambang ini.";
     public static final String VIhQS3 = "Foto ini tidak dapat dijadikan 3D.";
-    public static final String Je7HgT = "Menjadikan foto 3D窶ｦ";
+    public static final String Je7HgT = "Menjadikan foto 3D遯ｶ・ｦ";
     public static final String nRQYckxJL = "Kekuatan relief";
     public static final String vm8bbaTX = "Kehalusan";
     public static final String QsFrG = "Angkat bagian gelap";
@@ -69,7 +69,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String OR3ZV9Ue = "Tengah";
     public static final String JYycKj = "Pilih layer. Opsinya muncul di sini, alatnya di sebelah kanan.";
     public static final String RJNeFuOXC = "Akhir";
-    public static final String krCyMP = "Memuat tulang窶ｦ";
+    public static final String krCyMP = "Memuat tulang遯ｶ・ｦ";
     public static final String IlzY9q = "Tulang tidak dapat dimuat. Buka kembali Edit 3D untuk mencoba lagi.";
     public static final String bZnQgG = "Model ini tidak punya tulang untuk diposekan.";
     public static final String ICM9sxe = "Utama";
@@ -81,8 +81,8 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String Jtx7w0m = "Ciutkan tulang";
     public static final String rhcemTaC = "Reset tulang";
     public static final String qKXwb9 = "Reset semua";
-    public static final String hnbcH = "Cermin 竊・;
-    public static final String RB9Whqf = "Mencerminkan窶ｦ";
+    public static final String hnbcH = "Cermin 遶翫・";
+    public static final String RB9Whqf = "Mencerminkan遯ｶ・ｦ";
     public static final String Kw4VCW3 = "Pilih pasangan";
     public static final String NrZbcH = "Pose ini tidak dapat dicerminkan.";
     public static final String DVehOvVpO = "Batas tulang berpose telah tercapai.";
@@ -98,7 +98,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String f8UnRI8 = "Hingga 128 tulang, termasuk pasangan simetri.";
     public static final String UwABhz = "Animasikan rig manual dengan keyframe tulang di Rig.";
     public static final String Iae6nVod2 = "Handle";
-    public static final String jdqpC = "Belum ada handle. Buat di Edit 3D 竊・Rig 竊・Handle.";
+    public static final String jdqpC = "Belum ada handle. Buat di Edit 3D 遶翫・Rig 遶翫・Handle.";
     public static final String xBmcM = "Tambah handle";
     public static final String WAs82OgJ = "Rig otomatis";
     public static final String mGCpGuKJ = "Tampilkan handle";
@@ -139,7 +139,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String YOD5Gbn6z = "Menulis key di setiap frame untuk tulang-tulang rantai ini sepanjang durasi layer, lalu mematikan fisikanya. Undo mengembalikannya.";
     public static final String HumColm = "Tidak bisa di-bake: key terlalu banyak, atau kerangka belum siap.";
     public static final String LFT4GofUr = "Ada yang berubah saat bake. Bake lagi.";
-    public static final String sUIDbO = "Menghitung fisika窶ｦ";
+    public static final String sUIDbO = "Menghitung fisika遯ｶ・ｦ";
     public static final String XONlhL95 = "Viewport menampilkan fisika selama panel ini terbuka; panel lain hanya menampilkan pose yang di-key. Fisika berjalan dari awal layer, jadi hasilnya sama di editor dan export. Bobot bisa di-key untuk menyalakan dan mematikannya. Model yang membawa fisika dari file langsung mendapat rantainya saat diimpor.";
     public static final String jtb1B = "Putar";
     public static final String ArC5gVS = "Orbit";
@@ -161,7 +161,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String vzmVbI = "Rentang";
     public static final String EaMcrDf = "Nilai";
     public static final String jjkMY231E = "Putar tulang sampai pose untuk nilai ini pas, lalu Simpan.";
-    public static final String rryIyb = "Simpan set窶ｦ";
+    public static final String rryIyb = "Simpan set遯ｶ・ｦ";
     public static final String Zy8sLeM = "Belum ada preset.";
     public static final String KZQH4xdDe = "Nama preset";
     public static final String zPZt4ZDH = "Preset ini tidak bisa dimuat.";
@@ -223,9 +223,9 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String kcpmEQ = "Pilih gambar";
     public static final String m4bYvCvjS = "Ganti gambar";
     public static final String fhnNz6 = "Hapus";
-    public static final String bvXUS = "Memuat窶ｦ";
+    public static final String bvXUS = "Memuat遯ｶ・ｦ";
     public static final String HB8Lld = "Gambar ini tidak dapat dipakai.";
-    public static final String WTB4YtcMm = "Dipakai sebagai panorama 360ﾂｰ (gambar 2:1).";
+    public static final String WTB4YtcMm = "Dipakai sebagai panorama 360・ゑｽｰ (gambar 2:1).";
     public static final String pkDLI9 = "Dipakai sebagai foto, dicerminkan mengelilingi model.";
     public static final String cOscr = "Jadikan seluruh model Metal";
     public static final String EqMcJppq = "3D";
@@ -303,10 +303,10 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String nwFVZElZ = "Terlalu besar untuk diunggah ke Discord. Simpan, lalu kirim lewat Google Drive.";
     public static final String I0qEEqxL = "Sertakan media";
     public static final String XgjyEkhlX = "Layer tetap beranimasi, tetapi video, gambar, dan audio akan hilang.";
-    public static final String jTq6z = "Mengemas窶ｦ";
+    public static final String jTq6z = "Mengemas遯ｶ・ｦ";
     public static final String yOE6tqvL = "Bagikan";
     public static final String b7DySOi1y = "Ekspor gagal";
-    public static final String CYkWFktKI = "Membaca proyek窶ｦ";
+    public static final String CYkWFktKI = "Membaca proyek遯ｶ・ｦ";
     public static final String fL5ZEZ8 = "Diekspor dari";
     public static final String N9K9Osmg = "File itu bukan proyek Tsuki.";
     public static final String a1ONs04vw = "Dibuat dengan Tsuki versi lebih baru. Perbarui aplikasi dahulu.";
@@ -334,14 +334,14 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String Qk1PpbYtY = "Zoom (%)";
     public static final String X1e9Mo2D = "Aktifkan sakelar 3D layer untuk melihatnya lewat kamera";
     public static final String q5U0l = "Tambahkan layer audio atau video agar spektrum punya suara untuk didengar";
-    public static final String DPdYBU = "Efek layer ini digambar dalam 3D 窶・sakelar 3D tetap menyala";
+    public static final String DPdYBU = "Efek layer ini digambar dalam 3D 遯ｶ繝ｻsakelar 3D tetap menyala";
     public static final String ni3GddxR9 = "Preset";
-    public static final String ShIIXdx = "Ketuk kurva untuk menambah titik ﾂｷ seret titik keluar dari grid untuk menghapus";
-    public static final String M5jUNF = "Tidak ada titik bebas di kanal ini 窶・hapus satu untuk menambah yang lain";
+    public static final String ShIIXdx = "Ketuk kurva untuk menambah titik ・ゑｽｷ seret titik keluar dari grid untuk menghapus";
+    public static final String M5jUNF = "Tidak ada titik bebas di kanal ini 遯ｶ繝ｻhapus satu untuk menambah yang lain";
     public static final String aTUyazfxp = "Hapus";
     public static final String kNDuw = "Reset";
     public static final String Xd8uE = "Lensa";
-    public static final String m1spDNHM = "Sudut Pandang (ﾂｰ)";
+    public static final String m1spDNHM = "Sudut Pandang (・ゑｽｰ)";
     public static final String QfEaUg = "Fokus";
     public static final String FOGymu = "Depth of Field";
     public static final String bMaz69 = "Fokus ke Layer";
@@ -349,7 +349,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String ROry8QFPC = "Bukaan (px)";
     public static final String dPEvpmp = "Bentuk Iris";
     public static final String Zka3SmW15 = "Lingkaran";
-    public static final String TLRZkAio = "Rotasi Iris (ﾂｰ)";
+    public static final String TLRZkAio = "Rotasi Iris (・ゑｽｰ)";
     public static final String iU0xvO = "Penguat Highlight (%)";
     public static final String U9SVu6t = "Ambang Highlight (%)";
     public static final String nxVUxUxp = "Depth of Field hanya mengaburkan layer 3D";
@@ -470,7 +470,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String RGOVY85 = "Kanal";
     public static final String btOOX = "Mono";
     public static final String zgUf2R6D3 = "Stereo";
-    public static final String B7MRo = "Membaca窶ｦ";
+    public static final String B7MRo = "Membaca遯ｶ・ｦ";
     public static final String lzpv3 = "File sumber tidak dapat dibaca";
     public static final String KJhseckpq = "Posisi X";
     public static final String mPw7q = "Posisi Y";
@@ -490,7 +490,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String lRtpNGHU = "Halus";
     public static final String Qt5omzVZV = "Lurus";
     public static final String fl0gBm = "Reset ke default";
-    public static final String iYUn58yo = "Ekspresi窶ｦ";
+    public static final String iYUn58yo = "Ekspresi遯ｶ・ｦ";
     public static final String kQxWNR = "Rotasi";
     public static final String Nm2t6 = "Rotasi X";
     public static final String k8rCoeWM = "Rotasi Y";
@@ -508,12 +508,12 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String A4AtsLm = "Kecepatan Putar";
     public static final String hATUL = "Level Volume";
     public static final String bYC1S3WX = "Bisukan";
-    public static final String lpcPh4q = "Di atas 100% hanya berlaku saat ekspor 窶・pratinjau tidak bisa lebih keras dari sumber.";
+    public static final String lpcPh4q = "Di atas 100% hanya berlaku saat ekspor 遯ｶ繝ｻpratinjau tidak bisa lebih keras dari sumber.";
     public static final String y0xDAxG = "Remap Waktu";
     public static final String aaN98VJ = "Ramp kecepatan berlaku pada klip video dan audio.";
     public static final String bUTzCtRc = "Seret keyframe di ujung klip: makin jauh makin lambat, makin dekat makin cepat.";
     public static final String jum9Kn = "Keyframe menentukan detik animasi 3D yang tampil di sini: makin jauh makin lambat, makin dekat makin cepat, nilai sama = diam. Panjang layer tidak berubah.";
-    public static final String PHYknYa = "Pilih klip animasi di Edit 3D 窶ｺ Animasi untuk mengatur kecepatannya.";
+    public static final String PHYknYa = "Pilih klip animasi di Edit 3D 遯ｶ・ｺ Animasi untuk mengatur kecepatannya.";
     public static final String r7hRH7 = "Reset";
     public static final String xqZO4 = "Interpolasi Frame";
     public static final String jHOMB = "Mati";
@@ -525,7 +525,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String jdDUde7s = "Opsi Path";
     public static final String ZnK0p = "Path";
     public static final String UyMHhyIR3 = "Tanpa";
-    public static final String DrZmwry = "Gambar path di Mask 竊・Gambar.";
+    public static final String DrZmwry = "Gambar path di Mask 遶翫・Gambar.";
     public static final String G1r4vC = "Balik Path";
     public static final String i7IS6EX = "Tegak Lurus Path";
     public static final String eG3dD = "Paksa Perataan";
@@ -624,7 +624,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String hGdTRFb = "Repeater butuh layer yang punya gambar sendiri";
     public static final String AsuoQS5 = "Butuh Repeater di atasnya";
     public static final String tThc63z = "Pindah ke bawah Repeater";
-    public static final String Oy4LmH = "Tidak ada Proximity di atasnya 窶・pusat susunan yang dipakai";
+    public static final String Oy4LmH = "Tidak ada Proximity di atasnya 遯ｶ繝ｻpusat susunan yang dipakai";
     public static final String gtauzr = "Tidak tersedia untuk Trail";
     public static final String l4Hvmml8 = "Tambah modifier";
     public static final String bgTuWPUhH = "Efek";
@@ -685,7 +685,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String ze6Fba = "Awal gradien";
     public static final String xJvHhvtyl = "Akhir gradien";
     public static final String siPoiO5Oc = "Tukar warna";
-    public static final String QhCrI = "Gradien aktif (Atur) 窶・warna ini tampil saat gradien mati";
+    public static final String QhCrI = "Gradien aktif (Atur) 遯ｶ繝ｻwarna ini tampil saat gradien mati";
     public static final String G8oeKjbx = "Samakan Ukuran Komposisi";
     public static final String mYDcoeFTo = "Sama dengan ukuran komposisi";
     public static final String PYxtPZ = "Vektor";
@@ -701,7 +701,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String HtqhYjc = "Tidak ada null di kontainer ini";
     public static final String RwOQt7 = "Lainnya";
     public static final String ZBeCWe1ka = "Pratinjau";
-    public static final String eoApm = "Pratinjau aktif ﾂｷ pengeditan dijeda";
+    public static final String eoApm = "Pratinjau aktif ・ゑｽｷ pengeditan dijeda";
     public static final String nW0wwj = "Taper";
     public static final String H46R4CHOz = "Awal Taper";
     public static final String CCFXPF0 = "Akhir Taper";
@@ -720,13 +720,13 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String ZlL054B = "Snap";
     public static final String nK3JlSVix = "Selesai";
     public static final String BIjaL = "Lubang even-odd";
-    public static final String hulq3 = "Jari: ketuk = sudut ﾂｷ seret = kurva ﾂｷ ketuk garis = tambah titik";
-    public static final String poCzwR = "Jari: seret titik dan handle ﾂｷ ketuk garis = tambah titik";
+    public static final String hulq3 = "Jari: ketuk = sudut ・ゑｽｷ seret = kurva ・ゑｽｷ ketuk garis = tambah titik";
+    public static final String poCzwR = "Jari: seret titik dan handle ・ゑｽｷ ketuk garis = tambah titik";
     public static final String mu5TVBP6 = "Ketuk";
     public static final String H0meak = "Tahan";
     public static final String uSL9nwcI = "Geser";
     public static final String LdM7Xpp7w = "Angkat untuk melepas";
-    public static final String ZLvIgRiFz = "Terus tahan窶ｦ";
+    public static final String ZLvIgRiFz = "Terus tahan遯ｶ・ｦ";
     public static final String vc6Poe = "Menyeret";
     public static final String btfjPLm = "Tambah sudut";
     public static final String y4idVZE = "Tambah kurva";
@@ -785,19 +785,19 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String uAs0Syy = "Perbarui frame lain";
     public static final String TNCMbByD = "Batal";
     public static final String rI6N8J7d = "Urungkan sapuan";
-    public static final String bvnWFGXfW = "Memuat model objek窶ｦ";
-    public static final String iRWUz = "Mencari objek窶ｦ";
-    public static final String OdyvU546S = "Menyimpan窶ｦ";
+    public static final String bvnWFGXfW = "Memuat model objek遯ｶ・ｦ";
+    public static final String iRWUz = "Mencari objek遯ｶ・ｦ";
+    public static final String OdyvU546S = "Menyimpan遯ｶ・ｦ";
     public static final String rhEsU5 = "Roto Brush bekerja pada layer video.";
     public static final String wiWiPZB = "Matikan stabilizer untuk memakai Roto Brush pada klip ini.";
     public static final String mepfe = "Klip ini tidak dapat didekode untuk Roto Brush.";
     public static final String DecJq8XA = "Roto Brush gagal. Coba lagi.";
-    public static final String kStmBj4F = "Sapuan berubah sejak pelacakan 窶・perbarui frame lain.";
+    public static final String kStmBj4F = "Sapuan berubah sejak pelacakan 遯ｶ繝ｻperbarui frame lain.";
     public static final String u4ojcAg = "Semua frame sudah terbaru.";
     public static final String KXtU40e = "Tepi";
     public static final String op5Ry = "Halus";
-    public static final String UU8WC0B = "Model objek tidak tersedia 窶・hanya memakai warna dan tepi.";
-    public static final String roKxPZAdt = "Ini mask Roto Brush 窶・cat di tab Roto.";
+    public static final String UU8WC0B = "Model objek tidak tersedia 遯ｶ繝ｻhanya memakai warna dan tepi.";
+    public static final String roKxPZAdt = "Ini mask Roto Brush 遯ｶ繝ｻcat di tab Roto.";
     public static final String TvTeYHft = "Rentang pelacakan Roto";
     public static final String NmW8EW = "Frame dasar";
     public static final String gz82Bwwv = "Koreksi";
@@ -822,7 +822,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String dmwLG9iQp = "Di resolusi ini beberapa Model 3D yang saling tembus digambar dengan urutan lama (memori tidak cukup). Pilih resolusi lebih kecil agar tetap saling tembus.";
     public static final String zXAtVx4u = "Terjadi kesalahan yang tidak diketahui.";
     public static final String n5IxHaO = "Perkiraan Ukuran File";
-    public static final String r9phQ = "Memori ponsel ini kecil 窶・ekspor di atas 720p mungkin gagal. Anda tetap bisa mencoba.";
+    public static final String r9phQ = "Memori ponsel ini kecil 遯ｶ繝ｻekspor di atas 720p mungkin gagal. Anda tetap bisa mencoba.";
     public static final String bAEcY = "Perkiraan Waktu Ekspor";
     public static final String Wdbqe = "Berdasarkan ekspor terakhir proyek ini di ponsel ini.";
     public static final String JPg2Z1L = "Otomatis";
@@ -841,8 +841,8 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String mJ0Y7QkZ = "Audio";
     public static final String qpa2lv = "Cari audio atau artis";
     public static final String CXeYg = "Tidak ada audio yang cocok.";
-    public static final String rwjeq = "Meminta akses media窶ｦ";
-    public static final String ZzGvp9z = "Memuat窶ｦ";
+    public static final String rwjeq = "Meminta akses media遯ｶ・ｦ";
+    public static final String ZzGvp9z = "Memuat遯ｶ・ｦ";
     public static final String P6ghhKX = "Akses media diperlukan untuk menampilkan galeri Anda di dalam aplikasi.";
     public static final String dHE3mJna = "Buka Pengaturan";
     public static final String CYlxBT = "Pakai pengelola file";
@@ -884,19 +884,19 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String VYA65X = "Posisikan playhead di dalam layer untuk memotong";
     public static final String xOB9v = "Gagal mengambil warna dari layar";
     public static final String pmP4T3 = "Aplikasi tertutup tiba-tiba";
-    public static final String OfgwsMjT = "Laporan tentang apa yang salah telah disimpan di perangkat ini. Mengirimkannya adalah satu-satunya cara bug ini bisa diperbaiki 窶・isinya berupa error dan model perangkat Anda, tanpa apa pun dari proyek Anda.";
+    public static final String OfgwsMjT = "Laporan tentang apa yang salah telah disimpan di perangkat ini. Mengirimkannya adalah satu-satunya cara bug ini bisa diperbaiki 遯ｶ繝ｻisinya berupa error dan model perangkat Anda, tanpa apa pun dari proyek Anda.";
     public static final String JHrN3W = "Kirim laporan";
     public static final String F0MdPqD = "Nanti";
     public static final String dJwVW = "Laporan crash Tsuki";
     public static final String kKMXOGsie = "Proyek ini belum punya layer untuk diekspor.";
-    public static final String vTfV1sc9 = "Proyek ini tidak punya durasi untuk dirender 窶・beri layer panjang dahulu.";
+    public static final String vTfV1sc9 = "Proyek ini tidak punya durasi untuk dirender 遯ｶ繝ｻberi layer panjang dahulu.";
     public static final String mabtIzrE = "Proyek tidak dapat dibaca. Buka sekali di editor, lalu ekspor lagi.";
     public static final String r8XD9sx = "Memori habis saat merender video. Coba resolusi lebih rendah, atau ekspor bagian proyek yang lebih pendek.";
     public static final String GNxzq85x = "Penyimpanan kosong tidak cukup untuk merender video ini. Kosongkan sebagian ruang lalu coba lagi.";
     public static final String fxCD7W = "Encoder video perangkat ini menolak ekspor. Coba resolusi atau frame rate lebih rendah.";
     public static final String DKrJny = "Video hasil render sudah tidak tersedia. Silakan ekspor lagi.";
     public static final String ilR1z1Z = "Tidak dapat menyimpan ke galeri. File hasil render disimpan untuk dicoba lagi. Periksa penyimpanan kosong dan izinkan akses penyimpanan jika diminta, lalu coba simpan lagi.";
-    public static final String zs92pkwM = "Pratinjau GPU tidak tersedia di perangkat ini 窶・menampilkan pratinjau dasar.";
+    public static final String zs92pkwM = "Pratinjau GPU tidak tersedia di perangkat ini 遯ｶ繝ｻmenampilkan pratinjau dasar.";
     public static final String WKGzlHT = "Beri nama marker";
     public static final String xHNU6P = "Nama marker";
     public static final String nwJRr = "Ekspresi dapat menjangkau marker ini lewat nama: marker.key(\"name\")";
@@ -927,7 +927,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String O95VA2YRY = "Pakai ukuran dari pengaturan tampilan Android apa adanya";
     public static final String YhnlD = "Ukuran dipakai (vs. Android)";
     public static final String xggp5 = "Laporkan masalah";
-    public static final String HxfeV = "Jelaskan apa yang salah. Detail build dan perangkat Anda dilampirkan otomatis 窶・biasanya itulah yang menentukan apakah bug bisa ditemukan. Tidak ada isi proyek Anda yang disertakan.";
+    public static final String HxfeV = "Jelaskan apa yang salah. Detail build dan perangkat Anda dilampirkan otomatis 遯ｶ繝ｻbiasanya itulah yang menentukan apakah bug bisa ditemukan. Tidak ada isi proyek Anda yang disertakan.";
     public static final String Vx3tbBBaR = "Ringkasan satu baris";
     public static final String wle3RIFd = "mis. Teks menjadi tak terlihat setelah menambah Glow";
     public static final String GWHEhs8x = "Apa yang salah";
@@ -986,9 +986,9 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String R6EdoVk = "Atau hapus untuk ekspor gratis. Anda juga bisa menonton iklan singkat di layar ekspor untuk sekali ekspor.";
     public static final String J92e0 = "Mengerti";
     public static final String qzAK4 = "Jangan tampilkan lagi";
-    public static final String MAEOR1cP = "Memuat iklan窶ｦ";
+    public static final String MAEOR1cP = "Memuat iklan遯ｶ・ｦ";
     public static final String yDcn75H1 = "Tidak ada lagi ekspor via iklan hari ini. Coba lagi besok, atau dapatkan Pro.";
-    public static final String sqfTN7h = "Iklan sedang tidak tersedia 窶・untuk sementara iklan dibatasi. Ketuk sekali lagi; kalau tetap tidak ada iklan, ekspor dibuka tanpa iklan.";
+    public static final String sqfTN7h = "Iklan sedang tidak tersedia 遯ｶ繝ｻuntuk sementara iklan dibatasi. Ketuk sekali lagi; kalau tetap tidak ada iklan, ekspor dibuka tanpa iklan.";
     public static final String VRAtBMqJ = "Iklan ditutup sebelum selesai, jadi ekspor tidak dibuka.";
     public static final String SrCp1ZDS = "Opsi privasi iklan";
     public static final String CBKM0r = "Ubah cara iklan ekspor boleh memakai data Anda";
@@ -1002,7 +1002,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String Is71g = "Pembayaran tertunda";
     public static final String QQiOq43Tg = "Perpanjangan";
     public static final String adWAG = "Diperpanjang otomatis";
-    public static final String E3McfIvY5 = "Dibatalkan ﾂｷ Pro hingga periode berakhir";
+    public static final String E3McfIvY5 = "Dibatalkan ・ゑｽｷ Pro hingga periode berakhir";
     public static final String QNnVU8 = "Sejak";
     public static final String HniPpUVAw = "ID Pesanan";
     public static final String PQh0UtMVR = "Dicek dengan Google Play";
@@ -1017,7 +1017,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String BBEOTEU = "Lacak kamera";
     public static final String gCTHDpC = "Lacak lagi";
     public static final String KXzxTojGs = "Batal";
-    public static final String vmERt = " ﾂｷ pan tripod";
+    public static final String vmERt = " ・ゑｽｷ pan tripod";
     public static final String i8tsV = "Ketuk titik lacak tempat layer baru akan diletakkan";
     public static final String C1U6j0z = "Buat layer 3D pada target:";
     public static final String thpXMJrvj = "Teks";
@@ -1025,45 +1025,45 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String iC5jDL = "Null";
     public static final String JixDtWZg8 = "Ukuran target";
     public static final String wpy6DFd = "Kamera Tracker 3D";
-    public static final String wmZ4U = "Kamera 3D dibuat 窶・ketuk titik lacak untuk menambah layer";
-    public static final String oo0TDXyig = "Timing klip berubah setelah tracking (kecepatan, time remap, atau potong) 窶・kamera tidak lagi pas.";
+    public static final String wmZ4U = "Kamera 3D dibuat 遯ｶ繝ｻketuk titik lacak untuk menambah layer";
+    public static final String oo0TDXyig = "Timing klip berubah setelah tracking (kecepatan, time remap, atau potong) 遯ｶ繝ｻkamera tidak lagi pas.";
     public static final String mvyHz1wj = "Pasang ulang kamera";
     public static final String ax73ys6 = "Kamera dipasang ulang ke timing baru";
     public static final String QE3ZRjl7 = "Detail tidak cukup untuk dilacak. Gunakan rekaman dengan lebih banyak tekstur dan lebih sedikit blur.";
     public static final String aL3qecnNs = "Kamera tidak dapat dihitung. Kamera harus bergerak (bukan hanya zoom) melewati adegan yang diam.";
-    public static final String Bz2LOT = "Posisikan video di tengah bingkai sebelum melacak (Rata 竊・tengah).";
-    public static final String CEZkj = "Video tertarik 窶・beri skala X dan Y yang sama sebelum melacak.";
+    public static final String Bz2LOT = "Posisikan video di tengah bingkai sebelum melacak (Rata 遶翫・tengah).";
+    public static final String CEZkj = "Video tertarik 遯ｶ繝ｻberi skala X dan Y yang sama sebelum melacak.";
     public static final String EcTE43QjJ = "Layer video bergerak. Hapus animasi posisi, skala, dan rotasinya sebelum melacak.";
-    public static final String BgB5JR2b = "Matikan sakelar 3D video 窶・rekaman itulah sumber perhitungan kamera.";
+    public static final String BgB5JR2b = "Matikan sakelar 3D video 遯ｶ繝ｻrekaman itulah sumber perhitungan kamera.";
     public static final String xpLKS = "Tracking 3D tidak dapat membaca video ini di perangkat ini.";
     public static final String mGvT2NJD = "Tracking gagal.";
     public static final String skrR3dy5 = "Hapus titik";
-    public static final String wIIV3aQIC = "Sapukan kuas pada titik yang bukan bagian dari adegan diam 窶・orang, mobil, pantulan. Ketuk satu untuk mengalihkannya.";
+    public static final String wIIV3aQIC = "Sapukan kuas pada titik yang bukan bagian dari adegan diam 遯ｶ繝ｻorang, mobil, pantulan. Ketuk satu untuk mengalihkannya.";
     public static final String XwahAdC0s = "Jadikan lantai";
-    public static final String Pn6a3 = "Lantai ditetapkan 窶・menggeser X atau Z kini meluncur sepanjang lantai";
-    public static final String sKmvvSY = " ﾂｷ lantai ditetapkan";
+    public static final String Pn6a3 = "Lantai ditetapkan 遯ｶ繝ｻmenggeser X atau Z kini meluncur sepanjang lantai";
+    public static final String sKmvvSY = " ・ゑｽｷ lantai ditetapkan";
     public static final String gc1LjEOa = "Stabilizer";
     public static final String G2jUC = "Kamera 3D";
-    public static final String Lf26X = "Menghaluskan guncangan genggam. Rekaman dianalisis sekali 窶・setiap pengaturan di bawah lalu memperbarui pratinjau seketika.";
+    public static final String Lf26X = "Menghaluskan guncangan genggam. Rekaman dianalisis sekali 遯ｶ繝ｻsetiap pengaturan di bawah lalu memperbarui pratinjau seketika.";
     public static final String MJwbab = "Stabilkan";
-    public static final String I0LX3UEG = "Distabilkan ﾂｷ tepi terlihat";
+    public static final String I0LX3UEG = "Distabilkan ・ゑｽｷ tepi terlihat";
     public static final String XWfOImR2 = "Stabilizer mati";
-    public static final String qiFQK2 = "Klip ini juga punya jejak kamera 3D 窶・kameranya ikut distabilkan, jadi layer yang ditempatkan padanya tetap menempel di video.";
+    public static final String qiFQK2 = "Klip ini juga punya jejak kamera 3D 遯ｶ繝ｻkameranya ikut distabilkan, jadi layer yang ditempatkan padanya tetap menempel di video.";
     public static final String bBYynVQU0 = "Hasil";
     public static final String NsycAc6 = "Gerakan halus";
     public static final String iKXk9O = "Tanpa gerakan";
     public static final String lrvR59urb = "Kehalusan";
     public static final String FVaFT = "Metode";
     public static final String Tl0IEzVd = "Posisi";
-    public static final String f2he3NDMX = "Pos ﾂｷ skala ﾂｷ putar";
+    public static final String f2he3NDMX = "Pos ・ゑｽｷ skala ・ゑｽｷ putar";
     public static final String CVrfXF = "Pembingkaian";
     public static final String XIdXy = "Pangkas & skala otomatis";
     public static final String J0dJW11v = "Tampilkan tepi";
     public static final String T1dbH1PhV = "Gerakkan video";
     public static final String AvxT7 = "Seluruh video ikut bergerak melawan guncangan, tidak ada yang terpotong atau diperbesar. Kanvas di sekitarnya bisa terlihat.";
-    public static final String MlwePZr = "Distabilkan ﾂｷ video bergerak";
+    public static final String MlwePZr = "Distabilkan ・ゑｽｷ video bergerak";
     public static final String fEP3A = "Tampilkan titik tracking";
-    public static final String U9NDJ = "Hijau: titik yang diikuti ﾂｷ Abu-abu: diabaikan (bergerak sendiri)";
+    public static final String U9NDJ = "Hijau: titik yang diikuti ・ゑｽｷ Abu-abu: diabaikan (bergerak sendiri)";
     public static final String yKqBu = "Skala maks";
     public static final String QtK94 = "Analisis lagi";
     public static final String V48VRQ = "Hapus";
@@ -1110,13 +1110,13 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String qeHVffBS = "Lepas";
     public static final String V1Nyfy8 = "Hapus preset";
     public static final String xLGVs = "Preset bawaan";
-    public static final String sWTgFpF = "Nilai sama pada kedua key 窶・hanya waktu";
+    public static final String sWTgFpF = "Nilai sama pada kedua key 遯ｶ繝ｻhanya waktu";
     public static final String cuxJalo = "Bentuk kurva ini di tab Ease";
-    public static final String q1Kn5 = "4x+ ﾂｷ pratinjau berat";
+    public static final String q1Kn5 = "4x+ ・ゑｽｷ pratinjau berat";
     public static final String nk5V1 = "Pas ke tampilan";
     public static final String Vmx5y = "Edit 3D";
-    public static final String AolgDABUP = "Satu jari untuk orbit ﾂｷ dua jari untuk geser dan cubit ﾂｷ ketuk dua kali model untuk fokus ke sana";
-    public static final String aAzyXjY = "Memuat model窶ｦ";
+    public static final String AolgDABUP = "Satu jari untuk orbit ・ゑｽｷ dua jari untuk geser dan cubit ・ゑｽｷ ketuk dua kali model untuk fokus ke sana";
+    public static final String aAzyXjY = "Memuat model遯ｶ・ｦ";
     public static final String mR9lCDKMT = "Seluruh model";
     public static final String TI6MlN7X = "Ketuk bagian model untuk mengubah bagian itu saja";
     public static final String Ovbds = "Ketuk bagian lain, atau ruang kosong untuk seluruh model";
@@ -1142,8 +1142,8 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String x83PT3c = "Tampilkan panel";
     public static final String mDBDhw = "Reset tampilan";
     public static final String ruTIIP = "Lanjutan";
-    public static final String Wr9bod = "Pratinjau netral ﾂｷ tekstur, warna, dan animasi Anda dipertahankan";
-    public static final String b3DvlD2IU = "Dihitung oleh ekspresi ﾂｷ edit dari timeline";
+    public static final String Wr9bod = "Pratinjau netral ・ゑｽｷ tekstur, warna, dan animasi Anda dipertahankan";
+    public static final String b3DvlD2IU = "Dihitung oleh ekspresi ・ゑｽｷ edit dari timeline";
     public static final String ntTgPntK = "Tidak tercatat untuk impor ini";
     public static final String n9O0k = "Model statis";
     public static final String ezIpL = "Sumber";
@@ -1153,7 +1153,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String ViD5PPkmk = "Shader";
     public static final String I52ap = "Warna";
     public static final String lRjxkm = "Glow";
-    public static final String dK8NK = "Di proyek, saat model berputar, cahaya窶ｦ";
+    public static final String dK8NK = "Di proyek, saat model berputar, cahaya遯ｶ・ｦ";
     public static final String rr9b1UDe = "Bayangan";
     public static final String YRIYBg9M7 = "Lantai bayangan";
     public static final String DLvq4 = "Kekuatan bayangan";
@@ -1176,14 +1176,14 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String DqirW = "Loop";
     public static final String iXuPi = "Kecepatan";
     public static final String aX95f = "Mulai di sini";
-    public static final String ioKTpZ = "Klip diputar pada waktu layer sendiri 窶・di editor, pra-render, dan ekspor.";
+    public static final String ioKTpZ = "Klip diputar pada waktu layer sendiri 遯ｶ繝ｻdi editor, pra-render, dan ekspor.";
     public static final String AnNgxL = "Kecepatan dan titik mulai kini mengikuti keyframe Remap Waktu layer ini (panel Kecepatan di timeline utama). Loop tetap berlaku.";
     public static final String NMgNnpiEw = "Model 3D tidak dapat dimuat. Coba muat ulang atau periksa filenya.";
     public static final String VeU8L = "Edit tabel";
     public static final String Nr4zlJD4 = "Impor CSV";
     public static final String tEOHHpp = "Clipboard tidak berisi tabel untuk ditempel";
     public static final String W9lws = "Tidak bisa membaca tabel dari file itu";
-    public static final String h2fRkSbJ = "Tabel terlalu besar 窶・maksimal 256 KB";
+    public static final String h2fRkSbJ = "Tabel terlalu besar 遯ｶ繝ｻmaksimal 256 KB";
     public static final String BoLccl = "Baris pertama = nama kolom";
     public static final String xGB1Pgx = "Kolom";
     public static final String p4n5oRHB = "Tambah kolom";
@@ -1191,7 +1191,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String j1o6b = "Tambah baris";
     public static final String IA2DUy = "Hapus baris";
     public static final String SIymU = "Mati";
-    public static final String tY7m5zs = "Hubungkan & Behaviour窶ｦ";
+    public static final String tY7m5zs = "Hubungkan & Behaviour遯ｶ・ｦ";
     public static final String hPGHGLCb = "Hubungkan";
     public static final String kkmNj4q = "Noise";
     public static final String m3vXUA3D = "Osilasi";
@@ -1224,7 +1224,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String RrZNvaJgJ = "Besar";
     public static final String xTirdsCZF = "Kecepatan (Hz)";
     public static final String IzZIzfA = "Seed";
-    public static final String ViHNOGjvD = "Fase (ﾂｰ)";
+    public static final String ViHNOGjvD = "Fase (・ゑｽｰ)";
     public static final String DZiAEa8a = "Ulang";
     public static final String noDzM1cI9 = "Bolak-balik";
     public static final String oipjGSO = "Bertumpuk";
@@ -1260,12 +1260,12 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String fTW8PVxf = "Preset kamu tidak bisa dibaca, jadi tidak ada yang diubah. Mulai ulang Tsuki lalu coba lagi.";
     public static final String z5X76 = "Preset";
     public static final String RaEV3q = "Impor";
-    public static final String K1ZYs = "Belum ada preset. Pilih layer, lalu Layers 窶ｺ Preset untuk menyimpan.";
+    public static final String K1ZYs = "Belum ada preset. Pilih layer, lalu Layers 遯ｶ・ｺ Preset untuk menyimpan.";
     public static final String xud3bMvuI = "Statis";
     public static final String cf6jIWG = "Ekspresi";
     public static final String nV4sM42 = "Lainnya";
     public static final String gmwDG8 = "Perbarui dari layer";
-    public static final String i1xHil7q = "Bagikan窶ｦ";
+    public static final String i1xHil7q = "Bagikan遯ｶ・ｦ";
     public static final String W2cV2SiD = "Ganti nama preset";
     public static final String WOvcIp = "Pilih layer dulu";
     public static final String ETJKZ = "Bagikan preset";
@@ -1314,7 +1314,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String ocpZQJ6 = "Hapus parameter";
     public static final String HJREqdqNl = "Tidak ada bentuk tersimpan di nilai ini";
     public static final String s4LMbtvy = "Bentuk dihapus";
-    public static final String NiCGPA = "Gabung dengan窶ｦ";
+    public static final String NiCGPA = "Gabung dengan遯ｶ・ｦ";
     public static final String Mh0UDQJ = "Sedang merekam bentuk: edit layer-nya, lalu ketuk Simpan di kanvas.";
     public static final String CfEtv = "Geser slider menjauh dari nilai diamnya dulu";
     public static final String aL7us = "Tidak ada yang berubah, jadi bentuk tidak disimpan";
@@ -1331,11 +1331,11 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String zEUxL725 = "Atur ulang";
     public static final String M5KF19p8W = "Hapus warp";
     public static final String aG0UdY1 = "Warp bebas dipakai di editor; export-nya perlu Pro.";
-    public static final String kd5IhiHe4 = "Physics窶ｦ";
+    public static final String kd5IhiHe4 = "Physics遯ｶ・ｦ";
     public static final String a6q27T = "Physics";
-    public static final String zh5wx = "Tampilkan layer ini hanya saat窶ｦ";
-    public static final String RssRHd = "Cerminkan bentuk窶ｦ";
-    public static final String v1T2yRzv = "Pad XY dengan窶ｦ";
+    public static final String zh5wx = "Tampilkan layer ini hanya saat遯ｶ・ｦ";
+    public static final String RssRHd = "Cerminkan bentuk遯ｶ・ｦ";
+    public static final String v1T2yRzv = "Pad XY dengan遯ｶ・ｦ";
     public static final String oNHrSKc = "Aktif";
     public static final String c8iwpOHW = "Slider berayun saat penggeraknya berubah, lalu tenang. Beri layer rambut bentuk pada slider ini lewat Atur bentuk.";
     public static final String ZbOEEJmv = "Digerakkan oleh";
@@ -1351,15 +1351,15 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String yeTbj9NB1 = "Di luar rentang ini layer langsung disembunyikan, tanpa memudar. Pakai untuk bertukar bagian, seperti mulut tertutup dan mulut terbuka.";
     public static final String pI8n5G = "Rentang ini mencakup seluruh slider, jadi layer tidak pernah disembunyikan.";
     public static final String cNMBn27 = "Hapus aturan";
-    public static final String Cg5pP93o = "Sisi + 竊・sisi 竏・;
-    public static final String V3ts8W = "Sisi 竏・竊・sisi +";
+    public static final String Cg5pP93o = "Sisi + 遶翫・sisi 遶上・";
+    public static final String V3ts8W = "Sisi 遶上・遶翫・sisi +";
     public static final String yb9FM = "Sisi lainnya sudah sama";
     public static final String kKZASCM = "Tidak ada bentuk di sisi ini untuk dicerminkan";
     public static final String NyxXPf29T = "Cerminkan";
     public static final String nKsccYtj = "Hapus pad";
     public static final String Yys6tP = "Tidak ada slider lain yang bisa dipasangkan. Tambahkan parameter dulu.";
     public static final String bJs3AND = "Pad XY ditambahkan di atas slider";
-    public static final String Sg6Ud3 = "Disembunyikan parameter di sini (Tampilkan layer ini hanya saat窶ｦ)";
+    public static final String Sg6Ud3 = "Disembunyikan parameter di sini (Tampilkan layer ini hanya saat遯ｶ・ｦ)";
     public static final String mwSZkRt = "Skala";
     public static final String Qut9rWt = "Seret titik di kanvas untuk melengkungkan gambar. Pakai Atur bentuk di sebuah parameter untuk menganimasikannya.";
     public static final String S58Ci = "Ubah ukuran kisi setelah selesai merekam";
@@ -1380,7 +1380,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String iK92zPj = "Naik";
     public static final String cmdWVZxSM = "Turun";
     public static final String CEu4U = "Detail";
-    public static final String Eb9nqq = "Membaca audio窶ｦ";
+    public static final String Eb9nqq = "Membaca audio遯ｶ・ｦ";
     public static final String BShIA = "Suara ini tidak bisa dibaca";
     public static final String Y1U3r = "Buat keyframe";
     public static final String i5gMiJex4 = "Ganti";
@@ -1388,7 +1388,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     public static final String RXas4Q7Ka = "Warp (kisi) untuk layer dan group";
     public static final String BYEGmI = "Skala";
     public static final String IxbZx = "Memutar dan menskalakan gambar di sekitar titik ini; pin lain tetap di tempatnya. Pin ini tidak bisa digeser setelah dipasang.";
-    public static final String q8scdUrM = "Menggeser, memutar, dan menskalakan gambar di sekitar titik ini. Di atas sekitar 100ﾂｰ satu-dua segitiga di dekat pin bisa terlipat, dan 360ﾂｰ terlihat sama dengan 0ﾂｰ.";
+    public static final String q8scdUrM = "Menggeser, memutar, dan menskalakan gambar di sekitar titik ini. Di atas sekitar 100・ゑｽｰ satu-dua segitiga di dekat pin bisa terlipat, dan 360・ゑｽｰ terlihat sama dengan 0・ゑｽｰ.";
 
     public static String W2CfFaub(int i) {
         return i == 1 ? "1 keyframe" : v9PYFr2V.HFMOOd6dn(i, " keyframe");
@@ -1493,7 +1493,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AYxwr(String str) {
-        return FrFCZD.M2b6zB(str) ? "Bobot" : "Bobot ﾂｷ ".concat(str);
+        return FrFCZD.M2b6zB(str) ? "Bobot" : "Bobot ・ゑｽｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1680,7 +1680,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String BbCaqb(int i, boolean z) {
-        return z ? lwH0w.ADIKda(i, "Mengoptimalkan video ﾂｷ ", "% ﾂｷ dijeda saat memutar") : lwH0w.ADIKda(i, "Mengoptimalkan video untuk pratinjau ﾂｷ ", "%");
+        return z ? lwH0w.ADIKda(i, "Mengoptimalkan video ・ゑｽｷ ", "% ・ゑｽｷ dijeda saat memutar") : lwH0w.ADIKda(i, "Mengoptimalkan video untuk pratinjau ・ゑｽｷ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -1998,7 +1998,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DI7PshGiJ(int i, int i2) {
-        return i == 0 ? "Tidak ada frame berulang terdeteksi." : v9PYFr2V.ADIKda(" rentang kandidat ﾂｷ ", i, " frame berulang", i2);
+        return i == 0 ? "Tidak ada frame berulang terdeteksi." : v9PYFr2V.ADIKda(" rentang kandidat ・ゑｽｷ ", i, " frame berulang", i2);
     }
 
     @Override // core.clnTCv2M
@@ -2054,7 +2054,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DaKZR(int i, int i2) {
-        return i + " dilewati karena terlalu besar (lebih dari " + i2 + " ﾃ・" + i2 + " px)";
+        return i + " dilewati karena terlalu besar (lebih dari " + i2 + " ・・・" + i2 + " px)";
     }
 
     @Override // core.clnTCv2M
@@ -2116,7 +2116,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DlTIRa(String str) {
-        return x81uH1X.ETXmI(str, "Preset 窶・, str, "窶・tersimpan.");
+        return x81uH1X.ETXmI(str, "Preset 遯ｶ繝ｻ, str, "遯ｶ繝ｻtersimpan.");
     }
 
     @Override // core.clnTCv2M
@@ -2205,7 +2205,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E9aJG(int i, int i2) {
-        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, " titik") : v9PYFr2V.ADIKda(" titik ﾂｷ ", i, " path", i2);
+        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, " titik") : v9PYFr2V.ADIKda(" titik ・ゑｽｷ ", i, " path", i2);
     }
 
     @Override // core.clnTCv2M
@@ -2519,7 +2519,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String G8oeKjbx(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("Merekam bentuk ﾂｷ ", str, " = ", str2);
+        return H6OWkXZ5h.rj2oTU("Merekam bentuk ・ゑｽｷ ", str, " = ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -2545,7 +2545,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GRG5ciOJY(int i) {
-        return lwH0w.ADIKda(i, "Menghitung bobot kulit窶ｦ ", "%");
+        return lwH0w.ADIKda(i, "Menghitung bobot kulit遯ｶ・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -2691,7 +2691,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Hn9f5(int i, int i2) {
-        return lwH0w.AAWjF6fH("笳・, i, " 竊・笳・, i2);
+        return lwH0w.AAWjF6fH("隨ｳ繝ｻ, i, " 遶翫・隨ｳ繝ｻ, i2);
     }
 
     @Override // core.clnTCv2M
@@ -2817,7 +2817,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ISKYepzJ(int i, int i2, String str) {
-        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, " preset"), " ﾂｷ ", str, i2 > 0 ? lwH0w.ADIKda(i2, " ﾂｷ berisi ", " item Pro") : "");
+        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, " preset"), " ・ゑｽｷ ", str, i2 > 0 ? lwH0w.ADIKda(i2, " ・ゑｽｷ berisi ", " item Pro") : "");
     }
 
     @Override // core.clnTCv2M
@@ -3184,7 +3184,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String KYmEY(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Hapus 窶・, str, "窶・");
+        return H6OWkXZ5h.VqSO4Lt("Hapus 遯ｶ繝ｻ, str, "遯ｶ繝ｻ");
     }
 
     @Override // core.clnTCv2M
@@ -3457,7 +3457,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String M8zZCT(String str, boolean z) {
-        return H6OWkXZ5h.VqSO4Lt("Sekarang ", str, z ? " ﾂｷ tampil" : " ﾂｷ tersembunyi");
+        return H6OWkXZ5h.VqSO4Lt("Sekarang ", str, z ? " ・ゑｽｷ tampil" : " ・ゑｽｷ tersembunyi");
     }
 
     @Override // core.clnTCv2M
@@ -3507,7 +3507,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MaUFXo(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "% klip terselesaikan 窶・kamera diam di luarnya");
+        return v9PYFr2V.HFMOOd6dn(i, "% klip terselesaikan 遯ｶ繝ｻkamera diam di luarnya");
     }
 
     @Override // core.clnTCv2M
@@ -3930,7 +3930,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String Ovbds(String str) {
         str.getClass();
-        return "Physics ﾂｷ ".concat(str);
+        return "Physics ・ゑｽｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -4006,12 +4006,12 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String PbssQT(int i) {
-        return lwH0w.ADIKda(i, "Tonton iklan untuk ekspor ﾂｷ sisa ", " hari ini");
+        return lwH0w.ADIKda(i, "Tonton iklan untuk ekspor ・ゑｽｷ sisa ", " hari ini");
     }
 
     @Override // core.clnTCv2M
     public final String Pin5Bh6(int i) {
-        return lwH0w.ADIKda(i, "Mem-bake窶ｦ ", "%");
+        return lwH0w.ADIKda(i, "Mem-bake遯ｶ・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4052,7 +4052,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String PoYmn8(int i) {
-        return lwH0w.ADIKda(i, "Distabilkan ﾂｷ skala otomatis ", "%");
+        return lwH0w.ADIKda(i, "Distabilkan ・ゑｽｷ skala otomatis ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4176,7 +4176,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QGaCP9eK(String str) {
-        return x81uH1X.ETXmI(str, "Pad XY: ", str, " dengan窶ｦ");
+        return x81uH1X.ETXmI(str, "Pad XY: ", str, " dengan遯ｶ・ｦ");
     }
 
     @Override // core.clnTCv2M
@@ -4213,7 +4213,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String QVEUB(float f) {
         int i = (int) f;
-        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "ﾃ・);
+        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "・・・);
     }
 
     @Override // core.clnTCv2M
@@ -4283,9 +4283,9 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qt5omzVZV(int i, int i2) {
-        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("Encoder video ponsel ini mendukung hingga ", "ﾃ・, i, " 窶・file akan berukuran ", i2);
+        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("Encoder video ponsel ini mendukung hingga ", "・・・, i, " 遯ｶ繝ｻfile akan berukuran ", i2);
         sbQLct9R1Ik.append(i);
-        sbQLct9R1Ik.append("ﾃ・);
+        sbQLct9R1Ik.append("・・・);
         sbQLct9R1Ik.append(i2);
         sbQLct9R1Ik.append(".");
         return sbQLct9R1Ik.toString();
@@ -4709,7 +4709,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String T7yOJhhY(String str) {
-        return x81uH1X.ETXmI(str, "Font 窶・, str, "窶・tidak terpasang. Font bawaan yang dipakai.");
+        return x81uH1X.ETXmI(str, "Font 遯ｶ繝ｻ, str, "遯ｶ繝ｻtidak terpasang. Font bawaan yang dipakai.");
     }
 
     @Override // core.clnTCv2M
@@ -4735,7 +4735,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String TFGZk(String str, float f) {
         str.getClass();
-        return v9PYFr2V.ETXmI(str, " ﾂｷ ", YjBKwjV(f));
+        return v9PYFr2V.ETXmI(str, " ・ゑｽｷ ", YjBKwjV(f));
     }
 
     @Override // core.clnTCv2M
@@ -4952,7 +4952,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UkA3C7b(int i) {
-        return lwH0w.ADIKda(i, "Menganalisis rekaman窶ｦ ", "%");
+        return lwH0w.ADIKda(i, "Menganalisis rekaman遯ｶ・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -5308,7 +5308,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WNnHyU(int i, int i2) {
-        return lwH0w.yzolvGg("Kanvas PSD (", " ﾃ・", i, ") lebih besar dari komposisi, jadi melewati tepi frame.", i2);
+        return lwH0w.yzolvGg("Kanvas PSD (", " ・・・", i, ") lebih besar dari komposisi, jadi melewati tepi frame.", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5364,7 +5364,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Whm4qt(int i) {
-        return lwH0w.ADIKda(i, "Menghitung kamera窶ｦ ", "%");
+        return lwH0w.ADIKda(i, "Menghitung kamera遯ｶ・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -5445,7 +5445,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String XUKoRHI(int i, int i2) {
-        return lwH0w.yzolvGg("Komposisi berukuran ", " ﾃ・", i, " px", i2);
+        return lwH0w.yzolvGg("Komposisi berukuran ", " ・・・", i, " px", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5680,7 +5680,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Z2qTR3J(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Atur pose 窶・, str, "窶・);
+        return H6OWkXZ5h.VqSO4Lt("Atur pose 遯ｶ繝ｻ, str, "遯ｶ繝ｻ);
     }
 
     @Override // core.clnTCv2M
@@ -5716,7 +5716,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ZLvIgRiFz(String str) {
-        return x81uH1X.ETXmI(str, "Tampilkan 窶・, str, "窶・hanya saat");
+        return x81uH1X.ETXmI(str, "Tampilkan 遯ｶ繝ｻ, str, "遯ｶ繝ｻhanya saat");
     }
 
     @Override // core.clnTCv2M
@@ -5751,7 +5751,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ze6oUn(String str) {
-        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・diperbarui");
+        return H6OWkXZ5h.VqSO4Lt("遯ｶ繝ｻ, str, "遯ｶ繝ｻdiperbarui");
     }
 
     @Override // core.clnTCv2M
@@ -6005,9 +6005,9 @@ public final class s6ywdNNGm implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String b13inq7n(int i, Integer num) {
         if (num == null) {
-            return lwH0w.ADIKda(i, "Skala maks ", "% tercapai 窶・sebagian guncangan dibiarkan. Naikkan Skala maks, atau pakai Gerakan halus atau Tampilkan tepi.");
+            return lwH0w.ADIKda(i, "Skala maks ", "% tercapai 遯ｶ繝ｻsebagian guncangan dibiarkan. Naikkan Skala maks, atau pakai Gerakan halus atau Tampilkan tepi.");
         }
-        return "Skala maks " + i + "% tercapai 窶・stabil penuh butuh " + num + "%. Sebagian guncangan dibiarkan; naikkan Skala maks, atau pakai Gerakan halus atau Tampilkan tepi.";
+        return "Skala maks " + i + "% tercapai 遯ｶ繝ｻstabil penuh butuh " + num + "%. Sebagian guncangan dibiarkan; naikkan Skala maks, atau pakai Gerakan halus atau Tampilkan tepi.";
     }
 
     @Override // core.clnTCv2M
@@ -6067,7 +6067,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bBYynVQU0(int i, String str, String str2) {
-        return str + "窶・ + str2 + "s ﾂｷ " + i + " berulang";
+        return str + "遯ｶ繝ｻ + str2 + "s ・ゑｽｷ " + i + " berulang";
     }
 
     @Override // core.clnTCv2M
@@ -6367,7 +6367,7 @@ public final class s6ywdNNGm implements clnTCv2M {
         str.getClass();
         StringBuilder sb = new StringBuilder("Sumber: ");
         sb.append(str);
-        sb.append(" ﾂｷ ");
+        sb.append(" ・ゑｽｷ ");
         return x81uH1X.ADIKda(j, " ms", sb);
     }
 
@@ -6378,7 +6378,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String d9Pwyl1I1(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Mengedit pada ", str, " ﾂｷ playhead dijeda");
+        return H6OWkXZ5h.VqSO4Lt("Mengedit pada ", str, " ・ゑｽｷ playhead dijeda");
     }
 
     @Override // core.clnTCv2M
@@ -6526,7 +6526,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String eK9rF7(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("Frame pada ", str, " ﾂｷ ", str2);
+        return H6OWkXZ5h.rj2oTU("Frame pada ", str, " ・ゑｽｷ ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -6671,7 +6671,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String f9ngf(int i) {
-        return lwH0w.ADIKda(i, "Ekspor tanpa iklan ﾂｷ sisa ", " hari ini");
+        return lwH0w.ADIKda(i, "Ekspor tanpa iklan ・ゑｽｷ sisa ", " hari ini");
     }
 
     @Override // core.clnTCv2M
@@ -6988,7 +6988,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gkW2pCA(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "% klip dianalisis 窶・koreksi tetap di luarnya. Analisis lagi setelah memangkas.");
+        return v9PYFr2V.HFMOOd6dn(i, "% klip dianalisis 遯ｶ繝ｻkoreksi tetap di luarnya. Analisis lagi setelah memangkas.");
     }
 
     @Override // core.clnTCv2M
@@ -6998,7 +6998,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gmbw3u(int i, String str) {
-        return v9PYFr2V.ETXmI(str, " ﾂｷ ", v9PYFr2V.HFMOOd6dn(i, " preset"));
+        return v9PYFr2V.ETXmI(str, " ・ゑｽｷ ", v9PYFr2V.HFMOOd6dn(i, " preset"));
     }
 
     @Override // core.clnTCv2M
@@ -7064,7 +7064,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String h3AhcO61(String str) {
-        return x81uH1X.ETXmI(str, "Hapus preset 窶・, str, "窶・");
+        return x81uH1X.ETXmI(str, "Hapus preset 遯ｶ繝ｻ, str, "遯ｶ繝ｻ");
     }
 
     @Override // core.clnTCv2M
@@ -7591,7 +7591,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String jenUdAn(int i, String str) {
         str.getClass();
-        return str + " ﾂｷ Titik " + i;
+        return str + " ・ゑｽｷ Titik " + i;
     }
 
     @Override // core.clnTCv2M
@@ -7691,7 +7691,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String kAIBts8Y(String str) {
-        return x81uH1X.ETXmI(str, "IK 窶・, str, "窶・menahan tulang ini: seret handle-nya, atau turunkan bobotnya untuk memutar tulang ini.");
+        return x81uH1X.ETXmI(str, "IK 遯ｶ繝ｻ, str, "遯ｶ繝ｻmenahan tulang ini: seret handle-nya, atau turunkan bobotnya untuk memutar tulang ini.");
     }
 
     @Override // core.clnTCv2M
@@ -7807,7 +7807,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kkmNj4q(String str) {
         str.getClass();
-        return "Papan klip ﾂｷ ".concat(str);
+        return "Papan klip ・ゑｽｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -8166,7 +8166,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mIcXH(int i, int i2) {
-        return lwH0w.AAWjF6fH("Masuk ", i, " ﾂｷ Keluar ", i2);
+        return lwH0w.AAWjF6fH("Masuk ", i, " ・ゑｽｷ Keluar ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -8186,7 +8186,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mN2S8r5E8(String str) {
-        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・disimpan ke Preset");
+        return H6OWkXZ5h.VqSO4Lt("遯ｶ繝ｻ, str, "遯ｶ繝ｻdisimpan ke Preset");
     }
 
     @Override // core.clnTCv2M
@@ -8248,7 +8248,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mdb6d(String str) {
-        return x81uH1X.ETXmI(str, "Tidak ada efek yang cocok dengan 窶・, str, "窶・);
+        return x81uH1X.ETXmI(str, "Tidak ada efek yang cocok dengan 遯ｶ繝ｻ, str, "遯ｶ繝ｻ);
     }
 
     @Override // core.clnTCv2M
@@ -8268,7 +8268,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mkerS(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " salinan diminta 窶・hanya 1024 pertama yang digambar");
+        return v9PYFr2V.pCMOplmOO(j, " salinan diminta 遯ｶ繝ｻhanya 1024 pertama yang digambar");
     }
 
     @Override // core.clnTCv2M
@@ -8335,7 +8335,7 @@ public final class s6ywdNNGm implements clnTCv2M {
         }
         if (iHashCode == 1054633244) {
             if (str.equals("LOADING")) {
-                return "Membangun relief窶ｦ";
+                return "Membangun relief遯ｶ・ｦ";
             }
             return null;
         }
@@ -8572,7 +8572,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String oBrRiE0vj(String str) {
         str.getClass();
-        return "Cerminkan bentuk ﾂｷ ".concat(str);
+        return "Cerminkan bentuk ・ゑｽｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -8694,7 +8694,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String op5Ry(int i, String str) {
-        return i == 0 ? "Tidak ada media di proyek ini ﾂｷ ".concat(str) : H6OWkXZ5h.LyrUgTu(i, " file media ﾂｷ ", str);
+        return i == 0 ? "Tidak ada media di proyek ini ・ゑｽｷ ".concat(str) : H6OWkXZ5h.LyrUgTu(i, " file media ・ゑｽｷ ", str);
     }
 
     @Override // core.clnTCv2M
@@ -8911,7 +8911,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pyd8GKq(int i) {
-        return lwH0w.ADIKda(i, "Mengimpor ", " file窶ｦ");
+        return lwH0w.ADIKda(i, "Mengimpor ", " file遯ｶ・ｦ");
     }
 
     @Override // core.clnTCv2M
@@ -9037,7 +9037,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qb1PpZK(int i) {
-        return lwH0w.ADIKda(i, "Butuh waktu lebih lama di ponsel ini 窶・file tetap ", " FPS.");
+        return lwH0w.ADIKda(i, "Butuh waktu lebih lama di ponsel ini 遯ｶ繝ｻfile tetap ", " FPS.");
     }
 
     @Override // core.clnTCv2M
@@ -9301,7 +9301,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ruTIIP(int i, String str) {
-        return H6OWkXZ5h.qLct9R1Ik("Selesai ﾂｷ galat ", str, " px ﾂｷ ", i, " titik");
+        return H6OWkXZ5h.qLct9R1Ik("Selesai ・ゑｽｷ galat ", str, " px ・ゑｽｷ ", i, " titik");
     }
 
     @Override // core.clnTCv2M
@@ -9894,7 +9894,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vQQJd5K(int i) {
-        return lwH0w.ADIKda(i, "Memproses窶ｦ ", "%");
+        return lwH0w.ADIKda(i, "Memproses遯ｶ・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -9994,7 +9994,7 @@ public final class s6ywdNNGm implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String w1oFEcp8(int i, String str) {
         String strLyrUgTu = H6OWkXZ5h.LyrUgTu(i, " ", "proyek");
-        return str == null ? strLyrUgTu : cJndfciT.VqSO4Lt(strLyrUgTu, " ﾂｷ ", str, " di perangkat");
+        return str == null ? strLyrUgTu : cJndfciT.VqSO4Lt(strLyrUgTu, " ・ゑｽｷ ", str, " di perangkat");
     }
 
     @Override // core.clnTCv2M
@@ -10356,7 +10356,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String xsHoDzb(String str) {
-        return x81uH1X.ETXmI(str, "Diimpor sebagai 窶・, str, "窶・);
+        return x81uH1X.ETXmI(str, "Diimpor sebagai 遯ｶ繝ｻ, str, "遯ｶ繝ｻ);
     }
 
     @Override // core.clnTCv2M
@@ -10564,7 +10564,7 @@ public final class s6ywdNNGm implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String yv9I8(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("Tampil ", str, "窶・, str2);
+        return H6OWkXZ5h.rj2oTU("Tampil ", str, "遯ｶ繝ｻ, str2);
     }
 
     @Override // core.clnTCv2M
