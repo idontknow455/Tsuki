@@ -17,6 +17,7 @@ public class Hbh8MYh {
     public static final g7JRY wZgCypW;
     public static final xTYZS yzolvGg;
     public final int AAWjF6fH;
+    public final String f1id;
     public final lEQ3MlMC ADIKda;
 
     Hbh8MYh EF0;
@@ -51,13 +52,16 @@ public class Hbh8MYh {
     }
 
     public Hbh8MYh(String str, int i, lEQ3MlMC leq3mlmc, int i2) {
-        super(str, i);
+        this.f1id = str;
         this.ADIKda = leq3mlmc;
         this.AAWjF6fH = i2;
     }
 
     public static Hbh8MYh valueOf(String str) {
-        return (Hbh8MYh) Enum.valueOf(Hbh8MYh.class, str);
+        for (Hbh8MYh value : VqSO4Lt) {
+            if (value.f1id.equals(str)) return value;
+        }
+        throw new IllegalArgumentException("No field type named " + str);
     }
 
     public static Hbh8MYh[] values() {
