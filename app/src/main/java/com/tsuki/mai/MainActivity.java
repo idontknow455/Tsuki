@@ -1,4 +1,4 @@
-package com.tsuki.mai;
+﻿package com.tsuki.mai;
 
 import android.app.Activity;
 import android.app.ActivityManager;
@@ -85,7 +85,7 @@ import core.xc1;
 import core.ypkVH;
 import core.zB4Pml1Uz;
 
-public final class MainActivity extends KeyflowMainBase {
+public final class MainActivity extends TsukiMainBase {
     public static void GNJJJSAf(File file) {
         try {
             Process.setThreadPriority(10);
@@ -95,7 +95,7 @@ public final class MainActivity extends KeyflowMainBase {
         new KOgUSif(file, 1).run();
     }
 
-    @Override // com.tsuki.mai.KeyflowMainBase, core.tFO73nW, android.app.Activity
+    @Override // com.tsuki.mai.TsukiMainBase, core.tFO73nW, android.app.Activity
     public final void onActivityResult(int i, int i2, Intent intent) {
         Uri data;
         super.onActivityResult(i, i2, intent);
@@ -113,7 +113,7 @@ public final class MainActivity extends KeyflowMainBase {
         new Thread(new LNEFTzcq1G(6, data)).start();
     }
 
-    @Override // com.tsuki.mai.KeyflowMainBase, core.tFO73nW, android.app.Activity
+    @Override // com.tsuki.mai.TsukiMainBase, core.tFO73nW, android.app.Activity
     public final void onCreate(Bundle bundle) {
         int i;
         String str;
@@ -197,7 +197,7 @@ public final class MainActivity extends KeyflowMainBase {
         Thread.setDefaultUncaughtExceptionHandler(new rlfZEZGe(applicationContext, Thread.getDefaultUncaughtExceptionHandler()));
         r20.wZgCypW = applicationContext;
         if (r20.K9OlLG == null) {
-            SharedPreferences sharedPreferences = applicationContext.getSharedPreferences("keyflow_settings", 0);
+            SharedPreferences sharedPreferences = applicationContext.getSharedPreferences("tsuki_settings", 0);
             String string = sharedPreferences.getString("gpuRenderer", null);
             if (string == null || FrFCZD.M2b6zB(string)) {
                 string = null;
@@ -289,7 +289,7 @@ public final class MainActivity extends KeyflowMainBase {
         gugbw1my.DeqBrqJkz();
         try {
             if (nz7Qygf.ADIKda == null) {
-                SharedPreferences sharedPreferences2 = applicationContext.getSharedPreferences("keyflow_entitlements", 0);
+                SharedPreferences sharedPreferences2 = applicationContext.getSharedPreferences("tsuki_entitlements", 0);
                 nz7Qygf.ADIKda = new qv0(sharedPreferences2);
                 nz7Qygf.l844Z = true;
                 String string4 = sharedPreferences2.getString("pro_receipt", null);
@@ -369,7 +369,7 @@ public final class MainActivity extends KeyflowMainBase {
         }
     }
 
-    @Override // com.tsuki.mai.KeyflowMainBase, core.tFO73nW, android.app.Activity
+    @Override // com.tsuki.mai.TsukiMainBase, core.tFO73nW, android.app.Activity
     public final void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
@@ -431,3 +431,4 @@ public final class MainActivity extends KeyflowMainBase {
         kpF3wsvz.udFZ2CUi(ZrEd35.whjgU, null, null, new dsWbGlE(2, null, 2), 3);
     }
 }
+

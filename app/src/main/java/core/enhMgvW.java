@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.io.File;
 import java.nio.ByteBuffer;
@@ -521,7 +521,7 @@ public final class enhMgvW {
     }
 
     public final void l844Z(gUo9vfan guo9vfan, WS0kg wS0kg) {
-        if (lw0.ABtCvv(guo9vfan, wS0kg.yzolvGg, new SLua6ZE(1, this, enhMgvW.class, "stamp", "stamp(Ljava/lang/String;)Lcom/angkin/keyflow/model3d/ModelFileStamp;", 0, 0, 26), wS0kg.LyrUgTu != null).equals(wS0kg)) {
+        if (lw0.ABtCvv(guo9vfan, wS0kg.yzolvGg, new SLua6ZE(1, this, enhMgvW.class, "stamp", "stamp(Ljava/lang/String;)Lcom/tsuki/tsuki/model3d/ModelFileStamp;", 0, 0, 26), wS0kg.LyrUgTu != null).equals(wS0kg)) {
         } else {
             throw new ryLm9ErVE(ODAl9zR2E.yzolvGg, null, new VF0DVqz("source_changed", null, null), 2);
         }
@@ -547,3 +547,4 @@ public final class enhMgvW {
         throw new UnsupportedOperationException("Not implemented):java.io.Serializable");
     }
 }
+

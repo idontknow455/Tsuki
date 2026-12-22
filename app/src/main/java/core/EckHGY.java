@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.opengl.EGL14;
@@ -239,7 +239,7 @@ public final class EckHGY {
                                                     str3 = (String) lv1VarF6rOkeW.ETXmI;
                                                     iOrdinal = aRK7g.ordinal();
                                                     if (iOrdinal != 2) {
-                                                        arrayList8.add(new rZajfrK("trust.unverified", H6OWkXZ5h.VqSO4Lt("not verified by Keyflow (", str3, ")"), 12, (String) null));
+                                                        arrayList8.add(new rZajfrK("trust.unverified", H6OWkXZ5h.VqSO4Lt("not verified by Tsuki (", str3, ")"), 12, (String) null));
                                                     } else if (iOrdinal == 3) {
                                                         arrayList7.add(new rZajfrK("trust.revoked", H6OWkXZ5h.VqSO4Lt("this pack's signature was revoked (", str3, ")"), 12, (String) null));
                                                     }
@@ -275,7 +275,7 @@ public final class EckHGY {
                                                                 if (z2 || z3) {
                                                                     i12 = 12;
                                                                     str4 = null;
-                                                                    str8 = (z2 && !kpF3wsvz.efpUr(e1xgqsvpp.ezDzCv6, (String) lv1VarF6rOkeW.QVd7WzeM)) ? "the installed pack was signed with a different key" : "the installed pack is verified by Keyflow; an unverified file cannot replace it";
+                                                                    str8 = (z2 && !kpF3wsvz.efpUr(e1xgqsvpp.ezDzCv6, (String) lv1VarF6rOkeW.QVd7WzeM)) ? "the installed pack was signed with a different key" : "the installed pack is verified by Tsuki; an unverified file cannot replace it";
                                                                     iABtCvv = P70L5.ABtCvv(vughN.nRQYckxJL(r4, 10));
                                                                     if (iABtCvv < 16) {
                                                                         iABtCvv = 16;
@@ -851,7 +851,7 @@ public final class EckHGY {
                                                                                         } else if (dMax > 500.0d) {
                                                                                             arrayList5 = arrayList3;
                                                                                             try {
-                                                                                                arrayList5.add(new rZajfrK("device.too_slow", "a 1080×1920 frame took " + ((int) dMax) + " ms (limit 500 ms)", 12, (String) null));
+                                                                                                arrayList5.add(new rZajfrK("device.too_slow", "a 1080ﾃ・920 frame took " + ((int) dMax) + " ms (limit 500 ms)", 12, (String) null));
                                                                                             } catch (Throwable th13) {
                                                                                                 th = th13;
                                                                                                 r10 = r10;
@@ -881,7 +881,7 @@ public final class EckHGY {
                                                                                         } else {
                                                                                             arrayList5 = arrayList3;
                                                                                             if (dMax > 40.0d) {
-                                                                                                arrayList5.add(new rZajfrK("device.slow", "heavy effect: a 1080×1920 frame took " + ((int) dMax) + " ms", 12, (String) null));
+                                                                                                arrayList5.add(new rZajfrK("device.slow", "heavy effect: a 1080ﾃ・920 frame took " + ((int) dMax) + " ms", 12, (String) null));
                                                                                             }
                                                                                         }
                                                                                         try {
@@ -1084,7 +1084,7 @@ public final class EckHGY {
         str3 = (String) lv1VarF6rOkeW.ETXmI;
         iOrdinal = aRK7g.ordinal();
         if (iOrdinal != 2) {
-            arrayList8.add(new rZajfrK("trust.unverified", H6OWkXZ5h.VqSO4Lt("not verified by Keyflow (", str3, ")"), 12, (String) null));
+            arrayList8.add(new rZajfrK("trust.unverified", H6OWkXZ5h.VqSO4Lt("not verified by Tsuki (", str3, ")"), 12, (String) null));
         } else if (iOrdinal == 3) {
             arrayList7.add(new rZajfrK("trust.revoked", H6OWkXZ5h.VqSO4Lt("this pack's signature was revoked (", str3, ")"), 12, (String) null));
         }
@@ -1547,3 +1547,4 @@ public final class EckHGY {
         }
     }
 }
+

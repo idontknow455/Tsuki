@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.app.Activity;
 import android.content.Context;
@@ -51,7 +51,7 @@ public final /* synthetic */ class XYyjqFp implements OeH2scV0n {
                 return RHta768t.f6rOkeW;
             case 6:
                 context.getClass();
-                merbN6e.udFZ2CUi(context, "keyflow_settings").wZgCypW("pro_usage_notice_off", "1");
+                merbN6e.udFZ2CUi(context, "tsuki_settings").wZgCypW("pro_usage_notice_off", "1");
                 JEwy4wf6 jEwy4wf6 = JEwy4wf6.f6rOkeW;
                 JEwy4wf6.UgSSdblux.ADIKda(null);
                 return RHta768t.f6rOkeW;
@@ -125,3 +125,4 @@ public final /* synthetic */ class XYyjqFp implements OeH2scV0n {
         this.AAWjF6fH = context;
     }
 }
+

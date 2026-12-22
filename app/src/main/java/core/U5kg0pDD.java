@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import java.util.List;
@@ -15,7 +15,7 @@ public final /* synthetic */ class U5kg0pDD extends igZqu implements dLG4I {
     public final /* synthetic */ Context v1apS;
 
     public U5kg0pDD(ku1nCC8J ku1ncc8j, BiWD0 biWD0, LeA3oG leA3oG, NVU1I76T nvu1i76t, long j, Context context, ku1nCC8J ku1ncc8j2, clnTCv2M clntcv2m) {
-        super(1, VVuLd.class, "pasteLaneKeyframes", "EditorScreenContent$pasteLaneKeyframes(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/engine/KeyframeStore;Lcom/angkin/keyflow/engine/EffectStore;Lcom/angkin/keyflow/viewmodel/EditorViewModel;JLandroid/content/Context;Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/i18n/Strings;Ljava/lang/String;)Ljava/util/List;", 0);
+        super(1, VVuLd.class, "pasteLaneKeyframes", "EditorScreenContent$pasteLaneKeyframes(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/engine/KeyframeStore;Lcom/tsuki/tsuki/engine/EffectStore;Lcom/tsuki/tsuki/viewmodel/EditorViewModel;JLandroid/content/Context;Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/i18n/Strings;Ljava/lang/String;)Ljava/util/List;", 0);
         this.VqSO4Lt = ku1ncc8j;
         this.qLct9R1Ik = biWD0;
         this.rj2oTU = leA3oG;
@@ -71,7 +71,7 @@ public final /* synthetic */ class U5kg0pDD extends igZqu implements dLG4I {
         if (i2 > 0) {
             kevpaYzolvGg.add(clntcv2m.jLEBeR(i2));
         }
-        exqX7Ra.whjgU(this.v1apS, BVWVeKmIb.RB9Whqf(xc1.AAWjF6fH(kevpaYzolvGg), " · ", null, null, null, 62), false);
+        exqX7Ra.whjgU(this.v1apS, BVWVeKmIb.RB9Whqf(xc1.AAWjF6fH(kevpaYzolvGg), " ﾂｷ ", null, null, null, 62), false);
         if (!list.isEmpty()) {
             ku1nCC8J ku1ncc8j2 = this.LjzdkTaiR;
             if (!ku1ncc8j2.contains(str)) {
@@ -81,3 +81,4 @@ public final /* synthetic */ class U5kg0pDD extends igZqu implements dLG4I {
         return list;
     }
 }
+

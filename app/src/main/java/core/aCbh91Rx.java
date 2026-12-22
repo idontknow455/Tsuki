@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.view.KeyCharacterMap;
 import android.view.KeyEvent;
@@ -10,7 +10,7 @@ public final /* synthetic */ class aCbh91Rx extends igZqu implements dLG4I {
     public final /* synthetic */ int VqSO4Lt;
 
     public aCbh91Rx(ILDk5Jx iLDk5Jx) {
-        super(1, iLDk5Jx, ILDk5Jx.class, "audioRequest", "audioRequest(Ljava/util/Map;)Lcom/angkin/keyflow/model/effect/SpectrumRequest;", 0, 0);
+        super(1, iLDk5Jx, ILDk5Jx.class, "audioRequest", "audioRequest(Ljava/util/Map;)Lcom/tsuki/tsuki/model/effect/SpectrumRequest;", 0, 0);
         this.VqSO4Lt = 3;
     }
 
@@ -396,3 +396,4 @@ public final /* synthetic */ class aCbh91Rx extends igZqu implements dLG4I {
         this.VqSO4Lt = i4;
     }
 }
+

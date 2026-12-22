@@ -1,4 +1,4 @@
-package com.tsuki.mai;
+﻿package com.tsuki.mai;
 
 import android.content.Context;
 import android.content.Intent;
@@ -23,7 +23,7 @@ import core.tFO73nW;
 import core.xQzMTix;
 import core.yVa0xUh;
 
-public class KeyflowMainBase extends tFO73nW {
+public class TsukiMainBase extends tFO73nW {
     public void ETXmI(Intent intent) {
         Uri data;
         if (intent == null || !"android.intent.action.VIEW".equals(intent.getAction()) || (data = intent.getData()) == null) {
@@ -163,7 +163,7 @@ public class KeyflowMainBase extends tFO73nW {
         }
         super.attachBaseContext(context);
         try {
-            String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "keyflow_settings").AAWjF6fH).getString("ui_scale", null);
+            String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "tsuki_settings").AAWjF6fH).getString("ui_scale", null);
             if (string == null) {
                 yva0xuh = null;
                 break;
@@ -277,3 +277,4 @@ public class KeyflowMainBase extends tFO73nW {
         super.onNewIntent(intent);
     }
 }
+

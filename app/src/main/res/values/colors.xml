@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="abc_search_url_text_normal">#7fa87f</color>
     <color name="abc_search_url_text_pressed">@android:color/black</color>
@@ -57,9 +57,9 @@
     <color name="foreground_material_light">@android:color/black</color>
     <color name="highlighted_text_material_dark">#6680cbc4</color>
     <color name="highlighted_text_material_light">#66009688</color>
-    <color name="keyflow_accent">#ff1db954</color>
-    <color name="keyflow_accent_dark">#ff17a048</color>
-    <color name="keyflow_background">#ff020202</color>
+    <color name="tsuki_accent">#ff1db954</color>
+    <color name="tsuki_accent_dark">#ff17a048</color>
+    <color name="tsuki_background">#ff020202</color>
     <color name="material_deep_teal_200">#ff80cbc4</color>
     <color name="material_deep_teal_500">#ff008577</color>
     <color name="material_grey_100">#fff5f5f5</color>
@@ -96,3 +96,4 @@
     <color name="tooltip_background_dark">#e6616161</color>
     <color name="tooltip_background_light">#e6ffffff</color>
 </resources>
+

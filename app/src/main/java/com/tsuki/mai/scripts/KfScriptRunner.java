@@ -1,4 +1,4 @@
-package com.tsuki.mai.scripts;
+﻿package com.tsuki.mai.scripts;
 
 import android.app.Activity;
 import android.os.Handler;
@@ -161,12 +161,12 @@ public final class KfScriptRunner {
         ensureWorkerHandler().post(new Runnable() { // from class: com.tsuki.mai.scripts.KfScriptRunner$$ExternalSyntheticLambda0
             @Override // java.lang.Runnable
             public final void run() {
-                this.f$0.m147lambda$postCallback$1$comallukaTsukixscriptsKfScriptRunner(callable);
+                this.f$0.m147lambda$postCallback$1$comtsukiTsukixscriptsKfScriptRunner(callable);
             }
         });
     }
 
-    /* synthetic */ void m147lambda$postCallback$1$comallukaTsukixscriptsKfScriptRunner(Callable callable) {
+    /* synthetic */ void m147lambda$postCallback$1$comtsukiTsukixscriptsKfScriptRunner(Callable callable) {
         if (this.closed.get() || this.runScope == null) {
             return;
         }
@@ -235,12 +235,12 @@ public final class KfScriptRunner {
         ensureWorkerHandler().post(new Runnable() { // from class: com.tsuki.mai.scripts.KfScriptRunner$$ExternalSyntheticLambda4
             @Override // java.lang.Runnable
             public final void run() {
-                this.f$0.m149lambda$start$3$comallukaTsukixscriptsKfScriptRunner();
+                this.f$0.m149lambda$start$3$comtsukiTsukixscriptsKfScriptRunner();
             }
         });
     }
 
-    /* synthetic */ void m149lambda$start$3$comallukaTsukixscriptsKfScriptRunner() {
+    /* synthetic */ void m149lambda$start$3$comtsukiTsukixscriptsKfScriptRunner() {
         if (this.closed.get()) {
             return;
         }
@@ -258,7 +258,7 @@ public final class KfScriptRunner {
                         this.activity.runOnUiThread(new Runnable() { // from class: com.tsuki.mai.scripts.KfScriptRunner$$ExternalSyntheticLambda1
                             @Override // java.lang.Runnable
                             public final void run() {
-                                this.f$0.m148lambda$start$2$comallukaTsukixscriptsKfScriptRunner();
+                                this.f$0.m148lambda$start$2$comtsukiTsukixscriptsKfScriptRunner();
                             }
                         });
                     }
@@ -285,7 +285,7 @@ public final class KfScriptRunner {
         }
     }
 
-    /* synthetic */ void m148lambda$start$2$comallukaTsukixscriptsKfScriptRunner() {
+    /* synthetic */ void m148lambda$start$2$comtsukiTsukixscriptsKfScriptRunner() {
         this.dockHost.onOneShotCompleted(this.info);
     }
 
@@ -296,7 +296,7 @@ public final class KfScriptRunner {
                 this.activity.runOnUiThread(new Runnable() { // from class: com.tsuki.mai.scripts.KfScriptRunner$$ExternalSyntheticLambda5
                     @Override // java.lang.Runnable
                     public final void run() {
-                        this.f$0.m145lambda$handleError$4$comallukaTsukixscriptsKfScriptRunner(message);
+                        this.f$0.m145lambda$handleError$4$comtsukiTsukixscriptsKfScriptRunner(message);
                     }
                 });
                 return;
@@ -310,7 +310,7 @@ public final class KfScriptRunner {
             this.activity.runOnUiThread(new Runnable() { // from class: com.tsuki.mai.scripts.KfScriptRunner$$ExternalSyntheticLambda6
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f$0.m146lambda$handleError$5$comallukaTsukixscriptsKfScriptRunner(error);
+                    this.f$0.m146lambda$handleError$5$comtsukiTsukixscriptsKfScriptRunner(error);
                 }
             });
         } else {
@@ -318,11 +318,11 @@ public final class KfScriptRunner {
         }
     }
 
-    /* synthetic */ void m145lambda$handleError$4$comallukaTsukixscriptsKfScriptRunner(String str) {
+    /* synthetic */ void m145lambda$handleError$4$comtsukiTsukixscriptsKfScriptRunner(String str) {
         this.dockHost.onScriptError(this.info, str);
     }
 
-    /* synthetic */ void m146lambda$handleError$5$comallukaTsukixscriptsKfScriptRunner(String str) {
+    /* synthetic */ void m146lambda$handleError$5$comtsukiTsukixscriptsKfScriptRunner(String str) {
         this.dockHost.onScriptError(this.info, str);
     }
 
@@ -351,3 +351,4 @@ public final class KfScriptRunner {
         return "Error: " + message;
     }
 }
+

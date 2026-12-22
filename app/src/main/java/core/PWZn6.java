@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -27,7 +27,7 @@ public final /* synthetic */ class PWZn6 extends igZqu implements HZG6iE9 {
     public final /* synthetic */ Map wG8XtF;
 
     public PWZn6(boolean z, boolean z2, String str, ArrayList arrayList, HZG6iE9 hZG6iE9, List list, jAL4kp1Rj jal4kp1rj, long j, long j2, Map map, xIoW1C xiow1c, Map map2, ixiNe ixine, List list2, boolean z3, Map map3, LinkedHashMap linkedHashMap) {
-        super(2, VVuLd.class, "layerHitsCopy", "EditorCanvas_dmKeXIk$lambda$159$layerHitsCopy(ZZLjava/lang/String;Ljava/util/List;Lkotlin/jvm/functions/Function2;Ljava/util/List;Ljava/util/Map;JJLjava/util/Map;Lcom/angkin/keyflow/model/Composition;Ljava/util/Map;Lcom/angkin/keyflow/gl/GlUtil$Camera3D;Ljava/util/List;ZLjava/util/Map;Ljava/util/Map;Lcom/angkin/keyflow/model/Layer;J)Z", 0);
+        super(2, VVuLd.class, "layerHitsCopy", "EditorCanvas_dmKeXIk$lambda$159$layerHitsCopy(ZZLjava/lang/String;Ljava/util/List;Lkotlin/jvm/functions/Function2;Ljava/util/List;Ljava/util/Map;JJLjava/util/Map;Lcom/tsuki/tsuki/model/Composition;Ljava/util/Map;Lcom/tsuki/tsuki/gl/GlUtil$Camera3D;Ljava/util/List;ZLjava/util/Map;Ljava/util/Map;Lcom/tsuki/tsuki/model/Layer;J)Z", 0);
         this.VqSO4Lt = z;
         this.qLct9R1Ik = z2;
         this.rj2oTU = str;
@@ -77,3 +77,4 @@ public final /* synthetic */ class PWZn6 extends igZqu implements HZG6iE9 {
         return Boolean.valueOf(z);
     }
 }
+

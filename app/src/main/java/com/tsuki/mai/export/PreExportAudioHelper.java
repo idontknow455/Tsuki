@@ -1,4 +1,4 @@
-package com.tsuki.mai.export;
+﻿package com.tsuki.mai.export;
 
 import android.app.ActivityManager;
 import android.content.Context;
@@ -292,7 +292,7 @@ public final class PreExportAudioHelper {
         for (File file3 : fileArrListFiles) {
             if (file3 != null && file3.isFile()) {
                 String name2 = file3.getName();
-                if (!SpeIa36AK.GNJJJSAf(name2, name) && ((DtCPkAhvHS.Zzys6L4(name2, "KeyflowPreview_") && name2.endsWith(".mp4")) || ((DtCPkAhvHS.Zzys6L4(name2, "aud_pre_") && name2.endsWith(".m4a")) || (DtCPkAhvHS.Zzys6L4(name2, "mux_pre_") && name2.endsWith(".mp4"))))) {
+                if (!SpeIa36AK.GNJJJSAf(name2, name) && ((DtCPkAhvHS.Zzys6L4(name2, "TsukiPreview_") && name2.endsWith(".mp4")) || ((DtCPkAhvHS.Zzys6L4(name2, "aud_pre_") && name2.endsWith(".m4a")) || (DtCPkAhvHS.Zzys6L4(name2, "mux_pre_") && name2.endsWith(".mp4"))))) {
                     file3.delete();
                 }
             }
@@ -648,3 +648,4 @@ public final class PreExportAudioHelper {
         return bool.booleanValue();
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import com.tsuki.mai.security.DeviceCompat;
@@ -192,7 +192,7 @@ public final class LFDtkYYx extends ml5g8EE implements HZG6iE9 {
                 bW8tfPp bw8tfpp2 = pQcyLM.f6rOkeW;
                 String packageName = this.QVd7WzeM.getPackageName();
                 packageName.getClass();
-                if (!zL844Z || str.equals("foreign") || !packageName.equals("com.angkin.keyflow")) {
+                if (!zL844Z || str.equals("foreign") || !packageName.equals("com.tsuki.tsuki")) {
                     bW8tfPp bw8tfpp3 = pQcyLM.f6rOkeW;
                     Boolean bool = Boolean.TRUE;
                     bw8tfpp3.getClass();
@@ -245,3 +245,4 @@ public final class LFDtkYYx extends ml5g8EE implements HZG6iE9 {
         }
     }
 }
+

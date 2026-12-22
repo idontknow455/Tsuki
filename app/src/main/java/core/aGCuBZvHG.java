@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.graphics.Canvas;
 import android.graphics.Paint;
@@ -82,7 +82,7 @@ public final class aGCuBZvHG {
     public final void ezDzCv6() {
         PdfDocument.Page page = this.whjgU;
         if (page != null) {
-            page.getCanvas().drawText(lwH0w.pCMOplmOO(this.ezDzCv6, "Keyflow plugin guide · "), 48.0f, 818.0f, this.HFMOOd6dn);
+            page.getCanvas().drawText(lwH0w.pCMOplmOO(this.ezDzCv6, "Tsuki plugin guide ﾂｷ "), 48.0f, 818.0f, this.HFMOOd6dn);
             this.f6rOkeW.finishPage(page);
         }
         this.whjgU = null;
@@ -121,7 +121,7 @@ public final class aGCuBZvHG {
         if (wsfoeow instanceof KfXd1l) {
             StaticLayout staticLayoutUgSSdblux2 = UgSSdblux(ADIKda(((KfXd1l) wsfoeow).f6rOkeW), textPaint, 487);
             l844Z(staticLayoutUgSSdblux2.getLineBottom(0));
-            whjgU().drawText("•", 50.0f, this.ul9uLJUM - textPaint.ascent(), textPaint);
+            whjgU().drawText("窶｢", 50.0f, this.ul9uLJUM - textPaint.ascent(), textPaint);
             ul9uLJUM(staticLayoutUgSSdblux2, 60.0f, 0.0f, null);
             this.ul9uLJUM += wsfoeow2 instanceof KfXd1l ? 3.0f : 8.0f;
             return;
@@ -304,3 +304,4 @@ public final class aGCuBZvHG {
         return canvas;
     }
 }
+

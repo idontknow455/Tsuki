@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.security.GeneralSecurityException;
 import java.security.PublicKey;
@@ -45,9 +45,10 @@ public abstract class v4DeuRv {
             if (qTFpCLH instanceof QTFpCLH) {
                 qTFpCLH = null;
             }
-            return kpF3wsvz.efpUr(qTFpCLH, "com.angkin.keyflow");
+            return kpF3wsvz.efpUr(qTFpCLH, "com.tsuki.tsuki");
         } catch (IllegalArgumentException | GeneralSecurityException unused2) {
             return true;
         }
     }
 }
+

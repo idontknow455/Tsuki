@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
@@ -196,7 +196,7 @@ public final /* synthetic */ class Vf3bI implements Callable {
                             int size2 = arrayList4.size();
                             for (int i12 = i5; i12 < size2; i12++) {
                                 ((sGrcUYlZL) arrayList4.get(i12)).getClass();
-                                arrayList5.add("keyflow_pro");
+                                arrayList5.add("tsuki_pro");
                             }
                             Bundle bundle3 = new Bundle();
                             bundle3.putStringArrayList("ITEM_ID_LIST", arrayList5);
@@ -269,7 +269,7 @@ public final /* synthetic */ class Vf3bI implements Callable {
                                                                 i2 = i13;
                                                                 JSONObject jSONObject = new JSONObject();
                                                                 sgrcuylzl.getClass();
-                                                                arrayList7.add(new Qhoe72dI4(jSONObject.put("productId", "keyflow_pro").put("type", "subs").put("statusCode", 0).toString()));
+                                                                arrayList7.add(new Qhoe72dI4(jSONObject.put("productId", "tsuki_pro").put("type", "subs").put("statusCode", 0).toString()));
                                                             }
                                                             Object obj2 = arrayList6.get(i17);
                                                             i17++;
@@ -277,7 +277,7 @@ public final /* synthetic */ class Vf3bI implements Callable {
                                                             sgrcuylzl.getClass();
                                                             i = size5;
                                                             i2 = i13;
-                                                            if ("keyflow_pro".equals(zC4A2b1qk2.ezDzCv6) && "subs".equals(zC4A2b1qk2.ul9uLJUM)) {
+                                                            if ("tsuki_pro".equals(zC4A2b1qk2.ezDzCv6) && "subs".equals(zC4A2b1qk2.ul9uLJUM)) {
                                                             }
                                                             size5 = i;
                                                             i13 = i2;
@@ -388,3 +388,4 @@ public final /* synthetic */ class Vf3bI implements Callable {
         }
     }
 }
+

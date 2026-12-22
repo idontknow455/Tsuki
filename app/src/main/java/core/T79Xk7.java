@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 
@@ -9,7 +9,7 @@ public final /* synthetic */ class T79Xk7 extends igZqu implements dLG4I {
     public final /* synthetic */ Object rj2oTU;
 
     public T79Xk7(FPKWETiy fPKWETiy, Context context, bcOBOeMNL bcoboemnl) {
-        super(1, VVuLd.class, "use", "EasingGraphEditor$use(Lcom/angkin/keyflow/ui/components/grapheditor/GraphEditorModel$Easing;Landroid/content/Context;Landroidx/compose/runtime/MutableState;Lcom/angkin/keyflow/engine/SegmentEase;)V", 0);
+        super(1, VVuLd.class, "use", "EasingGraphEditor$use(Lcom/tsuki/tsuki/ui/components/grapheditor/GraphEditorModel$Easing;Landroid/content/Context;Landroidx/compose/runtime/MutableState;Lcom/tsuki/tsuki/engine/SegmentEase;)V", 0);
         this.rj2oTU = fPKWETiy;
         this.rGxYDgGQl = context;
         this.qLct9R1Ik = bcoboemnl;
@@ -47,9 +47,10 @@ public final /* synthetic */ class T79Xk7 extends igZqu implements dLG4I {
     }
 
     public T79Xk7(clnTCv2M clntcv2m, ku1nCC8J ku1ncc8j, LeA3oG leA3oG) {
-        super(1, VVuLd.class, "attributeNavLabel", "EditorScreenContent$attributeNavLabel(Lcom/angkin/keyflow/i18n/Strings;Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/engine/EffectStore;Ljava/lang/String;)Ljava/lang/String;", 0);
+        super(1, VVuLd.class, "attributeNavLabel", "EditorScreenContent$attributeNavLabel(Lcom/tsuki/tsuki/i18n/Strings;Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/engine/EffectStore;Ljava/lang/String;)Ljava/lang/String;", 0);
         this.rj2oTU = clntcv2m;
         this.rGxYDgGQl = ku1ncc8j;
         this.qLct9R1Ik = leA3oG;
     }
 }
+

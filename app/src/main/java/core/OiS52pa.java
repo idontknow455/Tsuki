@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -19,14 +19,14 @@ public abstract class OiS52pa {
             if (objNypfFTf == FIgRr.f6rOkeW) {
                 context.getClass();
                 Object obj2 = null;
-                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "keyflow_settings").AAWjF6fH).getString("language", null);
+                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "tsuki_settings").AAWjF6fH).getString("language", null);
                 for (Object obj3 : BHyKwVlF6.wZgCypW) {
                     if (((BHyKwVlF6) obj3).ADIKda.equals(string)) {
                         obj2 = obj3;
                         break;
                     }
                 }
-                objNypfFTf = new gmZTl04((BHyKwVlF6) obj2, new PxYfQ(0, BHyKwVlF6.QVd7WzeM, HSF4q.class, "forDevice", "forDevice()Lcom/angkin/keyflow/i18n/AppLanguage;", 0, 0, 14), new YE3WO(context, 4));
+                objNypfFTf = new gmZTl04((BHyKwVlF6) obj2, new PxYfQ(0, BHyKwVlF6.QVd7WzeM, HSF4q.class, "forDevice", "forDevice()Lcom/tsuki/tsuki/i18n/AppLanguage;", 0, 0, 14), new YE3WO(context, 4));
                 a9wpCYS.IlzY9q(objNypfFTf);
             }
             gmZTl04 gmztl04 = (gmZTl04) objNypfFTf;
@@ -85,3 +85,4 @@ public abstract class OiS52pa {
         return f6rOkeW;
     }
 }
+

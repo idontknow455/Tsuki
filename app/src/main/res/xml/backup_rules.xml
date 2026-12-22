@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <full-backup-content>
     <exclude
         domain="sharedpref"
-        path="keyflow_access.xml"/>
+        path="tsuki_access.xml"/>
     <exclude
         domain="sharedpref"
-        path="keyflow_entitlements.xml"/>
+        path="tsuki_entitlements.xml"/>
     <exclude
         domain="sharedpref"
         path="Tsuki_firebase_auth.xml"/>
@@ -22,3 +22,4 @@
         domain="sharedpref"
         path="Tsukix_guard_prefs.xml"/>
 </full-backup-content>
+

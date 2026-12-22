@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class qvbM3 extends igZqu implements dLG4I {
     public final /* synthetic */ eCfmV O6GpiiET;
@@ -8,7 +8,7 @@ public final /* synthetic */ class qvbM3 extends igZqu implements dLG4I {
     public final /* synthetic */ OSGXH0Fd6 rj2oTU;
 
     public qvbM3(boolean z, OSGXH0Fd6 oSGXH0Fd6, dLG4I dlg4i, eCfmV ecfmv, int i) {
-        super(1, VVuLd.class, "edit", "Edit3DMorphPanel$edit(ZLcom/angkin/keyflow/model3d/ModelMorphTarget;Lkotlin/jvm/functions/Function1;Lcom/angkin/keyflow/model3d/Edit3DSession;F)V", 0);
+        super(1, VVuLd.class, "edit", "Edit3DMorphPanel$edit(ZLcom/tsuki/tsuki/model3d/ModelMorphTarget;Lkotlin/jvm/functions/Function1;Lcom/tsuki/tsuki/model3d/Edit3DSession;F)V", 0);
         this.VqSO4Lt = i;
         switch (i) {
             case 1:
@@ -16,7 +16,7 @@ public final /* synthetic */ class qvbM3 extends igZqu implements dLG4I {
                 this.rj2oTU = oSGXH0Fd6;
                 this.rGxYDgGQl = dlg4i;
                 this.O6GpiiET = ecfmv;
-                super(1, VVuLd.class, "edit", "Edit3DMorphPanel$edit(ZLcom/angkin/keyflow/model3d/ModelMorphTarget;Lkotlin/jvm/functions/Function1;Lcom/angkin/keyflow/model3d/Edit3DSession;F)V", 0);
+                super(1, VVuLd.class, "edit", "Edit3DMorphPanel$edit(ZLcom/tsuki/tsuki/model3d/ModelMorphTarget;Lkotlin/jvm/functions/Function1;Lcom/tsuki/tsuki/model3d/Edit3DSession;F)V", 0);
                 break;
             default:
                 this.qLct9R1Ik = z;
@@ -46,3 +46,4 @@ public final /* synthetic */ class qvbM3 extends igZqu implements dLG4I {
         return rHta768t;
     }
 }
+

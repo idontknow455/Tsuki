@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.app.Activity;
 import android.app.ActivityManager;
@@ -1476,7 +1476,7 @@ public class yhKfRoIU implements hFrXrc7c, l3RCqHWn, RujTb, MQJI7Wx {
                     Gs0LuPN gs0LuPN5 = new Gs0LuPN();
                     Gs0LuPN gs0LuPN6 = new Gs0LuPN();
                     gs0LuPN6.v1apS("2.0", AssetCacheDbHelper.AssetCacheEntry.COLUMN_NAME_VERSION);
-                    gs0LuPN6.v1apS("Keyflow mesh import", "generator");
+                    gs0LuPN6.v1apS("Tsuki mesh import", "generator");
                     gs0LuPN5.v1apS(gs0LuPN6, AssetCacheDbHelper.AssetCacheEntry.COLUMN_NAME_ASSET);
                     gs0LuPN5.f6rOkeW.put("scene", 0);
                     owCtUf owctuf4 = new owCtUf();
@@ -4600,3 +4600,4 @@ public class yhKfRoIU implements hFrXrc7c, l3RCqHWn, RujTb, MQJI7Wx {
                     return 2;
                 }
             }
+

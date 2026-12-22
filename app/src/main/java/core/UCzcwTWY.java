@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class UCzcwTWY extends igZqu implements OeH2scV0n {
     public final /* synthetic */ bcOBOeMNL BeCsUfuE;
@@ -25,7 +25,7 @@ public final /* synthetic */ class UCzcwTWY extends igZqu implements OeH2scV0n {
     public final /* synthetic */ jAL4kp1Rj wG8XtF;
 
     public UCzcwTWY(ku1nCC8J ku1ncc8j, lUkJhQ0h lukjhq0h, bcOBOeMNL bcoboemnl, bcOBOeMNL bcoboemnl2, jAL4kp1Rj jal4kp1rj, t5tKsKVF0 t5tkskvf0, jAL4kp1Rj jal4kp1rj2, jAL4kp1Rj jal4kp1rj3, jAL4kp1Rj jal4kp1rj4, jAL4kp1Rj jal4kp1rj5, jAL4kp1Rj jal4kp1rj6, jAL4kp1Rj jal4kp1rj7, ku1nCC8J ku1ncc8j2, BiWD0 biWD0, N1fObMQ n1fObMQ, LeA3oG leA3oG, jAL4kp1Rj jal4kp1rj8, j7erPF j7erpf, bcOBOeMNL bcoboemnl3, bcOBOeMNL bcoboemnl4, bcOBOeMNL bcoboemnl5, bcOBOeMNL bcoboemnl6) {
-        super(0, VVuLd.class, "applyEdit3D", "EditorScreenContent$applyEdit3D(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/ui/screens/editor/EditorHistory;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Lcom/angkin/keyflow/engine/TransformValueStore;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/engine/KeyframeStore;Lcom/angkin/keyflow/engine/ExpressionStore;Lcom/angkin/keyflow/engine/EffectStore;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/MutableFloatState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V", 0);
+        super(0, VVuLd.class, "applyEdit3D", "EditorScreenContent$applyEdit3D(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/ui/screens/editor/EditorHistory;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Lcom/tsuki/tsuki/engine/TransformValueStore;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/engine/KeyframeStore;Lcom/tsuki/tsuki/engine/ExpressionStore;Lcom/tsuki/tsuki/engine/EffectStore;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Landroidx/compose/runtime/MutableFloatState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;)V", 0);
         this.VqSO4Lt = ku1ncc8j;
         this.qLct9R1Ik = lukjhq0h;
         this.rj2oTU = bcoboemnl;
@@ -56,3 +56,4 @@ public final /* synthetic */ class UCzcwTWY extends igZqu implements OeH2scV0n {
         return RHta768t.f6rOkeW;
     }
 }
+

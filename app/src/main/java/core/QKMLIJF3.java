@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.io.File;
 import java.io.RandomAccessFile;
@@ -65,7 +65,7 @@ public final class QKMLIJF3 implements VyuNBw, A77b6Fzh {
         try {
             gUo9vfan guo9vfanRj2oTU = P7QN3tBz.rj2oTU(guo9vfan, f);
             if (kpF3wsvz.efpUr(guo9vfanRj2oTU.ezDzCv6, "glb") || guo9vfanRj2oTU.O6GpiiET != null) {
-                WS0kg wS0kgABtCvv = lw0.ABtCvv(guo9vfanRj2oTU, this.AAWjF6fH, new aCbh91Rx(1, this, QKMLIJF3.class, "poseStamp", "poseStamp(Ljava/lang/String;)Lcom/angkin/keyflow/model3d/ModelFileStamp;", 0, 0, 0), true);
+                WS0kg wS0kgABtCvv = lw0.ABtCvv(guo9vfanRj2oTU, this.AAWjF6fH, new aCbh91Rx(1, this, QKMLIJF3.class, "poseStamp", "poseStamp(Ljava/lang/String;)Lcom/tsuki/tsuki/model3d/ModelFileStamp;", 0, 0, 0), true);
                 if (wS0kgABtCvv.LyrUgTu == null) {
                     qTFpCLH = rDFDM.f6rOkeW;
                 } else {
@@ -215,7 +215,7 @@ public final class QKMLIJF3 implements VyuNBw, A77b6Fzh {
 
     public final VXsn68o K9OlLG(gUo9vfan guo9vfan) {
         if (HFMOOd6dn(guo9vfan) != null) {
-            WS0kg wS0kgABtCvv = lw0.ABtCvv(guo9vfan, this.AAWjF6fH, new aCbh91Rx(1, enhMgvW.f6rOkeW, enhMgvW.class, "stamp", "stamp(Ljava/lang/String;)Lcom/angkin/keyflow/model3d/ModelFileStamp;", 0, 0, 1), true);
+            WS0kg wS0kgABtCvv = lw0.ABtCvv(guo9vfan, this.AAWjF6fH, new aCbh91Rx(1, enhMgvW.f6rOkeW, enhMgvW.class, "stamp", "stamp(Ljava/lang/String;)Lcom/tsuki/tsuki/model3d/ModelFileStamp;", 0, 0, 1), true);
             VXsn68o vXsn68o = this.LyrUgTu;
             if (vXsn68o != null) {
                 if (!((WS0kg) vXsn68o.ADIKda).equals(wS0kgABtCvv)) {
@@ -450,3 +450,4 @@ public final class QKMLIJF3 implements VyuNBw, A77b6Fzh {
         return null;
     }
 }
+

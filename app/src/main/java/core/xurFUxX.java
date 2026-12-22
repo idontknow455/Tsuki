@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import org.mozilla.javascript.Context;
 import org.mozilla.javascript.ContextFactory;
@@ -28,7 +28,7 @@ public final class xurFUxX extends ContextFactory {
     @Override // org.mozilla.javascript.ContextFactory
     public final void observeInstructionCount(Context context, int i) {
         context.getClass();
-        Object threadLocal = context.getThreadLocal("keyflow.expression.budget");
+        Object threadLocal = context.getThreadLocal("tsuki.expression.budget");
         B8oAV b8oAV = threadLocal instanceof B8oAV ? (B8oAV) threadLocal : null;
         if (b8oAV == null) {
             return;
@@ -50,3 +50,4 @@ public final class xurFUxX extends ContextFactory {
         }
     }
 }
+

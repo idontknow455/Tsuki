@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import com.google.mediapipe.framework.AssetCacheDbHelper;
 import java.util.ArrayList;
@@ -391,7 +391,7 @@ public final class VosXimm {
                 Gs0LuPN gs0LuPN3 = new Gs0LuPN();
                 Gs0LuPN gs0LuPN4 = new Gs0LuPN();
                 gs0LuPN4.v1apS("2.0", AssetCacheDbHelper.AssetCacheEntry.COLUMN_NAME_VERSION);
-                gs0LuPN4.v1apS("Keyflow static pose", "generator");
+                gs0LuPN4.v1apS("Tsuki static pose", "generator");
                 gs0LuPN3.v1apS(gs0LuPN4, AssetCacheDbHelper.AssetCacheEntry.COLUMN_NAME_ASSET);
                 gs0LuPN3.f6rOkeW.put("scene", 0);
                 owCtUf owctuf7 = new owCtUf();
@@ -2412,3 +2412,4 @@ public final class VosXimm {
                         return null;
                     }
                 }
+

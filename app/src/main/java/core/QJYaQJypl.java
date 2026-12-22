@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.app.ActivityManager;
 import android.content.Context;
@@ -99,7 +99,7 @@ public abstract class QJYaQJypl {
             if (objNypfFTf == ss1Var) {
                 context.getClass();
                 Object obj = null;
-                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "keyflow_settings").AAWjF6fH).getString("import_arrangement", null);
+                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "tsuki_settings").AAWjF6fH).getString("import_arrangement", null);
                 JdZMxY.ADIKda.getClass();
                 for (Object obj2 : JdZMxY.yzolvGg) {
                     if (kpF3wsvz.efpUr(((JdZMxY) obj2).name(), string)) {
@@ -1501,7 +1501,7 @@ public abstract class QJYaQJypl {
                                         }
                                         yLL1s yll1s2 = yll1s;
                                         H2ruV h2ruV2 = QZ1oqTZB.f6rOkeW;
-                                        arrayList.add(new UrnQF9PpA(QZ1oqTZB.whjgU(zizyfv.f6rOkeW, str), strConcat, v9PYFr2V.ETXmI(zizyfv.whjgU, " · ", strConcat), yll1s2, oeH2scV0n));
+                                        arrayList.add(new UrnQF9PpA(QZ1oqTZB.whjgU(zizyfv.f6rOkeW, str), strConcat, v9PYFr2V.ETXmI(zizyfv.whjgU, " ﾂｷ ", strConcat), yll1s2, oeH2scV0n));
                                     }
                                     return arrayList;
                                 }
@@ -4459,7 +4459,7 @@ public abstract class QJYaQJypl {
                                             throw null;
                                         }
                                         String strSMTcF = clntcv2m.sMTcF(String.valueOf("xyz".charAt(i)));
-                                        arrayList2.add(new UrnQF9PpA((String) obj, strSMTcF, v9PYFr2V.ETXmI(vkKG5k.UgSSdblux(ary37), " · ", strSMTcF), new yLL1s(-720, 720, 1), oeH2scV0n));
+                                        arrayList2.add(new UrnQF9PpA((String) obj, strSMTcF, v9PYFr2V.ETXmI(vkKG5k.UgSSdblux(ary37), " ﾂｷ ", strSMTcF), new yLL1s(-720, 720, 1), oeH2scV0n));
                                         i = i4;
                                     }
                                     return arrayList2;
@@ -5564,7 +5564,7 @@ public abstract class QJYaQJypl {
                                                 v9PYFr2V.rGxYDgGQl(iHashCode2, a9wpCYS, iHashCode2, b4nhmkOZi2);
                                             }
                                             s6jImW7A.qLct9R1Ik(a9wpCYS, aeKBw8qF.ul9uLJUM, xxxbs8HnbcH2);
-                                            XG3j23Tea.pCMOplmOO(v9PYFr2V.ETXmI(zizyfv3.whjgU, " · ", clntcv2m3.wk4qPw(zizyfv3.ezDzCv6.ordinal())), new LayoutWeightElement(1.0f, true), XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(11), ZSYDwg6.K9OlLG, null, 0L, 0, null, 0.0f, a9wpCYS, 28032, 992);
+                                            XG3j23Tea.pCMOplmOO(v9PYFr2V.ETXmI(zizyfv3.whjgU, " ﾂｷ ", clntcv2m3.wk4qPw(zizyfv3.ezDzCv6.ordinal())), new LayoutWeightElement(1.0f, true), XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(11), ZSYDwg6.K9OlLG, null, 0L, 0, null, 0.0f, a9wpCYS, 28032, 992);
                                             a9wpCYS2 = a9wpCYS;
                                             dlg4i2 = dlg4i;
                                             if (dlg4i2 == null) {
@@ -10655,7 +10655,7 @@ public abstract class QJYaQJypl {
                                         if (objNypfFTf == obj) {
                                             context.getClass();
                                             Object obj2 = null;
-                                            String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "keyflow_settings").AAWjF6fH).getString("replace_media_fit", null);
+                                            String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "tsuki_settings").AAWjF6fH).getString("replace_media_fit", null);
                                             NwgEerz.ADIKda.getClass();
                                             for (Object obj3 : NwgEerz.ETXmI) {
                                                 if (kpF3wsvz.efpUr(((NwgEerz) obj3).name(), string)) {
@@ -11072,3 +11072,4 @@ public abstract class QJYaQJypl {
                                     }
                                 }
                             }
+

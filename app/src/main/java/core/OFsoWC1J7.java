@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.List;
 
@@ -9,7 +9,7 @@ public final /* synthetic */ class OFsoWC1J7 extends igZqu implements dLG4I {
     public final /* synthetic */ List rj2oTU;
 
     public OFsoWC1J7(ku1nCC8J ku1ncc8j, BiWD0 biWD0, long j) {
-        super(1, VVuLd.class, "retimeLaneKeyframes", "EditorScreenContent$retimeLaneKeyframes(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/engine/KeyframeStore;JLjava/util/List;)Z", 0);
+        super(1, VVuLd.class, "retimeLaneKeyframes", "EditorScreenContent$retimeLaneKeyframes(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/engine/KeyframeStore;JLjava/util/List;)Z", 0);
         this.rj2oTU = ku1ncc8j;
         this.rGxYDgGQl = biWD0;
         this.qLct9R1Ik = j;
@@ -40,9 +40,10 @@ public final /* synthetic */ class OFsoWC1J7 extends igZqu implements dLG4I {
     }
 
     public OFsoWC1J7(List list, HsZSY hsZSY, long j) {
-        super(1, VVuLd.class, "keyed", "rawMs$keyed(Ljava/util/List;Lcom/angkin/keyflow/model3d/ModelAnimationSettings;JJ)F", 0);
+        super(1, VVuLd.class, "keyed", "rawMs$keyed(Ljava/util/List;Lcom/tsuki/tsuki/model3d/ModelAnimationSettings;JJ)F", 0);
         this.rj2oTU = list;
         this.rGxYDgGQl = hsZSY;
         this.qLct9R1Ik = j;
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.Intent;
@@ -1508,7 +1508,7 @@ public abstract class lEaEuxc {
             ZrEd35 zrEd35 = ZrEd35.f6rOkeW;
             String packageName = context.getPackageName();
             packageName.getClass();
-            context.startActivity(new Intent("android.intent.action.VIEW", Uri.parse("https://play.google.com/store/account/subscriptions?sku=keyflow_pro&package=".concat(packageName))));
+            context.startActivity(new Intent("android.intent.action.VIEW", Uri.parse("https://play.google.com/store/account/subscriptions?sku=tsuki_pro&package=".concat(packageName))));
         } catch (Throwable unused) {
         }
     }
@@ -1961,7 +1961,7 @@ public abstract class lEaEuxc {
                 yluyeVar = new yluye("%", fValueOf);
             } else if (str3.equals("kfRotate") || str3.equals("kfRotateX") || str3.equals("kfRotateY") || str3.equals("kfRot*")) {
                 i2 = i3;
-                yluyeVar = new yluye("°", fValueOf);
+                yluyeVar = new yluye("ﾂｰ", fValueOf);
             } else {
                 if (str3.equals("time:remap")) {
                     yluyeVar = new yluye("s", Float.valueOf(0.001f));
@@ -1969,10 +1969,10 @@ public abstract class lEaEuxc {
                     yluye yluyeVarPCMOplmOO = QZ1oqTZB.pCMOplmOO(str3);
                     String str4 = yluyeVarPCMOplmOO != null ? (String) yluyeVarPCMOplmOO.AAWjF6fH : null;
                     if (ts0.vm8bbaTX(str3) != null) {
-                        yluyeVar = new yluye("°", fValueOf);
+                        yluyeVar = new yluye("ﾂｰ", fValueOf);
                     } else {
                         i2 = i3;
-                        yluyeVar = kpF3wsvz.efpUr(str4 != null ? FrFCZD.RB9Whqf(str4, '.', str4) : null, "rot") ? new yluye("°", fValueOf) : kpF3wsvz.efpUr(str4, "weight") ? new yluye("%", fValueOf) : new yluye("", fValueOf);
+                        yluyeVar = kpF3wsvz.efpUr(str4 != null ? FrFCZD.RB9Whqf(str4, '.', str4) : null, "rot") ? new yluye("ﾂｰ", fValueOf) : kpF3wsvz.efpUr(str4, "weight") ? new yluye("%", fValueOf) : new yluye("", fValueOf);
                     }
                 }
                 i2 = i3;
@@ -1990,7 +1990,7 @@ public abstract class lEaEuxc {
                 }
             }
             oeH2scV0n2 = oeH2scV0n;
-            b22.UgSSdblux(new FPKWETiy(jpjvkWhjgU, dlg4i, fUhKhm3qDn, BVWVeKmIb.RB9Whqf(arrayList, " · ", null, null, null, 62), new UoL0jgaR(list, iW1oFEcp8, j, str5, fFloatValue, str3.equals("time:remap"), list2, dlg4i3), dlg4i2), oeH2scV0n2, xxxbs9, a9wpCYS, (i2 >> 21) & 1008);
+            b22.UgSSdblux(new FPKWETiy(jpjvkWhjgU, dlg4i, fUhKhm3qDn, BVWVeKmIb.RB9Whqf(arrayList, " ﾂｷ ", null, null, null, 62), new UoL0jgaR(list, iW1oFEcp8, j, str5, fFloatValue, str3.equals("time:remap"), list2, dlg4i3), dlg4i2), oeH2scV0n2, xxxbs9, a9wpCYS, (i2 >> 21) & 1008);
         } else {
             oeH2scV0n2 = oeH2scV0n;
             xxxbs9 = xxxbs8;
@@ -3095,3 +3095,4 @@ public abstract class lEaEuxc {
         ku1ncc8j.set(i, wrznDVW.whjgU((wrznDVW) ku1ncc8j.get(i), null, null, null, kg2B870dM.udFZ2CUi(bR5hKZl9, arrayList), null, null, 0L, 0L, null, null, false, false, false, null, null, null, null, null, false, null, 2097143));
     }
 }
+

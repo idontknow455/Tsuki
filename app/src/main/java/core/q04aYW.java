@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.opengl.GLES20;
 import android.os.SystemClock;
@@ -12392,7 +12392,7 @@ public final class q04aYW implements AutoCloseable {
     }
 
     public final WS0kg lfEweIeJ(gUo9vfan guo9vfan, boolean z) {
-        return lw0.ABtCvv(guo9vfan, this.QVd7WzeM, new SLua6ZE(1, enhMgvW.f6rOkeW, enhMgvW.class, "stamp", "stamp(Ljava/lang/String;)Lcom/angkin/keyflow/model3d/ModelFileStamp;", 0, 0, 28), z && ((VJErO4) this.JYycKj.getValue()).f6rOkeW == e1tzrtY.ADIKda);
+        return lw0.ABtCvv(guo9vfan, this.QVd7WzeM, new SLua6ZE(1, enhMgvW.f6rOkeW, enhMgvW.class, "stamp", "stamp(Ljava/lang/String;)Lcom/tsuki/tsuki/model3d/ModelFileStamp;", 0, 0, 28), z && ((VJErO4) this.JYycKj.getValue()).f6rOkeW == e1tzrtY.ADIKda);
     }
 
     public final LPY1tlpd nccOKIk2y(DPBdyMu dPBdyMu, int i, int i2, BC2Y2x bC2Y2x, HashMap map, boolean z, jled6n jled6nVar, float[] fArr, float[] fArr2) throws Throwable {
@@ -13799,3 +13799,4 @@ public final class q04aYW implements AutoCloseable {
         return gsv5u2;
     }
 }
+

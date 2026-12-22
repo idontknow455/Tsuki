@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -123,7 +123,7 @@ public final /* synthetic */ class W8FEgu implements dLG4I {
                 ov6mvb.getClass();
                 r3.setValue(ov6mvb);
                 context.getClass();
-                ODfsaj oDfsajUdFZ2CUi = merbN6e.udFZ2CUi(context, "keyflow_settings");
+                ODfsaj oDfsajUdFZ2CUi = merbN6e.udFZ2CUi(context, "tsuki_settings");
                 if (ov6mvb.equals(oV6mVb.ezDzCv6)) {
                     ((SharedPreferences) oDfsajUdFZ2CUi.AAWjF6fH).edit().remove("export_bitrate").apply();
                 } else {
@@ -141,14 +141,14 @@ public final /* synthetic */ class W8FEgu implements dLG4I {
                 nwgEerz.getClass();
                 r3.setValue(nwgEerz);
                 context.getClass();
-                merbN6e.udFZ2CUi(context, "keyflow_settings").wZgCypW("replace_media_fit", nwgEerz.name());
+                merbN6e.udFZ2CUi(context, "tsuki_settings").wZgCypW("replace_media_fit", nwgEerz.name());
                 break;
             case 25:
                 JdZMxY jdZMxY = (JdZMxY) obj;
                 jdZMxY.getClass();
                 r3.setValue(jdZMxY);
                 context.getClass();
-                merbN6e.udFZ2CUi(context, "keyflow_settings").wZgCypW("import_arrangement", jdZMxY.name());
+                merbN6e.udFZ2CUi(context, "tsuki_settings").wZgCypW("import_arrangement", jdZMxY.name());
                 break;
             default:
                 s1O9w6Ua s1o9w6ua = (s1O9w6Ua) obj;
@@ -170,3 +170,4 @@ public final /* synthetic */ class W8FEgu implements dLG4I {
         return rHta768t;
     }
 }
+

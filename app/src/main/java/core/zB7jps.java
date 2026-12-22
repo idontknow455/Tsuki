@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.Map;
 
@@ -12,7 +12,7 @@ public final /* synthetic */ class zB7jps extends igZqu implements dLG4I {
     public final /* synthetic */ boolean v1apS;
 
     public zB7jps(q04aYW q04ayw, int i, int i2, BC2Y2x bC2Y2x, Map map, boolean z, xFIPftT xfipftt) {
-        super(1, VVuLd.class, "draw", "renderMotionBlur$draw(Lcom/angkin/keyflow/gl/model3d/ModelPreviewRenderer;IILcom/angkin/keyflow/model3d/ModelFrameSpace;Ljava/util/Map;ZLkotlin/jvm/internal/Ref$IntRef;Lcom/angkin/keyflow/model3d/ModelMotionBlur$Frame;)Lcom/angkin/keyflow/model3d/ProjectedLayerTexture;", 0);
+        super(1, VVuLd.class, "draw", "renderMotionBlur$draw(Lcom/tsuki/tsuki/gl/model3d/ModelPreviewRenderer;IILcom/tsuki/tsuki/model3d/ModelFrameSpace;Ljava/util/Map;ZLkotlin/jvm/internal/Ref$IntRef;Lcom/tsuki/tsuki/model3d/ModelMotionBlur$Frame;)Lcom/tsuki/tsuki/model3d/ProjectedLayerTexture;", 0);
         this.VqSO4Lt = q04ayw;
         this.qLct9R1Ik = i;
         this.rj2oTU = i2;
@@ -32,3 +32,4 @@ public final /* synthetic */ class zB7jps extends igZqu implements dLG4I {
         return q04aYW.LjzdkTaiR(this.VqSO4Lt, guo9vfan, fArr, this.qLct9R1Ik, this.rj2oTU, bC2Y2x.whjgU, bC2Y2x.ezDzCv6, bC2Y2x.ul9uLJUM, bC2Y2x.l844Z, dPBdyMu.ul9uLJUM, this.O6GpiiET, this.v1apS, dPBdyMu.ezDzCv6, dPBdyMu.l844Z, dPBdyMu.UgSSdblux, this.LjzdkTaiR.ADIKda, null, false, 98304);
     }
 }
+

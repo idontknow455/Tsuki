@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.app.ActivityManager;
 import android.content.Context;
@@ -330,7 +330,7 @@ public final class XOotBw {
             str2.getClass();
             String strReplaceAll = patternCompile.matcher(str2).replaceAll("_");
             strReplaceAll.getClass();
-            String str4 = "KeyflowPreview_" + strReplaceAll + "_" + System.currentTimeMillis() + ".mp4";
+            String str4 = "TsukiPreview_" + strReplaceAll + "_" + System.currentTimeMillis() + ".mp4";
             File cacheDir = context.getCacheDir();
             File file2 = new File(cacheDir, str4);
             PreExportAudioHelper.cleanupOldPreExports(cacheDir, file2);
@@ -689,7 +689,7 @@ public final class XOotBw {
                 str3.getClass();
                 String strReplaceAll = patternCompile.matcher(str3).replaceAll("_");
                 strReplaceAll.getClass();
-                str5 = "Keyflow_" + strReplaceAll + "_" + System.currentTimeMillis() + ".mp4";
+                str5 = "Tsuki_" + strReplaceAll + "_" + System.currentTimeMillis() + ".mp4";
                 File cacheDir = context3.getCacheDir();
                 file = new File(cacheDir, str5);
                 ExportCacheManager.attachSessionFile(cacheDir, file);
@@ -773,7 +773,7 @@ public final class XOotBw {
                                     if (dValueOf != null) {
                                         dDoubleValue = dValueOf.doubleValue();
                                         if (jElapsedRealtime > j) {
-                                            context4.getSharedPreferences("keyflow_export_speed", 0).edit().putString(str7, "v1|" + dDoubleValue + "|" + jElapsedRealtime).apply();
+                                            context4.getSharedPreferences("tsuki_export_speed", 0).edit().putString(str7, "v1|" + dDoubleValue + "|" + jElapsedRealtime).apply();
                                         }
                                     }
                                     if (hObstNi4 != null) {
@@ -936,7 +936,7 @@ public final class XOotBw {
                             dDoubleValue = dValueOf.doubleValue();
                             if (jElapsedRealtime > j) {
                                 try {
-                                    context4.getSharedPreferences("keyflow_export_speed", 0).edit().putString(str7, "v1|" + dDoubleValue + "|" + jElapsedRealtime).apply();
+                                    context4.getSharedPreferences("tsuki_export_speed", 0).edit().putString(str7, "v1|" + dDoubleValue + "|" + jElapsedRealtime).apply();
                                 } catch (Throwable unused5) {
                                 }
                             }
@@ -1074,7 +1074,7 @@ public final class XOotBw {
             str3.getClass();
             String strReplaceAll2 = patternCompile2.matcher(str3).replaceAll("_");
             strReplaceAll2.getClass();
-            str5 = "Keyflow_" + strReplaceAll2 + "_" + System.currentTimeMillis() + ".mp4";
+            str5 = "Tsuki_" + strReplaceAll2 + "_" + System.currentTimeMillis() + ".mp4";
             File cacheDir2 = context3.getCacheDir();
             file = new File(cacheDir2, str5);
             ExportCacheManager.attachSessionFile(cacheDir2, file);
@@ -1153,7 +1153,7 @@ public final class XOotBw {
             if (dValueOf != null) {
                 dDoubleValue = dValueOf.doubleValue();
                 if (jElapsedRealtime > j) {
-                    context4.getSharedPreferences("keyflow_export_speed", 0).edit().putString(str7, "v1|" + dDoubleValue + "|" + jElapsedRealtime).apply();
+                    context4.getSharedPreferences("tsuki_export_speed", 0).edit().putString(str7, "v1|" + dDoubleValue + "|" + jElapsedRealtime).apply();
                 }
             }
             if (hObstNi4 != null) {
@@ -1293,7 +1293,7 @@ public final class XOotBw {
                 str3.getClass();
                 String strReplaceAll = patternCompile.matcher(str3).replaceAll("_");
                 strReplaceAll.getClass();
-                str4 = "Keyflow_" + strReplaceAll + "_" + System.currentTimeMillis() + ".png";
+                str4 = "Tsuki_" + strReplaceAll + "_" + System.currentTimeMillis() + ".png";
                 file = new File(context2.getCacheDir(), str4);
                 executorServiceNewSingleThreadExecutor = Executors.newSingleThreadExecutor();
                 executorServiceNewSingleThreadExecutor.getClass();
@@ -1585,7 +1585,7 @@ public final class XOotBw {
             str3.getClass();
             String strReplaceAll2 = patternCompile2.matcher(str3).replaceAll("_");
             strReplaceAll2.getClass();
-            str4 = "Keyflow_" + strReplaceAll2 + "_" + System.currentTimeMillis() + ".png";
+            str4 = "Tsuki_" + strReplaceAll2 + "_" + System.currentTimeMillis() + ".png";
             file = new File(context2.getCacheDir(), str4);
             executorServiceNewSingleThreadExecutor = Executors.newSingleThreadExecutor();
             executorServiceNewSingleThreadExecutor.getClass();
@@ -1671,3 +1671,4 @@ public final class XOotBw {
         return new DgRr5w(new zB4Pml1Uz("", ""));
     }
 }
+

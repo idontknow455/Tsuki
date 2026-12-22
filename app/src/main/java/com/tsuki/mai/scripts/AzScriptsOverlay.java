@@ -1,4 +1,4 @@
-package com.tsuki.mai.scripts;
+﻿package com.tsuki.mai.scripts;
 
 import android.R;
 import android.app.Activity;
@@ -90,7 +90,7 @@ public final class AzScriptsOverlay {
     private final Runnable idleFadeRunnable = new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda24
         @Override // java.lang.Runnable
         public final void run() {
-            AzScriptsOverlay.this.m143lambda$new$7$comallukaTsukixscriptsAzScriptsOverlay();
+            AzScriptsOverlay.this.m143lambda$new$7$comtsukiTsukixscriptsAzScriptsOverlay();
         }
     };
     private final Runnable hideToastRunnable = new RunnableC01491();
@@ -393,7 +393,7 @@ public final class AzScriptsOverlay {
         }
     }
 
-    /* synthetic */ void m143lambda$new$7$comallukaTsukixscriptsAzScriptsOverlay() {
+    /* synthetic */ void m143lambda$new$7$comtsukiTsukixscriptsAzScriptsOverlay() {
         if (!this.panelOpen && this.edgeBar != null) {
             this.edgeBar.animate().alpha(0.45f).setDuration(200L).start();
         }
@@ -409,13 +409,13 @@ public final class AzScriptsOverlay {
                 AzScriptsOverlay.this.toastView.animate().alpha(0.0f).translationY(AzScriptsOverlay.dpF(AzScriptsOverlay.this.f25dm, 10.0f)).setDuration(170L).withEndAction(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$1$$ExternalSyntheticLambda0
                     @Override // java.lang.Runnable
                     public final void run() {
-                        RunnableC01491.this.m144lambda$run$0$comallukaTsukixscriptsAzScriptsOverlay$1();
+                        RunnableC01491.this.m144lambda$run$0$comtsukiTsukixscriptsAzScriptsOverlay$1();
                     }
                 }).start();
             }
         }
 
-        /* synthetic */ void m144lambda$run$0$comallukaTsukixscriptsAzScriptsOverlay$1() {
+        /* synthetic */ void m144lambda$run$0$comtsukiTsukixscriptsAzScriptsOverlay$1() {
             if (AzScriptsOverlay.this.toastView != null) {
                 AzScriptsOverlay.this.toastView.setVisibility(8);
             }
@@ -448,12 +448,12 @@ public final class AzScriptsOverlay {
         this.rootOverlay.post(new Runnable() { // from class: com.tsuki.mai.scripts.AzScriptsOverlay$$ExternalSyntheticLambda20
             @Override // java.lang.Runnable
             public final void run() {
-                AzScriptsOverlay.this.m142lambda$attach$8$comallukaTsukixscriptsAzScriptsOverlay();
+                AzScriptsOverlay.this.m142lambda$attach$8$comtsukiTsukixscriptsAzScriptsOverlay();
             }
         });
     }
 
-    /* synthetic */ void m142lambda$attach$8$comallukaTsukixscriptsAzScriptsOverlay() {
+    /* synthetic */ void m142lambda$attach$8$comtsukiTsukixscriptsAzScriptsOverlay() {
         positionOverlayElements();
         resetIdleTimer();
     }
@@ -1468,7 +1468,7 @@ public final class AzScriptsOverlay {
         this.feedContent.removeAllViews();
         LinearLayout linearLayoutBuildM3Card = buildM3Card(activity, this.f25dm, this.theme, "Trust Script");
         TextView textView = new TextView(activity);
-        textView.setText("By " + scriptInfo.author + " · v" + scriptInfo.version + "\nRuns in sandbox with 1-tap undo.");
+        textView.setText("By " + scriptInfo.author + " ﾂｷ v" + scriptInfo.version + "\nRuns in sandbox with 1-tap undo.");
         textView.setTextColor(this.theme.onSurfaceVariant);
         textView.setTextSize(2, 10.5f);
         linearLayoutBuildM3Card.addView(textView);
@@ -2797,3 +2797,4 @@ public final class AzScriptsOverlay {
         }
     }
 }
+

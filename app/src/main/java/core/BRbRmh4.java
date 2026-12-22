@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.media.AudioAttributes;
@@ -125,7 +125,7 @@ public final class BRbRmh4 {
             zDpElX zdpelx = new zDpElX(this);
             zdpelx.start();
             this.pCMOplmOO = zdpelx;
-            Thread thread = new Thread(new lLZOWzJQI(16, this), "keyflow-audio-mix");
+            Thread thread = new Thread(new lLZOWzJQI(16, this), "tsuki-audio-mix");
             thread.setDaemon(true);
             thread.start();
             this.HFMOOd6dn = thread;
@@ -998,3 +998,4 @@ public final class BRbRmh4 {
         throw new UnsupportedOperationException("Not implemented):void");
     }
 }
+

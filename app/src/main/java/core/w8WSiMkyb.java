@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class w8WSiMkyb extends igZqu implements dLG4I {
     public final /* synthetic */ bcOBOeMNL LjzdkTaiR;
@@ -13,7 +13,7 @@ public final /* synthetic */ class w8WSiMkyb extends igZqu implements dLG4I {
     public final /* synthetic */ lxAbHO9 v1apS;
 
     public w8WSiMkyb(String str, clnTCv2M clntcv2m, umLoksz umloksz, bcOBOeMNL bcoboemnl, AQxJ86p36 aQxJ86p36, lxAbHO9 lxabho9, bcOBOeMNL bcoboemnl2, bcOBOeMNL bcoboemnl3, bcOBOeMNL bcoboemnl4, Float f) {
-        super(1, VVuLd.class, "create", "Edit3DHandlesPane$create(Ljava/lang/String;Lcom/angkin/keyflow/i18n/Strings;Lkotlinx/coroutines/CoroutineScope;Landroidx/compose/runtime/MutableState;Lcom/angkin/keyflow/model3d/ModelRig;Lcom/angkin/keyflow/ui/screens/editor/edit3d/Edit3DHandleUi;Landroidx/compose/runtime/State;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/State;Ljava/lang/Float;Lcom/angkin/keyflow/model3d/ModelHandleKind;)V", 0);
+        super(1, VVuLd.class, "create", "Edit3DHandlesPane$create(Ljava/lang/String;Lcom/tsuki/tsuki/i18n/Strings;Lkotlinx/coroutines/CoroutineScope;Landroidx/compose/runtime/MutableState;Lcom/tsuki/tsuki/model3d/ModelRig;Lcom/tsuki/tsuki/ui/screens/editor/edit3d/Edit3DHandleUi;Landroidx/compose/runtime/State;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/State;Ljava/lang/Float;Lcom/tsuki/tsuki/model3d/ModelHandleKind;)V", 0);
         this.VqSO4Lt = str;
         this.qLct9R1Ik = clntcv2m;
         this.rj2oTU = umloksz;
@@ -59,3 +59,4 @@ public final /* synthetic */ class w8WSiMkyb extends igZqu implements dLG4I {
         return RHta768t.f6rOkeW;
     }
 }
+

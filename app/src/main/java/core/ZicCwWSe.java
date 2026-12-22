@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.R;
 import android.app.Activity;
@@ -423,7 +423,7 @@ public final class ZicCwWSe implements OeH2scV0n {
                     ThemeColorManager.GNJJJSAf = true;
                     try {
                         Context contextB41aE3Xw6x = ThemeColorManager.b41aE3Xw6x(activity2);
-                        if (contextB41aE3Xw6x != null && (sharedPreferences = contextB41aE3Xw6x.getSharedPreferences("keyflow_settings", 0)) != null && (editorEdit = sharedPreferences.edit()) != null && (editorPutInt = editorEdit.putInt("Tsuki_primary_color_rgb", iHSVToColor)) != null) {
+                        if (contextB41aE3Xw6x != null && (sharedPreferences = contextB41aE3Xw6x.getSharedPreferences("tsuki_settings", 0)) != null && (editorEdit = sharedPreferences.edit()) != null && (editorPutInt = editorEdit.putInt("Tsuki_primary_color_rgb", iHSVToColor)) != null) {
                             editorPutInt.commit();
                         }
                     } catch (Throwable unused2) {
@@ -454,3 +454,4 @@ public final class ZicCwWSe implements OeH2scV0n {
         return RHta768t.f6rOkeW;
     }
 }
+

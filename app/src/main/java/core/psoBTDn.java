@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -1232,7 +1232,7 @@ public final class psoBTDn {
     public final HashMap ADIKda(Map map) {
         aCbh91Rx acbh91rx = new aCbh91Rx(1, this, psoBTDn.class, "parentOf", "parentOf(Ljava/lang/String;)Ljava/lang/String;", 0, 0, 8);
         aCbh91Rx acbh91rx2 = new aCbh91Rx(1, this, psoBTDn.class, "boundsOf", "boundsOf(Ljava/lang/String;)Lkotlin/Pair;", 0, 0, 9);
-        aCbh91Rx acbh91rx3 = new aCbh91Rx(1, this, psoBTDn.class, "pivotOf", "pivotOf(Ljava/lang/String;)Lcom/angkin/keyflow/model/Pivot;", 0, 0, 10);
+        aCbh91Rx acbh91rx3 = new aCbh91Rx(1, this, psoBTDn.class, "pivotOf", "pivotOf(Ljava/lang/String;)Lcom/tsuki/tsuki/model/Pivot;", 0, 0, 10);
         aCbh91Rx acbh91rx4 = new aCbh91Rx(1, this, psoBTDn.class, "isFlat", "isFlat(Ljava/lang/String;)Z", 0, 0, 11);
         HashMap map2 = new HashMap(map.size());
         HashSet hashSet = new HashSet();
@@ -1365,3 +1365,4 @@ public final class psoBTDn {
         return arrayList;
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -914,7 +914,7 @@ public abstract class AbstractC0972t4 {
             if (iobgjo == null || (str = iobgjo.whjgU) == null) {
                 String str3 = vvbycvmfl.ul9uLJUM;
                 String str4 = vvbycvmfl.l844Z;
-                strETXmI = str3 != null ? v9PYFr2V.ETXmI(str4, " · ", str3) : str4;
+                strETXmI = str3 != null ? v9PYFr2V.ETXmI(str4, " ﾂｷ ", str3) : str4;
             } else {
                 strETXmI = str;
             }
@@ -1063,7 +1063,7 @@ public abstract class AbstractC0972t4 {
         Object qTFpCLH;
         String strDVehOvVpO;
         context.getClass();
-        SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("keyflow_access", 0);
+        SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("tsuki_access", 0);
         WuJrK wuJrK = null;
         String string2 = sharedPreferences.getString("code", null);
         String strRB9Whqf = "";
@@ -1103,7 +1103,7 @@ public abstract class AbstractC0972t4 {
         upperCase.getClass();
         if (upperCase.length() != 0) {
             MessageDigest messageDigest2 = MessageDigest.getInstance("SHA-256");
-            byte[] bytes2 = "keyflow.report.v1".concat(upperCase).getBytes(ePEtAg9.f6rOkeW);
+            byte[] bytes2 = "tsuki.report.v1".concat(upperCase).getBytes(ePEtAg9.f6rOkeW);
             bytes2.getClass();
             byte[] bArrDigest2 = messageDigest2.digest(bytes2);
             bArrDigest2.getClass();
@@ -1413,3 +1413,4 @@ public abstract class AbstractC0972t4 {
         return pKZt48WhjgU;
     }
 }
+

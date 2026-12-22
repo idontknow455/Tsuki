@@ -1,16 +1,16 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class lXGWbV0 extends igZqu implements dLG4I {
     public final /* synthetic */ int VqSO4Lt;
     public final /* synthetic */ clnTCv2M qLct9R1Ik;
 
     public lXGWbV0(int i, clnTCv2M clntcv2m) {
-        super(1, VVuLd.class, "positionName", "TextStrokeShapeRows$positionName(Lcom/angkin/keyflow/i18n/Strings;Lcom/angkin/keyflow/model/TextStrokePosition;)Ljava/lang/String;", 0);
+        super(1, VVuLd.class, "positionName", "TextStrokeShapeRows$positionName(Lcom/tsuki/tsuki/i18n/Strings;Lcom/tsuki/tsuki/model/TextStrokePosition;)Ljava/lang/String;", 0);
         this.VqSO4Lt = i;
         switch (i) {
             case 1:
                 this.qLct9R1Ik = clntcv2m;
-                super(1, VVuLd.class, "joinName", "TextStrokeShapeRows$joinName(Lcom/angkin/keyflow/i18n/Strings;Lcom/angkin/keyflow/model/TextStrokeJoin;)Ljava/lang/String;", 0);
+                super(1, VVuLd.class, "joinName", "TextStrokeShapeRows$joinName(Lcom/tsuki/tsuki/i18n/Strings;Lcom/tsuki/tsuki/model/TextStrokeJoin;)Ljava/lang/String;", 0);
                 break;
             default:
                 this.qLct9R1Ik = clntcv2m;
@@ -34,3 +34,4 @@ public final /* synthetic */ class lXGWbV0 extends igZqu implements dLG4I {
         }
     }
 }
+

@@ -1,4 +1,4 @@
-package com.tsuki.mai.ui;
+﻿package com.tsuki.mai.ui;
 
 import android.app.Activity;
 import android.content.Context;
@@ -234,7 +234,7 @@ public final class ThemeColorManager {
         SharedPreferences sharedPreferences;
         try {
             Context contextB41aE3Xw6x = b41aE3Xw6x(context);
-            if (contextB41aE3Xw6x != null && (sharedPreferences = contextB41aE3Xw6x.getSharedPreferences("keyflow_settings", 0)) != null && sharedPreferences.contains("Tsuki_primary_color_rgb")) {
+            if (contextB41aE3Xw6x != null && (sharedPreferences = contextB41aE3Xw6x.getSharedPreferences("tsuki_settings", 0)) != null && sharedPreferences.contains("Tsuki_primary_color_rgb")) {
                 return sharedPreferences.getInt("Tsuki_primary_color_rgb", -1) | (-16777216);
             }
         } catch (Throwable unused) {
@@ -585,7 +585,7 @@ public final class ThemeColorManager {
         }
     }
 
-    public static final long getFixedKeyflowGreenComposeColor() {
+    public static final long getFixedTsukiGreenComposeColor() {
         return Pklcmu2(-14829228);
     }
 
@@ -797,3 +797,4 @@ public final class ThemeColorManager {
         }
     }
 }
+

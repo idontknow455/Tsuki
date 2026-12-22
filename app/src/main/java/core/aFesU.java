@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.ArrayList;
 import java.util.ListIterator;
@@ -12,7 +12,7 @@ public final /* synthetic */ class aFesU extends igZqu implements dLG4I {
     public final /* synthetic */ bcOBOeMNL v1apS;
 
     public aFesU(ku1nCC8J ku1ncc8j, jAL4kp1Rj jal4kp1rj, r6tv99dhV r6tv99dhv, jAL4kp1Rj jal4kp1rj2, long j, bcOBOeMNL bcoboemnl) {
-        super(1, VVuLd.class, "buildAudioTracks", "EditorScreenContent$buildAudioTracks(Landroidx/compose/runtime/snapshots/SnapshotStateList;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Lcom/angkin/keyflow/engine/StorePropertySource;Landroidx/compose/runtime/snapshots/SnapshotStateMap;JLandroidx/compose/runtime/MutableState;J)Ljava/util/List;", 0);
+        super(1, VVuLd.class, "buildAudioTracks", "EditorScreenContent$buildAudioTracks(Landroidx/compose/runtime/snapshots/SnapshotStateList;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Lcom/tsuki/tsuki/engine/StorePropertySource;Landroidx/compose/runtime/snapshots/SnapshotStateMap;JLandroidx/compose/runtime/MutableState;J)Ljava/util/List;", 0);
         this.VqSO4Lt = ku1ncc8j;
         this.qLct9R1Ik = jal4kp1rj;
         this.rj2oTU = r6tv99dhv;
@@ -105,3 +105,4 @@ public final /* synthetic */ class aFesU extends igZqu implements dLG4I {
         }
     }
 }
+

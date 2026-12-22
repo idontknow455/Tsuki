@@ -1,4 +1,4 @@
-package com.tsuki.mai.export;
+﻿package com.tsuki.mai.export;
 
 import android.content.Context;
 import java.io.ByteArrayOutputStream;
@@ -322,7 +322,7 @@ public final class ExportCacheManager {
             if (file3 != null && file3.isFile()) {
                 String name = file3.getName();
                 String absolutePath2 = file3.getAbsolutePath();
-                if (!SpeIa36AK.GNJJJSAf(absolutePath2, absolutePath) && !concurrentHashMap.containsKey(absolutePath2) && ((DtCPkAhvHS.Zzys6L4(name, "Keyflow_") && name.endsWith(".mp4")) || (DtCPkAhvHS.Zzys6L4(name, "mux_Keyflow_") && name.endsWith(".mp4")))) {
+                if (!SpeIa36AK.GNJJJSAf(absolutePath2, absolutePath) && !concurrentHashMap.containsKey(absolutePath2) && ((DtCPkAhvHS.Zzys6L4(name, "Tsuki_") && name.endsWith(".mp4")) || (DtCPkAhvHS.Zzys6L4(name, "mux_Tsuki_") && name.endsWith(".mp4")))) {
                     file3.delete();
                 }
             }
@@ -637,3 +637,4 @@ public final class ExportCacheManager {
         }
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.app.Activity;
 import android.content.Context;
@@ -130,7 +130,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
     }
 
     public static String EdgpIq(Context context, Thread thread, Throwable th) {
-        StringBuilder sb = new StringBuilder("--- Keyflow crash report ---\n");
+        StringBuilder sb = new StringBuilder("--- Tsuki crash report ---\n");
         String str = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(new Date());
         str.getClass();
         sb.append(str);
@@ -3234,9 +3234,9 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
         String str;
         context.getClass();
         StringBuilder sb = new StringBuilder();
-        String str2 = "Keyflow";
+        String str2 = "Tsuki";
         if (z && ((Boolean) pQcyLM.f6rOkeW.getValue()).booleanValue()) {
-            str2 = "Keyflow NFP";
+            str2 = "Tsuki NFP";
         }
         sb.append(str2 + " " + xc1.ADIKda + " (build " + xc1.AAWjF6fH + ", " + xc1.QVd7WzeM + ")");
         sb.append('\n');
@@ -3267,7 +3267,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
         if (czmlhntr != null) {
             int i = czmlhntr.l844Z;
             if (i != czmlhntr.ezDzCv6) {
-                str = " → " + i + " dpi (UI ×" + String.format(Locale.ROOT, "%.2f", Arrays.copyOf(new Object[]{Float.valueOf(czmlhntr.whjgU)}, 1)) + ")";
+                str = " 竊・" + i + " dpi (UI ﾃ・ + String.format(Locale.ROOT, "%.2f", Arrays.copyOf(new Object[]{Float.valueOf(czmlhntr.whjgU)}, 1)) + ")";
             } else {
                 str = "";
             }
@@ -4283,3 +4283,4 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
         return ((QM13DLl5f) zsGXTw2sM.yzolvGg).AAWjF6fH(i);
     }
 }
+

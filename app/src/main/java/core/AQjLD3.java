@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.ListIterator;
 
@@ -7,7 +7,7 @@ public final /* synthetic */ class AQjLD3 extends igZqu implements OeH2scV0n {
     public final /* synthetic */ String qLct9R1Ik;
 
     public AQjLD3(ku1nCC8J ku1ncc8j, String str) {
-        super(0, VVuLd.class, "storedPath", "EditorScreenContent$lambda$2210$PathEditPanelSection$storedPath(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;)Lcom/angkin/keyflow/model/LayerContent$VectorPath;", 0);
+        super(0, VVuLd.class, "storedPath", "EditorScreenContent$lambda$2210$PathEditPanelSection$storedPath(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;)Lcom/tsuki/tsuki/model/LayerContent$VectorPath;", 0);
         this.VqSO4Lt = ku1ncc8j;
         this.qLct9R1Ik = str;
     }
@@ -29,3 +29,4 @@ public final /* synthetic */ class AQjLD3 extends igZqu implements OeH2scV0n {
         return (I3SCFW) bR5hKZl9;
     }
 }
+

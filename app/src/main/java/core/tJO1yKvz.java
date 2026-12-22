@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -84,7 +84,7 @@ public final class tJO1yKvz extends ml5g8EE implements HZG6iE9 {
                 }
                 ArrayList arrayList = new ArrayList();
                 for (Object obj4 : iterable) {
-                    if (((PxXg4w) obj4).f6rOkeW().contains("keyflow_pro")) {
+                    if (((PxXg4w) obj4).f6rOkeW().contains("tsuki_pro")) {
                         arrayList.add(obj4);
                     }
                 }
@@ -272,3 +272,4 @@ public final class tJO1yKvz extends ml5g8EE implements HZG6iE9 {
         this.yzolvGg = list;
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.List;
 import java.util.Locale;
@@ -17,7 +17,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String AAWjF6fH = "Writes a key on every frame for this chain's bones over the layer's length, then turns its physics off. Undo brings it back.";
     public static final String QVd7WzeM = "Cannot bake: too many keys, or the skeleton is not ready.";
     public static final String ETXmI = "Something changed while baking. Bake again.";
-    public static final String yzolvGg = "Calculating physics…";
+    public static final String yzolvGg = "Calculating physics窶ｦ";
     public static final String LyrUgTu = "The viewport shows physics while this pane is open; other panes show only the pose you key. Physics plays from the layer's start, so it looks the same in the editor and the export. Weight can be keyed to switch it in and out. Models that carry physics from the file get their chains on import.";
     public static final String wZgCypW = "Turn";
     public static final String K9OlLG = "Orbit";
@@ -39,7 +39,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String rDKpR1 = "Range";
     public static final String lfEweIeJ = "Value";
     public static final String j8bBm6Bc = "Turn the bones into the pose for this value, then Save.";
-    public static final String Nz1TwXGk = "Save set…";
+    public static final String Nz1TwXGk = "Save set窶ｦ";
     public static final String IexGxNR = "No presets yet.";
     public static final String BeCsUfuE = "Preset name";
     public static final String jFnKp = "This preset could not be loaded.";
@@ -101,9 +101,9 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String jdqpC = "Choose image";
     public static final String xBmcM = "Replace image";
     public static final String WAs82OgJ = "Remove";
-    public static final String mGCpGuKJ = "Loading…";
+    public static final String mGCpGuKJ = "Loading窶ｦ";
     public static final String kpJ6UDC = "This image could not be used.";
-    public static final String pKfbhz1 = "Used as a 360° panorama (2:1 image).";
+    public static final String pKfbhz1 = "Used as a 360ﾂｰ panorama (2:1 image).";
     public static final String SVzd8 = "Used as a photo, mirrored round the model.";
     public static final String tDwmhV29 = "Make the whole model Metal";
     public static final String MknLd6D = "3D";
@@ -146,7 +146,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String cjTGaAf = "Normal";
     public static final String vgWUZteRi = "Sensitive";
     public static final String oJkJtN = "Could not scan source frames. The file or decoder may be unavailable.";
-    public static final String LJVHr = "Keyflow";
+    public static final String LJVHr = "Tsuki";
     public static final String fZaKR2H = "Cancel";
     public static final String czBZ9f = "Delete";
     public static final String YaynioL8 = "Close";
@@ -181,13 +181,13 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String bIrYQZnc = "Too big for a Discord upload. Save it, then send it through Google Drive.";
     public static final String QEqajtNvz = "Include media";
     public static final String aAVitH = "Layers keep their animation, but the video, images and audio will be missing.";
-    public static final String nEZWLFa = "Packaging…";
+    public static final String nEZWLFa = "Packaging窶ｦ";
     public static final String v3ytl = "Share";
     public static final String TgaWQ = "Export failed";
-    public static final String g3Qmkc9 = "Reading project…";
+    public static final String g3Qmkc9 = "Reading project窶ｦ";
     public static final String WEXH8 = "Exported from";
-    public static final String OpqCGLpaz = "That file is not a Keyflow project.";
-    public static final String WNWt17i = "Made by a newer version of Keyflow. Update the app first.";
+    public static final String OpqCGLpaz = "That file is not a Tsuki project.";
+    public static final String WNWt17i = "Made by a newer version of Tsuki. Update the app first.";
     public static final String hI1BdXh = "The project inside could not be read.";
     public static final String mTwSo6MX3 = "Could not read that file.";
     public static final String IBQujCqNK = "Not enough free space on this phone for that project.";
@@ -212,14 +212,14 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String q1hLB4 = "Zoom (%)";
     public static final String oqUbWdr = "Turn on a layer's 3D switch to see it through the camera";
     public static final String mkerS = "Add an audio or video layer for the spectrum to listen to";
-    public static final String Ah6rduia = "This layer's effect is drawn in 3D — the 3D switch stays on";
+    public static final String Ah6rduia = "This layer's effect is drawn in 3D 窶・the 3D switch stays on";
     public static final String u1FG3qB = "Presets";
-    public static final String tPiw8 = "Tap the curve to add a point · drag a point off the grid to remove it";
-    public static final String TDDkpbJnh = "No free points on this channel — remove one to add another";
+    public static final String tPiw8 = "Tap the curve to add a point ﾂｷ drag a point off the grid to remove it";
+    public static final String TDDkpbJnh = "No free points on this channel 窶・remove one to add another";
     public static final String SdXBdlhcv = "Remove";
     public static final String U1vIYi = "Reset";
     public static final String p18l1 = "Lens";
-    public static final String LUtSgM = "Angle of View (°)";
+    public static final String LUtSgM = "Angle of View (ﾂｰ)";
     public static final String kcpmEQ = "Focus";
     public static final String m4bYvCvjS = "Depth of Field";
     public static final String fhnNz6 = "Focus on Layer";
@@ -227,7 +227,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String HB8Lld = "Aperture (px)";
     public static final String WTB4YtcMm = "Iris Shape";
     public static final String pkDLI9 = "Circle";
-    public static final String cOscr = "Iris Rotation (°)";
+    public static final String cOscr = "Iris Rotation (ﾂｰ)";
     public static final String EqMcJppq = "Highlight Boost (%)";
     public static final String ntIBe = "Highlight Threshold (%)";
     public static final String hlInMcT9v = "Depth of Field only blurs 3D layers";
@@ -348,7 +348,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String xfPz6xtJ = "Channels";
     public static final String ROry8QFPC = "Mono";
     public static final String dPEvpmp = "Stereo";
-    public static final String Zka3SmW15 = "Reading…";
+    public static final String Zka3SmW15 = "Reading窶ｦ";
     public static final String TLRZkAio = "Source file could not be read";
     public static final String iU0xvO = "Position X";
     public static final String U9SVu6t = "Position Y";
@@ -368,7 +368,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String i4eUlKhCh = "Fine";
     public static final String DljGSvp = "Straight";
     public static final String Ndtjd = "Reset to default";
-    public static final String HADI4L1NK = "Expression…";
+    public static final String HADI4L1NK = "Expression窶ｦ";
     public static final String oZtkEm1 = "Rotation";
     public static final String RWopa = "Rotation X";
     public static final String VEUll6t1 = "Rotation Y";
@@ -386,12 +386,12 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String Dbcgj4OE = "Playback Speed";
     public static final String ruh9Zkc = "Volume Level";
     public static final String xcKpPL = "Mute";
-    public static final String VcK4pvpo = "Above 100% only applies on export — the preview cannot play louder than the source.";
+    public static final String VcK4pvpo = "Above 100% only applies on export 窶・the preview cannot play louder than the source.";
     public static final String U9bDTX = "Time Remap";
     public static final String Ttgigzj = "Speed ramping works on video and audio clips.";
     public static final String bKvTFnzU5 = "Drag the keyframes at the ends of the clip: further apart is slower, closer is faster.";
     public static final String pFgXR = "Keys set which moment of the 3D animation plays here: further apart is slower, closer is faster, equal values hold still. The layer keeps its length.";
-    public static final String HFHAhMtLz = "Pick an animation clip in Edit 3D › Animation to change its speed.";
+    public static final String HFHAhMtLz = "Pick an animation clip in Edit 3D 窶ｺ Animation to change its speed.";
     public static final String qGXFYSSO = "Reset";
     public static final String z8Yj7 = "Frame Interpolation";
     public static final String Whm4qt = "Off";
@@ -403,7 +403,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String doIlQFS7Q = "Path Options";
     public static final String LyM2S = "Path";
     public static final String rpGjxz = "None";
-    public static final String HIkfds = "Draw a path in Mask → Draw.";
+    public static final String HIkfds = "Draw a path in Mask 竊・Draw.";
     public static final String sclU4jWW = "Reverse Path";
     public static final String ozb27H = "Perpendicular To Path";
     public static final String y2SOaP60t = "Force Alignment";
@@ -502,7 +502,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String bqTDh76uC = "Repeater needs a layer with pixels of its own";
     public static final String MRrS92BS = "Needs a Repeater above";
     public static final String UmM6x = "Move under Repeater";
-    public static final String azblyrFC = "No Proximity above it — the layout centre is used";
+    public static final String azblyrFC = "No Proximity above it 窶・the layout centre is used";
     public static final String QQyhf6dn = "Not available for Trail";
     public static final String FVqNx = "Add modifier";
     public static final String A4AtsLm = "Effect";
@@ -563,7 +563,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String wjegx6Q = "Gradient start";
     public static final String oX71EPP1j = "Gradient end";
     public static final String oLK0r = "Swap colors";
-    public static final String CfP6GR1 = "Gradient is on (Adjust) — this color shows when it is off";
+    public static final String CfP6GR1 = "Gradient is on (Adjust) 窶・this color shows when it is off";
     public static final String hhnaPsco = "Make Comp Size";
     public static final String nZGTs = "Same size as the composition";
     public static final String A13FfAlK = "Vector";
@@ -579,7 +579,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String TtszB3WS = "No nulls in this container";
     public static final String IFeBVD = "More";
     public static final String OcMvl8qfV = "Preview";
-    public static final String f0yNULz = "Preview on · editing paused";
+    public static final String f0yNULz = "Preview on ﾂｷ editing paused";
     public static final String EXVA7hdZ = "Taper";
     public static final String qRyk3wvH = "Taper Start";
     public static final String GrwSxj = "Taper End";
@@ -598,13 +598,13 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String bb8rji = "Snap";
     public static final String T7yOJhhY = "Done";
     public static final String l5YgV1 = "Even-odd holes";
-    public static final String WEwnLV8 = "Finger: tap = corner · drag = curve · tap line = add point";
-    public static final String FtMQq = "Finger: drag points and handles · tap line = add point";
+    public static final String WEwnLV8 = "Finger: tap = corner ﾂｷ drag = curve ﾂｷ tap line = add point";
+    public static final String FtMQq = "Finger: drag points and handles ﾂｷ tap line = add point";
     public static final String wrzFm = "Tap";
     public static final String OeOmJ = "Hold";
     public static final String Kh5JpCl = "Swipe";
     public static final String wcazPKFoT = "Lift to release";
-    public static final String fj6lJKQ = "Keep holding…";
+    public static final String fj6lJKQ = "Keep holding窶ｦ";
     public static final String nldcZ = "Dragging";
     public static final String SEijLnmp = "Add corner";
     public static final String eWAvqcxt8 = "Add curve";
@@ -674,10 +674,10 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String knc4Xfd = "Density";
     public static final String e2Vg6c = "Use this frame";
     public static final String VpEmFpT = "Rebuild";
-    public static final String TB40kuC = "No mesh yet — tap the picture to build one";
-    public static final String d5ICYTRg = "Content changed — Rebuild?";
-    public static final String fA64O3 = "Building mesh…";
-    public static final String Txec8rBhB = "This part is empty at this frame — move to a frame where it shows";
+    public static final String TB40kuC = "No mesh yet 窶・tap the picture to build one";
+    public static final String d5ICYTRg = "Content changed 窶・Rebuild?";
+    public static final String fA64O3 = "Building mesh窶ｦ";
+    public static final String Txec8rBhB = "This part is empty at this frame 窶・move to a frame where it shows";
     public static final String I5TTIx = "The mesh could not be built";
     public static final String kNzuZTi = "This layer cannot take pins";
     public static final String EScMMx8 = "Tap the picture";
@@ -697,10 +697,10 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String VV7AWSP = "No Null layers yet";
     public static final String v6y7L = "Scale";
     public static final String Z4ztLr = "Turns and scales the picture around this point; other pins hold their place. It stays where you placed it.";
-    public static final String pL8Qp2 = "Moves, turns and scales the picture around this point. Past about 100° a triangle or two beside the pin can fold, and 360° looks the same as 0°.";
+    public static final String pL8Qp2 = "Moves, turns and scales the picture around this point. Past about 100ﾂｰ a triangle or two beside the pin can fold, and 360ﾂｰ looks the same as 0ﾂｰ.";
     public static final String HtqhYjc = "Lock root";
     public static final String RwOQt7 = "The first pin acts as a Stiff pin, so the hair at the root stays put.";
-    public static final String ZBeCWe1ka = "Put pins at the ends — hands, feet, head. Parts without a pin swing freely.";
+    public static final String ZBeCWe1ka = "Put pins at the ends 窶・hands, feet, head. Parts without a pin swing freely.";
     public static final String eoApm = "Sway";
     public static final String nW0wwj = "Add sway";
     public static final String H46R4CHOz = "Delete sway";
@@ -737,19 +737,19 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String HJSUd = "Update other frames";
     public static final String SehmFRzp = "Cancel";
     public static final String C2nVV = "Undo stroke";
-    public static final String miCrDdKTD = "Loading the object model…";
-    public static final String BoG8w = "Finding the object…";
-    public static final String APK7DYvtE = "Saving…";
+    public static final String miCrDdKTD = "Loading the object model窶ｦ";
+    public static final String BoG8w = "Finding the object窶ｦ";
+    public static final String APK7DYvtE = "Saving窶ｦ";
     public static final String B5Ls0 = "Roto Brush works on video layers.";
     public static final String aTnTW = "Turn the stabilizer off to use the Roto Brush on this clip.";
     public static final String Dmbos = "This clip can't be decoded for the Roto Brush.";
     public static final String S6TGft = "Roto Brush failed. Try again.";
-    public static final String V05dejO = "Strokes changed since tracking — update the other frames.";
+    public static final String V05dejO = "Strokes changed since tracking 窶・update the other frames.";
     public static final String oMuHQPV4C = "Every frame is up to date.";
     public static final String CIozqj9 = "Edge";
     public static final String t1JJUv4nR = "Smooth";
-    public static final String wJeV5k = "Object model unavailable — using colour and edges only.";
-    public static final String Xp7Kvkm = "This is a Roto Brush mask — paint it in the Roto tab.";
+    public static final String wJeV5k = "Object model unavailable 窶・using colour and edges only.";
+    public static final String Xp7Kvkm = "This is a Roto Brush mask 窶・paint it in the Roto tab.";
     public static final String djPnsU3 = "Roto tracking span";
     public static final String y8D34pUs = "Base frame";
     public static final String zx489t = "Correction";
@@ -774,7 +774,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String w2Xonsy = "At this resolution some 3D models that pass through each other were drawn in the old order (not enough memory). A lower resolution keeps them passing through.";
     public static final String j1K5669 = "An unknown error occurred.";
     public static final String U0nEpVm = "Estimated File Size";
-    public static final String Oibdn4l = "This phone has little memory — export above 720p may fail. You can still try.";
+    public static final String Oibdn4l = "This phone has little memory 窶・export above 720p may fail. You can still try.";
     public static final String TRGYnCml = "Estimated Export Time";
     public static final String DemLY = "Based on this project's last export on this phone.";
     public static final String hz9TjZ7k = "Auto";
@@ -793,13 +793,13 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String mepfe = "Audio";
     public static final String DecJq8XA = "Search audio or artist";
     public static final String kStmBj4F = "No matching audio.";
-    public static final String u4ojcAg = "Requesting media access…";
-    public static final String KXtU40e = "Loading…";
+    public static final String u4ojcAg = "Requesting media access窶ｦ";
+    public static final String KXtU40e = "Loading窶ｦ";
     public static final String op5Ry = "Media access is needed to show your gallery inside the app.";
     public static final String UU8WC0B = "Open Settings";
     public static final String roKxPZAdt = "Use file manager";
     public static final String TvTeYHft = "Choose from device";
-    public static final String NmW8EW = "Photos and videos are picked with Android's own picker, so Keyflow never asks for access to your whole gallery. Long-press an item there to preview it. Folder not listed under Albums? Browse all folders instead.";
+    public static final String NmW8EW = "Photos and videos are picked with Android's own picker, so Tsuki never asks for access to your whole gallery. Long-press an item there to preview it. Folder not listed under Albums? Browse all folders instead.";
     public static final String gz82Bwwv = "Browse all folders";
     public static final String qHdqMrr = "All";
     public static final String zp1t5 = "Play";
@@ -836,19 +836,19 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String eK9rF7 = "Position the playhead inside the layer to split";
     public static final String f96LEpA = "Failed to pick color from the screen";
     public static final String fTkY3b8 = "The app closed unexpectedly";
-    public static final String mdb6d = "A report about what went wrong was saved on this device. Sending it is the only way this bug can be fixed — it contains the error and your device model, nothing from your projects.";
+    public static final String mdb6d = "A report about what went wrong was saved on this device. Sending it is the only way this bug can be fixed 窶・it contains the error and your device model, nothing from your projects.";
     public static final String jQ5FNQp = "Send report";
     public static final String mJ0Y7QkZ = "Not now";
-    public static final String qpa2lv = "Keyflow crash report";
+    public static final String qpa2lv = "Tsuki crash report";
     public static final String CXeYg = "This project has no layers to export yet.";
-    public static final String rwjeq = "This project has no duration to render — give a layer some length first.";
+    public static final String rwjeq = "This project has no duration to render 窶・give a layer some length first.";
     public static final String ZzGvp9z = "The project could not be read. Open it in the editor once, then export again.";
     public static final String P6ghhKX = "Ran out of memory while rendering the video. Try a lower resolution, or export a shorter section of the project.";
     public static final String dHE3mJna = "Not enough free storage to render this video. Free up some space and try again.";
     public static final String CYlxBT = "This device's video encoder refused the export. Try a lower resolution or frame rate.";
     public static final String Z2qTR3J = "The rendered video is no longer available. Please export again.";
     public static final String aAKFOgtZF = "Could not save to the gallery. Your rendered file is kept for retry. Check free storage and allow storage access if requested, then try saving again.";
-    public static final String OJBakbOE = "GPU preview is unavailable on this device — showing the basic preview instead.";
+    public static final String OJBakbOE = "GPU preview is unavailable on this device 窶・showing the basic preview instead.";
     public static final String V0lNCJI = "Name marker";
     public static final String lwpHdgN8 = "Marker name";
     public static final String VXtlSxY1 = "Expressions can reach this marker by name: marker.key(\"name\")";
@@ -865,8 +865,8 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String DbGQX10CH = "Copy device info";
     public static final String Y2tFac8KB = "Copied";
     public static final String OnwhP = "Send last crash report";
-    public static final String D8X9FKl = "Keyflow closed unexpectedly at some point and the report is still on this phone. Sending it is the only way that crash gets fixed.";
-    public static final String CzTLs = "Join the Keyflow Discord";
+    public static final String D8X9FKl = "Tsuki closed unexpectedly at some point and the report is still on this phone. Sending it is the only way that crash gets fixed.";
+    public static final String CzTLs = "Join the Tsuki Discord";
     public static final String yRmmncVe = "Ask questions, share your edits and hear about updates first";
     public static final String SWovo0uRZ = "Interface size";
     public static final String iUuhCJp = "Automatic";
@@ -879,7 +879,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String PkewBYc = "Use the size from Android's display settings as it is";
     public static final String UQmw74 = "Size in use (vs. Android)";
     public static final String d0dAe4g27 = "Report a problem";
-    public static final String zvF04kB3 = "Describe what went wrong. Your build and device details are attached automatically — they are usually what decides whether a bug can be found at all. Nothing from your projects is included.";
+    public static final String zvF04kB3 = "Describe what went wrong. Your build and device details are attached automatically 窶・they are usually what decides whether a bug can be found at all. Nothing from your projects is included.";
     public static final String kppSbArm = "One-line summary";
     public static final String VYA65X = "e.g. Text turns invisible after adding Glow";
     public static final String xOB9v = "What went wrong";
@@ -888,9 +888,9 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String JHrN3W = "The steps that lead to it, if you can repeat it";
     public static final String F0MdPqD = "Attached automatically";
     public static final String dJwVW = "Send";
-    public static final String kKMXOGsie = "Keyflow problem report";
+    public static final String kKMXOGsie = "Tsuki problem report";
     public static final String vTfV1sc9 = "PRO";
-    public static final String mabtIzrE = "Keyflow Pro";
+    public static final String mabtIzrE = "Tsuki Pro";
     public static final String r8XD9sx = "Unlock every effect and tool";
     public static final String GNxzq85x = "All Pro effects: Glow, Particles, Chroma Key & more";
     public static final String fxCD7W = "3D Camera layers";
@@ -898,11 +898,11 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String ilR1z1Z = "Video stabilizer";
     public static final String zs92pkwM = "Support independent development";
     public static final String WKGzlHT = "Pro is active";
-    public static final String xHNU6P = "Thanks for supporting Keyflow. Every Pro effect and feature is unlocked.";
+    public static final String xHNU6P = "Thanks for supporting Tsuki. Every Pro effect and feature is unlocked.";
     public static final String nwJRr = "Manage subscription";
     public static final String k9rivCfb = "Restore purchases";
     public static final String iDnL9k = "Pro restored";
-    public static final String dY7ONH = "No active Keyflow Pro subscription on this Google account";
+    public static final String dY7ONH = "No active Tsuki Pro subscription on this Google account";
     public static final String UmR2BZ = "Couldn't reach Google Play. Check your connection and try again.";
     public static final String qrcXwAQp = "Weekly";
     public static final String cs0u1pGu1 = "Monthly";
@@ -914,21 +914,21 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String bQsic6 = "Subscribe";
     public static final String YaCQAHPC = "Payment pending. Pro unlocks as soon as the payment completes.";
     public static final String Au3hwFUl8 = "The purchase didn't go through. Please try again.";
-    public static final String Ud7FOmK = "Welcome to Keyflow Pro!";
+    public static final String Ud7FOmK = "Welcome to Tsuki Pro!";
     public static final String EzB2z = "Google Play billing isn't available on this device. Make sure the Play Store is installed and you're signed in.";
     public static final String zlU84Yv = "Subscriptions can't be loaded right now. Check your connection and try again.";
     public static final String ndwugv5d = "Try again";
     public static final String vUcOKr = Y4rQFLLv(new int[]{14, 50, 51, 41, Token.f144DO, 57, 53, 42, 35, Token.f144DO, 53, 60, Token.f144DO, 17, 63, 35, 60, 54, 53, 45, Token.f144DO, 50, 59, 41, Token.f144DO, 56, 63, 63, 52, Token.f144DO, 55, 53, 62, 51, 60, 51, 63, 62, Token.SWITCH, Token.f144DO, 41, 53, Token.f144DO, 10, 40, 53, Token.f144DO, 57, 59, 52, Token.CONTINUE, 46, Token.f144DO, 56, 63, Token.f144DO, 47, 52, 54, 53, 57, 49, 63, 62, Token.f144DO, 51, 52, Token.f144DO, 51, 46, Token.f148IF, Token.f144DO, 10, 40, 53, Token.f144DO, 51, 41, Token.f144DO, 53, 52, 54, 35, Token.f144DO, 59, 44, 59, 51, 54, 59, 56, 54, 63, Token.f144DO, 51, 52, Token.f144DO, 46, 50, 63, Token.f144DO, 53, 60, 60, 51, 57, 51, 59, 54, Token.f144DO, 59, 42, 42, Token.f144DO, 60, 40, 53, 55, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.f148IF});
     public static final String qwtWiNX = "Open Google Play";
-    public static final String xaGF33ZL = "Pro effects need the official Keyflow";
+    public static final String xaGF33ZL = "Pro effects need the official Tsuki";
     public static final String jJYkNcD = Y4rQFLLv(new int[]{14, 50, 51, 41, Token.f144DO, 57, 53, 42, 35, Token.f144DO, 53, 60, Token.f144DO, 17, 63, 35, 60, 54, 53, 45, Token.f144DO, 50, 59, 41, Token.f144DO, 56, 63, 63, 52, Token.f144DO, 55, 53, 62, 51, 60, 51, 63, 62, Token.f144DO, 59, 52, 62, Token.f144DO, 51, 41, 52, Token.CONTINUE, 46, Token.f144DO, 46, 50, 63, Token.f144DO, 53, 52, 63, Token.f144DO, 60, 40, 53, 55, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.SWITCH, Token.f144DO, 41, 53, Token.f144DO, 10, 40, 53, Token.f144DO, 63, 60, 60, 63, 57, 46, 41, Token.f144DO, 62, 53, 52, Token.CONTINUE, 46, Token.f144DO, 41, 50, 53, 45, Token.f144DO, 51, 52, Token.f144DO, 51, 46, Token.f148IF, Token.f144DO, 14, 50, 63, Token.f144DO, 53, 60, 60, 51, 57, 51, 59, 54, Token.f144DO, 59, 42, 42, Token.f144DO, 51, 41, Token.f144DO, 60, 40, 63, 63, Token.f144DO, 53, 52, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.SWITCH, Token.f144DO, 59, 52, 62, Token.f144DO, 35, 53, 47, Token.f144DO, 57, 59, 52, Token.f144DO, 46, 40, 35, Token.f144DO, 63, 44, 63, 40, 35, Token.f144DO, 10, 40, 53, Token.f144DO, 63, 60, 60, 63, 57, 46, Token.f144DO, 46, 50, 63, 40, 63, Token.f148IF, 80, 80, 14, 53, Token.f144DO, 51, 52, 41, 46, 59, 54, 54, Token.f144DO, 51, 46, Token.f144DO, 35, 53, 47, Token.CONTINUE, 54, 54, Token.f144DO, 52, 63, 63, 62, Token.f144DO, 46, 53, Token.f144DO, 40, 63, 55, 53, 44, 63, Token.f144DO, 46, 50, 51, 41, Token.f144DO, 57, 53, 42, 35, Token.f144DO, 60, 51, 40, 41, 46, Token.SWITCH, Token.f144DO, 45, 50, 51, 57, 50, Token.f144DO, 62, 63, 54, 63, 46, 63, 41, Token.f144DO, 51, 46, 41, Token.f144DO, 42, 40, 53, 48, 63, 57, 46, 41, Token.f148IF, Token.f144DO, 9, 59, 44, 63, Token.f144DO, 63, 59, 57, 50, Token.f144DO, 53, 52, 63, Token.f144DO, 45, 51, 46, 50, Token.f144DO, 120, 31, 34, 42, 53, 40, 46, Token.f144DO, 42, 40, 53, 48, 63, 57, 46, Token.f144DO, 60, 51, 54, 63, 120, Token.f144DO, 56, 63, 60, 53, 40, 63, Token.f144DO, 35, 53, 47, Token.f144DO, 62, 53, Token.f148IF});
     public static final String i0xLLSmeV = "Not now";
     public static final String hAKD4YNtH = "Active";
     public static final String O95VA2YRY = "Unlock all Pro effects, Camera and speed ramps";
     public static final String YhnlD = "This project uses Pro features";
-    public static final String xggp5 = "Everything works in the editor. Exporting it needs Keyflow Pro.";
+    public static final String xggp5 = "Everything works in the editor. Exporting it needs Tsuki Pro.";
     public static final String HxfeV = "Couldn't confirm your Pro";
-    public static final String Vx3tbBBaR = "Keyflow couldn't confirm your subscription with Google Play. Check your connection, then try again.";
+    public static final String Vx3tbBBaR = "Tsuki couldn't confirm your subscription with Google Play. Check your connection, then try again.";
     public static final String wle3RIFd = "Unlock Pro to export";
     public static final String GWHEhs8x = "Camera";
     public static final String zIrTe = "Speed ramp";
@@ -938,23 +938,23 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String hLzUM = "Or remove them to export for free. You can also watch a short ad on the export screen to export once.";
     public static final String SREosBPU3 = "Got it";
     public static final String DsV1b = "Don't show again";
-    public static final String qn7s9G = "Loading ad…";
+    public static final String qn7s9G = "Loading ad窶ｦ";
     public static final String Q5K9j2MhL = "No more ad exports today. Try again tomorrow, or get Pro.";
-    public static final String cgqG9 = "No ad is available right now — ads are limited for a while. Tap again; if there's still no ad, the export unlocks without one.";
+    public static final String cgqG9 = "No ad is available right now 窶・ads are limited for a while. Tap again; if there's still no ad, the export unlocks without one.";
     public static final String ilanp = "The ad was closed before the end, so the export wasn't unlocked.";
     public static final String LS2lZonX = "Ad privacy options";
     public static final String KDTYvFGP = "Change how the export ads may use your data";
     public static final String yKzICv9tX = "Profile";
     public static final String Uh8mXh3Y = "FREE";
     public static final String VOJbUaEdM = "Free plan";
-    public static final String xHxmWv2R = "Pro effects, Camera and speed ramps all work in the editor. Exporting them needs Keyflow Pro.";
+    public static final String xHxmWv2R = "Pro effects, Camera and speed ramps all work in the editor. Exporting them needs Tsuki Pro.";
     public static final String zLI4fV = "Subscription";
     public static final String eNaADAB = "Status";
     public static final String wGv8e = "Not subscribed";
     public static final String bFhmAs4TF = "Payment pending";
     public static final String mN2S8r5E8 = "Renewal";
     public static final String i2jku9G = "Renews automatically";
-    public static final String mfpnsH1J = "Cancelled · Pro until the period ends";
+    public static final String mfpnsH1J = "Cancelled ﾂｷ Pro until the period ends";
     public static final String Baz7OvVG = "Since";
     public static final String cwCQ3M = "Order ID";
     public static final String BU6QCgHd = "Checked with Google Play";
@@ -969,7 +969,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String Ddy3Owkg = "Track camera";
     public static final String Cby0QUZ = "Track again";
     public static final String SlUSlF5 = "Cancel";
-    public static final String rh5wJ = " · tripod pan";
+    public static final String rh5wJ = " ﾂｷ tripod pan";
     public static final String zEzLgXWXs = "Tap the track points where the new layer should sit";
     public static final String tsNjAW75 = "Create a 3D layer on the target:";
     public static final String ATeIoEz = "Text";
@@ -977,45 +977,45 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String sLftYO = "Null";
     public static final String tq1BRfOLJ = "Target size";
     public static final String SeEEn4uU = "3D Tracker Camera";
-    public static final String KrR7VsEwm = "3D camera created — tap the track points to add layers";
-    public static final String B8CclnT5 = "The clip's timing changed after tracking (speed, time remap or trim) — the camera no longer lines up.";
+    public static final String KrR7VsEwm = "3D camera created 窶・tap the track points to add layers";
+    public static final String B8CclnT5 = "The clip's timing changed after tracking (speed, time remap or trim) 窶・the camera no longer lines up.";
     public static final String WBG7H = "Re-fit camera";
     public static final String Ik2cBn = "Camera re-fitted to the new timing";
     public static final String hwtiy2jFx = "Not enough detail to track. Use footage with more texture and less blur.";
     public static final String NslaacaoU = "Couldn't solve the camera. It needs to move (not only zoom) through a scene that holds still.";
-    public static final String R6EdoVk = "Centre the video in the frame before tracking (Align → centre).";
-    public static final String J92e0 = "The video is stretched — give it the same X and Y scale before tracking.";
+    public static final String R6EdoVk = "Centre the video in the frame before tracking (Align 竊・centre).";
+    public static final String J92e0 = "The video is stretched 窶・give it the same X and Y scale before tracking.";
     public static final String qzAK4 = "The video layer moves. Remove its position, scale and rotation animation before tracking.";
-    public static final String MAEOR1cP = "Turn the video's 3D switch off — the footage is what the camera is solved from.";
+    public static final String MAEOR1cP = "Turn the video's 3D switch off 窶・the footage is what the camera is solved from.";
     public static final String yDcn75H1 = "3D tracking can't read this video on this device.";
     public static final String sqfTN7h = "Tracking failed.";
     public static final String VRAtBMqJ = "Delete points";
-    public static final String SrCp1ZDS = "Brush over points that are not part of the still scene — people, cars, reflections. Tap one to toggle it.";
+    public static final String SrCp1ZDS = "Brush over points that are not part of the still scene 窶・people, cars, reflections. Tap one to toggle it.";
     public static final String CBKM0r = "Set as ground";
-    public static final String BD3Vg = "Ground set — moving X or Z now slides along the floor";
-    public static final String ol2rVLL = " · ground set";
+    public static final String BD3Vg = "Ground set 窶・moving X or Z now slides along the floor";
+    public static final String ol2rVLL = " ﾂｷ ground set";
     public static final String DQzGl = "Stabilizer";
     public static final String RgbJj = "3D Camera";
-    public static final String La7z4 = "Smooths out handheld shake. The footage is analyzed once — every setting below then updates the preview instantly.";
+    public static final String La7z4 = "Smooths out handheld shake. The footage is analyzed once 窶・every setting below then updates the preview instantly.";
     public static final String P8d6JZ = "Stabilize";
-    public static final String h4xgEb = "Stabilized · edges shown";
+    public static final String h4xgEb = "Stabilized ﾂｷ edges shown";
     public static final String Is71g = "Stabilizer off";
-    public static final String QQiOq43Tg = "This clip also has a 3D camera track — its camera follows the steadying, so layers placed on it stay on the footage.";
+    public static final String QQiOq43Tg = "This clip also has a 3D camera track 窶・its camera follows the steadying, so layers placed on it stay on the footage.";
     public static final String adWAG = "Result";
     public static final String E3McfIvY5 = "Smooth motion";
     public static final String QNnVU8 = "No motion";
     public static final String HniPpUVAw = "Smoothness";
     public static final String PQh0UtMVR = "Method";
     public static final String Pm93M = "Position";
-    public static final String ZGHxGw = "Pos · scale · rotate";
+    public static final String ZGHxGw = "Pos ﾂｷ scale ﾂｷ rotate";
     public static final String c1RDac = "Framing";
     public static final String MlITu3Std = "Crop & auto-scale";
     public static final String xNkxVAt = "Show edges";
     public static final String TBLtd = "Move video";
     public static final String px7MTZ = "The whole video moves to cancel the shake, nothing is cut or zoomed. The canvas may show around it.";
-    public static final String PjvLP5zd = "Stabilized · video moves";
+    public static final String PjvLP5zd = "Stabilized ﾂｷ video moves";
     public static final String BBEOTEU = "Show tracking points";
-    public static final String gCTHDpC = "Green: points being followed · Grey: ignored (they move on their own)";
+    public static final String gCTHDpC = "Green: points being followed ﾂｷ Grey: ignored (they move on their own)";
     public static final String KXzxTojGs = "Max scale";
     public static final String vmERt = "Analyze again";
     public static final String i8tsV = "Remove";
@@ -1062,13 +1062,13 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String T1dbH1PhV = "Unpin";
     public static final String AvxT7 = "Delete preset";
     public static final String MlwePZr = "Built-in preset";
-    public static final String fEP3A = "Same value on both keys — timing only";
+    public static final String fEP3A = "Same value on both keys 窶・timing only";
     public static final String U9NDJ = "Shape this curve in the Ease tab";
-    public static final String yKqBu = "4x+ · heavy preview";
+    public static final String yKqBu = "4x+ ﾂｷ heavy preview";
     public static final String QtK94 = "Fit to view";
     public static final String V48VRQ = "Edit 3D";
-    public static final String F8QnQ = "One finger to orbit · two fingers to pan and pinch · double-tap the model to focus there";
-    public static final String oxMdjwE = "Loading model…";
+    public static final String F8QnQ = "One finger to orbit ﾂｷ two fingers to pan and pinch ﾂｷ double-tap the model to focus there";
+    public static final String oxMdjwE = "Loading model窶ｦ";
     public static final String BbCaqb = "Whole model";
     public static final String PbssQT = "Tap a part of the model to change just that part";
     public static final String mKkdeh1n = "Tap another part, or empty space for the whole model";
@@ -1094,8 +1094,8 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String TxtvkB = "Show panel";
     public static final String Ionr5 = "Reset view";
     public static final String SMMcYUt = "Advanced";
-    public static final String Q2clnpx = "Neutral previews · your textures, color and animation are kept";
-    public static final String K802TLKgl = "Computed by an expression · edit it from the timeline";
+    public static final String Q2clnpx = "Neutral previews ﾂｷ your textures, color and animation are kept";
+    public static final String K802TLKgl = "Computed by an expression ﾂｷ edit it from the timeline";
     public static final String AJsUy = "Not recorded for this import";
     public static final String Hn9f5 = "Static model";
     public static final String XrnXK = "Posed";
@@ -1106,7 +1106,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String A8piLJ = "Shader";
     public static final String nDfyRj = "Color";
     public static final String M3FHZtEgl = "Glow";
-    public static final String ubASm = "In the project, when the model turns, lights…";
+    public static final String ubASm = "In the project, when the model turns, lights窶ｦ";
     public static final String qeHVffBS = "Shadows";
     public static final String V1Nyfy8 = "Shadow floor";
     public static final String xLGVs = "Shadow strength";
@@ -1129,22 +1129,22 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String jPKe5h = "Loop";
     public static final String wReBNmU = "Speed";
     public static final String MBoqIHG = "Start here";
-    public static final String BLW58Hib = "The clip plays on the layer's own time — in the editor, pre-render and export.";
+    public static final String BLW58Hib = "The clip plays on the layer's own time 窶・in the editor, pre-render and export.";
     public static final String YhNIBo = "Speed and start now follow this layer's Time Remap keyframes (Speed panel on the main timeline). Loop still applies.";
     public static final String tWCCspag = "The 3D model could not be loaded. Retry loading or check its files.";
     public static final String k82znm5Q = "Plugins";
     public static final String lCm5r = "No plugins yet";
-    public static final String UFqkv = "A plugin is a pack of extra effects — shaders and their controls in one .kfplug file. Install one and its effects appear on the Plugin shelf of the effect library.";
+    public static final String UFqkv = "A plugin is a pack of extra effects 窶・shaders and their controls in one .kfplug file. Install one and its effects appear on the Plugin shelf of the effect library.";
     public static final String IpnRs = "Install from file";
     public static final String R3HqM = "The file could not be read.";
-    public static final String B2Xz6HPY = "Checking the file…";
+    public static final String B2Xz6HPY = "Checking the file窶ｦ";
     public static final String OdnpPXyg = "Verified";
     public static final String x83PT3c = "Pro";
     public static final String mDBDhw = "Unverified";
     public static final String ruTIIP = "Blocked";
-    public static final String Wr9bod = "Signed by Keyflow. Its effects export free.";
-    public static final String b3DvlD2IU = "Signed by Keyflow as a Pro pack. Exporting its effects needs Pro.";
-    public static final String ntTgPntK = "No Keyflow signature. Plugins are free for now: preview and export both work.";
+    public static final String Wr9bod = "Signed by Tsuki. Its effects export free.";
+    public static final String b3DvlD2IU = "Signed by Tsuki as a Pro pack. Exporting its effects needs Pro.";
+    public static final String ntTgPntK = "No Tsuki signature. Plugins are free for now: preview and export both work.";
     public static final String n9O0k = "Plugin guide";
     public static final String ezIpL = "Make your own plugin";
     public static final String FZAHrWL = "Guide for creators: file format, shaders and packing";
@@ -1159,19 +1159,19 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String DLvq4 = "Projects keep their keyframes; reinstall the plugin to restore its effects.";
     public static final String DnaEf = "Install plugin";
     public static final String gewAgjjDL = "Install";
-    public static final String ahiS5aTd = "Installing…";
+    public static final String ahiS5aTd = "Installing窶ｦ";
     public static final String lILWD = "The plugin could not be installed.";
     public static final String yH1Tibe = "Problems";
     public static final String PPBph5 = "Warnings";
     public static final String jI7E8j0kt = "This pack cannot be installed until the problems above are fixed.";
     public static final String u8iKB1q = "Plugin";
     public static final String rUsYl = "plugin";
-    public static final String gHgwQX4 = "Plugin effects without a Keyflow free signature";
+    public static final String gHgwQX4 = "Plugin effects without a Tsuki free signature";
     public static final String UX4QT = "Edit table";
     public static final String mnhdeYF = "Import CSV";
     public static final String FKbd3xY = "The clipboard has no table to paste";
     public static final String p08muzCW = "Couldn't read a table from that file";
-    public static final String QyROnT = "That table is too big — keep it under 256 KB";
+    public static final String QyROnT = "That table is too big 窶・keep it under 256 KB";
     public static final String YYlOdBqV = "First row = column names";
     public static final String DqirW = "Columns";
     public static final String iXuPi = "Add column";
@@ -1179,7 +1179,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String ioKTpZ = "Add row";
     public static final String AnNgxL = "Delete row";
     public static final String NMgNnpiEw = "Off";
-    public static final String VeU8L = "Link & Behaviours…";
+    public static final String VeU8L = "Link & Behaviours窶ｦ";
     public static final String Nr4zlJD4 = "Link";
     public static final String tEOHHpp = "Noise";
     public static final String W9lws = "Oscillate";
@@ -1212,7 +1212,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String y3HHov = "Amount";
     public static final String PBLX9 = "Speed (Hz)";
     public static final String tghk91g58 = "Seed";
-    public static final String i0XyEa = "Phase (°)";
+    public static final String i0XyEa = "Phase (ﾂｰ)";
     public static final String UvmACzv = "Cycle";
     public static final String PltOS = "Ping-pong";
     public static final String dh902MtP9 = "Stack";
@@ -1245,15 +1245,15 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String kKNQMheG = "Preset name";
     public static final String Cj5dcbNqg = "Save Preset";
     public static final String Exbo7p = "The preset could not be saved";
-    public static final String GRG5ciOJY = "Your presets could not be read, so nothing was changed. Restart Keyflow and try again.";
+    public static final String GRG5ciOJY = "Your presets could not be read, so nothing was changed. Restart Tsuki and try again.";
     public static final String osynhCxY = "Presets";
     public static final String DM851jHaj = "Import";
-    public static final String yee1uIs = "No presets yet. Select a layer, then Layers › Preset to save one.";
+    public static final String yee1uIs = "No presets yet. Select a layer, then Layers 窶ｺ Preset to save one.";
     public static final String pw8t1d = "Static";
     public static final String OYcW4 = "Expression";
     public static final String SPBvN2 = "More";
     public static final String guuj97 = "Update from layer";
-    public static final String zvVt8V1ny = "Share…";
+    public static final String zvVt8V1ny = "Share窶ｦ";
     public static final String ZMUExkYtf = "Rename preset";
     public static final String myPf3U3b = "Select a layer first";
     public static final String C70TrQ = "Share presets";
@@ -1263,8 +1263,8 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String K1ZYs = "The file could not be shared";
     public static final String xud3bMvuI = "Inside this file";
     public static final String cf6jIWG = "Pro effects play in the editor. Export needs Pro.";
-    public static final String nV4sM42 = "This file is not a Keyflow preset file";
-    public static final String gmwDG8 = "This preset file was made with a newer version of Keyflow. Update the app to open it.";
+    public static final String nV4sM42 = "This file is not a Tsuki preset file";
+    public static final String gmwDG8 = "This preset file was made with a newer version of Tsuki. Update the app to open it.";
     public static final String i1xHil7q = "This file is too large to be a preset file";
     public static final String W2cV2SiD = "This preset file is damaged and could not be read";
     public static final String WOvcIp = "Parameters";
@@ -1291,7 +1291,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String M4CMoUT = "Delete parameter";
     public static final String QAL5w = "No shape is saved at this value";
     public static final String AkeQq = "Shape deleted";
-    public static final String xfaYWTZIj = "Combine with…";
+    public static final String xfaYWTZIj = "Combine with窶ｦ";
     public static final String hnBtgaRn2 = "Recording a shape: edit the layers, then tap Save on the canvas.";
     public static final String Vim6uP3 = "Move the slider away from its rest value first";
     public static final String kFC8G = "Nothing changed, so no shape was saved";
@@ -1308,11 +1308,11 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String sPjDAQ6Iq = "Reset";
     public static final String U1ZiDDqU = "Remove warp";
     public static final String c0EfCcBwh = "Warp is free to use in the editor; exporting it needs Pro.";
-    public static final String j5KFw = "Physics…";
+    public static final String j5KFw = "Physics窶ｦ";
     public static final String iypDQvy = "Physics";
-    public static final String h5FLWTLC = "Show this layer only when…";
-    public static final String ocpZQJ6 = "Mirror shapes…";
-    public static final String HJREqdqNl = "XY pad with…";
+    public static final String h5FLWTLC = "Show this layer only when窶ｦ";
+    public static final String ocpZQJ6 = "Mirror shapes窶ｦ";
+    public static final String HJREqdqNl = "XY pad with窶ｦ";
     public static final String s4LMbtvy = "On";
     public static final String NiCGPA = "The slider swings when what moves it changes, then settles. Give hair layers shapes on this slider with Set shape.";
     public static final String Mh0UDQJ = "Moved by";
@@ -1328,15 +1328,15 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String oPX98s = "Outside this range the layer is hidden at once, with no fade. Use it to swap parts, like a closed and an open mouth.";
     public static final String GhuuW = "This range covers the whole slider, so the layer is never hidden.";
     public static final String M2b8z = "Remove rule";
-    public static final String zEUxL725 = "+ side → − side";
-    public static final String M5KF19p8W = "− side → + side";
+    public static final String zEUxL725 = "+ side 竊・竏・side";
+    public static final String M5KF19p8W = "竏・side 竊・+ side";
     public static final String aG0UdY1 = "The other side already matches";
     public static final String kd5IhiHe4 = "There are no shapes on this side to mirror";
     public static final String a6q27T = "Mirror";
     public static final String zh5wx = "Remove pad";
     public static final String RssRHd = "No slider left to pair with this one. Add another parameter first.";
     public static final String v1T2yRzv = "XY pad added above the sliders";
-    public static final String oNHrSKc = "Hidden here by a parameter (Show this layer only when…)";
+    public static final String oNHrSKc = "Hidden here by a parameter (Show this layer only when窶ｦ)";
     public static final String c8iwpOHW = "Scale";
     public static final String ZbOEEJmv = "Drag the points on the canvas to bend the picture. Use Set shape on a parameter to animate it.";
     public static final String EV0CO = "Change the grid size after the recording";
@@ -1357,7 +1357,7 @@ public final class XuN3CnSN implements clnTCv2M {
     public static final String kKZASCM = "Attack";
     public static final String NyxXPf29T = "Release";
     public static final String nKsccYtj = "Detail";
-    public static final String Yys6tP = "Reading audio…";
+    public static final String Yys6tP = "Reading audio窶ｦ";
     public static final String bJs3AND = "This sound could not be read";
     public static final String Sg6Ud3 = "Create keyframes";
     public static final String mwSZkRt = "Replace";
@@ -1466,7 +1466,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AYxwr(String str) {
-        return FrFCZD.M2b6zB(str) ? "Weights" : "Weights · ".concat(str);
+        return FrFCZD.M2b6zB(str) ? "Weights" : "Weights ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1496,7 +1496,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AoawjDXQW() {
-        return "Tap an object to select · drag the screen to orbit · two fingers to pan & zoom";
+        return "Tap an object to select ﾂｷ drag the screen to orbit ﾂｷ two fingers to pan & zoom";
     }
 
     @Override // core.clnTCv2M
@@ -1642,7 +1642,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String BYEGmI() {
-        return "Making the photo 3D…";
+        return "Making the photo 3D窶ｦ";
     }
 
     @Override // core.clnTCv2M
@@ -1652,7 +1652,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String BbCaqb(int i, boolean z) {
-        return z ? lwH0w.ADIKda(i, "Optimizing video · ", "% · paused while playing") : lwH0w.ADIKda(i, "Optimizing video for preview · ", "%");
+        return z ? lwH0w.ADIKda(i, "Optimizing video ﾂｷ ", "% ﾂｷ paused while playing") : lwH0w.ADIKda(i, "Optimizing video for preview ﾂｷ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -1907,7 +1907,7 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String ChZSH(String str, boolean z) {
         str.getClass();
-        return z ? H6OWkXZ5h.VqSO4Lt("Plays ", str, " · posed") : "Plays ".concat(str);
+        return z ? H6OWkXZ5h.VqSO4Lt("Plays ", str, " ﾂｷ posed") : "Plays ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1967,7 +1967,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DI7PshGiJ(int i, int i2) {
-        return i == 0 ? "No repeated frames detected." : v9PYFr2V.ADIKda(" candidate ranges · ", i, " repeated frames", i2);
+        return i == 0 ? "No repeated frames detected." : v9PYFr2V.ADIKda(" candidate ranges ﾂｷ ", i, " repeated frames", i2);
     }
 
     @Override // core.clnTCv2M
@@ -2022,7 +2022,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DaKZR(int i, int i2) {
-        return i + " skipped as too large (over " + i2 + " × " + i2 + " px)";
+        return i + " skipped as too large (over " + i2 + " ﾃ・" + i2 + " px)";
     }
 
     @Override // core.clnTCv2M
@@ -2084,7 +2084,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DlTIRa(String str) {
-        return x81uH1X.ETXmI(str, "Preset ‘", str, "’ saved.");
+        return x81uH1X.ETXmI(str, "Preset 窶・, str, "窶・saved.");
     }
 
     @Override // core.clnTCv2M
@@ -2169,7 +2169,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E9aJG(int i, int i2) {
-        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, " points") : v9PYFr2V.ADIKda(" points · ", i, " paths", i2);
+        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, " points") : v9PYFr2V.ADIKda(" points ﾂｷ ", i, " paths", i2);
     }
 
     @Override // core.clnTCv2M
@@ -2479,7 +2479,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String G8oeKjbx(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("Recording shape · ", str, " = ", str2);
+        return H6OWkXZ5h.rj2oTU("Recording shape ﾂｷ ", str, " = ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -2504,7 +2504,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GRG5ciOJY(int i) {
-        return lwH0w.ADIKda(i, "Computing skin weights… ", "%");
+        return lwH0w.ADIKda(i, "Computing skin weights窶ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -2652,7 +2652,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Hn9f5(int i, int i2) {
-        return lwH0w.AAWjF6fH("◆", i, " → ◆", i2);
+        return lwH0w.AAWjF6fH("笳・, i, " 竊・笳・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -2757,7 +2757,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String IJbph(int i) {
-        return lwH0w.ADIKda(i, "≈ ", " triangles");
+        return lwH0w.ADIKda(i, "竕・", " triangles");
     }
 
     @Override // core.clnTCv2M
@@ -2780,11 +2780,11 @@ public final class XuN3CnSN implements clnTCv2M {
         String strADIKda;
         String strHFMOOd6dn = i == 1 ? "1 preset" : v9PYFr2V.HFMOOd6dn(i, " presets");
         if (i2 != 0) {
-            strADIKda = i2 != 1 ? lwH0w.ADIKda(i2, " · contains ", " Pro items") : " · contains 1 Pro item";
+            strADIKda = i2 != 1 ? lwH0w.ADIKda(i2, " ﾂｷ contains ", " Pro items") : " ﾂｷ contains 1 Pro item";
         } else {
             strADIKda = "";
         }
-        return cJndfciT.VqSO4Lt(strHFMOOd6dn, " · ", str, strADIKda);
+        return cJndfciT.VqSO4Lt(strHFMOOd6dn, " ﾂｷ ", str, strADIKda);
     }
 
     @Override // core.clnTCv2M
@@ -2935,7 +2935,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String JKtwh() {
-        return "No handles yet. Make them in Edit 3D → Rig → Handles.";
+        return "No handles yet. Make them in Edit 3D 竊・Rig 竊・Handles.";
     }
 
     @Override // core.clnTCv2M
@@ -3081,7 +3081,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String K7J2i7(int i, int i2) {
-        return v9PYFr2V.ETXmI(i == 1 ? "1 pass" : v9PYFr2V.HFMOOd6dn(i, " passes"), " · ", i2 == 1 ? "1 parameter" : v9PYFr2V.HFMOOd6dn(i2, " parameters"));
+        return v9PYFr2V.ETXmI(i == 1 ? "1 pass" : v9PYFr2V.HFMOOd6dn(i, " passes"), " ﾂｷ ", i2 == 1 ? "1 parameter" : v9PYFr2V.HFMOOd6dn(i2, " parameters"));
     }
 
     @Override // core.clnTCv2M
@@ -3146,7 +3146,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String KYmEY(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Delete “", str, "”?");
+        return H6OWkXZ5h.VqSO4Lt("Delete 窶・, str, "窶・");
     }
 
     @Override // core.clnTCv2M
@@ -3416,7 +3416,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String M8zZCT(String str, boolean z) {
-        return H6OWkXZ5h.VqSO4Lt("Now ", str, z ? " · shown" : " · hidden");
+        return H6OWkXZ5h.VqSO4Lt("Now ", str, z ? " ﾂｷ shown" : " ﾂｷ hidden");
     }
 
     @Override // core.clnTCv2M
@@ -3466,7 +3466,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MaUFXo(int i) {
-        return lwH0w.ADIKda(i, "Solved ", "% of the clip — the camera holds outside it");
+        return lwH0w.ADIKda(i, "Solved ", "% of the clip 窶・the camera holds outside it");
     }
 
     @Override // core.clnTCv2M
@@ -3882,7 +3882,7 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String Ovbds(String str) {
         str.getClass();
-        return "Physics · ".concat(str);
+        return "Physics ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3957,12 +3957,12 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String PbssQT(int i) {
-        return lwH0w.ADIKda(i, "Watch an ad to export · ", " left today");
+        return lwH0w.ADIKda(i, "Watch an ad to export ﾂｷ ", " left today");
     }
 
     @Override // core.clnTCv2M
     public final String Pin5Bh6(int i) {
-        return lwH0w.ADIKda(i, "Baking… ", "%");
+        return lwH0w.ADIKda(i, "Baking窶ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4002,7 +4002,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String PoYmn8(int i) {
-        return lwH0w.ADIKda(i, "Stabilized · auto-scale ", "%");
+        return lwH0w.ADIKda(i, "Stabilized ﾂｷ auto-scale ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4125,7 +4125,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QGaCP9eK(String str) {
-        return x81uH1X.ETXmI(str, "XY pad: ", str, " with…");
+        return x81uH1X.ETXmI(str, "XY pad: ", str, " with窶ｦ");
     }
 
     @Override // core.clnTCv2M
@@ -4161,7 +4161,7 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String QVEUB(float f) {
         int i = (int) f;
-        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "×");
+        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "ﾃ・);
     }
 
     @Override // core.clnTCv2M
@@ -4231,9 +4231,9 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qt5omzVZV(int i, int i2) {
-        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("This phone's video encoder supports up to ", "×", i, " — the file will be ", i2);
+        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("This phone's video encoder supports up to ", "ﾃ・, i, " 窶・the file will be ", i2);
         sbQLct9R1Ik.append(i);
-        sbQLct9R1Ik.append("×");
+        sbQLct9R1Ik.append("ﾃ・);
         sbQLct9R1Ik.append(i2);
         sbQLct9R1Ik.append(".");
         return sbQLct9R1Ik.toString();
@@ -4654,7 +4654,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String T7yOJhhY(String str) {
-        return x81uH1X.ETXmI(str, "Font “", str, "” isn't installed. The default font is used.");
+        return x81uH1X.ETXmI(str, "Font 窶・, str, "窶・isn't installed. The default font is used.");
     }
 
     @Override // core.clnTCv2M
@@ -4680,7 +4680,7 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String TFGZk(String str, float f) {
         str.getClass();
-        return v9PYFr2V.ETXmI(str, " · ", YjBKwjV(f));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", YjBKwjV(f));
     }
 
     @Override // core.clnTCv2M
@@ -4893,7 +4893,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UkA3C7b(int i) {
-        return lwH0w.ADIKda(i, "Analyzing footage… ", "%");
+        return lwH0w.ADIKda(i, "Analyzing footage窶ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -5262,7 +5262,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WNnHyU(int i, int i2) {
-        return lwH0w.yzolvGg("The PSD canvas (", " × ", i, ") is larger than the composition, so it extends past the frame.", i2);
+        return lwH0w.yzolvGg("The PSD canvas (", " ﾃ・", i, ") is larger than the composition, so it extends past the frame.", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5318,7 +5318,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Whm4qt(int i) {
-        return lwH0w.ADIKda(i, "Solving camera… ", "%");
+        return lwH0w.ADIKda(i, "Solving camera窶ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -5398,7 +5398,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String XUKoRHI(int i, int i2) {
-        return lwH0w.yzolvGg("Composition is ", " × ", i, " px", i2);
+        return lwH0w.yzolvGg("Composition is ", " ﾃ・", i, " px", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5631,7 +5631,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Z2qTR3J(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Set pose ‘", str, "’");
+        return H6OWkXZ5h.VqSO4Lt("Set pose 窶・, str, "窶・);
     }
 
     @Override // core.clnTCv2M
@@ -5666,7 +5666,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ZLvIgRiFz(String str) {
-        return x81uH1X.ETXmI(str, "Show “", str, "” only when");
+        return x81uH1X.ETXmI(str, "Show 窶・, str, "窶・only when");
     }
 
     @Override // core.clnTCv2M
@@ -5701,7 +5701,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ze6oUn(String str) {
-        return H6OWkXZ5h.VqSO4Lt("“", str, "” updated");
+        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・updated");
     }
 
     @Override // core.clnTCv2M
@@ -5822,7 +5822,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String aG0UdY1(int i, int i2) {
-        return H6OWkXZ5h.LyrUgTu(i, " triangles · ", i2 == 1 ? "1 island" : v9PYFr2V.HFMOOd6dn(i2, " islands"));
+        return H6OWkXZ5h.LyrUgTu(i, " triangles ﾂｷ ", i2 == 1 ? "1 island" : v9PYFr2V.HFMOOd6dn(i2, " islands"));
     }
 
     @Override // core.clnTCv2M
@@ -5953,9 +5953,9 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String b13inq7n(int i, Integer num) {
         if (num == null) {
-            return lwH0w.ADIKda(i, "Max scale ", "% reached — some shake is kept. Raise Max scale, or use Smooth motion or Show edges.");
+            return lwH0w.ADIKda(i, "Max scale ", "% reached 窶・some shake is kept. Raise Max scale, or use Smooth motion or Show edges.");
         }
-        return "Max scale " + i + "% reached — full steadying needs " + num + "%. Some shake is kept; raise Max scale, or use Smooth motion or Show edges.";
+        return "Max scale " + i + "% reached 窶・full steadying needs " + num + "%. Some shake is kept; raise Max scale, or use Smooth motion or Show edges.";
     }
 
     @Override // core.clnTCv2M
@@ -6014,7 +6014,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bBYynVQU0(int i, String str, String str2) {
-        return str + "–" + str2 + "s · " + i + " repeated";
+        return str + "窶・ + str2 + "s ﾂｷ " + i + " repeated";
     }
 
     @Override // core.clnTCv2M
@@ -6313,7 +6313,7 @@ public final class XuN3CnSN implements clnTCv2M {
         str.getClass();
         StringBuilder sb = new StringBuilder("Source: ");
         sb.append(str);
-        sb.append(" · ");
+        sb.append(" ﾂｷ ");
         return x81uH1X.ADIKda(j, " ms", sb);
     }
 
@@ -6324,7 +6324,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String d9Pwyl1I1(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Editing at ", str, " · playhead paused");
+        return H6OWkXZ5h.VqSO4Lt("Editing at ", str, " ﾂｷ playhead paused");
     }
 
     @Override // core.clnTCv2M
@@ -6469,7 +6469,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String eK9rF7(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("Frame at ", str, " · ", str2);
+        return H6OWkXZ5h.rj2oTU("Frame at ", str, " ﾂｷ ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -6610,7 +6610,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String f9ngf(int i) {
-        return lwH0w.ADIKda(i, "Export without an ad · ", " left today");
+        return lwH0w.ADIKda(i, "Export without an ad ﾂｷ ", " left today");
     }
 
     @Override // core.clnTCv2M
@@ -6922,7 +6922,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gkW2pCA(int i) {
-        return lwH0w.ADIKda(i, "Analyzed ", "% of the clip — the correction holds outside it. Analyze again after trimming.");
+        return lwH0w.ADIKda(i, "Analyzed ", "% of the clip 窶・the correction holds outside it. Analyze again after trimming.");
     }
 
     @Override // core.clnTCv2M
@@ -6932,7 +6932,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gmbw3u(int i, String str) {
-        return v9PYFr2V.ETXmI(str, " · ", i == 1 ? "1 preset" : v9PYFr2V.HFMOOd6dn(i, " presets"));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", i == 1 ? "1 preset" : v9PYFr2V.HFMOOd6dn(i, " presets"));
     }
 
     @Override // core.clnTCv2M
@@ -6997,7 +6997,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String h3AhcO61(String str) {
-        return x81uH1X.ETXmI(str, "Delete preset ‘", str, "’?");
+        return x81uH1X.ETXmI(str, "Delete preset 窶・, str, "窶・");
     }
 
     @Override // core.clnTCv2M
@@ -7521,7 +7521,7 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String jenUdAn(int i, String str) {
         str.getClass();
-        return str + " · Point " + i;
+        return str + " ﾂｷ Point " + i;
     }
 
     @Override // core.clnTCv2M
@@ -7621,7 +7621,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String kAIBts8Y(String str) {
-        return x81uH1X.ETXmI(str, "IK ‘", str, "’ holds this bone: drag the handle, or lower its weight to turn the bone.");
+        return x81uH1X.ETXmI(str, "IK 窶・, str, "窶・holds this bone: drag the handle, or lower its weight to turn the bone.");
     }
 
     @Override // core.clnTCv2M
@@ -7736,7 +7736,7 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kkmNj4q(String str) {
         str.getClass();
-        return "Clipboard · ".concat(str);
+        return "Clipboard ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7779,7 +7779,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ksLEU(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Video saved to the gallery (Movies/Keyflow) at ", str, ".");
+        return H6OWkXZ5h.VqSO4Lt("Video saved to the gallery (Movies/Tsuki) at ", str, ".");
     }
 
     @Override // core.clnTCv2M
@@ -8096,7 +8096,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mIcXH(int i, int i2) {
-        return lwH0w.AAWjF6fH("In ", i, " · Out ", i2);
+        return lwH0w.AAWjF6fH("In ", i, " ﾂｷ Out ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -8116,7 +8116,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mN2S8r5E8(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Saved “", str, "” to Presets");
+        return H6OWkXZ5h.VqSO4Lt("Saved 窶・, str, "窶・to Presets");
     }
 
     @Override // core.clnTCv2M
@@ -8176,7 +8176,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mdb6d(String str) {
-        return x81uH1X.ETXmI(str, "No effects match “", str, "”");
+        return x81uH1X.ETXmI(str, "No effects match 窶・, str, "窶・);
     }
 
     @Override // core.clnTCv2M
@@ -8196,7 +8196,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mkerS(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " copies asked — only the first 1024 are drawn");
+        return v9PYFr2V.pCMOplmOO(j, " copies asked 窶・only the first 1024 are drawn");
     }
 
     @Override // core.clnTCv2M
@@ -8262,7 +8262,7 @@ public final class XuN3CnSN implements clnTCv2M {
         }
         if (iHashCode == 1054633244) {
             if (str.equals("LOADING")) {
-                return "Building the relief…";
+                return "Building the relief窶ｦ";
             }
             return null;
         }
@@ -8497,7 +8497,7 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String oBrRiE0vj(String str) {
         str.getClass();
-        return "Mirror shapes · ".concat(str);
+        return "Mirror shapes ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -8620,9 +8620,9 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String op5Ry(int i, String str) {
         if (i == 0) {
-            return "No media in this project · ".concat(str);
+            return "No media in this project ﾂｷ ".concat(str);
         }
-        return i + " media " + (i == 1 ? "file" : "files") + " · " + str;
+        return i + " media " + (i == 1 ? "file" : "files") + " ﾂｷ " + str;
     }
 
     @Override // core.clnTCv2M
@@ -8709,7 +8709,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String p2h5R() {
-        return "Loading bones…";
+        return "Loading bones窶ｦ";
     }
 
     @Override // core.clnTCv2M
@@ -8839,7 +8839,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pyd8GKq(int i) {
-        return lwH0w.ADIKda(i, "Importing ", " files…");
+        return lwH0w.ADIKda(i, "Importing ", " files窶ｦ");
     }
 
     @Override // core.clnTCv2M
@@ -8964,7 +8964,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qb1PpZK(int i) {
-        return lwH0w.ADIKda(i, "Takes longer on this phone — the file stays at ", " FPS.");
+        return lwH0w.ADIKda(i, "Takes longer on this phone 窶・the file stays at ", " FPS.");
     }
 
     @Override // core.clnTCv2M
@@ -8975,7 +8975,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qeHVffBS() {
-        return "Mirror →";
+        return "Mirror 竊・;
     }
 
     @Override // core.clnTCv2M
@@ -9010,7 +9010,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qrcXwAQp() {
-        return "Mirroring…";
+        return "Mirroring窶ｦ";
     }
 
     @Override // core.clnTCv2M
@@ -9225,7 +9225,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ruTIIP(int i, String str) {
-        return H6OWkXZ5h.qLct9R1Ik("Solved · ", str, " px error · ", i, " points");
+        return H6OWkXZ5h.qLct9R1Ik("Solved ﾂｷ ", str, " px error ﾂｷ ", i, " points");
     }
 
     @Override // core.clnTCv2M
@@ -9810,7 +9810,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vQQJd5K(int i) {
-        return lwH0w.ADIKda(i, "Working… ", "%");
+        return lwH0w.ADIKda(i, "Working窶ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -9907,7 +9907,7 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String w1oFEcp8(int i, String str) {
         String strLyrUgTu = H6OWkXZ5h.LyrUgTu(i, " ", i == 1 ? "project" : "projects");
-        return str == null ? strLyrUgTu : cJndfciT.VqSO4Lt(strLyrUgTu, " · ", str, " on device");
+        return str == null ? strLyrUgTu : cJndfciT.VqSO4Lt(strLyrUgTu, " ﾂｷ ", str, " on device");
     }
 
     @Override // core.clnTCv2M
@@ -10002,7 +10002,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wcf87(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Image saved to the gallery (Pictures/Keyflow) at ", str, ".");
+        return H6OWkXZ5h.VqSO4Lt("Image saved to the gallery (Pictures/Tsuki) at ", str, ".");
     }
 
     @Override // core.clnTCv2M
@@ -10477,7 +10477,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String yv9I8(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("Shown ", str, "–", str2);
+        return H6OWkXZ5h.rj2oTU("Shown ", str, "窶・, str2);
     }
 
     @Override // core.clnTCv2M
@@ -10691,3 +10691,4 @@ public final class XuN3CnSN implements clnTCv2M {
         return KXzxTojGs;
     }
 }
+

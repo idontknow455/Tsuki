@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.Collection;
 import java.util.Iterator;
@@ -24,10 +24,10 @@ public final class VLibvLcJ {
     public Object yzolvGg;
 
     public VLibvLcJ(int i, OeH2scV0n oeH2scV0n) {
-        kqYm6ZB kqym6zb = new kqYm6ZB(4, negxZ5q.f6rOkeW, negxZ5q.class, "snapshot", "snapshot(Lcom/angkin/keyflow/model/LayerContent;Ljava/lang/String;Ljava/lang/String;J)Lcom/angkin/keyflow/model3d/ModelShapeSpec;", 0, 0);
+        kqYm6ZB kqym6zb = new kqYm6ZB(4, negxZ5q.f6rOkeW, negxZ5q.class, "snapshot", "snapshot(Lcom/tsuki/tsuki/model/LayerContent;Ljava/lang/String;Ljava/lang/String;J)Lcom/tsuki/tsuki/model3d/ModelShapeSpec;", 0, 0);
         oeH2scV0n = (i & 8) != 0 ? new PvFTkx0(24) : oeH2scV0n;
         qvLrDS qvlrds = new qvLrDS(26);
-        aCbh91Rx acbh91rx = new aCbh91Rx(1, Tk7Rnue.f6rOkeW, Tk7Rnue.class, "layout", "layout(Lcom/angkin/keyflow/model3d/ModelTextSpec;)Lcom/angkin/keyflow/model3d/ModelTextLayout;", 0, 0, 2);
+        aCbh91Rx acbh91rx = new aCbh91Rx(1, Tk7Rnue.f6rOkeW, Tk7Rnue.class, "layout", "layout(Lcom/tsuki/tsuki/model3d/ModelTextSpec;)Lcom/tsuki/tsuki/model3d/ModelTextLayout;", 0, 0, 2);
         this.f6rOkeW = kqym6zb;
         this.whjgU = 8388608L;
         this.ezDzCv6 = 64;
@@ -403,3 +403,4 @@ public final class VLibvLcJ {
         }
     }
 }
+

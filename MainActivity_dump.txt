@@ -1,0 +1,64 @@
+﻿=== line 18 ===
+15: import android.view.View;
+16: import android.view.ViewGroup;
+17: import com.tsuki.mai.auth.AuthConfig;
+18: import com.tsuki.mai.ui.UiGate;
+19: import com.tsuki.mai.ui.TsukiUiKit;
+20: import com.tsuki.mai.ui.ThemeColorManager;
+21: import com.tsuki.mai.playback.FrameStepManager;
+=== line 340 ===
+337:             YNwxC7nU yNwxC7nU = childAt instanceof YNwxC7nU ? (YNwxC7nU) childAt : null;
+338:             if (yNwxC7nU != null) {
+339:                 yNwxC7nU.setParentCompositionContext(null);
+340:                 if (UiGate.launch(this, yNwxC7nU, i5TUgJER)) {
+341:                     f3UpLYpsfx.VjuiSz15(this);
+342:                     return;
+343:                 } else {
+=== line 344 ===
+341:                     f3UpLYpsfx.VjuiSz15(this);
+342:                     return;
+343:                 } else {
+344:                     finish();
+345:                     return;
+346:                 }
+347:             }
+=== line 350 ===
+347:             }
+348:             YNwxC7nU yNwxC7nU2 = new YNwxC7nU(this);
+349:             yNwxC7nU2.setParentCompositionContext(null);
+350:             if (!UiGate.launch(this, yNwxC7nU2, i5TUgJER)) {
+351:                 finish();
+352:                 return;
+353:             }
+=== line 351 ===
+348:             YNwxC7nU yNwxC7nU2 = new YNwxC7nU(this);
+349:             yNwxC7nU2.setParentCompositionContext(null);
+350:             if (!UiGate.launch(this, yNwxC7nU2, i5TUgJER)) {
+351:                 finish();
+352:                 return;
+353:             }
+354:             View decorView = getWindow().getDecorView();
+=== line 364 ===
+361:             if (qaKvrPKX.yzolvGg(decorView) == null) {
+362:                 decorView.setTag(R.id.view_tree_saved_state_registry_owner, this);
+363:             }
+364:             setContentView(yNwxC7nU2, Hd3XeHM.f6rOkeW);
+365:             f3UpLYpsfx.VjuiSz15(this);
+366:         } catch (Throwable th) {
+367:             gugbw1my.A05T2PMh();
+=== line 403 ===
+400:         mkTB6dO.GNJJJSAf = new WeakReference(this);
+401:         mkTB6dO.CGCJaHsiIM = getApplicationContext();
+402:         if (!isFinishing()) {
+403:             if (!UiGate.resumeGate(this)) {
+404:                 finish();
+405:                 return;
+406:             }
+=== line 404 ===
+401:         mkTB6dO.CGCJaHsiIM = getApplicationContext();
+402:         if (!isFinishing()) {
+403:             if (!UiGate.resumeGate(this)) {
+404:                 finish();
+405:                 return;
+406:             }
+407:             nxVuPiezEV nxvupiezev2 = nxVuPiezEV.be1UVu8;

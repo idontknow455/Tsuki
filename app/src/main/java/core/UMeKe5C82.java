@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.Map;
 
@@ -11,7 +11,7 @@ public final /* synthetic */ class UMeKe5C82 extends igZqu implements HZG6iE9 {
     public final /* synthetic */ F8KzipiH v1apS;
 
     public UMeKe5C82(Ca20GQFeq ca20GQFeq, rENLZK renlzk, Map map, int i, F8KzipiH f8KzipiH, int i2) {
-        super(2, VVuLd.class, "capSkin", "addBevel$capSkin(Lcom/angkin/keyflow/model3d/ModelExtrude;Lcom/angkin/keyflow/model3d/OutlineFill$Result;Ljava/util/Map;ILcom/angkin/keyflow/model3d/ModelBevel$Inset;Lcom/angkin/keyflow/model3d/MeshVertex;I)Lcom/angkin/keyflow/model3d/MeshVertex;", 0);
+        super(2, VVuLd.class, "capSkin", "addBevel$capSkin(Lcom/tsuki/tsuki/model3d/ModelExtrude;Lcom/tsuki/tsuki/model3d/OutlineFill$Result;Ljava/util/Map;ILcom/tsuki/tsuki/model3d/ModelBevel$Inset;Lcom/tsuki/tsuki/model3d/MeshVertex;I)Lcom/tsuki/tsuki/model3d/MeshVertex;", 0);
         this.VqSO4Lt = i2;
         switch (i2) {
             case 1:
@@ -20,7 +20,7 @@ public final /* synthetic */ class UMeKe5C82 extends igZqu implements HZG6iE9 {
                 this.rGxYDgGQl = map;
                 this.O6GpiiET = i;
                 this.v1apS = f8KzipiH;
-                super(2, VVuLd.class, "capSkin", "addBevel$capSkin(Lcom/angkin/keyflow/model3d/ModelExtrude;Lcom/angkin/keyflow/model3d/OutlineFill$Result;Ljava/util/Map;ILcom/angkin/keyflow/model3d/ModelBevel$Inset;Lcom/angkin/keyflow/model3d/MeshVertex;I)Lcom/angkin/keyflow/model3d/MeshVertex;", 0);
+                super(2, VVuLd.class, "capSkin", "addBevel$capSkin(Lcom/tsuki/tsuki/model3d/ModelExtrude;Lcom/tsuki/tsuki/model3d/OutlineFill$Result;Ljava/util/Map;ILcom/tsuki/tsuki/model3d/ModelBevel$Inset;Lcom/tsuki/tsuki/model3d/MeshVertex;I)Lcom/tsuki/tsuki/model3d/MeshVertex;", 0);
                 break;
             default:
                 this.qLct9R1Ik = ca20GQFeq;
@@ -48,3 +48,4 @@ public final /* synthetic */ class UMeKe5C82 extends igZqu implements HZG6iE9 {
         }
     }
 }
+

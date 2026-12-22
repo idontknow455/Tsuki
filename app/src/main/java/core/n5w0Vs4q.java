@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -52,7 +52,7 @@ public final class n5w0Vs4q {
 
     public final void whjgU(Context context) {
         int i = 0;
-        SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("keyflow_ads", 0);
+        SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("tsuki_ads", 0);
         long epochDay = LocalDate.now().toEpochDay();
         long j = sharedPreferences.getLong("ticket_day", -1L);
         int i2 = sharedPreferences.getInt("ticket_count", 0);
@@ -72,3 +72,4 @@ public final class n5w0Vs4q {
         }
     }
 }
+

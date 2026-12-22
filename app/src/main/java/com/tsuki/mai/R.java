@@ -1,4 +1,4 @@
-package com.tsuki.mai;
+﻿package com.tsuki.mai;
 
 public final class R {
 
@@ -731,9 +731,9 @@ public final class R {
         public static final int foreground_material_light = 0x7f050070;
         public static final int highlighted_text_material_dark = 0x7f050071;
         public static final int highlighted_text_material_light = 0x7f050072;
-        public static final int keyflow_accent = 0x7f050073;
-        public static final int keyflow_accent_dark = 0x7f050074;
-        public static final int keyflow_background = 0x7f050075;
+        public static final int tsuki_accent = 0x7f050073;
+        public static final int tsuki_accent_dark = 0x7f050074;
+        public static final int tsuki_background = 0x7f050075;
         public static final int material_deep_teal_200 = 0x7f050218;
         public static final int material_deep_teal_500 = 0x7f050219;
         public static final int material_grey_100 = 0x7f05025c;
@@ -2091,7 +2091,7 @@ public final class R {
         public static final int Theme_AppCompat_CompactMenu = 0x7f110210;
         public static final int Theme_AppCompat_Light = 0x7f11021d;
         public static final int Theme_HsdpServiceTransparent = 0x7f11022b;
-        public static final int Theme_Keyflow = 0x7f11022d;
+        public static final int Theme_Tsuki = 0x7f11022d;
         public static final int Theme_MaterialComponents = 0x7f110249;
         public static final int Theme_MaterialComponents_DayNight_DarkActionBar = 0x7f110250;
         public static final int Theme_MaterialComponents_Light_DarkActionBar = 0x7f110269;
@@ -2294,3 +2294,4 @@ public final class R {
         public static final int splits0 = 0x7f130004;
     }
 }
+

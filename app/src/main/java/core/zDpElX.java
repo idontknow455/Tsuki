@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.os.Process;
 import android.os.SystemClock;
@@ -14,7 +14,7 @@ public final class zDpElX extends Thread {
     public final /* synthetic */ BRbRmh4 yzolvGg;
 
     public zDpElX(BRbRmh4 bRbRmh4) {
-        super("keyflow-audio-decode");
+        super("tsuki-audio-decode");
         this.yzolvGg = bRbRmh4;
         this.ADIKda = iSrlW8ZYG.ADIKda;
         this.AAWjF6fH = new ConcurrentLinkedQueue();
@@ -158,3 +158,4 @@ public final class zDpElX extends Thread {
         f6rOkeW();
     }
 }
+

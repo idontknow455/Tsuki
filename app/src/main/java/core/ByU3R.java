@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import androidx.compose.foundation.layout.FillElement;
 import androidx.compose.foundation.layout.K1RHrz;
@@ -640,7 +640,7 @@ public final /* synthetic */ class ByU3R implements HZG6iE9 {
                 A9wpCYS a9wpCYS2 = (A9wpCYS) obj;
                 int iIntValue2 = ((Integer) obj2).intValue();
                 if (a9wpCYS2.EdgpIq(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
-                    SOH0xex.whjgU(((PuJtk) bcoboemnl3.getValue()) == PuJtk.yzolvGg ? "Keyflow Pro required to pre-export this project" : "Pre-export failed", null, XcKdE5p6S.IexGxNR, swMCD5Wa.kYyJL6z(15), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS2, 24960, 0, 262122);
+                    SOH0xex.whjgU(((PuJtk) bcoboemnl3.getValue()) == PuJtk.yzolvGg ? "Tsuki Pro required to pre-export this project" : "Pre-export failed", null, XcKdE5p6S.IexGxNR, swMCD5Wa.kYyJL6z(15), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS2, 24960, 0, 262122);
                     PuJtk puJtk = (PuJtk) bcoboemnl3.getValue();
                     PuJtk puJtk2 = PuJtk.ETXmI;
                     if (puJtk != puJtk2 || FrFCZD.M2b6zB((String) bcoboemnl4.getValue())) {
@@ -729,3 +729,4 @@ public final /* synthetic */ class ByU3R implements HZG6iE9 {
         this.wZgCypW = dlg4i2;
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.ContentUris;
 import android.content.Context;
@@ -74,7 +74,7 @@ public final class tfBHJ extends ml5g8EE implements HZG6iE9 {
                 s6jImW7A.rGxYDgGQl(obj);
                 n5w0Vs4q n5w0vs4q = n5w0Vs4q.f6rOkeW;
                 context.getClass();
-                SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("keyflow_ads", 0);
+                SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences("tsuki_ads", 0);
                 long j = sharedPreferences.getLong("ticket_day", -1L);
                 int i2 = sharedPreferences.getInt("ticket_count", 0);
                 if (j != LocalDate.now().toEpochDay() || i2 < 0) {
@@ -209,3 +209,4 @@ public final class tfBHJ extends ml5g8EE implements HZG6iE9 {
         }
     }
 }
+

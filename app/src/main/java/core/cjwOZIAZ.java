@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.ArrayList;
 
@@ -9,7 +9,7 @@ public final /* synthetic */ class cjwOZIAZ extends igZqu implements OeH2scV0n {
     public final /* synthetic */ float rj2oTU;
 
     public cjwOZIAZ(aM3NVof am3nvof, OJUnVTXYQ oJUnVTXYQ, float f, ArrayList arrayList) {
-        super(0, VVuLd.class, "freeView", "SceneEditLayer_S34taXM$freeView(Lcom/angkin/keyflow/ui/screens/editor/scene/SceneEditCanvas;Lcom/angkin/keyflow/ui/screens/editor/scene/SceneEditScene;FLjava/util/List;)Lcom/angkin/keyflow/ui/screens/editor/scene/SceneEditView;", 0);
+        super(0, VVuLd.class, "freeView", "SceneEditLayer_S34taXM$freeView(Lcom/tsuki/tsuki/ui/screens/editor/scene/SceneEditCanvas;Lcom/tsuki/tsuki/ui/screens/editor/scene/SceneEditScene;FLjava/util/List;)Lcom/tsuki/tsuki/ui/screens/editor/scene/SceneEditView;", 0);
         this.VqSO4Lt = am3nvof;
         this.qLct9R1Ik = oJUnVTXYQ;
         this.rj2oTU = f;
@@ -29,3 +29,4 @@ public final /* synthetic */ class cjwOZIAZ extends igZqu implements OeH2scV0n {
         return uoUWWh.AAWjF6fH(f, m6rBuRHqC.HFMOOd6dn(arrayList, f, oJUnVTXYQ), ixine);
     }
 }
+

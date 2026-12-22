@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <public type="anim" name="abc_grow_fade_in_from_bottom" id="0x7f010002" />
     <public type="anim" name="abc_popup_enter" id="0x7f010003" />
@@ -716,9 +716,9 @@
     <public type="color" name="foreground_material_light" id="0x7f050070" />
     <public type="color" name="highlighted_text_material_dark" id="0x7f050071" />
     <public type="color" name="highlighted_text_material_light" id="0x7f050072" />
-    <public type="color" name="keyflow_accent" id="0x7f050073" />
-    <public type="color" name="keyflow_accent_dark" id="0x7f050074" />
-    <public type="color" name="keyflow_background" id="0x7f050075" />
+    <public type="color" name="tsuki_accent" id="0x7f050073" />
+    <public type="color" name="tsuki_accent_dark" id="0x7f050074" />
+    <public type="color" name="tsuki_background" id="0x7f050075" />
     <public type="color" name="material_deep_teal_200" id="0x7f050218" />
     <public type="color" name="material_deep_teal_500" id="0x7f050219" />
     <public type="color" name="material_grey_100" id="0x7f05025c" />
@@ -2049,7 +2049,7 @@
     <public type="style" name="Theme.AppCompat.CompactMenu" id="0x7f110210" />
     <public type="style" name="Theme.AppCompat.Light" id="0x7f11021d" />
     <public type="style" name="Theme.HsdpServiceTransparent" id="0x7f11022b" />
-    <public type="style" name="Theme.Keyflow" id="0x7f11022d" />
+    <public type="style" name="Theme.Tsuki" id="0x7f11022d" />
     <public type="style" name="Theme.MaterialComponents" id="0x7f110249" />
     <public type="style" name="Theme.MaterialComponents.DayNight.DarkActionBar" id="0x7f110250" />
     <public type="style" name="Theme.MaterialComponents.Light.DarkActionBar" id="0x7f110269" />
@@ -2248,3 +2248,4 @@
     <public type="xml" name="file_paths" id="0x7f130003" />
     <public type="xml" name="splits0" id="0x7f130004" />
 </resources>
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class DWQrcgc extends igZqu implements dLG4I {
     public final /* synthetic */ float O6GpiiET;
@@ -9,7 +9,7 @@ public final /* synthetic */ class DWQrcgc extends igZqu implements dLG4I {
     public final /* synthetic */ float v1apS;
 
     public DWQrcgc(float f, long j, float f2, float f3, float f4, float f5) {
-        super(1, VVuLd.class, "toComp", "SceneLightGizmo_pidDk9o$lambda$27$toComp(FJFFFFJ)Lcom/angkin/keyflow/model3d/SceneLightProjection$Point;", 0);
+        super(1, VVuLd.class, "toComp", "SceneLightGizmo_pidDk9o$lambda$27$toComp(FJFFFFJ)Lcom/tsuki/tsuki/model3d/SceneLightProjection$Point;", 0);
         this.VqSO4Lt = f;
         this.qLct9R1Ik = j;
         this.rj2oTU = f2;
@@ -28,3 +28,4 @@ public final /* synthetic */ class DWQrcgc extends igZqu implements dLG4I {
         return new VjcHj((this.rGxYDgGQl / 2.0f) + (fIntBitsToFloat2 / f), (this.v1apS / 2.0f) + (((Float.intBitsToFloat((int) (j & 4294967295L)) - (this.O6GpiiET / 2.0f)) - Float.intBitsToFloat((int) (j2 & 4294967295L))) / f));
     }
 }
+

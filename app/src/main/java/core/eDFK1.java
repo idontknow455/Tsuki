@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.ArrayList;
 import java.util.Map;
@@ -14,7 +14,7 @@ public final /* synthetic */ class eDFK1 extends igZqu implements OeH2scV0n {
     public final /* synthetic */ bcOBOeMNL v1apS;
 
     public eDFK1(Ary37 ary37, AQxJ86p36 aQxJ86p36, clnTCv2M clntcv2m, ljNPIuUHy ljnpiuuhy, bcOBOeMNL bcoboemnl, bcOBOeMNL bcoboemnl2, bcOBOeMNL bcoboemnl3, bcOBOeMNL bcoboemnl4) {
-        super(0, VVuLd.class, "addCollider", "Edit3DPhysicsPane$addCollider(Lcom/angkin/keyflow/model3d/ModelBone;Lcom/angkin/keyflow/model3d/ModelRig;Lcom/angkin/keyflow/i18n/Strings;Lcom/angkin/keyflow/ui/screens/editor/edit3d/Edit3DPhysicsUi;Landroidx/compose/runtime/State;Landroidx/compose/runtime/State;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/State;)V", 0);
+        super(0, VVuLd.class, "addCollider", "Edit3DPhysicsPane$addCollider(Lcom/tsuki/tsuki/model3d/ModelBone;Lcom/tsuki/tsuki/model3d/ModelRig;Lcom/tsuki/tsuki/i18n/Strings;Lcom/tsuki/tsuki/ui/screens/editor/edit3d/Edit3DPhysicsUi;Landroidx/compose/runtime/State;Landroidx/compose/runtime/State;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/State;)V", 0);
         this.VqSO4Lt = ary37;
         this.qLct9R1Ik = aQxJ86p36;
         this.rj2oTU = clntcv2m;
@@ -95,3 +95,4 @@ public final /* synthetic */ class eDFK1 extends igZqu implements OeH2scV0n {
         return RHta768t.f6rOkeW;
     }
 }
+

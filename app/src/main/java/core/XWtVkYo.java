@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.graphics.drawable.Drawable;
 import java.io.File;
@@ -40,7 +40,7 @@ public final /* synthetic */ class XWtVkYo implements dLG4I {
                 }
                 String name = new File(str).getName();
                 name.getClass();
-                return "keyflow:/asset/".concat(name);
+                return "tsuki:/asset/".concat(name);
             case 1:
                 File file = (File) obj2;
                 String str2 = (String) obj;
@@ -300,3 +300,4 @@ public final /* synthetic */ class XWtVkYo implements dLG4I {
         }
     }
 }
+

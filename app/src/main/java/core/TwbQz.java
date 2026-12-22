@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import java.util.ArrayList;
@@ -13,7 +13,7 @@ public final /* synthetic */ class TwbQz extends igZqu implements dLG4I {
     public final /* synthetic */ Context rj2oTU;
 
     public TwbQz(ku1nCC8J ku1ncc8j, BiWD0 biWD0, Context context, clnTCv2M clntcv2m) {
-        super(1, VVuLd.class, "deleteLaneKeyframes", "EditorScreenContent$deleteLaneKeyframes(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/engine/KeyframeStore;Landroid/content/Context;Lcom/angkin/keyflow/i18n/Strings;Ljava/util/List;)V", 0);
+        super(1, VVuLd.class, "deleteLaneKeyframes", "EditorScreenContent$deleteLaneKeyframes(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/engine/KeyframeStore;Landroid/content/Context;Lcom/tsuki/tsuki/i18n/Strings;Ljava/util/List;)V", 0);
         this.VqSO4Lt = ku1ncc8j;
         this.qLct9R1Ik = biWD0;
         this.rj2oTU = context;
@@ -183,3 +183,4 @@ public final /* synthetic */ class TwbQz extends igZqu implements dLG4I {
         return RHta768t.f6rOkeW;
     }
 }
+

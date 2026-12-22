@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class li92Nyw extends igZqu implements dLG4I {
     public final /* synthetic */ float LjzdkTaiR;
@@ -10,7 +10,7 @@ public final /* synthetic */ class li92Nyw extends igZqu implements dLG4I {
     public final /* synthetic */ float v1apS;
 
     public li92Nyw(hykPaUvU hykpauvu, String str, String str2, boolean z, float f, float f2, float f3) {
-        super(1, VVuLd.class, "keyed", "channelValue$keyed(Lcom/angkin/keyflow/engine/PropertySource;Ljava/lang/String;Ljava/lang/String;ZFFFJ)F", 0);
+        super(1, VVuLd.class, "keyed", "channelValue$keyed(Lcom/tsuki/tsuki/engine/PropertySource;Ljava/lang/String;Ljava/lang/String;ZFFFJ)F", 0);
         this.VqSO4Lt = hykpauvu;
         this.qLct9R1Ik = str;
         this.rj2oTU = str2;
@@ -26,3 +26,4 @@ public final /* synthetic */ class li92Nyw extends igZqu implements dLG4I {
         return Float.valueOf(t78RT.ADIKda(this.VqSO4Lt, this.qLct9R1Ik, this.rj2oTU, this.rGxYDgGQl, this.O6GpiiET, this.v1apS, this.LjzdkTaiR, jLongValue));
     }
 }
+

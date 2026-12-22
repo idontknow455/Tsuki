@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.List;
 import java.util.Locale;
@@ -7,1287 +7,1287 @@ import org.mozilla.javascript.Token;
 public final class NuJAJB implements clnTCv2M {
     public final /* synthetic */ XuN3CnSN f6rOkeW = XuN3CnSN.f6rOkeW;
     public static final NuJAJB whjgU = new NuJAJB();
-    public static final String ezDzCv6 = "3D सीन";
-    public static final String ul9uLJUM = "सीन";
-    public static final String l844Z = "3D सीन में मिलाएँ";
-    public static final String UgSSdblux = "सीन से निकालें";
-    public static final String HFMOOd6dn = "ऑब्जेक्ट";
-    public static final String pCMOplmOO = "माहौल";
-    public static final String ADIKda = "मोशन";
-    public static final String AAWjF6fH = "यह सीन खाली है। नीचे से 3D ऑब्जेक्ट, लाइट या नल जोड़ें।";
-    public static final String QVd7WzeM = "सीन में जोड़ें";
-    public static final String ETXmI = "सीन में जाएँ";
-    public static final String yzolvGg = "जाएँ";
-    public static final String LyrUgTu = "हो गया";
-    public static final String wZgCypW = "खिसकाएँ";
-    public static final String K9OlLG = "घुमाएँ";
-    public static final String VqSO4Lt = "कैमरा";
-    public static final String qLct9R1Ik = "व्यू रीसेट";
-    public static final String rj2oTU = "सीन लैब";
-    public static final String rGxYDgGQl = "फ्री व्यू";
-    public static final String O6GpiiET = "चुनने के लिए ऑब्जेक्ट पर टैप करें · घुमाने के लिए स्क्रीन खींचें · खिसकाने और ज़ूम के लिए दो उँगलियाँ";
-    public static final String v1apS = "3D सीन बन गया";
-    public static final String LjzdkTaiR = "सीन में सिर्फ़ 3D ऑब्जेक्ट, लाइट और नल जा सकते हैं।";
-    public static final String kYyJL6z = "पहले 3D ऑब्जेक्ट, लाइट या नल चुनें।";
-    public static final String u7AVZt5 = "सीन में ग्रुप नहीं रखे जा सकते। ग्रुप सीन के बाहर बनाएँ।";
-    public static final String nccOKIk2y = "साझा परछाइयाँ";
-    public static final String efpUr = "फ़र्श";
-    public static final String wG8XtF = "धुंध";
-    public static final String YjE2wtb2 = "चमक";
-    public static final String wDcZsq = "लेंस फ़्लेयर";
-    public static final String JDp16 = "परछाई दिखाएँ";
-    public static final String rDKpR1 = "फ़र्श, धुंध, चमक और लेंस फ़्लेयर पूरे सीन पर लागू होते हैं। हीरे वाली पंक्तियों पर कीफ़्रेम लग सकते हैं।";
-    public static final String lfEweIeJ = "3D सीन के अंदर 2D इफ़ेक्ट, मास्क, ब्लेंडिंग और मोशन ब्लर अलग-अलग ऑब्जेक्ट पर लागू नहीं होते। इन्हें सीन लेयर पर लगाएँ।";
-    public static final String j8bBm6Bc = "पहले सीन में कोई ऑब्जेक्ट जोड़ें।";
-    public static final String Nz1TwXGk = "किसी दूसरे ऑब्जेक्ट को एनिमेट करने के लिए ऑब्जेक्ट टैब में उसे टैप करें। कीफ़्रेम टाइमलाइन में बदले जा सकते हैं।";
-    public static final String IexGxNR = "3D बनाएँ";
-    public static final String BeCsUfuE = "शेप";
-    public static final String jFnKp = "इस शेप में एक्सट्रूड करने लायक कोई बंद फ़िल या दिखने वाला स्ट्रोक नहीं है।";
-    public static final String HyZdy = "आउटलाइन 50,000 पॉइंट से ज़्यादा है। पहले शेप को सरल बनाएँ।";
-    public static final String DeqBrqJkz = "यह 2D सोर्स का स्थिर स्नैपशॉट है। सोर्स में बाद में किए गए बदलाव इस ऑब्जेक्ट को नहीं बदलते।";
-    public static final String nxY6Wnl = "2D सोर्स को फ़ॉलो करें";
-    public static final String vnhhF08tq = "3D शेप छिपी हुई 2D लेयर के एनिमेशन के साथ बदलता है। इस शेप को स्थिर रखने के लिए बंद करें।";
-    public static final String udFZ2CUi = "2D सोर्स हटा दिया गया था। आख़िरी शेप रखा गया है।";
-    public static final String NypfFTf = "2D शेप एडिट करें";
-    public static final String w1oFEcp8 = "3D पर वापस जाएँ";
-    public static final String UhKhm3qDn = "फ़ोटो";
-    public static final String EdgpIq = "एज थ्रेशोल्ड";
-    public static final String ABtCvv = "पारदर्शिता फ़ॉलो करें मोड 3D ऑब्जेक्ट को फ़ोटो के पारदर्शी हिस्सों (लोगो, स्टिकर, कट-आउट) के साथ काटता है। मोटा कार्ड पूरी तस्वीर को एक स्लैब की तरह रखता है। रिलीफ़ चमकीले हिस्सों को ऊपर उठाता है, जैसे उभरा हुआ सिक्का।";
-    public static final String A05T2PMh = "इस थ्रेशोल्ड पर फ़ोटो में कुछ भी इतना ठोस (अपारदर्शी) नहीं है।";
-    public static final String VIhQS3 = "इस फ़ोटो को 3D में नहीं बदला जा सका।";
-    public static final String Je7HgT = "फ़ोटो को 3D बनाया जा रहा है…";
-    public static final String nRQYckxJL = "रिलीफ़ स्ट्रेंथ";
-    public static final String vm8bbaTX = "स्मूदनेस";
-    public static final String QsFrG = "गहरे हिस्से उभारें";
-    public static final String CaRhJh1 = "रिलीफ़ फ़ोटो पर बोन और वेट उपलब्ध नहीं हैं।";
-    public static final String rinpGNjq6 = "पोज़";
-    public static final String oi1me3gJ = "ऑटो-कीफ़्रेम";
-    public static final String tGbU5au = "घुमाने के लिए कोई बोन चुनें।";
-    public static final String M2b6zB = "पिछला कीफ़्रेम";
-    public static final String WfEYtijf = "अगला कीफ़्रेम";
-    public static final String nATouEU = "शुरू";
-    public static final String OR3ZV9Ue = "बीच";
-    public static final String JYycKj = "एक लेयर चुनें। उसके विकल्प यहाँ और टूल दाईं ओर दिखेंगे।";
-    public static final String RJNeFuOXC = "अंत";
-    public static final String krCyMP = "बोन लोड हो रही हैं…";
-    public static final String IlzY9q = "बोन लोड नहीं हो सकीं। फिर कोशिश करने के लिए 3D एडिट दोबारा खोलें।";
-    public static final String bZnQgG = "इस मॉडल में पोज़ करने के लिए कोई बोन नहीं है।";
-    public static final String ICM9sxe = "मुख्य";
-    public static final String tbvUv = "सभी";
-    public static final String y5Wb1RRUB = "बोन खोजें";
-    public static final String vMWSEP5G = "कोई मेल खाती बोन नहीं।";
-    public static final String K54fJgGL = "सूची में कोई बोन चुनें या व्यूपोर्ट में किसी जॉइंट पर टैप करें।";
-    public static final String fOimT = "बोन फैलाएँ";
-    public static final String Jtx7w0m = "बोन समेटें";
-    public static final String rhcemTaC = "बोन रीसेट करें";
-    public static final String qKXwb9 = "सब रीसेट करें";
-    public static final String hnbcH = "मिरर →";
-    public static final String RB9Whqf = "मिरर हो रहा है…";
-    public static final String Kw4VCW3 = "पार्टनर चुनें";
-    public static final String NrZbcH = "इस पोज़ को मिरर नहीं किया जा सका।";
-    public static final String DVehOvVpO = "पोज़ की जा सकने वाली बोन की सीमा पूरी हो गई है।";
-    public static final String KGq6Kc274 = "रिग बनाएँ";
-    public static final String hRCPsn = "रिग एडिट करें";
-    public static final String ZcicS = "रिग हटाएँ";
-    public static final String vw9q9qHLp = "रिग पूरा करें";
-    public static final String OOSfM96gc = "नया रूट";
-    public static final String ofb4fG = "सिमेट्री";
-    public static final String Wfzx5PyIL = "मॉडल के अंदर जॉइंट रखने के लिए उस पर टैप करें। जॉइंट चुनने के लिए उस पर टैप करें; हिलाने के लिए खींचें। गहराई के लिए सामने / बाएँ / ऊपर का इस्तेमाल करें। घुमाने के लिए खाली जगह पर खींचें; ज़ूम के लिए पिंच करें। “हो गया” दबाने से पहले इस रिग को पूरा करें या रद्द करें।";
-    public static final String jaf6vzc1U = "यह रिग नहीं बन सका। फिर कोशिश करें।";
-    public static final String s58UT5AXy = "हटाई गई बोन के पोज़, कीफ़्रेम और एक्सप्रेशन हटा दिए जाएँगे। जारी रखें?";
-    public static final String f8UnRI8 = "सिमेट्री पार्टनर समेत अधिकतम 128 बोन।";
-    public static final String UwABhz = "मैन्युअल रिग को रिग में दिए गए बोन कीफ़्रेम से एनिमेट करें।";
-    public static final String Iae6nVod2 = "लाइट";
-    public static final String jdqpC = "लाइट";
-    public static final String xBmcM = "टाइप";
-    public static final String WAs82OgJ = "इंटेंसिटी (%)";
-    public static final String mGCpGuKJ = "रंग";
-    public static final String kpJ6UDC = "कोन एंगल";
-    public static final String pKfbhz1 = "कोन फ़ेदर (%)";
-    public static final String SVzd8 = "फ़ॉलऑफ़";
-    public static final String tDwmhV29 = "रेडियस (px)";
-    public static final String MknLd6D = "शैडो डालती है";
-    public static final String GzHHoVv = "शैडो डार्कनेस (%)";
-    public static final String VyNX2 = "शैडो सॉफ़्टनेस (%)";
-    public static final String eqTAAq9U7 = "सिर्फ़ 3D मॉडल, 3D टेक्स्ट और 3D शेप को रोशन करती है। फ़ोटो, वीडियो और 2D लेयर पर लाइट का असर नहीं होता।";
-    public static final String yAWRFT8N = "एंबिएंट लाइट की कोई पोज़िशन या दिशा नहीं होती: यह जिन 3D ऑब्जेक्ट तक पहुँचती है, उन सबको बराबर रोशन करती है।";
-    public static final String i7GiwZz = "लाइट सिर्फ़ 3D मॉडल, 3D टेक्स्ट और 3D शेप पर असर करती है।";
-    public static final String VlVBNV4cW = "लाइट हिलाएँ";
-    public static final String ChGta = "लाइट की दिशा";
-    public static final String eV98xC0 = "सीन लाइट इस्तेमाल करें";
-    public static final String Dvw0y = "एंबिएंट ऑक्लूज़न";
-    public static final String mEMVIKn1G = "ऑक्लूज़न स्ट्रेंथ";
-    public static final String f14kZkD = "ऑक्लूज़न रेडियस (px)";
-    public static final String veVFw0SX = "सिलवटों, अंदर के कोनों और जहाँ हिस्से एक-दूसरे को छूते हैं, वहाँ अँधेरा करता है। सिर्फ़ एंबिएंट और रिफ़्लेक्ट हुई लाइट गहरी होती है।";
-    public static final String PnSrZ3uQZ = "यह ऑब्जेक्ट सीन की नहीं, नीचे दी गई अपनी लाइट इस्तेमाल करता है।";
-    public static final String x54gS = "कोई लाइट लेयर इस ऑब्जेक्ट तक नहीं पहुँचती, इसलिए यह नीचे दी गई अपनी लाइट इस्तेमाल करता है।";
-    public static final String soZGydHlB = "बोन";
-    public static final String JN3AEsbZ = "वेट एडिट करें";
-    public static final String Rp8Yo = "रीच";
-    public static final String NUNRJ = "सॉफ़्टनेस";
-    public static final String xiLTFQbO = "स्मूद";
-    public static final String R1vdR7EM7 = "रीच तय करता है कि यह बोन कितनी दूर तक खींचती है, सॉफ़्टनेस तय करती है कि असर कितनी नरमी से घटता है। लाल = तेज़, नीला = बिल्कुल नहीं। दूसरी बोन चुनने के लिए किसी जॉइंट पर टैप करें।";
-    public static final String iOwM6EM = "मॉडल के किसी हिस्से पर टैप करें, ताकि वह पूरी तरह इस बोन के साथ चले।";
-    public static final String uvZhFkX = "ब्रश साइज़";
-    public static final String gXH4ys8L = "स्ट्रेंथ";
-    public static final String ubMtR = "एक उंगली से पेंट करें: रिंग आपकी उंगली के ऊपर दिखती है। दो उंगलियों से व्यू हिलता है।";
-    public static final String pyd8GKq = "वेट अपडेट नहीं हो सके। फिर कोशिश करें।";
-    public static final String OJjKHmD = "मॉर्फ़";
-    public static final String UJwlhs = "उपयोग में";
-    public static final String oths3 = "मॉर्फ़ खोजें";
-    public static final String ElQwYHj = "कोई मेल खाता मॉर्फ़ नहीं।";
-    public static final String YOD5Gbn6z = "सूची में कोई मॉर्फ़ चुनें।";
-    public static final String HumColm = "वेट";
-    public static final String LFT4GofUr = "क्लिप में जोड़ें";
-    public static final String sUIDbO = "क्लिप से चल रहा है";
-    public static final String XONlhL95 = "मॉर्फ़ रीसेट";
-    public static final String jtb1B = "सभी मॉर्फ़ रीसेट करें";
-    public static final String ArC5gVS = "एडिट किए जा सकने वाले मॉर्फ़ की सीमा पूरी हो गई है।";
-    public static final String cjTGaAf = "एक साथ अधिकतम 8 मॉर्फ़ चलते हैं। सबसे तेज़ वाले इस्तेमाल होते हैं।";
-    public static final String vgWUZteRi = "मॉर्फ़ मॉडल में सेव किए गए आकार के बदलाव होते हैं, जैसे मुस्कान या पलक झपकना। कीफ़्रेम प्लेहेड की जगह पर एडिटर टाइमलाइन में लगते हैं।";
-    public static final String oJkJtN = "3D मॉडल के लिए “मीडिया बदलें” समर्थित नहीं है।";
-    public static final String LJVHr = "3D टेक्स्ट";
-    public static final String fZaKR2H = "3D टेक्स्ट एनिमेशन";
-    public static final String czBZ9f = "एनिमेटर का नाम बदलें";
-    public static final String YaynioL8 = "एक फ़ोटो, जिसे बिल्ट-इन स्टूडियो की जगह रियलिस्टिक सतहें रिफ़्लेक्ट करती हैं। मेटल पर यह सबसे ज़्यादा दिखती है।";
-    public static final String jiev3 = "इमेज चुनें";
-    public static final String v0e67C = "इमेज बदलें";
-    public static final String xTazqb = "हटाएँ";
-    public static final String VDagiOUD = "लोडिंग…";
-    public static final String Q4CvWU = "यह इमेज इस्तेमाल नहीं की जा सकी।";
-    public static final String ojng3 = "360° पैनोरमा (2:1 इमेज) की तरह इस्तेमाल हो रही है।";
-    public static final String pEOZpdvmo = "फ़ोटो की तरह इस्तेमाल हो रही है, जो मॉडल के चारों ओर मिरर की गई है।";
-    public static final String owLafKR = "पूरे मॉडल को मेटल बनाएँ";
+    public static final String ezDzCv6 = "3D 爨ｸ爭爨ｨ";
+    public static final String ul9uLJUM = "爨ｸ爭爨ｨ";
+    public static final String l844Z = "3D 爨ｸ爭爨ｨ 爨ｮ爭・､・爨ｮ爨ｿ爨ｲ爨ｾ爨鐘､・;
+    public static final String UgSSdblux = "爨ｸ爭爨ｨ 爨ｸ爭・爨ｨ爨ｿ爨歩､ｾ爨ｲ爭・､・;
+    public static final String HFMOOd6dn = "爨隊､ｬ爭財､憫･・､歩･財､・;
+    public static final String pCMOplmOO = "爨ｮ爨ｾ爨ｹ爭呉､ｲ";
+    public static final String ADIKda = "爨ｮ爭金､ｶ爨ｨ";
+    public static final String AAWjF6fH = "爨ｯ爨ｹ 爨ｸ爭爨ｨ 爨籾､ｾ爨ｲ爭 爨ｹ爭謂･､ 爨ｨ爭爨壟･・爨ｸ爭・3D 爨隊､ｬ爭財､憫･・､歩･財､・ 爨ｲ爨ｾ爨・､・爨ｯ爨ｾ 爨ｨ爨ｲ 爨憫･金､｡爨ｼ爭・､も･､";
+    public static final String QVd7WzeM = "爨ｸ爭爨ｨ 爨ｮ爭・､・爨憫･金､｡爨ｼ爭・､・;
+    public static final String ETXmI = "爨ｸ爭爨ｨ 爨ｮ爭・､・爨憫､ｾ爨鐘､・;
+    public static final String yzolvGg = "爨憫､ｾ爨鐘､・;
+    public static final String LyrUgTu = "爨ｹ爭・爨伶､ｯ爨ｾ";
+    public static final String wZgCypW = "爨籾､ｿ爨ｸ爨歩､ｾ爨鐘､・;
+    public static final String K9OlLG = "爨倨･≒､ｮ爨ｾ爨鐘､・;
+    public static final String VqSO4Lt = "爨歩･謂､ｮ爨ｰ爨ｾ";
+    public static final String qLct9R1Ik = "爨ｵ爭財､ｯ爭・爨ｰ爭爨ｸ爭・､・;
+    public static final String rj2oTU = "爨ｸ爭爨ｨ 爨ｲ爭謂､ｬ";
+    public static final String rGxYDgGQl = "爨ｫ爭財､ｰ爭 爨ｵ爭財､ｯ爭・;
+    public static final String O6GpiiET = "爨壟･≒､ｨ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨隊､ｬ爭財､憫･・､歩･財､・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・ﾂｷ 爨倨･≒､ｮ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｸ爭財､歩･財､ｰ爭爨ｨ 爨籾･爨も､壟･・､・ﾂｷ 爨籾､ｿ爨ｸ爨歩､ｾ爨ｨ爭・爨扉､ｰ 爨憫､ｼ爭も､ｮ 爨歩･・爨ｲ爨ｿ爨・爨ｦ爭・爨霞､≒､伶､ｲ爨ｿ爨ｯ爨ｾ爨・;
+    public static final String v1apS = "3D 爨ｸ爭爨ｨ 爨ｬ爨ｨ 爨伶､ｯ爨ｾ";
+    public static final String LjzdkTaiR = "爨ｸ爭爨ｨ 爨ｮ爭・､・爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 3D 爨隊､ｬ爭財､憫･・､歩･財､・ 爨ｲ爨ｾ爨・､・爨扉､ｰ 爨ｨ爨ｲ 爨憫､ｾ 爨ｸ爨歩､､爭・爨ｹ爭謂､も･､";
+    public static final String kYyJL6z = "爨ｪ爨ｹ爨ｲ爭・3D 爨隊､ｬ爭財､憫･・､歩･財､・ 爨ｲ爨ｾ爨・､・爨ｯ爨ｾ 爨ｨ爨ｲ 爨壟･≒､ｨ爭・､も･､";
+    public static final String u7AVZt5 = "爨ｸ爭爨ｨ 爨ｮ爭・､・爨伶･財､ｰ爭≒､ｪ 爨ｨ爨ｹ爭爨・爨ｰ爨籾･・爨憫､ｾ 爨ｸ爨歩､､爭・･､ 爨伶･財､ｰ爭≒､ｪ 爨ｸ爭爨ｨ 爨歩･・爨ｬ爨ｾ爨ｹ爨ｰ 爨ｬ爨ｨ爨ｾ爨鐘､≒･､";
+    public static final String nccOKIk2y = "爨ｸ爨ｾ爨杳､ｾ 爨ｪ爨ｰ爨巵､ｾ爨・､ｯ爨ｾ爨・;
+    public static final String efpUr = "爨ｫ爨ｼ爨ｰ爭財､ｶ";
+    public static final String wG8XtF = "爨ｧ爭≒､も､ｧ";
+    public static final String YjE2wtb2 = "爨壟､ｮ爨・;
+    public static final String wDcZsq = "爨ｲ爭・､も､ｸ 爨ｫ爨ｼ爭財､ｲ爭・､ｯ爨ｰ";
+    public static final String JDp16 = "爨ｪ爨ｰ爨巵､ｾ爨・爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
+    public static final String rDKpR1 = "爨ｫ爨ｼ爨ｰ爭財､ｶ, 爨ｧ爭≒､も､ｧ, 爨壟､ｮ爨・爨扉､ｰ 爨ｲ爭・､も､ｸ 爨ｫ爨ｼ爭財､ｲ爭・､ｯ爨ｰ 爨ｪ爭も､ｰ爭・爨ｸ爭爨ｨ 爨ｪ爨ｰ 爨ｲ爨ｾ爨伶･・爨ｹ爭金､､爭・爨ｹ爭謂､も･､ 爨ｹ爭爨ｰ爭・爨ｵ爨ｾ爨ｲ爭 爨ｪ爨も､歩･財､､爨ｿ爨ｯ爭金､・爨ｪ爨ｰ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｲ爨・爨ｸ爨歩､､爭・爨ｹ爭謂､も･､";
+    public static final String lfEweIeJ = "3D 爨ｸ爭爨ｨ 爨歩･・爨・､も､ｦ爨ｰ 2D 爨・､ｫ爨ｼ爭・､歩･財､・ 爨ｮ爨ｾ爨ｸ爭財､・ 爨ｬ爭財､ｲ爭・､も､｡爨ｿ爨も､・爨扉､ｰ 爨ｮ爭金､ｶ爨ｨ 爨ｬ爭財､ｲ爨ｰ 爨・､ｲ爨・爨・､ｲ爨・爨隊､ｬ爭財､憫･・､歩･財､・爨ｪ爨ｰ 爨ｲ爨ｾ爨伶･・爨ｨ爨ｹ爭爨・爨ｹ爭金､､爭・･､ 爨・､ｨ爭財､ｹ爭・､・爨ｸ爭爨ｨ 爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨ｲ爨伶､ｾ爨鐘､≒･､";
+    public static final String j8bBm6Bc = "爨ｪ爨ｹ爨ｲ爭・爨ｸ爭爨ｨ 爨ｮ爭・､・爨歩･金､・爨隊､ｬ爭財､憫･・､歩･財､・爨憫･金､｡爨ｼ爭・､も･､";
+    public static final String Nz1TwXGk = "爨歩､ｿ爨ｸ爭 爨ｦ爭も､ｸ爨ｰ爭・爨隊､ｬ爭財､憫･・､歩･財､・爨歩･・爨鐘､ｨ爨ｿ爨ｮ爭・､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨隊､ｬ爭財､憫･・､歩･財､・爨游･謂､ｬ 爨ｮ爭・､・爨霞､ｸ爭・爨游･謂､ｪ 爨歩､ｰ爭・､も･､ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨游､ｾ爨・､ｮ爨ｲ爨ｾ爨・､ｨ 爨ｮ爭・､・爨ｬ爨ｦ爨ｲ爭・爨憫､ｾ 爨ｸ爨歩､､爭・爨ｹ爭謂､も･､";
+    public static final String IexGxNR = "3D 爨ｬ爨ｨ爨ｾ爨鐘､・;
+    public static final String BeCsUfuE = "爨ｶ爭・､ｪ";
+    public static final String jFnKp = "爨・､ｸ 爨ｶ爭・､ｪ 爨ｮ爭・､・爨鐘､歩･財､ｸ爨游･財､ｰ爭も､｡ 爨歩､ｰ爨ｨ爭・爨ｲ爨ｾ爨ｯ爨・爨歩･金､・爨ｬ爨も､ｦ 爨ｫ爨ｼ爨ｿ爨ｲ 爨ｯ爨ｾ 爨ｦ爨ｿ爨籾､ｨ爭・爨ｵ爨ｾ爨ｲ爨ｾ 爨ｸ爭財､游･財､ｰ爭金､・爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String HyZdy = "爨・､霞､游､ｲ爨ｾ爨・､ｨ 50,000 爨ｪ爭霞､・､も､・爨ｸ爭・爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨ｹ爭謂･､ 爨ｪ爨ｹ爨ｲ爭・爨ｶ爭・､ｪ 爨歩･・爨ｸ爨ｰ爨ｲ 爨ｬ爨ｨ爨ｾ爨鐘､≒･､";
+    public static final String DeqBrqJkz = "爨ｯ爨ｹ 2D 爨ｸ爭金､ｰ爭財､ｸ 爨歩､ｾ 爨ｸ爭財､･爨ｿ爨ｰ 爨ｸ爭財､ｨ爭謂､ｪ爨ｶ爭霞､・爨ｹ爭謂･､ 爨ｸ爭金､ｰ爭財､ｸ 爨ｮ爭・､・爨ｬ爨ｾ爨ｦ 爨ｮ爭・､・爨歩､ｿ爨・爨伶､・爨ｬ爨ｦ爨ｲ爨ｾ爨ｵ 爨・､ｸ 爨隊､ｬ爭財､憫･・､歩･財､・爨歩･・爨ｨ爨ｹ爭爨・爨ｬ爨ｦ爨ｲ爨､爭・･､";
+    public static final String nxY6Wnl = "2D 爨ｸ爭金､ｰ爭財､ｸ 爨歩･・爨ｫ爨ｼ爭霞､ｲ爭・爨歩､ｰ爭・､・;
+    public static final String vnhhF08tq = "3D 爨ｶ爭・､ｪ 爨巵､ｿ爨ｪ爭 爨ｹ爭≒､・2D 爨ｲ爭・､ｯ爨ｰ 爨歩･・爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨歩･・爨ｸ爨ｾ爨･ 爨ｬ爨ｦ爨ｲ爨､爨ｾ 爨ｹ爭謂･､ 爨・､ｸ 爨ｶ爭・､ｪ 爨歩･・爨ｸ爭財､･爨ｿ爨ｰ 爨ｰ爨籾､ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｬ爨も､ｦ 爨歩､ｰ爭・､も･､";
+    public static final String udFZ2CUi = "2D 爨ｸ爭金､ｰ爭財､ｸ 爨ｹ爨游､ｾ 爨ｦ爨ｿ爨ｯ爨ｾ 爨伶､ｯ爨ｾ 爨･爨ｾ爭､ 爨・､籾､ｼ爨ｿ爨ｰ爭 爨ｶ爭・､ｪ 爨ｰ爨籾､ｾ 爨伶､ｯ爨ｾ 爨ｹ爭謂･､";
+    public static final String NypfFTf = "2D 爨ｶ爭・､ｪ 爨鐘､｡爨ｿ爨・爨歩､ｰ爭・､・;
+    public static final String w1oFEcp8 = "3D 爨ｪ爨ｰ 爨ｵ爨ｾ爨ｪ爨ｸ 爨憫､ｾ爨鐘､・;
+    public static final String UhKhm3qDn = "爨ｫ爨ｼ爭金､游･・;
+    public static final String EdgpIq = "爨鐘､・爨･爭財､ｰ爭・､ｶ爭金､ｲ爭財､｡";
+    public static final String ABtCvv = "爨ｪ爨ｾ爨ｰ爨ｦ爨ｰ爭財､ｶ爨ｿ爨､爨ｾ 爨ｫ爨ｼ爭霞､ｲ爭・爨歩､ｰ爭・､・爨ｮ爭金､｡ 3D 爨隊､ｬ爭財､憫･・､歩･財､・爨歩･・爨ｫ爨ｼ爭金､游･・爨歩･・爨ｪ爨ｾ爨ｰ爨ｦ爨ｰ爭財､ｶ爭 爨ｹ爨ｿ爨ｸ爭財､ｸ爭金､・(爨ｲ爭金､伶･・ 爨ｸ爭財､游､ｿ爨歩､ｰ, 爨歩､・爨・､霞､・ 爨歩･・爨ｸ爨ｾ爨･ 爨歩､ｾ爨游､､爨ｾ 爨ｹ爭謂･､ 爨ｮ爭金､游､ｾ 爨歩､ｾ爨ｰ爭財､｡ 爨ｪ爭も､ｰ爭 爨､爨ｸ爭財､ｵ爭爨ｰ 爨歩･・爨鐘､・爨ｸ爭財､ｲ爭謂､ｬ 爨歩･ 爨､爨ｰ爨ｹ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､ 爨ｰ爨ｿ爨ｲ爭爨ｫ爨ｼ 爨壟､ｮ爨歩･爨ｲ爭・爨ｹ爨ｿ爨ｸ爭財､ｸ爭金､・爨歩･・爨癌､ｪ爨ｰ 爨霞､爨ｾ爨､爨ｾ 爨ｹ爭・ 爨憫･謂､ｸ爭・爨霞､ｭ爨ｰ爨ｾ 爨ｹ爭≒､・爨ｸ爨ｿ爨歩･財､歩､ｾ爭､";
+    public static final String A05T2PMh = "爨・､ｸ 爨･爭財､ｰ爭・､ｶ爭金､ｲ爭財､｡ 爨ｪ爨ｰ 爨ｫ爨ｼ爭金､游･・爨ｮ爭・､・爨歩･≒､・爨ｭ爭 爨・､､爨ｨ爨ｾ 爨爭金､ｸ (爨・､ｪ爨ｾ爨ｰ爨ｦ爨ｰ爭財､ｶ爭) 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String VIhQS3 = "爨・､ｸ 爨ｫ爨ｼ爭金､游･・爨歩･・3D 爨ｮ爭・､・爨ｨ爨ｹ爭爨・爨ｬ爨ｦ爨ｲ爨ｾ 爨憫､ｾ 爨ｸ爨歩､ｾ爭､";
+    public static final String Je7HgT = "爨ｫ爨ｼ爭金､游･・爨歩･・3D 爨ｬ爨ｨ爨ｾ爨ｯ爨ｾ 爨憫､ｾ 爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ";
+    public static final String nRQYckxJL = "爨ｰ爨ｿ爨ｲ爭爨ｫ爨ｼ 爨ｸ爭財､游･財､ｰ爭・､も､･";
+    public static final String vm8bbaTX = "爨ｸ爭財､ｮ爭も､ｦ爨ｨ爭・､ｸ";
+    public static final String QsFrG = "爨伶､ｹ爨ｰ爭・爨ｹ爨ｿ爨ｸ爭財､ｸ爭・爨霞､ｭ爨ｾ爨ｰ爭・､・;
+    public static final String CaRhJh1 = "爨ｰ爨ｿ爨ｲ爭爨ｫ爨ｼ 爨ｫ爨ｼ爭金､游･・爨ｪ爨ｰ 爨ｬ爭金､ｨ 爨扉､ｰ 爨ｵ爭・､・爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・爨ｹ爭謂､も･､";
+    public static final String rinpGNjq6 = "爨ｪ爭金､憫､ｼ";
+    public static final String oi1me3gJ = "爨隊､游･・爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String tGbU5au = "爨倨･≒､ｮ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨ｬ爭金､ｨ 爨壟･≒､ｨ爭・､も･､";
+    public static final String M2b6zB = "爨ｪ爨ｿ爨巵､ｲ爨ｾ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String WfEYtijf = "爨・､伶､ｲ爨ｾ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String nATouEU = "爨ｶ爭≒､ｰ爭・;
+    public static final String OR3ZV9Ue = "爨ｬ爭爨・;
+    public static final String JYycKj = "爨鐘､・爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭・､も･､ 爨霞､ｸ爨歩･・爨ｵ爨ｿ爨歩､ｲ爭財､ｪ 爨ｯ爨ｹ爨ｾ爨・爨扉､ｰ 爨游･も､ｲ 爨ｦ爨ｾ爨謂､・爨内､ｰ 爨ｦ爨ｿ爨籾･・､も､伶･・･､";
+    public static final String RJNeFuOXC = "爨・､も､､";
+    public static final String krCyMP = "爨ｬ爭金､ｨ 爨ｲ爭金､｡ 爨ｹ爭・爨ｰ爨ｹ爭 爨ｹ爭謂､やｦ";
+    public static final String IlzY9q = "爨ｬ爭金､ｨ 爨ｲ爭金､｡ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩･爨も･､ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・3D 爨鐘､｡爨ｿ爨・爨ｦ爭金､ｬ爨ｾ爨ｰ爨ｾ 爨籾･金､ｲ爭・､も･､";
+    public static final String bZnQgG = "爨・､ｸ 爨ｮ爭霞､｡爨ｲ 爨ｮ爭・､・爨ｪ爭金､憫､ｼ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨ｬ爭金､ｨ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String ICM9sxe = "爨ｮ爭≒､籾･財､ｯ";
+    public static final String tbvUv = "爨ｸ爨ｭ爭";
+    public static final String y5Wb1RRUB = "爨ｬ爭金､ｨ 爨籾･金､憫･・､・;
+    public static final String vMWSEP5G = "爨歩･金､・爨ｮ爭・､ｲ 爨籾､ｾ爨､爭 爨ｬ爭金､ｨ 爨ｨ爨ｹ爭爨も･､";
+    public static final String K54fJgGL = "爨ｸ爭も､壟･ 爨ｮ爭・､・爨歩･金､・爨ｬ爭金､ｨ 爨壟･≒､ｨ爭・､・爨ｯ爨ｾ 爨ｵ爭財､ｯ爭も､ｪ爭金､ｰ爭財､・爨ｮ爭・､・爨歩､ｿ爨ｸ爭 爨憫･霞､・､も､・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､も･､";
+    public static final String fOimT = "爨ｬ爭金､ｨ 爨ｫ爭謂､ｲ爨ｾ爨鐘､・;
+    public static final String Jtx7w0m = "爨ｬ爭金､ｨ 爨ｸ爨ｮ爭・､游･・､・;
+    public static final String rhcemTaC = "爨ｬ爭金､ｨ 爨ｰ爭爨ｸ爭・､・爨歩､ｰ爭・､・;
+    public static final String qKXwb9 = "爨ｸ爨ｬ 爨ｰ爭爨ｸ爭・､・爨歩､ｰ爭・､・;
+    public static final String hnbcH = "爨ｮ爨ｿ爨ｰ爨ｰ 竊・;
+    public static final String RB9Whqf = "爨ｮ爨ｿ爨ｰ爨ｰ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ";
+    public static final String Kw4VCW3 = "爨ｪ爨ｾ爨ｰ爭財､游､ｨ爨ｰ 爨壟･≒､ｨ爭・､・;
+    public static final String NrZbcH = "爨・､ｸ 爨ｪ爭金､憫､ｼ 爨歩･・爨ｮ爨ｿ爨ｰ爨ｰ 爨ｨ爨ｹ爭爨・爨歩､ｿ爨ｯ爨ｾ 爨憫､ｾ 爨ｸ爨歩､ｾ爭､";
+    public static final String DVehOvVpO = "爨ｪ爭金､憫､ｼ 爨歩･ 爨憫､ｾ 爨ｸ爨歩､ｨ爭・爨ｵ爨ｾ爨ｲ爭 爨ｬ爭金､ｨ 爨歩･ 爨ｸ爭爨ｮ爨ｾ 爨ｪ爭も､ｰ爭 爨ｹ爭・爨伶､・爨ｹ爭謂･､";
+    public static final String KGq6Kc274 = "爨ｰ爨ｿ爨・爨ｬ爨ｨ爨ｾ爨鐘､・;
+    public static final String hRCPsn = "爨ｰ爨ｿ爨・爨鐘､｡爨ｿ爨・爨歩､ｰ爭・､・;
+    public static final String ZcicS = "爨ｰ爨ｿ爨・爨ｹ爨游､ｾ爨鐘､・;
+    public static final String vw9q9qHLp = "爨ｰ爨ｿ爨・爨ｪ爭も､ｰ爨ｾ 爨歩､ｰ爭・､・;
+    public static final String OOSfM96gc = "爨ｨ爨ｯ爨ｾ 爨ｰ爭も､・;
+    public static final String ofb4fG = "爨ｸ爨ｿ爨ｮ爭・､游･財､ｰ爭";
+    public static final String Wfzx5PyIL = "爨ｮ爭霞､｡爨ｲ 爨歩･・爨・､も､ｦ爨ｰ 爨憫･霞､・､も､・爨ｰ爨籾､ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨霞､ｸ 爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､も･､ 爨憫･霞､・､も､・爨壟･≒､ｨ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨霞､ｸ 爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・ 爨ｹ爨ｿ爨ｲ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨籾･爨も､壟･・､も･､ 爨伶､ｹ爨ｰ爨ｾ爨・爨歩･・爨ｲ爨ｿ爨・爨ｸ爨ｾ爨ｮ爨ｨ爭・/ 爨ｬ爨ｾ爨鐘､・/ 爨癌､ｪ爨ｰ 爨歩､ｾ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爭・､も･､ 爨倨･≒､ｮ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨籾､ｾ爨ｲ爭 爨憫､伶､ｹ 爨ｪ爨ｰ 爨籾･爨も､壟･・､・ 爨憫､ｼ爭も､ｮ 爨歩･・爨ｲ爨ｿ爨・爨ｪ爨ｿ爨も､・爨歩､ｰ爭・､も･､ 窶憫､ｹ爭・爨伶､ｯ爨ｾ窶・爨ｦ爨ｬ爨ｾ爨ｨ爭・爨ｸ爭・爨ｪ爨ｹ爨ｲ爭・爨・､ｸ 爨ｰ爨ｿ爨・爨歩･・爨ｪ爭も､ｰ爨ｾ 爨歩､ｰ爭・､・爨ｯ爨ｾ 爨ｰ爨ｦ爭財､ｦ 爨歩､ｰ爭・､も･､";
+    public static final String jaf6vzc1U = "爨ｯ爨ｹ 爨ｰ爨ｿ爨・爨ｨ爨ｹ爭爨・爨ｬ爨ｨ 爨ｸ爨歩､ｾ爭､ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､も･､";
+    public static final String s58UT5AXy = "爨ｹ爨游､ｾ爨・爨伶､・爨ｬ爭金､ｨ 爨歩･・爨ｪ爭金､憫､ｼ, 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨扉､ｰ 爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ 爨ｹ爨游､ｾ 爨ｦ爨ｿ爨・爨憫､ｾ爨鐘､≒､伶･・･､ 爨憫､ｾ爨ｰ爭 爨ｰ爨籾･・､・";
+    public static final String f8UnRI8 = "爨ｸ爨ｿ爨ｮ爭・､游･財､ｰ爭 爨ｪ爨ｾ爨ｰ爭財､游､ｨ爨ｰ 爨ｸ爨ｮ爭・､､ 爨・､ｧ爨ｿ爨歩､､爨ｮ 128 爨ｬ爭金､ｨ爭､";
+    public static final String UwABhz = "爨ｮ爭謂､ｨ爭財､ｯ爭≒､・､ｲ 爨ｰ爨ｿ爨・爨歩･・爨ｰ爨ｿ爨・爨ｮ爭・､・爨ｦ爨ｿ爨・爨伶､・爨ｬ爭金､ｨ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｸ爭・爨鐘､ｨ爨ｿ爨ｮ爭・､・爨歩､ｰ爭・､も･､";
+    public static final String Iae6nVod2 = "爨ｲ爨ｾ爨・､・;
+    public static final String jdqpC = "爨ｲ爨ｾ爨・､・;
+    public static final String xBmcM = "爨游､ｾ爨・､ｪ";
+    public static final String WAs82OgJ = "爨・､も､游･・､も､ｸ爨ｿ爨游･ (%)";
+    public static final String mGCpGuKJ = "爨ｰ爨も､・;
+    public static final String kpJ6UDC = "爨歩･金､ｨ 爨鐘､も､伶､ｲ";
+    public static final String pKfbhz1 = "爨歩･金､ｨ 爨ｫ爨ｼ爭・､ｦ爨ｰ (%)";
+    public static final String SVzd8 = "爨ｫ爨ｼ爭霞､ｲ爨隊､ｫ爨ｼ";
+    public static final String tDwmhV29 = "爨ｰ爭・､｡爨ｿ爨ｯ爨ｸ (px)";
+    public static final String MknLd6D = "爨ｶ爭謂､｡爭・爨｡爨ｾ爨ｲ爨､爭 爨ｹ爭・;
+    public static final String GzHHoVv = "爨ｶ爭謂､｡爭・爨｡爨ｾ爨ｰ爭財､歩､ｨ爭・､ｸ (%)";
+    public static final String VyNX2 = "爨ｶ爭謂､｡爭・爨ｸ爭霞､ｫ爨ｼ爭財､游､ｨ爭・､ｸ (%)";
+    public static final String eqTAAq9U7 = "爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 3D 爨ｮ爭霞､｡爨ｲ, 3D 爨游･・､歩･財､ｸ爭財､・爨扉､ｰ 3D 爨ｶ爭・､ｪ 爨歩･・爨ｰ爭金､ｶ爨ｨ 爨歩､ｰ爨､爭 爨ｹ爭謂･､ 爨ｫ爨ｼ爭金､游･・ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨扉､ｰ 2D 爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨ｲ爨ｾ爨・､・爨歩､ｾ 爨・､ｸ爨ｰ 爨ｨ爨ｹ爭爨・爨ｹ爭金､､爨ｾ爭､";
+    public static final String yAWRFT8N = "爨鐘､も､ｬ爨ｿ爨鐘､も､・爨ｲ爨ｾ爨・､・爨歩･ 爨歩･金､・爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ 爨ｯ爨ｾ 爨ｦ爨ｿ爨ｶ爨ｾ 爨ｨ爨ｹ爭爨・爨ｹ爭金､､爭: 爨ｯ爨ｹ 爨憫､ｿ爨ｨ 3D 爨隊､ｬ爭財､憫･・､歩･財､・爨､爨・爨ｪ爨ｹ爭≒､≒､壟､､爭 爨ｹ爭・ 爨霞､ｨ 爨ｸ爨ｬ爨歩･・爨ｬ爨ｰ爨ｾ爨ｬ爨ｰ 爨ｰ爭金､ｶ爨ｨ 爨歩､ｰ爨､爭 爨ｹ爭謂･､";
+    public static final String i7GiwZz = "爨ｲ爨ｾ爨・､・爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 3D 爨ｮ爭霞､｡爨ｲ, 3D 爨游･・､歩･財､ｸ爭財､・爨扉､ｰ 3D 爨ｶ爭・､ｪ 爨ｪ爨ｰ 爨・､ｸ爨ｰ 爨歩､ｰ爨､爭 爨ｹ爭謂･､";
+    public static final String VlVBNV4cW = "爨ｲ爨ｾ爨・､・爨ｹ爨ｿ爨ｲ爨ｾ爨鐘､・;
+    public static final String ChGta = "爨ｲ爨ｾ爨・､・爨歩･ 爨ｦ爨ｿ爨ｶ爨ｾ";
+    public static final String eV98xC0 = "爨ｸ爭爨ｨ 爨ｲ爨ｾ爨・､・爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爭・､・;
+    public static final String Dvw0y = "爨鐘､も､ｬ爨ｿ爨鐘､も､・爨隊､歩･財､ｲ爭も､憫､ｼ爨ｨ";
+    public static final String mEMVIKn1G = "爨隊､歩･財､ｲ爭も､憫､ｼ爨ｨ 爨ｸ爭財､游･財､ｰ爭・､も､･";
+    public static final String f14kZkD = "爨隊､歩･財､ｲ爭も､憫､ｼ爨ｨ 爨ｰ爭・､｡爨ｿ爨ｯ爨ｸ (px)";
+    public static final String veVFw0SX = "爨ｸ爨ｿ爨ｲ爨ｵ爨游･金､・ 爨・､も､ｦ爨ｰ 爨歩･・爨歩･金､ｨ爭金､・爨扉､ｰ 爨憫､ｹ爨ｾ爨・爨ｹ爨ｿ爨ｸ爭財､ｸ爭・爨鐘､・爨ｦ爭も､ｸ爨ｰ爭・爨歩･・爨巵･も､､爭・爨ｹ爭謂､・ 爨ｵ爨ｹ爨ｾ爨・爨・､≒､ｧ爭・､ｰ爨ｾ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､ 爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨鐘､も､ｬ爨ｿ爨鐘､も､・爨扉､ｰ 爨ｰ爨ｿ爨ｫ爨ｼ爭財､ｲ爭・､歩･財､・爨ｹ爭≒､・爨ｲ爨ｾ爨・､・爨伶､ｹ爨ｰ爭 爨ｹ爭金､､爭 爨ｹ爭謂･､";
+    public static final String PnSrZ3uQZ = "爨ｯ爨ｹ 爨隊､ｬ爭財､憫･・､歩･財､・爨ｸ爭爨ｨ 爨歩･ 爨ｨ爨ｹ爭爨・ 爨ｨ爭爨壟･・爨ｦ爭 爨伶､・爨・､ｪ爨ｨ爭 爨ｲ爨ｾ爨・､・爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String x54gS = "爨歩･金､・爨ｲ爨ｾ爨・､・爨ｲ爭・､ｯ爨ｰ 爨・､ｸ 爨隊､ｬ爭財､憫･・､歩･財､・爨､爨・爨ｨ爨ｹ爭爨・爨ｪ爨ｹ爭≒､≒､壟､､爭, 爨・､ｸ爨ｲ爨ｿ爨・爨ｯ爨ｹ 爨ｨ爭爨壟･・爨ｦ爭 爨伶､・爨・､ｪ爨ｨ爭 爨ｲ爨ｾ爨・､・爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String soZGydHlB = "爨ｬ爭金､ｨ";
+    public static final String JN3AEsbZ = "爨ｵ爭・､・爨鐘､｡爨ｿ爨・爨歩､ｰ爭・､・;
+    public static final String Rp8Yo = "爨ｰ爭爨・;
+    public static final String NUNRJ = "爨ｸ爭霞､ｫ爨ｼ爭財､游､ｨ爭・､ｸ";
+    public static final String xiLTFQbO = "爨ｸ爭財､ｮ爭も､ｦ";
+    public static final String R1vdR7EM7 = "爨ｰ爭爨・爨､爨ｯ 爨歩､ｰ爨､爨ｾ 爨ｹ爭・爨歩､ｿ 爨ｯ爨ｹ 爨ｬ爭金､ｨ 爨歩､ｿ爨､爨ｨ爭 爨ｦ爭も､ｰ 爨､爨・爨籾･爨も､壟､､爭 爨ｹ爭・ 爨ｸ爭霞､ｫ爨ｼ爭財､游､ｨ爭・､ｸ 爨､爨ｯ 爨歩､ｰ爨､爭 爨ｹ爭・爨歩､ｿ 爨・､ｸ爨ｰ 爨歩､ｿ爨､爨ｨ爭 爨ｨ爨ｰ爨ｮ爭 爨ｸ爭・爨倨､游､､爨ｾ 爨ｹ爭謂･､ 爨ｲ爨ｾ爨ｲ = 爨､爭・､憫､ｼ, 爨ｨ爭爨ｲ爨ｾ = 爨ｬ爨ｿ爨ｲ爭財､歩･≒､ｲ 爨ｨ爨ｹ爭爨も･､ 爨ｦ爭も､ｸ爨ｰ爭 爨ｬ爭金､ｨ 爨壟･≒､ｨ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩､ｿ爨ｸ爭 爨憫･霞､・､も､・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､も･､";
+    public static final String iOwM6EM = "爨ｮ爭霞､｡爨ｲ 爨歩･・爨歩､ｿ爨ｸ爭 爨ｹ爨ｿ爨ｸ爭財､ｸ爭・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・ 爨､爨ｾ爨歩､ｿ 爨ｵ爨ｹ 爨ｪ爭も､ｰ爭 爨､爨ｰ爨ｹ 爨・､ｸ 爨ｬ爭金､ｨ 爨歩･・爨ｸ爨ｾ爨･ 爨壟､ｲ爭・･､";
+    public static final String uvZhFkX = "爨ｬ爭財､ｰ爨ｶ 爨ｸ爨ｾ爨・､憫､ｼ";
+    public static final String gXH4ys8L = "爨ｸ爭財､游･財､ｰ爭・､も､･";
+    public static final String ubMtR = "爨鐘､・爨霞､も､伶､ｲ爭 爨ｸ爭・爨ｪ爭・､も､・爨歩､ｰ爭・､・ 爨ｰ爨ｿ爨も､・爨・､ｪ爨歩･ 爨霞､も､伶､ｲ爭 爨歩･・爨癌､ｪ爨ｰ 爨ｦ爨ｿ爨籾､､爭 爨ｹ爭謂･､ 爨ｦ爭・爨霞､も､伶､ｲ爨ｿ爨ｯ爭金､・爨ｸ爭・爨ｵ爭財､ｯ爭・爨ｹ爨ｿ爨ｲ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String pyd8GKq = "爨ｵ爭・､・爨・､ｪ爨｡爭・､・爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩･・･､ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､も･､";
+    public static final String OJjKHmD = "爨ｮ爭霞､ｰ爭財､ｫ爨ｼ";
+    public static final String UJwlhs = "爨霞､ｪ爨ｯ爭金､・爨ｮ爭・､・;
+    public static final String oths3 = "爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨籾･金､憫･・､・;
+    public static final String ElQwYHj = "爨歩･金､・爨ｮ爭・､ｲ 爨籾､ｾ爨､爨ｾ 爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｨ爨ｹ爭爨も･､";
+    public static final String YOD5Gbn6z = "爨ｸ爭も､壟･ 爨ｮ爭・､・爨歩･金､・爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨壟･≒､ｨ爭・､も･､";
+    public static final String HumColm = "爨ｵ爭・､・;
+    public static final String LFT4GofUr = "爨歩･財､ｲ爨ｿ爨ｪ 爨ｮ爭・､・爨憫･金､｡爨ｼ爭・､・;
+    public static final String sUIDbO = "爨歩･財､ｲ爨ｿ爨ｪ 爨ｸ爭・爨壟､ｲ 爨ｰ爨ｹ爨ｾ 爨ｹ爭・;
+    public static final String XONlhL95 = "爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｰ爭爨ｸ爭・､・;
+    public static final String jtb1B = "爨ｸ爨ｭ爭 爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｰ爭爨ｸ爭・､・爨歩､ｰ爭・､・;
+    public static final String ArC5gVS = "爨鐘､｡爨ｿ爨・爨歩､ｿ爨・爨憫､ｾ 爨ｸ爨歩､ｨ爭・爨ｵ爨ｾ爨ｲ爭・爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨歩･ 爨ｸ爭爨ｮ爨ｾ 爨ｪ爭も､ｰ爭 爨ｹ爭・爨伶､・爨ｹ爭謂･､";
+    public static final String cjTGaAf = "爨鐘､・爨ｸ爨ｾ爨･ 爨・､ｧ爨ｿ爨歩､､爨ｮ 8 爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨壟､ｲ爨､爭・爨ｹ爭謂､も･､ 爨ｸ爨ｬ爨ｸ爭・爨､爭・､憫､ｼ 爨ｵ爨ｾ爨ｲ爭・爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨ｹ爭金､､爭・爨ｹ爭謂､も･､";
+    public static final String vgWUZteRi = "爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｮ爭霞､｡爨ｲ 爨ｮ爭・､・爨ｸ爭・､ｵ 爨歩､ｿ爨・爨伶､・爨・､歩､ｾ爨ｰ 爨歩･・爨ｬ爨ｦ爨ｲ爨ｾ爨ｵ 爨ｹ爭金､､爭・爨ｹ爭謂､・ 爨憫･謂､ｸ爭・爨ｮ爭≒､ｸ爭財､歩､ｾ爨ｨ 爨ｯ爨ｾ 爨ｪ爨ｲ爨・爨杳､ｪ爨歩､ｨ爨ｾ爭､ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｪ爭財､ｲ爭・､ｹ爭・､｡ 爨歩･ 爨憫､伶､ｹ 爨ｪ爨ｰ 爨鐘､｡爨ｿ爨游､ｰ 爨游､ｾ爨・､ｮ爨ｲ爨ｾ爨・､ｨ 爨ｮ爭・､・爨ｲ爨伶､､爭・爨ｹ爭謂､も･､";
+    public static final String oJkJtN = "3D 爨ｮ爭霞､｡爨ｲ 爨歩･・爨ｲ爨ｿ爨・窶憫､ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨ｬ爨ｦ爨ｲ爭・､や・爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String LJVHr = "3D 爨游･・､歩･財､ｸ爭財､・;
+    public static final String fZaKR2H = "3D 爨游･・､歩･財､ｸ爭財､・爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ";
+    public static final String czBZ9f = "爨鐘､ｨ爨ｿ爨ｮ爭・､游､ｰ 爨歩､ｾ 爨ｨ爨ｾ爨ｮ 爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String YaynioL8 = "爨鐘､・爨ｫ爨ｼ爭金､游･・ 爨憫､ｿ爨ｸ爭・爨ｬ爨ｿ爨ｲ爭財､・爨・､ｨ 爨ｸ爭財､游･も､｡爨ｿ爨ｯ爭・爨歩･ 爨憫､伶､ｹ 爨ｰ爨ｿ爨ｯ爨ｲ爨ｿ爨ｸ爭財､游､ｿ爨・爨ｸ爨､爨ｹ爭・､・爨ｰ爨ｿ爨ｫ爨ｼ爭財､ｲ爭・､歩･財､・爨歩､ｰ爨､爭 爨ｹ爭謂､も･､ 爨ｮ爭・､游､ｲ 爨ｪ爨ｰ 爨ｯ爨ｹ 爨ｸ爨ｬ爨ｸ爭・爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨ｦ爨ｿ爨籾､､爭 爨ｹ爭謂･､";
+    public static final String jiev3 = "爨・､ｮ爭・､・爨壟･≒､ｨ爭・､・;
+    public static final String v0e67C = "爨・､ｮ爭・､・爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String xTazqb = "爨ｹ爨游､ｾ爨鐘､・;
+    public static final String VDagiOUD = "爨ｲ爭金､｡爨ｿ爨も､冷ｦ";
+    public static final String Q4CvWU = "爨ｯ爨ｹ 爨・､ｮ爭・､・爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨ｨ爨ｹ爭爨・爨歩･ 爨憫､ｾ 爨ｸ爨歩･爭､";
+    public static final String ojng3 = "360ﾂｰ 爨ｪ爭謂､ｨ爭金､ｰ爨ｮ爨ｾ (2:1 爨・､ｮ爭・､・ 爨歩･ 爨､爨ｰ爨ｹ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨ｹ爭・爨ｰ爨ｹ爭 爨ｹ爭謂･､";
+    public static final String pEOZpdvmo = "爨ｫ爨ｼ爭金､游･・爨歩･ 爨､爨ｰ爨ｹ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨ｹ爭・爨ｰ爨ｹ爭 爨ｹ爭・ 爨憫･・爨ｮ爭霞､｡爨ｲ 爨歩･・爨壟､ｾ爨ｰ爭金､・爨内､ｰ 爨ｮ爨ｿ爨ｰ爨ｰ 爨歩･ 爨伶､・爨ｹ爭謂･､";
+    public static final String owLafKR = "爨ｪ爭も､ｰ爭・爨ｮ爭霞､｡爨ｲ 爨歩･・爨ｮ爭・､游､ｲ 爨ｬ爨ｨ爨ｾ爨鐘､・;
     public static final String vzmVbI = "3D";
-    public static final String EaMcrDf = "मॉडल इंपोर्ट करें";
-    public static final String jjkMY231E = "3D टेक्स्ट";
-    public static final String rryIyb = "टेक्स्ट";
-    public static final String Zy8sLeM = "डिफ़ॉल्ट";
-    public static final String KZQH4xdDe = "बोल्ड";
-    public static final String zPZt4ZDH = "इटैलिक";
-    public static final String A18VK = "अलाइन";
-    public static final String E9Jdjt = "बेवल";
-    public static final String ISKYepzJ = "इस टेक्स्ट में कोई आउटलाइन नहीं है। जब तक आप आउटलाइन वाले अक्षर नहीं डालते, आख़िरी दिखने वाला टेक्स्ट बना रहेगा।";
-    public static final String ZvcCxQJ = "सामने, साइड और पीछे के रंग मटीरियल टैब में तय करें।";
-    public static final String JYMJURE = "इमेज";
-    public static final String qoO48dx = "यह इमेज इंपोर्ट नहीं हो सकी।";
-    public static final String cj4w5rcop = "इमेज चुनने से पहले रंग का एक्सप्रेशन बंद करें।";
-    public static final String rHZZw = "अक्षर";
-    public static final String H1QG77gck = "GPU 3D मॉडल की रेंडरिंग पूरी नहीं कर सका। फिर कोशिश करें, या कम रेज़ोल्यूशन चुनें।";
-    public static final String ywkS2 = "GPU प्रीव्यू रुक गया, इसलिए 3D लेयर छिपा दी गई हैं। फिर कोशिश करने के लिए प्रोजेक्ट दोबारा खोलें।";
-    public static final String b8aw51l = "इसके नीचे सब कुछ";
-    public static final String OgsYTs = "3D मॉडल ख़राब है या उसमें अमान्य ज्योमेट्री है।";
-    public static final String Q6NpCu = "यह मॉडल इस डिवाइस की इंपोर्ट सुरक्षा सीमा से ज़्यादा है।";
-    public static final String bIrYQZnc = "इस मॉडल के लिए काम करने की मेमोरी काफ़ी नहीं है। छोटा मॉडल आज़माएँ या दूसरे प्रोजेक्ट बंद करें।";
-    public static final String QEqajtNvz = "यह मॉडल एक असमर्थित फ़ीचर इस्तेमाल करता है। पॉलीगॉन फ़ेस और PNG, JPEG, WebP, BMP या TGA टेक्सचर वाला GLB, glTF (ZIP), VRM, OBJ (MTL के साथ ZIP), STL या PLY इम्पोर्ट करें।";
-    public static final String aAVitH = "Draco से कंप्रेस किए गए मॉडल समर्थित नहीं हैं। बिना कंप्रेस किया हुआ GLB एक्सपोर्ट करें।";
-    public static final String nEZWLFa = "मॉडल के लिए ज़रूरी एक फ़ाइल (मटीरियल, टेक्सचर या बफ़र) नहीं मिली। मॉडल और उसकी सभी फ़ाइलें एक ही ZIP में रखें।";
-    public static final String v3ytl = "इस ZIP में असुरक्षित पाथ हैं या यह एक्सट्रैक्शन की सीमा से ज़्यादा है।";
-    public static final String TgaWQ = "ZIP में ठीक एक मॉडल फ़ाइल (OBJ, glTF, GLB, VRM, STL या PLY) होनी चाहिए।";
-    public static final String g3Qmkc9 = "मॉडल का टेक्सचर डिकोड नहीं हो सका (PNG, JPEG, WebP, BMP या TGA)।";
-    public static final String WEXH8 = "3D मॉडल पढ़ा या सेव नहीं किया जा सका।";
-    public static final String OpqCGLpaz = "3D मॉडल इंपोर्ट अभी इस प्लैटफ़ॉर्म पर उपलब्ध नहीं है।";
-    public static final String WNWt17i = "इस मॉडल में रिग, एनिमेशन या मॉर्फ़ टारगेट हैं। यह एक स्थिर पोज़ में शुरू होता है: कोई क्लिप चलाएँ या 3D एडिट में उसे पोज़ दें।";
-    public static final String hI1BdXh = "अकेली OBJ फ़ाइल सिर्फ़ ज्योमेट्री इंपोर्ट करती है। मटीरियल और टेक्सचर के लिए ZIP इस्तेमाल करें।";
-    public static final String mTwSo6MX3 = "OBJ मटीरियल मोटे तौर पर मेटैलिक-रफ़नेस मटीरियल में बदले जाते हैं।";
-    public static final String IBQujCqNK = "कुछ MTL मैप या विकल्प समर्थित नहीं हैं और छोड़ दिए गए।";
-    public static final String LukGpD = "इस PLY में बताया गया टेक्सचर नहीं मिला, इसलिए उसे छोड़ दिया गया। उसे शामिल करने वाली ZIP इम्पोर्ट करें।";
-    public static final String Cv9s9ayQ = "डेड फ़्रेम खोजें";
-    public static final String Qaj6kQjxm = "दोहराए गए/फ़्रीज़ फ़्रेम के लिए पूरे सोर्स वीडियो को स्कैन करें। सोर्स का समय नीचे दिखता है। जान-बूझकर रखे गए स्टिल भी चिह्नित हो सकते हैं; टाइमिंग नहीं बदलती।";
-    public static final String cuyukJgsw = "सख़्त";
-    public static final String wq7KCH8 = "सामान्य";
-    public static final String KjEUYn = "संवेदनशील";
-    public static final String ZgcfN = "सोर्स फ़्रेम स्कैन नहीं हो सके। फ़ाइल या डिकोडर उपलब्ध नहीं हो सकता।";
-    public static final String N2oP35c = "Keyflow";
-    public static final String oBrRiE0vj = "रद्द करें";
-    public static final String Oniv55y = "डिलीट करें";
-    public static final String IeSHm = "बंद करें";
-    public static final String IiCqZky = "वापस";
-    public static final String hRkZy9y4 = "सेव करें";
-    public static final String Gtg6c = "नाम बदलें";
-    public static final String IuQVpu28a = "डुप्लिकेट";
-    public static final String iWnsRg = "कॉपी";
-    public static final String l8D8scy7d = "पेस्ट";
-    public static final String P4R6v = "हटाएँ";
-    public static final String q1hLB4 = "इंपोर्ट";
-    public static final String oqUbWdr = "कोई नहीं";
-    public static final String mkerS = "सेटिंग्स";
-    public static final String Ah6rduia = "विकल्प";
-    public static final String u1FG3qB = "फिर कोशिश करें";
-    public static final String tPiw8 = "नया प्रोजेक्ट";
-    public static final String TDDkpbJnh = "प्रोजेक्ट का नाम";
-    public static final String SdXBdlhcv = "प्रोजेक्ट का नाम बदलें";
-    public static final String U1vIYi = "प्रोजेक्ट हटाएँ";
-    public static final String p18l1 = "प्रोजेक्ट और उसकी सारी सामग्री इस फ़ोन से हटा दी जाएगी। इसे वापस नहीं लाया जा सकता।";
-    public static final String LUtSgM = "इस नाम का एक और प्रोजेक्ट पहले से है";
-    public static final String kcpmEQ = "प्रोजेक्ट बनाएँ";
-    public static final String m4bYvCvjS = "आस्पेक्ट रेशियो";
-    public static final String fhnNz6 = "कस्टम";
-    public static final String bvXUS = "फ़्रेम रेट (FPS)";
-    public static final String HB8Lld = "कैनवास";
-    public static final String WTB4YtcMm = "गुणवत्ता और FPS";
-    public static final String pkDLI9 = "आपका वर्कबेंच";
-    public static final String cOscr = "कोई प्रोजेक्ट नहीं";
-    public static final String EqMcJppq = "प्रोजेक्ट फ़ाइल एक्सपोर्ट";
-    public static final String ntIBe = "प्रोजेक्ट फ़ाइल इंपोर्ट";
-    public static final String hlInMcT9v = "Discord पर अपलोड करने के लिए बहुत बड़ी है। इसे सेव करें, फिर Google Drive से भेजें।";
-    public static final String FDUUqOx = "मीडिया शामिल करें";
-    public static final String njk9p = "लेयर का एनिमेशन बना रहता है, लेकिन वीडियो, इमेज और ऑडियो नहीं होंगे।";
-    public static final String ybHySMqe = "पैकिंग…";
-    public static final String yNIvh7A = "शेयर करें";
-    public static final String aiTr9M = "एक्सपोर्ट नाकाम";
-    public static final String wlyTGo = "प्रोजेक्ट पढ़ रहे हैं…";
-    public static final String TPBS1O = "यहाँ से एक्सपोर्ट";
-    public static final String y3OWt = "वह फ़ाइल Keyflow प्रोजेक्ट नहीं है।";
-    public static final String a38pU = "Keyflow के नए वर्शन से बनी है। पहले ऐप अपडेट करें।";
-    public static final String XhH81k9D = "अंदर का प्रोजेक्ट पढ़ा नहीं जा सका।";
-    public static final String BzgPQ = "वह फ़ाइल पढ़ी नहीं जा सकी।";
-    public static final String JiFoXN1 = "उस प्रोजेक्ट के लिए इस फ़ोन में खाली जगह काफ़ी नहीं है।";
-    public static final String jLEBeR = "प्रोजेक्ट सेटिंग्स";
-    public static final String d15MIt = "एक्सपोर्ट";
-    public static final String LhNpRwR = "मोशन ब्लर";
-    public static final String X9AvorPge = "पेरेंट";
-    public static final String wb4yn3 = "और";
-    public static final String hpecdqBCZ = "मीडिया इंपोर्ट";
-    public static final String KFVXOEM = "टेक्स्ट लेयर";
-    public static final String KWsiwx2xp = "सॉलिड लेयर";
-    public static final String QcPIEQ = "एडजस्टमेंट लेयर";
-    public static final String txjLFkfK = "शेप लेयर";
-    public static final String Ia2SOCR = "कैमरा";
-    public static final String kwUGX = "मीडिया";
-    public static final String RWmEqU2p = "टेक्स्ट";
-    public static final String hO8gI = "सॉलिड";
-    public static final String HEa3aGKs = "एडजस्टमेंट";
-    public static final String kcz1d = "नल";
-    public static final String OK3eyrL = "शेप";
-    public static final String ufnX8BM = "कैमरा";
-    public static final String mtpd5pOCx = "ज़ूम (%)";
-    public static final String xzdBJO2 = "कैमरे से देखने के लिए किसी लेयर का 3D स्विच चालू करें";
-    public static final String rCIjswu = "स्पेक्ट्रम को सुनने के लिए कोई ऑडियो या वीडियो लेयर जोड़ें";
-    public static final String F0d4p = "इस लेयर का इफ़ेक्ट 3D में बनता है — 3D स्विच चालू रहेगा";
-    public static final String lkzyql3 = "प्रीसेट";
-    public static final String E9aJG = "पॉइंट जोड़ने के लिए कर्व पर टैप करें · हटाने के लिए पॉइंट को ग्रिड से बाहर खींचें";
-    public static final String HlWaGV = "इस चैनल में कोई खाली पॉइंट नहीं — दूसरा जोड़ने के लिए एक हटाएँ";
-    public static final String gmLuOJAJ = "हटाएँ";
-    public static final String ChZSH = "रीसेट";
-    public static final String iNPZF = "लेंस";
-    public static final String cVbEQKrjg = "व्यू का एंगल (°)";
-    public static final String gbG8eZdA = "फ़ोकस";
-    public static final String yz5Liz = "डेप्थ ऑफ़ फ़ील्ड";
-    public static final String kPbAR = "लेयर पर फ़ोकस";
-    public static final String TsMot6ozX = "फ़ोकस दूरी (px)";
-    public static final String NAGe8g = "अपर्चर (px)";
-    public static final String SvUUO = "आइरिस आकार";
-    public static final String Cbmg8HJ = "वृत्त";
-    public static final String RnXvTp = "आइरिस घुमाव (°)";
-    public static final String x1kkxOVU = "हाइलाइट बूस्ट (%)";
-    public static final String OmKzJapbx = "हाइलाइट सीमा (%)";
-    public static final String yotYfLty = "डेप्थ ऑफ़ फ़ील्ड सिर्फ़ 3D लेयर को धुंधला करता है";
-    public static final String tfOBee = "3D व्यू";
-    public static final String mQ8Xg = "एक्टिव कैमरा";
-    public static final String PuxKoQsCl = "कस्टम व्यू";
-    public static final String thMT7gh = "ऊपर";
-    public static final String eipP52h = "बाएँ";
-    public static final String E5qKyGe2 = "रेंडर नहीं";
-    public static final String MlWa5Jurj = "कस्टम व्यू एडजस्ट करें";
-    public static final String g190Ew0u = "हॉरिज़ॉन्टल घुमाएँ";
-    public static final String gXJUsmP = "वर्टिकल घुमाएँ";
-    public static final String VE9pta3 = "दूरी";
-    public static final String wPRFmy = "चयन हटाएँ";
-    public static final String IxeTUGf = "एडिट";
-    public static final String KYBRJK = "टेक्स्ट एडिट";
-    public static final String aRYAXi1y = "एनिमेट";
-    public static final String WSW6ryj = "टेक्स्ट एनिमेशन";
-    public static final String q6aZsXqMf = "मूव";
-    public static final String OB3W7R = "इफ़ेक्ट";
-    public static final String nwFVZElZ = "इफ़ेक्ट जोड़ें";
-    public static final String I0qEEqxL = "ब्लेंडिंग";
-    public static final String XgjyEkhlX = "स्पीड";
-    public static final String jTq6z = "वॉल्यूम";
-    public static final String yOE6tqvL = "ब्लेंड स्ट्रेंथ";
-    public static final String b7DySOi1y = "मास्किंग";
-    public static final String CYkWFktKI = "क्लिपिंग मास्क";
-    public static final String fL5ZEZ8 = "सिर्फ़ वहीं दिखे जहाँ नीचे वाली लेयर के पिक्सेल हैं";
-    public static final String N9K9Osmg = "सभी लेयर चुनें";
-    public static final String a1ONs04vw = "कई लेयर चुनें";
-    public static final String Y9dQek = "चयन पूरा";
-    public static final String YpQWV0i = "लेयर ग्रुप करें";
-    public static final String gUDwEioZs = "अनग्रुप करें";
-    public static final String bGaas = "ट्रांसफ़ॉर्मेशन कोलैप्स";
-    public static final String vMqUwkAlT = "कोलैप्स: कैमरा अंदर की लेयर तक पहुँचता है। उन्हें 3D में घुमाने के लिए 3D चालू करें";
-    public static final String irKhjQ = "कोलैप्स: ग्रुप का 3D ट्रांसफ़ॉर्म अंदर की हर लेयर को हिलाता है";
-    public static final String WikIoIJI = "कोलैप्स बंद: ग्रुप एक फ़्लैट लेयर की तरह रेंडर होता है";
-    public static final String BFKse7ayi = "ग्रुप में जोड़ें";
-    public static final String MgROj4h = "ग्रुप से हटाएँ";
-    public static final String jjXrY = "कैनवास भरें";
-    public static final String XIhlB = "कैनवास में फ़िट";
-    public static final String jg6lviN6h = "हॉरिज़ॉन्टल फ़्लिप";
-    public static final String XA3eRX = "वर्टिकल फ़्लिप";
-    public static final String fmQ84 = "लेबल का रंग";
-    public static final String y3LUwV2 = "स्वचालित";
-    public static final String Ogv7kGi = "मीडिया जानकारी";
-    public static final String V6BxoNN8m = "पाथ में बदलें";
-    public static final String x1EPk = "बदलने के लिए कुछ नहीं: इस लेयर में कोई आउटलाइन नहीं है।";
-    public static final String kiikVHx = "प्रभावित लेयर";
-    public static final String Ny6pvGCir = "नीचे की सभी लेयर";
-    public static final String HdAmwxkXH = "इसके नीचे कोई लेयर नहीं";
-    public static final String Qk1PpbYtY = "सभी कीफ़्रेम दिखाएँ";
-    public static final String X1e9Mo2D = "सभी कीफ़्रेम छिपाएँ";
-    public static final String q5U0l = "क्लिपबोर्ड खाली है";
-    public static final String DPdYBU = "प्रॉपर्टी";
-    public static final String ni3GddxR9 = "प्रॉपर्टी पेस्ट करें";
-    public static final String ShIIXdx = "पहले डुप्लिकेट करने के लिए कोई लेयर चुनें";
-    public static final String M5jUNF = "पहले कोई लेयर कॉपी करें। उसकी प्रॉपर्टी ही पेस्ट होती हैं";
-    public static final String aTUyazfxp = "प्रॉपर्टी पेस्ट करने के लिए सिर्फ़ एक लेयर कॉपी करें";
-    public static final String kNDuw = "जिस लेयर पर पेस्ट करना है, उसे चुनें। कॉपी की गई लेयर को छोड़ दिया जाता है";
-    public static final String Xd8uE = "चुनी गई लेयर इनमें से कोई प्रॉपर्टी नहीं ले सकतीं";
-    public static final String m1spDNHM = "पोज़िशन";
-    public static final String QfEaUg = "स्केल";
-    public static final String FOGymu = "रोटेशन";
-    public static final String bMaz69 = "एंकर";
-    public static final String xfPz6xtJ = "ओपेसिटी";
-    public static final String ROry8QFPC = "इफ़ेक्ट";
-    public static final String dPEvpmp = "ब्लेंडिंग";
-    public static final String Zka3SmW15 = "मास्क";
-    public static final String TLRZkAio = "टेक्स्ट स्टाइल";
-    public static final String iU0xvO = "कीफ़्रेम";
-    public static final String U9SVu6t = "पहले टाइमलाइन की किसी लेन से कीफ़्रेम कॉपी करें";
-    public static final String nxVUxUxp = "सभी";
-    public static final String vvxzTABe = "कोई नहीं";
-    public static final String XKq2fHm9 = "जोड़ें";
-    public static final String Px2ttb7 = "बदलें";
-    public static final String tZDwJ = "एनिमेटेड";
-    public static final String LgTHzF = "स्टैटिक";
-    public static final String JqvipCe = "मार्क";
-    public static final String OmUWP = "लेयर";
-    public static final String AU4QBGuS = "अनडू";
-    public static final String e4BUi9G = "रीडू";
-    public static final String fl3mh3 = "ग्रिड और गाइड";
-    public static final String vBlBvCZc = "प्रीव्यू का आकार बदलें (रीसेट के लिए दो बार टैप करें)";
-    public static final String nGnEu0xuK = "ग्रिड";
-    public static final String i4eUlKhCh = "सेल";
-    public static final String DljGSvp = "कम सेल";
-    public static final String Ndtjd = "ज़्यादा सेल";
-    public static final String HADI4L1NK = "हेयरलाइन";
-    public static final String oZtkEm1 = "रूल ऑफ़ थर्ड्स";
-    public static final String RWopa = "सेफ़ एरिया";
-    public static final String VEUll6t1 = "टाइटल / एक्शन सेफ़";
-    public static final String E042B2bOx = "मोशन पाथ";
-    public static final String jGzKz = "कैनवास पर पोज़िशन कीफ़्रेम";
-    public static final String wphlm = "पोज़िशन कीफ़्रेम";
-    public static final String hWrXkf = "इन कर्व हैंडल";
-    public static final String jEfKC = "आउट कर्व हैंडल";
-    public static final String JobcrRZ = "ज़ूम इन";
-    public static final String nt2w5kYj = "ज़ूम आउट";
-    public static final String BIbGIy7Wf = "फ़िट";
-    public static final String cW5EbA = "पिंच से ज़ूम";
-    public static final String EAapf = "दो उंगलियों से ज़ूम और पैन करें";
-    public static final String HCDT5u = "रेज़ोल्यूशन";
-    public static final String Dbcgj4OE = "फ़्रेम रेट";
-    public static final String ruh9Zkc = "आस्पेक्ट";
-    public static final String xcKpPL = "शटर एंगल";
-    public static final String VcK4pvpo = "मोशन ब्लर की लंबाई (जिन लेयर में ब्लर टॉगल चालू है)";
-    public static final String U9bDTX = "बैकग्राउंड";
-    public static final String Ttgigzj = "फ़ाइल का नाम";
-    public static final String bKvTFnzU5 = "फ़ाइल साइज़";
-    public static final String pFgXR = "फ़ॉर्मैट";
-    public static final String HFHAhMtLz = "सोर्स की अवधि";
-    public static final String qGXFYSSO = "क्लिप की लंबाई";
-    public static final String z8Yj7 = "वीडियो कोडेक";
-    public static final String Whm4qt = "ऑडियो कोडेक";
-    public static final String YHu5PTB = "बिटरेट";
-    public static final String JBn5p = "सैंपल रेट";
-    public static final String of1LO = "चैनल";
-    public static final String RuFVU = "मोनो";
-    public static final String ZguRX = "स्टीरियो";
-    public static final String doIlQFS7Q = "पढ़ रहे हैं…";
-    public static final String LyM2S = "सोर्स फ़ाइल पढ़ी नहीं जा सकी";
-    public static final String rpGjxz = "पोज़िशन X";
-    public static final String HIkfds = "पोज़िशन Y";
-    public static final String sclU4jWW = "पोज़िशन Z";
-    public static final String ozb27H = "स्केल (%)";
-    public static final String y2SOaP60t = "स्केल X (%)";
-    public static final String ChjB7ipXE = "स्केल Y (%)";
-    public static final String J0aYs = "स्केल X";
-    public static final String rz12Ox7 = "स्केल Y";
-    public static final String uq5grBj = "स्केल X/Y अलग करें";
-    public static final String BpCXa3 = "स्केल X/Y जोड़ें";
-    public static final String o0BzguZfK = "पोज़िशन";
-    public static final String UeIa1tnGh = "डायमेंशन अलग करें";
-    public static final String YRoQQi1NB = "डायमेंशन जोड़ें";
-    public static final String RTT4ocz = "मूव मोड";
-    public static final String YDJXxHx = "लेयर हिलाने के लिए यहाँ स्वाइप करें";
-    public static final String ulhttGfCu = "बारीक";
-    public static final String goRyDhFb = "सीधा";
-    public static final String qbqfZ = "डिफ़ॉल्ट पर रीसेट करें";
-    public static final String nCVPlxav = "एक्सप्रेशन…";
-    public static final String E7l16 = "रोटेशन";
-    public static final String QvjT5ll = "रोटेशन X";
-    public static final String ILBREiD = "रोटेशन Y";
-    public static final String zPZfl = "रोटेशन Z";
-    public static final String PykKwCrNJ = "ओपेसिटी";
-    public static final String ySbnrOhB = "ओपेसिटी (%)";
-    public static final String OysJFfwE9 = "एंकर X";
-    public static final String Dcf7y = "एंकर Y";
-    public static final String YclJE = "प्रीसेट एंकर";
-    public static final String fYUvDJ = "कैनवास से अलाइन करें";
-    public static final String qlVoZui = "एट्रिब्यूट";
-    public static final String nCCX3NG = "एंकर और अलाइन";
-    public static final String ZEs6HvYC = "ग्राफ़ एडिटर";
-    public static final String uheUhko = "कीफ़्रेम जोड़ें";
-    public static final String bzfNCpUGK = "प्लेबैक स्पीड";
-    public static final String FfkMsfiq = "वॉल्यूम लेवल";
-    public static final String zp1rN197 = "म्यूट";
-    public static final String rg4iXDir = "100% से ऊपर का वॉल्यूम सिर्फ़ एक्सपोर्ट में लगता है — प्रीव्यू सोर्स से तेज़ नहीं बजा सकता।";
-    public static final String bdA7A = "टाइम रीमैप";
-    public static final String aHWSCITjA = "स्पीड रैंप वीडियो और ऑडियो क्लिप पर काम करता है।";
-    public static final String eAB0G = "क्लिप के सिरों पर लगे कीफ़्रेम खींचें: ज़्यादा दूर = धीमा, पास = तेज़।";
-    public static final String gmbw3u = "रीसेट";
-    public static final String uJiQw = "फ़्रेम इंटरपोलेशन";
-    public static final String ttsFboFV4 = "बंद";
-    public static final String utkEm = "फ़्रेम ब्लेंड";
-    public static final String bJeSc = "ऑप्टिकल फ़्लो";
-    public static final String JkxGXwEG = "धीमी की गई क्लिप के छूटे हुए फ़्रेम भरता है। ऑप्टिकल फ़्लो ज़्यादा शार्प है लेकिन भारी, और तेज़ चलती चीज़ों के किनारे मोड़ सकता है।";
-    public static final String G2tUMZUkZ = "टेक्स्ट";
-    public static final String kVycTzp = "एनिमेटर";
-    public static final String igkqwSB = "पाथ विकल्प";
-    public static final String rFqu1 = "पाथ";
-    public static final String fInga0ew = "कोई नहीं";
-    public static final String p2h5R = "मास्क → ड्रॉ में पाथ बनाएँ।";
-    public static final String LyH4UOJdZ = "पाथ उलटें";
-    public static final String SDm45RNKd = "पाथ के लंबवत";
-    public static final String fSrzx9T = "फ़ोर्स अलाइनमेंट";
-    public static final String DaKZR = "पहला मार्जिन";
-    public static final String YrdZsm2N = "आख़िरी मार्जिन";
-    public static final String ZsjSaqg = "यहाँ टेक्स्ट लिखें...";
-    public static final String eR8kdLLD = "साइज़";
-    public static final String hLp5n = "स्पेसिंग";
-    public static final String bWgUnjt = "लाइन";
-    public static final String sMrqKdx7 = "फ़ॉन्ट";
-    public static final String GBntYJi = "स्टाइल";
-    public static final String XUKoRHI = "लेआउट";
-    public static final String eD3O29 = "अक्षर";
-    public static final String RGOVY85 = "मूल";
-    public static final String btOOX = "सभी बड़े अक्षर";
-    public static final String zgUf2R6D3 = "सभी छोटे अक्षर";
-    public static final String B7MRo = "पहला अक्षर बड़ा";
-    public static final String lzpv3 = "हर पंक्ति";
-    public static final String KJhseckpq = "ब्लॉक";
-    public static final String mPw7q = "पैडिंग";
-    public static final String ezTY0 = "कोना";
-    public static final String X3skV1y = "बाहर";
-    public static final String XjrT0j = "बीच";
-    public static final String eLrjA = "अंदर";
-    public static final String Br5F9bqv = "नुकीला";
-    public static final String wAMCTqx = "पैराग्राफ़ बॉक्स";
-    public static final String Nn31NjBs = "बॉक्स के किनारे पर लाइन टूटे";
-    public static final String wglSLK = "लंबवत";
-    public static final String w0C8eZN = "दोनों ओर संरेखित";
-    public static final String T8vEwV = "ऊपर";
-    public static final String qYNPmCh = "बीच";
-    public static final String RkoK7W2Xg = "नीचे";
-    public static final String IgLI0pL = "स्टाइल सेव करें";
-    public static final String lRtpNGHU = "स्टाइल सेव हुआ";
-    public static final String Qt5omzVZV = "यह स्टाइल हटाएँ?";
-    public static final String fl0gBm = "यह हर प्रोजेक्ट से हट जाएगा। जिस टेक्स्ट पर यह पहले से लगा है, वह वैसा ही रहेगा।";
-    public static final String iYUn58yo = "साफ़";
-    public static final String kQxWNR = "आउटलाइन";
-    public static final String Nm2t6 = "कैप्शन";
-    public static final String k8rCoeWM = "सुरुचिपूर्ण";
-    public static final String xfi3Z = "नियॉन";
-    public static final String NKNRY = "डिफ़ॉल्ट";
-    public static final String qXx8A = "फ़ॉन्ट खोजें";
-    public static final String PDyqTgjB = "सभी";
-    public static final String e3HaO4Wz = "इम्पोर्ट किए गए";
-    public static final String bqTDh76uC = "सिस्टम";
-    public static final String MRrS92BS = "कोई फ़ॉन्ट नहीं मिला";
-    public static final String UmM6x = "इस फ़ॉन्ट वाला टेक्स्ट, इस प्रोजेक्ट में या किसी और में, डिफ़ॉल्ट फ़ॉन्ट पर आ जाएगा। इसे वापस नहीं किया जा सकता।";
-    public static final String azblyrFC = "अलाइन";
-    public static final String QQyhf6dn = "और रंग";
-    public static final String FVqNx = "इटैलिक";
-    public static final String A4AtsLm = "अभी कोई एनिमेटर नहीं।";
-    public static final String hATUL = "एनिमेटर जोड़ें";
-    public static final String bYC1S3WX = "एनिमेशन कॉपी करें";
-    public static final String lpcPh4q = "एनिमेशन डुप्लिकेट करें";
-    public static final String y0xDAxG = "सभी एनिमेशन कॉपी करें";
-    public static final String aaN98VJ = "इस लेयर पर किसी और एनिमेटर का यही नाम पहले से है";
-    public static final String bUTzCtRc = "एनिमेशन पेस्ट करें";
-    public static final String jum9Kn = "एनिमेशन कॉपी हुआ";
-    public static final String PHYknYa = "कोई एनिमेशन कॉपी नहीं हुआ";
-    public static final String r7hRH7 = "यूनिट";
-    public static final String xqZO4 = "सभी";
-    public static final String jHOMB = "प्रति अक्षर";
-    public static final String Bd21E = "प्रति शब्द";
-    public static final String BzKHLS36z = "प्रति लाइन";
-    public static final String xSiwlC = "फ़्लो";
-    public static final String G5CK4 = "एक बार में एंट्री: स्ट्रेंथ, डिले, FROM वैल्यू";
-    public static final String yv9I8 = "रेंज";
-    public static final String jdDUde7s = "रेंज और विगली सेलेक्टर से चलने वाली प्रॉपर्टी";
-    public static final String ZnK0p = "जोड़ें";
-    public static final String UyMHhyIR3 = "यह एनिमेटर खाली है। शुरू करने के लिए प्रॉपर्टी जोड़ें।";
-    public static final String DrZmwry = "प्रॉपर्टी";
-    public static final String G1r4vC = "सेलेक्टर";
-    public static final String i7IS6EX = "ऊपर ले जाएँ";
-    public static final String eG3dD = "नीचे ले जाएँ";
-    public static final String iNOuY1r4 = "प्रीसेट";
-    public static final String UbQhIB = "इन";
-    public static final String kAIBts8Y = "आउट";
-    public static final String pJTAbfkQ2 = "लूप";
-    public static final String ILEyUqd = "जल्द आ रहा है";
-    public static final String RfzKPzFB = "इफ़ेक्ट खोजें";
-    public static final String BmrIJMWdv = "खोज साफ़ करें";
-    public static final String F4epI96U = "हालिया";
-    public static final String FmY8vzddI = "सभी";
-    public static final String oqY9M = "लोकप्रिय";
-    public static final String nAaSEL = "डिस्टॉर्ट";
-    public static final String krPVmAa = "सिमुलेशन";
-    public static final String jH8C1Y2 = "जनरेट";
-    public static final String aXfJve = "मोशन";
-    public static final String xRu4xy = "स्टाइलाइज़";
-    public static final String EEWyZ1C = "कीइंग";
-    public static final String zicgL77 = "ट्रांज़िशन";
-    public static final String Quy33 = "कंट्रोल";
-    public static final String tuSvBfW = "रिपीटर";
-    public static final String NtUTusc = "एक टैप वाली रेसिपी";
-    public static final String zXwLF1 = "Repeater के लिए अपनी इमेज वाली लेयर चाहिए";
-    public static final String aB2c1 = "ऊपर एक Repeater होना चाहिए";
-    public static final String It3EpOWBz = "Repeater के नीचे ले जाएँ";
-    public static final String rKI0i = "ऊपर कोई Proximity नहीं — लेआउट का केंद्र इस्तेमाल होगा";
-    public static final String GQxcT6qw = "Trail के लिए उपलब्ध नहीं";
-    public static final String W4v6GKmLV = "मॉडिफ़ायर जोड़ें";
-    public static final String diPhZ = "इफ़ेक्ट";
-    public static final String tGzhJS = "कोई इफ़ेक्ट नहीं।\nजोड़ने के लिए + दबाएँ।";
-    public static final String pou64uGr = "सेटिंग्स";
-    public static final String ksLEU = "इफ़ेक्ट कॉपी";
-    public static final String QXwVLq = "इफ़ेक्ट डुप्लिकेट करें";
-    public static final String wjegx6Q = "सभी इफ़ेक्ट कॉपी करें";
-    public static final String oX71EPP1j = "इफ़ेक्ट पेस्ट";
-    public static final String oLK0r = "इफ़ेक्ट कॉपी हुआ";
-    public static final String CfP6GR1 = "इफ़ेक्ट का नाम बदलें";
-    public static final String hhnaPsco = "इफ़ेक्ट का नाम";
-    public static final String nZGTs = "इस लेयर पर किसी और इफ़ेक्ट का यही नाम पहले से है";
-    public static final String A13FfAlK = "पुराने नाम वाले एक्सप्रेशन को नए नाम से अपडेट करना होगा।";
-    public static final String wL8I2CKnm = "एक्सप्रेशन रेफ़रेंस कॉपी करें";
-    public static final String Rxqdg4xNH = "एक्सप्रेशन रेफ़रेंस कॉपी हुआ";
-    public static final String nP45DG = "इफ़ेक्ट कॉपी नहीं हुआ";
-    public static final String VEr7f = "कीफ़्रेम चुनने के लिए उन पर टैप करें";
-    public static final String ESM3nLVWx = "अभी कुछ कॉपी नहीं हुआ";
-    public static final String HHd6iUr = "सेव किया गया पैलेट";
-    public static final String JxbFETX8 = "डिलीट के लिए देर तक दबाएँ";
-    public static final String tDduBOG7 = "प्रीव्यू से चुनें";
-    public static final String RULIFB5Z = "रंग सेव करें";
-    public static final String TtszB3WS = "खींचकर चुनें";
-    public static final String IFeBVD = "रंग";
-    public static final String OcMvl8qfV = "कोई नहीं";
-    public static final String f0yNULz = "शेप लेयर जोड़ें";
-    public static final String EXVA7hdZ = "लेयर डिलीट करें";
-    public static final String qRyk3wvH = "ऑडियो निकालें";
-    public static final String GrwSxj = "ऑडियो नए ट्रैक में निकाला गया (वीडियो म्यूट)";
-    public static final String rRSBiCem = "फ़िल";
-    public static final String VnaAqpU = "स्ट्रोक";
-    public static final String Yr17B4 = "शेप";
-    public static final String WQnR5 = "एडजस्ट";
-    public static final String EV8w3vB = "चौड़ाई";
-    public static final String h8reh2LOS = "ऊँचाई";
-    public static final String UPqvNMx = "गहराई";
-    public static final String gLyF1RBgU = "कोना";
-    public static final String UAf6bt = "मोटाई";
-    public static final String VrcxIKu7L = "स्वीप";
-    public static final String tTXWGp4 = "एंगल";
-    public static final String ETDAQXR = "सिरा";
-    public static final String bb8rji = "डंडी";
-    public static final String T7yOJhhY = "एम्प्लिट्यूड";
-    public static final String l5YgV1 = "हब";
-    public static final String WEwnLV8 = "साइज़";
-    public static final String FtMQq = "शेप";
-    public static final String wrzFm = "स्ट्रोक चौ.";
-    public static final String OeOmJ = "आस्पेक्ट रेशियो लॉक";
-    public static final String Kh5JpCl = "ग्रेडिएंट";
-    public static final String wcazPKFoT = "लीनियर";
-    public static final String fj6lJKQ = "रेडियल";
-    public static final String nldcZ = "एंगल";
-    public static final String SEijLnmp = "सेंटर X";
-    public static final String eWAvqcxt8 = "सेंटर Y";
-    public static final String Gq03adhQz = "शुरू";
-    public static final String oeUUG = "अंत";
-    public static final String l4kDbf2Yf = "ग्रेडिएंट शुरू";
-    public static final String ykdJZaf9L = "ग्रेडिएंट अंत";
-    public static final String BAutgQ1 = "रंग अदला-बदली";
-    public static final String s9nJrm = "ग्रेडिएंट चालू है (एडजस्ट में) — बंद होने पर यही रंग दिखता है";
-    public static final String igWi8J = "कॉम्प साइज़ बनाएँ";
-    public static final String qLCGT = "कंपोज़िशन जितना ही साइज़";
-    public static final String rNdqki = "वेक्टर";
-    public static final String p6neFw = "वेक्टर लेयर";
-    public static final String MJccBRGxk = "पाथ";
-    public static final String IFTc1ZGJ = "ड्रॉ";
-    public static final String xi6mp = "पाथ";
-    public static final String hGdTRFb = "पॉइंट पेरेंट";
-    public static final String AsuoQS5 = "यहाँ नल बनाएँ";
-    public static final String tThc63z = "सभी पॉइंट के लिए नल बनाएँ";
-    public static final String Oy4LmH = "पेरेंट बनाएँ";
-    public static final String gtauzr = "पेरेंट हटाएँ";
-    public static final String l4Hvmml8 = "इस कंटेनर में कोई नल नहीं";
-    public static final String bgTuWPUhH = "और";
-    public static final String YUYLup = "पूर्वावलोकन";
-    public static final String wcOHhm = "पूर्वावलोकन चालू · संपादन रुका है";
-    public static final String xnEwz9hVh = "टेपर";
-    public static final String HgK5Vl6 = "टेपर शुरू";
-    public static final String qb1PpZK = "टेपर अंत";
-    public static final String TxycDRdE = "टेपर ईज़";
-    public static final String gMsaley1b = "स्वाइप से हिलाएँ";
-    public static final String yTQFys = "पेन";
-    public static final String tn9In = "चुनें";
-    public static final String hjjDEj = "स्मूद";
-    public static final String iAExh = "कोना";
-    public static final String FUVvZxWGi = "फ़्री";
-    public static final String EyEjhLpAO = "डिलीट";
-    public static final String b1UBBNLYI = "पिछला पॉइंट";
-    public static final String lV2pJ5 = "अगला पॉइंट";
-    public static final String wbZUL = "नया पाथ";
-    public static final String EwlRESHx = "बंद पाथ";
-    public static final String VFUyC7YF = "स्नैप";
-    public static final String gW0ZUbm = "हो गया";
-    public static final String c2PS2zw = "ईवन-ऑड होल";
-    public static final String Kl9Om7Ysr = "उंगली: टैप = कोना · खींचें = कर्व · लाइन पर टैप = पॉइंट जोड़ें";
-    public static final String Yr06rg = "उंगली: पॉइंट और हैंडल खींचें · लाइन पर टैप = पॉइंट जोड़ें";
-    public static final String Q8vCfWq2 = "टैप";
-    public static final String TFGZk = "होल्ड";
-    public static final String PXcH4bbo = "स्वाइप";
-    public static final String b043z = "उंगली उठाकर छोड़ें";
-    public static final String aAWX8Fpzo = "दबाए रखें…";
-    public static final String NSe0qPs3 = "खींच रहे हैं";
-    public static final String z0RjZJX = "कोना जोड़ें";
-    public static final String HWwJL = "कर्व जोड़ें";
-    public static final String h3AhcO61 = "चुनें";
-    public static final String Li6kv4 = "चयन हटाएँ";
-    public static final String fUZep = "पाथ बंद करें";
-    public static final String QIEm9345 = "पॉइंट हिलाएँ";
-    public static final String AUtMIa = "हैंडल हिलाएँ";
-    public static final String f83ILs3 = "लाइन पर पॉइंट जोड़ें";
-    public static final String M3c5f = "बीच में पॉइंट जोड़ें";
-    public static final String qVUD4pxU = "जोड़ें और खींचें";
-    public static final String UVOsn2il = "पहला पॉइंट";
-    public static final String oBEEshgjQ = "इन हैंडल";
-    public static final String UZU7M0Kz = "आउट हैंडल";
-    public static final String jcTOC = "लाइन पर";
-    public static final String ju4Uf6de = "लाइन का बीच";
-    public static final String knc4Xfd = "स्ट्रोक";
-    public static final String e2Vg6c = "ट्रिम पाथ";
-    public static final String VpEmFpT = "कैप";
-    public static final String TB40kuC = "जॉइन";
-    public static final String d5ICYTRg = "डैश";
-    public static final String fA64O3 = "गैप";
-    public static final String Txec8rBhB = "डैश ऑफ़सेट";
-    public static final String I5TTIx = "शुरू";
-    public static final String kNzuZTi = "अंत";
-    public static final String EScMMx8 = "ऑफ़सेट";
-    public static final String O8bTd5m = "बट";
-    public static final String ze6Fba = "गोल";
-    public static final String xJvHhvtyl = "चौकोर";
-    public static final String siPoiO5Oc = "माइटर";
-    public static final String QhCrI = "गोल";
-    public static final String G8oeKjbx = "बेवल";
-    public static final String mYDcoeFTo = "मास्क";
-    public static final String PYxtPZ = "मास्क";
-    public static final String k3arClo = "फ़ेदर";
-    public static final String p8uHFfBP = "आयत";
-    public static final String BEo3CeU = "अंडाकार";
-    public static final String HsstD2K = "पेन";
-    public static final String IhgDfIcZE = "अभी कोई मास्क नहीं। इस लेयर को किसी आकार में काटने के लिए एक जोड़ें।";
-    public static final String VV7AWSP = "पहले कोई मास्क जोड़ें या चुनें।";
-    public static final String v6y7L = "मोड";
-    public static final String Z4ztLr = "उलटा";
-    public static final String pL8Qp2 = "मास्क डिलीट करें";
-    public static final String HtqhYjc = "मास्क डुप्लिकेट";
-    public static final String RwOQt7 = "फ़ेदर";
-    public static final String ZBeCWe1ka = "मास्क ओपेसिटी";
-    public static final String eoApm = "एक्सपैंशन";
-    public static final String nW0wwj = "रोटो";
-    public static final String H46R4CHOz = "रोटो ब्रश";
-    public static final String CCFXPF0 = "रोटो ब्रश शुरू करें";
-    public static final String K0MjLsSnP = "ऑब्जेक्ट पर हरे रंग से पेंट करें। हिस्से हटाने के लिए बैकग्राउंड पर जाएँ और लाल रंग से पेंट करें।";
-    public static final String eBzj9N = "ऑब्जेक्ट";
-    public static final String ijnPjP = "बैकग्राउंड";
-    public static final String ckTbiE = "ब्रश";
-    public static final String WYmajH = "पूरी क्लिप ट्रैक करें";
-    public static final String V7phbl = "बाकी फ़्रेम अपडेट करें";
-    public static final String qJTKy = "रद्द करें";
-    public static final String dXMxY = "स्ट्रोक अनडू";
-    public static final String OAI0V4 = "ऑब्जेक्ट मॉडल लोड हो रहा है…";
-    public static final String QVEUB = "ऑब्जेक्ट खोजा जा रहा है…";
-    public static final String IALHzKX = "सेविंग…";
-    public static final String ShT7yzZT5 = "रोटो ब्रश वीडियो लेयर पर काम करता है।";
-    public static final String ZlL054B = "इस क्लिप पर रोटो ब्रश इस्तेमाल करने के लिए स्टेबलाइज़र बंद करें।";
-    public static final String nK3JlSVix = "इस क्लिप को रोटो ब्रश के लिए डिकोड नहीं किया जा सकता।";
-    public static final String BIjaL = "रोटो ब्रश नाकाम रहा। फिर कोशिश करें।";
-    public static final String hulq3 = "ट्रैकिंग के बाद स्ट्रोक बदले हैं — बाकी फ़्रेम अपडेट करें।";
-    public static final String poCzwR = "हर फ़्रेम अप-टू-डेट है।";
-    public static final String mu5TVBP6 = "किनारा";
-    public static final String H0meak = "स्मूद";
-    public static final String uSL9nwcI = "ऑब्जेक्ट मॉडल उपलब्ध नहीं — सिर्फ़ रंग और किनारों का इस्तेमाल हो रहा है।";
-    public static final String LdM7Xpp7w = "यह रोटो ब्रश मास्क है — इसे रोटो टैब में पेंट करें।";
-    public static final String ZLvIgRiFz = "रोटो ट्रैकिंग स्पैन";
-    public static final String vc6Poe = "बेस फ़्रेम";
-    public static final String btfjPLm = "करेक्शन";
-    public static final String y4idVZE = "पिछला फ़्रेम";
-    public static final String yqUWcfZwO = "अगला फ़्रेम";
-    public static final String FpDsn = "नतीजा दिखाएँ";
-    public static final String fEbMuq = "प्रोजेक्ट एक्सपोर्ट";
-    public static final String Thgr2pem = "वीडियो आउटपुट फ़ॉर्मैट";
-    public static final String HJSUd = "एसेट तैयार हो रहे हैं...";
-    public static final String SehmFRzp = "वीडियो कंप्रेस हो रहा है...";
-    public static final String C2nVV = "एक्सपोर्ट के दौरान कोई त्रुटि हुई।";
-    public static final String miCrDdKTD = "एक्सपोर्ट पूरा हुआ!";
-    public static final String BoG8w = "एडिटर पर वापस";
-    public static final String APK7DYvtE = "एक्सपोर्ट प्रीव्यू";
-    public static final String B5Ls0 = "सेव करने से पहले नतीजा देख लें। अभी गैलरी में सेव नहीं हुआ है।";
-    public static final String aTnTW = "गैलरी में सेव करें";
-    public static final String Dmbos = "छोड़ें";
-    public static final String S6TGft = "सेविंग...";
-    public static final String V05dejO = "एक्सपोर्ट नाकाम";
-    public static final String oMuHQPV4C = "डिवाइस की क्षमता के अनुसार रेज़ोल्यूशन अपने-आप घटा दिया गया।";
-    public static final String CIozqj9 = "वीडियो बिना आवाज़ के सेव हुआ: इस डिवाइस पर ऑडियो मिक्स नहीं हो सका।";
-    public static final String t1JJUv4nR = "इस रिज़ॉल्यूशन पर एक-दूसरे के आर-पार जाने वाले कुछ 3D मॉडल पुराने क्रम में बने (मेमोरी कम है)। उन्हें आर-पार दिखाने के लिए कम रिज़ॉल्यूशन चुनें।";
-    public static final String wJeV5k = "कोई अज्ञात त्रुटि हुई।";
-    public static final String Xp7Kvkm = "अनुमानित फ़ाइल साइज़";
-    public static final String djPnsU3 = "इस फ़ोन में मेमोरी कम है — 720p से ऊपर एक्सपोर्ट नाकाम हो सकता है। फिर भी कोशिश कर सकते हैं।";
-    public static final String y8D34pUs = "अनुमानित एक्सपोर्ट समय";
-    public static final String zx489t = "इस फ़ोन पर इस प्रोजेक्ट के पिछले एक्सपोर्ट के आधार पर।";
-    public static final String EKl9N = "ऑटो";
-    public static final String j2qnGGAf = "कम";
-    public static final String RAhG6CWS4 = "मध्यम";
-    public static final String RZJhYR7 = "उच्च";
-    public static final String Qu9x6R = "अधिकतम";
-    public static final String D07Uk = "कस्टम";
-    public static final String AYxwr = "फ़्रेम कैप्चर करें (PNG)";
-    public static final String aT7aq4 = "फ़्रेम कैप्चर हो रहा है…";
-    public static final String WoybGk9p = "कैप्चर प्रीव्यू";
-    public static final String NhfFKqPFY = "मीडिया जोड़ें";
-    public static final String MaUFXo = "प्रोजेक्ट में डालें";
-    public static final String zNSx0E = "फ़ोटो";
-    public static final String xsHoDzb = "वीडियो";
-    public static final String mmPzE = "ऑडियो";
-    public static final String vHLkArS = "ऑडियो या आर्टिस्ट खोजें";
-    public static final String cV2DUrIoi = "कोई मेल खाता ऑडियो नहीं।";
-    public static final String wk4qPw = "मीडिया एक्सेस माँगा जा रहा है…";
-    public static final String gpEBf = "लोडिंग…";
-    public static final String w2Xonsy = "ऐप के अंदर आपकी गैलरी दिखाने के लिए मीडिया एक्सेस ज़रूरी है।";
-    public static final String j1K5669 = "सेटिंग्स खोलें";
-    public static final String U0nEpVm = "फ़ाइल मैनेजर खोलें";
-    public static final String Oibdn4l = "डिवाइस से चुनें";
-    public static final String TRGYnCml = "फ़ोटो और वीडियो Android के अपने पिकर से चुने जाते हैं, इसलिए Keyflow आपकी पूरी गैलरी का एक्सेस कभी नहीं माँगता। किसी आइटम को वहाँ देर तक दबाकर उसका प्रीव्यू देखें। फ़ोल्डर एल्बम में नहीं दिख रहा? इसके बजाय सभी फ़ोल्डर ब्राउज़ करें।";
-    public static final String DemLY = "सभी फ़ोल्डर ब्राउज़ करें";
-    public static final String hz9TjZ7k = "सभी";
-    public static final String Loe3uKY8R = "चलाएँ";
-    public static final String t7h0Lw72g = "रोकें";
-    public static final String o0ZUlGl = "फ़ॉन्ट समर्थित नहीं (.ttf / .otf)";
-    public static final String AvJzZCRf = "मीडिया फ़ॉर्मैट समर्थित नहीं";
-    public static final String uAs0Syy = "पहले कॉपी करने के लिए कोई लेयर चुनें";
-    public static final String TNCMbByD = "पहले कोई लेयर कॉपी करें";
-    public static final String rI6N8J7d = "पहले ग्रुप करने के लिए कोई लेयर चुनें";
-    public static final String bvnWFGXfW = "ईज़िंग एडिट करने के लिए कम से कम 2 कीफ़्रेम चाहिए";
-    public static final String iRWUz = "मीडिया इंपोर्ट नहीं हो सका";
-    public static final String OdyvU546S = "PSD इंपोर्ट हुई";
-    public static final String rhEsU5 = "PSD फ़ाइलें: सभी फ़ोल्डर ब्राउज़ करें पर टैप करें";
-    public static final String wiWiPZB = "PSB (बड़ा डॉक्यूमेंट) फ़ाइलें समर्थित नहीं हैं। इसे PSD के रूप में सेव करें।";
-    public static final String mepfe = "सिर्फ़ 8-बिट PSD समर्थित हैं। इसे प्रति चैनल 8 बिट में बदलें।";
-    public static final String DecJq8XA = "सिर्फ़ RGB PSD समर्थित हैं। कलर मोड को RGB में बदलें।";
-    public static final String kStmBj4F = "यह PSD ZIP कंप्रेशन का उपयोग करती है, जो अभी समर्थित नहीं है।";
-    public static final String u4ojcAg = "यह PSD इस फ़ोन पर इंपोर्ट करने के लिए बहुत बड़ी है।";
-    public static final String KXtU40e = "यह PSD फ़ाइल खराब है या पढ़ी नहीं जा सकी।";
-    public static final String op5Ry = "इस लेयर को बदलने के लिए कोई फ़ोटो या वीडियो चुनें";
-    public static final String UU8WC0B = "मीडिया बदलें";
-    public static final String roKxPZAdt = "नया मीडिया कैसे रखें";
-    public static final String TvTeYHft = "सिर्फ़ पोज़िशन";
-    public static final String NmW8EW = "फ़िट";
-    public static final String gz82Bwwv = "स्ट्रेच";
-    public static final String qHdqMrr = "वही जगह, नए मीडिया के अपने साइज़ में।";
-    public static final String zp1t5 = "पुराने मीडिया के फ़्रेम के अंदर फ़िट होता है, आस्पेक्ट रेशियो वही रहता है।";
-    public static final String bIZI8uXQb = "पुराने मीडिया का फ़्रेम ठीक-ठीक भरता है। पिचका हुआ दिख सकता है।";
-    public static final String eO26j = "कई फ़ाइलें जोड़ते समय";
-    public static final String zDGiPpt7 = "एक के बाद एक";
-    public static final String xx8Cl = "सब एक साथ";
-    public static final String J3JFmSR7 = "हर फ़ाइल वहाँ शुरू होती है जहाँ पिछली ख़त्म होती है।";
-    public static final String q0e8Yff = "हर फ़ाइल प्लेहेड से शुरू होती है, और लेयर की तरह ऊपर-नीचे रखी जाती है।";
-    public static final String UpcHuSs = "स्प्लिट करने के लिए प्लेहेड को लेयर के अंदर रखें";
-    public static final String z2zRmbNAd = "स्क्रीन से रंग नहीं चुना जा सका";
-    public static final String v8Q242F = "ऐप अचानक बंद हो गया";
-    public static final String EvVuT9FBt = "क्या गलत हुआ, इसकी रिपोर्ट इस डिवाइस पर सेव हो गई है। इसे भेजना ही इस बग को ठीक करने का एकमात्र तरीका है — इसमें त्रुटि और आपके डिवाइस का मॉडल है, आपके प्रोजेक्ट से कुछ नहीं।";
-    public static final String pOZQrrMu5 = "रिपोर्ट भेजें";
-    public static final String p0xGmRFX9 = "अभी नहीं";
-    public static final String q6xC4q = "Keyflow क्रैश रिपोर्ट";
-    public static final String BzHJ2 = "इस प्रोजेक्ट में अभी एक्सपोर्ट करने के लिए कोई लेयर नहीं है।";
-    public static final String QENyu4 = "इस प्रोजेक्ट की रेंडर करने लायक कोई अवधि नहीं है — पहले किसी लेयर को कुछ लंबाई दें।";
-    public static final String iC97vg = "प्रोजेक्ट पढ़ा नहीं जा सका। उसे एक बार एडिटर में खोलें, फिर दोबारा एक्सपोर्ट करें।";
-    public static final String dmwLG9iQp = "वीडियो रेंडर करते समय मेमोरी ख़त्म हो गई। कम रेज़ोल्यूशन आज़माएँ, या प्रोजेक्ट का छोटा हिस्सा एक्सपोर्ट करें।";
-    public static final String zXAtVx4u = "यह वीडियो रेंडर करने के लिए स्टोरेज में काफ़ी खाली जगह नहीं है। कुछ जगह खाली करके फिर कोशिश करें।";
-    public static final String n5IxHaO = "इस डिवाइस के वीडियो एनकोडर ने एक्सपोर्ट से इनकार कर दिया। कम रेज़ोल्यूशन या फ़्रेम रेट आज़माएँ।";
-    public static final String r9phQ = "रेंडर किया हुआ वीडियो अब उपलब्ध नहीं है। कृपया फिर से एक्सपोर्ट करें।";
-    public static final String bAEcY = "गैलरी में सेव नहीं हो सका। आपकी रेंडर की हुई फ़ाइल दोबारा कोशिश के लिए रखी गई है। खाली स्टोरेज जाँचें और माँगे जाने पर स्टोरेज एक्सेस दें, फिर दोबारा सेव करें।";
-    public static final String Wdbqe = "इस डिवाइस पर GPU प्रीव्यू उपलब्ध नहीं है — इसकी जगह बेसिक प्रीव्यू दिख रहा है।";
-    public static final String JPg2Z1L = "मार्कर का नाम";
-    public static final String mCGmCRW = "मार्कर का नाम";
-    public static final String IS9v1DpN = "एक्सप्रेशन इस मार्कर को नाम से पा सकते हैं: marker.key(\"name\")";
-    public static final String gkW2pCA = "ऐप";
-    public static final String DlTIRa = "यह डिवाइस";
-    public static final String I3k2M3 = "मदद";
-    public static final String h7yR2 = "भाषा";
-    public static final String v2bbm = "फ़ोन की भाषा अपनाएँ";
-    public static final String eK9rF7 = "बनाया गया";
-    public static final String f96LEpA = "मॉडल";
+    public static final String EaMcrDf = "爨ｮ爭霞､｡爨ｲ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｰ爭・､・;
+    public static final String jjkMY231E = "3D 爨游･・､歩･財､ｸ爭財､・;
+    public static final String rryIyb = "爨游･・､歩･財､ｸ爭財､・;
+    public static final String Zy8sLeM = "爨｡爨ｿ爨ｫ爨ｼ爭霞､ｲ爭財､・;
+    public static final String KZQH4xdDe = "爨ｬ爭金､ｲ爭財､｡";
+    public static final String zPZt4ZDH = "爨・､游･謂､ｲ爨ｿ爨・;
+    public static final String A18VK = "爨・､ｲ爨ｾ爨・､ｨ";
+    public static final String E9Jdjt = "爨ｬ爭・､ｵ爨ｲ";
+    public static final String ISKYepzJ = "爨・､ｸ 爨游･・､歩･財､ｸ爭財､・爨ｮ爭・､・爨歩･金､・爨・､霞､游､ｲ爨ｾ爨・､ｨ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､ 爨憫､ｬ 爨､爨・爨・､ｪ 爨・､霞､游､ｲ爨ｾ爨・､ｨ 爨ｵ爨ｾ爨ｲ爭・爨・､歩･財､ｷ爨ｰ 爨ｨ爨ｹ爭爨・爨｡爨ｾ爨ｲ爨､爭・ 爨・､籾､ｼ爨ｿ爨ｰ爭 爨ｦ爨ｿ爨籾､ｨ爭・爨ｵ爨ｾ爨ｲ爨ｾ 爨游･・､歩･財､ｸ爭財､・爨ｬ爨ｨ爨ｾ 爨ｰ爨ｹ爭・､伶､ｾ爭､";
+    public static final String ZvcCxQJ = "爨ｸ爨ｾ爨ｮ爨ｨ爭・ 爨ｸ爨ｾ爨・､｡ 爨扉､ｰ 爨ｪ爭爨巵･・爨歩･・爨ｰ爨も､・爨ｮ爨游･爨ｰ爨ｿ爨ｯ爨ｲ 爨游･謂､ｬ 爨ｮ爭・､・爨､爨ｯ 爨歩､ｰ爭・､も･､";
+    public static final String JYMJURE = "爨・､ｮ爭・､・;
+    public static final String qoO48dx = "爨ｯ爨ｹ 爨・､ｮ爭・､・爨・､も､ｪ爭金､ｰ爭財､・爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩･爭､";
+    public static final String cj4w5rcop = "爨・､ｮ爭・､・爨壟･≒､ｨ爨ｨ爭・爨ｸ爭・爨ｪ爨ｹ爨ｲ爭・爨ｰ爨も､・爨歩､ｾ 爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ 爨ｬ爨も､ｦ 爨歩､ｰ爭・､も･､";
+    public static final String rHZZw = "爨・､歩･財､ｷ爨ｰ";
+    public static final String H1QG77gck = "GPU 3D 爨ｮ爭霞､｡爨ｲ 爨歩･ 爨ｰ爭・､も､｡爨ｰ爨ｿ爨も､・爨ｪ爭も､ｰ爭 爨ｨ爨ｹ爭爨・爨歩､ｰ 爨ｸ爨歩､ｾ爭､ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､・ 爨ｯ爨ｾ 爨歩､ｮ 爨ｰ爭・､憫､ｼ爭金､ｲ爭財､ｯ爭も､ｶ爨ｨ 爨壟･≒､ｨ爭・､も･､";
+    public static final String ywkS2 = "GPU 爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨ｰ爭≒､・爨伶､ｯ爨ｾ, 爨・､ｸ爨ｲ爨ｿ爨・3D 爨ｲ爭・､ｯ爨ｰ 爨巵､ｿ爨ｪ爨ｾ 爨ｦ爭 爨伶､・爨ｹ爭謂､も･､ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｦ爭金､ｬ爨ｾ爨ｰ爨ｾ 爨籾･金､ｲ爭・､も･､";
+    public static final String b8aw51l = "爨・､ｸ爨歩･・爨ｨ爭爨壟･・爨ｸ爨ｬ 爨歩･≒､・;
+    public static final String OgsYTs = "3D 爨ｮ爭霞､｡爨ｲ 爨籾､ｼ爨ｰ爨ｾ爨ｬ 爨ｹ爭・爨ｯ爨ｾ 爨霞､ｸ爨ｮ爭・､・爨・､ｮ爨ｾ爨ｨ爭財､ｯ 爨憫･財､ｯ爭金､ｮ爭・､游･財､ｰ爭 爨ｹ爭謂･､";
+    public static final String Q6NpCu = "爨ｯ爨ｹ 爨ｮ爭霞､｡爨ｲ 爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨歩･ 爨・､も､ｪ爭金､ｰ爭財､・爨ｸ爭≒､ｰ爨歩･財､ｷ爨ｾ 爨ｸ爭爨ｮ爨ｾ 爨ｸ爭・爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨ｹ爭謂･､";
+    public static final String bIrYQZnc = "爨・､ｸ 爨ｮ爭霞､｡爨ｲ 爨歩･・爨ｲ爨ｿ爨・爨歩､ｾ爨ｮ 爨歩､ｰ爨ｨ爭・爨歩･ 爨ｮ爭・､ｮ爭金､ｰ爭 爨歩､ｾ爨ｫ爨ｼ爭 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､ 爨巵･金､游､ｾ 爨ｮ爭霞､｡爨ｲ 爨・､憫､ｼ爨ｮ爨ｾ爨鐘､・爨ｯ爨ｾ 爨ｦ爭も､ｸ爨ｰ爭・爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｬ爨も､ｦ 爨歩､ｰ爭・､も･､";
+    public static final String QEqajtNvz = "爨ｯ爨ｹ 爨ｮ爭霞､｡爨ｲ 爨鐘､・爨・､ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｫ爨ｼ爭爨壟､ｰ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､ 爨ｪ爭霞､ｲ爭爨伶･霞､ｨ 爨ｫ爨ｼ爭・､ｸ 爨扉､ｰ PNG, JPEG, WebP, BMP 爨ｯ爨ｾ TGA 爨游･・､歩･財､ｸ爨壟､ｰ 爨ｵ爨ｾ爨ｲ爨ｾ GLB, glTF (ZIP), VRM, OBJ (MTL 爨歩･・爨ｸ爨ｾ爨･ ZIP), STL 爨ｯ爨ｾ PLY 爨・､ｮ爭財､ｪ爭金､ｰ爭財､・爨歩､ｰ爭・､も･､";
+    public static final String aAVitH = "Draco 爨ｸ爭・爨歩､も､ｪ爭財､ｰ爭・､ｸ 爨歩､ｿ爨・爨伶､・爨ｮ爭霞､｡爨ｲ 爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｨ爨ｹ爭爨・爨ｹ爭謂､も･､ 爨ｬ爨ｿ爨ｨ爨ｾ 爨歩､も､ｪ爭財､ｰ爭・､ｸ 爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・GLB 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爭・､も･､";
+    public static final String nEZWLFa = "爨ｮ爭霞､｡爨ｲ 爨歩･・爨ｲ爨ｿ爨・爨憫､ｼ爨ｰ爭も､ｰ爭 爨鐘､・爨ｫ爨ｼ爨ｾ爨・､ｲ (爨ｮ爨游･爨ｰ爨ｿ爨ｯ爨ｲ, 爨游･・､歩･財､ｸ爨壟､ｰ 爨ｯ爨ｾ 爨ｬ爨ｫ爨ｼ爨ｰ) 爨ｨ爨ｹ爭爨・爨ｮ爨ｿ爨ｲ爭爭､ 爨ｮ爭霞､｡爨ｲ 爨扉､ｰ 爨霞､ｸ爨歩･ 爨ｸ爨ｭ爭 爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・爨鐘､・爨ｹ爭 ZIP 爨ｮ爭・､・爨ｰ爨籾･・､も･､";
+    public static final String v3ytl = "爨・､ｸ ZIP 爨ｮ爭・､・爨・､ｸ爭≒､ｰ爨歩･財､ｷ爨ｿ爨､ 爨ｪ爨ｾ爨･ 爨ｹ爭謂､・爨ｯ爨ｾ 爨ｯ爨ｹ 爨鐘､歩･財､ｸ爨游･財､ｰ爭謂､歩･財､ｶ爨ｨ 爨歩･ 爨ｸ爭爨ｮ爨ｾ 爨ｸ爭・爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨ｹ爭謂･､";
+    public static final String TgaWQ = "ZIP 爨ｮ爭・､・爨爭爨・爨鐘､・爨ｮ爭霞､｡爨ｲ 爨ｫ爨ｼ爨ｾ爨・､ｲ (OBJ, glTF, GLB, VRM, STL 爨ｯ爨ｾ PLY) 爨ｹ爭金､ｨ爭 爨壟､ｾ爨ｹ爨ｿ爨鐘･､";
+    public static final String g3Qmkc9 = "爨ｮ爭霞､｡爨ｲ 爨歩､ｾ 爨游･・､歩･財､ｸ爨壟､ｰ 爨｡爨ｿ爨歩･金､｡ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ (PNG, JPEG, WebP, BMP 爨ｯ爨ｾ TGA)爭､";
+    public static final String WEXH8 = "3D 爨ｮ爭霞､｡爨ｲ 爨ｪ爨｢爨ｼ爨ｾ 爨ｯ爨ｾ 爨ｸ爭・､ｵ 爨ｨ爨ｹ爭爨・爨歩､ｿ爨ｯ爨ｾ 爨憫､ｾ 爨ｸ爨歩､ｾ爭､";
+    public static final String OpqCGLpaz = "3D 爨ｮ爭霞､｡爨ｲ 爨・､も､ｪ爭金､ｰ爭財､・爨・､ｭ爭 爨・､ｸ 爨ｪ爭財､ｲ爭謂､游､ｫ爨ｼ爭霞､ｰ爭財､ｮ 爨ｪ爨ｰ 爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String WNWt17i = "爨・､ｸ 爨ｮ爭霞､｡爨ｲ 爨ｮ爭・､・爨ｰ爨ｿ爨・ 爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨ｯ爨ｾ 爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨游､ｾ爨ｰ爨伶･・､・爨ｹ爭謂､も･､ 爨ｯ爨ｹ 爨鐘､・爨ｸ爭財､･爨ｿ爨ｰ 爨ｪ爭金､憫､ｼ 爨ｮ爭・､・爨ｶ爭≒､ｰ爭・爨ｹ爭金､､爨ｾ 爨ｹ爭・ 爨歩･金､・爨歩･財､ｲ爨ｿ爨ｪ 爨壟､ｲ爨ｾ爨鐘､・爨ｯ爨ｾ 3D 爨鐘､｡爨ｿ爨・爨ｮ爭・､・爨霞､ｸ爭・爨ｪ爭金､憫､ｼ 爨ｦ爭・､も･､";
+    public static final String hI1BdXh = "爨・､歩･・､ｲ爭 OBJ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨憫･財､ｯ爭金､ｮ爭・､游･財､ｰ爭 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｰ爨､爭 爨ｹ爭謂･､ 爨ｮ爨游･爨ｰ爨ｿ爨ｯ爨ｲ 爨扉､ｰ 爨游･・､歩･財､ｸ爨壟､ｰ 爨歩･・爨ｲ爨ｿ爨・ZIP 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爭・､も･､";
+    public static final String mTwSo6MX3 = "OBJ 爨ｮ爨游･爨ｰ爨ｿ爨ｯ爨ｲ 爨ｮ爭金､游･・爨､爭呉､ｰ 爨ｪ爨ｰ 爨ｮ爭・､游･謂､ｲ爨ｿ爨・爨ｰ爨ｫ爨ｼ爨ｨ爭・､ｸ 爨ｮ爨游･爨ｰ爨ｿ爨ｯ爨ｲ 爨ｮ爭・､・爨ｬ爨ｦ爨ｲ爭・爨憫､ｾ爨､爭・爨ｹ爭謂､も･､";
+    public static final String IBQujCqNK = "爨歩･≒､・MTL 爨ｮ爭謂､ｪ 爨ｯ爨ｾ 爨ｵ爨ｿ爨歩､ｲ爭財､ｪ 爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｨ爨ｹ爭爨・爨ｹ爭謂､・爨扉､ｰ 爨巵･金､｡爨ｼ 爨ｦ爨ｿ爨・爨伶､鐘･､";
+    public static final String LukGpD = "爨・､ｸ PLY 爨ｮ爭・､・爨ｬ爨､爨ｾ爨ｯ爨ｾ 爨伶､ｯ爨ｾ 爨游･・､歩･財､ｸ爨壟､ｰ 爨ｨ爨ｹ爭爨・爨ｮ爨ｿ爨ｲ爨ｾ, 爨・､ｸ爨ｲ爨ｿ爨・爨霞､ｸ爭・爨巵･金､｡爨ｼ 爨ｦ爨ｿ爨ｯ爨ｾ 爨伶､ｯ爨ｾ爭､ 爨霞､ｸ爭・爨ｶ爨ｾ爨ｮ爨ｿ爨ｲ 爨歩､ｰ爨ｨ爭・爨ｵ爨ｾ爨ｲ爭 ZIP 爨・､ｮ爭財､ｪ爭金､ｰ爭財､・爨歩､ｰ爭・､も･､";
+    public static final String Cv9s9ayQ = "爨｡爭・､｡ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨籾･金､憫･・､・;
+    public static final String Qaj6kQjxm = "爨ｦ爭金､ｹ爨ｰ爨ｾ爨・爨伶､・爨ｫ爨ｼ爭財､ｰ爭爨憫､ｼ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨歩･・爨ｲ爨ｿ爨・爨ｪ爭も､ｰ爭・爨ｸ爭金､ｰ爭財､ｸ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨歩･・爨ｸ爭財､歩･謂､ｨ 爨歩､ｰ爭・､も･､ 爨ｸ爭金､ｰ爭財､ｸ 爨歩､ｾ 爨ｸ爨ｮ爨ｯ 爨ｨ爭爨壟･・爨ｦ爨ｿ爨籾､､爨ｾ 爨ｹ爭謂･､ 爨憫､ｾ爨ｨ-爨ｬ爭も､杳､歩､ｰ 爨ｰ爨籾･・爨伶､・爨ｸ爭財､游､ｿ爨ｲ 爨ｭ爭 爨壟､ｿ爨ｹ爭財､ｨ爨ｿ爨､ 爨ｹ爭・爨ｸ爨歩､､爭・爨ｹ爭謂､・ 爨游､ｾ爨・､ｮ爨ｿ爨も､・爨ｨ爨ｹ爭爨・爨ｬ爨ｦ爨ｲ爨､爭爭､";
+    public static final String cuyukJgsw = "爨ｸ爨籾､ｼ爭財､､";
+    public static final String wq7KCH8 = "爨ｸ爨ｾ爨ｮ爨ｾ爨ｨ爭財､ｯ";
+    public static final String KjEUYn = "爨ｸ爨も､ｵ爭・､ｦ爨ｨ爨ｶ爭爨ｲ";
+    public static final String ZgcfN = "爨ｸ爭金､ｰ爭財､ｸ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｸ爭財､歩･謂､ｨ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩･・･､ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｯ爨ｾ 爨｡爨ｿ爨歩･金､｡爨ｰ 爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､､爨ｾ爭､";
+    public static final String N2oP35c = "Tsuki";
+    public static final String oBrRiE0vj = "爨ｰ爨ｦ爭財､ｦ 爨歩､ｰ爭・､・;
+    public static final String Oniv55y = "爨｡爨ｿ爨ｲ爭爨・爨歩､ｰ爭・､・;
+    public static final String IeSHm = "爨ｬ爨も､ｦ 爨歩､ｰ爭・､・;
+    public static final String IiCqZky = "爨ｵ爨ｾ爨ｪ爨ｸ";
+    public static final String hRkZy9y4 = "爨ｸ爭・､ｵ 爨歩､ｰ爭・､・;
+    public static final String Gtg6c = "爨ｨ爨ｾ爨ｮ 爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String IuQVpu28a = "爨｡爭≒､ｪ爭財､ｲ爨ｿ爨歩･・､・;
+    public static final String iWnsRg = "爨歩･霞､ｪ爭";
+    public static final String l8D8scy7d = "爨ｪ爭・､ｸ爭財､・;
+    public static final String P4R6v = "爨ｹ爨游､ｾ爨鐘､・;
+    public static final String q1hLB4 = "爨・､も､ｪ爭金､ｰ爭財､・;
+    public static final String oqUbWdr = "爨歩･金､・爨ｨ爨ｹ爭爨・;
+    public static final String mkerS = "爨ｸ爭・､游､ｿ爨も､伶･財､ｸ";
+    public static final String Ah6rduia = "爨ｵ爨ｿ爨歩､ｲ爭財､ｪ";
+    public static final String u1FG3qB = "爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､・;
+    public static final String tPiw8 = "爨ｨ爨ｯ爨ｾ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・;
+    public static final String TDDkpbJnh = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨歩､ｾ 爨ｨ爨ｾ爨ｮ";
+    public static final String SdXBdlhcv = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨歩､ｾ 爨ｨ爨ｾ爨ｮ 爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String U1vIYi = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｹ爨游､ｾ爨鐘､・;
+    public static final String p18l1 = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨扉､ｰ 爨霞､ｸ爨歩･ 爨ｸ爨ｾ爨ｰ爭 爨ｸ爨ｾ爨ｮ爨伶･財､ｰ爭 爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨ｸ爭・爨ｹ爨游､ｾ 爨ｦ爭 爨憫､ｾ爨鐘､伶･爭､ 爨・､ｸ爭・爨ｵ爨ｾ爨ｪ爨ｸ 爨ｨ爨ｹ爭爨・爨ｲ爨ｾ爨ｯ爨ｾ 爨憫､ｾ 爨ｸ爨歩､､爨ｾ爭､";
+    public static final String LUtSgM = "爨・､ｸ 爨ｨ爨ｾ爨ｮ 爨歩､ｾ 爨鐘､・爨扉､ｰ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｪ爨ｹ爨ｲ爭・爨ｸ爭・爨ｹ爭・;
+    public static final String kcpmEQ = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｬ爨ｨ爨ｾ爨鐘､・;
+    public static final String m4bYvCvjS = "爨・､ｸ爭財､ｪ爭・､歩･財､・爨ｰ爭・､ｶ爨ｿ爨ｯ爭・;
+    public static final String fhnNz6 = "爨歩､ｸ爭財､游､ｮ";
+    public static final String bvXUS = "爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｰ爭・､・(FPS)";
+    public static final String HB8Lld = "爨歩･謂､ｨ爨ｵ爨ｾ爨ｸ";
+    public static final String WTB4YtcMm = "爨伶･≒､｣爨ｵ爨､爭財､､爨ｾ 爨扉､ｰ FPS";
+    public static final String pkDLI9 = "爨・､ｪ爨歩､ｾ 爨ｵ爨ｰ爭財､歩､ｬ爭・､も､・;
+    public static final String cOscr = "爨歩･金､・爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｨ爨ｹ爭爨・;
+    public static final String EqMcJppq = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｫ爨ｼ爨ｾ爨・､ｲ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・;
+    public static final String ntIBe = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｫ爨ｼ爨ｾ爨・､ｲ 爨・､も､ｪ爭金､ｰ爭財､・;
+    public static final String hlInMcT9v = "Discord 爨ｪ爨ｰ 爨・､ｪ爨ｲ爭金､｡ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｬ爨ｹ爭≒､､ 爨ｬ爨｡爨ｼ爭 爨ｹ爭謂･､ 爨・､ｸ爭・爨ｸ爭・､ｵ 爨歩､ｰ爭・､・ 爨ｫ爨ｿ爨ｰ Google Drive 爨ｸ爭・爨ｭ爭・､憫･・､も･､";
+    public static final String FDUUqOx = "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨ｶ爨ｾ爨ｮ爨ｿ爨ｲ 爨歩､ｰ爭・､・;
+    public static final String njk9p = "爨ｲ爭・､ｯ爨ｰ 爨歩､ｾ 爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨ｬ爨ｨ爨ｾ 爨ｰ爨ｹ爨､爨ｾ 爨ｹ爭・ 爨ｲ爭・､歩､ｿ爨ｨ 爨ｵ爭爨｡爨ｿ爨ｯ爭・ 爨・､ｮ爭・､・爨扉､ｰ 爨隊､｡爨ｿ爨ｯ爭・爨ｨ爨ｹ爭爨・爨ｹ爭金､も､伶･・･､";
+    public static final String ybHySMqe = "爨ｪ爭謂､歩､ｿ爨も､冷ｦ";
+    public static final String yNIvh7A = "爨ｶ爭・､ｯ爨ｰ 爨歩､ｰ爭・､・;
+    public static final String aiTr9M = "爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｨ爨ｾ爨歩､ｾ爨ｮ";
+    public static final String wlyTGo = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｪ爨｢爨ｼ 爨ｰ爨ｹ爭・爨ｹ爭謂､やｦ";
+    public static final String TPBS1O = "爨ｯ爨ｹ爨ｾ爨・爨ｸ爭・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・;
+    public static final String y3OWt = "爨ｵ爨ｹ 爨ｫ爨ｼ爨ｾ爨・､ｲ Tsuki 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String a38pU = "Tsuki 爨歩･・爨ｨ爨・爨ｵ爨ｰ爭財､ｶ爨ｨ 爨ｸ爭・爨ｬ爨ｨ爭 爨ｹ爭謂･､ 爨ｪ爨ｹ爨ｲ爭・爨説､ｪ 爨・､ｪ爨｡爭・､・爨歩､ｰ爭・､も･､";
+    public static final String XhH81k9D = "爨・､も､ｦ爨ｰ 爨歩､ｾ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｪ爨｢爨ｼ爨ｾ 爨ｨ爨ｹ爭爨・爨憫､ｾ 爨ｸ爨歩､ｾ爭､";
+    public static final String BzgPQ = "爨ｵ爨ｹ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｪ爨｢爨ｼ爭 爨ｨ爨ｹ爭爨・爨憫､ｾ 爨ｸ爨歩･爭､";
+    public static final String JiFoXN1 = "爨霞､ｸ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨歩･・爨ｲ爨ｿ爨・爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨ｮ爭・､・爨籾､ｾ爨ｲ爭 爨憫､伶､ｹ 爨歩､ｾ爨ｫ爨ｼ爭 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String jLEBeR = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｸ爭・､游､ｿ爨も､伶･財､ｸ";
+    public static final String d15MIt = "爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・;
+    public static final String LhNpRwR = "爨ｮ爭金､ｶ爨ｨ 爨ｬ爭財､ｲ爨ｰ";
+    public static final String X9AvorPge = "爨ｪ爭・､ｰ爭・､も､・;
+    public static final String wb4yn3 = "爨扉､ｰ";
+    public static final String hpecdqBCZ = "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・;
+    public static final String KFVXOEM = "爨游･・､歩･財､ｸ爭財､・爨ｲ爭・､ｯ爨ｰ";
+    public static final String KWsiwx2xp = "爨ｸ爭霞､ｲ爨ｿ爨｡ 爨ｲ爭・､ｯ爨ｰ";
+    public static final String QcPIEQ = "爨鐘､｡爨憫､ｸ爭財､游､ｮ爭・､も､・爨ｲ爭・､ｯ爨ｰ";
+    public static final String txjLFkfK = "爨ｶ爭・､ｪ 爨ｲ爭・､ｯ爨ｰ";
+    public static final String Ia2SOCR = "爨歩･謂､ｮ爨ｰ爨ｾ";
+    public static final String kwUGX = "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ";
+    public static final String RWmEqU2p = "爨游･・､歩･財､ｸ爭財､・;
+    public static final String hO8gI = "爨ｸ爭霞､ｲ爨ｿ爨｡";
+    public static final String HEa3aGKs = "爨鐘､｡爨憫､ｸ爭財､游､ｮ爭・､も､・;
+    public static final String kcz1d = "爨ｨ爨ｲ";
+    public static final String OK3eyrL = "爨ｶ爭・､ｪ";
+    public static final String ufnX8BM = "爨歩･謂､ｮ爨ｰ爨ｾ";
+    public static final String mtpd5pOCx = "爨憫､ｼ爭も､ｮ (%)";
+    public static final String xzdBJO2 = "爨歩･謂､ｮ爨ｰ爭・爨ｸ爭・爨ｦ爭・､籾､ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩､ｿ爨ｸ爭 爨ｲ爭・､ｯ爨ｰ 爨歩､ｾ 3D 爨ｸ爭財､ｵ爨ｿ爨・爨壟､ｾ爨ｲ爭・爨歩､ｰ爭・､・;
+    public static final String rCIjswu = "爨ｸ爭財､ｪ爭・､歩･財､游･財､ｰ爨ｮ 爨歩･・爨ｸ爭≒､ｨ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨隊､｡爨ｿ爨ｯ爭・爨ｯ爨ｾ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｲ爭・､ｯ爨ｰ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String F0d4p = "爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨歩､ｾ 爨・､ｫ爨ｼ爭・､歩･財､・3D 爨ｮ爭・､・爨ｬ爨ｨ爨､爨ｾ 爨ｹ爭・窶・3D 爨ｸ爭財､ｵ爨ｿ爨・爨壟､ｾ爨ｲ爭・爨ｰ爨ｹ爭・､伶､ｾ";
+    public static final String lkzyql3 = "爨ｪ爭財､ｰ爭爨ｸ爭・､・;
+    public static final String E9aJG = "爨ｪ爭霞､・､も､・爨憫･金､｡爨ｼ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩､ｰ爭財､ｵ 爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・ﾂｷ 爨ｹ爨游､ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｪ爭霞､・､も､・爨歩･・爨伶･財､ｰ爨ｿ爨｡ 爨ｸ爭・爨ｬ爨ｾ爨ｹ爨ｰ 爨籾･爨も､壟･・､・;
+    public static final String HlWaGV = "爨・､ｸ 爨壟･謂､ｨ爨ｲ 爨ｮ爭・､・爨歩･金､・爨籾､ｾ爨ｲ爭 爨ｪ爭霞､・､も､・爨ｨ爨ｹ爭爨・窶・爨ｦ爭も､ｸ爨ｰ爨ｾ 爨憫･金､｡爨ｼ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨鐘､・爨ｹ爨游､ｾ爨鐘､・;
+    public static final String gmLuOJAJ = "爨ｹ爨游､ｾ爨鐘､・;
+    public static final String ChZSH = "爨ｰ爭爨ｸ爭・､・;
+    public static final String iNPZF = "爨ｲ爭・､も､ｸ";
+    public static final String cVbEQKrjg = "爨ｵ爭財､ｯ爭・爨歩､ｾ 爨鐘､も､伶､ｲ (ﾂｰ)";
+    public static final String gbG8eZdA = "爨ｫ爨ｼ爭金､歩､ｸ";
+    public static final String yz5Liz = "爨｡爭・､ｪ爭財､･ 爨隊､ｫ爨ｼ 爨ｫ爨ｼ爭爨ｲ爭財､｡";
+    public static final String kPbAR = "爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨ｫ爨ｼ爭金､歩､ｸ";
+    public static final String TsMot6ozX = "爨ｫ爨ｼ爭金､歩､ｸ 爨ｦ爭も､ｰ爭 (px)";
+    public static final String NAGe8g = "爨・､ｪ爨ｰ爭財､壟､ｰ (px)";
+    public static final String SvUUO = "爨・､・､ｰ爨ｿ爨ｸ 爨・､歩､ｾ爨ｰ";
+    public static final String Cbmg8HJ = "爨ｵ爭・､､爭財､､";
+    public static final String RnXvTp = "爨・､・､ｰ爨ｿ爨ｸ 爨倨･≒､ｮ爨ｾ爨ｵ (ﾂｰ)";
+    public static final String x1kkxOVU = "爨ｹ爨ｾ爨・､ｲ爨ｾ爨・､・爨ｬ爭も､ｸ爭財､・(%)";
+    public static final String OmKzJapbx = "爨ｹ爨ｾ爨・､ｲ爨ｾ爨・､・爨ｸ爭爨ｮ爨ｾ (%)";
+    public static final String yotYfLty = "爨｡爭・､ｪ爭財､･ 爨隊､ｫ爨ｼ 爨ｫ爨ｼ爭爨ｲ爭財､｡ 爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 3D 爨ｲ爭・､ｯ爨ｰ 爨歩･・爨ｧ爭≒､も､ｧ爨ｲ爨ｾ 爨歩､ｰ爨､爨ｾ 爨ｹ爭・;
+    public static final String tfOBee = "3D 爨ｵ爭財､ｯ爭・;
+    public static final String mQ8Xg = "爨鐘､歩･財､游､ｿ爨ｵ 爨歩･謂､ｮ爨ｰ爨ｾ";
+    public static final String PuxKoQsCl = "爨歩､ｸ爭財､游､ｮ 爨ｵ爭財､ｯ爭・;
+    public static final String thMT7gh = "爨癌､ｪ爨ｰ";
+    public static final String eipP52h = "爨ｬ爨ｾ爨鐘､・;
+    public static final String E5qKyGe2 = "爨ｰ爭・､も､｡爨ｰ 爨ｨ爨ｹ爭爨・;
+    public static final String MlWa5Jurj = "爨歩､ｸ爭財､游､ｮ 爨ｵ爭財､ｯ爭・爨鐘､｡爨憫､ｸ爭財､・爨歩､ｰ爭・､・;
+    public static final String g190Ew0u = "爨ｹ爭霞､ｰ爨ｿ爨憫､ｼ爭霞､ｨ爭財､游､ｲ 爨倨･≒､ｮ爨ｾ爨鐘､・;
+    public static final String gXJUsmP = "爨ｵ爨ｰ爭財､游､ｿ爨歩､ｲ 爨倨･≒､ｮ爨ｾ爨鐘､・;
+    public static final String VE9pta3 = "爨ｦ爭も､ｰ爭";
+    public static final String wPRFmy = "爨壟､ｯ爨ｨ 爨ｹ爨游､ｾ爨鐘､・;
+    public static final String IxeTUGf = "爨鐘､｡爨ｿ爨・;
+    public static final String KYBRJK = "爨游･・､歩･財､ｸ爭財､・爨鐘､｡爨ｿ爨・;
+    public static final String aRYAXi1y = "爨鐘､ｨ爨ｿ爨ｮ爭・､・;
+    public static final String WSW6ryj = "爨游･・､歩･財､ｸ爭財､・爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ";
+    public static final String q6aZsXqMf = "爨ｮ爭も､ｵ";
+    public static final String OB3W7R = "爨・､ｫ爨ｼ爭・､歩･財､・;
+    public static final String nwFVZElZ = "爨・､ｫ爨ｼ爭・､歩･財､・爨憫･金､｡爨ｼ爭・､・;
+    public static final String I0qEEqxL = "爨ｬ爭財､ｲ爭・､も､｡爨ｿ爨も､・;
+    public static final String XgjyEkhlX = "爨ｸ爭財､ｪ爭爨｡";
+    public static final String jTq6z = "爨ｵ爭霞､ｲ爭財､ｯ爭も､ｮ";
+    public static final String yOE6tqvL = "爨ｬ爭財､ｲ爭・､も､｡ 爨ｸ爭財､游･財､ｰ爭・､も､･";
+    public static final String b7DySOi1y = "爨ｮ爨ｾ爨ｸ爭財､歩､ｿ爨も､・;
+    public static final String CYkWFktKI = "爨歩･財､ｲ爨ｿ爨ｪ爨ｿ爨も､・爨ｮ爨ｾ爨ｸ爭財､・;
+    public static final String fL5ZEZ8 = "爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨ｵ爨ｹ爭爨・爨ｦ爨ｿ爨籾･・爨憫､ｹ爨ｾ爨・爨ｨ爭爨壟･・爨ｵ爨ｾ爨ｲ爭 爨ｲ爭・､ｯ爨ｰ 爨歩･・爨ｪ爨ｿ爨歩･財､ｸ爭・､ｲ 爨ｹ爭謂､・;
+    public static final String N9K9Osmg = "爨ｸ爨ｭ爭 爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭・､・;
+    public static final String a1ONs04vw = "爨歩､・爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭・､・;
+    public static final String Y9dQek = "爨壟､ｯ爨ｨ 爨ｪ爭も､ｰ爨ｾ";
+    public static final String YpQWV0i = "爨ｲ爭・､ｯ爨ｰ 爨伶･財､ｰ爭≒､ｪ 爨歩､ｰ爭・､・;
+    public static final String gUDwEioZs = "爨・､ｨ爨伶･財､ｰ爭≒､ｪ 爨歩､ｰ爭・､・;
+    public static final String bGaas = "爨游･財､ｰ爨ｾ爨も､ｸ爨ｫ爨ｼ爭霞､ｰ爭財､ｮ爭・､ｶ爨ｨ 爨歩･金､ｲ爭謂､ｪ爭財､ｸ";
+    public static final String vMqUwkAlT = "爨歩･金､ｲ爭謂､ｪ爭財､ｸ: 爨歩･謂､ｮ爨ｰ爨ｾ 爨・､も､ｦ爨ｰ 爨歩･ 爨ｲ爭・､ｯ爨ｰ 爨､爨・爨ｪ爨ｹ爭≒､≒､壟､､爨ｾ 爨ｹ爭謂･､ 爨霞､ｨ爭財､ｹ爭・､・3D 爨ｮ爭・､・爨倨･≒､ｮ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・3D 爨壟､ｾ爨ｲ爭・爨歩､ｰ爭・､・;
+    public static final String irKhjQ = "爨歩･金､ｲ爭謂､ｪ爭財､ｸ: 爨伶･財､ｰ爭≒､ｪ 爨歩､ｾ 3D 爨游･財､ｰ爨ｾ爨も､ｸ爨ｫ爨ｼ爭霞､ｰ爭財､ｮ 爨・､も､ｦ爨ｰ 爨歩･ 爨ｹ爨ｰ 爨ｲ爭・､ｯ爨ｰ 爨歩･・爨ｹ爨ｿ爨ｲ爨ｾ爨､爨ｾ 爨ｹ爭・;
+    public static final String WikIoIJI = "爨歩･金､ｲ爭謂､ｪ爭財､ｸ 爨ｬ爨も､ｦ: 爨伶･財､ｰ爭≒､ｪ 爨鐘､・爨ｫ爨ｼ爭財､ｲ爭謂､・爨ｲ爭・､ｯ爨ｰ 爨歩･ 爨､爨ｰ爨ｹ 爨ｰ爭・､も､｡爨ｰ 爨ｹ爭金､､爨ｾ 爨ｹ爭・;
+    public static final String BFKse7ayi = "爨伶･財､ｰ爭≒､ｪ 爨ｮ爭・､・爨憫･金､｡爨ｼ爭・､・;
+    public static final String MgROj4h = "爨伶･財､ｰ爭≒､ｪ 爨ｸ爭・爨ｹ爨游､ｾ爨鐘､・;
+    public static final String jjXrY = "爨歩･謂､ｨ爨ｵ爨ｾ爨ｸ 爨ｭ爨ｰ爭・､・;
+    public static final String XIhlB = "爨歩･謂､ｨ爨ｵ爨ｾ爨ｸ 爨ｮ爭・､・爨ｫ爨ｼ爨ｿ爨・;
+    public static final String jg6lviN6h = "爨ｹ爭霞､ｰ爨ｿ爨憫､ｼ爭霞､ｨ爭財､游､ｲ 爨ｫ爨ｼ爭財､ｲ爨ｿ爨ｪ";
+    public static final String XA3eRX = "爨ｵ爨ｰ爭財､游､ｿ爨歩､ｲ 爨ｫ爨ｼ爭財､ｲ爨ｿ爨ｪ";
+    public static final String fmQ84 = "爨ｲ爭・､ｬ爨ｲ 爨歩､ｾ 爨ｰ爨も､・;
+    public static final String y3LUwV2 = "爨ｸ爭財､ｵ爨壟､ｾ爨ｲ爨ｿ爨､";
+    public static final String Ogv7kGi = "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨憫､ｾ爨ｨ爨歩､ｾ爨ｰ爭";
+    public static final String V6BxoNN8m = "爨ｪ爨ｾ爨･ 爨ｮ爭・､・爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String x1EPk = "爨ｬ爨ｦ爨ｲ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･≒､・爨ｨ爨ｹ爭爨・ 爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨ｮ爭・､・爨歩･金､・爨・､霞､游､ｲ爨ｾ爨・､ｨ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String kiikVHx = "爨ｪ爭財､ｰ爨ｭ爨ｾ爨ｵ爨ｿ爨､ 爨ｲ爭・､ｯ爨ｰ";
+    public static final String Ny6pvGCir = "爨ｨ爭爨壟･・爨歩･ 爨ｸ爨ｭ爭 爨ｲ爭・､ｯ爨ｰ";
+    public static final String HdAmwxkXH = "爨・､ｸ爨歩･・爨ｨ爭爨壟･・爨歩･金､・爨ｲ爭・､ｯ爨ｰ 爨ｨ爨ｹ爭爨・;
+    public static final String Qk1PpbYtY = "爨ｸ爨ｭ爭 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
+    public static final String X1e9Mo2D = "爨ｸ爨ｭ爭 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨巵､ｿ爨ｪ爨ｾ爨鐘､・;
+    public static final String q5U0l = "爨歩･財､ｲ爨ｿ爨ｪ爨ｬ爭金､ｰ爭財､｡ 爨籾､ｾ爨ｲ爭 爨ｹ爭・;
+    public static final String DPdYBU = "爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･";
+    public static final String ni3GddxR9 = "爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ 爨ｪ爭・､ｸ爭財､・爨歩､ｰ爭・､・;
+    public static final String ShIIXdx = "爨ｪ爨ｹ爨ｲ爭・爨｡爭≒､ｪ爭財､ｲ爨ｿ爨歩･・､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭・､・;
+    public static final String M5jUNF = "爨ｪ爨ｹ爨ｲ爭・爨歩･金､・爨ｲ爭・､ｯ爨ｰ 爨歩･霞､ｪ爭 爨歩､ｰ爭・､も･､ 爨霞､ｸ爨歩･ 爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ 爨ｹ爭 爨ｪ爭・､ｸ爭財､・爨ｹ爭金､､爭 爨ｹ爭謂､・;
+    public static final String aTUyazfxp = "爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ 爨ｪ爭・､ｸ爭財､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨鐘､・爨ｲ爭・､ｯ爨ｰ 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・;
+    public static final String kNDuw = "爨憫､ｿ爨ｸ 爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨ｪ爭・､ｸ爭財､・爨歩､ｰ爨ｨ爨ｾ 爨ｹ爭・ 爨霞､ｸ爭・爨壟･≒､ｨ爭・､も･､ 爨歩･霞､ｪ爭 爨歩･ 爨伶､・爨ｲ爭・､ｯ爨ｰ 爨歩･・爨巵･金､｡爨ｼ 爨ｦ爨ｿ爨ｯ爨ｾ 爨憫､ｾ爨､爨ｾ 爨ｹ爭・;
+    public static final String Xd8uE = "爨壟･≒､ｨ爭 爨伶､・爨ｲ爭・､ｯ爨ｰ 爨・､ｨ爨ｮ爭・､・爨ｸ爭・爨歩･金､・爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ 爨ｨ爨ｹ爭爨・爨ｲ爭・爨ｸ爨歩､､爭爨・;
+    public static final String m1spDNHM = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ";
+    public static final String QfEaUg = "爨ｸ爭財､歩･・､ｲ";
+    public static final String FOGymu = "爨ｰ爭金､游･・､ｶ爨ｨ";
+    public static final String bMaz69 = "爨鐘､も､歩､ｰ";
+    public static final String xfPz6xtJ = "爨内､ｪ爭・､ｸ爨ｿ爨游･";
+    public static final String ROry8QFPC = "爨・､ｫ爨ｼ爭・､歩･財､・;
+    public static final String dPEvpmp = "爨ｬ爭財､ｲ爭・､も､｡爨ｿ爨も､・;
+    public static final String Zka3SmW15 = "爨ｮ爨ｾ爨ｸ爭財､・;
+    public static final String TLRZkAio = "爨游･・､歩･財､ｸ爭財､・爨ｸ爭財､游､ｾ爨・､ｲ";
+    public static final String iU0xvO = "爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String U9SVu6t = "爨ｪ爨ｹ爨ｲ爭・爨游､ｾ爨・､ｮ爨ｲ爨ｾ爨・､ｨ 爨歩･ 爨歩､ｿ爨ｸ爭 爨ｲ爭・､ｨ 爨ｸ爭・爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・;
+    public static final String nxVUxUxp = "爨ｸ爨ｭ爭";
+    public static final String vvxzTABe = "爨歩･金､・爨ｨ爨ｹ爭爨・;
+    public static final String XKq2fHm9 = "爨憫･金､｡爨ｼ爭・､・;
+    public static final String Px2ttb7 = "爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String tZDwJ = "爨鐘､ｨ爨ｿ爨ｮ爭・､游･・､｡";
+    public static final String LgTHzF = "爨ｸ爭財､游･謂､游､ｿ爨・;
+    public static final String JqvipCe = "爨ｮ爨ｾ爨ｰ爭財､・;
+    public static final String OmUWP = "爨ｲ爭・､ｯ爨ｰ";
+    public static final String AU4QBGuS = "爨・､ｨ爨｡爭・;
+    public static final String e4BUi9G = "爨ｰ爭爨｡爭・;
+    public static final String fl3mh3 = "爨伶･財､ｰ爨ｿ爨｡ 爨扉､ｰ 爨伶､ｾ爨・､｡";
+    public static final String vBlBvCZc = "爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨歩､ｾ 爨・､歩､ｾ爨ｰ 爨ｬ爨ｦ爨ｲ爭・､・(爨ｰ爭爨ｸ爭・､・爨歩･・爨ｲ爨ｿ爨・爨ｦ爭・爨ｬ爨ｾ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・";
+    public static final String nGnEu0xuK = "爨伶･財､ｰ爨ｿ爨｡";
+    public static final String i4eUlKhCh = "爨ｸ爭・､ｲ";
+    public static final String DljGSvp = "爨歩､ｮ 爨ｸ爭・､ｲ";
+    public static final String Ndtjd = "爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨ｸ爭・､ｲ";
+    public static final String HADI4L1NK = "爨ｹ爭・､ｯ爨ｰ爨ｲ爨ｾ爨・､ｨ";
+    public static final String oZtkEm1 = "爨ｰ爭も､ｲ 爨隊､ｫ爨ｼ 爨･爨ｰ爭財､｡爭財､ｸ";
+    public static final String RWopa = "爨ｸ爭・､ｫ爨ｼ 爨鐘､ｰ爨ｿ爨ｯ爨ｾ";
+    public static final String VEUll6t1 = "爨游､ｾ爨・､游､ｲ / 爨鐘､歩･財､ｶ爨ｨ 爨ｸ爭・､ｫ爨ｼ";
+    public static final String E042B2bOx = "爨ｮ爭金､ｶ爨ｨ 爨ｪ爨ｾ爨･";
+    public static final String jGzKz = "爨歩･謂､ｨ爨ｵ爨ｾ爨ｸ 爨ｪ爨ｰ 爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String wphlm = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String hWrXkf = "爨・､ｨ 爨歩､ｰ爭財､ｵ 爨ｹ爭謂､も､｡爨ｲ";
+    public static final String jEfKC = "爨・､霞､・爨歩､ｰ爭財､ｵ 爨ｹ爭謂､も､｡爨ｲ";
+    public static final String JobcrRZ = "爨憫､ｼ爭も､ｮ 爨・､ｨ";
+    public static final String nt2w5kYj = "爨憫､ｼ爭も､ｮ 爨・､霞､・;
+    public static final String BIbGIy7Wf = "爨ｫ爨ｼ爨ｿ爨・;
+    public static final String cW5EbA = "爨ｪ爨ｿ爨も､・爨ｸ爭・爨憫､ｼ爭も､ｮ";
+    public static final String EAapf = "爨ｦ爭・爨霞､も､伶､ｲ爨ｿ爨ｯ爭金､・爨ｸ爭・爨憫､ｼ爭も､ｮ 爨扉､ｰ 爨ｪ爭謂､ｨ 爨歩､ｰ爭・､・;
+    public static final String HCDT5u = "爨ｰ爭・､憫､ｼ爭金､ｲ爭財､ｯ爭も､ｶ爨ｨ";
+    public static final String Dbcgj4OE = "爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｰ爭・､・;
+    public static final String ruh9Zkc = "爨・､ｸ爭財､ｪ爭・､歩･財､・;
+    public static final String xcKpPL = "爨ｶ爨游､ｰ 爨鐘､も､伶､ｲ";
+    public static final String VcK4pvpo = "爨ｮ爭金､ｶ爨ｨ 爨ｬ爭財､ｲ爨ｰ 爨歩･ 爨ｲ爨も､ｬ爨ｾ爨・(爨憫､ｿ爨ｨ 爨ｲ爭・､ｯ爨ｰ 爨ｮ爭・､・爨ｬ爭財､ｲ爨ｰ 爨游･霞､伶､ｲ 爨壟､ｾ爨ｲ爭・爨ｹ爭・";
+    public static final String U9bDTX = "爨ｬ爭謂､歩､伶･財､ｰ爨ｾ爨霞､も､｡";
+    public static final String Ttgigzj = "爨ｫ爨ｼ爨ｾ爨・､ｲ 爨歩､ｾ 爨ｨ爨ｾ爨ｮ";
+    public static final String bKvTFnzU5 = "爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｸ爨ｾ爨・､憫､ｼ";
+    public static final String pFgXR = "爨ｫ爨ｼ爭霞､ｰ爭財､ｮ爭謂､・;
+    public static final String HFHAhMtLz = "爨ｸ爭金､ｰ爭財､ｸ 爨歩･ 爨・､ｵ爨ｧ爨ｿ";
+    public static final String qGXFYSSO = "爨歩･財､ｲ爨ｿ爨ｪ 爨歩･ 爨ｲ爨も､ｬ爨ｾ爨・;
+    public static final String z8Yj7 = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨歩･金､｡爭・､・;
+    public static final String Whm4qt = "爨隊､｡爨ｿ爨ｯ爭・爨歩･金､｡爭・､・;
+    public static final String YHu5PTB = "爨ｬ爨ｿ爨游､ｰ爭・､・;
+    public static final String JBn5p = "爨ｸ爭謂､も､ｪ爨ｲ 爨ｰ爭・､・;
+    public static final String of1LO = "爨壟･謂､ｨ爨ｲ";
+    public static final String RuFVU = "爨ｮ爭金､ｨ爭・;
+    public static final String ZguRX = "爨ｸ爭財､游･爨ｰ爨ｿ爨ｯ爭・;
+    public static final String doIlQFS7Q = "爨ｪ爨｢爨ｼ 爨ｰ爨ｹ爭・爨ｹ爭謂､やｦ";
+    public static final String LyM2S = "爨ｸ爭金､ｰ爭財､ｸ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｪ爨｢爨ｼ爭 爨ｨ爨ｹ爭爨・爨憫､ｾ 爨ｸ爨歩･";
+    public static final String rpGjxz = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ X";
+    public static final String HIkfds = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ Y";
+    public static final String sclU4jWW = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ Z";
+    public static final String ozb27H = "爨ｸ爭財､歩･・､ｲ (%)";
+    public static final String y2SOaP60t = "爨ｸ爭財､歩･・､ｲ X (%)";
+    public static final String ChjB7ipXE = "爨ｸ爭財､歩･・､ｲ Y (%)";
+    public static final String J0aYs = "爨ｸ爭財､歩･・､ｲ X";
+    public static final String rz12Ox7 = "爨ｸ爭財､歩･・､ｲ Y";
+    public static final String uq5grBj = "爨ｸ爭財､歩･・､ｲ X/Y 爨・､ｲ爨・爨歩､ｰ爭・､・;
+    public static final String BpCXa3 = "爨ｸ爭財､歩･・､ｲ X/Y 爨憫･金､｡爨ｼ爭・､・;
+    public static final String o0BzguZfK = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ";
+    public static final String UeIa1tnGh = "爨｡爨ｾ爨ｯ爨ｮ爭・､も､ｶ爨ｨ 爨・､ｲ爨・爨歩､ｰ爭・､・;
+    public static final String YRoQQi1NB = "爨｡爨ｾ爨ｯ爨ｮ爭・､も､ｶ爨ｨ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String RTT4ocz = "爨ｮ爭も､ｵ 爨ｮ爭金､｡";
+    public static final String YDJXxHx = "爨ｲ爭・､ｯ爨ｰ 爨ｹ爨ｿ爨ｲ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｯ爨ｹ爨ｾ爨・爨ｸ爭財､ｵ爨ｾ爨・､ｪ 爨歩､ｰ爭・､・;
+    public static final String ulhttGfCu = "爨ｬ爨ｾ爨ｰ爭爨・;
+    public static final String goRyDhFb = "爨ｸ爭爨ｧ爨ｾ";
+    public static final String qbqfZ = "爨｡爨ｿ爨ｫ爨ｼ爭霞､ｲ爭財､・爨ｪ爨ｰ 爨ｰ爭爨ｸ爭・､・爨歩､ｰ爭・､・;
+    public static final String nCVPlxav = "爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ窶ｦ";
+    public static final String E7l16 = "爨ｰ爭金､游･・､ｶ爨ｨ";
+    public static final String QvjT5ll = "爨ｰ爭金､游･・､ｶ爨ｨ X";
+    public static final String ILBREiD = "爨ｰ爭金､游･・､ｶ爨ｨ Y";
+    public static final String zPZfl = "爨ｰ爭金､游･・､ｶ爨ｨ Z";
+    public static final String PykKwCrNJ = "爨内､ｪ爭・､ｸ爨ｿ爨游･";
+    public static final String ySbnrOhB = "爨内､ｪ爭・､ｸ爨ｿ爨游･ (%)";
+    public static final String OysJFfwE9 = "爨鐘､も､歩､ｰ X";
+    public static final String Dcf7y = "爨鐘､も､歩､ｰ Y";
+    public static final String YclJE = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨鐘､も､歩､ｰ";
+    public static final String fYUvDJ = "爨歩･謂､ｨ爨ｵ爨ｾ爨ｸ 爨ｸ爭・爨・､ｲ爨ｾ爨・､ｨ 爨歩､ｰ爭・､・;
+    public static final String qlVoZui = "爨鐘､游･財､ｰ爨ｿ爨ｬ爭財､ｯ爭も､・;
+    public static final String nCCX3NG = "爨鐘､も､歩､ｰ 爨扉､ｰ 爨・､ｲ爨ｾ爨・､ｨ";
+    public static final String ZEs6HvYC = "爨伶･財､ｰ爨ｾ爨ｫ爨ｼ 爨鐘､｡爨ｿ爨游､ｰ";
+    public static final String uheUhko = "爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String bzfNCpUGK = "爨ｪ爭財､ｲ爭・､ｬ爭謂､・爨ｸ爭財､ｪ爭爨｡";
+    public static final String FfkMsfiq = "爨ｵ爭霞､ｲ爭財､ｯ爭も､ｮ 爨ｲ爭・､ｵ爨ｲ";
+    public static final String zp1rN197 = "爨ｮ爭財､ｯ爭も､・;
+    public static final String rg4iXDir = "100% 爨ｸ爭・爨癌､ｪ爨ｰ 爨歩､ｾ 爨ｵ爭霞､ｲ爭財､ｯ爭も､ｮ 爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｮ爭・､・爨ｲ爨伶､､爨ｾ 爨ｹ爭・窶・爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨ｸ爭金､ｰ爭財､ｸ 爨ｸ爭・爨､爭・､憫､ｼ 爨ｨ爨ｹ爭爨・爨ｬ爨憫､ｾ 爨ｸ爨歩､､爨ｾ爭､";
+    public static final String bdA7A = "爨游､ｾ爨・､ｮ 爨ｰ爭爨ｮ爭謂､ｪ";
+    public static final String aHWSCITjA = "爨ｸ爭財､ｪ爭爨｡ 爨ｰ爭謂､も､ｪ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨扉､ｰ 爨隊､｡爨ｿ爨ｯ爭・爨歩･財､ｲ爨ｿ爨ｪ 爨ｪ爨ｰ 爨歩､ｾ爨ｮ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String eAB0G = "爨歩･財､ｲ爨ｿ爨ｪ 爨歩･・爨ｸ爨ｿ爨ｰ爭金､・爨ｪ爨ｰ 爨ｲ爨伶･・爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨籾･爨も､壟･・､・ 爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨ｦ爭も､ｰ = 爨ｧ爭爨ｮ爨ｾ, 爨ｪ爨ｾ爨ｸ = 爨､爭・､憫､ｼ爭､";
+    public static final String gmbw3u = "爨ｰ爭爨ｸ爭・､・;
+    public static final String uJiQw = "爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨・､も､游､ｰ爨ｪ爭金､ｲ爭・､ｶ爨ｨ";
+    public static final String ttsFboFV4 = "爨ｬ爨も､ｦ";
+    public static final String utkEm = "爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｬ爭財､ｲ爭・､も､｡";
+    public static final String bJeSc = "爨隊､ｪ爭財､游､ｿ爨歩､ｲ 爨ｫ爨ｼ爭財､ｲ爭・;
+    public static final String JkxGXwEG = "爨ｧ爭爨ｮ爭 爨歩･ 爨伶､・爨歩･財､ｲ爨ｿ爨ｪ 爨歩･・爨巵･も､游･・爨ｹ爭≒､・爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｭ爨ｰ爨､爨ｾ 爨ｹ爭謂･､ 爨隊､ｪ爭財､游､ｿ爨歩､ｲ 爨ｫ爨ｼ爭財､ｲ爭・爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨ｶ爨ｾ爨ｰ爭財､ｪ 爨ｹ爭・爨ｲ爭・､歩､ｿ爨ｨ 爨ｭ爨ｾ爨ｰ爭, 爨扉､ｰ 爨､爭・､憫､ｼ 爨壟､ｲ爨､爭 爨壟･爨憫､ｼ爭金､・爨歩･・爨歩､ｿ爨ｨ爨ｾ爨ｰ爭・爨ｮ爭金､｡爨ｼ 爨ｸ爨歩､､爨ｾ 爨ｹ爭謂･､";
+    public static final String G2tUMZUkZ = "爨游･・､歩･財､ｸ爭財､・;
+    public static final String kVycTzp = "爨鐘､ｨ爨ｿ爨ｮ爭・､游､ｰ";
+    public static final String igkqwSB = "爨ｪ爨ｾ爨･ 爨ｵ爨ｿ爨歩､ｲ爭財､ｪ";
+    public static final String rFqu1 = "爨ｪ爨ｾ爨･";
+    public static final String fInga0ew = "爨歩･金､・爨ｨ爨ｹ爭爨・;
+    public static final String p2h5R = "爨ｮ爨ｾ爨ｸ爭財､・竊・爨｡爭財､ｰ爭・爨ｮ爭・､・爨ｪ爨ｾ爨･ 爨ｬ爨ｨ爨ｾ爨鐘､≒･､";
+    public static final String LyH4UOJdZ = "爨ｪ爨ｾ爨･ 爨霞､ｲ爨游･・､・;
+    public static final String SDm45RNKd = "爨ｪ爨ｾ爨･ 爨歩･・爨ｲ爨も､ｬ爨ｵ爨､";
+    public static final String fSrzx9T = "爨ｫ爨ｼ爭金､ｰ爭財､ｸ 爨・､ｲ爨ｾ爨・､ｨ爨ｮ爭・､も､・;
+    public static final String DaKZR = "爨ｪ爨ｹ爨ｲ爨ｾ 爨ｮ爨ｾ爨ｰ爭財､憫､ｿ爨ｨ";
+    public static final String YrdZsm2N = "爨・､籾､ｼ爨ｿ爨ｰ爭 爨ｮ爨ｾ爨ｰ爭財､憫､ｿ爨ｨ";
+    public static final String ZsjSaqg = "爨ｯ爨ｹ爨ｾ爨・爨游･・､歩･財､ｸ爭財､・爨ｲ爨ｿ爨籾･・､・..";
+    public static final String eR8kdLLD = "爨ｸ爨ｾ爨・､憫､ｼ";
+    public static final String hLp5n = "爨ｸ爭財､ｪ爭・､ｸ爨ｿ爨も､・;
+    public static final String bWgUnjt = "爨ｲ爨ｾ爨・､ｨ";
+    public static final String sMrqKdx7 = "爨ｫ爨ｼ爭霞､ｨ爭財､・;
+    public static final String GBntYJi = "爨ｸ爭財､游､ｾ爨・､ｲ";
+    public static final String XUKoRHI = "爨ｲ爭・､・､霞､・;
+    public static final String eD3O29 = "爨・､歩･財､ｷ爨ｰ";
+    public static final String RGOVY85 = "爨ｮ爭も､ｲ";
+    public static final String btOOX = "爨ｸ爨ｭ爭 爨ｬ爨｡爨ｼ爭・爨・､歩･財､ｷ爨ｰ";
+    public static final String zgUf2R6D3 = "爨ｸ爨ｭ爭 爨巵･金､游･・爨・､歩･財､ｷ爨ｰ";
+    public static final String B7MRo = "爨ｪ爨ｹ爨ｲ爨ｾ 爨・､歩･財､ｷ爨ｰ 爨ｬ爨｡爨ｼ爨ｾ";
+    public static final String lzpv3 = "爨ｹ爨ｰ 爨ｪ爨も､歩･財､､爨ｿ";
+    public static final String KJhseckpq = "爨ｬ爭財､ｲ爭霞､・;
+    public static final String mPw7q = "爨ｪ爭謂､｡爨ｿ爨も､・;
+    public static final String ezTY0 = "爨歩･金､ｨ爨ｾ";
+    public static final String X3skV1y = "爨ｬ爨ｾ爨ｹ爨ｰ";
+    public static final String XjrT0j = "爨ｬ爭爨・;
+    public static final String eLrjA = "爨・､も､ｦ爨ｰ";
+    public static final String Br5F9bqv = "爨ｨ爭≒､歩･爨ｲ爨ｾ";
+    public static final String wAMCTqx = "爨ｪ爭謂､ｰ爨ｾ爨伶･財､ｰ爨ｾ爨ｫ爨ｼ 爨ｬ爭霞､歩･財､ｸ";
+    public static final String Nn31NjBs = "爨ｬ爭霞､歩･財､ｸ 爨歩･・爨歩､ｿ爨ｨ爨ｾ爨ｰ爭・爨ｪ爨ｰ 爨ｲ爨ｾ爨・､ｨ 爨游･も､游･・;
+    public static final String wglSLK = "爨ｲ爨も､ｬ爨ｵ爨､";
+    public static final String w0C8eZN = "爨ｦ爭金､ｨ爭金､・爨内､ｰ 爨ｸ爨も､ｰ爭・､籾､ｿ爨､";
+    public static final String T8vEwV = "爨癌､ｪ爨ｰ";
+    public static final String qYNPmCh = "爨ｬ爭爨・;
+    public static final String RkoK7W2Xg = "爨ｨ爭爨壟･・;
+    public static final String IgLI0pL = "爨ｸ爭財､游､ｾ爨・､ｲ 爨ｸ爭・､ｵ 爨歩､ｰ爭・､・;
+    public static final String lRtpNGHU = "爨ｸ爭財､游､ｾ爨・､ｲ 爨ｸ爭・､ｵ 爨ｹ爭≒､・;
+    public static final String Qt5omzVZV = "爨ｯ爨ｹ 爨ｸ爭財､游､ｾ爨・､ｲ 爨ｹ爨游､ｾ爨鐘､・";
+    public static final String fl0gBm = "爨ｯ爨ｹ 爨ｹ爨ｰ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｸ爭・爨ｹ爨・爨憫､ｾ爨鐘､伶､ｾ爭､ 爨憫､ｿ爨ｸ 爨游･・､歩･財､ｸ爭財､・爨ｪ爨ｰ 爨ｯ爨ｹ 爨ｪ爨ｹ爨ｲ爭・爨ｸ爭・爨ｲ爨伶､ｾ 爨ｹ爭・ 爨ｵ爨ｹ 爨ｵ爭謂､ｸ爨ｾ 爨ｹ爭 爨ｰ爨ｹ爭・､伶､ｾ爭､";
+    public static final String iYUn58yo = "爨ｸ爨ｾ爨ｫ爨ｼ";
+    public static final String kQxWNR = "爨・､霞､游､ｲ爨ｾ爨・､ｨ";
+    public static final String Nm2t6 = "爨歩･謂､ｪ爭財､ｶ爨ｨ";
+    public static final String k8rCoeWM = "爨ｸ爭≒､ｰ爭≒､壟､ｿ爨ｪ爭も､ｰ爭財､｣";
+    public static final String xfi3Z = "爨ｨ爨ｿ爨ｯ爭霞､ｨ";
+    public static final String NKNRY = "爨｡爨ｿ爨ｫ爨ｼ爭霞､ｲ爭財､・;
+    public static final String qXx8A = "爨ｫ爨ｼ爭霞､ｨ爭財､・爨籾･金､憫･・､・;
+    public static final String PDyqTgjB = "爨ｸ爨ｭ爭";
+    public static final String e3HaO4Wz = "爨・､ｮ爭財､ｪ爭金､ｰ爭財､・爨歩､ｿ爨・爨伶､・;
+    public static final String bqTDh76uC = "爨ｸ爨ｿ爨ｸ爭財､游､ｮ";
+    public static final String MRrS92BS = "爨歩･金､・爨ｫ爨ｼ爭霞､ｨ爭財､・爨ｨ爨ｹ爭爨・爨ｮ爨ｿ爨ｲ爨ｾ";
+    public static final String UmM6x = "爨・､ｸ 爨ｫ爨ｼ爭霞､ｨ爭財､・爨ｵ爨ｾ爨ｲ爨ｾ 爨游･・､歩･財､ｸ爭財､・ 爨・､ｸ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｮ爭・､・爨ｯ爨ｾ 爨歩､ｿ爨ｸ爭 爨扉､ｰ 爨ｮ爭・､・ 爨｡爨ｿ爨ｫ爨ｼ爭霞､ｲ爭財､・爨ｫ爨ｼ爭霞､ｨ爭財､・爨ｪ爨ｰ 爨・爨憫､ｾ爨鐘､伶､ｾ爭､ 爨・､ｸ爭・爨ｵ爨ｾ爨ｪ爨ｸ 爨ｨ爨ｹ爭爨・爨歩､ｿ爨ｯ爨ｾ 爨憫､ｾ 爨ｸ爨歩､､爨ｾ爭､";
+    public static final String azblyrFC = "爨・､ｲ爨ｾ爨・､ｨ";
+    public static final String QQyhf6dn = "爨扉､ｰ 爨ｰ爨も､・;
+    public static final String FVqNx = "爨・､游･謂､ｲ爨ｿ爨・;
+    public static final String A4AtsLm = "爨・､ｭ爭 爨歩･金､・爨鐘､ｨ爨ｿ爨ｮ爭・､游､ｰ 爨ｨ爨ｹ爭爨も･､";
+    public static final String hATUL = "爨鐘､ｨ爨ｿ爨ｮ爭・､游､ｰ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String bYC1S3WX = "爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・;
+    public static final String lpcPh4q = "爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨｡爭≒､ｪ爭財､ｲ爨ｿ爨歩･・､・爨歩､ｰ爭・､・;
+    public static final String y0xDAxG = "爨ｸ爨ｭ爭 爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・;
+    public static final String aaN98VJ = "爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨歩､ｿ爨ｸ爭 爨扉､ｰ 爨鐘､ｨ爨ｿ爨ｮ爭・､游､ｰ 爨歩､ｾ 爨ｯ爨ｹ爭 爨ｨ爨ｾ爨ｮ 爨ｪ爨ｹ爨ｲ爭・爨ｸ爭・爨ｹ爭・;
+    public static final String bUTzCtRc = "爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨ｪ爭・､ｸ爭財､・爨歩､ｰ爭・､・;
+    public static final String jum9Kn = "爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨歩･霞､ｪ爭 爨ｹ爭≒､・;
+    public static final String PHYknYa = "爨歩･金､・爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨歩･霞､ｪ爭 爨ｨ爨ｹ爭爨・爨ｹ爭≒､・;
+    public static final String r7hRH7 = "爨ｯ爭も､ｨ爨ｿ爨・;
+    public static final String xqZO4 = "爨ｸ爨ｭ爭";
+    public static final String jHOMB = "爨ｪ爭財､ｰ爨､爨ｿ 爨・､歩･財､ｷ爨ｰ";
+    public static final String Bd21E = "爨ｪ爭財､ｰ爨､爨ｿ 爨ｶ爨ｬ爭財､ｦ";
+    public static final String BzKHLS36z = "爨ｪ爭財､ｰ爨､爨ｿ 爨ｲ爨ｾ爨・､ｨ";
+    public static final String xSiwlC = "爨ｫ爨ｼ爭財､ｲ爭・;
+    public static final String G5CK4 = "爨鐘､・爨ｬ爨ｾ爨ｰ 爨ｮ爭・､・爨鐘､も､游･財､ｰ爭: 爨ｸ爭財､游･財､ｰ爭・､も､･, 爨｡爨ｿ爨ｲ爭・ FROM 爨ｵ爭謂､ｲ爭財､ｯ爭・;
+    public static final String yv9I8 = "爨ｰ爭・､も､・;
+    public static final String jdDUde7s = "爨ｰ爭・､も､・爨扉､ｰ 爨ｵ爨ｿ爨伶､ｲ爭 爨ｸ爭・､ｲ爭・､歩･財､游､ｰ 爨ｸ爭・爨壟､ｲ爨ｨ爭・爨ｵ爨ｾ爨ｲ爭 爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･";
+    public static final String ZnK0p = "爨憫･金､｡爨ｼ爭・､・;
+    public static final String UyMHhyIR3 = "爨ｯ爨ｹ 爨鐘､ｨ爨ｿ爨ｮ爭・､游､ｰ 爨籾､ｾ爨ｲ爭 爨ｹ爭謂･､ 爨ｶ爭≒､ｰ爭・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ 爨憫･金､｡爨ｼ爭・､も･､";
+    public static final String DrZmwry = "爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･";
+    public static final String G1r4vC = "爨ｸ爭・､ｲ爭・､歩･財､游､ｰ";
+    public static final String i7IS6EX = "爨癌､ｪ爨ｰ 爨ｲ爭・爨憫､ｾ爨鐘､・;
+    public static final String eG3dD = "爨ｨ爭爨壟･・爨ｲ爭・爨憫､ｾ爨鐘､・;
+    public static final String iNOuY1r4 = "爨ｪ爭財､ｰ爭爨ｸ爭・､・;
+    public static final String UbQhIB = "爨・､ｨ";
+    public static final String kAIBts8Y = "爨・､霞､・;
+    public static final String pJTAbfkQ2 = "爨ｲ爭も､ｪ";
+    public static final String ILEyUqd = "爨憫､ｲ爭財､ｦ 爨・爨ｰ爨ｹ爨ｾ 爨ｹ爭・;
+    public static final String RfzKPzFB = "爨・､ｫ爨ｼ爭・､歩･財､・爨籾･金､憫･・､・;
+    public static final String BmrIJMWdv = "爨籾･金､・爨ｸ爨ｾ爨ｫ爨ｼ 爨歩､ｰ爭・､・;
+    public static final String F4epI96U = "爨ｹ爨ｾ爨ｲ爨ｿ爨ｯ爨ｾ";
+    public static final String FmY8vzddI = "爨ｸ爨ｭ爭";
+    public static final String oqY9M = "爨ｲ爭金､歩､ｪ爭財､ｰ爨ｿ爨ｯ";
+    public static final String nAaSEL = "爨｡爨ｿ爨ｸ爭財､游･霞､ｰ爭財､・;
+    public static final String krPVmAa = "爨ｸ爨ｿ爨ｮ爭≒､ｲ爭・､ｶ爨ｨ";
+    public static final String jH8C1Y2 = "爨憫､ｨ爨ｰ爭・､・;
+    public static final String aXfJve = "爨ｮ爭金､ｶ爨ｨ";
+    public static final String xRu4xy = "爨ｸ爭財､游､ｾ爨・､ｲ爨ｾ爨・､憫､ｼ";
+    public static final String EEWyZ1C = "爨歩･爨・､も､・;
+    public static final String zicgL77 = "爨游･財､ｰ爨ｾ爨も､憫､ｼ爨ｿ爨ｶ爨ｨ";
+    public static final String Quy33 = "爨歩､も､游･財､ｰ爭金､ｲ";
+    public static final String tuSvBfW = "爨ｰ爨ｿ爨ｪ爭爨游､ｰ";
+    public static final String NtUTusc = "爨鐘､・爨游･謂､ｪ 爨ｵ爨ｾ爨ｲ爭 爨ｰ爭・､ｸ爨ｿ爨ｪ爭";
+    public static final String zXwLF1 = "Repeater 爨歩･・爨ｲ爨ｿ爨・爨・､ｪ爨ｨ爭 爨・､ｮ爭・､・爨ｵ爨ｾ爨ｲ爭 爨ｲ爭・､ｯ爨ｰ 爨壟､ｾ爨ｹ爨ｿ爨・;
+    public static final String aB2c1 = "爨癌､ｪ爨ｰ 爨鐘､・Repeater 爨ｹ爭金､ｨ爨ｾ 爨壟､ｾ爨ｹ爨ｿ爨・;
+    public static final String It3EpOWBz = "Repeater 爨歩･・爨ｨ爭爨壟･・爨ｲ爭・爨憫､ｾ爨鐘､・;
+    public static final String rKI0i = "爨癌､ｪ爨ｰ 爨歩･金､・Proximity 爨ｨ爨ｹ爭爨・窶・爨ｲ爭・､・､霞､・爨歩､ｾ 爨歩･・､も､ｦ爭財､ｰ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨ｹ爭金､伶､ｾ";
+    public static final String GQxcT6qw = "Trail 爨歩･・爨ｲ爨ｿ爨・爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・;
+    public static final String W4v6GKmLV = "爨ｮ爭霞､｡爨ｿ爨ｫ爨ｼ爨ｾ爨ｯ爨ｰ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String diPhZ = "爨・､ｫ爨ｼ爭・､歩･財､・;
+    public static final String tGzhJS = "爨歩･金､・爨・､ｫ爨ｼ爭・､歩･財､・爨ｨ爨ｹ爭爨も･､\n爨憫･金､｡爨ｼ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・+ 爨ｦ爨ｬ爨ｾ爨鐘､≒･､";
+    public static final String pou64uGr = "爨ｸ爭・､游､ｿ爨も､伶･財､ｸ";
+    public static final String ksLEU = "爨・､ｫ爨ｼ爭・､歩･財､・爨歩･霞､ｪ爭";
+    public static final String QXwVLq = "爨・､ｫ爨ｼ爭・､歩･財､・爨｡爭≒､ｪ爭財､ｲ爨ｿ爨歩･・､・爨歩､ｰ爭・､・;
+    public static final String wjegx6Q = "爨ｸ爨ｭ爭 爨・､ｫ爨ｼ爭・､歩･財､・爨歩･霞､ｪ爭 爨歩､ｰ爭・､・;
+    public static final String oX71EPP1j = "爨・､ｫ爨ｼ爭・､歩･財､・爨ｪ爭・､ｸ爭財､・;
+    public static final String oLK0r = "爨・､ｫ爨ｼ爭・､歩･財､・爨歩･霞､ｪ爭 爨ｹ爭≒､・;
+    public static final String CfP6GR1 = "爨・､ｫ爨ｼ爭・､歩･財､・爨歩､ｾ 爨ｨ爨ｾ爨ｮ 爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String hhnaPsco = "爨・､ｫ爨ｼ爭・､歩･財､・爨歩､ｾ 爨ｨ爨ｾ爨ｮ";
+    public static final String nZGTs = "爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨歩､ｿ爨ｸ爭 爨扉､ｰ 爨・､ｫ爨ｼ爭・､歩･財､・爨歩､ｾ 爨ｯ爨ｹ爭 爨ｨ爨ｾ爨ｮ 爨ｪ爨ｹ爨ｲ爭・爨ｸ爭・爨ｹ爭・;
+    public static final String A13FfAlK = "爨ｪ爭≒､ｰ爨ｾ爨ｨ爭・爨ｨ爨ｾ爨ｮ 爨ｵ爨ｾ爨ｲ爭・爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ 爨歩･・爨ｨ爨・爨ｨ爨ｾ爨ｮ 爨ｸ爭・爨・､ｪ爨｡爭・､・爨歩､ｰ爨ｨ爨ｾ 爨ｹ爭金､伶､ｾ爭､";
+    public static final String wL8I2CKnm = "爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ 爨ｰ爭・､ｫ爨ｼ爨ｰ爭・､も､ｸ 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・;
+    public static final String Rxqdg4xNH = "爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ 爨ｰ爭・､ｫ爨ｼ爨ｰ爭・､も､ｸ 爨歩･霞､ｪ爭 爨ｹ爭≒､・;
+    public static final String nP45DG = "爨・､ｫ爨ｼ爭・､歩･財､・爨歩･霞､ｪ爭 爨ｨ爨ｹ爭爨・爨ｹ爭≒､・;
+    public static final String VEr7f = "爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨壟･≒､ｨ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨霞､ｨ 爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・;
+    public static final String ESM3nLVWx = "爨・､ｭ爭 爨歩･≒､・爨歩･霞､ｪ爭 爨ｨ爨ｹ爭爨・爨ｹ爭≒､・;
+    public static final String HHd6iUr = "爨ｸ爭・､ｵ 爨歩､ｿ爨ｯ爨ｾ 爨伶､ｯ爨ｾ 爨ｪ爭謂､ｲ爭・､・;
+    public static final String JxbFETX8 = "爨｡爨ｿ爨ｲ爭爨・爨歩･・爨ｲ爨ｿ爨・爨ｦ爭・､ｰ 爨､爨・爨ｦ爨ｬ爨ｾ爨鐘､・;
+    public static final String tDduBOG7 = "爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨ｸ爭・爨壟･≒､ｨ爭・､・;
+    public static final String RULIFB5Z = "爨ｰ爨も､・爨ｸ爭・､ｵ 爨歩､ｰ爭・､・;
+    public static final String TtszB3WS = "爨籾･爨も､壟､歩､ｰ 爨壟･≒､ｨ爭・､・;
+    public static final String IFeBVD = "爨ｰ爨も､・;
+    public static final String OcMvl8qfV = "爨歩･金､・爨ｨ爨ｹ爭爨・;
+    public static final String f0yNULz = "爨ｶ爭・､ｪ 爨ｲ爭・､ｯ爨ｰ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String EXVA7hdZ = "爨ｲ爭・､ｯ爨ｰ 爨｡爨ｿ爨ｲ爭爨・爨歩､ｰ爭・､・;
+    public static final String qRyk3wvH = "爨隊､｡爨ｿ爨ｯ爭・爨ｨ爨ｿ爨歩､ｾ爨ｲ爭・､・;
+    public static final String GrwSxj = "爨隊､｡爨ｿ爨ｯ爭・爨ｨ爨・爨游･財､ｰ爭謂､・爨ｮ爭・､・爨ｨ爨ｿ爨歩､ｾ爨ｲ爨ｾ 爨伶､ｯ爨ｾ (爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｮ爭財､ｯ爭も､・";
+    public static final String rRSBiCem = "爨ｫ爨ｼ爨ｿ爨ｲ";
+    public static final String VnaAqpU = "爨ｸ爭財､游･財､ｰ爭金､・;
+    public static final String Yr17B4 = "爨ｶ爭・､ｪ";
+    public static final String WQnR5 = "爨鐘､｡爨憫､ｸ爭財､・;
+    public static final String EV8w3vB = "爨壟･呉､｡爨ｼ爨ｾ爨・;
+    public static final String h8reh2LOS = "爨癌､≒､壟､ｾ爨・;
+    public static final String UPqvNMx = "爨伶､ｹ爨ｰ爨ｾ爨・;
+    public static final String gLyF1RBgU = "爨歩･金､ｨ爨ｾ";
+    public static final String UAf6bt = "爨ｮ爭金､游､ｾ爨・;
+    public static final String VrcxIKu7L = "爨ｸ爭財､ｵ爭爨ｪ";
+    public static final String tTXWGp4 = "爨鐘､も､伶､ｲ";
+    public static final String ETDAQXR = "爨ｸ爨ｿ爨ｰ爨ｾ";
+    public static final String bb8rji = "爨｡爨も､｡爭";
+    public static final String T7yOJhhY = "爨鐘､ｮ爭財､ｪ爭財､ｲ爨ｿ爨游･財､ｯ爭も､｡";
+    public static final String l5YgV1 = "爨ｹ爨ｬ";
+    public static final String WEwnLV8 = "爨ｸ爨ｾ爨・､憫､ｼ";
+    public static final String FtMQq = "爨ｶ爭・､ｪ";
+    public static final String wrzFm = "爨ｸ爭財､游･財､ｰ爭金､・爨壟･・";
+    public static final String OeOmJ = "爨・､ｸ爭財､ｪ爭・､歩･財､・爨ｰ爭・､ｶ爨ｿ爨ｯ爭・爨ｲ爭霞､・;
+    public static final String Kh5JpCl = "爨伶･財､ｰ爭・､｡爨ｿ爨鐘､も､・;
+    public static final String wcazPKFoT = "爨ｲ爭爨ｨ爨ｿ爨ｯ爨ｰ";
+    public static final String fj6lJKQ = "爨ｰ爭・､｡爨ｿ爨ｯ爨ｲ";
+    public static final String nldcZ = "爨鐘､も､伶､ｲ";
+    public static final String SEijLnmp = "爨ｸ爭・､も､游､ｰ X";
+    public static final String eWAvqcxt8 = "爨ｸ爭・､も､游､ｰ Y";
+    public static final String Gq03adhQz = "爨ｶ爭≒､ｰ爭・;
+    public static final String oeUUG = "爨・､も､､";
+    public static final String l4kDbf2Yf = "爨伶･財､ｰ爭・､｡爨ｿ爨鐘､も､・爨ｶ爭≒､ｰ爭・;
+    public static final String ykdJZaf9L = "爨伶･財､ｰ爭・､｡爨ｿ爨鐘､も､・爨・､も､､";
+    public static final String BAutgQ1 = "爨ｰ爨も､・爨・､ｦ爨ｲ爨ｾ-爨ｬ爨ｦ爨ｲ爭";
+    public static final String s9nJrm = "爨伶･財､ｰ爭・､｡爨ｿ爨鐘､も､・爨壟､ｾ爨ｲ爭・爨ｹ爭・(爨鐘､｡爨憫､ｸ爭財､・爨ｮ爭・､・ 窶・爨ｬ爨も､ｦ 爨ｹ爭金､ｨ爭・爨ｪ爨ｰ 爨ｯ爨ｹ爭 爨ｰ爨も､・爨ｦ爨ｿ爨籾､､爨ｾ 爨ｹ爭・;
+    public static final String igWi8J = "爨歩･霞､ｮ爭財､ｪ 爨ｸ爨ｾ爨・､憫､ｼ 爨ｬ爨ｨ爨ｾ爨鐘､・;
+    public static final String qLCGT = "爨歩､も､ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ 爨憫､ｿ爨､爨ｨ爨ｾ 爨ｹ爭 爨ｸ爨ｾ爨・､憫､ｼ";
+    public static final String rNdqki = "爨ｵ爭・､歩･財､游､ｰ";
+    public static final String p6neFw = "爨ｵ爭・､歩･財､游､ｰ 爨ｲ爭・､ｯ爨ｰ";
+    public static final String MJccBRGxk = "爨ｪ爨ｾ爨･";
+    public static final String IFTc1ZGJ = "爨｡爭財､ｰ爭・;
+    public static final String xi6mp = "爨ｪ爨ｾ爨･";
+    public static final String hGdTRFb = "爨ｪ爭霞､・､も､・爨ｪ爭・､ｰ爭・､も､・;
+    public static final String AsuoQS5 = "爨ｯ爨ｹ爨ｾ爨・爨ｨ爨ｲ 爨ｬ爨ｨ爨ｾ爨鐘､・;
+    public static final String tThc63z = "爨ｸ爨ｭ爭 爨ｪ爭霞､・､も､・爨歩･・爨ｲ爨ｿ爨・爨ｨ爨ｲ 爨ｬ爨ｨ爨ｾ爨鐘､・;
+    public static final String Oy4LmH = "爨ｪ爭・､ｰ爭・､も､・爨ｬ爨ｨ爨ｾ爨鐘､・;
+    public static final String gtauzr = "爨ｪ爭・､ｰ爭・､も､・爨ｹ爨游､ｾ爨鐘､・;
+    public static final String l4Hvmml8 = "爨・､ｸ 爨歩､も､游･・､ｨ爨ｰ 爨ｮ爭・､・爨歩･金､・爨ｨ爨ｲ 爨ｨ爨ｹ爭爨・;
+    public static final String bgTuWPUhH = "爨扉､ｰ";
+    public static final String YUYLup = "爨ｪ爭も､ｰ爭財､ｵ爨ｾ爨ｵ爨ｲ爭金､歩､ｨ";
+    public static final String wcOHhm = "爨ｪ爭も､ｰ爭財､ｵ爨ｾ爨ｵ爨ｲ爭金､歩､ｨ 爨壟､ｾ爨ｲ爭・ﾂｷ 爨ｸ爨も､ｪ爨ｾ爨ｦ爨ｨ 爨ｰ爭≒､歩､ｾ 爨ｹ爭・;
+    public static final String xnEwz9hVh = "爨游･・､ｪ爨ｰ";
+    public static final String HgK5Vl6 = "爨游･・､ｪ爨ｰ 爨ｶ爭≒､ｰ爭・;
+    public static final String qb1PpZK = "爨游･・､ｪ爨ｰ 爨・､も､､";
+    public static final String TxycDRdE = "爨游･・､ｪ爨ｰ 爨謂､憫､ｼ";
+    public static final String gMsaley1b = "爨ｸ爭財､ｵ爨ｾ爨・､ｪ 爨ｸ爭・爨ｹ爨ｿ爨ｲ爨ｾ爨鐘､・;
+    public static final String yTQFys = "爨ｪ爭・､ｨ";
+    public static final String tn9In = "爨壟･≒､ｨ爭・､・;
+    public static final String hjjDEj = "爨ｸ爭財､ｮ爭も､ｦ";
+    public static final String iAExh = "爨歩･金､ｨ爨ｾ";
+    public static final String FUVvZxWGi = "爨ｫ爨ｼ爭財､ｰ爭";
+    public static final String EyEjhLpAO = "爨｡爨ｿ爨ｲ爭爨・;
+    public static final String b1UBBNLYI = "爨ｪ爨ｿ爨巵､ｲ爨ｾ 爨ｪ爭霞､・､も､・;
+    public static final String lV2pJ5 = "爨・､伶､ｲ爨ｾ 爨ｪ爭霞､・､も､・;
+    public static final String wbZUL = "爨ｨ爨ｯ爨ｾ 爨ｪ爨ｾ爨･";
+    public static final String EwlRESHx = "爨ｬ爨も､ｦ 爨ｪ爨ｾ爨･";
+    public static final String VFUyC7YF = "爨ｸ爭財､ｨ爭謂､ｪ";
+    public static final String gW0ZUbm = "爨ｹ爭・爨伶､ｯ爨ｾ";
+    public static final String c2PS2zw = "爨謂､ｵ爨ｨ-爨隊､｡ 爨ｹ爭金､ｲ";
+    public static final String Kl9Om7Ysr = "爨霞､も､伶､ｲ爭: 爨游･謂､ｪ = 爨歩･金､ｨ爨ｾ ﾂｷ 爨籾･爨も､壟･・､・= 爨歩､ｰ爭財､ｵ ﾂｷ 爨ｲ爨ｾ爨・､ｨ 爨ｪ爨ｰ 爨游･謂､ｪ = 爨ｪ爭霞､・､も､・爨憫･金､｡爨ｼ爭・､・;
+    public static final String Yr06rg = "爨霞､も､伶､ｲ爭: 爨ｪ爭霞､・､も､・爨扉､ｰ 爨ｹ爭謂､も､｡爨ｲ 爨籾･爨も､壟･・､・ﾂｷ 爨ｲ爨ｾ爨・､ｨ 爨ｪ爨ｰ 爨游･謂､ｪ = 爨ｪ爭霞､・､も､・爨憫･金､｡爨ｼ爭・､・;
+    public static final String Q8vCfWq2 = "爨游･謂､ｪ";
+    public static final String TFGZk = "爨ｹ爭金､ｲ爭財､｡";
+    public static final String PXcH4bbo = "爨ｸ爭財､ｵ爨ｾ爨・､ｪ";
+    public static final String b043z = "爨霞､も､伶､ｲ爭 爨霞､爨ｾ爨歩､ｰ 爨巵･金､｡爨ｼ爭・､・;
+    public static final String aAWX8Fpzo = "爨ｦ爨ｬ爨ｾ爨・爨ｰ爨籾･・､やｦ";
+    public static final String NSe0qPs3 = "爨籾･爨も､・爨ｰ爨ｹ爭・爨ｹ爭謂､・;
+    public static final String z0RjZJX = "爨歩･金､ｨ爨ｾ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String HWwJL = "爨歩､ｰ爭財､ｵ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String h3AhcO61 = "爨壟･≒､ｨ爭・､・;
+    public static final String Li6kv4 = "爨壟､ｯ爨ｨ 爨ｹ爨游､ｾ爨鐘､・;
+    public static final String fUZep = "爨ｪ爨ｾ爨･ 爨ｬ爨も､ｦ 爨歩､ｰ爭・､・;
+    public static final String QIEm9345 = "爨ｪ爭霞､・､も､・爨ｹ爨ｿ爨ｲ爨ｾ爨鐘､・;
+    public static final String AUtMIa = "爨ｹ爭謂､も､｡爨ｲ 爨ｹ爨ｿ爨ｲ爨ｾ爨鐘､・;
+    public static final String f83ILs3 = "爨ｲ爨ｾ爨・､ｨ 爨ｪ爨ｰ 爨ｪ爭霞､・､も､・爨憫･金､｡爨ｼ爭・､・;
+    public static final String M3c5f = "爨ｬ爭爨・爨ｮ爭・､・爨ｪ爭霞､・､も､・爨憫･金､｡爨ｼ爭・､・;
+    public static final String qVUD4pxU = "爨憫･金､｡爨ｼ爭・､・爨扉､ｰ 爨籾･爨も､壟･・､・;
+    public static final String UVOsn2il = "爨ｪ爨ｹ爨ｲ爨ｾ 爨ｪ爭霞､・､も､・;
+    public static final String oBEEshgjQ = "爨・､ｨ 爨ｹ爭謂､も､｡爨ｲ";
+    public static final String UZU7M0Kz = "爨・､霞､・爨ｹ爭謂､も､｡爨ｲ";
+    public static final String jcTOC = "爨ｲ爨ｾ爨・､ｨ 爨ｪ爨ｰ";
+    public static final String ju4Uf6de = "爨ｲ爨ｾ爨・､ｨ 爨歩､ｾ 爨ｬ爭爨・;
+    public static final String knc4Xfd = "爨ｸ爭財､游･財､ｰ爭金､・;
+    public static final String e2Vg6c = "爨游･財､ｰ爨ｿ爨ｮ 爨ｪ爨ｾ爨･";
+    public static final String VpEmFpT = "爨歩･謂､ｪ";
+    public static final String TB40kuC = "爨憫･霞､・､ｨ";
+    public static final String d5ICYTRg = "爨｡爭謂､ｶ";
+    public static final String fA64O3 = "爨伶･謂､ｪ";
+    public static final String Txec8rBhB = "爨｡爭謂､ｶ 爨隊､ｫ爨ｼ爨ｸ爭・､・;
+    public static final String I5TTIx = "爨ｶ爭≒､ｰ爭・;
+    public static final String kNzuZTi = "爨・､も､､";
+    public static final String EScMMx8 = "爨隊､ｫ爨ｼ爨ｸ爭・､・;
+    public static final String O8bTd5m = "爨ｬ爨・;
+    public static final String ze6Fba = "爨伶･金､ｲ";
+    public static final String xJvHhvtyl = "爨壟･呉､歩･金､ｰ";
+    public static final String siPoiO5Oc = "爨ｮ爨ｾ爨・､游､ｰ";
+    public static final String QhCrI = "爨伶･金､ｲ";
+    public static final String G8oeKjbx = "爨ｬ爭・､ｵ爨ｲ";
+    public static final String mYDcoeFTo = "爨ｮ爨ｾ爨ｸ爭財､・;
+    public static final String PYxtPZ = "爨ｮ爨ｾ爨ｸ爭財､・;
+    public static final String k3arClo = "爨ｫ爨ｼ爭・､ｦ爨ｰ";
+    public static final String p8uHFfBP = "爨・､ｯ爨､";
+    public static final String BEo3CeU = "爨・､も､｡爨ｾ爨歩､ｾ爨ｰ";
+    public static final String HsstD2K = "爨ｪ爭・､ｨ";
+    public static final String IhgDfIcZE = "爨・､ｭ爭 爨歩･金､・爨ｮ爨ｾ爨ｸ爭財､・爨ｨ爨ｹ爭爨も･､ 爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨歩･・爨歩､ｿ爨ｸ爭 爨・､歩､ｾ爨ｰ 爨ｮ爭・､・爨歩､ｾ爨游､ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨鐘､・爨憫･金､｡爨ｼ爭・､も･､";
+    public static final String VV7AWSP = "爨ｪ爨ｹ爨ｲ爭・爨歩･金､・爨ｮ爨ｾ爨ｸ爭財､・爨憫･金､｡爨ｼ爭・､・爨ｯ爨ｾ 爨壟･≒､ｨ爭・､も･､";
+    public static final String v6y7L = "爨ｮ爭金､｡";
+    public static final String Z4ztLr = "爨霞､ｲ爨游､ｾ";
+    public static final String pL8Qp2 = "爨ｮ爨ｾ爨ｸ爭財､・爨｡爨ｿ爨ｲ爭爨・爨歩､ｰ爭・､・;
+    public static final String HtqhYjc = "爨ｮ爨ｾ爨ｸ爭財､・爨｡爭≒､ｪ爭財､ｲ爨ｿ爨歩･・､・;
+    public static final String RwOQt7 = "爨ｫ爨ｼ爭・､ｦ爨ｰ";
+    public static final String ZBeCWe1ka = "爨ｮ爨ｾ爨ｸ爭財､・爨内､ｪ爭・､ｸ爨ｿ爨游･";
+    public static final String eoApm = "爨鐘､歩･財､ｸ爨ｪ爭謂､も､ｶ爨ｨ";
+    public static final String nW0wwj = "爨ｰ爭金､游･・;
+    public static final String H46R4CHOz = "爨ｰ爭金､游･・爨ｬ爭財､ｰ爨ｶ";
+    public static final String CCFXPF0 = "爨ｰ爭金､游･・爨ｬ爭財､ｰ爨ｶ 爨ｶ爭≒､ｰ爭・爨歩､ｰ爭・､・;
+    public static final String K0MjLsSnP = "爨隊､ｬ爭財､憫･・､歩･財､・爨ｪ爨ｰ 爨ｹ爨ｰ爭・爨ｰ爨も､・爨ｸ爭・爨ｪ爭・､も､・爨歩､ｰ爭・､も･､ 爨ｹ爨ｿ爨ｸ爭財､ｸ爭・爨ｹ爨游､ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｬ爭謂､歩､伶･財､ｰ爨ｾ爨霞､も､｡ 爨ｪ爨ｰ 爨憫､ｾ爨鐘､・爨扉､ｰ 爨ｲ爨ｾ爨ｲ 爨ｰ爨も､・爨ｸ爭・爨ｪ爭・､も､・爨歩､ｰ爭・､も･､";
+    public static final String eBzj9N = "爨隊､ｬ爭財､憫･・､歩･財､・;
+    public static final String ijnPjP = "爨ｬ爭謂､歩､伶･財､ｰ爨ｾ爨霞､も､｡";
+    public static final String ckTbiE = "爨ｬ爭財､ｰ爨ｶ";
+    public static final String WYmajH = "爨ｪ爭も､ｰ爭 爨歩･財､ｲ爨ｿ爨ｪ 爨游･財､ｰ爭謂､・爨歩､ｰ爭・､・;
+    public static final String V7phbl = "爨ｬ爨ｾ爨歩･ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨・､ｪ爨｡爭・､・爨歩､ｰ爭・､・;
+    public static final String qJTKy = "爨ｰ爨ｦ爭財､ｦ 爨歩､ｰ爭・､・;
+    public static final String dXMxY = "爨ｸ爭財､游･財､ｰ爭金､・爨・､ｨ爨｡爭・;
+    public static final String OAI0V4 = "爨隊､ｬ爭財､憫･・､歩･財､・爨ｮ爭霞､｡爨ｲ 爨ｲ爭金､｡ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ";
+    public static final String QVEUB = "爨隊､ｬ爭財､憫･・､歩･財､・爨籾･金､憫､ｾ 爨憫､ｾ 爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ";
+    public static final String IALHzKX = "爨ｸ爭・､ｵ爨ｿ爨も､冷ｦ";
+    public static final String ShT7yzZT5 = "爨ｰ爭金､游･・爨ｬ爭財､ｰ爨ｶ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨歩､ｾ爨ｮ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String ZlL054B = "爨・､ｸ 爨歩･財､ｲ爨ｿ爨ｪ 爨ｪ爨ｰ 爨ｰ爭金､游･・爨ｬ爭財､ｰ爨ｶ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ爨ｰ 爨ｬ爨も､ｦ 爨歩､ｰ爭・､も･､";
+    public static final String nK3JlSVix = "爨・､ｸ 爨歩･財､ｲ爨ｿ爨ｪ 爨歩･・爨ｰ爭金､游･・爨ｬ爭財､ｰ爨ｶ 爨歩･・爨ｲ爨ｿ爨・爨｡爨ｿ爨歩･金､｡ 爨ｨ爨ｹ爭爨・爨歩､ｿ爨ｯ爨ｾ 爨憫､ｾ 爨ｸ爨歩､､爨ｾ爭､";
+    public static final String BIjaL = "爨ｰ爭金､游･・爨ｬ爭財､ｰ爨ｶ 爨ｨ爨ｾ爨歩､ｾ爨ｮ 爨ｰ爨ｹ爨ｾ爭､ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､も･､";
+    public static final String hulq3 = "爨游･財､ｰ爭謂､歩､ｿ爨も､・爨歩･・爨ｬ爨ｾ爨ｦ 爨ｸ爭財､游･財､ｰ爭金､・爨ｬ爨ｦ爨ｲ爭・爨ｹ爭謂､・窶・爨ｬ爨ｾ爨歩･ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨・､ｪ爨｡爭・､・爨歩､ｰ爭・､も･､";
+    public static final String poCzwR = "爨ｹ爨ｰ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨・､ｪ-爨游･・爨｡爭・､・爨ｹ爭謂･､";
+    public static final String mu5TVBP6 = "爨歩､ｿ爨ｨ爨ｾ爨ｰ爨ｾ";
+    public static final String H0meak = "爨ｸ爭財､ｮ爭も､ｦ";
+    public static final String uSL9nwcI = "爨隊､ｬ爭財､憫･・､歩･財､・爨ｮ爭霞､｡爨ｲ 爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・窶・爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨ｰ爨も､・爨扉､ｰ 爨歩､ｿ爨ｨ爨ｾ爨ｰ爭金､・爨歩､ｾ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭謂･､";
+    public static final String LdM7Xpp7w = "爨ｯ爨ｹ 爨ｰ爭金､游･・爨ｬ爭財､ｰ爨ｶ 爨ｮ爨ｾ爨ｸ爭財､・爨ｹ爭・窶・爨・､ｸ爭・爨ｰ爭金､游･・爨游･謂､ｬ 爨ｮ爭・､・爨ｪ爭・､も､・爨歩､ｰ爭・､も･､";
+    public static final String ZLvIgRiFz = "爨ｰ爭金､游･・爨游･財､ｰ爭謂､歩､ｿ爨も､・爨ｸ爭財､ｪ爭謂､ｨ";
+    public static final String vc6Poe = "爨ｬ爭・､ｸ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String btfjPLm = "爨歩､ｰ爭・､歩･財､ｶ爨ｨ";
+    public static final String y4idVZE = "爨ｪ爨ｿ爨巵､ｲ爨ｾ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String yqUWcfZwO = "爨・､伶､ｲ爨ｾ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String FpDsn = "爨ｨ爨､爭爨憫､ｾ 爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
+    public static final String fEbMuq = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・;
+    public static final String Thgr2pem = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨・､霞､游､ｪ爭≒､・爨ｫ爨ｼ爭霞､ｰ爭財､ｮ爭謂､・;
+    public static final String HJSUd = "爨鐘､ｸ爭・､・爨､爭謂､ｯ爨ｾ爨ｰ 爨ｹ爭・爨ｰ爨ｹ爭・爨ｹ爭謂､・..";
+    public static final String SehmFRzp = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨歩､も､ｪ爭財､ｰ爭・､ｸ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭・..";
+    public static final String C2nVV = "爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩･・爨ｦ爭呉､ｰ爨ｾ爨ｨ 爨歩･金､・爨､爭財､ｰ爭≒､游､ｿ 爨ｹ爭≒､謂･､";
+    public static final String miCrDdKTD = "爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｪ爭も､ｰ爨ｾ 爨ｹ爭≒､・";
+    public static final String BoG8w = "爨鐘､｡爨ｿ爨游､ｰ 爨ｪ爨ｰ 爨ｵ爨ｾ爨ｪ爨ｸ";
+    public static final String APK7DYvtE = "爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・;
+    public static final String B5Ls0 = "爨ｸ爭・､ｵ 爨歩､ｰ爨ｨ爭・爨ｸ爭・爨ｪ爨ｹ爨ｲ爭・爨ｨ爨､爭爨憫､ｾ 爨ｦ爭・､・爨ｲ爭・､も･､ 爨・､ｭ爭 爨伶･謂､ｲ爨ｰ爭 爨ｮ爭・､・爨ｸ爭・､ｵ 爨ｨ爨ｹ爭爨・爨ｹ爭≒､・爨ｹ爭謂･､";
+    public static final String aTnTW = "爨伶･謂､ｲ爨ｰ爭 爨ｮ爭・､・爨ｸ爭・､ｵ 爨歩､ｰ爭・､・;
+    public static final String Dmbos = "爨巵･金､｡爨ｼ爭・､・;
+    public static final String S6TGft = "爨ｸ爭・､ｵ爨ｿ爨も､・..";
+    public static final String V05dejO = "爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｨ爨ｾ爨歩､ｾ爨ｮ";
+    public static final String oMuHQPV4C = "爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨歩･ 爨歩･財､ｷ爨ｮ爨､爨ｾ 爨歩･・爨・､ｨ爭≒､ｸ爨ｾ爨ｰ 爨ｰ爭・､憫､ｼ爭金､ｲ爭財､ｯ爭も､ｶ爨ｨ 爨・､ｪ爨ｨ爭・爨・､ｪ 爨倨､游､ｾ 爨ｦ爨ｿ爨ｯ爨ｾ 爨伶､ｯ爨ｾ爭､";
+    public static final String CIozqj9 = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｬ爨ｿ爨ｨ爨ｾ 爨・､ｵ爨ｾ爨憫､ｼ 爨歩･・爨ｸ爭・､ｵ 爨ｹ爭≒､・ 爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ 爨隊､｡爨ｿ爨ｯ爭・爨ｮ爨ｿ爨歩･財､ｸ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ爭､";
+    public static final String t1JJUv4nR = "爨・､ｸ 爨ｰ爨ｿ爨憫､ｼ爭霞､ｲ爭財､ｯ爭も､ｶ爨ｨ 爨ｪ爨ｰ 爨鐘､・爨ｦ爭も､ｸ爨ｰ爭・爨歩･・爨・､ｰ-爨ｪ爨ｾ爨ｰ 爨憫､ｾ爨ｨ爭・爨ｵ爨ｾ爨ｲ爭・爨歩･≒､・3D 爨ｮ爭霞､｡爨ｲ 爨ｪ爭≒､ｰ爨ｾ爨ｨ爭・爨歩･財､ｰ爨ｮ 爨ｮ爭・､・爨ｬ爨ｨ爭・(爨ｮ爭・､ｮ爭金､ｰ爭 爨歩､ｮ 爨ｹ爭・爭､ 爨霞､ｨ爭財､ｹ爭・､・爨・､ｰ-爨ｪ爨ｾ爨ｰ 爨ｦ爨ｿ爨籾､ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩､ｮ 爨ｰ爨ｿ爨憫､ｼ爭霞､ｲ爭財､ｯ爭も､ｶ爨ｨ 爨壟･≒､ｨ爭・､も･､";
+    public static final String wJeV5k = "爨歩･金､・爨・､憫･財､樅､ｾ爨､ 爨､爭財､ｰ爭≒､游､ｿ 爨ｹ爭≒､謂･､";
+    public static final String Xp7Kvkm = "爨・､ｨ爭≒､ｮ爨ｾ爨ｨ爨ｿ爨､ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｸ爨ｾ爨・､憫､ｼ";
+    public static final String djPnsU3 = "爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨ｮ爭・､・爨ｮ爭・､ｮ爭金､ｰ爭 爨歩､ｮ 爨ｹ爭・窶・720p 爨ｸ爭・爨癌､ｪ爨ｰ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｨ爨ｾ爨歩､ｾ爨ｮ 爨ｹ爭・爨ｸ爨歩､､爨ｾ 爨ｹ爭謂･､ 爨ｫ爨ｿ爨ｰ 爨ｭ爭 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ 爨ｸ爨歩､､爭・爨ｹ爭謂､も･､";
+    public static final String y8D34pUs = "爨・､ｨ爭≒､ｮ爨ｾ爨ｨ爨ｿ爨､ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｸ爨ｮ爨ｯ";
+    public static final String zx489t = "爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨ｪ爨ｰ 爨・､ｸ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨歩･・爨ｪ爨ｿ爨巵､ｲ爭・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩･・爨・､ｧ爨ｾ爨ｰ 爨ｪ爨ｰ爭､";
+    public static final String EKl9N = "爨隊､游･・;
+    public static final String j2qnGGAf = "爨歩､ｮ";
+    public static final String RAhG6CWS4 = "爨ｮ爨ｧ爭財､ｯ爨ｮ";
+    public static final String RZJhYR7 = "爨霞､壟･財､・;
+    public static final String Qu9x6R = "爨・､ｧ爨ｿ爨歩､､爨ｮ";
+    public static final String D07Uk = "爨歩､ｸ爭財､游､ｮ";
+    public static final String AYxwr = "爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨歩･謂､ｪ爭財､壟､ｰ 爨歩､ｰ爭・､・(PNG)";
+    public static final String aT7aq4 = "爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨歩･謂､ｪ爭財､壟､ｰ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ";
+    public static final String WoybGk9p = "爨歩･謂､ｪ爭財､壟､ｰ 爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・;
+    public static final String NhfFKqPFY = "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String MaUFXo = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｮ爭・､・爨｡爨ｾ爨ｲ爭・､・;
+    public static final String zNSx0E = "爨ｫ爨ｼ爭金､游･・;
+    public static final String xsHoDzb = "爨ｵ爭爨｡爨ｿ爨ｯ爭・;
+    public static final String mmPzE = "爨隊､｡爨ｿ爨ｯ爭・;
+    public static final String vHLkArS = "爨隊､｡爨ｿ爨ｯ爭・爨ｯ爨ｾ 爨・､ｰ爭財､游､ｿ爨ｸ爭財､・爨籾･金､憫･・､・;
+    public static final String cV2DUrIoi = "爨歩･金､・爨ｮ爭・､ｲ 爨籾､ｾ爨､爨ｾ 爨隊､｡爨ｿ爨ｯ爭・爨ｨ爨ｹ爭爨も･､";
+    public static final String wk4qPw = "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨鐘､歩･財､ｸ爭・､ｸ 爨ｮ爨ｾ爨≒､伶､ｾ 爨憫､ｾ 爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ";
+    public static final String gpEBf = "爨ｲ爭金､｡爨ｿ爨も､冷ｦ";
+    public static final String w2Xonsy = "爨説､ｪ 爨歩･・爨・､も､ｦ爨ｰ 爨・､ｪ爨歩･ 爨伶･謂､ｲ爨ｰ爭 爨ｦ爨ｿ爨籾､ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨鐘､歩･財､ｸ爭・､ｸ 爨憫､ｼ爨ｰ爭も､ｰ爭 爨ｹ爭謂･､";
+    public static final String j1K5669 = "爨ｸ爭・､游､ｿ爨も､伶･財､ｸ 爨籾･金､ｲ爭・､・;
+    public static final String U0nEpVm = "爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｮ爭謂､ｨ爭・､憫､ｰ 爨籾･金､ｲ爭・､・;
+    public static final String Oibdn4l = "爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｸ爭・爨壟･≒､ｨ爭・､・;
+    public static final String TRGYnCml = "爨ｫ爨ｼ爭金､游･・爨扉､ｰ 爨ｵ爭爨｡爨ｿ爨ｯ爭・Android 爨歩･・爨・､ｪ爨ｨ爭・爨ｪ爨ｿ爨歩､ｰ 爨ｸ爭・爨壟･≒､ｨ爭・爨憫､ｾ爨､爭・爨ｹ爭謂､・ 爨・､ｸ爨ｲ爨ｿ爨・Tsuki 爨・､ｪ爨歩･ 爨ｪ爭も､ｰ爭 爨伶･謂､ｲ爨ｰ爭 爨歩､ｾ 爨鐘､歩･財､ｸ爭・､ｸ 爨歩､ｭ爭 爨ｨ爨ｹ爭爨・爨ｮ爨ｾ爨≒､伶､､爨ｾ爭､ 爨歩､ｿ爨ｸ爭 爨・､・､游､ｮ 爨歩･・爨ｵ爨ｹ爨ｾ爨・爨ｦ爭・､ｰ 爨､爨・爨ｦ爨ｬ爨ｾ爨歩､ｰ 爨霞､ｸ爨歩､ｾ 爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨ｦ爭・､籾･・､も･､ 爨ｫ爨ｼ爭金､ｲ爭財､｡爨ｰ 爨鐘､ｲ爭財､ｬ爨ｮ 爨ｮ爭・､・爨ｨ爨ｹ爭爨・爨ｦ爨ｿ爨・爨ｰ爨ｹ爨ｾ? 爨・､ｸ爨歩･・爨ｬ爨憫､ｾ爨ｯ 爨ｸ爨ｭ爭 爨ｫ爨ｼ爭金､ｲ爭財､｡爨ｰ 爨ｬ爭財､ｰ爨ｾ爨霞､憫､ｼ 爨歩､ｰ爭・､も･､";
+    public static final String DemLY = "爨ｸ爨ｭ爭 爨ｫ爨ｼ爭金､ｲ爭財､｡爨ｰ 爨ｬ爭財､ｰ爨ｾ爨霞､憫､ｼ 爨歩､ｰ爭・､・;
+    public static final String hz9TjZ7k = "爨ｸ爨ｭ爭";
+    public static final String Loe3uKY8R = "爨壟､ｲ爨ｾ爨鐘､・;
+    public static final String t7h0Lw72g = "爨ｰ爭金､歩･・､・;
+    public static final String o0ZUlGl = "爨ｫ爨ｼ爭霞､ｨ爭財､・爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｨ爨ｹ爭爨・(.ttf / .otf)";
+    public static final String AvJzZCRf = "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨ｫ爨ｼ爭霞､ｰ爭財､ｮ爭謂､・爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｨ爨ｹ爭爨・;
+    public static final String uAs0Syy = "爨ｪ爨ｹ爨ｲ爭・爨歩･霞､ｪ爭 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭・､・;
+    public static final String TNCMbByD = "爨ｪ爨ｹ爨ｲ爭・爨歩･金､・爨ｲ爭・､ｯ爨ｰ 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・;
+    public static final String rI6N8J7d = "爨ｪ爨ｹ爨ｲ爭・爨伶･財､ｰ爭≒､ｪ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭・､・;
+    public static final String bvnWFGXfW = "爨謂､憫､ｼ爨ｿ爨も､・爨鐘､｡爨ｿ爨・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩､ｮ 爨ｸ爭・爨歩､ｮ 2 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨壟､ｾ爨ｹ爨ｿ爨・;
+    public static final String iRWUz = "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ";
+    public static final String OdyvU546S = "PSD 爨・､も､ｪ爭金､ｰ爭財､・爨ｹ爭≒､・;
+    public static final String rhEsU5 = "PSD 爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・ 爨ｸ爨ｭ爭 爨ｫ爨ｼ爭金､ｲ爭財､｡爨ｰ 爨ｬ爭財､ｰ爨ｾ爨霞､憫､ｼ 爨歩､ｰ爭・､・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・;
+    public static final String wiWiPZB = "PSB (爨ｬ爨｡爨ｼ爨ｾ 爨｡爭霞､歩･財､ｯ爭も､ｮ爭・､も､・ 爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｨ爨ｹ爭爨・爨ｹ爭謂､も･､ 爨・､ｸ爭・PSD 爨歩･・爨ｰ爭も､ｪ 爨ｮ爭・､・爨ｸ爭・､ｵ 爨歩､ｰ爭・､も･､";
+    public static final String mepfe = "爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 8-爨ｬ爨ｿ爨・PSD 爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｹ爭謂､も･､ 爨・､ｸ爭・爨ｪ爭財､ｰ爨､爨ｿ 爨壟･謂､ｨ爨ｲ 8 爨ｬ爨ｿ爨・爨ｮ爭・､・爨ｬ爨ｦ爨ｲ爭・､も･､";
+    public static final String DecJq8XA = "爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ RGB PSD 爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｹ爭謂､も･､ 爨歩､ｲ爨ｰ 爨ｮ爭金､｡ 爨歩･・RGB 爨ｮ爭・､・爨ｬ爨ｦ爨ｲ爭・､も･､";
+    public static final String kStmBj4F = "爨ｯ爨ｹ PSD ZIP 爨歩､も､ｪ爭財､ｰ爭・､ｶ爨ｨ 爨歩､ｾ 爨霞､ｪ爨ｯ爭金､・爨歩､ｰ爨､爭 爨ｹ爭・ 爨憫･・爨・､ｭ爭 爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String u4ojcAg = "爨ｯ爨ｹ PSD 爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨ｪ爨ｰ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｬ爨ｹ爭≒､､ 爨ｬ爨｡爨ｼ爭 爨ｹ爭謂･､";
+    public static final String KXtU40e = "爨ｯ爨ｹ PSD 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨籾､ｰ爨ｾ爨ｬ 爨ｹ爭・爨ｯ爨ｾ 爨ｪ爨｢爨ｼ爭 爨ｨ爨ｹ爭爨・爨憫､ｾ 爨ｸ爨歩･爭､";
+    public static final String op5Ry = "爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨歩･・爨ｬ爨ｦ爨ｲ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨ｫ爨ｼ爭金､游･・爨ｯ爨ｾ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨壟･≒､ｨ爭・､・;
+    public static final String UU8WC0B = "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String roKxPZAdt = "爨ｨ爨ｯ爨ｾ 爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨歩･謂､ｸ爭・爨ｰ爨籾･・､・;
+    public static final String TvTeYHft = "爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ";
+    public static final String NmW8EW = "爨ｫ爨ｼ爨ｿ爨・;
+    public static final String gz82Bwwv = "爨ｸ爭財､游･財､ｰ爭・､・;
+    public static final String qHdqMrr = "爨ｵ爨ｹ爭 爨憫､伶､ｹ, 爨ｨ爨・爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨歩･・爨・､ｪ爨ｨ爭・爨ｸ爨ｾ爨・､憫､ｼ 爨ｮ爭・､も･､";
+    public static final String zp1t5 = "爨ｪ爭≒､ｰ爨ｾ爨ｨ爭・爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨歩･・爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨歩･・爨・､も､ｦ爨ｰ 爨ｫ爨ｼ爨ｿ爨・爨ｹ爭金､､爨ｾ 爨ｹ爭・ 爨・､ｸ爭財､ｪ爭・､歩･財､・爨ｰ爭・､ｶ爨ｿ爨ｯ爭・爨ｵ爨ｹ爭 爨ｰ爨ｹ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String bIZI8uXQb = "爨ｪ爭≒､ｰ爨ｾ爨ｨ爭・爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨歩､ｾ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨爭爨・爨爭爨・爨ｭ爨ｰ爨､爨ｾ 爨ｹ爭謂･､ 爨ｪ爨ｿ爨壟､歩､ｾ 爨ｹ爭≒､・爨ｦ爨ｿ爨・爨ｸ爨歩､､爨ｾ 爨ｹ爭謂･､";
+    public static final String eO26j = "爨歩､・爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・爨憫･金､｡爨ｼ爨､爭・爨ｸ爨ｮ爨ｯ";
+    public static final String zDGiPpt7 = "爨鐘､・爨歩･・爨ｬ爨ｾ爨ｦ 爨鐘､・;
+    public static final String xx8Cl = "爨ｸ爨ｬ 爨鐘､・爨ｸ爨ｾ爨･";
+    public static final String J3JFmSR7 = "爨ｹ爨ｰ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｵ爨ｹ爨ｾ爨・爨ｶ爭≒､ｰ爭・爨ｹ爭金､､爭 爨ｹ爭・爨憫､ｹ爨ｾ爨・爨ｪ爨ｿ爨巵､ｲ爭 爨籾､ｼ爨､爭財､ｮ 爨ｹ爭金､､爭 爨ｹ爭謂･､";
+    public static final String q0e8Yff = "爨ｹ爨ｰ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｪ爭財､ｲ爭・､ｹ爭・､｡ 爨ｸ爭・爨ｶ爭≒､ｰ爭・爨ｹ爭金､､爭 爨ｹ爭・ 爨扉､ｰ 爨ｲ爭・､ｯ爨ｰ 爨歩･ 爨､爨ｰ爨ｹ 爨癌､ｪ爨ｰ-爨ｨ爭爨壟･・爨ｰ爨籾･ 爨憫､ｾ爨､爭 爨ｹ爭謂･､";
+    public static final String UpcHuSs = "爨ｸ爭財､ｪ爭財､ｲ爨ｿ爨・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｪ爭財､ｲ爭・､ｹ爭・､｡ 爨歩･・爨ｲ爭・､ｯ爨ｰ 爨歩･・爨・､も､ｦ爨ｰ 爨ｰ爨籾･・､・;
+    public static final String z2zRmbNAd = "爨ｸ爭財､歩･財､ｰ爭爨ｨ 爨ｸ爭・爨ｰ爨も､・爨ｨ爨ｹ爭爨・爨壟･≒､ｨ爨ｾ 爨憫､ｾ 爨ｸ爨歩､ｾ";
+    public static final String v8Q242F = "爨説､ｪ 爨・､壟､ｾ爨ｨ爨・爨ｬ爨も､ｦ 爨ｹ爭・爨伶､ｯ爨ｾ";
+    public static final String EvVuT9FBt = "爨歩･財､ｯ爨ｾ 爨伶､ｲ爨､ 爨ｹ爭≒､・ 爨・､ｸ爨歩･ 爨ｰ爨ｿ爨ｪ爭金､ｰ爭財､・爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ 爨ｸ爭・､ｵ 爨ｹ爭・爨伶､・爨ｹ爭謂･､ 爨・､ｸ爭・爨ｭ爭・､憫､ｨ爨ｾ 爨ｹ爭 爨・､ｸ 爨ｬ爨・爨歩･・爨爭爨・爨歩､ｰ爨ｨ爭・爨歩､ｾ 爨鐘､歩､ｮ爨ｾ爨､爭財､ｰ 爨､爨ｰ爭爨歩､ｾ 爨ｹ爭・窶・爨・､ｸ爨ｮ爭・､・爨､爭財､ｰ爭≒､游､ｿ 爨扉､ｰ 爨・､ｪ爨歩･・爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨歩､ｾ 爨ｮ爭霞､｡爨ｲ 爨ｹ爭・ 爨・､ｪ爨歩･・爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｸ爭・爨歩･≒､・爨ｨ爨ｹ爭爨も･､";
+    public static final String pOZQrrMu5 = "爨ｰ爨ｿ爨ｪ爭金､ｰ爭財､・爨ｭ爭・､憫･・､・;
+    public static final String p0xGmRFX9 = "爨・､ｭ爭 爨ｨ爨ｹ爭爨・;
+    public static final String q6xC4q = "Tsuki 爨歩･財､ｰ爭謂､ｶ 爨ｰ爨ｿ爨ｪ爭金､ｰ爭財､・;
+    public static final String BzHJ2 = "爨・､ｸ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｮ爭・､・爨・､ｭ爭 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨ｲ爭・､ｯ爨ｰ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String QENyu4 = "爨・､ｸ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨歩･ 爨ｰ爭・､も､｡爨ｰ 爨歩､ｰ爨ｨ爭・爨ｲ爨ｾ爨ｯ爨・爨歩･金､・爨・､ｵ爨ｧ爨ｿ 爨ｨ爨ｹ爭爨・爨ｹ爭・窶・爨ｪ爨ｹ爨ｲ爭・爨歩､ｿ爨ｸ爭 爨ｲ爭・､ｯ爨ｰ 爨歩･・爨歩･≒､・爨ｲ爨も､ｬ爨ｾ爨・爨ｦ爭・､も･､";
+    public static final String iC97vg = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｪ爨｢爨ｼ爨ｾ 爨ｨ爨ｹ爭爨・爨憫､ｾ 爨ｸ爨歩､ｾ爭､ 爨霞､ｸ爭・爨鐘､・爨ｬ爨ｾ爨ｰ 爨鐘､｡爨ｿ爨游､ｰ 爨ｮ爭・､・爨籾･金､ｲ爭・､・ 爨ｫ爨ｿ爨ｰ 爨ｦ爭金､ｬ爨ｾ爨ｰ爨ｾ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爭・､も･､";
+    public static final String dmwLG9iQp = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｰ爭・､も､｡爨ｰ 爨歩､ｰ爨､爭・爨ｸ爨ｮ爨ｯ 爨ｮ爭・､ｮ爭金､ｰ爭 爨籾､ｼ爨､爭財､ｮ 爨ｹ爭・爨伶､謂･､ 爨歩､ｮ 爨ｰ爭・､憫､ｼ爭金､ｲ爭財､ｯ爭も､ｶ爨ｨ 爨・､憫､ｼ爨ｮ爨ｾ爨鐘､・ 爨ｯ爨ｾ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨歩､ｾ 爨巵･金､游､ｾ 爨ｹ爨ｿ爨ｸ爭財､ｸ爨ｾ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爭・､も･､";
+    public static final String zXAtVx4u = "爨ｯ爨ｹ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｰ爭・､も､｡爨ｰ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｸ爭財､游･金､ｰ爭・､・爨ｮ爭・､・爨歩､ｾ爨ｫ爨ｼ爭 爨籾､ｾ爨ｲ爭 爨憫､伶､ｹ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､ 爨歩･≒､・爨憫､伶､ｹ 爨籾､ｾ爨ｲ爭 爨歩､ｰ爨歩･・爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､も･､";
+    public static final String n5IxHaO = "爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨歩･・爨ｵ爭爨｡爨ｿ爨ｯ爭・爨鐘､ｨ爨歩･金､｡爨ｰ 爨ｨ爭・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｸ爭・爨・､ｨ爨歩､ｾ爨ｰ 爨歩､ｰ 爨ｦ爨ｿ爨ｯ爨ｾ爭､ 爨歩､ｮ 爨ｰ爭・､憫､ｼ爭金､ｲ爭財､ｯ爭も､ｶ爨ｨ 爨ｯ爨ｾ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｰ爭・､・爨・､憫､ｼ爨ｮ爨ｾ爨鐘､≒･､";
+    public static final String r9phQ = "爨ｰ爭・､も､｡爨ｰ 爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨ｵ爭爨｡爨ｿ爨ｯ爭・爨・､ｬ 爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､ 爨歩･・､ｪ爨ｯ爨ｾ 爨ｫ爨ｿ爨ｰ 爨ｸ爭・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爭・､も･､";
+    public static final String bAEcY = "爨伶･謂､ｲ爨ｰ爭 爨ｮ爭・､・爨ｸ爭・､ｵ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ爭､ 爨・､ｪ爨歩･ 爨ｰ爭・､も､｡爨ｰ 爨歩･ 爨ｹ爭≒､・爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｦ爭金､ｬ爨ｾ爨ｰ爨ｾ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩･・爨ｲ爨ｿ爨・爨ｰ爨籾･ 爨伶､・爨ｹ爭謂･､ 爨籾､ｾ爨ｲ爭 爨ｸ爭財､游･金､ｰ爭・､・爨憫､ｾ爨≒､壟･・､・爨扉､ｰ 爨ｮ爨ｾ爨≒､伶･・爨憫､ｾ爨ｨ爭・爨ｪ爨ｰ 爨ｸ爭財､游･金､ｰ爭・､・爨鐘､歩･財､ｸ爭・､ｸ 爨ｦ爭・､・ 爨ｫ爨ｿ爨ｰ 爨ｦ爭金､ｬ爨ｾ爨ｰ爨ｾ 爨ｸ爭・､ｵ 爨歩､ｰ爭・､も･､";
+    public static final String Wdbqe = "爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ GPU 爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・爨ｹ爭・窶・爨・､ｸ爨歩･ 爨憫､伶､ｹ 爨ｬ爭・､ｸ爨ｿ爨・爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨ｦ爨ｿ爨・爨ｰ爨ｹ爨ｾ 爨ｹ爭謂･､";
+    public static final String JPg2Z1L = "爨ｮ爨ｾ爨ｰ爭財､歩､ｰ 爨歩､ｾ 爨ｨ爨ｾ爨ｮ";
+    public static final String mCGmCRW = "爨ｮ爨ｾ爨ｰ爭財､歩､ｰ 爨歩､ｾ 爨ｨ爨ｾ爨ｮ";
+    public static final String IS9v1DpN = "爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ 爨・､ｸ 爨ｮ爨ｾ爨ｰ爭財､歩､ｰ 爨歩･・爨ｨ爨ｾ爨ｮ 爨ｸ爭・爨ｪ爨ｾ 爨ｸ爨歩､､爭・爨ｹ爭謂､・ marker.key(\"name\")";
+    public static final String gkW2pCA = "爨説､ｪ";
+    public static final String DlTIRa = "爨ｯ爨ｹ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ";
+    public static final String I3k2M3 = "爨ｮ爨ｦ爨ｦ";
+    public static final String h7yR2 = "爨ｭ爨ｾ爨ｷ爨ｾ";
+    public static final String v2bbm = "爨ｫ爨ｼ爭金､ｨ 爨歩･ 爨ｭ爨ｾ爨ｷ爨ｾ 爨・､ｪ爨ｨ爨ｾ爨鐘､・;
+    public static final String eK9rF7 = "爨ｬ爨ｨ爨ｾ爨ｯ爨ｾ 爨伶､ｯ爨ｾ";
+    public static final String f96LEpA = "爨ｮ爭霞､｡爨ｲ";
     public static final String fTkY3b8 = "Android";
     public static final String mdb6d = "GPU";
-    public static final String jQ5FNQp = "प्रोजेक्ट एक बार खोलने के बाद पता चलेगा";
-    public static final String mJ0Y7QkZ = "डिवाइस जानकारी कॉपी";
-    public static final String qpa2lv = "कॉपी हो गया";
-    public static final String CXeYg = "पिछली क्रैश रिपोर्ट भेजें";
-    public static final String rwjeq = "Keyflow कभी अचानक बंद हुआ था और उसकी रिपोर्ट अब भी इस फ़ोन पर है। उसे भेजना ही उस क्रैश को ठीक करने का एकमात्र तरीका है।";
-    public static final String ZzGvp9z = "Keyflow Discord से जुड़ें";
-    public static final String P6ghhKX = "सवाल पूछें, अपनी एडिट शेयर करें और अपडेट की ख़बर सबसे पहले पाएँ";
-    public static final String dHE3mJna = "इंटरफ़ेस साइज़";
-    public static final String CYlxBT = "ऑटोमैटिक";
-    public static final String Z2qTR3J = "बटन और पैनल इस फ़ोन के सामान्य साइज़ पर रखता है, तब भी जब स्मॉलेस्ट विड्थ (डेवलपर विकल्प) या डिस्प्ले साइज़ सब कुछ छोटा कर दे";
-    public static final String aAKFOgtZF = "बड़ा (115%)";
-    public static final String OJBakbOE = "और बड़ा (130%)";
-    public static final String V0lNCJI = "Android के अनुसार";
-    public static final String lwpHdgN8 = "Android की डिस्प्ले सेटिंग का साइज़ जैसा है वैसा ही इस्तेमाल करें";
-    public static final String VXtlSxY1 = "इस्तेमाल हो रहा साइज़ (Android की तुलना में)";
-    public static final String KZnCc = "समस्या बताएँ";
-    public static final String oQpyb = "बताएँ कि क्या गलत हुआ। आपका बिल्ड और डिवाइस का ब्योरा अपने-आप जुड़ जाता है — अक्सर इसी से तय होता है कि बग मिल पाएगा या नहीं। आपके प्रोजेक्ट से कुछ भी शामिल नहीं होता।";
-    public static final String CQOy3m = "एक लाइन में सार";
-    public static final String rUC2C = "जैसे: Glow लगाने के बाद टेक्स्ट गायब हो जाता है";
-    public static final String AfvYCn = "क्या गलत हुआ";
-    public static final String abfa99w = "आपने क्या सोचा था, और इसकी जगह क्या हुआ";
-    public static final String xqv9LS = "इससे ठीक पहले आपने क्या किया (वैकल्पिक)";
-    public static final String nntB6 = "वे स्टेप जिनसे यह होता है, अगर आप इसे दोहरा सकें";
-    public static final String aVT8UTdKa = "अपने-आप जुड़ा";
-    public static final String qXVWGl = "भेजें";
-    public static final String DbGQX10CH = "Keyflow समस्या रिपोर्ट";
+    public static final String jQ5FNQp = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨鐘､・爨ｬ爨ｾ爨ｰ 爨籾･金､ｲ爨ｨ爭・爨歩･・爨ｬ爨ｾ爨ｦ 爨ｪ爨､爨ｾ 爨壟､ｲ爭・､伶､ｾ";
+    public static final String mJ0Y7QkZ = "爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨憫､ｾ爨ｨ爨歩､ｾ爨ｰ爭 爨歩･霞､ｪ爭";
+    public static final String qpa2lv = "爨歩･霞､ｪ爭 爨ｹ爭・爨伶､ｯ爨ｾ";
+    public static final String CXeYg = "爨ｪ爨ｿ爨巵､ｲ爭 爨歩･財､ｰ爭謂､ｶ 爨ｰ爨ｿ爨ｪ爭金､ｰ爭財､・爨ｭ爭・､憫･・､・;
+    public static final String rwjeq = "Tsuki 爨歩､ｭ爭 爨・､壟､ｾ爨ｨ爨・爨ｬ爨も､ｦ 爨ｹ爭≒､・爨･爨ｾ 爨扉､ｰ 爨霞､ｸ爨歩･ 爨ｰ爨ｿ爨ｪ爭金､ｰ爭財､・爨・､ｬ 爨ｭ爭 爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨ｪ爨ｰ 爨ｹ爭謂･､ 爨霞､ｸ爭・爨ｭ爭・､憫､ｨ爨ｾ 爨ｹ爭 爨霞､ｸ 爨歩･財､ｰ爭謂､ｶ 爨歩･・爨爭爨・爨歩､ｰ爨ｨ爭・爨歩､ｾ 爨鐘､歩､ｮ爨ｾ爨､爭財､ｰ 爨､爨ｰ爭爨歩､ｾ 爨ｹ爭謂･､";
+    public static final String ZzGvp9z = "Tsuki Discord 爨ｸ爭・爨憫･≒､｡爨ｼ爭・､・;
+    public static final String P6ghhKX = "爨ｸ爨ｵ爨ｾ爨ｲ 爨ｪ爭も､巵･・､・ 爨・､ｪ爨ｨ爭 爨鐘､｡爨ｿ爨・爨ｶ爭・､ｯ爨ｰ 爨歩､ｰ爭・､・爨扉､ｰ 爨・､ｪ爨｡爭・､・爨歩･ 爨籾､ｼ爨ｬ爨ｰ 爨ｸ爨ｬ爨ｸ爭・爨ｪ爨ｹ爨ｲ爭・爨ｪ爨ｾ爨鐘､・;
+    public static final String dHE3mJna = "爨・､も､游､ｰ爨ｫ爨ｼ爭・､ｸ 爨ｸ爨ｾ爨・､憫､ｼ";
+    public static final String CYlxBT = "爨隊､游･金､ｮ爭謂､游､ｿ爨・;
+    public static final String Z2qTR3J = "爨ｬ爨游､ｨ 爨扉､ｰ 爨ｪ爭謂､ｨ爨ｲ 爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨歩･・爨ｸ爨ｾ爨ｮ爨ｾ爨ｨ爭財､ｯ 爨ｸ爨ｾ爨・､憫､ｼ 爨ｪ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭・ 爨､爨ｬ 爨ｭ爭 爨憫､ｬ 爨ｸ爭財､ｮ爭霞､ｲ爭・､ｸ爭財､・爨ｵ爨ｿ爨｡爭財､･ (爨｡爭・､ｵ爨ｲ爨ｪ爨ｰ 爨ｵ爨ｿ爨歩､ｲ爭財､ｪ) 爨ｯ爨ｾ 爨｡爨ｿ爨ｸ爭財､ｪ爭財､ｲ爭・爨ｸ爨ｾ爨・､憫､ｼ 爨ｸ爨ｬ 爨歩･≒､・爨巵･金､游､ｾ 爨歩､ｰ 爨ｦ爭・;
+    public static final String aAKFOgtZF = "爨ｬ爨｡爨ｼ爨ｾ (115%)";
+    public static final String OJBakbOE = "爨扉､ｰ 爨ｬ爨｡爨ｼ爨ｾ (130%)";
+    public static final String V0lNCJI = "Android 爨歩･・爨・､ｨ爭≒､ｸ爨ｾ爨ｰ";
+    public static final String lwpHdgN8 = "Android 爨歩･ 爨｡爨ｿ爨ｸ爭財､ｪ爭財､ｲ爭・爨ｸ爭・､游､ｿ爨も､・爨歩､ｾ 爨ｸ爨ｾ爨・､憫､ｼ 爨憫･謂､ｸ爨ｾ 爨ｹ爭・爨ｵ爭謂､ｸ爨ｾ 爨ｹ爭 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爭・､・;
+    public static final String VXtlSxY1 = "爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｸ爨ｾ爨・､憫､ｼ (Android 爨歩･ 爨､爭≒､ｲ爨ｨ爨ｾ 爨ｮ爭・､・";
+    public static final String KZnCc = "爨ｸ爨ｮ爨ｸ爭財､ｯ爨ｾ 爨ｬ爨､爨ｾ爨鐘､・;
+    public static final String oQpyb = "爨ｬ爨､爨ｾ爨鐘､・爨歩､ｿ 爨歩･財､ｯ爨ｾ 爨伶､ｲ爨､ 爨ｹ爭≒､・･､ 爨・､ｪ爨歩､ｾ 爨ｬ爨ｿ爨ｲ爭財､｡ 爨扉､ｰ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨歩､ｾ 爨ｬ爭財､ｯ爭金､ｰ爨ｾ 爨・､ｪ爨ｨ爭・爨・､ｪ 爨憫･≒､｡爨ｼ 爨憫､ｾ爨､爨ｾ 爨ｹ爭・窶・爨・､歩･財､ｸ爨ｰ 爨・､ｸ爭 爨ｸ爭・爨､爨ｯ 爨ｹ爭金､､爨ｾ 爨ｹ爭・爨歩､ｿ 爨ｬ爨・爨ｮ爨ｿ爨ｲ 爨ｪ爨ｾ爨鐘､伶､ｾ 爨ｯ爨ｾ 爨ｨ爨ｹ爭爨も･､ 爨・､ｪ爨歩･・爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｸ爭・爨歩･≒､・爨ｭ爭 爨ｶ爨ｾ爨ｮ爨ｿ爨ｲ 爨ｨ爨ｹ爭爨・爨ｹ爭金､､爨ｾ爭､";
+    public static final String CQOy3m = "爨鐘､・爨ｲ爨ｾ爨・､ｨ 爨ｮ爭・､・爨ｸ爨ｾ爨ｰ";
+    public static final String rUC2C = "爨憫･謂､ｸ爭・ Glow 爨ｲ爨伶､ｾ爨ｨ爭・爨歩･・爨ｬ爨ｾ爨ｦ 爨游･・､歩･財､ｸ爭財､・爨伶､ｾ爨ｯ爨ｬ 爨ｹ爭・爨憫､ｾ爨､爨ｾ 爨ｹ爭・;
+    public static final String AfvYCn = "爨歩･財､ｯ爨ｾ 爨伶､ｲ爨､ 爨ｹ爭≒､・;
+    public static final String abfa99w = "爨・､ｪ爨ｨ爭・爨歩･財､ｯ爨ｾ 爨ｸ爭金､壟､ｾ 爨･爨ｾ, 爨扉､ｰ 爨・､ｸ爨歩･ 爨憫､伶､ｹ 爨歩･財､ｯ爨ｾ 爨ｹ爭≒､・;
+    public static final String xqv9LS = "爨・､ｸ爨ｸ爭・爨爭爨・爨ｪ爨ｹ爨ｲ爭・爨・､ｪ爨ｨ爭・爨歩･財､ｯ爨ｾ 爨歩､ｿ爨ｯ爨ｾ (爨ｵ爭謂､歩､ｲ爭財､ｪ爨ｿ爨・";
+    public static final String nntB6 = "爨ｵ爭・爨ｸ爭財､游･・､ｪ 爨憫､ｿ爨ｨ爨ｸ爭・爨ｯ爨ｹ 爨ｹ爭金､､爨ｾ 爨ｹ爭・ 爨・､伶､ｰ 爨・､ｪ 爨・､ｸ爭・爨ｦ爭金､ｹ爨ｰ爨ｾ 爨ｸ爨歩･・､・;
+    public static final String aVT8UTdKa = "爨・､ｪ爨ｨ爭・爨・､ｪ 爨憫･≒､｡爨ｼ爨ｾ";
+    public static final String qXVWGl = "爨ｭ爭・､憫･・､・;
+    public static final String DbGQX10CH = "Tsuki 爨ｸ爨ｮ爨ｸ爭財､ｯ爨ｾ 爨ｰ爨ｿ爨ｪ爭金､ｰ爭財､・;
     public static final String Y2tFac8KB = "PRO";
-    public static final String OnwhP = "Keyflow Pro";
-    public static final String D8X9FKl = "हर इफ़ेक्ट और टूल अनलॉक करें";
-    public static final String CzTLs = "सभी Pro इफ़ेक्ट: Glow, Particles, Chroma Key और बहुत कुछ";
-    public static final String yRmmncVe = "3D कैमरा लेयर";
-    public static final String SWovo0uRZ = "स्पीड रैंप";
-    public static final String iUuhCJp = "वीडियो स्टेबलाइज़र";
-    public static final String xSHCvGQ = "स्वतंत्र डेवलपमेंट का समर्थन करें";
-    public static final String u7QQRBvi = "Pro चालू है";
-    public static final String MITR2QJIt = "Keyflow का समर्थन करने के लिए धन्यवाद। हर Pro इफ़ेक्ट और फ़ीचर अनलॉक है।";
-    public static final String Eubmlj9pJ = "सब्सक्रिप्शन मैनेज करें";
-    public static final String B9GrEyG = "खरीदारी रीस्टोर करें";
-    public static final String brRiCPTB = "Pro रीस्टोर हुआ";
-    public static final String PkewBYc = "इस Google अकाउंट पर कोई सक्रिय Keyflow Pro सब्सक्रिप्शन नहीं है";
-    public static final String UQmw74 = "Google Play से संपर्क नहीं हो सका। अपना कनेक्शन जाँचें और फिर कोशिश करें।";
-    public static final String d0dAe4g27 = "साप्ताहिक";
-    public static final String zvF04kB3 = "मासिक";
-    public static final String kppSbArm = "वार्षिक";
-    public static final String VYA65X = "सप्ताह";
-    public static final String xOB9v = "महीना";
-    public static final String pmP4T3 = "साल";
-    public static final String OfgwsMjT = "सबसे किफ़ायती";
-    public static final String JHrN3W = "सब्सक्राइब";
-    public static final String F0MdPqD = "भुगतान लंबित है। भुगतान पूरा होते ही Pro अनलॉक हो जाएगा।";
-    public static final String dJwVW = "खरीदारी पूरी नहीं हुई। कृपया फिर कोशिश करें।";
-    public static final String kKMXOGsie = "Keyflow Pro में आपका स्वागत है!";
-    public static final String vTfV1sc9 = "इस डिवाइस पर Google Play बिलिंग उपलब्ध नहीं है। पक्का करें कि Play Store इंस्टॉल है और आप साइन इन हैं।";
-    public static final String mabtIzrE = "सब्सक्रिप्शन अभी लोड नहीं हो सकते। अपना कनेक्शन जाँचें और फिर कोशिश करें।";
-    public static final String r8XD9sx = "फिर कोशिश करें";
+    public static final String OnwhP = "Tsuki Pro";
+    public static final String D8X9FKl = "爨ｹ爨ｰ 爨・､ｫ爨ｼ爭・､歩･財､・爨扉､ｰ 爨游･も､ｲ 爨・､ｨ爨ｲ爭霞､・爨歩､ｰ爭・､・;
+    public static final String CzTLs = "爨ｸ爨ｭ爭 Pro 爨・､ｫ爨ｼ爭・､歩･財､・ Glow, Particles, Chroma Key 爨扉､ｰ 爨ｬ爨ｹ爭≒､､ 爨歩･≒､・;
+    public static final String yRmmncVe = "3D 爨歩･謂､ｮ爨ｰ爨ｾ 爨ｲ爭・､ｯ爨ｰ";
+    public static final String SWovo0uRZ = "爨ｸ爭財､ｪ爭爨｡ 爨ｰ爭謂､も､ｪ";
+    public static final String iUuhCJp = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ爨ｰ";
+    public static final String xSHCvGQ = "爨ｸ爭財､ｵ爨､爨も､､爭財､ｰ 爨｡爭・､ｵ爨ｲ爨ｪ爨ｮ爭・､も､・爨歩､ｾ 爨ｸ爨ｮ爨ｰ爭財､･爨ｨ 爨歩､ｰ爭・､・;
+    public static final String u7QQRBvi = "Pro 爨壟､ｾ爨ｲ爭・爨ｹ爭・;
+    public static final String MITR2QJIt = "Tsuki 爨歩､ｾ 爨ｸ爨ｮ爨ｰ爭財､･爨ｨ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｧ爨ｨ爭財､ｯ爨ｵ爨ｾ爨ｦ爭､ 爨ｹ爨ｰ Pro 爨・､ｫ爨ｼ爭・､歩･財､・爨扉､ｰ 爨ｫ爨ｼ爭爨壟､ｰ 爨・､ｨ爨ｲ爭霞､・爨ｹ爭謂･､";
+    public static final String Eubmlj9pJ = "爨ｸ爨ｬ爭財､ｸ爨歩･財､ｰ爨ｿ爨ｪ爭財､ｶ爨ｨ 爨ｮ爭謂､ｨ爭・､・爨歩､ｰ爭・､・;
+    public static final String B9GrEyG = "爨籾､ｰ爭爨ｦ爨ｾ爨ｰ爭 爨ｰ爭爨ｸ爭財､游･金､ｰ 爨歩､ｰ爭・､・;
+    public static final String brRiCPTB = "Pro 爨ｰ爭爨ｸ爭財､游･金､ｰ 爨ｹ爭≒､・;
+    public static final String PkewBYc = "爨・､ｸ Google 爨・､歩､ｾ爨霞､も､・爨ｪ爨ｰ 爨歩･金､・爨ｸ爨歩･財､ｰ爨ｿ爨ｯ Tsuki Pro 爨ｸ爨ｬ爭財､ｸ爨歩･財､ｰ爨ｿ爨ｪ爭財､ｶ爨ｨ 爨ｨ爨ｹ爭爨・爨ｹ爭・;
+    public static final String UQmw74 = "Google Play 爨ｸ爭・爨ｸ爨も､ｪ爨ｰ爭財､・爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ爭､ 爨・､ｪ爨ｨ爨ｾ 爨歩､ｨ爭・､歩･財､ｶ爨ｨ 爨憫､ｾ爨≒､壟･・､・爨扉､ｰ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､も･､";
+    public static final String d0dAe4g27 = "爨ｸ爨ｾ爨ｪ爭財､､爨ｾ爨ｹ爨ｿ爨・;
+    public static final String zvF04kB3 = "爨ｮ爨ｾ爨ｸ爨ｿ爨・;
+    public static final String kppSbArm = "爨ｵ爨ｾ爨ｰ爭財､ｷ爨ｿ爨・;
+    public static final String VYA65X = "爨ｸ爨ｪ爭財､､爨ｾ爨ｹ";
+    public static final String xOB9v = "爨ｮ爨ｹ爭爨ｨ爨ｾ";
+    public static final String pmP4T3 = "爨ｸ爨ｾ爨ｲ";
+    public static final String OfgwsMjT = "爨ｸ爨ｬ爨ｸ爭・爨歩､ｿ爨ｫ爨ｼ爨ｾ爨ｯ爨､爭";
+    public static final String JHrN3W = "爨ｸ爨ｬ爭財､ｸ爨歩･財､ｰ爨ｾ爨・､ｬ";
+    public static final String F0MdPqD = "爨ｭ爭≒､伶､､爨ｾ爨ｨ 爨ｲ爨も､ｬ爨ｿ爨､ 爨ｹ爭謂･､ 爨ｭ爭≒､伶､､爨ｾ爨ｨ 爨ｪ爭も､ｰ爨ｾ 爨ｹ爭金､､爭・爨ｹ爭 Pro 爨・､ｨ爨ｲ爭霞､・爨ｹ爭・爨憫､ｾ爨鐘､伶､ｾ爭､";
+    public static final String dJwVW = "爨籾､ｰ爭爨ｦ爨ｾ爨ｰ爭 爨ｪ爭も､ｰ爭 爨ｨ爨ｹ爭爨・爨ｹ爭≒､謂･､ 爨歩･・､ｪ爨ｯ爨ｾ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､も･､";
+    public static final String kKMXOGsie = "Tsuki Pro 爨ｮ爭・､・爨・､ｪ爨歩､ｾ 爨ｸ爭財､ｵ爨ｾ爨伶､､ 爨ｹ爭・";
+    public static final String vTfV1sc9 = "爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ Google Play 爨ｬ爨ｿ爨ｲ爨ｿ爨も､・爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､ 爨ｪ爨歩･財､歩､ｾ 爨歩､ｰ爭・､・爨歩､ｿ Play Store 爨・､も､ｸ爭財､游･霞､ｲ 爨ｹ爭・爨扉､ｰ 爨・､ｪ 爨ｸ爨ｾ爨・､ｨ 爨・､ｨ 爨ｹ爭謂､も･､";
+    public static final String mabtIzrE = "爨ｸ爨ｬ爭財､ｸ爨歩･財､ｰ爨ｿ爨ｪ爭財､ｶ爨ｨ 爨・､ｭ爭 爨ｲ爭金､｡ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､､爭・･､ 爨・､ｪ爨ｨ爨ｾ 爨歩､ｨ爭・､歩･財､ｶ爨ｨ 爨憫､ｾ爨≒､壟･・､・爨扉､ｰ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､も･､";
+    public static final String r8XD9sx = "爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､・;
     public static final String GNxzq85x = Y4rQFLLv(new int[]{17, 63, 35, 60, 54, 53, 45, Token.f144DO, 2383, 2330, Token.f144DO, 2397, 2402, Token.f144DO, 2383, 2323, 2416, 2330, Token.f144DO, 2420, 2333, 2392, Token.f144DO, 2422, 2428, 2408, 2404, 2415, Token.f144DO, 2383, 2405, 2421, 2404, Token.f144DO, 2381, 2421, 2404, Token.f144DO, 2403, 2322, Token.SWITCH, Token.f144DO, 2397, 2402, 2408, 2405, 2389, Token.f144DO, 2397, 2402, 2420, 2333, 2392, Token.f144DO, 10, 40, 53, Token.f144DO, 2399, 2418, 2408, 2323, 2383, Token.f144DO, 2418, 2403, 2330, 2392, Token.f144DO, 2403, 2321, Token.f144DO, 2402, 2383, 2430, 2404, 2366, Token.f144DO, 10, 40, 53, Token.f144DO, 2402, 2405, 2410, 2327, 2417, 2406, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.f144DO, 2383, 2333, Token.f144DO, 2396, 2429, 2405, 2383, 2404, 2410, 2405, 2383, Token.f144DO, 2378, 2416, Token.f144DO, 2420, 2333, 2392, Token.f144DO, 2420, 2405, 2408, 2430, 2404, Token.f144DO, 2403, 2322, 2366});
-    public static final String fxCD7W = "Google Play खोलें";
-    public static final String DKrJny = "Pro इफ़ेक्ट के लिए आधिकारिक Keyflow चाहिए";
+    public static final String fxCD7W = "Google Play 爨籾･金､ｲ爭・､・;
+    public static final String DKrJny = "Pro 爨・､ｫ爨ｼ爭・､歩･財､・爨歩･・爨ｲ爨ｿ爨・爨・､ｧ爨ｿ爨歩､ｾ爨ｰ爨ｿ爨・Tsuki 爨壟､ｾ爨ｹ爨ｿ爨・;
     public static final String ilR1z1Z = Y4rQFLLv(new int[]{17, 63, 35, 60, 54, 53, 45, Token.f144DO, 2383, 2330, Token.f144DO, 2397, 2402, Token.f144DO, 2383, 2323, 2416, 2330, Token.f144DO, 2420, 2333, 2392, Token.f144DO, 2422, 2428, 2408, 2404, 2415, Token.f144DO, 2383, 2405, 2421, 2404, Token.f144DO, 2381, 2421, 2404, Token.f144DO, 2403, 2322, Token.f144DO, 2382, 2410, Token.f144DO, 2421, 2403, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.f144DO, 2415, 2404, 2408, 2330, Token.f144DO, 2383, 2323, 2416, 2330, Token.f144DO, 2418, 2403, 2330, 2392, Token.f144DO, 2403, 2322, Token.SWITCH, Token.f144DO, 2397, 2402, 2408, 2405, 2389, Token.f144DO, 2397, 2402, 2420, 2333, 2392, Token.f144DO, 10, 40, 53, Token.f144DO, 2397, 2417, 2406, 2333, 2383, 2327, 2373, Token.f144DO, 2418, 2403, 2330, 2392, Token.f144DO, 2428, 2405, 2380, 2430, 2333, 2366, Token.f144DO, 2396, 2429, 2405, 2383, 2404, 2410, 2405, 2383, Token.f144DO, 2378, 2416, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.f144DO, 2416, 2410, Token.f144DO, 2420, 2331, 2417, 2406, 2327, 2430, Token.f144DO, 2403, 2322, Token.SWITCH, Token.f144DO, 2382, 2410, Token.f144DO, 2415, 2403, 2404, 2395, Token.f144DO, 2396, 2416, Token.f144DO, 2403, 2410, Token.f144DO, 10, 40, 53, Token.f144DO, 2397, 2417, 2406, 2333, 2383, 2327, 2373, Token.f144DO, 2396, 2374, 2406, 2420, 2404, Token.f144DO, 2402, 2383, 2430, 2333, Token.f144DO, 2403, 2322, 2392, 2366, 80, 80, 2397, 2402, 2333, Token.f144DO, 2397, 2392, 2402, 2327, 2373, 2323, 2408, Token.f144DO, 2383, 2410, 2418, 2333, Token.f144DO, 2383, 2333, Token.f144DO, 2408, 2405, 2389, Token.f144DO, 2416, 2403, 2408, 2333, Token.f144DO, 2397, 2402, Token.f144DO, 2383, 2323, 2416, 2330, Token.f144DO, 2383, 2321, Token.f144DO, 2403, 2373, 2404, 2418, 2404, Token.f144DO, 2403, 2321, 2381, 2404, Token.SWITCH, Token.f144DO, 2374, 2405, 2402, 2402, 2333, Token.f144DO, 2397, 2402, 2383, 2333, Token.f144DO, 2416, 2327, 2410, 2321, 2374, 2333, 2383, 2327, 2373, Token.f144DO, 2420, 2405, 2373, Token.f144DO, 2374, 2404, 2389, 2395, 2381, 2333, 2366, Token.f144DO, 2378, 2402, 2404, Token.f144DO, 2383, 2410, 2418, 2333, Token.f144DO, 2402, 2333, Token.f144DO, 2416, 2403, 2408, 2333, Token.f144DO, 2403, 2410, Token.f144DO, 2416, 2327, 2410, 2321, 2374, 2333, 2383, 2327, 2373, Token.f144DO, 2383, 2321, Token.f144DO, 8262, 2416, 2327, 2410, 2321, 2374, 2333, 2383, 2327, 2373, Token.f144DO, 2417, 2406, 2404, 2397, 2408, Token.f144DO, 2389, 2383, 2327, 2402, 2416, 2321, 2410, 2327, 2373, 8263, Token.f144DO, 2402, 2333, Token.f144DO, 2402, 2333, 2415, Token.f144DO, 2383, 2410, Token.f144DO, 2408, 2333, 2392, 2366});
-    public static final String zs92pkwM = "अभी नहीं";
-    public static final String WKGzlHT = "चालू";
-    public static final String xHNU6P = "सभी Pro इफ़ेक्ट, कैमरा और स्पीड रैंप अनलॉक करें";
-    public static final String nwJRr = "यह प्रोजेक्ट Pro फ़ीचर इस्तेमाल करता है";
-    public static final String k9rivCfb = "एडिटर में सब कुछ काम करता है। इसे एक्सपोर्ट करने के लिए Keyflow Pro चाहिए।";
-    public static final String iDnL9k = "आपका Pro कन्फ़र्म नहीं हो सका";
-    public static final String dY7ONH = "Keyflow आपके सब्सक्रिप्शन की Google Play से पुष्टि नहीं कर सका। अपना कनेक्शन जाँचें, फिर कोशिश करें।";
-    public static final String UmR2BZ = "एक्सपोर्ट के लिए Pro अनलॉक";
-    public static final String qrcXwAQp = "कैमरा";
-    public static final String cs0u1pGu1 = "स्पीड रैंप";
-    public static final String VYE07zCf = "स्टेबलाइज़र";
-    public static final String hmT0cRsn = "रोटो ब्रश";
-    public static final String KnBfO = "समय के साथ बदलती स्पीड (रैंप) को एक्सपोर्ट करने के लिए Pro चाहिए। स्थिर स्पीड मुफ़्त है।";
-    public static final String UsdDl = "या उन्हें हटाकर मुफ़्त में एक्सपोर्ट करें। एक्सपोर्ट स्क्रीन पर छोटा विज्ञापन देखकर भी एक बार एक्सपोर्ट कर सकते हैं।";
-    public static final String knBULd74 = "समझ गया";
-    public static final String bQsic6 = "दोबारा न दिखाएँ";
-    public static final String YaCQAHPC = "विज्ञापन लोडिंग…";
-    public static final String Au3hwFUl8 = "आज और विज्ञापन-एक्सपोर्ट नहीं हैं। कल फिर कोशिश करें, या Pro लें।";
-    public static final String Ud7FOmK = "अभी कोई विज्ञापन उपलब्ध नहीं है — कुछ समय के लिए विज्ञापन सीमित हैं। फिर से टैप करें; तब भी विज्ञापन न आए तो एक्सपोर्ट बिना विज्ञापन के खुल जाएगा।";
-    public static final String EzB2z = "विज्ञापन अंत से पहले बंद हो गया, इसलिए एक्सपोर्ट अनलॉक नहीं हुआ।";
-    public static final String zlU84Yv = "विज्ञापन प्राइवेसी विकल्प";
-    public static final String ndwugv5d = "बदलें कि एक्सपोर्ट विज्ञापन आपके डेटा का इस्तेमाल कैसे कर सकते हैं";
-    public static final String vUcOKr = "प्रोफ़ाइल";
-    public static final String qwtWiNX = "मुफ़्त";
-    public static final String xaGF33ZL = "फ़्री प्लान";
-    public static final String jJYkNcD = "Pro इफ़ेक्ट, कैमरा और स्पीड रैंप एडिटर में सब काम करते हैं। इन्हें एक्सपोर्ट करने के लिए Keyflow Pro चाहिए।";
-    public static final String i0xLLSmeV = "सब्सक्रिप्शन";
-    public static final String hAKD4YNtH = "स्थिति";
-    public static final String O95VA2YRY = "सब्सक्राइब नहीं";
-    public static final String YhnlD = "भुगतान लंबित";
-    public static final String xggp5 = "रीन्यूअल";
-    public static final String HxfeV = "अपने-आप रीन्यू होता है";
-    public static final String Vx3tbBBaR = "रद्द · अवधि ख़त्म होने तक Pro";
-    public static final String wle3RIFd = "तब से";
-    public static final String GWHEhs8x = "ऑर्डर ID";
-    public static final String zIrTe = "Google Play से जाँचा गया";
-    public static final String de7EoyJjq = "अभी नहीं";
-    public static final String ibFvTM = "Pro में अपग्रेड";
-    public static final String p0AC7 = "स्थिति रीफ़्रेश";
-    public static final String hLzUM = "Pro से क्या अनलॉक";
-    public static final String SREosBPU3 = "अनलॉक";
-    public static final String DsV1b = "एक्सपोर्ट के लिए Pro चाहिए";
-    public static final String qn7s9G = "ट्रैकिंग";
-    public static final String Q5K9j2MhL = "फ़ुटेज का विश्लेषण करके एक 3D कैमरा बनाता है जो असली कैमरे की तरह चलता है। यह तब सबसे अच्छा काम करता है जब कैमरा किसी स्थिर सीन में बगल की ओर चलता है।";
-    public static final String cgqG9 = "कैमरा ट्रैक करें";
-    public static final String ilanp = "फिर ट्रैक करें";
-    public static final String LS2lZonX = "रद्द करें";
-    public static final String KDTYvFGP = " · ट्राइपॉड पैन";
-    public static final String yKzICv9tX = "जहाँ नई लेयर रखनी है, वहाँ के ट्रैक पॉइंट पर टैप करें";
-    public static final String Uh8mXh3Y = "टारगेट पर 3D लेयर बनाएँ:";
-    public static final String VOJbUaEdM = "टेक्स्ट";
-    public static final String xHxmWv2R = "सॉलिड";
-    public static final String zLI4fV = "नल";
-    public static final String eNaADAB = "टारगेट साइज़";
-    public static final String wGv8e = "3D ट्रैकर कैमरा";
-    public static final String bFhmAs4TF = "3D कैमरा बन गया — लेयर जोड़ने के लिए ट्रैक पॉइंट पर टैप करें";
-    public static final String mN2S8r5E8 = "ट्रैकिंग के बाद क्लिप की टाइमिंग बदल गई (स्पीड, टाइम रीमैप या ट्रिम) — कैमरा अब मेल नहीं खाता।";
-    public static final String i2jku9G = "कैमरा फिर से फिट करें";
-    public static final String mfpnsH1J = "कैमरा नई टाइमिंग पर फिट किया गया";
-    public static final String Baz7OvVG = "ट्रैक करने के लिए पर्याप्त डिटेल नहीं है। ज़्यादा टेक्सचर और कम ब्लर वाला फ़ुटेज इस्तेमाल करें।";
-    public static final String cwCQ3M = "कैमरा सॉल्व नहीं हो सका। उसे किसी स्थिर सीन में चलना होगा (सिर्फ़ ज़ूम नहीं)।";
-    public static final String BU6QCgHd = "ट्रैक करने से पहले वीडियो को फ़्रेम के बीच में रखें (अलाइन → सेंटर)।";
-    public static final String DI7PshGiJ = "वीडियो खिंचा हुआ है — ट्रैक करने से पहले X और Y का स्केल बराबर करें।";
-    public static final String QeEe75E3 = "वीडियो लेयर चलती है। ट्रैक करने से पहले उसकी पोज़िशन, स्केल और रोटेशन का एनिमेशन हटाएँ।";
-    public static final String Yr1fmu = "वीडियो का 3D स्विच बंद करें — कैमरा फ़ुटेज से ही सॉल्व होता है।";
-    public static final String f9ngf = "3D ट्रैकिंग इस डिवाइस पर इस वीडियो को नहीं पढ़ सकती।";
-    public static final String iQ4f0Yv = "ट्रैकिंग नाकाम रही।";
-    public static final String rwRjel = "पॉइंट डिलीट करें";
-    public static final String YdqlSklH5 = "उन पॉइंट पर ब्रश चलाएँ जो स्थिर सीन का हिस्सा नहीं हैं — लोग, कारें, रिफ़्लेक्शन। किसी एक पर टैप करके उसे टॉगल करें।";
-    public static final String vG0TgZt = "ज़मीन तय करें";
-    public static final String Ddy3Owkg = "ज़मीन तय हो गई — अब X या Z हिलाने पर लेयर फ़र्श पर सरकती है";
-    public static final String Cby0QUZ = " · ज़मीन तय";
-    public static final String SlUSlF5 = "स्टेबलाइज़र";
-    public static final String rh5wJ = "3D कैमरा";
-    public static final String zEzLgXWXs = "हाथ से शूट करने पर आने वाला शेक कम करता है। फ़ुटेज का एक बार विश्लेषण होता है — फिर नीचे की हर सेटिंग प्रीव्यू को तुरंत अपडेट करती है।";
-    public static final String tsNjAW75 = "स्टेबलाइज़";
-    public static final String ATeIoEz = "स्टेबलाइज़ · किनारे दिख रहे हैं";
-    public static final String bcFS3sd = "स्टेबलाइज़र बंद";
-    public static final String sLftYO = "इस क्लिप पर 3D कैमरा ट्रैक भी है — उसका कैमरा भी स्थिर होता है, इसलिए उस पर रखी लेयर फ़ुटेज पर टिकी रहती हैं।";
-    public static final String tq1BRfOLJ = "नतीजा";
-    public static final String SeEEn4uU = "स्मूद मोशन";
-    public static final String KrR7VsEwm = "कोई मोशन नहीं";
-    public static final String B8CclnT5 = "स्मूदनेस";
-    public static final String WBG7H = "तरीका";
-    public static final String Ik2cBn = "पोज़िशन";
-    public static final String hwtiy2jFx = "पोज़ · स्केल · रोटेट";
-    public static final String NslaacaoU = "फ़्रेमिंग";
-    public static final String R6EdoVk = "क्रॉप और ऑटो-स्केल";
-    public static final String J92e0 = "किनारे दिखाएँ";
-    public static final String qzAK4 = "वीडियो हिलाएँ";
-    public static final String MAEOR1cP = "झटके को रद्द करने के लिए पूरा वीडियो हिलता है, कुछ भी कटता या ज़ूम नहीं होता। आसपास कैनवास दिख सकता है।";
-    public static final String yDcn75H1 = "स्टेबलाइज़ · वीडियो हिलता है";
-    public static final String sqfTN7h = "ट्रैकिंग पॉइंट दिखाएँ";
-    public static final String VRAtBMqJ = "हरा: फ़ॉलो किए जा रहे पॉइंट · स्लेटी: अनदेखे (खुद हिलते हैं)";
-    public static final String SrCp1ZDS = "अधिकतम स्केल";
-    public static final String CBKM0r = "फिर विश्लेषण करें";
-    public static final String BD3Vg = "हटाएँ";
-    public static final String ol2rVLL = "लक्ष्य";
-    public static final String DQzGl = "पूरा फ़्रेम";
-    public static final String RgbJj = "ऑब्जेक्ट";
-    public static final String La7z4 = "बॉक्स को उस ऑब्जेक्ट पर खींचें जिसे स्थिर रखना है; आकार बदलने के लिए कोना खींचें। ऑब्जेक्ट इस फ़्रेम वाली जगह पर ही रहेगा।";
-    public static final String P8d6JZ = "ऑब्जेक्ट लॉक करें";
-    public static final String h4xgEb = "ऑब्जेक्ट फिर से चुनें";
-    public static final String Is71g = "बॉक्स लगाने के लिए प्लेहेड को क्लिप के अंदर ले जाएँ।";
-    public static final String QQiOq43Tg = "ऑब्जेक्ट चुनें";
-    public static final String adWAG = "लॉक करने के लिए ऑब्जेक्ट पर बॉक्स रखें। लॉक करने तक मौजूदा स्थिरीकरण बना रहेगा।";
-    public static final String E3McfIvY5 = "ऑब्जेक्ट की जगह पूरा फ़्रेम फिर से विश्लेषित करें।";
-    public static final String QNnVU8 = "कीफ़्रेम में बदलें";
-    public static final String HniPpUVAw = "कीफ़्रेम में बदला गया";
-    public static final String PQh0UtMVR = "स्टेबलाइज़र की गति अब पोज़िशन, स्केल और रोटेशन कीफ़्रेम में है। सेटिंग फिर बदलने के लिए वापस लाएँ।";
-    public static final String Pm93M = "स्टेबलाइज़र वापस लाएँ";
-    public static final String ZGHxGw = "स्टेबलाइज़र कीफ़्रेम में बदला गया";
-    public static final String c1RDac = "स्टेबलाइज़र वापस लाया गया";
-    public static final String MlITu3Std = "यह वीडियो इस डिवाइस पर नहीं पढ़ा जा सकता।";
-    public static final String xNkxVAt = "ईज़";
-    public static final String TBLtd = "वैल्यू";
-    public static final String px7MTZ = "स्पीड";
-    public static final String PjvLP5zd = "बेज़ियर";
-    public static final String BBEOTEU = "इलास्टिक";
-    public static final String gCTHDpC = "बाउंस";
-    public static final String KXzxTojGs = "वेव";
-    public static final String vmERt = "स्टेप";
-    public static final String i8tsV = "कर्व टाइप";
-    public static final String C1U6j0z = "ऑसिलेशन";
-    public static final String thpXMJrvj = "बाउंस";
-    public static final String bEtTS7u5R = "वेव";
-    public static final String iC5jDL = "स्टेप";
-    public static final String JixDtWZg8 = "बंद करें";
-    public static final String wpy6DFd = "इन्वर्ट";
-    public static final String wmZ4U = "कर्व कॉपी करें";
-    public static final String oo0TDXyig = "कर्व पेस्ट करें";
-    public static final String mvyHz1wj = "कर्व को लीनियर पर रीसेट करें";
-    public static final String ax73ys6 = "प्रीसेट सेव करें";
-    public static final String QE3ZRjl7 = "प्रीसेट सेव हुआ";
-    public static final String aL3qecnNs = "हाल के";
-    public static final String Bz2LOT = "सभी सेगमेंट पर लगाएँ";
-    public static final String CEZkj = "ऊपर पिन करें";
-    public static final String EcTE43QjJ = "अनपिन करें";
-    public static final String BgB5JR2b = "प्रीसेट डिलीट करें";
-    public static final String xpLKS = "बिल्ट-इन प्रीसेट";
-    public static final String mGvT2NJD = "दोनों कीफ़्रेम पर एक ही वैल्यू — सिर्फ़ टाइमिंग";
-    public static final String skrR3dy5 = "इस कर्व को ईज़ टैब में आकार दें";
-    public static final String wIIV3aQIC = "4x+ · भारी प्रीव्यू";
-    public static final String XwahAdC0s = "व्यू में फ़िट";
-    public static final String Pn6a3 = "3D एडिट";
-    public static final String sKmvvSY = "एक उंगली से घुमाएँ · दो उंगलियों से पैन और पिंच करें · वहाँ फ़ोकस करने के लिए मॉडल पर डबल-टैप करें";
-    public static final String gc1LjEOa = "मॉडल लोड हो रहा है…";
-    public static final String G2jUC = "पूरा मॉडल";
-    public static final String Lf26X = "सिर्फ़ किसी एक हिस्से को बदलने के लिए मॉडल के उस हिस्से पर टैप करें";
-    public static final String MJwbab = "दूसरे हिस्से पर टैप करें, या पूरे मॉडल के लिए खाली जगह पर";
-    public static final String I0LX3UEG = "लुक";
-    public static final String XWfOImR2 = "चमक";
-    public static final String qiFQK2 = "उसका रंग और ग्लो बदलने के लिए कोई हिस्सा चुनें";
-    public static final String bBYynVQU0 = "बदलाव अनडू करें";
-    public static final String NsycAc6 = "सभी बदलाव अनडू करें";
-    public static final String iKXk9O = "यह मॉडल यहाँ लोड नहीं हो सका। उसकी फ़ाइल गायब हो सकती है, या फ़ोन की मेमोरी कम पड़ गई।";
-    public static final String lrvR59urb = "ये सिर्फ़ यहाँ मॉडल को देखने का तरीका बदलते हैं; प्रोजेक्ट नहीं बदलता। पोज़िशन वह बिंदु है जिसके चारों ओर व्यू घूमता है, और ज़ूम उसी की ओर बढ़ता है।";
-    public static final String FVaFT = "रोटेट";
-    public static final String Tl0IEzVd = "झुकाव";
-    public static final String f2he3NDMX = "ज़ूम";
-    public static final String CVrfXF = "लेंस";
-    public static final String XIdXy = "पोज़िशन X";
-    public static final String J0dJW11v = "पोज़िशन Y";
-    public static final String T1dbH1PhV = "पोज़िशन Z";
-    public static final String AvxT7 = "पैनल छिपाएँ";
-    public static final String MlwePZr = "हड्डियाँ छिपाएँ";
-    public static final String fEP3A = "हड्डियाँ दिखाएँ";
-    public static final String U9NDJ = "ग्रिड";
-    public static final String yKqBu = "एक्स-रे";
-    public static final String QtK94 = "पैनल दिखाएँ";
-    public static final String V48VRQ = "व्यू रीसेट करें";
-    public static final String F8QnQ = "एडवांस्ड";
-    public static final String oxMdjwE = "न्यूट्रल प्रीव्यू · आपके टेक्सचर, रंग और एनिमेशन बने रहते हैं";
-    public static final String BbCaqb = "एक्सप्रेशन से तय होता है · टाइमलाइन से एडिट करें";
-    public static final String PbssQT = "इस इंपोर्ट के लिए दर्ज नहीं";
-    public static final String mKkdeh1n = "स्थिर मॉडल";
-    public static final String hSbmOOYpS = "पोज़्ड";
-    public static final String skHLVV3N = "सोर्स";
-    public static final String PoYmn8 = "ट्रायंगल";
-    public static final String o46sS24v = "टेक्सचर";
-    public static final String yQ9WjVhx = "पोज़";
-    public static final String l5elqu = "शेडर";
-    public static final String EK0fh = "रंग";
-    public static final String Nx6I69Okh = "ग्लो";
-    public static final String puctOas = "प्रोजेक्ट में, जब मॉडल घूमे, तो लाइटें…";
-    public static final String v6O74 = "शैडो";
-    public static final String yAUw8y4 = "शैडो फ़्लोर";
-    public static final String twUyv = "शैडो स्ट्रेंथ";
-    public static final String mIcXH = "शैडो सॉफ़्टनेस";
-    public static final String WcJQ8TJs = "फ़्लोर ऑफ़सेट";
-    public static final String SgbvQYz = "रंग";
-    public static final String GyIhdqP = "दिशा";
-    public static final String ZgRwyff = "अज़ीमथ";
-    public static final String eIQ1zDi = "एलिवेशन";
-    public static final String ktvBo0L = "लाइटिंग रियलिस्टिक और टून लुक पर असर करती है";
-    public static final String TxtvkB = "उस लाइट को हिलाने के लिए डॉट खींचें। गेंद पर चमकदार धब्बा उसकी हाइलाइट है।";
-    public static final String Ionr5 = "सामने";
-    public static final String SMMcYUt = "पीछे";
-    public static final String Q2clnpx = "इस मॉडल के बारे में";
-    public static final String K802TLKgl = "इस मॉडल का अपना कोई एनिमेशन नहीं है।";
-    public static final String AJsUy = "स्थिर पोज़";
-    public static final String Hn9f5 = "मॉडल का अपना एनिमेशन चलाने के लिए कोई क्लिप चुनें।";
-    public static final String XrnXK = "चलाएँ";
-    public static final String gtp81z = "रोकें";
-    public static final String K7J2i7 = "लूप";
-    public static final String Lr9cY = "स्पीड";
-    public static final String BpOIqxlg = "यहाँ शुरू करें";
-    public static final String A8piLJ = "क्लिप लेयर के अपने समय पर चलती है — एडिटर, प्री-रेंडर और एक्सपोर्ट में।";
-    public static final String nDfyRj = "3D मॉडल लोड नहीं हो सका। फिर से लोड करें या उसकी फ़ाइलें जाँचें।";
-    public static final String M3FHZtEgl = "तालिका संपादित करें";
-    public static final String ubASm = "CSV आयात करें";
-    public static final String qeHVffBS = "क्लिपबोर्ड में चिपकाने के लिए कोई तालिका नहीं है";
-    public static final String V1Nyfy8 = "उस फ़ाइल से तालिका नहीं पढ़ी जा सकी";
-    public static final String xLGVs = "तालिका बहुत बड़ी है — 256 KB से कम रखें";
-    public static final String sWTgFpF = "पहली पंक्ति = कॉलम के नाम";
-    public static final String cuxJalo = "कॉलम";
-    public static final String q1Kn5 = "कॉलम जोड़ें";
-    public static final String nk5V1 = "कॉलम हटाएँ";
-    public static final String Vmx5y = "पंक्ति जोड़ें";
-    public static final String AolgDABUP = "पंक्ति हटाएँ";
-    public static final String aAzyXjY = "बंद";
-    public static final String mR9lCDKMT = "लिंक और व्यवहार…";
-    public static final String TI6MlN7X = "लिंक";
-    public static final String Ovbds = "नॉइज़";
-    public static final String Vua6fIbB0 = "दोलन";
-    public static final String gppYSf8ze = "कीफ़्रेम लूप";
-    public static final String zGimHmR = "स्टेप";
-    public static final String r8HydocZN = "नीचे कार्ड जोड़ें: लिंक इस प्रॉपर्टी को दूसरी लेयर से चलाता है, बाकी कार्ड गति देते हैं। कार्ड ऊपर से नीचे चलते हैं।";
-    public static final String tYwiBV = "इस प्रॉपर्टी में पहले से हाथ से लिखा कोड है। कार्ड जोड़ने पर वह बदल जाएगा।";
-    public static final String QdcaHa69 = "कोड दिखाएँ";
-    public static final String jPKe5h = "कोड छिपाएँ";
-    public static final String wReBNmU = "कोड एडिटर";
-    public static final String MBoqIHG = "एक्सप्रेशन में बदलें";
-    public static final String BLW58Hib = "हो गया";
-    public static final String YhNIBo = "किस लेयर से लिंक करें?";
-    public static final String tWCCspag = "कौन सी प्रॉपर्टी?";
-    public static final String k82znm5Q = "(यह लेयर)";
-    public static final String lCm5r = "लेयर नहीं मिली";
-    public static final String UFqkv = "बदलें";
-    public static final String IpnRs = "जोड़ें";
-    public static final String R3HqM = "अक्ष";
-    public static final String B2Xz6HPY = "सभी";
-    public static final String OdnpPXyg = "रेंज मैप करें";
-    public static final String x83PT3c = "सीमित करें";
-    public static final String mDBDhw = "इनपुट से";
-    public static final String ruTIIP = "इनपुट तक";
-    public static final String Wr9bod = "आउटपुट से";
-    public static final String b3DvlD2IU = "आउटपुट तक";
-    public static final String ntTgPntK = "गुणा";
-    public static final String n9O0k = "ऑफ़सेट";
-    public static final String ezIpL = "देरी (से.)";
-    public static final String FZAHrWL = "मात्रा";
-    public static final String qO6lvfHF = "गति (Hz)";
-    public static final String xyWye = "सीड";
-    public static final String ViD5PPkmk = "फ़ेज़ (°)";
-    public static final String I52ap = "चक्र";
-    public static final String lRjxkm = "आगे-पीछे";
-    public static final String dK8NK = "जोड़ते जाएँ";
-    public static final String rr9b1UDe = "चलता रहे";
-    public static final String YRIYBg9M7 = "स्टेप / सेकंड";
-    public static final String DLvq4 = "पोज़िशन (सभी)";
-    public static final String DnaEf = "स्केल (दोनों)";
-    public static final String gewAgjjDL = "ऊपर ले जाएँ";
-    public static final String ahiS5aTd = "कार्ड हटाएँ";
-    public static final String lILWD = "कार्ड चालू या बंद करें";
-    public static final String yH1Tibe = "कार्ड जोड़ें";
-    public static final String PPBph5 = "मोड";
-    public static final String jI7E8j0kt = "स्रोत";
-    public static final String u8iKB1q = "किसी दूसरी प्रॉपर्टी या स्लाइडर से चलाएँ";
-    public static final String rUsYl = "बेतरतीब कंपन";
-    public static final String gHgwQX4 = "आगे-पीछे झूलना";
-    public static final String UX4QT = "कीफ़्रेम दोहराएँ";
-    public static final String mnhdeYF = "रुक-रुक कर चाल";
-    public static final String FKbd3xY = "चुनें";
-    public static final String p08muzCW = "किस लेयर से लें?";
-    public static final String QyROnT = "ट्रांसफ़ॉर्म";
-    public static final String YYlOdBqV = "स्केल";
-    public static final String DqirW = "एंकर पॉइंट";
-    public static final String iXuPi = "कंट्रोल";
-    public static final String aX95f = "कौन सा कंट्रोल जोड़ें?";
-    public static final String ioKTpZ = "प्रीसेट";
-    public static final String AnNgxL = "प्रीसेट के रूप में सेव करने के लिए एक लेयर चुनें";
-    public static final String NMgNnpiEw = "ऑडियो लेयर में प्रीसेट के रूप में सेव करने लायक कुछ नहीं है";
-    public static final String VeU8L = "प्रीसेट सेव करें";
-    public static final String Nr4zlJD4 = "प्रीसेट का नाम";
-    public static final String tEOHHpp = "प्रीसेट सेव करें";
-    public static final String W9lws = "प्रीसेट सेव नहीं हो सका";
-    public static final String h2fRkSbJ = "आपके प्रीसेट पढ़े नहीं जा सके, इसलिए कुछ नहीं बदला गया। Keyflow फिर से शुरू करके दोबारा कोशिश करें।";
-    public static final String BoLccl = "प्रीसेट";
-    public static final String xGB1Pgx = "इम्पोर्ट";
-    public static final String p4n5oRHB = "अभी कोई प्रीसेट नहीं। एक लेयर चुनें, फिर Layers › प्रीसेट से सेव करें।";
-    public static final String uAph957O = "स्थिर";
-    public static final String j1o6b = "एक्सप्रेशन";
-    public static final String IA2DUy = "और";
-    public static final String SIymU = "लेयर से अपडेट करें";
-    public static final String tY7m5zs = "शेयर करें…";
-    public static final String hPGHGLCb = "प्रीसेट का नाम बदलें";
-    public static final String kkmNj4q = "पहले एक लेयर चुनें";
-    public static final String m3vXUA3D = "प्रीसेट शेयर करें";
-    public static final String Cib9uFq = "एक या अधिक चुनें। सब एक छोटी फ़ाइल में भेजे जाते हैं।";
-    public static final String zhic5 = "पैक का नाम";
-    public static final String C43Scbnp = "डिवाइस में सेव करें";
-    public static final String rYUmK0mzt = "फ़ाइल शेयर नहीं हो सकी";
-    public static final String EW2ye2cOl = "इस फ़ाइल में";
-    public static final String Occ3s = "Pro इफ़ेक्ट एडिटर में चलते हैं। एक्सपोर्ट के लिए Pro चाहिए।";
-    public static final String QbdNPN = "यह Keyflow प्रीसेट फ़ाइल नहीं है";
-    public static final String vaAlQLFWD = "यह प्रीसेट फ़ाइल Keyflow के नए वर्ज़न से बनी है। खोलने के लिए ऐप अपडेट करें।";
-    public static final String w0hAi = "यह फ़ाइल प्रीसेट फ़ाइल होने के लिए बहुत बड़ी है";
-    public static final String ajxYnc8 = "यह प्रीसेट फ़ाइल खराब है और पढ़ी नहीं जा सकी";
-    public static final String u6dVVfDh7 = "आगे";
-    public static final String g8qYjP = "दायरा";
-    public static final String JcKZFJQve = "जहाँ तस्वीर ख़ुद पर चढ़ जाती है, वहाँ Front पिन के आसपास का हिस्सा ऊपर दिखता है। 0 से कम मान उसे पीछे भेजता है। दायरा तस्वीर के साथ-साथ मापा जाता है।";
-    public static final String E6RLb2C = "रिकॉर्ड";
-    public static final String y3HHov = "गति";
-    public static final String PBLX9 = "स्मूदिंग";
-    public static final String tghk91g58 = "पिन को दबाकर खींचें: प्लेहेड चलता है और आपकी गति कीफ़्रेम बन जाती है। दो उँगलियों से रद्द करें।";
-    public static final String i0XyEa = "पिन पर Null";
-    public static final String UvmACzv = "Null से जोड़ें";
-    public static final String PltOS = "कोई पैरेंट नहीं";
-    public static final String dh902MtP9 = "अभी कोई Null लेयर नहीं";
-    public static final String M0vJUkky = "पैरामीटर";
-    public static final String Mcml6r = "पैरामीटर";
-    public static final String YHKDZ = "आकार सेट करें";
+    public static final String zs92pkwM = "爨・､ｭ爭 爨ｨ爨ｹ爭爨・;
+    public static final String WKGzlHT = "爨壟､ｾ爨ｲ爭・;
+    public static final String xHNU6P = "爨ｸ爨ｭ爭 Pro 爨・､ｫ爨ｼ爭・､歩･財､・ 爨歩･謂､ｮ爨ｰ爨ｾ 爨扉､ｰ 爨ｸ爭財､ｪ爭爨｡ 爨ｰ爭謂､も､ｪ 爨・､ｨ爨ｲ爭霞､・爨歩､ｰ爭・､・;
+    public static final String nwJRr = "爨ｯ爨ｹ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・Pro 爨ｫ爨ｼ爭爨壟､ｰ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爨､爨ｾ 爨ｹ爭・;
+    public static final String k9rivCfb = "爨鐘､｡爨ｿ爨游､ｰ 爨ｮ爭・､・爨ｸ爨ｬ 爨歩･≒､・爨歩､ｾ爨ｮ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､ 爨・､ｸ爭・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・Tsuki Pro 爨壟､ｾ爨ｹ爨ｿ爨鐘･､";
+    public static final String iDnL9k = "爨・､ｪ爨歩､ｾ Pro 爨歩､ｨ爭財､ｫ爨ｼ爨ｰ爭財､ｮ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ";
+    public static final String dY7ONH = "Tsuki 爨・､ｪ爨歩･・爨ｸ爨ｬ爭財､ｸ爨歩･財､ｰ爨ｿ爨ｪ爭財､ｶ爨ｨ 爨歩･ Google Play 爨ｸ爭・爨ｪ爭≒､ｷ爭財､游､ｿ 爨ｨ爨ｹ爭爨・爨歩､ｰ 爨ｸ爨歩､ｾ爭､ 爨・､ｪ爨ｨ爨ｾ 爨歩､ｨ爭・､歩･財､ｶ爨ｨ 爨憫､ｾ爨≒､壟･・､・ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､も･､";
+    public static final String UmR2BZ = "爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩･・爨ｲ爨ｿ爨・Pro 爨・､ｨ爨ｲ爭霞､・;
+    public static final String qrcXwAQp = "爨歩･謂､ｮ爨ｰ爨ｾ";
+    public static final String cs0u1pGu1 = "爨ｸ爭財､ｪ爭爨｡ 爨ｰ爭謂､も､ｪ";
+    public static final String VYE07zCf = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ爨ｰ";
+    public static final String hmT0cRsn = "爨ｰ爭金､游･・爨ｬ爭財､ｰ爨ｶ";
+    public static final String KnBfO = "爨ｸ爨ｮ爨ｯ 爨歩･・爨ｸ爨ｾ爨･ 爨ｬ爨ｦ爨ｲ爨､爭 爨ｸ爭財､ｪ爭爨｡ (爨ｰ爭謂､も､ｪ) 爨歩･・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・Pro 爨壟､ｾ爨ｹ爨ｿ爨鐘･､ 爨ｸ爭財､･爨ｿ爨ｰ 爨ｸ爭財､ｪ爭爨｡ 爨ｮ爭≒､ｫ爨ｼ爭財､､ 爨ｹ爭謂･､";
+    public static final String UsdDl = "爨ｯ爨ｾ 爨霞､ｨ爭財､ｹ爭・､・爨ｹ爨游､ｾ爨歩､ｰ 爨ｮ爭≒､ｫ爨ｼ爭財､､ 爨ｮ爭・､・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爭・､も･､ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｸ爭財､歩･財､ｰ爭爨ｨ 爨ｪ爨ｰ 爨巵･金､游､ｾ 爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨ｦ爭・､籾､歩､ｰ 爨ｭ爭 爨鐘､・爨ｬ爨ｾ爨ｰ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ 爨ｸ爨歩､､爭・爨ｹ爭謂､も･､";
+    public static final String knBULd74 = "爨ｸ爨ｮ爨・爨伶､ｯ爨ｾ";
+    public static final String bQsic6 = "爨ｦ爭金､ｬ爨ｾ爨ｰ爨ｾ 爨ｨ 爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
+    public static final String YaCQAHPC = "爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨ｲ爭金､｡爨ｿ爨も､冷ｦ";
+    public static final String Au3hwFUl8 = "爨・､・爨扉､ｰ 爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ-爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｨ爨ｹ爭爨・爨ｹ爭謂､も･､ 爨歩､ｲ 爨ｫ爨ｿ爨ｰ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､・ 爨ｯ爨ｾ Pro 爨ｲ爭・､も･､";
+    public static final String Ud7FOmK = "爨・､ｭ爭 爨歩･金､・爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・爨ｹ爭・窶・爨歩･≒､・爨ｸ爨ｮ爨ｯ 爨歩･・爨ｲ爨ｿ爨・爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨ｸ爭爨ｮ爨ｿ爨､ 爨ｹ爭謂､も･､ 爨ｫ爨ｿ爨ｰ 爨ｸ爭・爨游･謂､ｪ 爨歩､ｰ爭・､・ 爨､爨ｬ 爨ｭ爭 爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨ｨ 爨・､・爨､爭・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｬ爨ｿ爨ｨ爨ｾ 爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨歩･・爨籾･≒､ｲ 爨憫､ｾ爨鐘､伶､ｾ爭､";
+    public static final String EzB2z = "爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨・､も､､ 爨ｸ爭・爨ｪ爨ｹ爨ｲ爭・爨ｬ爨も､ｦ 爨ｹ爭・爨伶､ｯ爨ｾ, 爨・､ｸ爨ｲ爨ｿ爨・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨・､ｨ爨ｲ爭霞､・爨ｨ爨ｹ爭爨・爨ｹ爭≒､・･､";
+    public static final String zlU84Yv = "爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨ｪ爭財､ｰ爨ｾ爨・､ｵ爭・､ｸ爭 爨ｵ爨ｿ爨歩､ｲ爭財､ｪ";
+    public static final String ndwugv5d = "爨ｬ爨ｦ爨ｲ爭・､・爨歩､ｿ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨・､ｪ爨歩･・爨｡爭・､游､ｾ 爨歩､ｾ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩･謂､ｸ爭・爨歩､ｰ 爨ｸ爨歩､､爭・爨ｹ爭謂､・;
+    public static final String vUcOKr = "爨ｪ爭財､ｰ爭金､ｫ爨ｼ爨ｾ爨・､ｲ";
+    public static final String qwtWiNX = "爨ｮ爭≒､ｫ爨ｼ爭財､､";
+    public static final String xaGF33ZL = "爨ｫ爨ｼ爭財､ｰ爭 爨ｪ爭財､ｲ爨ｾ爨ｨ";
+    public static final String jJYkNcD = "Pro 爨・､ｫ爨ｼ爭・､歩･財､・ 爨歩･謂､ｮ爨ｰ爨ｾ 爨扉､ｰ 爨ｸ爭財､ｪ爭爨｡ 爨ｰ爭謂､も､ｪ 爨鐘､｡爨ｿ爨游､ｰ 爨ｮ爭・､・爨ｸ爨ｬ 爨歩､ｾ爨ｮ 爨歩､ｰ爨､爭・爨ｹ爭謂､も･､ 爨・､ｨ爭財､ｹ爭・､・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・Tsuki Pro 爨壟､ｾ爨ｹ爨ｿ爨鐘･､";
+    public static final String i0xLLSmeV = "爨ｸ爨ｬ爭財､ｸ爨歩･財､ｰ爨ｿ爨ｪ爭財､ｶ爨ｨ";
+    public static final String hAKD4YNtH = "爨ｸ爭財､･爨ｿ爨､爨ｿ";
+    public static final String O95VA2YRY = "爨ｸ爨ｬ爭財､ｸ爨歩･財､ｰ爨ｾ爨・､ｬ 爨ｨ爨ｹ爭爨・;
+    public static final String YhnlD = "爨ｭ爭≒､伶､､爨ｾ爨ｨ 爨ｲ爨も､ｬ爨ｿ爨､";
+    public static final String xggp5 = "爨ｰ爭爨ｨ爭財､ｯ爭も､・､ｲ";
+    public static final String HxfeV = "爨・､ｪ爨ｨ爭・爨・､ｪ 爨ｰ爭爨ｨ爭財､ｯ爭・爨ｹ爭金､､爨ｾ 爨ｹ爭・;
+    public static final String Vx3tbBBaR = "爨ｰ爨ｦ爭財､ｦ ﾂｷ 爨・､ｵ爨ｧ爨ｿ 爨籾､ｼ爨､爭財､ｮ 爨ｹ爭金､ｨ爭・爨､爨・Pro";
+    public static final String wle3RIFd = "爨､爨ｬ 爨ｸ爭・;
+    public static final String GWHEhs8x = "爨隊､ｰ爭財､｡爨ｰ ID";
+    public static final String zIrTe = "Google Play 爨ｸ爭・爨憫､ｾ爨≒､壟､ｾ 爨伶､ｯ爨ｾ";
+    public static final String de7EoyJjq = "爨・､ｭ爭 爨ｨ爨ｹ爭爨・;
+    public static final String ibFvTM = "Pro 爨ｮ爭・､・爨・､ｪ爨伶･財､ｰ爭・､｡";
+    public static final String p0AC7 = "爨ｸ爭財､･爨ｿ爨､爨ｿ 爨ｰ爭爨ｫ爨ｼ爭財､ｰ爭・､ｶ";
+    public static final String hLzUM = "Pro 爨ｸ爭・爨歩･財､ｯ爨ｾ 爨・､ｨ爨ｲ爭霞､・;
+    public static final String SREosBPU3 = "爨・､ｨ爨ｲ爭霞､・;
+    public static final String DsV1b = "爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩･・爨ｲ爨ｿ爨・Pro 爨壟､ｾ爨ｹ爨ｿ爨・;
+    public static final String qn7s9G = "爨游･財､ｰ爭謂､歩､ｿ爨も､・;
+    public static final String Q5K9j2MhL = "爨ｫ爨ｼ爭≒､游･・､・爨歩､ｾ 爨ｵ爨ｿ爨ｶ爭財､ｲ爭・､ｷ爨｣ 爨歩､ｰ爨歩･・爨鐘､・3D 爨歩･謂､ｮ爨ｰ爨ｾ 爨ｬ爨ｨ爨ｾ爨､爨ｾ 爨ｹ爭・爨憫･・爨・､ｸ爨ｲ爭 爨歩･謂､ｮ爨ｰ爭・爨歩･ 爨､爨ｰ爨ｹ 爨壟､ｲ爨､爨ｾ 爨ｹ爭謂･､ 爨ｯ爨ｹ 爨､爨ｬ 爨ｸ爨ｬ爨ｸ爭・爨・､壟･財､巵､ｾ 爨歩､ｾ爨ｮ 爨歩､ｰ爨､爨ｾ 爨ｹ爭・爨憫､ｬ 爨歩･謂､ｮ爨ｰ爨ｾ 爨歩､ｿ爨ｸ爭 爨ｸ爭財､･爨ｿ爨ｰ 爨ｸ爭爨ｨ 爨ｮ爭・､・爨ｬ爨伶､ｲ 爨歩･ 爨内､ｰ 爨壟､ｲ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String cgqG9 = "爨歩･謂､ｮ爨ｰ爨ｾ 爨游･財､ｰ爭謂､・爨歩､ｰ爭・､・;
+    public static final String ilanp = "爨ｫ爨ｿ爨ｰ 爨游･財､ｰ爭謂､・爨歩､ｰ爭・､・;
+    public static final String LS2lZonX = "爨ｰ爨ｦ爭財､ｦ 爨歩､ｰ爭・､・;
+    public static final String KDTYvFGP = " ﾂｷ 爨游･財､ｰ爨ｾ爨・､ｪ爭霞､｡ 爨ｪ爭謂､ｨ";
+    public static final String yKzICv9tX = "爨憫､ｹ爨ｾ爨・爨ｨ爨・爨ｲ爭・､ｯ爨ｰ 爨ｰ爨籾､ｨ爭 爨ｹ爭・ 爨ｵ爨ｹ爨ｾ爨・爨歩･・爨游･財､ｰ爭謂､・爨ｪ爭霞､・､も､・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・;
+    public static final String Uh8mXh3Y = "爨游､ｾ爨ｰ爨伶･・､・爨ｪ爨ｰ 3D 爨ｲ爭・､ｯ爨ｰ 爨ｬ爨ｨ爨ｾ爨鐘､・";
+    public static final String VOJbUaEdM = "爨游･・､歩･財､ｸ爭財､・;
+    public static final String xHxmWv2R = "爨ｸ爭霞､ｲ爨ｿ爨｡";
+    public static final String zLI4fV = "爨ｨ爨ｲ";
+    public static final String eNaADAB = "爨游､ｾ爨ｰ爨伶･・､・爨ｸ爨ｾ爨・､憫､ｼ";
+    public static final String wGv8e = "3D 爨游･財､ｰ爭謂､歩､ｰ 爨歩･謂､ｮ爨ｰ爨ｾ";
+    public static final String bFhmAs4TF = "3D 爨歩･謂､ｮ爨ｰ爨ｾ 爨ｬ爨ｨ 爨伶､ｯ爨ｾ 窶・爨ｲ爭・､ｯ爨ｰ 爨憫･金､｡爨ｼ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨游･財､ｰ爭謂､・爨ｪ爭霞､・､も､・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・;
+    public static final String mN2S8r5E8 = "爨游･財､ｰ爭謂､歩､ｿ爨も､・爨歩･・爨ｬ爨ｾ爨ｦ 爨歩･財､ｲ爨ｿ爨ｪ 爨歩･ 爨游､ｾ爨・､ｮ爨ｿ爨も､・爨ｬ爨ｦ爨ｲ 爨伶､・(爨ｸ爭財､ｪ爭爨｡, 爨游､ｾ爨・､ｮ 爨ｰ爭爨ｮ爭謂､ｪ 爨ｯ爨ｾ 爨游･財､ｰ爨ｿ爨ｮ) 窶・爨歩･謂､ｮ爨ｰ爨ｾ 爨・､ｬ 爨ｮ爭・､ｲ 爨ｨ爨ｹ爭爨・爨籾､ｾ爨､爨ｾ爭､";
+    public static final String i2jku9G = "爨歩･謂､ｮ爨ｰ爨ｾ 爨ｫ爨ｿ爨ｰ 爨ｸ爭・爨ｫ爨ｿ爨・爨歩､ｰ爭・､・;
+    public static final String mfpnsH1J = "爨歩･謂､ｮ爨ｰ爨ｾ 爨ｨ爨・爨游､ｾ爨・､ｮ爨ｿ爨も､・爨ｪ爨ｰ 爨ｫ爨ｿ爨・爨歩､ｿ爨ｯ爨ｾ 爨伶､ｯ爨ｾ";
+    public static final String Baz7OvVG = "爨游･財､ｰ爭謂､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｪ爨ｰ爭財､ｯ爨ｾ爨ｪ爭財､､ 爨｡爨ｿ爨游･・､ｲ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､ 爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨游･・､歩･財､ｸ爨壟､ｰ 爨扉､ｰ 爨歩､ｮ 爨ｬ爭財､ｲ爨ｰ 爨ｵ爨ｾ爨ｲ爨ｾ 爨ｫ爨ｼ爭≒､游･・､・爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爭・､も･､";
+    public static final String cwCQ3M = "爨歩･謂､ｮ爨ｰ爨ｾ 爨ｸ爭霞､ｲ爭財､ｵ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ爭､ 爨霞､ｸ爭・爨歩､ｿ爨ｸ爭 爨ｸ爭財､･爨ｿ爨ｰ 爨ｸ爭爨ｨ 爨ｮ爭・､・爨壟､ｲ爨ｨ爨ｾ 爨ｹ爭金､伶､ｾ (爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨憫､ｼ爭も､ｮ 爨ｨ爨ｹ爭爨・爭､";
+    public static final String BU6QCgHd = "爨游･財､ｰ爭謂､・爨歩､ｰ爨ｨ爭・爨ｸ爭・爨ｪ爨ｹ爨ｲ爭・爨ｵ爭爨｡爨ｿ爨ｯ爭・爨歩･・爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨歩･・爨ｬ爭爨・爨ｮ爭・､・爨ｰ爨籾･・､・(爨・､ｲ爨ｾ爨・､ｨ 竊・爨ｸ爭・､も､游､ｰ)爭､";
+    public static final String DI7PshGiJ = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨籾､ｿ爨も､壟､ｾ 爨ｹ爭≒､・爨ｹ爭・窶・爨游･財､ｰ爭謂､・爨歩､ｰ爨ｨ爭・爨ｸ爭・爨ｪ爨ｹ爨ｲ爭・X 爨扉､ｰ Y 爨歩､ｾ 爨ｸ爭財､歩･・､ｲ 爨ｬ爨ｰ爨ｾ爨ｬ爨ｰ 爨歩､ｰ爭・､も･､";
+    public static final String QeEe75E3 = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｲ爭・､ｯ爨ｰ 爨壟､ｲ爨､爭 爨ｹ爭謂･､ 爨游･財､ｰ爭謂､・爨歩､ｰ爨ｨ爭・爨ｸ爭・爨ｪ爨ｹ爨ｲ爭・爨霞､ｸ爨歩･ 爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ, 爨ｸ爭財､歩･・､ｲ 爨扉､ｰ 爨ｰ爭金､游･・､ｶ爨ｨ 爨歩､ｾ 爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨ｹ爨游､ｾ爨鐘､≒･､";
+    public static final String Yr1fmu = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨歩､ｾ 3D 爨ｸ爭財､ｵ爨ｿ爨・爨ｬ爨も､ｦ 爨歩､ｰ爭・､・窶・爨歩･謂､ｮ爨ｰ爨ｾ 爨ｫ爨ｼ爭≒､游･・､・爨ｸ爭・爨ｹ爭 爨ｸ爭霞､ｲ爭財､ｵ 爨ｹ爭金､､爨ｾ 爨ｹ爭謂･､";
+    public static final String f9ngf = "3D 爨游･財､ｰ爭謂､歩､ｿ爨も､・爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ 爨・､ｸ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨歩･・爨ｨ爨ｹ爭爨・爨ｪ爨｢爨ｼ 爨ｸ爨歩､､爭爭､";
+    public static final String iQ4f0Yv = "爨游･財､ｰ爭謂､歩､ｿ爨も､・爨ｨ爨ｾ爨歩､ｾ爨ｮ 爨ｰ爨ｹ爭爭､";
+    public static final String rwRjel = "爨ｪ爭霞､・､も､・爨｡爨ｿ爨ｲ爭爨・爨歩､ｰ爭・､・;
+    public static final String YdqlSklH5 = "爨霞､ｨ 爨ｪ爭霞､・､も､・爨ｪ爨ｰ 爨ｬ爭財､ｰ爨ｶ 爨壟､ｲ爨ｾ爨鐘､・爨憫･・爨ｸ爭財､･爨ｿ爨ｰ 爨ｸ爭爨ｨ 爨歩､ｾ 爨ｹ爨ｿ爨ｸ爭財､ｸ爨ｾ 爨ｨ爨ｹ爭爨・爨ｹ爭謂､・窶・爨ｲ爭金､・ 爨歩､ｾ爨ｰ爭・､・ 爨ｰ爨ｿ爨ｫ爨ｼ爭財､ｲ爭・､歩･財､ｶ爨ｨ爭､ 爨歩､ｿ爨ｸ爭 爨鐘､・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爨歩･・爨霞､ｸ爭・爨游･霞､伶､ｲ 爨歩､ｰ爭・､も･､";
+    public static final String vG0TgZt = "爨憫､ｼ爨ｮ爭爨ｨ 爨､爨ｯ 爨歩､ｰ爭・､・;
+    public static final String Ddy3Owkg = "爨憫､ｼ爨ｮ爭爨ｨ 爨､爨ｯ 爨ｹ爭・爨伶､・窶・爨・､ｬ X 爨ｯ爨ｾ Z 爨ｹ爨ｿ爨ｲ爨ｾ爨ｨ爭・爨ｪ爨ｰ 爨ｲ爭・､ｯ爨ｰ 爨ｫ爨ｼ爨ｰ爭財､ｶ 爨ｪ爨ｰ 爨ｸ爨ｰ爨歩､､爭 爨ｹ爭・;
+    public static final String Cby0QUZ = " ﾂｷ 爨憫､ｼ爨ｮ爭爨ｨ 爨､爨ｯ";
+    public static final String SlUSlF5 = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ爨ｰ";
+    public static final String rh5wJ = "3D 爨歩･謂､ｮ爨ｰ爨ｾ";
+    public static final String zEzLgXWXs = "爨ｹ爨ｾ爨･ 爨ｸ爭・爨ｶ爭も､・爨歩､ｰ爨ｨ爭・爨ｪ爨ｰ 爨・､ｨ爭・爨ｵ爨ｾ爨ｲ爨ｾ 爨ｶ爭・､・爨歩､ｮ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､ 爨ｫ爨ｼ爭≒､游･・､・爨歩､ｾ 爨鐘､・爨ｬ爨ｾ爨ｰ 爨ｵ爨ｿ爨ｶ爭財､ｲ爭・､ｷ爨｣ 爨ｹ爭金､､爨ｾ 爨ｹ爭・窶・爨ｫ爨ｿ爨ｰ 爨ｨ爭爨壟･・爨歩･ 爨ｹ爨ｰ 爨ｸ爭・､游､ｿ爨も､・爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨歩･・爨､爭≒､ｰ爨も､､ 爨・､ｪ爨｡爭・､・爨歩､ｰ爨､爭 爨ｹ爭謂･､";
+    public static final String tsNjAW75 = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ";
+    public static final String ATeIoEz = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ ﾂｷ 爨歩､ｿ爨ｨ爨ｾ爨ｰ爭・爨ｦ爨ｿ爨・爨ｰ爨ｹ爭・爨ｹ爭謂､・;
+    public static final String bcFS3sd = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ爨ｰ 爨ｬ爨も､ｦ";
+    public static final String sLftYO = "爨・､ｸ 爨歩･財､ｲ爨ｿ爨ｪ 爨ｪ爨ｰ 3D 爨歩･謂､ｮ爨ｰ爨ｾ 爨游･財､ｰ爭謂､・爨ｭ爭 爨ｹ爭・窶・爨霞､ｸ爨歩､ｾ 爨歩･謂､ｮ爨ｰ爨ｾ 爨ｭ爭 爨ｸ爭財､･爨ｿ爨ｰ 爨ｹ爭金､､爨ｾ 爨ｹ爭・ 爨・､ｸ爨ｲ爨ｿ爨・爨霞､ｸ 爨ｪ爨ｰ 爨ｰ爨籾･ 爨ｲ爭・､ｯ爨ｰ 爨ｫ爨ｼ爭≒､游･・､・爨ｪ爨ｰ 爨游､ｿ爨歩･ 爨ｰ爨ｹ爨､爭 爨ｹ爭謂､も･､";
+    public static final String tq1BRfOLJ = "爨ｨ爨､爭爨憫､ｾ";
+    public static final String SeEEn4uU = "爨ｸ爭財､ｮ爭も､ｦ 爨ｮ爭金､ｶ爨ｨ";
+    public static final String KrR7VsEwm = "爨歩･金､・爨ｮ爭金､ｶ爨ｨ 爨ｨ爨ｹ爭爨・;
+    public static final String B8CclnT5 = "爨ｸ爭財､ｮ爭も､ｦ爨ｨ爭・､ｸ";
+    public static final String WBG7H = "爨､爨ｰ爭爨歩､ｾ";
+    public static final String Ik2cBn = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ";
+    public static final String hwtiy2jFx = "爨ｪ爭金､憫､ｼ ﾂｷ 爨ｸ爭財､歩･・､ｲ ﾂｷ 爨ｰ爭金､游･・､・;
+    public static final String NslaacaoU = "爨ｫ爨ｼ爭財､ｰ爭・､ｮ爨ｿ爨も､・;
+    public static final String R6EdoVk = "爨歩･財､ｰ爭霞､ｪ 爨扉､ｰ 爨隊､游･・爨ｸ爭財､歩･・､ｲ";
+    public static final String J92e0 = "爨歩､ｿ爨ｨ爨ｾ爨ｰ爭・爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
+    public static final String qzAK4 = "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｹ爨ｿ爨ｲ爨ｾ爨鐘､・;
+    public static final String MAEOR1cP = "爨杳､游､歩･・爨歩･・爨ｰ爨ｦ爭財､ｦ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｪ爭も､ｰ爨ｾ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｹ爨ｿ爨ｲ爨､爨ｾ 爨ｹ爭・ 爨歩･≒､・爨ｭ爭 爨歩､游､､爨ｾ 爨ｯ爨ｾ 爨憫､ｼ爭も､ｮ 爨ｨ爨ｹ爭爨・爨ｹ爭金､､爨ｾ爭､ 爨・､ｸ爨ｪ爨ｾ爨ｸ 爨歩･謂､ｨ爨ｵ爨ｾ爨ｸ 爨ｦ爨ｿ爨・爨ｸ爨歩､､爨ｾ 爨ｹ爭謂･､";
+    public static final String yDcn75H1 = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ ﾂｷ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｹ爨ｿ爨ｲ爨､爨ｾ 爨ｹ爭・;
+    public static final String sqfTN7h = "爨游･財､ｰ爭謂､歩､ｿ爨も､・爨ｪ爭霞､・､も､・爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
+    public static final String VRAtBMqJ = "爨ｹ爨ｰ爨ｾ: 爨ｫ爨ｼ爭霞､ｲ爭・爨歩､ｿ爨・爨憫､ｾ 爨ｰ爨ｹ爭・爨ｪ爭霞､・､も､・ﾂｷ 爨ｸ爭財､ｲ爭・､游･: 爨・､ｨ爨ｦ爭・､籾･・(爨籾･≒､ｦ 爨ｹ爨ｿ爨ｲ爨､爭・爨ｹ爭謂､・";
+    public static final String SrCp1ZDS = "爨・､ｧ爨ｿ爨歩､､爨ｮ 爨ｸ爭財､歩･・､ｲ";
+    public static final String CBKM0r = "爨ｫ爨ｿ爨ｰ 爨ｵ爨ｿ爨ｶ爭財､ｲ爭・､ｷ爨｣ 爨歩､ｰ爭・､・;
+    public static final String BD3Vg = "爨ｹ爨游､ｾ爨鐘､・;
+    public static final String ol2rVLL = "爨ｲ爨歩･財､ｷ爭財､ｯ";
+    public static final String DQzGl = "爨ｪ爭も､ｰ爨ｾ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ";
+    public static final String RgbJj = "爨隊､ｬ爭財､憫･・､歩･財､・;
+    public static final String La7z4 = "爨ｬ爭霞､歩･財､ｸ 爨歩･・爨霞､ｸ 爨隊､ｬ爭財､憫･・､歩･財､・爨ｪ爨ｰ 爨籾･爨も､壟･・､・爨憫､ｿ爨ｸ爭・爨ｸ爭財､･爨ｿ爨ｰ 爨ｰ爨籾､ｨ爨ｾ 爨ｹ爭・ 爨・､歩､ｾ爨ｰ 爨ｬ爨ｦ爨ｲ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､ｨ爨ｾ 爨籾･爨も､壟･・､も･､ 爨隊､ｬ爭財､憫･・､歩･財､・爨・､ｸ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｵ爨ｾ爨ｲ爭 爨憫､伶､ｹ 爨ｪ爨ｰ 爨ｹ爭 爨ｰ爨ｹ爭・､伶､ｾ爭､";
+    public static final String P8d6JZ = "爨隊､ｬ爭財､憫･・､歩･財､・爨ｲ爭霞､・爨歩､ｰ爭・､・;
+    public static final String h4xgEb = "爨隊､ｬ爭財､憫･・､歩･財､・爨ｫ爨ｿ爨ｰ 爨ｸ爭・爨壟･≒､ｨ爭・､・;
+    public static final String Is71g = "爨ｬ爭霞､歩･財､ｸ 爨ｲ爨伶､ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｪ爭財､ｲ爭・､ｹ爭・､｡ 爨歩･・爨歩･財､ｲ爨ｿ爨ｪ 爨歩･・爨・､も､ｦ爨ｰ 爨ｲ爭・爨憫､ｾ爨鐘､≒･､";
+    public static final String QQiOq43Tg = "爨隊､ｬ爭財､憫･・､歩･財､・爨壟･≒､ｨ爭・､・;
+    public static final String adWAG = "爨ｲ爭霞､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨隊､ｬ爭財､憫･・､歩･財､・爨ｪ爨ｰ 爨ｬ爭霞､歩･財､ｸ 爨ｰ爨籾･・､も･､ 爨ｲ爭霞､・爨歩､ｰ爨ｨ爭・爨､爨・爨ｮ爭呉､憫･も､ｦ爨ｾ 爨ｸ爭財､･爨ｿ爨ｰ爭爨歩､ｰ爨｣ 爨ｬ爨ｨ爨ｾ 爨ｰ爨ｹ爭・､伶､ｾ爭､";
+    public static final String E3McfIvY5 = "爨隊､ｬ爭財､憫･・､歩･財､・爨歩･ 爨憫､伶､ｹ 爨ｪ爭も､ｰ爨ｾ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｫ爨ｿ爨ｰ 爨ｸ爭・爨ｵ爨ｿ爨ｶ爭財､ｲ爭・､ｷ爨ｿ爨､ 爨歩､ｰ爭・､も･､";
+    public static final String QNnVU8 = "爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｮ爭・､・爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String HniPpUVAw = "爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｮ爭・､・爨ｬ爨ｦ爨ｲ爨ｾ 爨伶､ｯ爨ｾ";
+    public static final String PQh0UtMVR = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ爨ｰ 爨歩･ 爨伶､､爨ｿ 爨・､ｬ 爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ, 爨ｸ爭財､歩･・､ｲ 爨扉､ｰ 爨ｰ爭金､游･・､ｶ爨ｨ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｮ爭・､・爨ｹ爭謂･､ 爨ｸ爭・､游､ｿ爨も､・爨ｫ爨ｿ爨ｰ 爨ｬ爨ｦ爨ｲ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｵ爨ｾ爨ｪ爨ｸ 爨ｲ爨ｾ爨鐘､≒･､";
+    public static final String Pm93M = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ爨ｰ 爨ｵ爨ｾ爨ｪ爨ｸ 爨ｲ爨ｾ爨鐘､・;
+    public static final String ZGHxGw = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ爨ｰ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｮ爭・､・爨ｬ爨ｦ爨ｲ爨ｾ 爨伶､ｯ爨ｾ";
+    public static final String c1RDac = "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ爨ｰ 爨ｵ爨ｾ爨ｪ爨ｸ 爨ｲ爨ｾ爨ｯ爨ｾ 爨伶､ｯ爨ｾ";
+    public static final String MlITu3Std = "爨ｯ爨ｹ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ 爨ｨ爨ｹ爭爨・爨ｪ爨｢爨ｼ爨ｾ 爨憫､ｾ 爨ｸ爨歩､､爨ｾ爭､";
+    public static final String xNkxVAt = "爨謂､憫､ｼ";
+    public static final String TBLtd = "爨ｵ爭謂､ｲ爭財､ｯ爭・;
+    public static final String px7MTZ = "爨ｸ爭財､ｪ爭爨｡";
+    public static final String PjvLP5zd = "爨ｬ爭・､憫､ｼ爨ｿ爨ｯ爨ｰ";
+    public static final String BBEOTEU = "爨・､ｲ爨ｾ爨ｸ爭財､游､ｿ爨・;
+    public static final String gCTHDpC = "爨ｬ爨ｾ爨霞､も､ｸ";
+    public static final String KXzxTojGs = "爨ｵ爭・､ｵ";
+    public static final String vmERt = "爨ｸ爭財､游･・､ｪ";
+    public static final String i8tsV = "爨歩､ｰ爭財､ｵ 爨游､ｾ爨・､ｪ";
+    public static final String C1U6j0z = "爨隊､ｸ爨ｿ爨ｲ爭・､ｶ爨ｨ";
+    public static final String thpXMJrvj = "爨ｬ爨ｾ爨霞､も､ｸ";
+    public static final String bEtTS7u5R = "爨ｵ爭・､ｵ";
+    public static final String iC5jDL = "爨ｸ爭財､游･・､ｪ";
+    public static final String JixDtWZg8 = "爨ｬ爨も､ｦ 爨歩､ｰ爭・､・;
+    public static final String wpy6DFd = "爨・､ｨ爭財､ｵ爨ｰ爭財､・;
+    public static final String wmZ4U = "爨歩､ｰ爭財､ｵ 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・;
+    public static final String oo0TDXyig = "爨歩､ｰ爭財､ｵ 爨ｪ爭・､ｸ爭財､・爨歩､ｰ爭・､・;
+    public static final String mvyHz1wj = "爨歩､ｰ爭財､ｵ 爨歩･・爨ｲ爭爨ｨ爨ｿ爨ｯ爨ｰ 爨ｪ爨ｰ 爨ｰ爭爨ｸ爭・､・爨歩､ｰ爭・､・;
+    public static final String ax73ys6 = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｸ爭・､ｵ 爨歩､ｰ爭・､・;
+    public static final String QE3ZRjl7 = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｸ爭・､ｵ 爨ｹ爭≒､・;
+    public static final String aL3qecnNs = "爨ｹ爨ｾ爨ｲ 爨歩･・;
+    public static final String Bz2LOT = "爨ｸ爨ｭ爭 爨ｸ爭・､伶､ｮ爭・､も､・爨ｪ爨ｰ 爨ｲ爨伶､ｾ爨鐘､・;
+    public static final String CEZkj = "爨癌､ｪ爨ｰ 爨ｪ爨ｿ爨ｨ 爨歩､ｰ爭・､・;
+    public static final String EcTE43QjJ = "爨・､ｨ爨ｪ爨ｿ爨ｨ 爨歩､ｰ爭・､・;
+    public static final String BgB5JR2b = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨｡爨ｿ爨ｲ爭爨・爨歩､ｰ爭・､・;
+    public static final String xpLKS = "爨ｬ爨ｿ爨ｲ爭財､・爨・､ｨ 爨ｪ爭財､ｰ爭爨ｸ爭・､・;
+    public static final String mGvT2NJD = "爨ｦ爭金､ｨ爭金､・爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｪ爨ｰ 爨鐘､・爨ｹ爭 爨ｵ爭謂､ｲ爭財､ｯ爭・窶・爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨游､ｾ爨・､ｮ爨ｿ爨も､・;
+    public static final String skrR3dy5 = "爨・､ｸ 爨歩､ｰ爭財､ｵ 爨歩･・爨謂､憫､ｼ 爨游･謂､ｬ 爨ｮ爭・､・爨・､歩､ｾ爨ｰ 爨ｦ爭・､・;
+    public static final String wIIV3aQIC = "4x+ ﾂｷ 爨ｭ爨ｾ爨ｰ爭 爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・;
+    public static final String XwahAdC0s = "爨ｵ爭財､ｯ爭・爨ｮ爭・､・爨ｫ爨ｼ爨ｿ爨・;
+    public static final String Pn6a3 = "3D 爨鐘､｡爨ｿ爨・;
+    public static final String sKmvvSY = "爨鐘､・爨霞､も､伶､ｲ爭 爨ｸ爭・爨倨･≒､ｮ爨ｾ爨鐘､・ﾂｷ 爨ｦ爭・爨霞､も､伶､ｲ爨ｿ爨ｯ爭金､・爨ｸ爭・爨ｪ爭謂､ｨ 爨扉､ｰ 爨ｪ爨ｿ爨も､・爨歩､ｰ爭・､・ﾂｷ 爨ｵ爨ｹ爨ｾ爨・爨ｫ爨ｼ爭金､歩､ｸ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｮ爭霞､｡爨ｲ 爨ｪ爨ｰ 爨｡爨ｬ爨ｲ-爨游･謂､ｪ 爨歩､ｰ爭・､・;
+    public static final String gc1LjEOa = "爨ｮ爭霞､｡爨ｲ 爨ｲ爭金､｡ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ";
+    public static final String G2jUC = "爨ｪ爭も､ｰ爨ｾ 爨ｮ爭霞､｡爨ｲ";
+    public static final String Lf26X = "爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨歩､ｿ爨ｸ爭 爨鐘､・爨ｹ爨ｿ爨ｸ爭財､ｸ爭・爨歩･・爨ｬ爨ｦ爨ｲ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｮ爭霞､｡爨ｲ 爨歩･・爨霞､ｸ 爨ｹ爨ｿ爨ｸ爭財､ｸ爭・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・;
+    public static final String MJwbab = "爨ｦ爭も､ｸ爨ｰ爭・爨ｹ爨ｿ爨ｸ爭財､ｸ爭・爨ｪ爨ｰ 爨游･謂､ｪ 爨歩､ｰ爭・､・ 爨ｯ爨ｾ 爨ｪ爭も､ｰ爭・爨ｮ爭霞､｡爨ｲ 爨歩･・爨ｲ爨ｿ爨・爨籾､ｾ爨ｲ爭 爨憫､伶､ｹ 爨ｪ爨ｰ";
+    public static final String I0LX3UEG = "爨ｲ爭≒､・;
+    public static final String XWfOImR2 = "爨壟､ｮ爨・;
+    public static final String qiFQK2 = "爨霞､ｸ爨歩､ｾ 爨ｰ爨も､・爨扉､ｰ 爨伶･財､ｲ爭・爨ｬ爨ｦ爨ｲ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨ｹ爨ｿ爨ｸ爭財､ｸ爨ｾ 爨壟･≒､ｨ爭・､・;
+    public static final String bBYynVQU0 = "爨ｬ爨ｦ爨ｲ爨ｾ爨ｵ 爨・､ｨ爨｡爭・爨歩､ｰ爭・､・;
+    public static final String NsycAc6 = "爨ｸ爨ｭ爭 爨ｬ爨ｦ爨ｲ爨ｾ爨ｵ 爨・､ｨ爨｡爭・爨歩､ｰ爭・､・;
+    public static final String iKXk9O = "爨ｯ爨ｹ 爨ｮ爭霞､｡爨ｲ 爨ｯ爨ｹ爨ｾ爨・爨ｲ爭金､｡ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ爭､ 爨霞､ｸ爨歩･ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨伶､ｾ爨ｯ爨ｬ 爨ｹ爭・爨ｸ爨歩､､爭 爨ｹ爭・ 爨ｯ爨ｾ 爨ｫ爨ｼ爭金､ｨ 爨歩･ 爨ｮ爭・､ｮ爭金､ｰ爭 爨歩､ｮ 爨ｪ爨｡爨ｼ 爨伶､謂･､";
+    public static final String lrvR59urb = "爨ｯ爭・爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨ｯ爨ｹ爨ｾ爨・爨ｮ爭霞､｡爨ｲ 爨歩･・爨ｦ爭・､籾､ｨ爭・爨歩､ｾ 爨､爨ｰ爭爨歩､ｾ 爨ｬ爨ｦ爨ｲ爨､爭・爨ｹ爭謂､・ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｨ爨ｹ爭爨・爨ｬ爨ｦ爨ｲ爨､爨ｾ爭､ 爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ 爨ｵ爨ｹ 爨ｬ爨ｿ爨も､ｦ爭・爨ｹ爭・爨憫､ｿ爨ｸ爨歩･・爨壟､ｾ爨ｰ爭金､・爨内､ｰ 爨ｵ爭財､ｯ爭・爨倨･も､ｮ爨､爨ｾ 爨ｹ爭・ 爨扉､ｰ 爨憫､ｼ爭も､ｮ 爨霞､ｸ爭 爨歩･ 爨内､ｰ 爨ｬ爨｢爨ｼ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String FVaFT = "爨ｰ爭金､游･・､・;
+    public static final String Tl0IEzVd = "爨杳･≒､歩､ｾ爨ｵ";
+    public static final String f2he3NDMX = "爨憫､ｼ爭も､ｮ";
+    public static final String CVrfXF = "爨ｲ爭・､も､ｸ";
+    public static final String XIdXy = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ X";
+    public static final String J0dJW11v = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ Y";
+    public static final String T1dbH1PhV = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ Z";
+    public static final String AvxT7 = "爨ｪ爭謂､ｨ爨ｲ 爨巵､ｿ爨ｪ爨ｾ爨鐘､・;
+    public static final String MlwePZr = "爨ｹ爨｡爭財､｡爨ｿ爨ｯ爨ｾ爨・爨巵､ｿ爨ｪ爨ｾ爨鐘､・;
+    public static final String fEP3A = "爨ｹ爨｡爭財､｡爨ｿ爨ｯ爨ｾ爨・爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
+    public static final String U9NDJ = "爨伶･財､ｰ爨ｿ爨｡";
+    public static final String yKqBu = "爨鐘､歩･財､ｸ-爨ｰ爭・;
+    public static final String QtK94 = "爨ｪ爭謂､ｨ爨ｲ 爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
+    public static final String V48VRQ = "爨ｵ爭財､ｯ爭・爨ｰ爭爨ｸ爭・､・爨歩､ｰ爭・､・;
+    public static final String F8QnQ = "爨鐘､｡爨ｵ爨ｾ爨も､ｸ爭財､｡";
+    public static final String oxMdjwE = "爨ｨ爭財､ｯ爭も､游･財､ｰ爨ｲ 爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・ﾂｷ 爨・､ｪ爨歩･・爨游･・､歩･財､ｸ爨壟､ｰ, 爨ｰ爨も､・爨扉､ｰ 爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨ｬ爨ｨ爭・爨ｰ爨ｹ爨､爭・爨ｹ爭謂､・;
+    public static final String BbCaqb = "爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ 爨ｸ爭・爨､爨ｯ 爨ｹ爭金､､爨ｾ 爨ｹ爭・ﾂｷ 爨游､ｾ爨・､ｮ爨ｲ爨ｾ爨・､ｨ 爨ｸ爭・爨鐘､｡爨ｿ爨・爨歩､ｰ爭・､・;
+    public static final String PbssQT = "爨・､ｸ 爨・､も､ｪ爭金､ｰ爭財､・爨歩･・爨ｲ爨ｿ爨・爨ｦ爨ｰ爭財､・爨ｨ爨ｹ爭爨・;
+    public static final String mKkdeh1n = "爨ｸ爭財､･爨ｿ爨ｰ 爨ｮ爭霞､｡爨ｲ";
+    public static final String hSbmOOYpS = "爨ｪ爭金､憫､ｼ爭財､｡";
+    public static final String skHLVV3N = "爨ｸ爭金､ｰ爭財､ｸ";
+    public static final String PoYmn8 = "爨游･財､ｰ爨ｾ爨ｯ爨も､伶､ｲ";
+    public static final String o46sS24v = "爨游･・､歩･財､ｸ爨壟､ｰ";
+    public static final String yQ9WjVhx = "爨ｪ爭金､憫､ｼ";
+    public static final String l5elqu = "爨ｶ爭・､｡爨ｰ";
+    public static final String EK0fh = "爨ｰ爨も､・;
+    public static final String Nx6I69Okh = "爨伶･財､ｲ爭・;
+    public static final String puctOas = "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｮ爭・､・ 爨憫､ｬ 爨ｮ爭霞､｡爨ｲ 爨倨･も､ｮ爭・ 爨､爭・爨ｲ爨ｾ爨・､游･・､やｦ";
+    public static final String v6O74 = "爨ｶ爭謂､｡爭・;
+    public static final String yAUw8y4 = "爨ｶ爭謂､｡爭・爨ｫ爨ｼ爭財､ｲ爭金､ｰ";
+    public static final String twUyv = "爨ｶ爭謂､｡爭・爨ｸ爭財､游･財､ｰ爭・､も､･";
+    public static final String mIcXH = "爨ｶ爭謂､｡爭・爨ｸ爭霞､ｫ爨ｼ爭財､游､ｨ爭・､ｸ";
+    public static final String WcJQ8TJs = "爨ｫ爨ｼ爭財､ｲ爭金､ｰ 爨隊､ｫ爨ｼ爨ｸ爭・､・;
+    public static final String SgbvQYz = "爨ｰ爨も､・;
+    public static final String GyIhdqP = "爨ｦ爨ｿ爨ｶ爨ｾ";
+    public static final String ZgRwyff = "爨・､憫､ｼ爭爨ｮ爨･";
+    public static final String eIQ1zDi = "爨鐘､ｲ爨ｿ爨ｵ爭・､ｶ爨ｨ";
+    public static final String ktvBo0L = "爨ｲ爨ｾ爨・､游､ｿ爨も､・爨ｰ爨ｿ爨ｯ爨ｲ爨ｿ爨ｸ爭財､游､ｿ爨・爨扉､ｰ 爨游･も､ｨ 爨ｲ爭≒､・爨ｪ爨ｰ 爨・､ｸ爨ｰ 爨歩､ｰ爨､爭 爨ｹ爭・;
+    public static final String TxtvkB = "爨霞､ｸ 爨ｲ爨ｾ爨・､・爨歩･・爨ｹ爨ｿ爨ｲ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨｡爭霞､・爨籾･爨も､壟･・､も･､ 爨伶･・､も､ｦ 爨ｪ爨ｰ 爨壟､ｮ爨歩､ｦ爨ｾ爨ｰ 爨ｧ爨ｬ爭財､ｬ爨ｾ 爨霞､ｸ爨歩･ 爨ｹ爨ｾ爨・､ｲ爨ｾ爨・､・爨ｹ爭謂･､";
+    public static final String Ionr5 = "爨ｸ爨ｾ爨ｮ爨ｨ爭・;
+    public static final String SMMcYUt = "爨ｪ爭爨巵･・;
+    public static final String Q2clnpx = "爨・､ｸ 爨ｮ爭霞､｡爨ｲ 爨歩･・爨ｬ爨ｾ爨ｰ爭・爨ｮ爭・､・;
+    public static final String K802TLKgl = "爨・､ｸ 爨ｮ爭霞､｡爨ｲ 爨歩､ｾ 爨・､ｪ爨ｨ爨ｾ 爨歩･金､・爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､";
+    public static final String AJsUy = "爨ｸ爭財､･爨ｿ爨ｰ 爨ｪ爭金､憫､ｼ";
+    public static final String Hn9f5 = "爨ｮ爭霞､｡爨ｲ 爨歩､ｾ 爨・､ｪ爨ｨ爨ｾ 爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨壟､ｲ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨歩･財､ｲ爨ｿ爨ｪ 爨壟･≒､ｨ爭・､も･､";
+    public static final String XrnXK = "爨壟､ｲ爨ｾ爨鐘､・;
+    public static final String gtp81z = "爨ｰ爭金､歩･・､・;
+    public static final String K7J2i7 = "爨ｲ爭も､ｪ";
+    public static final String Lr9cY = "爨ｸ爭財､ｪ爭爨｡";
+    public static final String BpOIqxlg = "爨ｯ爨ｹ爨ｾ爨・爨ｶ爭≒､ｰ爭・爨歩､ｰ爭・､・;
+    public static final String A8piLJ = "爨歩･財､ｲ爨ｿ爨ｪ 爨ｲ爭・､ｯ爨ｰ 爨歩･・爨・､ｪ爨ｨ爭・爨ｸ爨ｮ爨ｯ 爨ｪ爨ｰ 爨壟､ｲ爨､爭 爨ｹ爭・窶・爨鐘､｡爨ｿ爨游､ｰ, 爨ｪ爭財､ｰ爭-爨ｰ爭・､も､｡爨ｰ 爨扉､ｰ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｮ爭・､も･､";
+    public static final String nDfyRj = "3D 爨ｮ爭霞､｡爨ｲ 爨ｲ爭金､｡ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ爭､ 爨ｫ爨ｿ爨ｰ 爨ｸ爭・爨ｲ爭金､｡ 爨歩､ｰ爭・､・爨ｯ爨ｾ 爨霞､ｸ爨歩･ 爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・爨憫､ｾ爨≒､壟･・､も･､";
+    public static final String M3FHZtEgl = "爨､爨ｾ爨ｲ爨ｿ爨歩､ｾ 爨ｸ爨も､ｪ爨ｾ爨ｦ爨ｿ爨､ 爨歩､ｰ爭・､・;
+    public static final String ubASm = "CSV 爨・､ｯ爨ｾ爨､ 爨歩､ｰ爭・､・;
+    public static final String qeHVffBS = "爨歩･財､ｲ爨ｿ爨ｪ爨ｬ爭金､ｰ爭財､｡ 爨ｮ爭・､・爨壟､ｿ爨ｪ爨歩､ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨､爨ｾ爨ｲ爨ｿ爨歩､ｾ 爨ｨ爨ｹ爭爨・爨ｹ爭・;
+    public static final String V1Nyfy8 = "爨霞､ｸ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｸ爭・爨､爨ｾ爨ｲ爨ｿ爨歩､ｾ 爨ｨ爨ｹ爭爨・爨ｪ爨｢爨ｼ爭 爨憫､ｾ 爨ｸ爨歩･";
+    public static final String xLGVs = "爨､爨ｾ爨ｲ爨ｿ爨歩､ｾ 爨ｬ爨ｹ爭≒､､ 爨ｬ爨｡爨ｼ爭 爨ｹ爭・窶・256 KB 爨ｸ爭・爨歩､ｮ 爨ｰ爨籾･・､・;
+    public static final String sWTgFpF = "爨ｪ爨ｹ爨ｲ爭 爨ｪ爨も､歩･財､､爨ｿ = 爨歩･霞､ｲ爨ｮ 爨歩･・爨ｨ爨ｾ爨ｮ";
+    public static final String cuxJalo = "爨歩･霞､ｲ爨ｮ";
+    public static final String q1Kn5 = "爨歩･霞､ｲ爨ｮ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String nk5V1 = "爨歩･霞､ｲ爨ｮ 爨ｹ爨游､ｾ爨鐘､・;
+    public static final String Vmx5y = "爨ｪ爨も､歩･財､､爨ｿ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String AolgDABUP = "爨ｪ爨も､歩･財､､爨ｿ 爨ｹ爨游､ｾ爨鐘､・;
+    public static final String aAzyXjY = "爨ｬ爨も､ｦ";
+    public static final String mR9lCDKMT = "爨ｲ爨ｿ爨も､・爨扉､ｰ 爨ｵ爭財､ｯ爨ｵ爨ｹ爨ｾ爨ｰ窶ｦ";
+    public static final String TI6MlN7X = "爨ｲ爨ｿ爨も､・;
+    public static final String Ovbds = "爨ｨ爭霞､・､憫､ｼ";
+    public static final String Vua6fIbB0 = "爨ｦ爭金､ｲ爨ｨ";
+    public static final String gppYSf8ze = "爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｲ爭も､ｪ";
+    public static final String zGimHmR = "爨ｸ爭財､游･・､ｪ";
+    public static final String r8HydocZN = "爨ｨ爭爨壟･・爨歩､ｾ爨ｰ爭財､｡ 爨憫･金､｡爨ｼ爭・､・ 爨ｲ爨ｿ爨も､・爨・､ｸ 爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ 爨歩･・爨ｦ爭も､ｸ爨ｰ爭 爨ｲ爭・､ｯ爨ｰ 爨ｸ爭・爨壟､ｲ爨ｾ爨､爨ｾ 爨ｹ爭・ 爨ｬ爨ｾ爨歩･ 爨歩､ｾ爨ｰ爭財､｡ 爨伶､､爨ｿ 爨ｦ爭・､､爭・爨ｹ爭謂､も･､ 爨歩､ｾ爨ｰ爭財､｡ 爨癌､ｪ爨ｰ 爨ｸ爭・爨ｨ爭爨壟･・爨壟､ｲ爨､爭・爨ｹ爭謂､も･､";
+    public static final String tYwiBV = "爨・､ｸ 爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ 爨ｮ爭・､・爨ｪ爨ｹ爨ｲ爭・爨ｸ爭・爨ｹ爨ｾ爨･ 爨ｸ爭・爨ｲ爨ｿ爨籾､ｾ 爨歩･金､｡ 爨ｹ爭謂･､ 爨歩､ｾ爨ｰ爭財､｡ 爨憫･金､｡爨ｼ爨ｨ爭・爨ｪ爨ｰ 爨ｵ爨ｹ 爨ｬ爨ｦ爨ｲ 爨憫､ｾ爨鐘､伶､ｾ爭､";
+    public static final String QdcaHa69 = "爨歩･金､｡ 爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
+    public static final String jPKe5h = "爨歩･金､｡ 爨巵､ｿ爨ｪ爨ｾ爨鐘､・;
+    public static final String wReBNmU = "爨歩･金､｡ 爨鐘､｡爨ｿ爨游､ｰ";
+    public static final String MBoqIHG = "爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ 爨ｮ爭・､・爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String BLW58Hib = "爨ｹ爭・爨伶､ｯ爨ｾ";
+    public static final String YhNIBo = "爨歩､ｿ爨ｸ 爨ｲ爭・､ｯ爨ｰ 爨ｸ爭・爨ｲ爨ｿ爨も､・爨歩､ｰ爭・､・";
+    public static final String tWCCspag = "爨歩･呉､ｨ 爨ｸ爭 爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･?";
+    public static final String k82znm5Q = "(爨ｯ爨ｹ 爨ｲ爭・､ｯ爨ｰ)";
+    public static final String lCm5r = "爨ｲ爭・､ｯ爨ｰ 爨ｨ爨ｹ爭爨・爨ｮ爨ｿ爨ｲ爭";
+    public static final String UFqkv = "爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String IpnRs = "爨憫･金､｡爨ｼ爭・､・;
+    public static final String R3HqM = "爨・､歩･財､ｷ";
+    public static final String B2Xz6HPY = "爨ｸ爨ｭ爭";
+    public static final String OdnpPXyg = "爨ｰ爭・､も､・爨ｮ爭謂､ｪ 爨歩､ｰ爭・､・;
+    public static final String x83PT3c = "爨ｸ爭爨ｮ爨ｿ爨､ 爨歩､ｰ爭・､・;
+    public static final String mDBDhw = "爨・､ｨ爨ｪ爭≒､・爨ｸ爭・;
+    public static final String ruTIIP = "爨・､ｨ爨ｪ爭≒､・爨､爨・;
+    public static final String Wr9bod = "爨・､霞､游､ｪ爭≒､・爨ｸ爭・;
+    public static final String b3DvlD2IU = "爨・､霞､游､ｪ爭≒､・爨､爨・;
+    public static final String ntTgPntK = "爨伶･≒､｣爨ｾ";
+    public static final String n9O0k = "爨隊､ｫ爨ｼ爨ｸ爭・､・;
+    public static final String ezIpL = "爨ｦ爭・､ｰ爭 (爨ｸ爭・)";
+    public static final String FZAHrWL = "爨ｮ爨ｾ爨､爭財､ｰ爨ｾ";
+    public static final String qO6lvfHF = "爨伶､､爨ｿ (Hz)";
+    public static final String xyWye = "爨ｸ爭爨｡";
+    public static final String ViD5PPkmk = "爨ｫ爨ｼ爭・､憫､ｼ (ﾂｰ)";
+    public static final String I52ap = "爨壟､歩･財､ｰ";
+    public static final String lRjxkm = "爨・､伶･・爨ｪ爭爨巵･・;
+    public static final String dK8NK = "爨憫･金､｡爨ｼ爨､爭・爨憫､ｾ爨鐘､・;
+    public static final String rr9b1UDe = "爨壟､ｲ爨､爨ｾ 爨ｰ爨ｹ爭・;
+    public static final String YRIYBg9M7 = "爨ｸ爭財､游･・､ｪ / 爨ｸ爭・､歩､も､｡";
+    public static final String DLvq4 = "爨ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ (爨ｸ爨ｭ爭)";
+    public static final String DnaEf = "爨ｸ爭財､歩･・､ｲ (爨ｦ爭金､ｨ爭金､・";
+    public static final String gewAgjjDL = "爨癌､ｪ爨ｰ 爨ｲ爭・爨憫､ｾ爨鐘､・;
+    public static final String ahiS5aTd = "爨歩､ｾ爨ｰ爭財､｡ 爨ｹ爨游､ｾ爨鐘､・;
+    public static final String lILWD = "爨歩､ｾ爨ｰ爭財､｡ 爨壟､ｾ爨ｲ爭・爨ｯ爨ｾ 爨ｬ爨も､ｦ 爨歩､ｰ爭・､・;
+    public static final String yH1Tibe = "爨歩､ｾ爨ｰ爭財､｡ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String PPBph5 = "爨ｮ爭金､｡";
+    public static final String jI7E8j0kt = "爨ｸ爭財､ｰ爭金､､";
+    public static final String u8iKB1q = "爨歩､ｿ爨ｸ爭 爨ｦ爭も､ｸ爨ｰ爭 爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ 爨ｯ爨ｾ 爨ｸ爭財､ｲ爨ｾ爨・､｡爨ｰ 爨ｸ爭・爨壟､ｲ爨ｾ爨鐘､・;
+    public static final String rUsYl = "爨ｬ爭・､､爨ｰ爨､爭爨ｬ 爨歩､も､ｪ爨ｨ";
+    public static final String gHgwQX4 = "爨・､伶･・爨ｪ爭爨巵･・爨杳･も､ｲ爨ｨ爨ｾ";
+    public static final String UX4QT = "爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｦ爭金､ｹ爨ｰ爨ｾ爨鐘､・;
+    public static final String mnhdeYF = "爨ｰ爭≒､・爨ｰ爭≒､・爨歩､ｰ 爨壟､ｾ爨ｲ";
+    public static final String FKbd3xY = "爨壟･≒､ｨ爭・､・;
+    public static final String p08muzCW = "爨歩､ｿ爨ｸ 爨ｲ爭・､ｯ爨ｰ 爨ｸ爭・爨ｲ爭・､・";
+    public static final String QyROnT = "爨游･財､ｰ爨ｾ爨も､ｸ爨ｫ爨ｼ爭霞､ｰ爭財､ｮ";
+    public static final String YYlOdBqV = "爨ｸ爭財､歩･・､ｲ";
+    public static final String DqirW = "爨鐘､も､歩､ｰ 爨ｪ爭霞､・､も､・;
+    public static final String iXuPi = "爨歩､も､游･財､ｰ爭金､ｲ";
+    public static final String aX95f = "爨歩･呉､ｨ 爨ｸ爨ｾ 爨歩､も､游･財､ｰ爭金､ｲ 爨憫･金､｡爨ｼ爭・､・";
+    public static final String ioKTpZ = "爨ｪ爭財､ｰ爭爨ｸ爭・､・;
+    public static final String AnNgxL = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨歩･・爨ｰ爭も､ｪ 爨ｮ爭・､・爨ｸ爭・､ｵ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨鐘､・爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭・､・;
+    public static final String NMgNnpiEw = "爨隊､｡爨ｿ爨ｯ爭・爨ｲ爭・､ｯ爨ｰ 爨ｮ爭・､・爨ｪ爭財､ｰ爭爨ｸ爭・､・爨歩･・爨ｰ爭も､ｪ 爨ｮ爭・､・爨ｸ爭・､ｵ 爨歩､ｰ爨ｨ爭・爨ｲ爨ｾ爨ｯ爨・爨歩･≒､・爨ｨ爨ｹ爭爨・爨ｹ爭・;
+    public static final String VeU8L = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｸ爭・､ｵ 爨歩､ｰ爭・､・;
+    public static final String Nr4zlJD4 = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨歩､ｾ 爨ｨ爨ｾ爨ｮ";
+    public static final String tEOHHpp = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｸ爭・､ｵ 爨歩､ｰ爭・､・;
+    public static final String W9lws = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｸ爭・､ｵ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩､ｾ";
+    public static final String h2fRkSbJ = "爨・､ｪ爨歩･・爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｪ爨｢爨ｼ爭・爨ｨ爨ｹ爭爨・爨憫､ｾ 爨ｸ爨歩･・ 爨・､ｸ爨ｲ爨ｿ爨・爨歩･≒､・爨ｨ爨ｹ爭爨・爨ｬ爨ｦ爨ｲ爨ｾ 爨伶､ｯ爨ｾ爭､ Tsuki 爨ｫ爨ｿ爨ｰ 爨ｸ爭・爨ｶ爭≒､ｰ爭・爨歩､ｰ爨歩･・爨ｦ爭金､ｬ爨ｾ爨ｰ爨ｾ 爨歩･金､ｶ爨ｿ爨ｶ 爨歩､ｰ爭・､も･､";
+    public static final String BoLccl = "爨ｪ爭財､ｰ爭爨ｸ爭・､・;
+    public static final String xGB1Pgx = "爨・､ｮ爭財､ｪ爭金､ｰ爭財､・;
+    public static final String p4n5oRHB = "爨・､ｭ爭 爨歩･金､・爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｨ爨ｹ爭爨も･､ 爨鐘､・爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭・､・ 爨ｫ爨ｿ爨ｰ Layers 窶ｺ 爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｸ爭・爨ｸ爭・､ｵ 爨歩､ｰ爭・､も･､";
+    public static final String uAph957O = "爨ｸ爭財､･爨ｿ爨ｰ";
+    public static final String j1o6b = "爨鐘､歩･財､ｸ爨ｪ爭財､ｰ爭・､ｶ爨ｨ";
+    public static final String IA2DUy = "爨扉､ｰ";
+    public static final String SIymU = "爨ｲ爭・､ｯ爨ｰ 爨ｸ爭・爨・､ｪ爨｡爭・､・爨歩､ｰ爭・､・;
+    public static final String tY7m5zs = "爨ｶ爭・､ｯ爨ｰ 爨歩､ｰ爭・､やｦ";
+    public static final String hPGHGLCb = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨歩､ｾ 爨ｨ爨ｾ爨ｮ 爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String kkmNj4q = "爨ｪ爨ｹ爨ｲ爭・爨鐘､・爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭・､・;
+    public static final String m3vXUA3D = "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｶ爭・､ｯ爨ｰ 爨歩､ｰ爭・､・;
+    public static final String Cib9uFq = "爨鐘､・爨ｯ爨ｾ 爨・､ｧ爨ｿ爨・爨壟･≒､ｨ爭・､も･､ 爨ｸ爨ｬ 爨鐘､・爨巵･金､游･ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｮ爭・､・爨ｭ爭・､憫･・爨憫､ｾ爨､爭・爨ｹ爭謂､も･､";
+    public static final String zhic5 = "爨ｪ爭謂､・爨歩､ｾ 爨ｨ爨ｾ爨ｮ";
+    public static final String C43Scbnp = "爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｮ爭・､・爨ｸ爭・､ｵ 爨歩､ｰ爭・､・;
+    public static final String rYUmK0mzt = "爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｶ爭・､ｯ爨ｰ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩･";
+    public static final String EW2ye2cOl = "爨・､ｸ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｮ爭・､・;
+    public static final String Occ3s = "Pro 爨・､ｫ爨ｼ爭・､歩･財､・爨鐘､｡爨ｿ爨游､ｰ 爨ｮ爭・､・爨壟､ｲ爨､爭・爨ｹ爭謂､も･､ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩･・爨ｲ爨ｿ爨・Pro 爨壟､ｾ爨ｹ爨ｿ爨鐘･､";
+    public static final String QbdNPN = "爨ｯ爨ｹ Tsuki 爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｨ爨ｹ爭爨・爨ｹ爭・;
+    public static final String vaAlQLFWD = "爨ｯ爨ｹ 爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｫ爨ｼ爨ｾ爨・､ｲ Tsuki 爨歩･・爨ｨ爨・爨ｵ爨ｰ爭財､憫､ｼ爨ｨ 爨ｸ爭・爨ｬ爨ｨ爭 爨ｹ爭謂･､ 爨籾･金､ｲ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨説､ｪ 爨・､ｪ爨｡爭・､・爨歩､ｰ爭・､も･､";
+    public static final String w0hAi = "爨ｯ爨ｹ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｹ爭金､ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｬ爨ｹ爭≒､､ 爨ｬ爨｡爨ｼ爭 爨ｹ爭・;
+    public static final String ajxYnc8 = "爨ｯ爨ｹ 爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｫ爨ｼ爨ｾ爨・､ｲ 爨籾､ｰ爨ｾ爨ｬ 爨ｹ爭・爨扉､ｰ 爨ｪ爨｢爨ｼ爭 爨ｨ爨ｹ爭爨・爨憫､ｾ 爨ｸ爨歩･";
+    public static final String u6dVVfDh7 = "爨・､伶･・;
+    public static final String g8qYjP = "爨ｦ爨ｾ爨ｯ爨ｰ爨ｾ";
+    public static final String JcKZFJQve = "爨憫､ｹ爨ｾ爨・爨､爨ｸ爭財､ｵ爭爨ｰ 爨籾､ｼ爭≒､ｦ 爨ｪ爨ｰ 爨壟､｢爨ｼ 爨憫､ｾ爨､爭 爨ｹ爭・ 爨ｵ爨ｹ爨ｾ爨・Front 爨ｪ爨ｿ爨ｨ 爨歩･・爨・､ｸ爨ｪ爨ｾ爨ｸ 爨歩､ｾ 爨ｹ爨ｿ爨ｸ爭財､ｸ爨ｾ 爨癌､ｪ爨ｰ 爨ｦ爨ｿ爨籾､､爨ｾ 爨ｹ爭謂･､ 0 爨ｸ爭・爨歩､ｮ 爨ｮ爨ｾ爨ｨ 爨霞､ｸ爭・爨ｪ爭爨巵･・爨ｭ爭・､憫､､爨ｾ 爨ｹ爭謂･､ 爨ｦ爨ｾ爨ｯ爨ｰ爨ｾ 爨､爨ｸ爭財､ｵ爭爨ｰ 爨歩･・爨ｸ爨ｾ爨･-爨ｸ爨ｾ爨･ 爨ｮ爨ｾ爨ｪ爨ｾ 爨憫､ｾ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String E6RLb2C = "爨ｰ爨ｿ爨歩･霞､ｰ爭財､｡";
+    public static final String y3HHov = "爨伶､､爨ｿ";
+    public static final String PBLX9 = "爨ｸ爭財､ｮ爭も､ｦ爨ｿ爨も､・;
+    public static final String tghk91g58 = "爨ｪ爨ｿ爨ｨ 爨歩･・爨ｦ爨ｬ爨ｾ爨歩､ｰ 爨籾･爨も､壟･・､・ 爨ｪ爭財､ｲ爭・､ｹ爭・､｡ 爨壟､ｲ爨､爨ｾ 爨ｹ爭・爨扉､ｰ 爨・､ｪ爨歩･ 爨伶､､爨ｿ 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｬ爨ｨ 爨憫､ｾ爨､爭 爨ｹ爭謂･､ 爨ｦ爭・爨霞､≒､伶､ｲ爨ｿ爨ｯ爭金､・爨ｸ爭・爨ｰ爨ｦ爭財､ｦ 爨歩､ｰ爭・､も･､";
+    public static final String i0XyEa = "爨ｪ爨ｿ爨ｨ 爨ｪ爨ｰ Null";
+    public static final String UvmACzv = "Null 爨ｸ爭・爨憫･金､｡爨ｼ爭・､・;
+    public static final String PltOS = "爨歩･金､・爨ｪ爭謂､ｰ爭・､も､・爨ｨ爨ｹ爭爨・;
+    public static final String dh902MtP9 = "爨・､ｭ爭 爨歩･金､・Null 爨ｲ爭・､ｯ爨ｰ 爨ｨ爨ｹ爭爨・;
+    public static final String M0vJUkky = "爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ";
+    public static final String Mcml6r = "爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ";
+    public static final String YHKDZ = "爨・､歩､ｾ爨ｰ 爨ｸ爭・､・爨歩､ｰ爭・､・;
     public static final String m7Td3MS0 = "Warp";
-    public static final String KRcImUyU = "ऑटो पलक";
-    public static final String RrZNvaJgJ = "होंठ हिलना (ऑडियो)";
-    public static final String xTirdsCZF = "झटपट चेहरा रिग";
-    public static final String IzZIzfA = "पैरामीटर ऐसे स्लाइडर हैं जो इस लेयर और इसके अंदर की लेयरों के सहेजे गए आकार चलाते हैं।";
-    public static final String ViHNOGjvD = "पैरामीटर जोड़ें";
-    public static final String DZiAEa8a = "सिर घुमाना";
-    public static final String noDzM1cI9 = "सिर हिलाना";
-    public static final String oipjGSO = "झुकाव";
-    public static final String jwhq4Tl = "बाईं आँख खुली";
-    public static final String YaRCkX = "दाईं आँख खुली";
-    public static final String KXDKy6VS = "मुँह खुला";
-    public static final String x89T44 = "शरीर";
-    public static final String AyRzAj = "सीमा";
-    public static final String cYDAC = "न्यूनतम";
-    public static final String MkA1Ef = "अधिकतम";
-    public static final String VDY5eRwen = "विश्राम मान";
-    public static final String BiACEwx = "इस मान पर आकार हटाएँ";
-    public static final String CdOtRs = "पैरामीटर हटाएँ";
-    public static final String cfYo74I = "इस मान पर कोई आकार सहेजा नहीं गया है";
-    public static final String xA9snrtB = "आकार हटाया गया";
-    public static final String BIAphC = "इसके साथ जोड़ें…";
-    public static final String wQq6P = "आकार रिकॉर्ड हो रहा है: लेयर बदलें, फिर कैनवास पर सहेजें दबाएँ।";
-    public static final String kKNQMheG = "पहले स्लाइडर को उसके विश्राम मान से दूर ले जाएँ";
-    public static final String Cj5dcbNqg = "कुछ नहीं बदला, इसलिए आकार सहेजा नहीं गया";
-    public static final String Exbo7p = "सक्रिय expression वाली प्रॉपर्टी छोड़ दी गईं";
-    public static final String GRG5ciOJY = "इस लेयर में पहले से अधिकतम पैरामीटर हैं";
-    public static final String osynhCxY = "जोड़ने के लिए कोई दूसरा पैरामीटर नहीं है";
-    public static final String DM851jHaj = "Warp चालू";
-    public static final String yee1uIs = "कॉलम";
-    public static final String pw8t1d = "पंक्तियाँ";
-    public static final String OYcW4 = "मुलायम";
-    public static final String SPBvN2 = "सीधा";
-    public static final String guuj97 = "बिंदु";
-    public static final String zvVt8V1ny = "बॉक्स";
-    public static final String ZMUExkYtf = "रीसेट";
-    public static final String myPf3U3b = "Warp हटाएँ";
-    public static final String C70TrQ = "एडिटर में Warp मुफ़्त है; इसे एक्सपोर्ट करने के लिए Pro चाहिए।";
-    public static final String fTW8PVxf = "चित्र को मोड़ने के लिए कैनवास पर बिंदुओं को खींचें। इसे एनिमेट करने के लिए किसी पैरामीटर पर आकार सेट करें का उपयोग करें।";
-    public static final String z5X76 = "रिकॉर्डिंग के बाद ग्रिड का आकार बदलें";
-    public static final String RaEV3q = "Warp ग्रिड";
-    public static final String K1ZYs = "औसत अंतराल";
-    public static final String xud3bMvuI = "यादृच्छिकता";
-    public static final String cf6jIWG = "बंद होना";
-    public static final String nV4sM42 = "बंद";
-    public static final String gmwDG8 = "खुलना";
-    public static final String i1xHil7q = "दोहरी पलक";
+    public static final String KRcImUyU = "爨隊､游･・爨ｪ爨ｲ爨・;
+    public static final String RrZNvaJgJ = "爨ｹ爭金､も､ 爨ｹ爨ｿ爨ｲ爨ｨ爨ｾ (爨隊､｡爨ｿ爨ｯ爭・";
+    public static final String xTirdsCZF = "爨杳､游､ｪ爨・爨壟･・､ｹ爨ｰ爨ｾ 爨ｰ爨ｿ爨・;
+    public static final String IzZIzfA = "爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ 爨説､ｸ爭・爨ｸ爭財､ｲ爨ｾ爨・､｡爨ｰ 爨ｹ爭謂､・爨憫･・爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨扉､ｰ 爨・､ｸ爨歩･・爨・､も､ｦ爨ｰ 爨歩･ 爨ｲ爭・､ｯ爨ｰ爭金､・爨歩･・爨ｸ爨ｹ爭・､憫･・爨伶､・爨・､歩､ｾ爨ｰ 爨壟､ｲ爨ｾ爨､爭・爨ｹ爭謂､も･､";
+    public static final String ViHNOGjvD = "爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String DZiAEa8a = "爨ｸ爨ｿ爨ｰ 爨倨･≒､ｮ爨ｾ爨ｨ爨ｾ";
+    public static final String noDzM1cI9 = "爨ｸ爨ｿ爨ｰ 爨ｹ爨ｿ爨ｲ爨ｾ爨ｨ爨ｾ";
+    public static final String oipjGSO = "爨杳･≒､歩､ｾ爨ｵ";
+    public static final String jwhq4Tl = "爨ｬ爨ｾ爨謂､・爨・､≒､・爨籾･≒､ｲ爭";
+    public static final String YaRCkX = "爨ｦ爨ｾ爨謂､・爨・､≒､・爨籾･≒､ｲ爭";
+    public static final String KXDKy6VS = "爨ｮ爭≒､≒､ｹ 爨籾･≒､ｲ爨ｾ";
+    public static final String x89T44 = "爨ｶ爨ｰ爭爨ｰ";
+    public static final String AyRzAj = "爨ｸ爭爨ｮ爨ｾ";
+    public static final String cYDAC = "爨ｨ爭財､ｯ爭も､ｨ爨､爨ｮ";
+    public static final String MkA1Ef = "爨・､ｧ爨ｿ爨歩､､爨ｮ";
+    public static final String VDY5eRwen = "爨ｵ爨ｿ爨ｶ爭財､ｰ爨ｾ爨ｮ 爨ｮ爨ｾ爨ｨ";
+    public static final String BiACEwx = "爨・､ｸ 爨ｮ爨ｾ爨ｨ 爨ｪ爨ｰ 爨・､歩､ｾ爨ｰ 爨ｹ爨游､ｾ爨鐘､・;
+    public static final String CdOtRs = "爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ 爨ｹ爨游､ｾ爨鐘､・;
+    public static final String cfYo74I = "爨・､ｸ 爨ｮ爨ｾ爨ｨ 爨ｪ爨ｰ 爨歩･金､・爨・､歩､ｾ爨ｰ 爨ｸ爨ｹ爭・､憫､ｾ 爨ｨ爨ｹ爭爨・爨伶､ｯ爨ｾ 爨ｹ爭・;
+    public static final String xA9snrtB = "爨・､歩､ｾ爨ｰ 爨ｹ爨游､ｾ爨ｯ爨ｾ 爨伶､ｯ爨ｾ";
+    public static final String BIAphC = "爨・､ｸ爨歩･・爨ｸ爨ｾ爨･ 爨憫･金､｡爨ｼ爭・､やｦ";
+    public static final String wQq6P = "爨・､歩､ｾ爨ｰ 爨ｰ爨ｿ爨歩･霞､ｰ爭財､｡ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭・ 爨ｲ爭・､ｯ爨ｰ 爨ｬ爨ｦ爨ｲ爭・､・ 爨ｫ爨ｿ爨ｰ 爨歩･謂､ｨ爨ｵ爨ｾ爨ｸ 爨ｪ爨ｰ 爨ｸ爨ｹ爭・､憫･・､・爨ｦ爨ｬ爨ｾ爨鐘､≒･､";
+    public static final String kKNQMheG = "爨ｪ爨ｹ爨ｲ爭・爨ｸ爭財､ｲ爨ｾ爨・､｡爨ｰ 爨歩･・爨霞､ｸ爨歩･・爨ｵ爨ｿ爨ｶ爭財､ｰ爨ｾ爨ｮ 爨ｮ爨ｾ爨ｨ 爨ｸ爭・爨ｦ爭も､ｰ 爨ｲ爭・爨憫､ｾ爨鐘､・;
+    public static final String Cj5dcbNqg = "爨歩･≒､・爨ｨ爨ｹ爭爨・爨ｬ爨ｦ爨ｲ爨ｾ, 爨・､ｸ爨ｲ爨ｿ爨・爨・､歩､ｾ爨ｰ 爨ｸ爨ｹ爭・､憫､ｾ 爨ｨ爨ｹ爭爨・爨伶､ｯ爨ｾ";
+    public static final String Exbo7p = "爨ｸ爨歩･財､ｰ爨ｿ爨ｯ expression 爨ｵ爨ｾ爨ｲ爭 爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ 爨巵･金､｡爨ｼ 爨ｦ爭 爨伶､謂､・;
+    public static final String GRG5ciOJY = "爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨ｮ爭・､・爨ｪ爨ｹ爨ｲ爭・爨ｸ爭・爨・､ｧ爨ｿ爨歩､､爨ｮ 爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ 爨ｹ爭謂､・;
+    public static final String osynhCxY = "爨憫･金､｡爨ｼ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･金､・爨ｦ爭も､ｸ爨ｰ爨ｾ 爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ 爨ｨ爨ｹ爭爨・爨ｹ爭・;
+    public static final String DM851jHaj = "Warp 爨壟､ｾ爨ｲ爭・;
+    public static final String yee1uIs = "爨歩･霞､ｲ爨ｮ";
+    public static final String pw8t1d = "爨ｪ爨も､歩･財､､爨ｿ爨ｯ爨ｾ爨・;
+    public static final String OYcW4 = "爨ｮ爭≒､ｲ爨ｾ爨ｯ爨ｮ";
+    public static final String SPBvN2 = "爨ｸ爭爨ｧ爨ｾ";
+    public static final String guuj97 = "爨ｬ爨ｿ爨も､ｦ爭・;
+    public static final String zvVt8V1ny = "爨ｬ爭霞､歩･財､ｸ";
+    public static final String ZMUExkYtf = "爨ｰ爭爨ｸ爭・､・;
+    public static final String myPf3U3b = "Warp 爨ｹ爨游､ｾ爨鐘､・;
+    public static final String C70TrQ = "爨鐘､｡爨ｿ爨游､ｰ 爨ｮ爭・､・Warp 爨ｮ爭≒､ｫ爨ｼ爭財､､ 爨ｹ爭・ 爨・､ｸ爭・爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・Pro 爨壟､ｾ爨ｹ爨ｿ爨鐘･､";
+    public static final String fTW8PVxf = "爨壟､ｿ爨､爭財､ｰ 爨歩･・爨ｮ爭金､｡爨ｼ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩･謂､ｨ爨ｵ爨ｾ爨ｸ 爨ｪ爨ｰ 爨ｬ爨ｿ爨も､ｦ爭≒､内､・爨歩･・爨籾･爨も､壟･・､も･､ 爨・､ｸ爭・爨鐘､ｨ爨ｿ爨ｮ爭・､・爨歩､ｰ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨歩､ｿ爨ｸ爭 爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ 爨ｪ爨ｰ 爨・､歩､ｾ爨ｰ 爨ｸ爭・､・爨歩､ｰ爭・､・爨歩､ｾ 爨霞､ｪ爨ｯ爭金､・爨歩､ｰ爭・､も･､";
+    public static final String z5X76 = "爨ｰ爨ｿ爨歩･霞､ｰ爭財､｡爨ｿ爨も､・爨歩･・爨ｬ爨ｾ爨ｦ 爨伶･財､ｰ爨ｿ爨｡ 爨歩､ｾ 爨・､歩､ｾ爨ｰ 爨ｬ爨ｦ爨ｲ爭・､・;
+    public static final String RaEV3q = "Warp 爨伶･財､ｰ爨ｿ爨｡";
+    public static final String K1ZYs = "爨扉､ｸ爨､ 爨・､も､､爨ｰ爨ｾ爨ｲ";
+    public static final String xud3bMvuI = "爨ｯ爨ｾ爨ｦ爭・､壟･財､巵､ｿ爨歩､､爨ｾ";
+    public static final String cf6jIWG = "爨ｬ爨も､ｦ 爨ｹ爭金､ｨ爨ｾ";
+    public static final String nV4sM42 = "爨ｬ爨も､ｦ";
+    public static final String gmwDG8 = "爨籾･≒､ｲ爨ｨ爨ｾ";
+    public static final String i1xHil7q = "爨ｦ爭金､ｹ爨ｰ爭 爨ｪ爨ｲ爨・;
     public static final String W2cV2SiD = "Seed";
-    public static final String WOvcIp = "बंद मान";
-    public static final String ETJKZ = "खुला मान";
-    public static final String gV37I = "आवाज़ यहाँ से";
-    public static final String uY5ba5R = "पहले कोई ऑडियो या वीडियो लेयर जोड़ें";
-    public static final String A2yDED = "गेन";
-    public static final String vhatE = "मौन सीमा";
-    public static final String MIsga1 = "चढ़ाव";
-    public static final String mmKyTe = "उतार";
-    public static final String v4nM7k = "विवरण";
-    public static final String lOM56Qgp = "ऑडियो पढ़ा जा रहा है…";
-    public static final String DihUC = "यह आवाज़ पढ़ी नहीं जा सकी";
-    public static final String E2gbl0 = "कीफ़्रेम बनाएँ";
-    public static final String ODTyEQI = "बदलें";
+    public static final String WOvcIp = "爨ｬ爨も､ｦ 爨ｮ爨ｾ爨ｨ";
+    public static final String ETJKZ = "爨籾･≒､ｲ爨ｾ 爨ｮ爨ｾ爨ｨ";
+    public static final String gV37I = "爨・､ｵ爨ｾ爨憫､ｼ 爨ｯ爨ｹ爨ｾ爨・爨ｸ爭・;
+    public static final String uY5ba5R = "爨ｪ爨ｹ爨ｲ爭・爨歩･金､・爨隊､｡爨ｿ爨ｯ爭・爨ｯ爨ｾ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｲ爭・､ｯ爨ｰ 爨憫･金､｡爨ｼ爭・､・;
+    public static final String A2yDED = "爨伶･・､ｨ";
+    public static final String vhatE = "爨ｮ爭呉､ｨ 爨ｸ爭爨ｮ爨ｾ";
+    public static final String MIsga1 = "爨壟､｢爨ｼ爨ｾ爨ｵ";
+    public static final String mmKyTe = "爨霞､､爨ｾ爨ｰ";
+    public static final String v4nM7k = "爨ｵ爨ｿ爨ｵ爨ｰ爨｣";
+    public static final String lOM56Qgp = "爨隊､｡爨ｿ爨ｯ爭・爨ｪ爨｢爨ｼ爨ｾ 爨憫､ｾ 爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ";
+    public static final String DihUC = "爨ｯ爨ｹ 爨・､ｵ爨ｾ爨憫､ｼ 爨ｪ爨｢爨ｼ爭 爨ｨ爨ｹ爭爨・爨憫､ｾ 爨ｸ爨歩･";
+    public static final String E2gbl0 = "爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｬ爨ｨ爨ｾ爨鐘､・;
+    public static final String ODTyEQI = "爨ｬ爨ｦ爨ｲ爭・､・;
     public static final String rtKoZu = "Warp";
-    public static final String Bz57Kiw = "लेयर और ग्रुप के लिए Warp ग्रिड";
-    public static final String NlGnwG = "स्केल";
-    public static final String zNW1K = "इस बिंदु के आसपास तस्वीर को घुमाता और स्केल करता है; बाकी पिन अपनी जगह रहते हैं। यह पिन जहाँ लगाया, वहीं रहता है।";
-    public static final String CF1qAa = "इस बिंदु के आसपास तस्वीर को खिसकाता, घुमाता और स्केल करता है। लगभग 100° से ज़्यादा पर पिन के पास एक-दो त्रिभुज मुड़ सकते हैं, और 360° दिखने में 0° जैसा होता है।";
+    public static final String Bz57Kiw = "爨ｲ爭・､ｯ爨ｰ 爨扉､ｰ 爨伶･財､ｰ爭≒､ｪ 爨歩･・爨ｲ爨ｿ爨・Warp 爨伶･財､ｰ爨ｿ爨｡";
+    public static final String NlGnwG = "爨ｸ爭財､歩･・､ｲ";
+    public static final String zNW1K = "爨・､ｸ 爨ｬ爨ｿ爨も､ｦ爭・爨歩･・爨・､ｸ爨ｪ爨ｾ爨ｸ 爨､爨ｸ爭財､ｵ爭爨ｰ 爨歩･・爨倨･≒､ｮ爨ｾ爨､爨ｾ 爨扉､ｰ 爨ｸ爭財､歩･・､ｲ 爨歩､ｰ爨､爨ｾ 爨ｹ爭・ 爨ｬ爨ｾ爨歩･ 爨ｪ爨ｿ爨ｨ 爨・､ｪ爨ｨ爭 爨憫､伶､ｹ 爨ｰ爨ｹ爨､爭・爨ｹ爭謂､も･､ 爨ｯ爨ｹ 爨ｪ爨ｿ爨ｨ 爨憫､ｹ爨ｾ爨・爨ｲ爨伶､ｾ爨ｯ爨ｾ, 爨ｵ爨ｹ爭爨・爨ｰ爨ｹ爨､爨ｾ 爨ｹ爭謂･､";
+    public static final String CF1qAa = "爨・､ｸ 爨ｬ爨ｿ爨も､ｦ爭・爨歩･・爨・､ｸ爨ｪ爨ｾ爨ｸ 爨､爨ｸ爭財､ｵ爭爨ｰ 爨歩･・爨籾､ｿ爨ｸ爨歩､ｾ爨､爨ｾ, 爨倨･≒､ｮ爨ｾ爨､爨ｾ 爨扉､ｰ 爨ｸ爭財､歩･・､ｲ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､ 爨ｲ爨伶､ｭ爨・100ﾂｰ 爨ｸ爭・爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨ｪ爨ｰ 爨ｪ爨ｿ爨ｨ 爨歩･・爨ｪ爨ｾ爨ｸ 爨鐘､・爨ｦ爭・爨､爭財､ｰ爨ｿ爨ｭ爭≒､・爨ｮ爭≒､｡爨ｼ 爨ｸ爨歩､､爭・爨ｹ爭謂､・ 爨扉､ｰ 360ﾂｰ 爨ｦ爨ｿ爨籾､ｨ爭・爨ｮ爭・､・0ﾂｰ 爨憫･謂､ｸ爨ｾ 爨ｹ爭金､､爨ｾ 爨ｹ爭謂･､";
 
     public static String W2CfFaub(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " कीफ़्रेम");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ");
     }
 
     public static String Y4rQFLLv(int[] iArr) {
@@ -1336,7 +1336,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AAWjF6fH(String str) {
-        return "यहाँ ".concat(str);
+        return "爨ｯ爨ｹ爨ｾ爨・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1367,9 +1367,9 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String APK7DYvtE(float f) {
         if (f < 0.8f) {
-            return "वाइड";
+            return "爨ｵ爨ｾ爨・､｡";
         }
-        return f > 1.25f ? "लॉन्ग" : "सामान्य";
+        return f > 1.25f ? "爨ｲ爭霞､ｨ爭財､・ : "爨ｸ爨ｾ爨ｮ爨ｾ爨ｨ爭財､ｯ";
     }
 
     @Override // core.clnTCv2M
@@ -1390,7 +1390,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AYxwr(String str) {
-        return FrFCZD.M2b6zB(str) ? "वेट" : "वेट · ".concat(str);
+        return FrFCZD.M2b6zB(str) ? "爨ｵ爭・､・ : "爨ｵ爭・､・ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1446,7 +1446,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Au3hwFUl8(int i) {
-        return i > 0 ? H6OWkXZ5h.VqSO4Lt("चुने हुए ", W2CfFaub(i), " डिलीट करें") : "चुने हुए कीफ़्रेम डिलीट करें";
+        return i > 0 ? H6OWkXZ5h.VqSO4Lt("爨壟･≒､ｨ爭・爨ｹ爭≒､・", W2CfFaub(i), " 爨｡爨ｿ爨ｲ爭爨・爨歩､ｰ爭・､・) : "爨壟･≒､ｨ爭・爨ｹ爭≒､・爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨｡爨ｿ爨ｲ爭爨・爨歩､ｰ爭・､・;
     }
 
     @Override // core.clnTCv2M
@@ -1476,7 +1476,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String B7IKWc(String str) {
-        return H6OWkXZ5h.VqSO4Lt("कोई ", str, " नहीं।");
+        return H6OWkXZ5h.VqSO4Lt("爨歩･金､・", str, " 爨ｨ爨ｹ爭爨も･､");
     }
 
     @Override // core.clnTCv2M
@@ -1513,7 +1513,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String BEo3CeU(String str) {
         str.getClass();
-        return str.concat(" में सेव हुआ");
+        return str.concat(" 爨ｮ爭・､・爨ｸ爭・､ｵ 爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
@@ -1578,7 +1578,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String BbCaqb(int i, boolean z) {
-        return z ? lwH0w.ADIKda(i, "वीडियो ऑप्टिमाइज़ हो रहा है · ", "% · चलाते समय रुका है") : lwH0w.ADIKda(i, "प्रीव्यू के लिए वीडियो ऑप्टिमाइज़ हो रहा है · ", "%");
+        return z ? lwH0w.ADIKda(i, "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨隊､ｪ爭財､游､ｿ爨ｮ爨ｾ爨・､憫､ｼ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭・ﾂｷ ", "% ﾂｷ 爨壟､ｲ爨ｾ爨､爭・爨ｸ爨ｮ爨ｯ 爨ｰ爭≒､歩､ｾ 爨ｹ爭・) : lwH0w.ADIKda(i, "爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨歩･・爨ｲ爨ｿ爨・爨ｵ爭爨｡爨ｿ爨ｯ爭・爨隊､ｪ爭財､游､ｿ爨ｮ爨ｾ爨・､憫､ｼ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭・ﾂｷ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -1604,7 +1604,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String BmrIJMWdv(String str) {
         str.getClass();
-        return "नतीजा ".concat(str);
+        return "爨ｨ爨､爭爨憫､ｾ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1701,12 +1701,12 @@ public final class NuJAJB implements clnTCv2M {
     public final String C2nVV(String str, String str2) {
         str.getClass();
         str2.getClass();
-        return str + " कारण: " + str2 + "।";
+        return str + " 爨歩､ｾ爨ｰ爨｣: " + str2 + "爭､";
     }
 
     @Override // core.clnTCv2M
     public final String C43Scbnp(int i) {
-        return lwH0w.ADIKda(i, "टाइम ऑफ़सेट: हर फ़्रेम में ", " तक अतिरिक्त रेंडर");
+        return lwH0w.ADIKda(i, "爨游､ｾ爨・､ｮ 爨隊､ｫ爨ｼ爨ｸ爭・､・ 爨ｹ爨ｰ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｮ爭・､・", " 爨､爨・爨・､､爨ｿ爨ｰ爨ｿ爨歩･財､､ 爨ｰ爭・､も､｡爨ｰ");
     }
 
     @Override // core.clnTCv2M
@@ -1737,7 +1737,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String CCFXPF0(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " ऑब्जेक्ट सीन में डाले गए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨隊､ｬ爭財､憫･・､歩･財､・爨ｸ爭爨ｨ 爨ｮ爭・､・爨｡爨ｾ爨ｲ爭・爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -1788,7 +1788,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String CYlxBT(int i) {
-        return lwH0w.pCMOplmOO(i, "पॉइंट ");
+        return lwH0w.pCMOplmOO(i, "爨ｪ爭霞､・､も､・");
     }
 
     @Override // core.clnTCv2M
@@ -1841,7 +1841,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String ChZSH(String str, boolean z) {
         str.getClass();
-        return str.concat(z ? " चलता है · पोज़्ड" : " चलता है");
+        return str.concat(z ? " 爨壟､ｲ爨､爨ｾ 爨ｹ爭・ﾂｷ 爨ｪ爭金､憫､ｼ爭財､｡" : " 爨壟､ｲ爨､爨ｾ 爨ｹ爭・);
     }
 
     @Override // core.clnTCv2M
@@ -1851,7 +1851,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Cib9uFq(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("मटीरियल", "लाइट", "व्यू", "टेक्स्ट").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爨ｮ爨游･爨ｰ爨ｿ爨ｯ爨ｲ", "爨ｲ爨ｾ爨・､・, "爨ｵ爭財､ｯ爭・, "爨游･・､歩･財､ｸ爭財､・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -1901,7 +1901,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DI7PshGiJ(int i, int i2) {
-        return i == 0 ? "कोई दोहराया गया फ़्रेम नहीं मिला।" : v9PYFr2V.ADIKda(" संभावित रेंज · ", i, " दोहराए गए फ़्रेम", i2);
+        return i == 0 ? "爨歩･金､・爨ｦ爭金､ｹ爨ｰ爨ｾ爨ｯ爨ｾ 爨伶､ｯ爨ｾ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｨ爨ｹ爭爨・爨ｮ爨ｿ爨ｲ爨ｾ爭､" : v9PYFr2V.ADIKda(" 爨ｸ爨も､ｭ爨ｾ爨ｵ爨ｿ爨､ 爨ｰ爭・､も､・ﾂｷ ", i, " 爨ｦ爭金､ｹ爨ｰ爨ｾ爨・爨伶､・爨ｫ爨ｼ爭財､ｰ爭・､ｮ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -1931,7 +1931,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DPdYBU(int i) {
-        return lwH0w.pCMOplmOO(i, "पैरामीटर ");
+        return lwH0w.pCMOplmOO(i, "爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ ");
     }
 
     @Override // core.clnTCv2M
@@ -1946,7 +1946,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DVehOvVpO(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Pro इफ़ेक्ट का उपयोग: ", str, "। एडिट करना मुफ़्त है; इसके साथ एक्सपोर्ट के लिए Pro चाहिए।");
+        return H6OWkXZ5h.VqSO4Lt("Pro 爨・､ｫ爨ｼ爭・､歩･財､・爨歩､ｾ 爨霞､ｪ爨ｯ爭金､・ ", str, "爭､ 爨鐘､｡爨ｿ爨・爨歩､ｰ爨ｨ爨ｾ 爨ｮ爭≒､ｫ爨ｼ爭財､､ 爨ｹ爭・ 爨・､ｸ爨歩･・爨ｸ爨ｾ爨･ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩･・爨ｲ爨ｿ爨・Pro 爨壟､ｾ爨ｹ爨ｿ爨鐘･､");
     }
 
     @Override // core.clnTCv2M
@@ -1957,7 +1957,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DaKZR(int i, int i2) {
-        return i + " बहुत बड़ी होने से छोड़ी गईं (" + i2 + " × " + i2 + " px से ज़्यादा)";
+        return i + " 爨ｬ爨ｹ爭≒､､ 爨ｬ爨｡爨ｼ爭 爨ｹ爭金､ｨ爭・爨ｸ爭・爨巵･金､｡爨ｼ爭 爨伶､謂､・(" + i2 + " ﾃ・" + i2 + " px 爨ｸ爭・爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ)";
     }
 
     @Override // core.clnTCv2M
@@ -2096,7 +2096,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E7vkrM5kx(int i, boolean z) {
-        return H6OWkXZ5h.qLct9R1Ik("ट्रैकिंग ", z ? "आगे" : "पीछे", " ", i, "%");
+        return H6OWkXZ5h.qLct9R1Ik("爨游･財､ｰ爭謂､歩､ｿ爨も､・", z ? "爨・､伶･・ : "爨ｪ爭爨巵･・, " ", i, "%");
     }
 
     @Override // core.clnTCv2M
@@ -2111,7 +2111,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E9aJG(int i, int i2) {
-        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, " पॉइंट") : v9PYFr2V.ADIKda(" पॉइंट · ", i, " पाथ", i2);
+        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, " 爨ｪ爭霞､・､も､・) : v9PYFr2V.ADIKda(" 爨ｪ爭霞､・､も､・ﾂｷ ", i, " 爨ｪ爨ｾ爨･", i2);
     }
 
     @Override // core.clnTCv2M
@@ -2136,7 +2136,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String EKl9N(String str) {
-        return x81uH1X.ETXmI(str, "इस फ़ोन का एन्कोडर इसे ", str, " Mbps तक सीमित करता है।");
+        return x81uH1X.ETXmI(str, "爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨歩､ｾ 爨鐘､ｨ爭財､歩･金､｡爨ｰ 爨・､ｸ爭・", str, " Mbps 爨､爨・爨ｸ爭爨ｮ爨ｿ爨､ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､");
     }
 
     @Override // core.clnTCv2M
@@ -2270,7 +2270,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String EzB2z(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर चुनी गईं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨壟･≒､ｨ爭 爨伶､謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -2431,7 +2431,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String G8oeKjbx(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("आकार रिकॉर्ड हो रहा है · ", str, " = ", str2);
+        return H6OWkXZ5h.rj2oTU("爨・､歩､ｾ爨ｰ 爨ｰ爨ｿ爨歩･霞､ｰ爭財､｡ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭・ﾂｷ ", str, " = ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -2459,7 +2459,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GRG5ciOJY(int i) {
-        return lwH0w.ADIKda(i, "स्किन वेट निकाले जा रहे हैं… ", "%");
+        return lwH0w.ADIKda(i, "爨ｸ爭財､歩､ｿ爨ｨ 爨ｵ爭・､・爨ｨ爨ｿ爨歩､ｾ爨ｲ爭・爨憫､ｾ 爨ｰ爨ｹ爭・爨ｹ爭謂､やｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -2497,7 +2497,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GsgECIv15(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " क्लिप की गई लेयर बिना क्लिपिंग के इंपोर्ट हुईं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨歩･財､ｲ爨ｿ爨ｪ 爨歩･ 爨伶､・爨ｲ爭・､ｯ爨ｰ 爨ｬ爨ｿ爨ｨ爨ｾ 爨歩･財､ｲ爨ｿ爨ｪ爨ｿ爨も､・爨歩･・爨・､も､ｪ爭金､ｰ爭財､・爨ｹ爭≒､謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -2608,7 +2608,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Hn9f5(int i, int i2) {
-        return lwH0w.AAWjF6fH("◆", i, " → ◆", i2);
+        return lwH0w.AAWjF6fH("笳・, i, " 竊・笳・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -2669,7 +2669,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String I98Im(int i) {
-        return i == 1 ? "1 पंक्ति" : v9PYFr2V.HFMOOd6dn(i, " पंक्तियाँ");
+        return i == 1 ? "1 爨ｪ爨も､歩･財､､爨ｿ" : v9PYFr2V.HFMOOd6dn(i, " 爨ｪ爨も､歩･財､､爨ｿ爨ｯ爨ｾ爨・);
     }
 
     @Override // core.clnTCv2M
@@ -2735,7 +2735,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ISKYepzJ(int i, int i2, String str) {
-        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, " प्रीसेट"), " · ", str, i2 > 0 ? lwH0w.ADIKda(i2, " · ", " Pro आइटम शामिल") : "");
+        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, " 爨ｪ爭財､ｰ爭爨ｸ爭・､・), " ﾂｷ ", str, i2 > 0 ? lwH0w.ADIKda(i2, " ﾂｷ ", " Pro 爨・､・､游､ｮ 爨ｶ爨ｾ爨ｮ爨ｿ爨ｲ") : "");
     }
 
     @Override // core.clnTCv2M
@@ -2757,7 +2757,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String IeSHm(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " सीन लाइट से रोशन। नीचे दी गई इसकी अपनी लाइट बंद हैं।");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｸ爭爨ｨ 爨ｲ爨ｾ爨・､・爨ｸ爭・爨ｰ爭金､ｶ爨ｨ爭､ 爨ｨ爭爨壟･・爨ｦ爭 爨伶､・爨・､ｸ爨歩･ 爨・､ｪ爨ｨ爭 爨ｲ爨ｾ爨・､・爨ｬ爨も､ｦ 爨ｹ爭謂､も･､");
     }
 
     @Override // core.clnTCv2M
@@ -2809,7 +2809,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Is71g(String str, String str2) {
-        return cJndfciT.qLct9R1Ik("इस डिवाइस पर नहीं: ", str, "। ", str2, " का बाकी हिस्सा फिर भी चलता है।");
+        return cJndfciT.qLct9R1Ik("爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ 爨ｨ爨ｹ爭爨・ ", str, "爭､ ", str2, " 爨歩､ｾ 爨ｬ爨ｾ爨歩･ 爨ｹ爨ｿ爨ｸ爭財､ｸ爨ｾ 爨ｫ爨ｿ爨ｰ 爨ｭ爭 爨壟､ｲ爨､爨ｾ 爨ｹ爭謂･､");
     }
 
     @Override // core.clnTCv2M
@@ -2895,7 +2895,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String JKtwh() {
         this.f6rOkeW.getClass();
-        return "No handles yet. Make them in Edit 3D → Rig → Handles.";
+        return "No handles yet. Make them in Edit 3D 竊・Rig 竊・Handles.";
     }
 
     @Override // core.clnTCv2M
@@ -2907,13 +2907,13 @@ public final class NuJAJB implements clnTCv2M {
     public final String JPg2Z1L(String str) {
         switch (str) {
             case "ambient":
-                return "हर शैडो को बराबर हल्का करता है। ज़्यादा कंट्रास्ट के लिए इसे घटाएँ।";
+                return "爨ｹ爨ｰ 爨ｶ爭謂､｡爭・爨歩･・爨ｬ爨ｰ爨ｾ爨ｬ爨ｰ 爨ｹ爨ｲ爭財､歩､ｾ 爨歩､ｰ爨､爨ｾ 爨ｹ爭謂･､ 爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨歩､も､游･財､ｰ爨ｾ爨ｸ爭財､・爨歩･・爨ｲ爨ｿ爨・爨・､ｸ爭・爨倨､游､ｾ爨鐘､≒･､";
             case "key":
-                return "सबसे तेज़ लाइट। यही चमकदार हाइलाइट और मुख्य शैडो बनाती है।";
+                return "爨ｸ爨ｬ爨ｸ爭・爨､爭・､憫､ｼ 爨ｲ爨ｾ爨・､游･､ 爨ｯ爨ｹ爭 爨壟､ｮ爨歩､ｦ爨ｾ爨ｰ 爨ｹ爨ｾ爨・､ｲ爨ｾ爨・､・爨扉､ｰ 爨ｮ爭≒､籾･財､ｯ 爨ｶ爭謂､｡爭・爨ｬ爨ｨ爨ｾ爨､爭 爨ｹ爭謂･､";
             case "rim":
-                return "पीछे से चमकती है और मॉडल के किनारों की रूपरेखा बनाती है।";
+                return "爨ｪ爭爨巵･・爨ｸ爭・爨壟､ｮ爨歩､､爭 爨ｹ爭・爨扉､ｰ 爨ｮ爭霞､｡爨ｲ 爨歩･・爨歩､ｿ爨ｨ爨ｾ爨ｰ爭金､・爨歩･ 爨ｰ爭も､ｪ爨ｰ爭・､籾､ｾ 爨ｬ爨ｨ爨ｾ爨､爭 爨ｹ爭謂･､";
             case "fill":
-                return "दूसरी तरफ़ से आने वाली नरम लाइट, ताकि शैडो काले न हों।";
+                return "爨ｦ爭も､ｸ爨ｰ爭 爨､爨ｰ爨ｫ爨ｼ 爨ｸ爭・爨・､ｨ爭・爨ｵ爨ｾ爨ｲ爭 爨ｨ爨ｰ爨ｮ 爨ｲ爨ｾ爨・､・ 爨､爨ｾ爨歩､ｿ 爨ｶ爭謂､｡爭・爨歩､ｾ爨ｲ爭・爨ｨ 爨ｹ爭金､も･､";
             default:
                 return str;
         }
@@ -3101,12 +3101,12 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String KYBRJK(int i) {
-        return lwH0w.ADIKda(i, "इस फ़ाइल के ", " आइटम यह वर्ज़न इस्तेमाल नहीं कर सकता");
+        return lwH0w.ADIKda(i, "爨・､ｸ 爨ｫ爨ｼ爨ｾ爨・､ｲ 爨歩･・", " 爨・､・､游､ｮ 爨ｯ爨ｹ 爨ｵ爨ｰ爭財､憫､ｼ爨ｨ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨ｨ爨ｹ爭爨・爨歩､ｰ 爨ｸ爨歩､､爨ｾ");
     }
 
     @Override // core.clnTCv2M
     public final String KYmEY(String str) {
-        return H6OWkXZ5h.VqSO4Lt("“", str, "” हटाएँ?");
+        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・爨ｹ爨游､ｾ爨鐘､・");
     }
 
     @Override // core.clnTCv2M
@@ -3139,7 +3139,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String KjEUYn(String str) {
         str.getClass();
-        return "किसके लिए: ".concat(str);
+        return "爨歩､ｿ爨ｸ爨歩･・爨ｲ爨ｿ爨・ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3229,7 +3229,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String LZj9Mk(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " Pro इफ़ेक्ट");
+        return v9PYFr2V.HFMOOd6dn(i, " Pro 爨・､ｫ爨ｼ爭・､歩･財､・);
     }
 
     @Override // core.clnTCv2M
@@ -3269,7 +3269,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String LjzdkTaiR(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर का ग्रुप बना");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨歩､ｾ 爨伶･財､ｰ爭≒､ｪ 爨ｬ爨ｨ爨ｾ");
     }
 
     @Override // core.clnTCv2M
@@ -3307,19 +3307,19 @@ public final class NuJAJB implements clnTCv2M {
         jkjpnh.getClass();
         switch (A84vSgB3.f6rOkeW[jkjpnh.ordinal()]) {
             case 1:
-                return "कोई नहीं";
+                return "爨歩･金､・爨ｨ爨ｹ爭爨・;
             case 2:
-                return "जोड़ें";
+                return "爨憫･金､｡爨ｼ爭・､・;
             case 3:
-                return "घटाएँ";
+                return "爨倨､游､ｾ爨鐘､・;
             case 4:
-                return "इंटरसेक्ट";
+                return "爨・､も､游､ｰ爨ｸ爭・､歩･財､・;
             case 5:
-                return "लाइटन";
+                return "爨ｲ爨ｾ爨・､游､ｨ";
             case 6:
-                return "डार्कन";
+                return "爨｡爨ｾ爨ｰ爭財､歩､ｨ";
             case 7:
-                return "डिफ़रेंस";
+                return "爨｡爨ｿ爨ｫ爨ｼ爨ｰ爭・､も､ｸ";
             default:
                 hLre3N.ADIKda();
                 return null;
@@ -3424,7 +3424,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MPSftFi5(String str) {
-        return str.concat(" टेक्स्ट लेयर नहीं है");
+        return str.concat(" 爨游･・､歩･財､ｸ爭財､・爨ｲ爭・､ｯ爨ｰ 爨ｨ爨ｹ爭爨・爨ｹ爭・);
     }
 
     @Override // core.clnTCv2M
@@ -3434,7 +3434,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MaUFXo(int i) {
-        return lwH0w.ADIKda(i, "क्लिप का ", "% सॉल्व हुआ — इसके बाहर कैमरा स्थिर रहता है");
+        return lwH0w.ADIKda(i, "爨歩･財､ｲ爨ｿ爨ｪ 爨歩､ｾ ", "% 爨ｸ爭霞､ｲ爭財､ｵ 爨ｹ爭≒､・窶・爨・､ｸ爨歩･・爨ｬ爨ｾ爨ｹ爨ｰ 爨歩･謂､ｮ爨ｰ爨ｾ 爨ｸ爭財､･爨ｿ爨ｰ 爨ｰ爨ｹ爨､爨ｾ 爨ｹ爭・);
     }
 
     @Override // core.clnTCv2M
@@ -3475,7 +3475,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MlwePZr(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " फ़ोल्डर ग्रुप बन गए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｫ爨ｼ爭金､ｲ爭財､｡爨ｰ 爨伶･財､ｰ爭≒､ｪ 爨ｬ爨ｨ 爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -3496,7 +3496,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String N9K9Osmg(String str) {
-        return "अभी समर्थित नहीं: ".concat(str);
+        return "爨・､ｭ爭 爨ｸ爨ｮ爨ｰ爭財､･爨ｿ爨､ 爨ｨ爨ｹ爭爨・ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3582,7 +3582,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String NmW8EW(String str) {
         str.getClass();
-        return str.equals("camera") ? "व्यू के साथ रहें" : "मॉडल के साथ घूमें";
+        return str.equals("camera") ? "爨ｵ爭財､ｯ爭・爨歩･・爨ｸ爨ｾ爨･ 爨ｰ爨ｹ爭・､・ : "爨ｮ爭霞､｡爨ｲ 爨歩･・爨ｸ爨ｾ爨･ 爨倨･も､ｮ爭・､・;
     }
 
     @Override // core.clnTCv2M
@@ -3656,8 +3656,8 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String O2mmy7(int i) {
-        Object obj = "जोड़ें";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("जोड़ें", "घटाएँ", "स्मूद");
+        Object obj = "爨憫･金､｡爨ｼ爭・､・;
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("爨憫･金､｡爨ｼ爭・､・, "爨倨､游､ｾ爨鐘､・, "爨ｸ爭財､ｮ爭も､ｦ");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -3706,15 +3706,15 @@ public final class NuJAJB implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "EXIT":
-                return "एग्ज़िट";
+                return "爨鐘､伶･財､憫､ｼ爨ｿ爨・;
             case "SPIN":
-                return "घुमाएँ";
+                return "爨倨･≒､ｮ爨ｾ爨鐘､・;
             case "ENTER":
-                return "एंट्री";
+                return "爨鐘､も､游･財､ｰ爭";
             case "FLOAT":
-                return "तैरना";
+                return "爨､爭謂､ｰ爨ｨ爨ｾ";
             case "ORBIT":
-                return "परिक्रमा";
+                return "爨ｪ爨ｰ爨ｿ爨歩･財､ｰ爨ｮ爨ｾ";
             default:
                 return str;
         }
@@ -3753,7 +3753,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String OPkSpYt(int i) {
-        return lwH0w.pCMOplmOO(i + 1, "मटीरियल ");
+        return lwH0w.pCMOplmOO(i + 1, "爨ｮ爨游･爨ｰ爨ｿ爨ｯ爨ｲ ");
     }
 
     @Override // core.clnTCv2M
@@ -3773,7 +3773,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Occ3s(int i) {
-        return H6OWkXZ5h.LyrUgTu(i, " ", i == 1 ? "फ़ाइल शामिल नहीं हो सकी, क्योंकि वह अब इस फ़ोन में नहीं है" : "फ़ाइलें शामिल नहीं हो सकीं, क्योंकि वे अब इस फ़ोन में नहीं हैं");
+        return H6OWkXZ5h.LyrUgTu(i, " ", i == 1 ? "爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｶ爨ｾ爨ｮ爨ｿ爨ｲ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩･, 爨歩･財､ｯ爭金､も､歩､ｿ 爨ｵ爨ｹ 爨・､ｬ 爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨ｮ爭・､・爨ｨ爨ｹ爭爨・爨ｹ爭・ : "爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・爨ｶ爨ｾ爨ｮ爨ｿ爨ｲ 爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩･爨・ 爨歩･財､ｯ爭金､も､歩､ｿ 爨ｵ爭・爨・､ｬ 爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨ｮ爭・､・爨ｨ爨ｹ爭爨・爨ｹ爭謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -3862,7 +3862,7 @@ public final class NuJAJB implements clnTCv2M {
     public final String Ovbds(String str) {
         str.getClass();
         this.f6rOkeW.getClass();
-        return "Physics · ".concat(str);
+        return "Physics ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3888,7 +3888,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String P7xmDpJpu(int i) {
-        return lwH0w.pCMOplmOO(i + 1, "क्लिप ");
+        return lwH0w.pCMOplmOO(i + 1, "爨歩･財､ｲ爨ｿ爨ｪ ");
     }
 
     @Override // core.clnTCv2M
@@ -3939,7 +3939,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String PbssQT(int i) {
-        return lwH0w.ADIKda(i, "एक्सपोर्ट के लिए विज्ञापन देखें · आज ", " बाकी");
+        return lwH0w.ADIKda(i, "爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨歩･・爨ｲ爨ｿ爨・爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨ｦ爭・､籾･・､・ﾂｷ 爨・､・", " 爨ｬ爨ｾ爨歩･");
     }
 
     @Override // core.clnTCv2M
@@ -3980,12 +3980,12 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Pndr9Bgd(int i) {
-        return lwH0w.ADIKda(i, "पेस्ट (", ")");
+        return lwH0w.ADIKda(i, "爨ｪ爭・､ｸ爭財､・(", ")");
     }
 
     @Override // core.clnTCv2M
     public final String PoYmn8(int i) {
-        return lwH0w.ADIKda(i, "स्टेबलाइज़ · ऑटो-स्केल ", "%");
+        return lwH0w.ADIKda(i, "爨ｸ爭財､游･・､ｬ爨ｲ爨ｾ爨・､憫､ｼ ﾂｷ 爨隊､游･・爨ｸ爭財､歩･・､ｲ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4024,27 +4024,27 @@ public final class NuJAJB implements clnTCv2M {
                 return str;
             case -892145000:
                 if (str.equals("ambient")) {
-                    return "कुल रोशनी";
+                    return "爨歩･≒､ｲ 爨ｰ爭金､ｶ爨ｨ爭";
                 }
                 return str;
             case -85904877:
                 if (str.equals("environment")) {
-                    return "रिफ़्लेक्शन इमेज";
+                    return "爨ｰ爨ｿ爨ｫ爨ｼ爭財､ｲ爭・､歩･財､ｶ爨ｨ 爨・､ｮ爭・､・;
                 }
                 return str;
             case 106079:
                 if (str.equals("key")) {
-                    return "मुख्य लाइट";
+                    return "爨ｮ爭≒､籾･財､ｯ 爨ｲ爨ｾ爨・､・;
                 }
                 return str;
             case 112918:
                 if (str.equals("rim")) {
-                    return "बैक लाइट";
+                    return "爨ｬ爭謂､・爨ｲ爨ｾ爨・､・;
                 }
                 return str;
             case 3143043:
                 if (str.equals("fill")) {
-                    return "फ़िल लाइट";
+                    return "爨ｫ爨ｼ爨ｿ爨ｲ 爨ｲ爨ｾ爨・､・;
                 }
                 return str;
             default:
@@ -4083,17 +4083,17 @@ public final class NuJAJB implements clnTCv2M {
         str.getClass();
         switch (str.hashCode()) {
             case -2024427263:
-                return !str.equals("MEMORY") ? "ये मॉर्फ़ नहीं चल सकते। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।" : "मॉर्फ़ चलाने के लिए ग्राफ़िक्स मेमोरी काफ़ी नहीं है। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।";
+                return !str.equals("MEMORY") ? "爨ｯ爭・爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｨ爨ｹ爭爨・爨壟､ｲ 爨ｸ爨歩､､爭・･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､" : "爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨壟､ｲ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨伶･財､ｰ爨ｾ爨ｫ爨ｼ爨ｿ爨歩･財､ｸ 爨ｮ爭・､ｮ爭金､ｰ爭 爨歩､ｾ爨ｫ爨ｼ爭 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､";
             case -1368935344:
-                return !str.equals("TOO_LARGE") ? "ये मॉर्फ़ नहीं चल सकते। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।" : "ये मॉर्फ़ इस डिवाइस पर चलाने के लिए बहुत बड़े हैं। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।";
+                return !str.equals("TOO_LARGE") ? "爨ｯ爭・爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｨ爨ｹ爭爨・爨壟､ｲ 爨ｸ爨歩､､爭・･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､" : "爨ｯ爭・爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ 爨壟､ｲ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨ｬ爨ｹ爭≒､､ 爨ｬ爨｡爨ｼ爭・爨ｹ爭謂､も･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､";
             case -909445897:
-                return !str.equals("MANUAL_RIG") ? "ये मॉर्फ़ नहीं चल सकते। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।" : "मॉर्फ़ इस मैन्युअल रिग के साथ नहीं चल सकते। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।";
+                return !str.equals("MANUAL_RIG") ? "爨ｯ爭・爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｨ爨ｹ爭爨・爨壟､ｲ 爨ｸ爨歩､､爭・･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､" : "爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨・､ｸ 爨ｮ爭謂､ｨ爭財､ｯ爭≒､・､ｲ 爨ｰ爨ｿ爨・爨歩･・爨ｸ爨ｾ爨･ 爨ｨ爨ｹ爭爨・爨壟､ｲ 爨ｸ爨歩､､爭・･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､";
             case 68932:
-                return !str.equals("ES2") ? "ये मॉर्फ़ नहीं चल सकते। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।" : "इस फ़ोन का ग्राफ़िक्स मॉर्फ़ नहीं चला सकता। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।";
+                return !str.equals("ES2") ? "爨ｯ爭・爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｨ爨ｹ爭爨・爨壟､ｲ 爨ｸ爨歩､､爭・･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､" : "爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨歩､ｾ 爨伶･財､ｰ爨ｾ爨ｫ爨ｼ爨ｿ爨歩･財､ｸ 爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｨ爨ｹ爭爨・爨壟､ｲ爨ｾ 爨ｸ爨歩､､爨ｾ爭､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､";
             case 70796:
-                return !str.equals("GPU") ? "ये मॉर्फ़ नहीं चल सकते। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।" : "मॉर्फ़ चलाने के लिए ग्राफ़िक्स मेमोरी काफ़ी नहीं है। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।";
+                return !str.equals("GPU") ? "爨ｯ爭・爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｨ爨ｹ爭爨・爨壟､ｲ 爨ｸ爨歩､､爭・･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､" : "爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨壟､ｲ爨ｾ爨ｨ爭・爨歩･・爨ｲ爨ｿ爨・爨伶･財､ｰ爨ｾ爨ｫ爨ｼ爨ｿ爨歩･財､ｸ 爨ｮ爭・､ｮ爭金､ｰ爭 爨歩､ｾ爨ｫ爨ｼ爭 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､";
             default:
-                return "ये मॉर्फ़ नहीं चल सकते। मॉडल अपना इंपोर्ट किया हुआ आकार रखता है।";
+                return "爨ｯ爭・爨ｮ爭霞､ｰ爭財､ｫ爨ｼ 爨ｨ爨ｹ爭爨・爨壟､ｲ 爨ｸ爨歩､､爭・･､ 爨ｮ爭霞､｡爨ｲ 爨・､ｪ爨ｨ爨ｾ 爨・､も､ｪ爭金､ｰ爭財､・爨歩､ｿ爨ｯ爨ｾ 爨ｹ爭≒､・爨・､歩､ｾ爨ｰ 爨ｰ爨籾､､爨ｾ 爨ｹ爭謂･､";
         }
     }
 
@@ -4104,7 +4104,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QEqajtNvz(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर पर आकार सहेजा गया");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨・､歩､ｾ爨ｰ 爨ｸ爨ｹ爭・､憫､ｾ 爨伶､ｯ爨ｾ");
     }
 
     @Override // core.clnTCv2M
@@ -4147,7 +4147,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String QVEUB(float f) {
         int i = (int) f;
-        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "×");
+        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "ﾃ・);
     }
 
     @Override // core.clnTCv2M
@@ -4197,7 +4197,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QhCrI(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " डिलीट करें और दोबारा सॉल्व करें");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨｡爨ｿ爨ｲ爭爨・爨歩､ｰ爭・､・爨扉､ｰ 爨ｦ爭金､ｬ爨ｾ爨ｰ爨ｾ 爨ｸ爭霞､ｲ爭財､ｵ 爨歩､ｰ爭・､・);
     }
 
     @Override // core.clnTCv2M
@@ -4217,11 +4217,11 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qt5omzVZV(int i, int i2) {
-        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("इस फ़ोन का वीडियो एनकोडर ", "×", i, " तक सपोर्ट करता है — फ़ाइल ", i2);
+        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨歩､ｾ 爨ｵ爭爨｡爨ｿ爨ｯ爭・爨鐘､ｨ爨歩･金､｡爨ｰ ", "ﾃ・, i, " 爨､爨・爨ｸ爨ｪ爭金､ｰ爭財､・爨歩､ｰ爨､爨ｾ 爨ｹ爭・窶・爨ｫ爨ｼ爨ｾ爨・､ｲ ", i2);
         sbQLct9R1Ik.append(i);
-        sbQLct9R1Ik.append("×");
+        sbQLct9R1Ik.append("ﾃ・);
         sbQLct9R1Ik.append(i2);
-        sbQLct9R1Ik.append(" की होगी।");
+        sbQLct9R1Ik.append(" 爨歩･ 爨ｹ爭金､伶･爭､");
         return sbQLct9R1Ik.toString();
     }
 
@@ -4232,7 +4232,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qu9x6R(int i) {
-        return lwH0w.ADIKda(i, "प्रीसेट सेव करें (", ")");
+        return lwH0w.ADIKda(i, "爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｸ爭・､ｵ 爨歩､ｰ爭・､・(", ")");
     }
 
     @Override // core.clnTCv2M
@@ -4363,11 +4363,11 @@ public final class NuJAJB implements clnTCv2M {
             case "matcap":
                 return "Matcap";
             case "toon":
-                return "टून";
+                return "爨游･も､ｨ";
             case "unlit":
-                return "फ़्लैट";
+                return "爨ｫ爨ｼ爭財､ｲ爭謂､・;
             case "standard":
-                return "रियलिस्टिक";
+                return "爨ｰ爨ｿ爨ｯ爨ｲ爨ｿ爨ｸ爭財､游､ｿ爨・;
             default:
                 return str;
         }
@@ -4410,7 +4410,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String RrZNvaJgJ(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ");
     }
 
     @Override // core.clnTCv2M
@@ -4430,7 +4430,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String RuFVU(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("पर्सपेक्टिव", "सामने", "पीछे", "बाएँ", "दाएँ", "ऊपर", "नीचे").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爨ｪ爨ｰ爭財､ｸ爨ｪ爭・､歩･財､游､ｿ爨ｵ", "爨ｸ爨ｾ爨ｮ爨ｨ爭・, "爨ｪ爭爨巵･・, "爨ｬ爨ｾ爨鐘､・, "爨ｦ爨ｾ爨鐘､・, "爨癌､ｪ爨ｰ", "爨ｨ爭爨壟･・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -4476,7 +4476,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String SELLX(String str) {
-        return str.concat(" पर आज़माएँ");
+        return str.concat(" 爨ｪ爨ｰ 爨・､憫､ｼ爨ｮ爨ｾ爨鐘､・);
     }
 
     @Override // core.clnTCv2M
@@ -4488,13 +4488,13 @@ public final class NuJAJB implements clnTCv2M {
     public final String SIXNFp(String str) {
         switch (str) {
             case "toon":
-                return "टून";
+                return "爨游･も､ｨ";
             case "matte":
-                return "मैट";
+                return "爨ｮ爭謂､・;
             case "metal":
-                return "मेटल";
+                return "爨ｮ爭・､游､ｲ";
             case "unlit":
-                return "फ़्लैट";
+                return "爨ｫ爨ｼ爭財､ｲ爭謂､・;
             default:
                 return str;
         }
@@ -4512,7 +4512,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String SPBvN2(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " क्लिपिंग मास्क मिलाए गए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨歩･財､ｲ爨ｿ爨ｪ爨ｿ爨も､・爨ｮ爨ｾ爨ｸ爭財､・爨ｮ爨ｿ爨ｲ爨ｾ爨・爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -4651,7 +4651,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String T7yOJhhY(String str) {
-        return x81uH1X.ETXmI(str, "फ़ॉन्ट “", str, "” इंस्टॉल नहीं है। डिफ़ॉल्ट फ़ॉन्ट इस्तेमाल होगा।");
+        return x81uH1X.ETXmI(str, "爨ｫ爨ｼ爭霞､ｨ爭財､・窶・, str, "窶・爨・､も､ｸ爭財､游･霞､ｲ 爨ｨ爨ｹ爭爨・爨ｹ爭謂･､ 爨｡爨ｿ爨ｫ爨ｼ爭霞､ｲ爭財､・爨ｫ爨ｼ爭霞､ｨ爭財､・爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨ｹ爭金､伶､ｾ爭､");
     }
 
     @Override // core.clnTCv2M
@@ -4677,7 +4677,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String TFGZk(String str, float f) {
         str.getClass();
-        return v9PYFr2V.ETXmI(str, " · ", YjBKwjV(f));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", YjBKwjV(f));
     }
 
     @Override // core.clnTCv2M
@@ -4728,7 +4728,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String TsMot6ozX(String str) {
-        return x81uH1X.ETXmI(str, "मीडिया बदलकर ", str, " किया गया");
+        return x81uH1X.ETXmI(str, "爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨ｬ爨ｦ爨ｲ爨歩､ｰ ", str, " 爨歩､ｿ爨ｯ爨ｾ 爨伶､ｯ爨ｾ");
     }
 
     @Override // core.clnTCv2M
@@ -4817,7 +4817,7 @@ public final class NuJAJB implements clnTCv2M {
     public final String UNR1D(String str, String str2) {
         str.getClass();
         str2.getClass();
-        return str + " को " + str2 + " पर लगाया गया";
+        return str + " 爨歩･・" + str2 + " 爨ｪ爨ｰ 爨ｲ爨伶､ｾ爨ｯ爨ｾ 爨伶､ｯ爨ｾ";
     }
 
     @Override // core.clnTCv2M
@@ -4847,7 +4847,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UX4QT(boolean z) {
-        return z ? "चालू" : "बंद";
+        return z ? "爨壟､ｾ爨ｲ爭・ : "爨ｬ爨も､ｦ";
     }
 
     @Override // core.clnTCv2M
@@ -4868,7 +4868,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ud7FOmK(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " दिन का मुफ़्त ट्रायल शुरू करें");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｦ爨ｿ爨ｨ 爨歩､ｾ 爨ｮ爭≒､ｫ爨ｼ爭財､､ 爨游･財､ｰ爨ｾ爨ｯ爨ｲ 爨ｶ爭≒､ｰ爭・爨歩､ｰ爭・､・);
     }
 
     @Override // core.clnTCv2M
@@ -4893,7 +4893,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UkA3C7b(int i) {
-        return lwH0w.ADIKda(i, "फ़ुटेज का विश्लेषण हो रहा है… ", "%");
+        return lwH0w.ADIKda(i, "爨ｫ爨ｼ爭≒､游･・､・爨歩､ｾ 爨ｵ爨ｿ爨ｶ爭財､ｲ爭・､ｷ爨｣ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4903,13 +4903,13 @@ public final class NuJAJB implements clnTCv2M {
         if (iHashCode != -1957365727) {
             if (iHashCode != 2359020) {
                 if (iHashCode == 63285297 && str.equals("BLEND")) {
-                    return "पारदर्शी";
+                    return "爨ｪ爨ｾ爨ｰ爨ｦ爨ｰ爭財､ｶ爭";
                 }
             } else if (str.equals("MASK")) {
-                return "कटआउट";
+                return "爨歩､游､・､霞､・;
             }
         } else if (str.equals("OPAQUE")) {
-            return "अपारदर्शी";
+            return "爨・､ｪ爨ｾ爨ｰ爨ｦ爨ｰ爭財､ｶ爭";
         }
         return str;
     }
@@ -4932,12 +4932,12 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UsdDl(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर पेस्ट हुईं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨ｪ爭・､ｸ爭財､・爨ｹ爭≒､謂､・);
     }
 
     @Override // core.clnTCv2M
     public final String Uu0YF(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " प्रीसेट जोड़े गए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｪ爭財､ｰ爭爨ｸ爭・､・爨憫･金､｡爨ｼ爭・爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -4998,7 +4998,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String V6BxoNN8m(String str) {
         str.getClass();
-        return str.concat(" से बाहर निकाली गई");
+        return str.concat(" 爨ｸ爭・爨ｬ爨ｾ爨ｹ爨ｰ 爨ｨ爨ｿ爨歩､ｾ爨ｲ爭 爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -5025,7 +5025,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String VEUll6t1(String str, String str2) {
         str2.getClass();
-        return str2 + " पर " + str + " छोड़ा गया";
+        return str2 + " 爨ｪ爨ｰ " + str + " 爨巵･金､｡爨ｼ爨ｾ 爨伶､ｯ爨ｾ";
     }
 
     @Override // core.clnTCv2M
@@ -5139,12 +5139,12 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String VnaAqpU(int i) {
-        return lwH0w.pCMOplmOO(i, "मास्क ");
+        return lwH0w.pCMOplmOO(i, "爨ｮ爨ｾ爨ｸ爭財､・");
     }
 
     @Override // core.clnTCv2M
     public final String VpEmFpT(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " दिन मुफ़्त");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｦ爨ｿ爨ｨ 爨ｮ爭≒､ｫ爨ｼ爭財､､");
     }
 
     @Override // core.clnTCv2M
@@ -5226,7 +5226,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WGSxmQ(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर इंपोर्ट हुईं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨・､も､ｪ爭金､ｰ爭財､・爨ｹ爭≒､謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -5251,7 +5251,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WNnHyU(int i, int i2) {
-        return lwH0w.yzolvGg("PSD कैनवस (", " × ", i, ") कंपोज़िशन से बड़ा है, इसलिए फ़्रेम से बाहर तक फैला है।", i2);
+        return lwH0w.yzolvGg("PSD 爨歩･謂､ｨ爨ｵ爨ｸ (", " ﾃ・", i, ") 爨歩､も､ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ 爨ｸ爭・爨ｬ爨｡爨ｼ爨ｾ 爨ｹ爭・ 爨・､ｸ爨ｲ爨ｿ爨・爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｸ爭・爨ｬ爨ｾ爨ｹ爨ｰ 爨､爨・爨ｫ爭謂､ｲ爨ｾ 爨ｹ爭謂･､", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5288,7 +5288,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String WcJQ8TJs(String str, String str2) {
         str2.getClass();
-        return str + " प्रति " + str2 + "। रद्द किए जाने तक अपने-आप रीन्यू होता है। Google Play में कभी भी रद्द करें।";
+        return str + " 爨ｪ爭財､ｰ爨､爨ｿ " + str2 + "爭､ 爨ｰ爨ｦ爭財､ｦ 爨歩､ｿ爨・爨憫､ｾ爨ｨ爭・爨､爨・爨・､ｪ爨ｨ爭・爨・､ｪ 爨ｰ爭爨ｨ爭財､ｯ爭・爨ｹ爭金､､爨ｾ 爨ｹ爭謂･､ Google Play 爨ｮ爭・､・爨歩､ｭ爭 爨ｭ爭 爨ｰ爨ｦ爭財､ｦ 爨歩､ｰ爭・､も･､";
     }
 
     @Override // core.clnTCv2M
@@ -5309,7 +5309,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Whm4qt(int i) {
-        return lwH0w.ADIKda(i, "कैमरा सॉल्व हो रहा है… ", "%");
+        return lwH0w.ADIKda(i, "爨歩･謂､ｮ爨ｰ爨ｾ 爨ｸ爭霞､ｲ爭財､ｵ 爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -5390,7 +5390,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String XUKoRHI(int i, int i2) {
-        return lwH0w.yzolvGg("कंपोज़िशन ", " × ", i, " px की है", i2);
+        return lwH0w.yzolvGg("爨歩､も､ｪ爭金､憫､ｼ爨ｿ爨ｶ爨ｨ ", " ﾃ・", i, " px 爨歩･ 爨ｹ爭・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -5471,7 +5471,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Y9dQek(int i) {
-        return lwH0w.pCMOplmOO(i, "पंक्ति ");
+        return lwH0w.pCMOplmOO(i, "爨ｪ爨も､歩･財､､爨ｿ ");
     }
 
     @Override // core.clnTCv2M
@@ -5482,13 +5482,13 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String YGS7NA(String str) {
         str.getClass();
-        return str.concat(" से");
+        return str.concat(" 爨ｸ爭・);
     }
 
     @Override // core.clnTCv2M
     public final String YHKDZ(String str) {
         str.getClass();
-        return str.concat(" में खोलें");
+        return str.concat(" 爨ｮ爭・､・爨籾･金､ｲ爭・､・);
     }
 
     @Override // core.clnTCv2M
@@ -5698,7 +5698,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ze6oUn(String str) {
-        return H6OWkXZ5h.VqSO4Lt("“", str, "” अपडेट हुआ");
+        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・爨・､ｪ爨｡爭・､・爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
@@ -5708,7 +5708,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ZgcfN(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " एनिमेशन कॉपी हुए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨歩･霞､ｪ爭 爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
@@ -5794,7 +5794,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String aAVitH(String str) {
-        return str.concat(" से.");
+        return str.concat(" 爨ｸ爭・");
     }
 
     @Override // core.clnTCv2M
@@ -5880,23 +5880,23 @@ public final class NuJAJB implements clnTCv2M {
             if (iHashCode != 98) {
                 if (iHashCode != 103) {
                     if (iHashCode == 114 && str.equals("r")) {
-                        return "लाल";
+                        return "爨ｲ爨ｾ爨ｲ";
                     }
                 } else if (str.equals("g")) {
-                    return "हरा";
+                    return "爨ｹ爨ｰ爨ｾ";
                 }
             } else if (str.equals("b")) {
-                return "नीला";
+                return "爨ｨ爭爨ｲ爨ｾ";
             }
         } else if (str.equals("a")) {
-            return "अल्फ़ा";
+            return "爨・､ｲ爭財､ｫ爨ｼ爨ｾ";
         }
         return str;
     }
 
     @Override // core.clnTCv2M
     public final String aaN98VJ(int i) {
-        return i > 0 ? W2CfFaub(i).concat(" पेस्ट करें") : "कीफ़्रेम पेस्ट करें";
+        return i > 0 ? W2CfFaub(i).concat(" 爨ｪ爭・､ｸ爭財､・爨歩､ｰ爭・､・) : "爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｪ爭・､ｸ爭財､・爨歩､ｰ爭・､・;
     }
 
     @Override // core.clnTCv2M
@@ -5912,7 +5912,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String adWAG(String str, String str2) {
         str.getClass();
-        return str2 + " में " + str + " नहीं";
+        return str2 + " 爨ｮ爭・､・" + str + " 爨ｨ爨ｹ爭爨・;
     }
 
     @Override // core.clnTCv2M
@@ -5955,9 +5955,9 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String b13inq7n(int i, Integer num) {
         if (num == null) {
-            return lwH0w.ADIKda(i, "अधिकतम स्केल ", "% पहुँच गया — कुछ झटके बचे रहेंगे। अधिकतम स्केल बढ़ाएँ, या स्मूद मोशन या किनारे दिखाएँ चुनें।");
+            return lwH0w.ADIKda(i, "爨・､ｧ爨ｿ爨歩､､爨ｮ 爨ｸ爭財､歩･・､ｲ ", "% 爨ｪ爨ｹ爭≒､≒､・爨伶､ｯ爨ｾ 窶・爨歩･≒､・爨杳､游､歩･・爨ｬ爨壟･・爨ｰ爨ｹ爭・､も､伶･・･､ 爨・､ｧ爨ｿ爨歩､､爨ｮ 爨ｸ爭財､歩･・､ｲ 爨ｬ爨｢爨ｼ爨ｾ爨鐘､・ 爨ｯ爨ｾ 爨ｸ爭財､ｮ爭も､ｦ 爨ｮ爭金､ｶ爨ｨ 爨ｯ爨ｾ 爨歩､ｿ爨ｨ爨ｾ爨ｰ爭・爨ｦ爨ｿ爨籾､ｾ爨鐘､・爨壟･≒､ｨ爭・､も･､");
         }
-        return "अधिकतम स्केल " + i + "% पहुँच गया — पूरी स्थिरता के लिए " + num + "% चाहिए। कुछ झटके बचे रहेंगे; अधिकतम स्केल बढ़ाएँ, या स्मूद मोशन या किनारे दिखाएँ चुनें।";
+        return "爨・､ｧ爨ｿ爨歩､､爨ｮ 爨ｸ爭財､歩･・､ｲ " + i + "% 爨ｪ爨ｹ爭≒､≒､・爨伶､ｯ爨ｾ 窶・爨ｪ爭も､ｰ爭 爨ｸ爭財､･爨ｿ爨ｰ爨､爨ｾ 爨歩･・爨ｲ爨ｿ爨・" + num + "% 爨壟､ｾ爨ｹ爨ｿ爨鐘･､ 爨歩･≒､・爨杳､游､歩･・爨ｬ爨壟･・爨ｰ爨ｹ爭・､も､伶･・ 爨・､ｧ爨ｿ爨歩､､爨ｮ 爨ｸ爭財､歩･・､ｲ 爨ｬ爨｢爨ｼ爨ｾ爨鐘､・ 爨ｯ爨ｾ 爨ｸ爭財､ｮ爭も､ｦ 爨ｮ爭金､ｶ爨ｨ 爨ｯ爨ｾ 爨歩､ｿ爨ｨ爨ｾ爨ｰ爭・爨ｦ爨ｿ爨籾､ｾ爨鐘､・爨壟･≒､ｨ爭・､も･､";
     }
 
     @Override // core.clnTCv2M
@@ -5981,13 +5981,13 @@ public final class NuJAJB implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "chrome":
-                return "क्रोम";
+                return "爨歩･財､ｰ爭金､ｮ";
             case "clay":
-                return "क्ले";
+                return "爨歩･財､ｲ爭・;
             case "jade":
-                return "जेड";
+                return "爨憫･・､｡";
             case "toon":
-                return "टून";
+                return "爨游･も､ｨ";
             default:
                 return str;
         }
@@ -5998,13 +5998,13 @@ public final class NuJAJB implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "UNSUPPORTED":
-                return "यह शेप यहाँ अपने सोर्स को फ़ॉलो नहीं कर सकता, इसलिए आख़िरी शेप रखा गया है।";
+                return "爨ｯ爨ｹ 爨ｶ爭・､ｪ 爨ｯ爨ｹ爨ｾ爨・爨・､ｪ爨ｨ爭・爨ｸ爭金､ｰ爭財､ｸ 爨歩･・爨ｫ爨ｼ爭霞､ｲ爭・爨ｨ爨ｹ爭爨・爨歩､ｰ 爨ｸ爨歩､､爨ｾ, 爨・､ｸ爨ｲ爨ｿ爨・爨・､籾､ｼ爨ｿ爨ｰ爭 爨ｶ爭・､ｪ 爨ｰ爨籾､ｾ 爨伶､ｯ爨ｾ 爨ｹ爭謂･､";
             case "PREVIEW_MAY_LAG":
-                return "यह आउटलाइन बहुत बारीक है: बदलते समय प्रीव्यू में लैग आ सकता है। प्री-रेंडर और एक्सपोर्ट सटीक रहते हैं।";
+                return "爨ｯ爨ｹ 爨・､霞､游､ｲ爨ｾ爨・､ｨ 爨ｬ爨ｹ爭≒､､ 爨ｬ爨ｾ爨ｰ爭爨・爨ｹ爭・ 爨ｬ爨ｦ爨ｲ爨､爭・爨ｸ爨ｮ爨ｯ 爨ｪ爭財､ｰ爭爨ｵ爭財､ｯ爭・爨ｮ爭・､・爨ｲ爭謂､・爨・爨ｸ爨歩､､爨ｾ 爨ｹ爭謂･､ 爨ｪ爭財､ｰ爭-爨ｰ爭・､も､｡爨ｰ 爨扉､ｰ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・爨ｸ爨游･爨・爨ｰ爨ｹ爨､爭・爨ｹ爭謂､も･､";
             case "INVALID_SOURCE":
-                return "2D सोर्स में यहाँ कोई बंद फ़िल या दिखने वाला स्ट्रोक नहीं है, इसलिए आख़िरी शेप रखा गया है।";
+                return "2D 爨ｸ爭金､ｰ爭財､ｸ 爨ｮ爭・､・爨ｯ爨ｹ爨ｾ爨・爨歩･金､・爨ｬ爨も､ｦ 爨ｫ爨ｼ爨ｿ爨ｲ 爨ｯ爨ｾ 爨ｦ爨ｿ爨籾､ｨ爭・爨ｵ爨ｾ爨ｲ爨ｾ 爨ｸ爭財､游･財､ｰ爭金､・爨ｨ爨ｹ爭爨・爨ｹ爭・ 爨・､ｸ爨ｲ爨ｿ爨・爨・､籾､ｼ爨ｿ爨ｰ爭 爨ｶ爭・､ｪ 爨ｰ爨籾､ｾ 爨伶､ｯ爨ｾ 爨ｹ爭謂･､";
             case "RIG_LOCKED":
-                return "जब तक इस शेप में मैन्युअल रिग है, फ़ॉलो करना रुका हुआ है।";
+                return "爨憫､ｬ 爨､爨・爨・､ｸ 爨ｶ爭・､ｪ 爨ｮ爭・､・爨ｮ爭謂､ｨ爭財､ｯ爭≒､・､ｲ 爨ｰ爨ｿ爨・爨ｹ爭・ 爨ｫ爨ｼ爭霞､ｲ爭・爨歩､ｰ爨ｨ爨ｾ 爨ｰ爭≒､歩､ｾ 爨ｹ爭≒､・爨ｹ爭謂･､";
             default:
                 return null;
         }
@@ -6017,7 +6017,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bBYynVQU0(int i, String str, String str2) {
-        return str + "–" + str2 + "s · " + i + " दोहराए";
+        return str + "窶・ + str2 + "s ﾂｷ " + i + " 爨ｦ爭金､ｹ爨ｰ爨ｾ爨・;
     }
 
     @Override // core.clnTCv2M
@@ -6064,7 +6064,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String bJs3AND(String str) {
         str.getClass();
-        return "पॉइंट से: ".concat(str);
+        return "爨ｪ爭霞､・､も､・爨ｸ爭・ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -6110,12 +6110,12 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bb8rji(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर स्टाइल इफ़ेक्ट के रूप में जोड़ी गईं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨ｸ爭財､游､ｾ爨・､ｲ 爨・､ｫ爨ｼ爭・､歩･財､・爨歩･・爨ｰ爭も､ｪ 爨ｮ爭・､・爨憫･金､｡爨ｼ爭 爨伶､謂､・);
     }
 
     @Override // core.clnTCv2M
     public final String bbpV7(int i) {
-        return W2CfFaub(i).concat(" डिलीट हुए");
+        return W2CfFaub(i).concat(" 爨｡爨ｿ爨ｲ爭爨・爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
@@ -6145,7 +6145,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String brRiCPTB(String str) {
-        return x81uH1X.ETXmI(str, "\"", str, "\" हटाएँ? हर लेयर पर इसके आकार और इसके कीफ़्रेम भी हट जाएँगे।");
+        return x81uH1X.ETXmI(str, "\"", str, "\" 爨ｹ爨游､ｾ爨鐘､・ 爨ｹ爨ｰ 爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨・､ｸ爨歩･・爨・､歩､ｾ爨ｰ 爨扉､ｰ 爨・､ｸ爨歩･・爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｭ爭 爨ｹ爨・爨憫､ｾ爨鐘､≒､伶･・･､");
     }
 
     @Override // core.clnTCv2M
@@ -6175,7 +6175,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bzfNCpUGK(int i) {
-        return lwH0w.ADIKda(i, "कॉलम ", " का नाम");
+        return lwH0w.ADIKda(i, "爨歩･霞､ｲ爨ｮ ", " 爨歩､ｾ 爨ｨ爨ｾ爨ｮ");
     }
 
     @Override // core.clnTCv2M
@@ -6317,20 +6317,20 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String d15MIt(long j, String str) {
         str.getClass();
-        StringBuilder sb = new StringBuilder("सोर्स: ");
+        StringBuilder sb = new StringBuilder("爨ｸ爭金､ｰ爭財､ｸ: ");
         sb.append(str);
-        sb.append(" · ");
+        sb.append(" ﾂｷ ");
         return x81uH1X.ADIKda(j, " ms", sb);
     }
 
     @Override // core.clnTCv2M
     public final String d5ICYTRg(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " इफ़ेक्ट कॉपी हुए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨・､ｫ爨ｼ爭・､歩･財､・爨歩･霞､ｪ爭 爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
     public final String d9Pwyl1I1(String str) {
-        return str.concat(" पर एडिट हो रहा है · प्लेहेड रुका है");
+        return str.concat(" 爨ｪ爨ｰ 爨鐘､｡爨ｿ爨・爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭・ﾂｷ 爨ｪ爭財､ｲ爭・､ｹ爭・､｡ 爨ｰ爭≒､歩､ｾ 爨ｹ爭・);
     }
 
     @Override // core.clnTCv2M
@@ -6366,7 +6366,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String dY7ONH(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " कीफ़्रेम बनाए गए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｬ爨ｨ爨ｾ爨・爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -6413,12 +6413,12 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String doIlQFS7Q(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " ब्लेंड मोड उपलब्ध नहीं, Normal पर सेट किए गए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｬ爭財､ｲ爭・､も､｡ 爨ｮ爭金､｡ 爨霞､ｪ爨ｲ爨ｬ爭財､ｧ 爨ｨ爨ｹ爭爨・ Normal 爨ｪ爨ｰ 爨ｸ爭・､・爨歩､ｿ爨・爨伶､・);
     }
 
     @Override // core.clnTCv2M
     public final String dplFgy(int i, String str) {
-        return cJndfciT.VqSO4Lt(str, " में ", W2CfFaub(i), " पेस्ट हुए");
+        return cJndfciT.VqSO4Lt(str, " 爨ｮ爭・､・", W2CfFaub(i), " 爨ｪ爭・､ｸ爭財､・爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
@@ -6481,7 +6481,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String eK9rF7(String str, String str2) {
-        return v9PYFr2V.ETXmI(str, " पर फ़्रेम · ", str2);
+        return v9PYFr2V.ETXmI(str, " 爨ｪ爨ｰ 爨ｫ爨ｼ爭財､ｰ爭・､ｮ ﾂｷ ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -6491,7 +6491,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String eNaADAB(String str) {
-        return x81uH1X.ETXmI(str, "इस लेयर में ", str, " नहीं है");
+        return x81uH1X.ETXmI(str, "爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨ｮ爭・､・", str, " 爨ｨ爨ｹ爭爨・爨ｹ爭・);
     }
 
     @Override // core.clnTCv2M
@@ -6626,12 +6626,12 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String f9ngf(int i) {
-        return lwH0w.ADIKda(i, "बिना विज्ञापन एक्सपोर्ट · आज ", " बाकी");
+        return lwH0w.ADIKda(i, "爨ｬ爨ｿ爨ｨ爨ｾ 爨ｵ爨ｿ爨憫･財､樅､ｾ爨ｪ爨ｨ 爨鐘､歩･財､ｸ爨ｪ爭金､ｰ爭財､・ﾂｷ 爨・､・", " 爨ｬ爨ｾ爨歩･");
     }
 
     @Override // core.clnTCv2M
     public final String fA64O3(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर अनग्रुप हुईं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨・､ｨ爨伶･財､ｰ爭≒､ｪ 爨ｹ爭≒､謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -6697,7 +6697,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String fTkY3b8(int i, String str) {
-        return x81uH1X.QVd7WzeM(str, " (बिल्ड ", i, ")");
+        return x81uH1X.QVd7WzeM(str, " (爨ｬ爨ｿ爨ｲ爭財､｡ ", i, ")");
     }
 
     @Override // core.clnTCv2M
@@ -6765,14 +6765,14 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String fxCD7W(String str) {
         if (str.equals("Gelapkan")) {
-            return "डार्कन";
+            return "爨｡爨ｾ爨ｰ爭財､歩､ｨ";
         }
-        return str.equals("Terangkan") ? "लाइटन" : str;
+        return str.equals("Terangkan") ? "爨ｲ爨ｾ爨・､游､ｨ" : str;
     }
 
     @Override // core.clnTCv2M
     public final String g190Ew0u(String str) {
-        return x81uH1X.ETXmI(str, "करीब ", str, " बाकी");
+        return x81uH1X.ETXmI(str, "爨歩､ｰ爭爨ｬ ", str, " 爨ｬ爨ｾ爨歩･");
     }
 
     @Override // core.clnTCv2M
@@ -6803,7 +6803,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gELwJXF(int i) {
-        return i > 0 ? H6OWkXZ5h.VqSO4Lt("चुने हुए ", W2CfFaub(i), " कॉपी करें") : "चुने हुए कीफ़्रेम कॉपी करें";
+        return i > 0 ? H6OWkXZ5h.VqSO4Lt("爨壟･≒､ｨ爭・爨ｹ爭≒､・", W2CfFaub(i), " 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・) : "爨壟･≒､ｨ爭・爨ｹ爭≒､・爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・;
     }
 
     @Override // core.clnTCv2M
@@ -6858,15 +6858,15 @@ public final class NuJAJB implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "Perbedaan":
-                return "डिफ़रेंस";
+                return "爨｡爨ｿ爨ｫ爨ｼ爨ｰ爭・､も､ｸ";
             case "Terangkan":
-                return "लाइटन";
+                return "爨ｲ爨ｾ爨・､游､ｨ";
             case "Warna":
-                return "रंग";
+                return "爨ｰ爨も､・;
             case "Kontras":
-                return "कंट्रास्ट";
+                return "爨歩､も､游･財､ｰ爨ｾ爨ｸ爭財､・;
             case "Gelapkan":
-                return "डार्कन";
+                return "爨｡爨ｾ爨ｰ爭財､歩､ｨ";
             default:
                 return str;
         }
@@ -6946,7 +6946,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gkW2pCA(int i) {
-        return lwH0w.ADIKda(i, "क्लिप का ", "% विश्लेषित हुआ — सुधार इसके बाहर भी लागू रहता है। ट्रिम करने के बाद दोबारा विश्लेषण करें।");
+        return lwH0w.ADIKda(i, "爨歩･財､ｲ爨ｿ爨ｪ 爨歩､ｾ ", "% 爨ｵ爨ｿ爨ｶ爭財､ｲ爭・､ｷ爨ｿ爨､ 爨ｹ爭≒､・窶・爨ｸ爭≒､ｧ爨ｾ爨ｰ 爨・､ｸ爨歩･・爨ｬ爨ｾ爨ｹ爨ｰ 爨ｭ爭 爨ｲ爨ｾ爨伶･・爨ｰ爨ｹ爨､爨ｾ 爨ｹ爭謂･､ 爨游･財､ｰ爨ｿ爨ｮ 爨歩､ｰ爨ｨ爭・爨歩･・爨ｬ爨ｾ爨ｦ 爨ｦ爭金､ｬ爨ｾ爨ｰ爨ｾ 爨ｵ爨ｿ爨ｶ爭財､ｲ爭・､ｷ爨｣ 爨歩､ｰ爭・､も･､");
     }
 
     @Override // core.clnTCv2M
@@ -6956,7 +6956,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gmbw3u(int i, String str) {
-        return v9PYFr2V.ETXmI(str, " · ", v9PYFr2V.HFMOOd6dn(i, " प्रीसेट"));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", v9PYFr2V.HFMOOd6dn(i, " 爨ｪ爭財､ｰ爭爨ｸ爭・､・));
     }
 
     @Override // core.clnTCv2M
@@ -7055,7 +7055,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String h8reh2LOS(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर डुप्लिकेट हुईं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨｡爭≒､ｪ爭財､ｲ爨ｿ爨歩･・､・爨ｹ爭≒､謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -7136,13 +7136,13 @@ public final class NuJAJB implements clnTCv2M {
         if (iHashCode != -891901482) {
             if (iHashCode != -835725113) {
                 if (iHashCode == 3535914 && str.equals("soft")) {
-                    return "सॉफ़्ट";
+                    return "爨ｸ爭霞､ｫ爨ｼ爭財､・;
                 }
             } else if (str.equals("dramatic")) {
-                return "ड्रामैटिक";
+                return "爨｡爭財､ｰ爨ｾ爨ｮ爭謂､游､ｿ爨・;
             }
         } else if (str.equals("studio")) {
-            return "स्टूडियो";
+            return "爨ｸ爭財､游･も､｡爨ｿ爨ｯ爭・;
         }
         return str;
     }
@@ -7159,7 +7159,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String hjm9lkSA(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " एनिमेशन पेस्ट करें");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ 爨ｪ爭・､ｸ爭財､・爨歩､ｰ爭・､・);
     }
 
     @Override // core.clnTCv2M
@@ -7270,7 +7270,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String i8tsV(String str) {
         str.getClass();
-        return str.concat(" का 2D शेप एडिट हो रहा है");
+        return str.concat(" 爨歩､ｾ 2D 爨ｶ爭・､ｪ 爨鐘､｡爨ｿ爨・爨ｹ爭・爨ｰ爨ｹ爨ｾ 爨ｹ爭・);
     }
 
     @Override // core.clnTCv2M
@@ -7316,7 +7316,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String iNOuY1r4(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर मास्क पारदर्शिता में मिलाए गए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨ｮ爨ｾ爨ｸ爭財､・爨ｪ爨ｾ爨ｰ爨ｦ爨ｰ爭財､ｶ爨ｿ爨､爨ｾ 爨ｮ爭・､・爨ｮ爨ｿ爨ｲ爨ｾ爨・爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -7346,7 +7346,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String iTWZIFq(long j, long j2) {
-        return j + " घंटे " + j2 + " मिनट";
+        return j + " 爨倨､も､游･・" + j2 + " 爨ｮ爨ｿ爨ｨ爨・;
     }
 
     @Override // core.clnTCv2M
@@ -7387,12 +7387,12 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String igWi8J(String str) {
         str.getClass();
-        return "मॉर्फ़ ".concat(str);
+        return "爨ｮ爭霞､ｰ爭財､ｫ爨ｼ ".concat(str);
     }
 
     @Override // core.clnTCv2M
     public final String igkqwSB(String str) {
-        return x81uH1X.ETXmI(str, "\"", str, "\" हटाएँ?");
+        return x81uH1X.ETXmI(str, "\"", str, "\" 爨ｹ爨游､ｾ爨鐘､・");
     }
 
     @Override // core.clnTCv2M
@@ -7452,13 +7452,13 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String j5KFw(String str) {
-        return x81uH1X.ETXmI(str, "चुनी गई लेयर ", str, " नहीं ले सकतीं");
+        return x81uH1X.ETXmI(str, "爨壟･≒､ｨ爭 爨伶､・爨ｲ爭・､ｯ爨ｰ ", str, " 爨ｨ爨ｹ爭爨・爨ｲ爭・爨ｸ爨歩､､爭爨・);
     }
 
     @Override // core.clnTCv2M
     public final String j8bBm6Bc(String str) {
         str.getClass();
-        return str.concat(" में ले जाई गई");
+        return str.concat(" 爨ｮ爭・､・爨ｲ爭・爨憫､ｾ爨・爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -7499,7 +7499,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String jLEBeR(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " छोड़े गए (इस लेयर पर नहीं हैं)");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨巵･金､｡爨ｼ爭・爨伶､・(爨・､ｸ 爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 爨ｨ爨ｹ爭爨・爨ｹ爭謂､・");
     }
 
     @Override // core.clnTCv2M
@@ -7515,7 +7515,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String jSvze(int i) {
-        return lwH0w.ADIKda(i, "इस प्रोजेक्ट में ", " Pro फ़ीचर");
+        return lwH0w.ADIKda(i, "爨・､ｸ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｮ爭・､・", " Pro 爨ｫ爨ｼ爭爨壟､ｰ");
     }
 
     @Override // core.clnTCv2M
@@ -7554,7 +7554,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String jenUdAn(int i, String str) {
         str.getClass();
-        return str + " · पॉइंट " + i;
+        return str + " ﾂｷ 爨ｪ爭霞､・､も､・" + i;
     }
 
     @Override // core.clnTCv2M
@@ -7614,8 +7614,8 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String k3arClo(int i) {
-        Object obj = "मोटा कार्ड";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("पारदर्शिता फ़ॉलो करें", "मोटा कार्ड", "रिलीफ़");
+        Object obj = "爨ｮ爭金､游､ｾ 爨歩､ｾ爨ｰ爭財､｡";
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("爨ｪ爨ｾ爨ｰ爨ｦ爨ｰ爭財､ｶ爨ｿ爨､爨ｾ 爨ｫ爨ｼ爭霞､ｲ爭・爨歩､ｰ爭・､・, "爨ｮ爭金､游､ｾ 爨歩､ｾ爨ｰ爭財､｡", "爨ｰ爨ｿ爨ｲ爭爨ｫ爨ｼ");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -7634,12 +7634,12 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String k82znm5Q(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "% बचाएँ");
+        return v9PYFr2V.HFMOOd6dn(i, "% 爨ｬ爨壟､ｾ爨鐘､・);
     }
 
     @Override // core.clnTCv2M
     public final String k8Nyrg(int i, int i2) {
-        return v9PYFr2V.ADIKda(" फ़ॉन्ट इंपोर्ट हुए, ", i, " छोड़े गए", i2);
+        return v9PYFr2V.ADIKda(" 爨ｫ爨ｼ爭霞､ｨ爭財､・爨・､も､ｪ爭金､ｰ爭財､・爨ｹ爭≒､・ ", i, " 爨巵･金､｡爨ｼ爭・爨伶､・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -7671,7 +7671,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kKNQMheG(String str) {
         str.getClass();
-        return "बोन ".concat(str);
+        return "爨ｬ爭金､ｨ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7731,7 +7731,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String kZeqQfM(int i) {
-        return lwH0w.ADIKda(i, "फ़ोकस दूरी: ", " px");
+        return lwH0w.ADIKda(i, "爨ｫ爨ｼ爭金､歩､ｸ 爨ｦ爭も､ｰ爭: ", " px");
     }
 
     @Override // core.clnTCv2M
@@ -7750,18 +7750,18 @@ public final class NuJAJB implements clnTCv2M {
         int iHashCode = str.hashCode();
         if (iHashCode == 1081693479) {
             if (str.equals("MATERIAL")) {
-                return "एंबिएंट ऑक्लूज़न सिर्फ़ रियलिस्टिक और टून सतहों पर दिखता है।";
+                return "爨鐘､も､ｬ爨ｿ爨鐘､も､・爨隊､歩･財､ｲ爭も､憫､ｼ爨ｨ 爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨ｰ爨ｿ爨ｯ爨ｲ爨ｿ爨ｸ爭財､游､ｿ爨・爨扉､ｰ 爨游･も､ｨ 爨ｸ爨､爨ｹ爭金､・爨ｪ爨ｰ 爨ｦ爨ｿ爨籾､､爨ｾ 爨ｹ爭謂･､";
             }
             return null;
         }
         if (iHashCode == 1970119493) {
             if (str.equals("BUDGET")) {
-                return "एंबिएंट ऑक्लूज़न छोड़ा गया: यह मॉडल पहले ही अपनी ग्राफ़िक्स मेमोरी इस्तेमाल कर रहा है।";
+                return "爨鐘､も､ｬ爨ｿ爨鐘､も､・爨隊､歩･財､ｲ爭も､憫､ｼ爨ｨ 爨巵･金､｡爨ｼ爨ｾ 爨伶､ｯ爨ｾ: 爨ｯ爨ｹ 爨ｮ爭霞､｡爨ｲ 爨ｪ爨ｹ爨ｲ爭・爨ｹ爭 爨・､ｪ爨ｨ爭 爨伶･財､ｰ爨ｾ爨ｫ爨ｼ爨ｿ爨歩･財､ｸ 爨ｮ爭・､ｮ爭金､ｰ爭 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ 爨ｰ爨ｹ爨ｾ 爨ｹ爭謂･､";
             }
             return null;
         }
         if (iHashCode == 2013139542 && str.equals("DEVICE")) {
-            return "इस फ़ोन का ग्राफ़िक्स यहाँ एंबिएंट ऑक्लूज़न नहीं बना सकता, इसलिए इसे छोड़ दिया गया है।";
+            return "爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨歩､ｾ 爨伶･財､ｰ爨ｾ爨ｫ爨ｼ爨ｿ爨歩･財､ｸ 爨ｯ爨ｹ爨ｾ爨・爨鐘､も､ｬ爨ｿ爨鐘､も､・爨隊､歩･財､ｲ爭も､憫､ｼ爨ｨ 爨ｨ爨ｹ爭爨・爨ｬ爨ｨ爨ｾ 爨ｸ爨歩､､爨ｾ, 爨・､ｸ爨ｲ爨ｿ爨・爨・､ｸ爭・爨巵･金､｡爨ｼ 爨ｦ爨ｿ爨ｯ爨ｾ 爨伶､ｯ爨ｾ 爨ｹ爭謂･､";
         }
         return null;
     }
@@ -7775,7 +7775,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kkmNj4q(String str) {
         str.getClass();
-        return "क्लिपबोर्ड · ".concat(str);
+        return "爨歩･財､ｲ爨ｿ爨ｪ爨ｬ爭金､ｰ爭財､｡ ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7815,7 +7815,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ksLEU(String str) {
-        return H6OWkXZ5h.VqSO4Lt("वीडियो गैलरी (Movies/Keyflow) में ", str, " पर सेव हो गया।");
+        return H6OWkXZ5h.VqSO4Lt("爨ｵ爭爨｡爨ｿ爨ｯ爭・爨伶･謂､ｲ爨ｰ爭 (Movies/Tsuki) 爨ｮ爭・､・", str, " 爨ｪ爨ｰ 爨ｸ爭・､ｵ 爨ｹ爭・爨伶､ｯ爨ｾ爭､");
     }
 
     @Override // core.clnTCv2M
@@ -7885,13 +7885,13 @@ public final class NuJAJB implements clnTCv2M {
         if (iHashCode != 106079) {
             if (iHashCode != 112918) {
                 if (iHashCode == 3143043 && str.equals("fill")) {
-                    return "फ़िल";
+                    return "爨ｫ爨ｼ爨ｿ爨ｲ";
                 }
             } else if (str.equals("rim")) {
-                return "बैक";
+                return "爨ｬ爭謂､・;
             }
         } else if (str.equals("key")) {
-            return "मुख्य";
+            return "爨ｮ爭≒､籾･財､ｯ";
         }
         return str;
     }
@@ -8025,37 +8025,37 @@ public final class NuJAJB implements clnTCv2M {
         switch (str.hashCode()) {
             case -1631835703:
                 if (str.equals("direction.x")) {
-                    return "दिशा X";
+                    return "爨ｦ爨ｿ爨ｶ爨ｾ X";
                 }
                 return str;
             case -1631835702:
                 if (str.equals("direction.y")) {
-                    return "दिशा Y";
+                    return "爨ｦ爨ｿ爨ｶ爨ｾ Y";
                 }
                 return str;
             case -1631835701:
                 if (str.equals("direction.z")) {
-                    return "दिशा Z";
+                    return "爨ｦ爨ｿ爨ｶ爨ｾ Z";
                 }
                 return str;
             case -1629152100:
                 if (str.equals("doubleSided")) {
-                    return "पिछला हिस्सा दिखाएँ";
+                    return "爨ｪ爨ｿ爨巵､ｲ爨ｾ 爨ｹ爨ｿ爨ｸ爭財､ｸ爨ｾ 爨ｦ爨ｿ爨籾､ｾ爨鐘､・;
                 }
                 return str;
             case -1444508724:
                 if (str.equals("toonShininess")) {
-                    return "स्पेक्युलर शार्पनेस";
+                    return "爨ｸ爭財､ｪ爭・､歩･財､ｯ爭≒､ｲ爨ｰ 爨ｶ爨ｾ爨ｰ爭財､ｪ爨ｨ爭・､ｸ";
                 }
                 return str;
             case -1081254286:
                 if (str.equals("matcap")) {
-                    return "Matcap स्टाइल";
+                    return "Matcap 爨ｸ爭財､游､ｾ爨・､ｲ";
                 }
                 return str;
             case -1058128892:
                 if (str.equals("glowAsColor")) {
-                    return "ग्लो टेक्सचर को रंग की तरह इस्तेमाल करें";
+                    return "爨伶･財､ｲ爭・爨游･・､歩･財､ｸ爨壟､ｰ 爨歩･・爨ｰ爨も､・爨歩･ 爨､爨ｰ爨ｹ 爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爭・､・;
                 }
                 return str;
             case -903579675:
@@ -8065,57 +8065,57 @@ public final class NuJAJB implements clnTCv2M {
                 return str;
             case -593854431:
                 if (str.equals("alphaMode")) {
-                    return "ट्रांसपेरेंसी";
+                    return "爨游･財､ｰ爨ｾ爨も､ｸ爨ｪ爭・､ｰ爭・､も､ｸ爭";
                 }
                 return str;
             case -386050204:
                 if (str.equals("toonBands")) {
-                    return "रंग बैंड";
+                    return "爨ｰ爨も､・爨ｬ爭謂､も､｡";
                 }
                 return str;
             case -348196865:
                 if (str.equals("roughnessFactor")) {
-                    return "रफ़नेस";
+                    return "爨ｰ爨ｫ爨ｼ爨ｨ爭・､ｸ";
                 }
                 return str;
             case -40300674:
                 if (str.equals("rotation")) {
-                    return "रोटेशन";
+                    return "爨ｰ爭金､游･・､ｶ爨ｨ";
                 }
                 return str;
             case 109250890:
                 if (str.equals("scale")) {
-                    return "सतह का डिटेल (नॉर्मल मैप)";
+                    return "爨ｸ爨､爨ｹ 爨歩､ｾ 爨｡爨ｿ爨游･・､ｲ (爨ｨ爭霞､ｰ爭財､ｮ爨ｲ 爨ｮ爭謂､ｪ)";
                 }
                 return str;
             case 256281323:
                 if (str.equals("alphaCutoff")) {
-                    return "कटआउट थ्रेशोल्ड";
+                    return "爨歩､游､・､霞､・爨･爭財､ｰ爭・､ｶ爭金､ｲ爭財､｡";
                 }
                 return str;
             case 400597944:
                 if (str.equals("emissiveStrength")) {
-                    return "ग्लो स्ट्रेंथ";
+                    return "爨伶･財､ｲ爭・爨ｸ爭財､游･財､ｰ爭・､も､･";
                 }
                 return str;
             case 499324979:
                 if (str.equals("intensity")) {
-                    return "ब्राइटनेस";
+                    return "爨ｬ爭財､ｰ爨ｾ爨・､游､ｨ爭・､ｸ";
                 }
                 return str;
             case 833029885:
                 if (str.equals("toonSpecular")) {
-                    return "स्पेक्युलर स्ट्रेंथ";
+                    return "爨ｸ爭財､ｪ爭・､歩･財､ｯ爭≒､ｲ爨ｰ 爨ｸ爭財､游･財､ｰ爭・､も､･";
                 }
                 return str;
             case 1434376270:
                 if (str.equals("metallicFactor")) {
-                    return "मेटैलिक";
+                    return "爨ｮ爭・､游･謂､ｲ爨ｿ爨・;
                 }
                 return str;
             case 1791316033:
                 if (str.equals("strength")) {
-                    return "क्रीज़ शैडो (ऑक्लूज़न)";
+                    return "爨歩･財､ｰ爭爨憫､ｼ 爨ｶ爭謂､｡爭・(爨隊､歩･財､ｲ爭も､憫､ｼ爨ｨ)";
                 }
                 return str;
             default:
@@ -8141,7 +8141,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mIcXH(int i, int i2) {
-        return lwH0w.AAWjF6fH("इन ", i, " · आउट ", i2);
+        return lwH0w.AAWjF6fH("爨・､ｨ ", i, " ﾂｷ 爨・､霞､・", i2);
     }
 
     @Override // core.clnTCv2M
@@ -8161,7 +8161,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mN2S8r5E8(String str) {
-        return H6OWkXZ5h.VqSO4Lt("“", str, "” प्रीसेट में सेव हुआ");
+        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・爨ｪ爭財､ｰ爭爨ｸ爭・､・爨ｮ爭・､・爨ｸ爭・､ｵ 爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
@@ -8176,7 +8176,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mQcgmB(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("फ़्लैट", "गोल").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爨ｫ爨ｼ爭財､ｲ爭謂､・, "爨伶･金､ｲ").get(i);
     }
 
     @Override // core.clnTCv2M
@@ -8224,7 +8224,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mdb6d(String str) {
-        return x81uH1X.ETXmI(str, "“", str, "” से मेल खाता कोई इफ़ेक्ट नहीं");
+        return x81uH1X.ETXmI(str, "窶・, str, "窶・爨ｸ爭・爨ｮ爭・､ｲ 爨籾､ｾ爨､爨ｾ 爨歩･金､・爨・､ｫ爨ｼ爭・､歩･財､・爨ｨ爨ｹ爭爨・);
     }
 
     @Override // core.clnTCv2M
@@ -8244,7 +8244,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mkerS(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " कॉपी माँगी गईं — सिर्फ़ पहली 1024 बनाई जाती हैं");
+        return v9PYFr2V.pCMOplmOO(j, " 爨歩･霞､ｪ爭 爨ｮ爨ｾ爨≒､伶･ 爨伶､謂､・窶・爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨ｪ爨ｹ爨ｲ爭 1024 爨ｬ爨ｨ爨ｾ爨・爨憫､ｾ爨､爭 爨ｹ爭謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -8276,7 +8276,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mtpd5pOCx(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " वेक्टर मास्क अनदेखे किए गए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｵ爭・､歩･財､游､ｰ 爨ｮ爨ｾ爨ｸ爭財､・爨・､ｨ爨ｦ爭・､籾･・爨歩､ｿ爨・爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -8305,18 +8305,18 @@ public final class NuJAJB implements clnTCv2M {
         int iHashCode = str.hashCode();
         if (iHashCode == 894099834) {
             if (str.equals("LIMITED")) {
-                return lwH0w.ADIKda(i, "इस डिवाइस पर रिलीफ़ का डिटेल कम किया गया है (", " px)।");
+                return lwH0w.ADIKda(i, "爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ 爨ｰ爨ｿ爨ｲ爭爨ｫ爨ｼ 爨歩､ｾ 爨｡爨ｿ爨游･・､ｲ 爨歩､ｮ 爨歩､ｿ爨ｯ爨ｾ 爨伶､ｯ爨ｾ 爨ｹ爭・(", " px)爭､");
             }
             return null;
         }
         if (iHashCode == 1054633244) {
             if (str.equals("LOADING")) {
-                return "रिलीफ़ बनाया जा रहा है…";
+                return "爨ｰ爨ｿ爨ｲ爭爨ｫ爨ｼ 爨ｬ爨ｨ爨ｾ爨ｯ爨ｾ 爨憫､ｾ 爨ｰ爨ｹ爨ｾ 爨ｹ爭遺ｦ";
             }
             return null;
         }
         if (iHashCode == 2066319421 && str.equals("FAILED")) {
-            return "इस फ़ोटो से रिलीफ़ नहीं बनाया जा सका।";
+            return "爨・､ｸ 爨ｫ爨ｼ爭金､游･・爨ｸ爭・爨ｰ爨ｿ爨ｲ爭爨ｫ爨ｼ 爨ｨ爨ｹ爭爨・爨ｬ爨ｨ爨ｾ爨ｯ爨ｾ 爨憫､ｾ 爨ｸ爨歩､ｾ爭､";
         }
         return null;
     }
@@ -8348,7 +8348,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nCVPlxav(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर छोड़ी गईं: सीन में सिर्फ़ 3D ऑब्जेक्ट, लाइट और नल जा सकते हैं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨巵･金､｡爨ｼ爭 爨伶､謂､・ 爨ｸ爭爨ｨ 爨ｮ爭・､・爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 3D 爨隊､ｬ爭財､憫･・､歩･財､・ 爨ｲ爨ｾ爨・､・爨扉､ｰ 爨ｨ爨ｲ 爨憫､ｾ 爨ｸ爨歩､､爭・爨ｹ爭謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -8399,7 +8399,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nZGTs(String str) {
-        return x81uH1X.ETXmI(str, "लेयर क्लिप को ", str, " पर शुरू करती है");
+        return x81uH1X.ETXmI(str, "爨ｲ爭・､ｯ爨ｰ 爨歩･財､ｲ爨ｿ爨ｪ 爨歩･・", str, " 爨ｪ爨ｰ 爨ｶ爭≒､ｰ爭・爨歩､ｰ爨､爭 爨ｹ爭・);
     }
 
     @Override // core.clnTCv2M
@@ -8441,7 +8441,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nlqKlak(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("शेडिंग", "रिग", "एनिमेशन").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爨ｶ爭・､｡爨ｿ爨も､・, "爨ｰ爨ｿ爨・, "爨鐘､ｨ爨ｿ爨ｮ爭・､ｶ爨ｨ").get(i);
     }
 
     @Override // core.clnTCv2M
@@ -8478,7 +8478,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ntTgPntK(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " मिनट");
+        return v9PYFr2V.pCMOplmOO(j, " 爨ｮ爨ｿ爨ｨ爨・);
     }
 
     @Override // core.clnTCv2M
@@ -8488,7 +8488,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nwJRr(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर छोड़ी गईं: वे पहले से किसी सीन में हैं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨巵･金､｡爨ｼ爭 爨伶､謂､・ 爨ｵ爭・爨ｪ爨ｹ爨ｲ爭・爨ｸ爭・爨歩､ｿ爨ｸ爭 爨ｸ爭爨ｨ 爨ｮ爭・､・爨ｹ爭謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -8515,7 +8515,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String o0VMb(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " पेंट किए गए फ़्रेम");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｪ爭・､も､・爨歩､ｿ爨・爨伶､・爨ｫ爨ｼ爭財､ｰ爭・､ｮ");
     }
 
     @Override // core.clnTCv2M
@@ -8553,7 +8553,7 @@ public final class NuJAJB implements clnTCv2M {
     public final String oBrRiE0vj(String str) {
         str.getClass();
         this.f6rOkeW.getClass();
-        return "Mirror shapes · ".concat(str);
+        return "Mirror shapes ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -8571,7 +8571,7 @@ public final class NuJAJB implements clnTCv2M {
     public final String oLK0r(String str, String str2) {
         str.getClass();
         str2.getClass();
-        return str + " से " + str2 + " तक कोई वैल्यू डालें";
+        return str + " 爨ｸ爭・" + str2 + " 爨､爨・爨歩･金､・爨ｵ爭謂､ｲ爭財､ｯ爭・爨｡爨ｾ爨ｲ爭・､・;
     }
 
     @Override // core.clnTCv2M
@@ -8617,8 +8617,8 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String oeUUG(int i) {
-        Object obj = "रीच";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("रीच", "पार्ट बाइंड", "ब्रश");
+        Object obj = "爨ｰ爭爨・;
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("爨ｰ爭爨・, "爨ｪ爨ｾ爨ｰ爭財､・爨ｬ爨ｾ爨・､も､｡", "爨ｬ爭財､ｰ爨ｶ");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -8627,7 +8627,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String of1LO(String str) {
-        return str.concat(" में ऐसा कुछ नहीं जो ये लेयर ले सकें");
+        return str.concat(" 爨ｮ爭・､・爨説､ｸ爨ｾ 爨歩･≒､・爨ｨ爨ｹ爭爨・爨憫･・爨ｯ爭・爨ｲ爭・､ｯ爨ｰ 爨ｲ爭・爨ｸ爨歩･・､・);
     }
 
     @Override // core.clnTCv2M
@@ -8679,9 +8679,9 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String op5Ry(int i, String str) {
         if (i == 0) {
-            return "इस प्रोजेक्ट में कोई मीडिया नहीं · ".concat(str);
+            return "爨・､ｸ 爨ｪ爭財､ｰ爭金､憫･・､歩･財､・爨ｮ爭・､・爨歩･金､・爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨ｨ爨ｹ爭爨・ﾂｷ ".concat(str);
         }
-        return i + " मीडिया " + (i == 1 ? "फ़ाइल" : "फ़ाइलें") + " · " + str;
+        return i + " 爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ " + (i == 1 ? "爨ｫ爨ｼ爨ｾ爨・､ｲ" : "爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・) + " ﾂｷ " + str;
     }
 
     @Override // core.clnTCv2M
@@ -8705,10 +8705,10 @@ public final class NuJAJB implements clnTCv2M {
         str.getClass();
         str2.getClass();
         str3.getClass();
-        StringBuilder sb = new StringBuilder("फ़्लेयर स्क्रीन पर दिख रही ");
+        StringBuilder sb = new StringBuilder("爨ｫ爨ｼ爭財､ｲ爭・､ｯ爨ｰ 爨ｸ爭財､歩･財､ｰ爭爨ｨ 爨ｪ爨ｰ 爨ｦ爨ｿ爨・爨ｰ爨ｹ爭 ");
         sb.append(str);
-        x81uH1X.O6GpiiET(sb, " और ", str2, " लाइटों से आता है (", str3);
-        sb.append(" लाइट से सिर्फ़ तब, जब वह कैमरे की ओर चमके)। लाइट के सामने की चीज़ें फ़्लेयर को धीमा कर देती हैं।");
+        x81uH1X.O6GpiiET(sb, " 爨扉､ｰ ", str2, " 爨ｲ爨ｾ爨・､游･金､・爨ｸ爭・爨・､､爨ｾ 爨ｹ爭・(", str3);
+        sb.append(" 爨ｲ爨ｾ爨・､・爨ｸ爭・爨ｸ爨ｿ爨ｰ爭財､ｫ爨ｼ 爨､爨ｬ, 爨憫､ｬ 爨ｵ爨ｹ 爨歩･謂､ｮ爨ｰ爭・爨歩･ 爨内､ｰ 爨壟､ｮ爨歩･・爭､ 爨ｲ爨ｾ爨・､・爨歩･・爨ｸ爨ｾ爨ｮ爨ｨ爭・爨歩･ 爨壟･爨憫､ｼ爭・､・爨ｫ爨ｼ爭財､ｲ爭・､ｯ爨ｰ 爨歩･・爨ｧ爭爨ｮ爨ｾ 爨歩､ｰ 爨ｦ爭・､､爭 爨ｹ爭謂､も･､");
         return sb.toString();
     }
 
@@ -8744,7 +8744,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ozb27H(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " सेकंड");
+        return v9PYFr2V.pCMOplmOO(j, " 爨ｸ爭・､歩､も､｡");
     }
 
     @Override // core.clnTCv2M
@@ -8804,7 +8804,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pEOZpdvmo(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर कॉपी हुईं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨歩･霞､ｪ爭 爨ｹ爭≒､謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -8899,7 +8899,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pyd8GKq(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " फ़ाइलें इंपोर्ट हो रही हैं…");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・爨・､も､ｪ爭金､ｰ爭財､・爨ｹ爭・爨ｰ爨ｹ爭 爨ｹ爭謂､やｦ");
     }
 
     @Override // core.clnTCv2M
@@ -8971,7 +8971,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qKXwb9(int i) {
-        return lwH0w.ADIKda(i, "लाइब्रेरी में जोड़ें (", ")");
+        return lwH0w.ADIKda(i, "爨ｲ爨ｾ爨・､ｬ爭財､ｰ爭・､ｰ爭 爨ｮ爭・､・爨憫･金､｡爨ｼ爭・､・(", ")");
     }
 
     @Override // core.clnTCv2M
@@ -8981,7 +8981,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qLct9R1Ik(int i) {
-        return lwH0w.ADIKda(i, "इस पैरामीटर के ", " कीफ़्रेम बदलें?");
+        return lwH0w.ADIKda(i, "爨・､ｸ 爨ｪ爭謂､ｰ爨ｾ爨ｮ爭爨游､ｰ 爨歩･・", " 爨歩･爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｬ爨ｦ爨ｲ爭・､・");
     }
 
     @Override // core.clnTCv2M
@@ -9007,7 +9007,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qXVWGl(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " इफ़ेक्ट पेस्ट करें");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨・､ｫ爨ｼ爭・､歩･財､・爨ｪ爭・､ｸ爭財､・爨歩､ｰ爭・､・);
     }
 
     @Override // core.clnTCv2M
@@ -9028,13 +9028,13 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qb1PpZK(int i) {
-        return lwH0w.ADIKda(i, "इस फ़ोन पर ज़्यादा समय लगेगा — फ़ाइल ", " FPS पर ही रहेगी।");
+        return lwH0w.ADIKda(i, "爨・､ｸ 爨ｫ爨ｼ爭金､ｨ 爨ｪ爨ｰ 爨憫､ｼ爭財､ｯ爨ｾ爨ｦ爨ｾ 爨ｸ爨ｮ爨ｯ 爨ｲ爨伶･・､伶､ｾ 窶・爨ｫ爨ｼ爨ｾ爨・､ｲ ", " FPS 爨ｪ爨ｰ 爨ｹ爭 爨ｰ爨ｹ爭・､伶･爭､");
     }
 
     @Override // core.clnTCv2M
     public final String qbqfZ(String str) {
         str.getClass();
-        return str.concat(" से निकाला गया");
+        return str.concat(" 爨ｸ爭・爨ｨ爨ｿ爨歩､ｾ爨ｲ爨ｾ 爨伶､ｯ爨ｾ");
     }
 
     @Override // core.clnTCv2M
@@ -9193,7 +9193,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String rV82kHB3(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " भुजाएँ");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｭ爭≒､憫､ｾ爨鐘､・);
     }
 
     @Override // core.clnTCv2M
@@ -9224,7 +9224,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String rhcemTaC(int i) {
-        return lwH0w.ADIKda(i, "एक ऑब्जेक्ट तक अधिकतम 3 लाइट पहुँचती हैं; ", " और अनदेखी की गईं (टाइमलाइन में सबसे नीचे वाली)।");
+        return lwH0w.ADIKda(i, "爨鐘､・爨隊､ｬ爭財､憫･・､歩･財､・爨､爨・爨・､ｧ爨ｿ爨歩､､爨ｮ 3 爨ｲ爨ｾ爨・､・爨ｪ爨ｹ爭≒､≒､壟､､爭 爨ｹ爭謂､・ ", " 爨扉､ｰ 爨・､ｨ爨ｦ爭・､籾･ 爨歩･ 爨伶､謂､・(爨游､ｾ爨・､ｮ爨ｲ爨ｾ爨・､ｨ 爨ｮ爭・､・爨ｸ爨ｬ爨ｸ爭・爨ｨ爭爨壟･・爨ｵ爨ｾ爨ｲ爭)爭､");
     }
 
     @Override // core.clnTCv2M
@@ -9251,7 +9251,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String rpGjxz(String str) {
         str.getClass();
-        return str.concat(" छोड़ा गया");
+        return str.concat(" 爨巵･金､｡爨ｼ爨ｾ 爨伶､ｯ爨ｾ");
     }
 
     @Override // core.clnTCv2M
@@ -9269,15 +9269,15 @@ public final class NuJAJB implements clnTCv2M {
         str.getClass();
         switch (str.hashCode()) {
             case 2142494:
-                return !str.equals("EXIT") ? "" : "प्लेहेड से छोटा होकर जाता है";
+                return !str.equals("EXIT") ? "" : "爨ｪ爭財､ｲ爭・､ｹ爭・､｡ 爨ｸ爭・爨巵･金､游､ｾ 爨ｹ爭金､歩､ｰ 爨憫､ｾ爨､爨ｾ 爨ｹ爭・;
             case 2551874:
-                return !str.equals("SPIN") ? "" : "हर 3 सेकंड में एक चक्कर";
+                return !str.equals("SPIN") ? "" : "爨ｹ爨ｰ 3 爨ｸ爭・､歩､も､｡ 爨ｮ爭・､・爨鐘､・爨壟､歩･財､歩､ｰ";
             case 66129592:
-                return !str.equals("ENTER") ? "" : "प्लेहेड से बड़ा होकर आता है";
+                return !str.equals("ENTER") ? "" : "爨ｪ爭財､ｲ爭・､ｹ爭・､｡ 爨ｸ爭・爨ｬ爨｡爨ｼ爨ｾ 爨ｹ爭金､歩､ｰ 爨・､､爨ｾ 爨ｹ爭・;
             case 66988604:
-                return !str.equals("FLOAT") ? "" : "हर 2 सेकंड में ऊपर-नीचे";
+                return !str.equals("FLOAT") ? "" : "爨ｹ爨ｰ 2 爨ｸ爭・､歩､も､｡ 爨ｮ爭・､・爨癌､ｪ爨ｰ-爨ｨ爭爨壟･・;
             case 75466794:
-                return !str.equals("ORBIT") ? "" : "हर 4 सेकंड में 300 px का चक्कर";
+                return !str.equals("ORBIT") ? "" : "爨ｹ爨ｰ 4 爨ｸ爭・､歩､も､｡ 爨ｮ爭・､・300 px 爨歩､ｾ 爨壟､歩･財､歩､ｰ";
             default:
                 return "";
         }
@@ -9295,12 +9295,12 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ruTIIP(int i, String str) {
-        return H6OWkXZ5h.qLct9R1Ik("सॉल्व हुआ · ", str, " px त्रुटि · ", i, " पॉइंट");
+        return H6OWkXZ5h.qLct9R1Ik("爨ｸ爭霞､ｲ爭財､ｵ 爨ｹ爭≒､・ﾂｷ ", str, " px 爨､爭財､ｰ爭≒､游､ｿ ﾂｷ ", i, " 爨ｪ爭霞､・､も､・);
     }
 
     @Override // core.clnTCv2M
     public final String ruh9Zkc(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " छोड़ी गईं (एडजस्टमेंट, फ़िल या खाली लेयर)");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨巵･金､｡爨ｼ爭 爨伶､謂､・(爨鐘､｡爨憫､ｸ爭財､游､ｮ爭・､も､・ 爨ｫ爨ｼ爨ｿ爨ｲ 爨ｯ爨ｾ 爨籾､ｾ爨ｲ爭 爨ｲ爭・､ｯ爨ｰ)");
     }
 
     @Override // core.clnTCv2M
@@ -9366,11 +9366,11 @@ public final class NuJAJB implements clnTCv2M {
     public final String sMTcF(String str) {
         str.getClass();
         if (str.length() == 0) {
-            return "रोटेशन";
+            return "爨ｰ爭金､游･・､ｶ爨ｨ";
         }
         String upperCase = str.toUpperCase(Locale.ROOT);
         upperCase.getClass();
-        return "रोटेट ".concat(upperCase);
+        return "爨ｰ爭金､游･・､・".concat(upperCase);
     }
 
     @Override // core.clnTCv2M
@@ -9386,7 +9386,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String sUIDbO(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("बाएँ", "बीच में", "दाएँ").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爨ｬ爨ｾ爨鐘､・, "爨ｬ爭爨・爨ｮ爭・､・, "爨ｦ爨ｾ爨鐘､・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -9674,11 +9674,11 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String uSL9nwcI(long j, long j2, String str) {
         str.getClass();
-        StringBuilder sb = new StringBuilder("मॉडल ");
+        StringBuilder sb = new StringBuilder("爨ｮ爭霞､｡爨ｲ ");
         sb.append(str);
         sb.append(": ");
         sb.append(j);
-        return v9PYFr2V.wZgCypW(sb, "; इस डिवाइस की सीमा: ", j2, "।");
+        return v9PYFr2V.wZgCypW(sb, "; 爨・､ｸ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨歩･ 爨ｸ爭爨ｮ爨ｾ: ", j2, "爭､");
     }
 
     @Override // core.clnTCv2M
@@ -9698,7 +9698,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ubMtR(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " लेयर की लेयर स्टाइल पढ़ी नहीं जा सकीं");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｲ爭・､ｯ爨ｰ 爨歩･ 爨ｲ爭・､ｯ爨ｰ 爨ｸ爭財､游､ｾ爨・､ｲ 爨ｪ爨｢爨ｼ爭 爨ｨ爨ｹ爭爨・爨憫､ｾ 爨ｸ爨歩･爨・);
     }
 
     @Override // core.clnTCv2M
@@ -9713,7 +9713,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String uheUhko(int i) {
-        return v9PYFr2V.QVd7WzeM(" मीडिया ", i == 1 ? "फ़ाइल शामिल नहीं हुई" : "फ़ाइलें शामिल नहीं हुईं", i, "। उन लेयर पर “मीडिया बदलें” इस्तेमाल करें।");
+        return v9PYFr2V.QVd7WzeM(" 爨ｮ爭爨｡爨ｿ爨ｯ爨ｾ ", i == 1 ? "爨ｫ爨ｼ爨ｾ爨・､ｲ 爨ｶ爨ｾ爨ｮ爨ｿ爨ｲ 爨ｨ爨ｹ爭爨・爨ｹ爭≒､・ : "爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・爨ｶ爨ｾ爨ｮ爨ｿ爨ｲ 爨ｨ爨ｹ爭爨・爨ｹ爭≒､謂､・, i, "爭､ 爨霞､ｨ 爨ｲ爭・､ｯ爨ｰ 爨ｪ爨ｰ 窶憫､ｮ爭爨｡爨ｿ爨ｯ爨ｾ 爨ｬ爨ｦ爨ｲ爭・､や・爨・､ｸ爭財､､爭・､ｮ爨ｾ爨ｲ 爨歩､ｰ爭・､も･､");
     }
 
     @Override // core.clnTCv2M
@@ -9744,7 +9744,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String uwu3zPk3(int i, String str) {
         str.getClass();
-        return cJndfciT.VqSO4Lt(str, " से ", W2CfFaub(i), " कॉपी हुए");
+        return cJndfciT.VqSO4Lt(str, " 爨ｸ爭・", W2CfFaub(i), " 爨歩･霞､ｪ爭 爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
@@ -9766,37 +9766,37 @@ public final class NuJAJB implements clnTCv2M {
     public final String v2bbm(String str) {
         switch (str) {
             case "floor.blur":
-                return "प्रतिबिंब ब्लर";
+                return "爨ｪ爭財､ｰ爨､爨ｿ爨ｬ爨ｿ爨も､ｬ 爨ｬ爭財､ｲ爨ｰ";
             case "floor.fade":
-                return "प्रतिबिंब फ़ेड";
+                return "爨ｪ爭財､ｰ爨､爨ｿ爨ｬ爨ｿ爨も､ｬ 爨ｫ爨ｼ爭・､｡";
             case "floor.size":
-                return "आकार";
+                return "爨・､歩､ｾ爨ｰ";
             case "flare.intensity":
-                return "तीव्रता";
+                return "爨､爭爨ｵ爭財､ｰ爨､爨ｾ";
             case "fog.start":
-                return "शुरुआत";
+                return "爨ｶ爭≒､ｰ爭≒､・､､";
             case "floor.y":
-                return "ऊँचाई";
+                return "爨癌､≒､壟､ｾ爨・;
             case "fog.end":
-                return "अंत";
+                return "爨・､も､､";
             case "bloom.intensity":
-                return "तीव्रता";
+                return "爨､爭爨ｵ爭財､ｰ爨､爨ｾ";
             case "floor.reflectivity":
-                return "प्रतिबिंब";
+                return "爨ｪ爭財､ｰ爨､爨ｿ爨ｬ爨ｿ爨も､ｬ";
             case "fog.density":
-                return "घनत्व";
+                return "爨倨､ｨ爨､爭財､ｵ";
             case "floor.opacity":
-                return "अपारदर्शिता";
+                return "爨・､ｪ爨ｾ爨ｰ爨ｦ爨ｰ爭財､ｶ爨ｿ爨､爨ｾ";
             case "flare.streaks":
-                return "तारा किरणें";
+                return "爨､爨ｾ爨ｰ爨ｾ 爨歩､ｿ爨ｰ爨｣爭・､・;
             case "bloom.threshold":
-                return "सीमा";
+                return "爨ｸ爭爨ｮ爨ｾ";
             case "flare.haze":
-                return "आभा";
+                return "爨・､ｭ爨ｾ";
             case "flare.size":
-                return "आकार";
+                return "爨・､歩､ｾ爨ｰ";
             case "bloom.radius":
-                return "त्रिज्या";
+                return "爨､爭財､ｰ爨ｿ爨憫･財､ｯ爨ｾ";
             default:
                 return str;
         }
@@ -9804,7 +9804,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String v3ytl(String str) {
-        return str.concat(" हटाएँ");
+        return str.concat(" 爨ｹ爨游､ｾ爨鐘､・);
     }
 
     @Override // core.clnTCv2M
@@ -9854,7 +9854,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vQQJd5K(int i) {
-        return lwH0w.ADIKda(i, "काम जारी है… ", "%");
+        return lwH0w.ADIKda(i, "爨歩､ｾ爨ｮ 爨憫､ｾ爨ｰ爭 爨ｹ爭遺ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -9865,7 +9865,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vUB1r(String str) {
-        return x81uH1X.ETXmI(str, "एन्कोडर ", str, " Mbps का उपयोग करेगा।");
+        return x81uH1X.ETXmI(str, "爨鐘､ｨ爭財､歩･金､｡爨ｰ ", str, " Mbps 爨歩､ｾ 爨霞､ｪ爨ｯ爭金､・爨歩､ｰ爭・､伶､ｾ爭､");
     }
 
     @Override // core.clnTCv2M
@@ -9902,7 +9902,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String vhatE(String str, String str2) {
         str.getClass();
-        return str + " में " + str2 + " पर";
+        return str + " 爨ｮ爭・､・" + str2 + " 爨ｪ爨ｰ";
     }
 
     @Override // core.clnTCv2M
@@ -9956,8 +9956,8 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String w1oFEcp8(int i, String str) {
-        String strLyrUgTu = H6OWkXZ5h.LyrUgTu(i, " ", "प्रोजेक्ट");
-        return str == null ? strLyrUgTu : v9PYFr2V.ETXmI(strLyrUgTu, " · डिवाइस पर ", str);
+        String strLyrUgTu = H6OWkXZ5h.LyrUgTu(i, " ", "爨ｪ爭財､ｰ爭金､憫･・､歩･財､・);
+        return str == null ? strLyrUgTu : v9PYFr2V.ETXmI(strLyrUgTu, " ﾂｷ 爨｡爨ｿ爨ｵ爨ｾ爨・､ｸ 爨ｪ爨ｰ ", str);
     }
 
     @Override // core.clnTCv2M
@@ -9977,7 +9977,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wDcZsq(int i, int i2) {
-        return v9PYFr2V.ADIKda(" में से ", i2, " फ़ाइलें इंपोर्ट नहीं हो सकीं", i);
+        return v9PYFr2V.ADIKda(" 爨ｮ爭・､・爨ｸ爭・", i2, " 爨ｫ爨ｼ爨ｾ爨・､ｲ爭・､・爨・､も､ｪ爭金､ｰ爭財､・爨ｨ爨ｹ爭爨・爨ｹ爭・爨ｸ爨歩･爨・, i);
     }
 
     @Override // core.clnTCv2M
@@ -10022,7 +10022,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wReBNmU(int i) {
-        return lwH0w.pCMOplmOO(i, "मेरा स्टाइल ");
+        return lwH0w.pCMOplmOO(i, "爨ｮ爭・､ｰ爨ｾ 爨ｸ爭財､游､ｾ爨・､ｲ ");
     }
 
     @Override // core.clnTCv2M
@@ -10037,7 +10037,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wbZUL(int i) {
-        return lwH0w.ADIKda(i, "शेयर करें (", ")");
+        return lwH0w.ADIKda(i, "爨ｶ爭・､ｯ爨ｰ 爨歩､ｰ爭・､・(", ")");
     }
 
     @Override // core.clnTCv2M
@@ -10052,7 +10052,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wcf87(String str) {
-        return H6OWkXZ5h.VqSO4Lt("इमेज गैलरी (Pictures/Keyflow) में ", str, " पर सेव हो गई।");
+        return H6OWkXZ5h.VqSO4Lt("爨・､ｮ爭・､・爨伶･謂､ｲ爨ｰ爭 (Pictures/Tsuki) 爨ｮ爭・､・", str, " 爨ｪ爨ｰ 爨ｸ爭・､ｵ 爨ｹ爭・爨伶､謂･､");
     }
 
     @Override // core.clnTCv2M
@@ -10131,7 +10131,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String x1kkxOVU(String str) {
-        return H6OWkXZ5h.VqSO4Lt("\"", str, "\" हटाएँ?");
+        return H6OWkXZ5h.VqSO4Lt("\"", str, "\" 爨ｹ爨游､ｾ爨鐘､・");
     }
 
     @Override // core.clnTCv2M
@@ -10214,7 +10214,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String xNkxVAt(int i) {
-        return lwH0w.ADIKda(i, "वीडियो फ़्रेम रेंडर हो रहे हैं (", "%)...");
+        return lwH0w.ADIKda(i, "爨ｵ爭爨｡爨ｿ爨ｯ爭・爨ｫ爨ｼ爭財､ｰ爭・､ｮ 爨ｰ爭・､も､｡爨ｰ 爨ｹ爭・爨ｰ爨ｹ爭・爨ｹ爭謂､・(", "%)...");
     }
 
     @Override // core.clnTCv2M
@@ -10321,7 +10321,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String xsHoDzb(String str) {
-        return x81uH1X.ETXmI(str, "“", str, "” के रूप में इंपोर्ट हुआ");
+        return x81uH1X.ETXmI(str, "窶・, str, "窶・爨歩･・爨ｰ爭も､ｪ 爨ｮ爭・､・爨・､も､ｪ爭金､ｰ爭財､・爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
@@ -10442,7 +10442,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String yQ9WjVhx(int i, String str) {
         str.getClass();
-        return "सभी " + str + " कॉपी करें (" + i + ")";
+        return "爨ｸ爨ｭ爭 " + str + " 爨歩･霞､ｪ爭 爨歩､ｰ爭・､・(" + i + ")";
     }
 
     @Override // core.clnTCv2M
@@ -10458,7 +10458,7 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String ySrvX(int i, String str) {
         str.getClass();
-        return i == 1 ? H6OWkXZ5h.VqSO4Lt("1 प्रॉपर्टी ", str, " में पेस्ट की गई") : v9PYFr2V.QVd7WzeM(" प्रॉपर्टी ", str, i, " में पेस्ट की गईं");
+        return i == 1 ? H6OWkXZ5h.VqSO4Lt("1 爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ ", str, " 爨ｮ爭・､・爨ｪ爭・､ｸ爭財､・爨歩･ 爨伶､・) : v9PYFr2V.QVd7WzeM(" 爨ｪ爭財､ｰ爭霞､ｪ爨ｰ爭財､游･ ", str, i, " 爨ｮ爭・､・爨ｪ爭・､ｸ爭財､・爨歩･ 爨伶､謂､・);
     }
 
     @Override // core.clnTCv2M
@@ -10599,10 +10599,10 @@ public final class NuJAJB implements clnTCv2M {
         str2.getClass();
         StringBuilder sb = new StringBuilder();
         sb.append(i);
-        sb.append(" दिन मुफ़्त, फिर ");
+        sb.append(" 爨ｦ爨ｿ爨ｨ 爨ｮ爭≒､ｫ爨ｼ爭財､､, 爨ｫ爨ｿ爨ｰ ");
         sb.append(str);
-        sb.append(" प्रति ");
-        return H6OWkXZ5h.rGxYDgGQl(str2, "। रद्द किए जाने तक अपने-आप रीन्यू होता है। Google Play में कभी भी रद्द करें।", sb);
+        sb.append(" 爨ｪ爭財､ｰ爨､爨ｿ ");
+        return H6OWkXZ5h.rGxYDgGQl(str2, "爭､ 爨ｰ爨ｦ爭財､ｦ 爨歩､ｿ爨・爨憫､ｾ爨ｨ爭・爨､爨・爨・､ｪ爨ｨ爭・爨・､ｪ 爨ｰ爭爨ｨ爭財､ｯ爭・爨ｹ爭金､､爨ｾ 爨ｹ爭謂･､ Google Play 爨ｮ爭・､・爨歩､ｭ爭 爨ｭ爭 爨ｰ爨ｦ爭財､ｦ 爨歩､ｰ爭・､も･､", sb);
     }
 
     @Override // core.clnTCv2M
@@ -10629,12 +10629,12 @@ public final class NuJAJB implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String zPZfl(String str, String str2) {
         str2.getClass();
-        return str + " " + str2 + " पर लगाया गया";
+        return str + " " + str2 + " 爨ｪ爨ｰ 爨ｲ爨伶､ｾ爨ｯ爨ｾ 爨伶､ｯ爨ｾ";
     }
 
     @Override // core.clnTCv2M
     public final String zPZt4ZDH(String str) {
-        return str.concat(" में सेव हुआ");
+        return str.concat(" 爨ｮ爭・､・爨ｸ爭・､ｵ 爨ｹ爭≒､・);
     }
 
     @Override // core.clnTCv2M
@@ -10670,7 +10670,7 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String zh5wx(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " बदले गए");
+        return v9PYFr2V.HFMOOd6dn(i, " 爨ｬ爨ｦ爨ｲ爭・爨伶､・);
     }
 
     @Override // core.clnTCv2M
@@ -10690,8 +10690,8 @@ public final class NuJAJB implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String znGojyAQ(int i) {
-        Object obj = "पैरेलल";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("पैरेलल", "पॉइंट", "स्पॉट", "एंबिएंट");
+        Object obj = "爨ｪ爭謂､ｰ爭・､ｲ爨ｲ";
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("爨ｪ爭謂､ｰ爭・､ｲ爨ｲ", "爨ｪ爭霞､・､も､・, "爨ｸ爭財､ｪ爭霞､・, "爨鐘､も､ｬ爨ｿ爨鐘､も､・);
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -10749,3 +10749,4 @@ public final class NuJAJB implements clnTCv2M {
         return SrCp1ZDS;
     }
 }
+

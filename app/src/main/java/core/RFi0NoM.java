@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.net.Uri;
@@ -450,7 +450,7 @@ public final /* synthetic */ class RFi0NoM implements dLG4I {
                         for (String str5 : nmrKhv7X2.ADIKda) {
                             ptqBrJ.l844Z(new XMYt1(i7, ptqBrJ, str3, str5), str5);
                         }
-                        Object threadLocal = context2.getThreadLocal("keyflow.expression.budget");
+                        Object threadLocal = context2.getThreadLocal("tsuki.expression.budget");
                         B8oAV b8oAV = threadLocal instanceof B8oAV ? (B8oAV) threadLocal : null;
                         tXEfk3.ADIKda = b8oAV == null;
                         if (!z7) {
@@ -458,7 +458,7 @@ public final /* synthetic */ class RFi0NoM implements dLG4I {
                         } else if (b8oAV == null || b8oAV.whjgU <= 0) {
                             b8oAV = new B8oAV(Long.MAX_VALUE, 100000000L);
                         }
-                        context2.putThreadLocal("keyflow.expression.budget", b8oAV);
+                        context2.putThreadLocal("tsuki.expression.budget", b8oAV);
                         Object objExec = script.exec(context2, ptqBrJ);
                         int size2 = list2.size();
                         if (objExec == null || (objExec instanceof Undefined)) {
@@ -545,3 +545,4 @@ public final /* synthetic */ class RFi0NoM implements dLG4I {
         this.LyrUgTu = de0c1i2;
     }
 }
+

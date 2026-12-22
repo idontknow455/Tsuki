@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="AlertDialog.AppCompat" parent="@style/Base.AlertDialog.AppCompat">
     </style>
@@ -1645,17 +1645,17 @@
         <item name="android:windowAnimationStyle">@null</item>
         <item name="android:backgroundDimEnabled">false</item>
     </style>
-    <style name="Theme.Keyflow" parent="@style/Theme.MaterialComponents.DayNight.DarkActionBar">
-        <item name="android:statusBarColor">@color/keyflow_background</item>
-        <item name="android:navigationBarColor">@color/keyflow_background</item>
+    <style name="Theme.Tsuki" parent="@style/Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="android:statusBarColor">@color/tsuki_background</item>
+        <item name="android:navigationBarColor">@color/tsuki_background</item>
         <item name="android:windowLightStatusBar">false</item>
         <item name="android:windowLightNavigationBar">false</item>
         <item name="colorOnPrimary">@color/black</item>
         <item name="colorOnSecondary">@color/black</item>
-        <item name="colorPrimary">@color/keyflow_accent</item>
-        <item name="colorPrimaryVariant">@color/keyflow_accent_dark</item>
-        <item name="colorSecondary">@color/keyflow_accent</item>
-        <item name="colorSecondaryVariant">@color/keyflow_accent_dark</item>
+        <item name="colorPrimary">@color/tsuki_accent</item>
+        <item name="colorPrimaryVariant">@color/tsuki_accent_dark</item>
+        <item name="colorSecondary">@color/tsuki_accent</item>
+        <item name="colorSecondaryVariant">@color/tsuki_accent_dark</item>
     </style>
     <style name="Theme.MaterialComponents" parent="@style/Base.Theme.MaterialComponents">
     </style>
@@ -2641,3 +2641,4 @@
         <item name="statusBarBackground">#000000</item>
     </style>
 </resources>
+

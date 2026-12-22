@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.Map;
 
@@ -21,7 +21,7 @@ public final /* synthetic */ class Fwi2yi extends igZqu implements GDlMcAC {
     public final /* synthetic */ jAL4kp1Rj wG8XtF;
 
     public Fwi2yi(de0C1i de0c1i, ku1nCC8J ku1ncc8j, de0C1i de0c1i2, xIoW1C xiow1c, NVU1I76T nvu1i76t, long j, jAL4kp1Rj jal4kp1rj, HZG6iE9 hZG6iE9, HZG6iE9 hZG6iE10, de0C1i de0c1i3, jAL4kp1Rj jal4kp1rj2, t5tKsKVF0 t5tkskvf0, BiWD0 biWD0, N1fObMQ n1fObMQ, long j2, int i) {
-        super(3, VVuLd.class, "placeAnchorForPaste", "EditorScreenContent$placeAnchorForPaste(Landroidx/compose/runtime/State;Landroidx/compose/runtime/snapshots/SnapshotStateList;Landroidx/compose/runtime/State;Lcom/angkin/keyflow/model/Composition;Lcom/angkin/keyflow/viewmodel/EditorViewModel;JLandroidx/compose/runtime/snapshots/SnapshotStateMap;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/State;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Lcom/angkin/keyflow/engine/TransformValueStore;Lcom/angkin/keyflow/engine/KeyframeStore;Lcom/angkin/keyflow/engine/ExpressionStore;JLjava/lang/String;FF)Z", 0);
+        super(3, VVuLd.class, "placeAnchorForPaste", "EditorScreenContent$placeAnchorForPaste(Landroidx/compose/runtime/State;Landroidx/compose/runtime/snapshots/SnapshotStateList;Landroidx/compose/runtime/State;Lcom/tsuki/tsuki/model/Composition;Lcom/tsuki/tsuki/viewmodel/EditorViewModel;JLandroidx/compose/runtime/snapshots/SnapshotStateMap;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/State;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Lcom/tsuki/tsuki/engine/TransformValueStore;Lcom/tsuki/tsuki/engine/KeyframeStore;Lcom/tsuki/tsuki/engine/ExpressionStore;JLjava/lang/String;FF)Z", 0);
         this.VqSO4Lt = i;
         switch (i) {
             case 1:
@@ -40,7 +40,7 @@ public final /* synthetic */ class Fwi2yi extends igZqu implements GDlMcAC {
                 this.wDcZsq = biWD0;
                 this.JDp16 = n1fObMQ;
                 this.rDKpR1 = j2;
-                super(3, VVuLd.class, "placeAnchorForPaste", "EditorScreenContent$placeAnchorForPaste(Landroidx/compose/runtime/State;Landroidx/compose/runtime/snapshots/SnapshotStateList;Landroidx/compose/runtime/State;Lcom/angkin/keyflow/model/Composition;Lcom/angkin/keyflow/viewmodel/EditorViewModel;JLandroidx/compose/runtime/snapshots/SnapshotStateMap;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/State;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Lcom/angkin/keyflow/engine/TransformValueStore;Lcom/angkin/keyflow/engine/KeyframeStore;Lcom/angkin/keyflow/engine/ExpressionStore;JLjava/lang/String;FF)Z", 0);
+                super(3, VVuLd.class, "placeAnchorForPaste", "EditorScreenContent$placeAnchorForPaste(Landroidx/compose/runtime/State;Landroidx/compose/runtime/snapshots/SnapshotStateList;Landroidx/compose/runtime/State;Lcom/tsuki/tsuki/model/Composition;Lcom/tsuki/tsuki/viewmodel/EditorViewModel;JLandroidx/compose/runtime/snapshots/SnapshotStateMap;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/State;Landroidx/compose/runtime/snapshots/SnapshotStateMap;Lcom/tsuki/tsuki/engine/TransformValueStore;Lcom/tsuki/tsuki/engine/KeyframeStore;Lcom/tsuki/tsuki/engine/ExpressionStore;JLjava/lang/String;FF)Z", 0);
                 break;
             default:
                 this.qLct9R1Ik = de0c1i;
@@ -96,3 +96,4 @@ public final /* synthetic */ class Fwi2yi extends igZqu implements GDlMcAC {
         }
     }
 }
+

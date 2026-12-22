@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.ContentResolver;
 import android.content.ContentValues;
@@ -931,10 +931,10 @@ public abstract class ahYTF0COw {
         contentValues.put("mime_type", str2);
         int i = 1;
         if (z) {
-            contentValues.put("relative_path", str3.concat("/Keyflow"));
+            contentValues.put("relative_path", str3.concat("/Tsuki"));
             contentValues.put("is_pending", (Integer) 1);
         } else {
-            File file3 = new File(Environment.getExternalStoragePublicDirectory(str3), "Keyflow");
+            File file3 = new File(Environment.getExternalStoragePublicDirectory(str3), "Tsuki");
             if (!file3.isDirectory() && !file3.mkdirs()) {
                 hLre3N.ETXmI("Gallery directory unavailable");
                 return null;
@@ -1098,7 +1098,7 @@ public abstract class ahYTF0COw {
                 a9wpCYS.rinpGNjq6(-883293647);
             } else {
                 a9wpCYS.rinpGNjq6(-876008430);
-                LyrUgTu(clntcv2m.knEam5CU(), numValueOf + " × " + numValueOf2, a9wpCYS, 0);
+                LyrUgTu(clntcv2m.knEam5CU(), numValueOf + " ﾃ・" + numValueOf2, a9wpCYS, 0);
             }
             a9wpCYS.VqSO4Lt(false);
             Float f = bi7tbftz != null ? bi7tbftz.HFMOOd6dn : null;
@@ -2031,11 +2031,11 @@ public abstract class ahYTF0COw {
                     c = 2;
                     if (i3 == 2) {
                         c2 = 4;
-                        str = "½";
+                        str = "ﾂｽ";
                     } else if (i3 != 3) {
                         c2 = 4;
                         if (i3 == 4) {
-                            str = "¼";
+                            str = "ﾂｼ";
                         } else {
                             if (i3 != 5) {
                                 hLre3N.ADIKda();
@@ -2045,7 +2045,7 @@ public abstract class ahYTF0COw {
                         }
                     } else {
                         c2 = 4;
-                        str = "⅓";
+                        str = "竇・;
                     }
                 } else {
                     c = 2;
@@ -2312,3 +2312,4 @@ public abstract class ahYTF0COw {
         }
     }
 }
+

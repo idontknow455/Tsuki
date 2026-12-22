@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class jT1qQ1E extends igZqu implements dLG4I {
     public final /* synthetic */ int VqSO4Lt;
@@ -6,13 +6,13 @@ public final /* synthetic */ class jT1qQ1E extends igZqu implements dLG4I {
     public final /* synthetic */ long rj2oTU;
 
     public jT1qQ1E(xsf5Ve8AE xsf5ve8ae, long j, int i) {
-        super(1, VVuLd.class, "v", "frame$v(Lcom/angkin/keyflow/model/TextAnimator;JLcom/angkin/keyflow/model/TextAnimProperty;)F", 0);
+        super(1, VVuLd.class, "v", "frame$v(Lcom/tsuki/tsuki/model/TextAnimator;JLcom/tsuki/tsuki/model/TextAnimProperty;)F", 0);
         this.VqSO4Lt = i;
         switch (i) {
             case 1:
                 this.qLct9R1Ik = xsf5ve8ae;
                 this.rj2oTU = j;
-                super(1, VVuLd.class, "v", "frame$v(Lcom/angkin/keyflow/model/TextAnimator;JLcom/angkin/keyflow/model/TextAnimProperty;)F", 0);
+                super(1, VVuLd.class, "v", "frame$v(Lcom/tsuki/tsuki/model/TextAnimator;JLcom/tsuki/tsuki/model/TextAnimProperty;)F", 0);
                 break;
             default:
                 this.qLct9R1Ik = xsf5ve8ae;
@@ -48,3 +48,4 @@ public final /* synthetic */ class jT1qQ1E extends igZqu implements dLG4I {
         this.rj2oTU = j;
     }
 }
+

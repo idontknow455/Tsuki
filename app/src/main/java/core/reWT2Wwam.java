@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.List;
 import java.util.Locale;
@@ -7,1291 +7,1291 @@ import org.mozilla.javascript.Token;
 public final class reWT2Wwam implements clnTCv2M {
     public final /* synthetic */ XuN3CnSN f6rOkeW = XuN3CnSN.f6rOkeW;
     public static final reWT2Wwam whjgU = new reWT2Wwam();
-    public static final String ezDzCv6 = "ฉาก 3D";
-    public static final String ul9uLJUM = "ฉาก";
-    public static final String l844Z = "รวมเป็นฉาก 3D";
-    public static final String UgSSdblux = "นำออกจากฉาก";
-    public static final String HFMOOd6dn = "วัตถุ";
-    public static final String pCMOplmOO = "สภาพแวดล้อม";
-    public static final String ADIKda = "การเคลื่อนไหว";
-    public static final String AAWjF6fH = "ฉากนี้ยังว่างอยู่ เพิ่มวัตถุ 3D ไฟ หรือ null ด้านล่าง";
-    public static final String QVd7WzeM = "เพิ่มลงในฉาก";
-    public static final String ETXmI = "เข้าสู่ฉาก";
-    public static final String yzolvGg = "เข้า";
-    public static final String LyrUgTu = "เสร็จ";
-    public static final String wZgCypW = "ย้าย";
-    public static final String K9OlLG = "หมุน";
-    public static final String VqSO4Lt = "กล้อง";
-    public static final String qLct9R1Ik = "รีเซ็ตมุมมอง";
-    public static final String rj2oTU = "แล็บฉาก";
-    public static final String rGxYDgGQl = "มุมมองอิสระ";
-    public static final String O6GpiiET = "แตะวัตถุเพื่อเลือก · ลากหน้าจอเพื่อหมุนมุมมอง · ใช้สองนิ้วเพื่อเลื่อนและซูม";
-    public static final String v1apS = "สร้างฉาก 3D แล้ว";
-    public static final String LjzdkTaiR = "ใส่ได้เฉพาะวัตถุ 3D ไฟ และ null ในฉาก";
-    public static final String kYyJL6z = "เลือกวัตถุ 3D ไฟ หรือ null ก่อน";
-    public static final String u7AVZt5 = "ฉากไม่สามารถมีกลุ่มได้ ให้สร้างกลุ่มนอกฉากแทน";
-    public static final String nccOKIk2y = "เงาร่วม";
-    public static final String efpUr = "พื้น";
-    public static final String wG8XtF = "หมอก";
-    public static final String YjE2wtb2 = "แสงฟุ้ง";
-    public static final String wDcZsq = "แสงแฟลร์เลนส์";
-    public static final String JDp16 = "รับเงา";
-    public static final String rDKpR1 = "พื้น หมอก แสงฟุ้ง และแสงแฟลร์เลนส์มีผลกับทั้งฉาก แถวที่มีรูปเพชรใส่คีย์เฟรมได้";
-    public static final String lfEweIeJ = "ในฉาก 3D เอฟเฟกต์ 2D มาสก์ การผสม และโมชันเบลอจะไม่มีผลกับวัตถุแต่ละชิ้น ให้ใส่ไว้ที่เลเยอร์ฉากแทน";
-    public static final String j8bBm6Bc = "เพิ่มวัตถุลงในฉากก่อน";
-    public static final String Nz1TwXGk = "แตะวัตถุในแท็บวัตถุเพื่อทำให้วัตถุอื่นเคลื่อนไหว แก้คีย์เฟรมได้ในไทม์ไลน์";
-    public static final String IexGxNR = "ทำเป็น 3D";
-    public static final String BeCsUfuE = "รูปร่าง";
-    public static final String jFnKp = "รูปร่างนี้ไม่มีพื้นที่เติมสีแบบปิดหรือเส้นขอบที่มองเห็นให้ดันขึ้นเป็น 3D";
-    public static final String HyZdy = "เส้นโครงมีเกิน 50,000 จุด ให้ลดความซับซ้อนของรูปร่างก่อน";
-    public static final String DeqBrqJkz = "ภาพนิ่งของต้นฉบับ 2D การแก้ไขต้นฉบับภายหลังจะไม่เปลี่ยนวัตถุนี้";
-    public static final String nxY6Wnl = "ตามต้นฉบับ 2D";
-    public static final String vnhhF08tq = "รูปร่าง 3D จะเปลี่ยนตามแอนิเมชันของเลเยอร์ 2D ที่ซ่อนอยู่ ปิดเพื่อให้รูปร่างนี้คงที่";
-    public static final String udFZ2CUi = "ต้นฉบับ 2D ถูกลบแล้ว จึงคงรูปร่างล่าสุดไว้";
-    public static final String NypfFTf = "แก้ไขรูปร่าง 2D";
-    public static final String w1oFEcp8 = "กลับไป 3D";
-    public static final String UhKhm3qDn = "ภาพถ่าย";
-    public static final String EdgpIq = "เกณฑ์ขอบ";
-    public static final String ABtCvv = "ตามความโปร่งใสจะตัดวัตถุ 3D ตามส่วนโปร่งใสของภาพ (โลโก้ สติกเกอร์ ภาพตัดปะ) การ์ดหนาจะคงทั้งภาพเป็นแผ่น นูนจะยกส่วนที่สว่างขึ้น เหมือนเหรียญปั๊มนูน";
-    public static final String A05T2PMh = "ไม่มีส่วนใดของภาพนี้ทึบพอที่เกณฑ์นี้";
-    public static final String VIhQS3 = "ไม่สามารถทำภาพนี้เป็น 3D ได้";
-    public static final String Je7HgT = "กำลังทำภาพเป็น 3D…";
-    public static final String nRQYckxJL = "ความนูน";
-    public static final String vm8bbaTX = "ความเรียบ";
-    public static final String QsFrG = "ยกส่วนมืดขึ้น";
-    public static final String CaRhJh1 = "ไม่มีกระดูกและค่าน้ำหนักสำหรับภาพนูน";
-    public static final String rinpGNjq6 = "ท่าทาง";
-    public static final String oi1me3gJ = "คีย์อัตโนมัติ";
-    public static final String tGbU5au = "เลือกกระดูกเพื่อหมุน";
-    public static final String M2b6zB = "คีย์ก่อนหน้า";
-    public static final String WfEYtijf = "คีย์ถัดไป";
-    public static final String nATouEU = "เริ่ม";
-    public static final String OR3ZV9Ue = "กลาง";
-    public static final String JYycKj = "เลือกเลเยอร์ ตัวเลือกจะแสดงที่นี่ และเครื่องมืออยู่ทางขวา";
-    public static final String RJNeFuOXC = "ท้าย";
-    public static final String krCyMP = "กำลังโหลดกระดูก…";
-    public static final String IlzY9q = "โหลดกระดูกไม่สำเร็จ เปิดแก้ไข 3D ใหม่เพื่อลองอีกครั้ง";
-    public static final String bZnQgG = "โมเดลนี้ไม่มีกระดูกให้จัดท่า";
-    public static final String ICM9sxe = "หลัก";
-    public static final String tbvUv = "ทั้งหมด";
-    public static final String y5Wb1RRUB = "ค้นหากระดูก";
-    public static final String vMWSEP5G = "ไม่พบกระดูกที่ตรงกัน";
-    public static final String K54fJgGL = "เลือกกระดูกในรายการ หรือแตะข้อต่อในวิวพอร์ต";
-    public static final String fOimT = "ขยายกระดูก";
-    public static final String Jtx7w0m = "ยุบกระดูก";
-    public static final String rhcemTaC = "รีเซ็ตกระดูก";
-    public static final String qKXwb9 = "รีเซ็ตทั้งหมด";
-    public static final String hnbcH = "ซ้ายขวา →";
-    public static final String RB9Whqf = "กำลังสะท้อน…";
-    public static final String Kw4VCW3 = "เลือกคู่";
-    public static final String NrZbcH = "ไม่สามารถสะท้อนท่าทางนี้ได้";
-    public static final String DVehOvVpO = "ถึงขีดจำกัดกระดูกที่จัดท่าแล้ว";
-    public static final String KGq6Kc274 = "สร้างริก";
-    public static final String hRCPsn = "แก้ไขริก";
-    public static final String ZcicS = "ลบริก";
-    public static final String vw9q9qHLp = "เสร็จสิ้นริก";
-    public static final String OOSfM96gc = "รากใหม่";
-    public static final String ofb4fG = "สมมาตร";
-    public static final String Wfzx5PyIL = "แตะโมเดลเพื่อวางข้อต่อภายใน แตะข้อต่อเพื่อเลือก ลากเพื่อย้าย ใช้ ด้านหน้า / ซ้าย / บน เพื่อกำหนดความลึก ลากพื้นที่ว่างเพื่อหมุนมุมมอง บีบนิ้วเพื่อซูม เสร็จสิ้นหรือยกเลิกริกนี้ก่อนกดเสร็จ";
-    public static final String jaf6vzc1U = "สร้างริกนี้ไม่สำเร็จ ลองอีกครั้ง";
-    public static final String s58UT5AXy = "ท่าทาง คีย์เฟรม และนิพจน์ของกระดูกที่ลบจะถูกนำออก ดำเนินการต่อหรือไม่";
-    public static final String f8UnRI8 = "สูงสุด 128 กระดูก รวมคู่สมมาตร";
-    public static final String UwABhz = "ทำแอนิเมชันริกแบบแมนนวลด้วยคีย์เฟรมกระดูกในริก";
-    public static final String Iae6nVod2 = "แสง";
-    public static final String jdqpC = "แสง";
-    public static final String xBmcM = "ประเภท";
-    public static final String WAs82OgJ = "ความเข้ม (%)";
-    public static final String mGCpGuKJ = "สี";
-    public static final String kpJ6UDC = "มุมกรวย";
-    public static final String pKfbhz1 = "ความนุ่มกรวย (%)";
-    public static final String SVzd8 = "การจางลง";
-    public static final String tDwmhV29 = "รัศมี (px)";
-    public static final String MknLd6D = "ทอดเงา";
-    public static final String GzHHoVv = "ความเข้มเงา (%)";
-    public static final String VyNX2 = "ความนุ่มเงา (%)";
-    public static final String eqTAAq9U7 = "ให้แสงเฉพาะโมเดล 3D ข้อความ 3D และรูปร่าง 3D ภาพถ่าย วิดีโอ และเลเยอร์ 2D ไม่ได้รับแสง";
-    public static final String yAWRFT8N = "แสงแวดล้อมไม่มีตำแหน่งหรือทิศทาง จะทำให้วัตถุ 3D ทุกชิ้นที่ได้รับสว่างขึ้นเท่ากัน";
-    public static final String i7GiwZz = "แสงมีผลเฉพาะโมเดล 3D ข้อความ 3D และรูปร่าง 3D";
-    public static final String VlVBNV4cW = "ย้ายแสง";
-    public static final String ChGta = "เล็งแสง";
-    public static final String eV98xC0 = "ใช้แสงของฉาก";
+    public static final String ezDzCv6 = "犧霞ｸｲ犧・3D";
+    public static final String ul9uLJUM = "犧霞ｸｲ犧・;
+    public static final String l844Z = "犧｣犧ｧ犧｡犹犧巵ｹ・ｸ吭ｸ霞ｸｲ犧・3D";
+    public static final String UgSSdblux = "犧吭ｸｳ犧ｭ犧ｭ犧≒ｸ謂ｸｲ犧≒ｸ霞ｸｲ犧・;
+    public static final String HFMOOd6dn = "犧ｧ犧ｱ犧歩ｸ籾ｸｸ";
+    public static final String pCMOplmOO = "犧ｪ犧犧ｲ犧樅ｹ≒ｸｧ犧扉ｸ･犹霞ｸｭ犧｡";
+    public static final String ADIKda = "犧≒ｸｲ犧｣犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ";
+    public static final String AAWjF6fH = "犧霞ｸｲ犧≒ｸ吭ｸｵ犹霞ｸ｢犧ｱ犧・ｸｧ犹謂ｸｲ犧・ｸｭ犧｢犧ｹ犹・犹犧樅ｸｴ犹謂ｸ｡犧ｧ犧ｱ犧歩ｸ籾ｸｸ 3D 犹・ｸ・犧ｫ犧｣犧ｷ犧ｭ null 犧扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・;
+    public static final String QVd7WzeM = "犹犧樅ｸｴ犹謂ｸ｡犧･犧・ｹ・ｸ吭ｸ霞ｸｲ犧・;
+    public static final String ETXmI = "犹犧もｹ霞ｸｲ犧ｪ犧ｹ犹謂ｸ霞ｸｲ犧・;
+    public static final String yzolvGg = "犹犧もｹ霞ｸｲ";
+    public static final String LyrUgTu = "犹犧ｪ犧｣犹・ｸ・;
+    public static final String wZgCypW = "犧｢犹霞ｸｲ犧｢";
+    public static final String K9OlLG = "犧ｫ犧｡犧ｸ犧・;
+    public static final String VqSO4Lt = "犧≒ｸ･犹霞ｸｭ犧・;
+    public static final String qLct9R1Ik = "犧｣犧ｵ犹犧金ｹ・ｸ歩ｸ｡犧ｸ犧｡犧｡犧ｭ犧・;
+    public static final String rj2oTU = "犹≒ｸ･犹・ｸ壟ｸ霞ｸｲ犧・;
+    public static final String rGxYDgGQl = "犧｡犧ｸ犧｡犧｡犧ｭ犧・ｸｭ犧ｴ犧ｪ犧｣犧ｰ";
+    public static final String O6GpiiET = "犹≒ｸ歩ｸｰ犧ｧ犧ｱ犧歩ｸ籾ｸｸ犹犧樅ｸｷ犹謂ｸｭ犹犧･犧ｷ犧ｭ犧・ﾂｷ 犧･犧ｲ犧≒ｸｫ犧吭ｹ霞ｸｲ犧謂ｸｭ犹犧樅ｸｷ犹謂ｸｭ犧ｫ犧｡犧ｸ犧吭ｸ｡犧ｸ犧｡犧｡犧ｭ犧・ﾂｷ 犹・ｸ癌ｹ霞ｸｪ犧ｭ犧・ｸ吭ｸｴ犹霞ｸｧ犹犧樅ｸｷ犹謂ｸｭ犹犧･犧ｷ犹謂ｸｭ犧吭ｹ≒ｸ･犧ｰ犧金ｸｹ犧｡";
+    public static final String v1apS = "犧ｪ犧｣犹霞ｸｲ犧・ｸ霞ｸｲ犧・3D 犹≒ｸ･犹霞ｸｧ";
+    public static final String LjzdkTaiR = "犹・ｸｪ犹謂ｹ・ｸ扉ｹ霞ｹ犧霞ｸ樅ｸｲ犧ｰ犧ｧ犧ｱ犧歩ｸ籾ｸｸ 3D 犹・ｸ・犹≒ｸ･犧ｰ null 犹・ｸ吭ｸ霞ｸｲ犧・;
+    public static final String kYyJL6z = "犹犧･犧ｷ犧ｭ犧≒ｸｧ犧ｱ犧歩ｸ籾ｸｸ 3D 犹・ｸ・犧ｫ犧｣犧ｷ犧ｭ null 犧≒ｹ謂ｸｭ犧・;
+    public static final String u7AVZt5 = "犧霞ｸｲ犧≒ｹ・ｸ｡犹謂ｸｪ犧ｲ犧｡犧ｲ犧｣犧籾ｸ｡犧ｵ犧≒ｸ･犧ｸ犹謂ｸ｡犹・ｸ扉ｹ・犹・ｸｫ犹霞ｸｪ犧｣犹霞ｸｲ犧・ｸ≒ｸ･犧ｸ犹謂ｸ｡犧吭ｸｭ犧≒ｸ霞ｸｲ犧≒ｹ≒ｸ伶ｸ・;
+    public static final String nccOKIk2y = "犹犧・ｸｲ犧｣犹謂ｸｧ犧｡";
+    public static final String efpUr = "犧樅ｸｷ犹霞ｸ・;
+    public static final String wG8XtF = "犧ｫ犧｡犧ｭ犧・;
+    public static final String YjE2wtb2 = "犹≒ｸｪ犧・ｸ游ｸｸ犹霞ｸ・;
+    public static final String wDcZsq = "犹≒ｸｪ犧・ｹ≒ｸ游ｸ･犧｣犹呉ｹ犧･犧吭ｸｪ犹・;
+    public static final String JDp16 = "犧｣犧ｱ犧壟ｹ犧・ｸｲ";
+    public static final String rDKpR1 = "犧樅ｸｷ犹霞ｸ・犧ｫ犧｡犧ｭ犧・犹≒ｸｪ犧・ｸ游ｸｸ犹霞ｸ・犹≒ｸ･犧ｰ犹≒ｸｪ犧・ｹ≒ｸ游ｸ･犧｣犹呉ｹ犧･犧吭ｸｪ犹呉ｸ｡犧ｵ犧憫ｸ･犧≒ｸｱ犧壟ｸ伶ｸｱ犹霞ｸ・ｸ霞ｸｲ犧・犹≒ｸ籾ｸｧ犧伶ｸｵ犹謂ｸ｡犧ｵ犧｣犧ｹ犧巵ｹ犧樅ｸ癌ｸ｣犹・ｸｪ犹謂ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犹・ｸ扉ｹ・;
+    public static final String lfEweIeJ = "犹・ｸ吭ｸ霞ｸｲ犧・3D 犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・2D 犧｡犧ｲ犧ｪ犧≒ｹ・犧≒ｸｲ犧｣犧憫ｸｪ犧｡ 犹≒ｸ･犧ｰ犹もｸ｡犧癌ｸｱ犧吭ｹ犧壟ｸ･犧ｭ犧謂ｸｰ犹・ｸ｡犹謂ｸ｡犧ｵ犧憫ｸ･犧≒ｸｱ犧壟ｸｧ犧ｱ犧歩ｸ籾ｸｸ犹≒ｸ歩ｹ謂ｸ･犧ｰ犧癌ｸｴ犹霞ｸ・犹・ｸｫ犹霞ｹ・ｸｪ犹謂ｹ・ｸｧ犹霞ｸ伶ｸｵ犹謂ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ霞ｸｲ犧≒ｹ≒ｸ伶ｸ・;
+    public static final String j8bBm6Bc = "犹犧樅ｸｴ犹謂ｸ｡犧ｧ犧ｱ犧歩ｸ籾ｸｸ犧･犧・ｹ・ｸ吭ｸ霞ｸｲ犧≒ｸ≒ｹ謂ｸｭ犧・;
+    public static final String Nz1TwXGk = "犹≒ｸ歩ｸｰ犧ｧ犧ｱ犧歩ｸ籾ｸｸ犹・ｸ吭ｹ≒ｸ伶ｹ・ｸ壟ｸｧ犧ｱ犧歩ｸ籾ｸｸ犹犧樅ｸｷ犹謂ｸｭ犧伶ｸｳ犹・ｸｫ犹霞ｸｧ犧ｱ犧歩ｸ籾ｸｸ犧ｭ犧ｷ犹謂ｸ吭ｹ犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ 犹≒ｸ≒ｹ霞ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犹・ｸ扉ｹ霞ｹ・ｸ吭ｹ・ｸ伶ｸ｡犹呉ｹ・ｸ･犧吭ｹ・;
+    public static final String IexGxNR = "犧伶ｸｳ犹犧巵ｹ・ｸ・3D";
+    public static final String BeCsUfuE = "犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・;
+    public static final String jFnKp = "犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ｡犧ｵ犧樅ｸｷ犹霞ｸ吭ｸ伶ｸｵ犹謂ｹ犧歩ｸｴ犧｡犧ｪ犧ｵ犹≒ｸ壟ｸ壟ｸ巵ｸｴ犧扉ｸｫ犧｣犧ｷ犧ｭ犹犧ｪ犹霞ｸ吭ｸもｸｭ犧壟ｸ伶ｸｵ犹謂ｸ｡犧ｭ犧・ｹ犧ｫ犹・ｸ吭ｹ・ｸｫ犹霞ｸ扉ｸｱ犧吭ｸもｸｶ犹霞ｸ吭ｹ犧巵ｹ・ｸ・3D";
+    public static final String HyZdy = "犹犧ｪ犹霞ｸ吭ｹもｸ・ｸ｣犧・ｸ｡犧ｵ犹犧≒ｸｴ犧・50,000 犧謂ｸｸ犧・犹・ｸｫ犹霞ｸ･犧扉ｸ・ｸｧ犧ｲ犧｡犧金ｸｱ犧壟ｸ金ｹ霞ｸｭ犧吭ｸもｸｭ犧・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ≒ｹ謂ｸｭ犧・;
+    public static final String DeqBrqJkz = "犧犧ｲ犧樅ｸ吭ｸｴ犹謂ｸ・ｸもｸｭ犧・ｸ歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧・2D 犧≒ｸｲ犧｣犹≒ｸ≒ｹ霞ｹ・ｸもｸ歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧壟ｸ犧ｲ犧｢犧ｫ犧･犧ｱ犧・ｸ謂ｸｰ犹・ｸ｡犹謂ｹ犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸｧ犧ｱ犧歩ｸ籾ｸｸ犧吭ｸｵ犹・;
+    public static final String nxY6Wnl = "犧歩ｸｲ犧｡犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧・2D";
+    public static final String vnhhF08tq = "犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・3D 犧謂ｸｰ犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸ歩ｸｲ犧｡犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｸもｸｭ犧・ｹ犧･犹犧｢犧ｭ犧｣犹・2D 犧伶ｸｵ犹謂ｸ金ｹ謂ｸｭ犧吭ｸｭ犧｢犧ｹ犹・犧巵ｸｴ犧扉ｹ犧樅ｸｷ犹謂ｸｭ犹・ｸｫ犹霞ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ吭ｸｵ犹霞ｸ・ｸ・ｸ伶ｸｵ犹・;
+    public static final String udFZ2CUi = "犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧・2D 犧籾ｸｹ犧≒ｸ･犧壟ｹ≒ｸ･犹霞ｸｧ 犧謂ｸｶ犧・ｸ・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ･犹謂ｸｲ犧ｪ犧ｸ犧扉ｹ・ｸｧ犹・;
+    public static final String NypfFTf = "犹≒ｸ≒ｹ霞ｹ・ｸもｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・2D";
+    public static final String w1oFEcp8 = "犧≒ｸ･犧ｱ犧壟ｹ・ｸ・3D";
+    public static final String UhKhm3qDn = "犧犧ｲ犧樅ｸ籾ｹ謂ｸｲ犧｢";
+    public static final String EdgpIq = "犹犧≒ｸ内ｸ隊ｹ呉ｸもｸｭ犧・;
+    public static final String ABtCvv = "犧歩ｸｲ犧｡犧・ｸｧ犧ｲ犧｡犹もｸ巵ｸ｣犹謂ｸ・ｹ・ｸｪ犧謂ｸｰ犧歩ｸｱ犧扉ｸｧ犧ｱ犧歩ｸ籾ｸｸ 3D 犧歩ｸｲ犧｡犧ｪ犹謂ｸｧ犧吭ｹもｸ巵ｸ｣犹謂ｸ・ｹ・ｸｪ犧もｸｭ犧・ｸ犧ｲ犧・(犹もｸ･犹もｸ≒ｹ・犧ｪ犧歩ｸｴ犧≒ｹ犧≒ｸｭ犧｣犹・犧犧ｲ犧樅ｸ歩ｸｱ犧扉ｸ巵ｸｰ) 犧≒ｸｲ犧｣犹呉ｸ扉ｸｫ犧吭ｸｲ犧謂ｸｰ犧・ｸ・ｸ伶ｸｱ犹霞ｸ・ｸ犧ｲ犧樅ｹ犧巵ｹ・ｸ吭ｹ≒ｸ憫ｹ謂ｸ・犧吭ｸｹ犧吭ｸ謂ｸｰ犧｢犧≒ｸｪ犹謂ｸｧ犧吭ｸ伶ｸｵ犹謂ｸｪ犧ｧ犹謂ｸｲ犧・ｸもｸｶ犹霞ｸ・犹犧ｫ犧｡犧ｷ犧ｭ犧吭ｹ犧ｫ犧｣犧ｵ犧｢犧財ｸ巵ｸｱ犹癌ｸ｡犧吭ｸｹ犧・;
+    public static final String A05T2PMh = "犹・ｸ｡犹謂ｸ｡犧ｵ犧ｪ犹謂ｸｧ犧吭ｹ・ｸ扉ｸもｸｭ犧・ｸ犧ｲ犧樅ｸ吭ｸｵ犹霞ｸ伶ｸｶ犧壟ｸ樅ｸｭ犧伶ｸｵ犹謂ｹ犧≒ｸ内ｸ隊ｹ呉ｸ吭ｸｵ犹・;
+    public static final String VIhQS3 = "犹・ｸ｡犹謂ｸｪ犧ｲ犧｡犧ｲ犧｣犧籾ｸ伶ｸｳ犧犧ｲ犧樅ｸ吭ｸｵ犹霞ｹ犧巵ｹ・ｸ・3D 犹・ｸ扉ｹ・;
+    public static final String Je7HgT = "犧≒ｸｳ犧･犧ｱ犧・ｸ伶ｸｳ犧犧ｲ犧樅ｹ犧巵ｹ・ｸ・3D窶ｦ";
+    public static final String nRQYckxJL = "犧・ｸｧ犧ｲ犧｡犧吭ｸｹ犧・;
+    public static final String vm8bbaTX = "犧・ｸｧ犧ｲ犧｡犹犧｣犧ｵ犧｢犧・;
+    public static final String QsFrG = "犧｢犧≒ｸｪ犹謂ｸｧ犧吭ｸ｡犧ｷ犧扉ｸもｸｶ犹霞ｸ・;
+    public static final String CaRhJh1 = "犹・ｸ｡犹謂ｸ｡犧ｵ犧≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｹ≒ｸ･犧ｰ犧・ｹ謂ｸｲ犧吭ｹ霞ｸｳ犧ｫ犧吭ｸｱ犧≒ｸｪ犧ｳ犧ｫ犧｣犧ｱ犧壟ｸ犧ｲ犧樅ｸ吭ｸｹ犧・;
+    public static final String rinpGNjq6 = "犧伶ｹ謂ｸｲ犧伶ｸｲ犧・;
+    public static final String oi1me3gJ = "犧・ｸｵ犧｢犹呉ｸｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ";
+    public static final String tGbU5au = "犹犧･犧ｷ犧ｭ犧≒ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｹ犧樅ｸｷ犹謂ｸｭ犧ｫ犧｡犧ｸ犧・;
+    public static final String M2b6zB = "犧・ｸｵ犧｢犹呉ｸ≒ｹ謂ｸｭ犧吭ｸｫ犧吭ｹ霞ｸｲ";
+    public static final String WfEYtijf = "犧・ｸｵ犧｢犹呉ｸ籾ｸｱ犧扉ｹ・ｸ・;
+    public static final String nATouEU = "犹犧｣犧ｴ犹謂ｸ｡";
+    public static final String OR3ZV9Ue = "犧≒ｸ･犧ｲ犧・;
+    public static final String JYycKj = "犹犧･犧ｷ犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹・犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧≒ｸ謂ｸｰ犹≒ｸｪ犧扉ｸ・ｸ伶ｸｵ犹謂ｸ吭ｸｵ犹・犹≒ｸ･犧ｰ犹犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ｡犧ｷ犧ｭ犧ｭ犧｢犧ｹ犹謂ｸ伶ｸｲ犧・ｸもｸｧ犧ｲ";
+    public static final String RJNeFuOXC = "犧伶ｹ霞ｸｲ犧｢";
+    public static final String krCyMP = "犧≒ｸｳ犧･犧ｱ犧・ｹもｸｫ犧･犧扉ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧≫ｦ";
+    public static final String IlzY9q = "犹もｸｫ犧･犧扉ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｹ・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・犹犧巵ｸｴ犧扉ｹ≒ｸ≒ｹ霞ｹ・ｸ・3D 犹・ｸｫ犧｡犹謂ｹ犧樅ｸｷ犹謂ｸｭ犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String bZnQgG = "犹もｸ｡犹犧扉ｸ･犧吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ｡犧ｵ犧≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｹ・ｸｫ犹霞ｸ謂ｸｱ犧扉ｸ伶ｹ謂ｸｲ";
+    public static final String ICM9sxe = "犧ｫ犧･犧ｱ犧・;
+    public static final String tbvUv = "犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String y5Wb1RRUB = "犧・ｹ霞ｸ吭ｸｫ犧ｲ犧≒ｸ｣犧ｰ犧扉ｸｹ犧・;
+    public static final String vMWSEP5G = "犹・ｸ｡犹謂ｸ樅ｸ壟ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｸ伶ｸｵ犹謂ｸ歩ｸ｣犧・ｸ≒ｸｱ犧・;
+    public static final String K54fJgGL = "犹犧･犧ｷ犧ｭ犧≒ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｹ・ｸ吭ｸ｣犧ｲ犧｢犧≒ｸｲ犧｣ 犧ｫ犧｣犧ｷ犧ｭ犹≒ｸ歩ｸｰ犧もｹ霞ｸｭ犧歩ｹ謂ｸｭ犹・ｸ吭ｸｧ犧ｴ犧ｧ犧樅ｸｭ犧｣犹呉ｸ・;
+    public static final String fOimT = "犧もｸ｢犧ｲ犧｢犧≒ｸ｣犧ｰ犧扉ｸｹ犧・;
+    public static final String Jtx7w0m = "犧｢犧ｸ犧壟ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧・;
+    public static final String rhcemTaC = "犧｣犧ｵ犹犧金ｹ・ｸ歩ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧・;
+    public static final String qKXwb9 = "犧｣犧ｵ犹犧金ｹ・ｸ歩ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String hnbcH = "犧金ｹ霞ｸｲ犧｢犧もｸｧ犧ｲ 竊・;
+    public static final String RB9Whqf = "犧≒ｸｳ犧･犧ｱ犧・ｸｪ犧ｰ犧伶ｹ霞ｸｭ犧吮ｦ";
+    public static final String Kw4VCW3 = "犹犧･犧ｷ犧ｭ犧≒ｸ・ｸｹ犹・;
+    public static final String NrZbcH = "犹・ｸ｡犹謂ｸｪ犧ｲ犧｡犧ｲ犧｣犧籾ｸｪ犧ｰ犧伶ｹ霞ｸｭ犧吭ｸ伶ｹ謂ｸｲ犧伶ｸｲ犧・ｸ吭ｸｵ犹霞ｹ・ｸ扉ｹ・;
+    public static final String DVehOvVpO = "犧籾ｸｶ犧・ｸもｸｵ犧扉ｸ謂ｸｳ犧≒ｸｱ犧扉ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｸ伶ｸｵ犹謂ｸ謂ｸｱ犧扉ｸ伶ｹ謂ｸｲ犹≒ｸ･犹霞ｸｧ";
+    public static final String KGq6Kc274 = "犧ｪ犧｣犹霞ｸｲ犧・ｸ｣犧ｴ犧・;
+    public static final String hRCPsn = "犹≒ｸ≒ｹ霞ｹ・ｸもｸ｣犧ｴ犧・;
+    public static final String ZcicS = "犧･犧壟ｸ｣犧ｴ犧・;
+    public static final String vw9q9qHLp = "犹犧ｪ犧｣犹・ｸ謂ｸｪ犧ｴ犹霞ｸ吭ｸ｣犧ｴ犧・;
+    public static final String OOSfM96gc = "犧｣犧ｲ犧≒ｹ・ｸｫ犧｡犹・;
+    public static final String ofb4fG = "犧ｪ犧｡犧｡犧ｲ犧歩ｸ｣";
+    public static final String Wfzx5PyIL = "犹≒ｸ歩ｸｰ犹もｸ｡犹犧扉ｸ･犹犧樅ｸｷ犹謂ｸｭ犧ｧ犧ｲ犧・ｸもｹ霞ｸｭ犧歩ｹ謂ｸｭ犧犧ｲ犧｢犹・ｸ・犹≒ｸ歩ｸｰ犧もｹ霞ｸｭ犧歩ｹ謂ｸｭ犹犧樅ｸｷ犹謂ｸｭ犹犧･犧ｷ犧ｭ犧・犧･犧ｲ犧≒ｹ犧樅ｸｷ犹謂ｸｭ犧｢犹霞ｸｲ犧｢ 犹・ｸ癌ｹ・犧扉ｹ霞ｸｲ犧吭ｸｫ犧吭ｹ霞ｸｲ / 犧金ｹ霞ｸｲ犧｢ / 犧壟ｸ・犹犧樅ｸｷ犹謂ｸｭ犧≒ｸｳ犧ｫ犧吭ｸ扉ｸ・ｸｧ犧ｲ犧｡犧･犧ｶ犧・犧･犧ｲ犧≒ｸ樅ｸｷ犹霞ｸ吭ｸ伶ｸｵ犹謂ｸｧ犹謂ｸｲ犧・ｹ犧樅ｸｷ犹謂ｸｭ犧ｫ犧｡犧ｸ犧吭ｸ｡犧ｸ犧｡犧｡犧ｭ犧・犧壟ｸｵ犧壟ｸ吭ｸｴ犹霞ｸｧ犹犧樅ｸｷ犹謂ｸｭ犧金ｸｹ犧｡ 犹犧ｪ犧｣犹・ｸ謂ｸｪ犧ｴ犹霞ｸ吭ｸｫ犧｣犧ｷ犧ｭ犧｢犧≒ｹ犧･犧ｴ犧≒ｸ｣犧ｴ犧≒ｸ吭ｸｵ犹霞ｸ≒ｹ謂ｸｭ犧吭ｸ≒ｸ扉ｹ犧ｪ犧｣犹・ｸ・;
+    public static final String jaf6vzc1U = "犧ｪ犧｣犹霞ｸｲ犧・ｸ｣犧ｴ犧≒ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String s58UT5AXy = "犧伶ｹ謂ｸｲ犧伶ｸｲ犧・犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡ 犹≒ｸ･犧ｰ犧吭ｸｴ犧樅ｸ謂ｸ吭ｹ呉ｸもｸｭ犧・ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｸ伶ｸｵ犹謂ｸ･犧壟ｸ謂ｸｰ犧籾ｸｹ犧≒ｸ吭ｸｳ犧ｭ犧ｭ犧・犧扉ｸｳ犹犧吭ｸｴ犧吭ｸ≒ｸｲ犧｣犧歩ｹ謂ｸｭ犧ｫ犧｣犧ｷ犧ｭ犹・ｸ｡犹・;
+    public static final String f8UnRI8 = "犧ｪ犧ｹ犧・ｸｪ犧ｸ犧・128 犧≒ｸ｣犧ｰ犧扉ｸｹ犧・犧｣犧ｧ犧｡犧・ｸｹ犹謂ｸｪ犧｡犧｡犧ｲ犧歩ｸ｣";
+    public static final String UwABhz = "犧伶ｸｳ犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｸ｣犧ｴ犧≒ｹ≒ｸ壟ｸ壟ｹ≒ｸ｡犧吭ｸ吭ｸｧ犧･犧扉ｹ霞ｸｧ犧｢犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｹ・ｸ吭ｸ｣犧ｴ犧・;
+    public static final String Iae6nVod2 = "犹≒ｸｪ犧・;
+    public static final String jdqpC = "犹≒ｸｪ犧・;
+    public static final String xBmcM = "犧巵ｸ｣犧ｰ犹犧犧・;
+    public static final String WAs82OgJ = "犧・ｸｧ犧ｲ犧｡犹犧もｹ霞ｸ｡ (%)";
+    public static final String mGCpGuKJ = "犧ｪ犧ｵ";
+    public static final String kpJ6UDC = "犧｡犧ｸ犧｡犧≒ｸ｣犧ｧ犧｢";
+    public static final String pKfbhz1 = "犧・ｸｧ犧ｲ犧｡犧吭ｸｸ犹謂ｸ｡犧≒ｸ｣犧ｧ犧｢ (%)";
+    public static final String SVzd8 = "犧≒ｸｲ犧｣犧謂ｸｲ犧・ｸ･犧・;
+    public static final String tDwmhV29 = "犧｣犧ｱ犧ｨ犧｡犧ｵ (px)";
+    public static final String MknLd6D = "犧伶ｸｭ犧扉ｹ犧・ｸｲ";
+    public static final String GzHHoVv = "犧・ｸｧ犧ｲ犧｡犹犧もｹ霞ｸ｡犹犧・ｸｲ (%)";
+    public static final String VyNX2 = "犧・ｸｧ犧ｲ犧｡犧吭ｸｸ犹謂ｸ｡犹犧・ｸｲ (%)";
+    public static final String eqTAAq9U7 = "犹・ｸｫ犹霞ｹ≒ｸｪ犧・ｹ犧霞ｸ樅ｸｲ犧ｰ犹もｸ｡犹犧扉ｸ･ 3D 犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡ 3D 犹≒ｸ･犧ｰ犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・3D 犧犧ｲ犧樅ｸ籾ｹ謂ｸｲ犧｢ 犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ 犹≒ｸ･犧ｰ犹犧･犹犧｢犧ｭ犧｣犹・2D 犹・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ｣犧ｱ犧壟ｹ≒ｸｪ犧・;
+    public static final String yAWRFT8N = "犹≒ｸｪ犧・ｹ≒ｸｧ犧扉ｸ･犹霞ｸｭ犧｡犹・ｸ｡犹謂ｸ｡犧ｵ犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・ｸｫ犧｣犧ｷ犧ｭ犧伶ｸｴ犧ｨ犧伶ｸｲ犧・犧謂ｸｰ犧伶ｸｳ犹・ｸｫ犹霞ｸｧ犧ｱ犧歩ｸ籾ｸｸ 3D 犧伶ｸｸ犧≒ｸ癌ｸｴ犹霞ｸ吭ｸ伶ｸｵ犹謂ｹ・ｸ扉ｹ霞ｸ｣犧ｱ犧壟ｸｪ犧ｧ犹謂ｸｲ犧・ｸもｸｶ犹霞ｸ吭ｹ犧伶ｹ謂ｸｲ犧≒ｸｱ犧・;
+    public static final String i7GiwZz = "犹≒ｸｪ犧・ｸ｡犧ｵ犧憫ｸ･犹犧霞ｸ樅ｸｲ犧ｰ犹もｸ｡犹犧扉ｸ･ 3D 犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡ 3D 犹≒ｸ･犧ｰ犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・3D";
+    public static final String VlVBNV4cW = "犧｢犹霞ｸｲ犧｢犹≒ｸｪ犧・;
+    public static final String ChGta = "犹犧･犹・ｸ・ｹ≒ｸｪ犧・;
+    public static final String eV98xC0 = "犹・ｸ癌ｹ霞ｹ≒ｸｪ犧・ｸもｸｭ犧・ｸ霞ｸｲ犧・;
     public static final String Dvw0y = "Ambient occlusion";
-    public static final String mEMVIKn1G = "ความเข้ม occlusion";
-    public static final String f14kZkD = "รัศมี occlusion (px)";
-    public static final String veVFw0SX = "ทำให้รอยพับ มุมด้านใน และจุดที่ชิ้นส่วนสัมผัสกันมืดลง มีผลเฉพาะแสงแวดล้อมและแสงสะท้อน";
-    public static final String PnSrZ3uQZ = "วัตถุนี้ใช้แสงของตัวเองด้านล่าง ไม่ใช่แสงของฉาก";
-    public static final String x54gS = "ไม่มีเลเยอร์แสงที่ส่องถึงวัตถุนี้ จึงใช้แสงของตัวเองด้านล่าง";
-    public static final String soZGydHlB = "กระดูก";
-    public static final String JN3AEsbZ = "แก้ไขค่าน้ำหนัก";
-    public static final String Rp8Yo = "ระยะ";
-    public static final String NUNRJ = "ความนุ่ม";
-    public static final String xiLTFQbO = "เกลี่ย";
-    public static final String R1vdR7EM7 = "ระยะกำหนดว่ากระดูกนี้ดึงได้ไกลแค่ไหน ความนุ่มกำหนดว่าจางลงนุ่มนวลเพียงใด สีแดง = แรง สีน้ำเงิน = ไม่มี แตะข้อต่อเพื่อเลือกกระดูกอื่น";
-    public static final String iOwM6EM = "แตะส่วนหนึ่งของโมเดลเพื่อให้ตามกระดูกนี้ทั้งหมด";
-    public static final String uvZhFkX = "ขนาดแปรง";
-    public static final String gXH4ys8L = "ความแรง";
-    public static final String ubMtR = "ระบายด้วยนิ้วเดียว วงแหวนจะแสดงเหนือนิ้ว สองนิ้วเลื่อนมุมมอง";
-    public static final String pyd8GKq = "อัปเดตค่าน้ำหนักไม่สำเร็จ ลองอีกครั้ง";
-    public static final String OJjKHmD = "มอร์ฟ";
-    public static final String UJwlhs = "กำลังใช้";
-    public static final String oths3 = "ค้นหามอร์ฟ";
-    public static final String ElQwYHj = "ไม่พบมอร์ฟที่ตรงกัน";
-    public static final String YOD5Gbn6z = "เลือกมอร์ฟในรายการ";
-    public static final String HumColm = "น้ำหนัก";
-    public static final String LFT4GofUr = "เพิ่มลงคลิป";
-    public static final String sUIDbO = "ขยับโดยคลิป";
-    public static final String XONlhL95 = "รีเซ็ตมอร์ฟ";
-    public static final String jtb1B = "รีเซ็ตมอร์ฟทั้งหมด";
-    public static final String ArC5gVS = "ถึงขีดจำกัดมอร์ฟที่แก้ไขแล้ว";
-    public static final String cjTGaAf = "ขยับมอร์ฟพร้อมกันได้สูงสุด 8 รายการ โดยใช้รายการที่แรงที่สุด";
-    public static final String vgWUZteRi = "มอร์ฟคือการเปลี่ยนรูปร่างที่เก็บไว้ในโมเดล เช่น ยิ้มหรือกะพริบตา คีย์จะอยู่บนไทม์ไลน์ของตัวแก้ไขที่เพลย์เฮด";
-    public static final String oJkJtN = "โมเดล 3D ไม่รองรับการแทนที่สื่อ";
-    public static final String LJVHr = "ข้อความ 3D";
-    public static final String fZaKR2H = "แอนิเมชันข้อความ 3D";
-    public static final String czBZ9f = "เปลี่ยนชื่อแอนิเมเตอร์";
-    public static final String YaynioL8 = "ภาพถ่ายที่พื้นผิว Realistic สะท้อนแทนสตูดิโอในตัว โลหะเห็นชัดที่สุด";
-    public static final String jiev3 = "เลือกภาพ";
-    public static final String v0e67C = "เปลี่ยนภาพ";
-    public static final String xTazqb = "นำออก";
-    public static final String VDagiOUD = "กำลังโหลด…";
-    public static final String Q4CvWU = "ใช้ภาพนี้ไม่ได้";
-    public static final String ojng3 = "ใช้เป็นพาโนรามา 360° (ภาพ 2:1)";
-    public static final String pEOZpdvmo = "ใช้เป็นภาพถ่าย สะท้อนรอบโมเดล";
-    public static final String owLafKR = "ทำให้ทั้งโมเดลเป็นโลหะ";
+    public static final String mEMVIKn1G = "犧・ｸｧ犧ｲ犧｡犹犧もｹ霞ｸ｡ occlusion";
+    public static final String f14kZkD = "犧｣犧ｱ犧ｨ犧｡犧ｵ occlusion (px)";
+    public static final String veVFw0SX = "犧伶ｸｳ犹・ｸｫ犹霞ｸ｣犧ｭ犧｢犧樅ｸｱ犧・犧｡犧ｸ犧｡犧扉ｹ霞ｸｲ犧吭ｹ・ｸ・犹≒ｸ･犧ｰ犧謂ｸｸ犧扉ｸ伶ｸｵ犹謂ｸ癌ｸｴ犹霞ｸ吭ｸｪ犹謂ｸｧ犧吭ｸｪ犧ｱ犧｡犧憫ｸｱ犧ｪ犧≒ｸｱ犧吭ｸ｡犧ｷ犧扉ｸ･犧・犧｡犧ｵ犧憫ｸ･犹犧霞ｸ樅ｸｲ犧ｰ犹≒ｸｪ犧・ｹ≒ｸｧ犧扉ｸ･犹霞ｸｭ犧｡犹≒ｸ･犧ｰ犹≒ｸｪ犧・ｸｪ犧ｰ犧伶ｹ霞ｸｭ犧・;
+    public static final String PnSrZ3uQZ = "犧ｧ犧ｱ犧歩ｸ籾ｸｸ犧吭ｸｵ犹霞ｹ・ｸ癌ｹ霞ｹ≒ｸｪ犧・ｸもｸｭ犧・ｸ歩ｸｱ犧ｧ犹犧ｭ犧・ｸ扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・犹・ｸ｡犹謂ｹ・ｸ癌ｹ謂ｹ≒ｸｪ犧・ｸもｸｭ犧・ｸ霞ｸｲ犧・;
+    public static final String x54gS = "犹・ｸ｡犹謂ｸ｡犧ｵ犹犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸｪ犧・ｸ伶ｸｵ犹謂ｸｪ犹謂ｸｭ犧・ｸ籾ｸｶ犧・ｸｧ犧ｱ犧歩ｸ籾ｸｸ犧吭ｸｵ犹・犧謂ｸｶ犧・ｹ・ｸ癌ｹ霞ｹ≒ｸｪ犧・ｸもｸｭ犧・ｸ歩ｸｱ犧ｧ犹犧ｭ犧・ｸ扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・;
+    public static final String soZGydHlB = "犧≒ｸ｣犧ｰ犧扉ｸｹ犧・;
+    public static final String JN3AEsbZ = "犹≒ｸ≒ｹ霞ｹ・ｸもｸ・ｹ謂ｸｲ犧吭ｹ霞ｸｳ犧ｫ犧吭ｸｱ犧・;
+    public static final String Rp8Yo = "犧｣犧ｰ犧｢犧ｰ";
+    public static final String NUNRJ = "犧・ｸｧ犧ｲ犧｡犧吭ｸｸ犹謂ｸ｡";
+    public static final String xiLTFQbO = "犹犧≒ｸ･犧ｵ犹謂ｸ｢";
+    public static final String R1vdR7EM7 = "犧｣犧ｰ犧｢犧ｰ犧≒ｸｳ犧ｫ犧吭ｸ扉ｸｧ犹謂ｸｲ犧≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｸ吭ｸｵ犹霞ｸ扉ｸｶ犧・ｹ・ｸ扉ｹ霞ｹ・ｸ≒ｸ･犹≒ｸ・ｹ謂ｹ・ｸｫ犧・犧・ｸｧ犧ｲ犧｡犧吭ｸｸ犹謂ｸ｡犧≒ｸｳ犧ｫ犧吭ｸ扉ｸｧ犹謂ｸｲ犧謂ｸｲ犧・ｸ･犧・ｸ吭ｸｸ犹謂ｸ｡犧吭ｸｧ犧･犹犧樅ｸｵ犧｢犧・ｹ・ｸ・犧ｪ犧ｵ犹≒ｸ扉ｸ・= 犹≒ｸ｣犧・犧ｪ犧ｵ犧吭ｹ霞ｸｳ犹犧・ｸｴ犧・= 犹・ｸ｡犹謂ｸ｡犧ｵ 犹≒ｸ歩ｸｰ犧もｹ霞ｸｭ犧歩ｹ謂ｸｭ犹犧樅ｸｷ犹謂ｸｭ犹犧･犧ｷ犧ｭ犧≒ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｸｭ犧ｷ犹謂ｸ・;
+    public static final String iOwM6EM = "犹≒ｸ歩ｸｰ犧ｪ犹謂ｸｧ犧吭ｸｫ犧吭ｸｶ犹謂ｸ・ｸもｸｭ犧・ｹもｸ｡犹犧扉ｸ･犹犧樅ｸｷ犹謂ｸｭ犹・ｸｫ犹霞ｸ歩ｸｲ犧｡犧≒ｸ｣犧ｰ犧扉ｸｹ犧≒ｸ吭ｸｵ犹霞ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String uvZhFkX = "犧もｸ吭ｸｲ犧扉ｹ≒ｸ巵ｸ｣犧・;
+    public static final String gXH4ys8L = "犧・ｸｧ犧ｲ犧｡犹≒ｸ｣犧・;
+    public static final String ubMtR = "犧｣犧ｰ犧壟ｸｲ犧｢犧扉ｹ霞ｸｧ犧｢犧吭ｸｴ犹霞ｸｧ犹犧扉ｸｵ犧｢犧ｧ 犧ｧ犧・ｹ≒ｸｫ犧ｧ犧吭ｸ謂ｸｰ犹≒ｸｪ犧扉ｸ・ｹ犧ｫ犧吭ｸｷ犧ｭ犧吭ｸｴ犹霞ｸｧ 犧ｪ犧ｭ犧・ｸ吭ｸｴ犹霞ｸｧ犹犧･犧ｷ犹謂ｸｭ犧吭ｸ｡犧ｸ犧｡犧｡犧ｭ犧・;
+    public static final String pyd8GKq = "犧ｭ犧ｱ犧巵ｹ犧扉ｸ歩ｸ・ｹ謂ｸｲ犧吭ｹ霞ｸｳ犧ｫ犧吭ｸｱ犧≒ｹ・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String OJjKHmD = "犧｡犧ｭ犧｣犹呉ｸ・;
+    public static final String UJwlhs = "犧≒ｸｳ犧･犧ｱ犧・ｹ・ｸ癌ｹ・;
+    public static final String oths3 = "犧・ｹ霞ｸ吭ｸｫ犧ｲ犧｡犧ｭ犧｣犹呉ｸ・;
+    public static final String ElQwYHj = "犹・ｸ｡犹謂ｸ樅ｸ壟ｸ｡犧ｭ犧｣犹呉ｸ游ｸ伶ｸｵ犹謂ｸ歩ｸ｣犧・ｸ≒ｸｱ犧・;
+    public static final String YOD5Gbn6z = "犹犧･犧ｷ犧ｭ犧≒ｸ｡犧ｭ犧｣犹呉ｸ游ｹ・ｸ吭ｸ｣犧ｲ犧｢犧≒ｸｲ犧｣";
+    public static final String HumColm = "犧吭ｹ霞ｸｳ犧ｫ犧吭ｸｱ犧・;
+    public static final String LFT4GofUr = "犹犧樅ｸｴ犹謂ｸ｡犧･犧・ｸ・ｸ･犧ｴ犧・;
+    public static final String sUIDbO = "犧もｸ｢犧ｱ犧壟ｹもｸ扉ｸ｢犧・ｸ･犧ｴ犧・;
+    public static final String XONlhL95 = "犧｣犧ｵ犹犧金ｹ・ｸ歩ｸ｡犧ｭ犧｣犹呉ｸ・;
+    public static final String jtb1B = "犧｣犧ｵ犹犧金ｹ・ｸ歩ｸ｡犧ｭ犧｣犹呉ｸ游ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String ArC5gVS = "犧籾ｸｶ犧・ｸもｸｵ犧扉ｸ謂ｸｳ犧≒ｸｱ犧扉ｸ｡犧ｭ犧｣犹呉ｸ游ｸ伶ｸｵ犹謂ｹ≒ｸ≒ｹ霞ｹ・ｸもｹ≒ｸ･犹霞ｸｧ";
+    public static final String cjTGaAf = "犧もｸ｢犧ｱ犧壟ｸ｡犧ｭ犧｣犹呉ｸ游ｸ樅ｸ｣犹霞ｸｭ犧｡犧≒ｸｱ犧吭ｹ・ｸ扉ｹ霞ｸｪ犧ｹ犧・ｸｪ犧ｸ犧・8 犧｣犧ｲ犧｢犧≒ｸｲ犧｣ 犹もｸ扉ｸ｢犹・ｸ癌ｹ霞ｸ｣犧ｲ犧｢犧≒ｸｲ犧｣犧伶ｸｵ犹謂ｹ≒ｸ｣犧・ｸ伶ｸｵ犹謂ｸｪ犧ｸ犧・;
+    public static final String vgWUZteRi = "犧｡犧ｭ犧｣犹呉ｸ游ｸ・ｸｷ犧ｭ犧≒ｸｲ犧｣犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｹ犧≒ｹ・ｸ壟ｹ・ｸｧ犹霞ｹ・ｸ吭ｹもｸ｡犹犧扉ｸ･ 犹犧癌ｹ謂ｸ・犧｢犧ｴ犹霞ｸ｡犧ｫ犧｣犧ｷ犧ｭ犧≒ｸｰ犧樅ｸ｣犧ｴ犧壟ｸ歩ｸｲ 犧・ｸｵ犧｢犹呉ｸ謂ｸｰ犧ｭ犧｢犧ｹ犹謂ｸ壟ｸ吭ｹ・ｸ伶ｸ｡犹呉ｹ・ｸ･犧吭ｹ呉ｸもｸｭ犧・ｸ歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸもｸ伶ｸｵ犹謂ｹ犧樅ｸ･犧｢犹呉ｹ犧ｮ犧・;
+    public static final String oJkJtN = "犹もｸ｡犹犧扉ｸ･ 3D 犹・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧壟ｸ≒ｸｲ犧｣犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹謂ｸｪ犧ｷ犹謂ｸｭ";
+    public static final String LJVHr = "犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡ 3D";
+    public static final String fZaKR2H = "犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｸもｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡ 3D";
+    public static final String czBZ9f = "犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸ癌ｸｷ犹謂ｸｭ犹≒ｸｭ犧吭ｸｴ犹犧｡犹犧歩ｸｭ犧｣犹・;
+    public static final String YaynioL8 = "犧犧ｲ犧樅ｸ籾ｹ謂ｸｲ犧｢犧伶ｸｵ犹謂ｸ樅ｸｷ犹霞ｸ吭ｸ憫ｸｴ犧ｧ Realistic 犧ｪ犧ｰ犧伶ｹ霞ｸｭ犧吭ｹ≒ｸ伶ｸ吭ｸｪ犧歩ｸｹ犧扉ｸｴ犹もｸｭ犹・ｸ吭ｸ歩ｸｱ犧ｧ 犹もｸ･犧ｫ犧ｰ犹犧ｫ犹・ｸ吭ｸ癌ｸｱ犧扉ｸ伶ｸｵ犹謂ｸｪ犧ｸ犧・;
+    public static final String jiev3 = "犹犧･犧ｷ犧ｭ犧≒ｸ犧ｲ犧・;
+    public static final String v0e67C = "犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸ犧ｲ犧・;
+    public static final String xTazqb = "犧吭ｸｳ犧ｭ犧ｭ犧・;
+    public static final String VDagiOUD = "犧≒ｸｳ犧･犧ｱ犧・ｹもｸｫ犧･犧披ｦ";
+    public static final String Q4CvWU = "犹・ｸ癌ｹ霞ｸ犧ｲ犧樅ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String ojng3 = "犹・ｸ癌ｹ霞ｹ犧巵ｹ・ｸ吭ｸ樅ｸｲ犹もｸ吭ｸ｣犧ｲ犧｡犧ｲ 360ﾂｰ (犧犧ｲ犧・2:1)";
+    public static final String pEOZpdvmo = "犹・ｸ癌ｹ霞ｹ犧巵ｹ・ｸ吭ｸ犧ｲ犧樅ｸ籾ｹ謂ｸｲ犧｢ 犧ｪ犧ｰ犧伶ｹ霞ｸｭ犧吭ｸ｣犧ｭ犧壟ｹもｸ｡犹犧扉ｸ･";
+    public static final String owLafKR = "犧伶ｸｳ犹・ｸｫ犹霞ｸ伶ｸｱ犹霞ｸ・ｹもｸ｡犹犧扉ｸ･犹犧巵ｹ・ｸ吭ｹもｸ･犧ｫ犧ｰ";
     public static final String vzmVbI = "3D";
-    public static final String EaMcrDf = "นำเข้าโมเดล";
-    public static final String jjkMY231E = "ข้อความ 3D";
-    public static final String rryIyb = "ข้อความ";
-    public static final String Zy8sLeM = "ค่าเริ่มต้น";
-    public static final String KZQH4xdDe = "ตัวหนา";
-    public static final String zPZt4ZDH = "ตัวเอียง";
-    public static final String A18VK = "จัดแนว";
-    public static final String E9Jdjt = "ลบมุม";
-    public static final String ISKYepzJ = "ข้อความนี้ไม่มีเส้นโครง ข้อความที่มองเห็นล่าสุดจะคงอยู่จนกว่าจะป้อนตัวอักษรที่มีเส้นโครง";
-    public static final String ZvcCxQJ = "ตั้งค่าสีด้านหน้า ด้านข้าง และด้านหลังในแท็บวัสดุ";
-    public static final String JYMJURE = "ภาพ";
-    public static final String qoO48dx = "นำเข้าภาพนี้ไม่ได้";
-    public static final String cj4w5rcop = "ปิดนิพจน์สีก่อนเลือกภาพ";
-    public static final String rHZZw = "ตัวอักษร";
-    public static final String H1QG77gck = "GPU เรนเดอร์โมเดล 3D ไม่เสร็จ ลองอีกครั้ง หรือเลือกความละเอียดที่ต่ำลง";
-    public static final String ywkS2 = "ตัวอย่างด้วย GPU หยุดทำงาน เลเยอร์ 3D จึงถูกซ่อนไว้ เปิดโปรเจกต์ใหม่เพื่อลองอีกครั้ง";
-    public static final String b8aw51l = "ทุกอย่างที่อยู่ด้านล่าง";
-    public static final String OgsYTs = "โมเดล 3D เสียหายหรือมีรูปทรงไม่ถูกต้อง";
-    public static final String Q6NpCu = "โมเดลนี้เกินขีดจำกัดความปลอดภัยในการนำเข้าบนอุปกรณ์นี้";
-    public static final String bIrYQZnc = "หน่วยความจำทำงานไม่พอสำหรับโมเดลนี้ ลองโมเดลที่เล็กลงหรือปิดโปรเจกต์อื่น";
-    public static final String QEqajtNvz = "โมเดลนี้ใช้ฟีเจอร์ที่ไม่รองรับ นำเข้า GLB, glTF (ZIP), VRM, OBJ (ZIP พร้อม MTL), STL หรือ PLY ที่มีหน้าโพลิกอนและเท็กซ์เจอร์ PNG, JPEG, WebP, BMP หรือ TGA";
-    public static final String aAVitH = "ไม่รองรับโมเดลที่บีบอัดด้วย Draco ให้ส่งออก GLB แบบไม่บีบอัด";
-    public static final String nEZWLFa = "ไม่พบไฟล์ที่โมเดลต้องใช้ (วัสดุ เท็กซ์เจอร์ หรือบัฟเฟอร์) ใส่โมเดลและไฟล์ทั้งหมดของมันไว้ใน ZIP เดียวกัน";
-    public static final String v3ytl = "ZIP นี้มีพาธที่ไม่ปลอดภัยหรือเกินขีดจำกัดการแตกไฟล์";
-    public static final String TgaWQ = "ZIP ต้องมีไฟล์โมเดลเพียงไฟล์เดียว (OBJ, glTF, GLB, VRM, STL หรือ PLY)";
-    public static final String g3Qmkc9 = "ไม่สามารถถอดรหัสเท็กซ์เจอร์ของโมเดลได้ (PNG, JPEG, WebP, BMP หรือ TGA)";
-    public static final String WEXH8 = "อ่านหรือบันทึกโมเดล 3D ไม่ได้";
-    public static final String OpqCGLpaz = "แพลตฟอร์มนี้ยังไม่รองรับการนำเข้าโมเดล 3D";
-    public static final String WNWt17i = "โมเดลนี้มีริก แอนิเมชัน หรือเป้าหมายมอร์ฟ จะนำเข้าเป็นท่านิ่งตอนเริ่มแอนิเมชันแรก หรือท่าเริ่มต้นหากไม่มีแอนิเมชัน";
-    public static final String hI1BdXh = "OBJ เดี่ยวนำเข้าได้เฉพาะรูปทรง ใช้ ZIP เพื่อรวมวัสดุและพื้นผิว";
-    public static final String mTwSo6MX3 = "วัสดุ OBJ ถูกแปลงเป็นวัสดุ metallic-roughness โดยประมาณ";
-    public static final String IBQujCqNK = "แมปหรือตัวเลือก MTL บางอย่างไม่รองรับและถูกข้ามไป";
-    public static final String LukGpD = "ไม่พบเท็กซ์เจอร์ที่ไฟล์ PLY นี้ระบุ จึงข้ามไป โปรดนำเข้าไฟล์ ZIP ที่มีเท็กซ์เจอร์นั้น";
-    public static final String Cv9s9ayQ = "ตรวจจับเฟรมค้าง";
-    public static final String Qaj6kQjxm = "สแกนวิดีโอต้นฉบับทั้งหมดเพื่อหาเฟรมที่ซ้ำหรือค้าง แสดงเวลาต้นฉบับด้านล่าง ภาพนิ่งที่ตั้งใจก็อาจถูกทำเครื่องหมายด้วย จังหวะเวลาไม่เปลี่ยน";
-    public static final String cuyukJgsw = "เข้มงวด";
-    public static final String wq7KCH8 = "ปกติ";
-    public static final String KjEUYn = "ไว";
-    public static final String ZgcfN = "สแกนเฟรมต้นฉบับไม่ได้ ไฟล์หรือตัวถอดรหัสอาจใช้งานไม่ได้";
-    public static final String N2oP35c = "Keyflow";
-    public static final String oBrRiE0vj = "ยกเลิก";
-    public static final String Oniv55y = "ลบ";
-    public static final String IeSHm = "ปิด";
-    public static final String IiCqZky = "กลับ";
-    public static final String hRkZy9y4 = "บันทึก";
-    public static final String Gtg6c = "เปลี่ยนชื่อ";
-    public static final String IuQVpu28a = "ทำสำเนา";
-    public static final String iWnsRg = "คัดลอก";
-    public static final String l8D8scy7d = "วาง";
-    public static final String P4R6v = "นำออก";
-    public static final String q1hLB4 = "นำเข้า";
-    public static final String oqUbWdr = "ไม่มี";
-    public static final String mkerS = "การตั้งค่า";
-    public static final String Ah6rduia = "ตัวเลือก";
-    public static final String u1FG3qB = "ลองอีกครั้ง";
-    public static final String tPiw8 = "โปรเจกต์ใหม่";
-    public static final String TDDkpbJnh = "ชื่อโปรเจกต์";
-    public static final String SdXBdlhcv = "เปลี่ยนชื่อโปรเจกต์";
-    public static final String U1vIYi = "ลบโปรเจกต์";
-    public static final String p18l1 = "โปรเจกต์และทุกอย่างในนั้นจะถูกลบออกจากโทรศัพท์เครื่องนี้ และไม่สามารถกู้คืนได้";
-    public static final String LUtSgM = "มีโปรเจกต์อื่นใช้ชื่อนี้แล้ว";
-    public static final String kcpmEQ = "สร้างโปรเจกต์";
-    public static final String m4bYvCvjS = "อัตราส่วนภาพ";
-    public static final String fhnNz6 = "กำหนดเอง";
-    public static final String bvXUS = "เฟรมเรต (FPS)";
-    public static final String HB8Lld = "แคนวาส";
-    public static final String WTB4YtcMm = "คุณภาพและ FPS";
-    public static final String pkDLI9 = "โต๊ะทำงานของคุณ";
-    public static final String cOscr = "ยังไม่มีโปรเจกต์";
-    public static final String EqMcJppq = "ส่งออกไฟล์โปรเจกต์";
-    public static final String ntIBe = "นำเข้าไฟล์โปรเจกต์";
-    public static final String hlInMcT9v = "ใหญ่เกินกว่าจะอัปโหลดไปยัง Discord บันทึกไว้ แล้วส่งผ่าน Google Drive";
-    public static final String FDUUqOx = "รวมสื่อ";
-    public static final String njk9p = "เลเยอร์ยังคงแอนิเมชันไว้ แต่วิดีโอ รูปภาพ และเสียงจะหายไป";
-    public static final String ybHySMqe = "กำลังแพ็ก…";
-    public static final String yNIvh7A = "แชร์";
-    public static final String aiTr9M = "ส่งออกไม่สำเร็จ";
-    public static final String wlyTGo = "กำลังอ่านโปรเจกต์…";
-    public static final String TPBS1O = "ส่งออกจาก";
-    public static final String y3OWt = "ไฟล์นั้นไม่ใช่โปรเจกต์ Keyflow";
-    public static final String a38pU = "สร้างด้วย Keyflow เวอร์ชันใหม่กว่า อัปเดตแอปก่อน";
-    public static final String XhH81k9D = "อ่านโปรเจกต์ข้างในไม่ได้";
-    public static final String BzgPQ = "อ่านไฟล์นั้นไม่ได้";
-    public static final String JiFoXN1 = "พื้นที่ว่างในโทรศัพท์เครื่องนี้ไม่พอสำหรับโปรเจกต์นั้น";
-    public static final String jLEBeR = "การตั้งค่าโปรเจกต์";
-    public static final String d15MIt = "ส่งออก";
-    public static final String LhNpRwR = "โมชันเบลอ";
-    public static final String X9AvorPge = "พาเรนต์";
-    public static final String wb4yn3 = "เพิ่มเติม";
-    public static final String hpecdqBCZ = "นำเข้าสื่อ";
-    public static final String KFVXOEM = "เลเยอร์ข้อความ";
-    public static final String KWsiwx2xp = "เลเยอร์โซลิด";
-    public static final String QcPIEQ = "เลเยอร์ปรับแต่ง";
-    public static final String txjLFkfK = "เลเยอร์รูปร่าง";
-    public static final String Ia2SOCR = "กล้อง";
-    public static final String kwUGX = "สื่อ";
-    public static final String RWmEqU2p = "ข้อความ";
-    public static final String hO8gI = "โซลิด";
-    public static final String HEa3aGKs = "ปรับแต่ง";
-    public static final String kcz1d = "นัลล์";
-    public static final String OK3eyrL = "รูปร่าง";
-    public static final String ufnX8BM = "กล้อง";
-    public static final String mtpd5pOCx = "ซูม (%)";
-    public static final String xzdBJO2 = "เปิดสวิตช์ 3D ของเลเยอร์เพื่อดูผ่านกล้อง";
-    public static final String rCIjswu = "เพิ่มเลเยอร์เสียงหรือวิดีโอให้สเปกตรัมฟัง";
-    public static final String F0d4p = "เอฟเฟกต์ของเลเยอร์นี้วาดใน 3D จึงต้องเปิดสวิตช์ 3D ไว้";
-    public static final String lkzyql3 = "พรีเซ็ต";
-    public static final String E9aJG = "แตะเส้นโค้งเพื่อเพิ่มจุด · ลากจุดออกนอกตารางเพื่อลบ";
-    public static final String HlWaGV = "ช่องนี้ไม่มีจุดว่างแล้ว ลบหนึ่งจุดก่อนเพิ่มจุดใหม่";
-    public static final String gmLuOJAJ = "ลบ";
-    public static final String ChZSH = "รีเซ็ต";
-    public static final String iNPZF = "เลนส์";
-    public static final String cVbEQKrjg = "มุมมอง (°)";
-    public static final String gbG8eZdA = "โฟกัส";
-    public static final String yz5Liz = "ระยะชัดลึก";
-    public static final String kPbAR = "โฟกัสที่เลเยอร์";
-    public static final String TsMot6ozX = "ระยะโฟกัส (px)";
-    public static final String NAGe8g = "รูรับแสง (px)";
-    public static final String SvUUO = "รูปทรงม่านรับแสง";
-    public static final String Cbmg8HJ = "วงกลม";
-    public static final String RnXvTp = "หมุนม่านรับแสง (°)";
-    public static final String x1kkxOVU = "เพิ่มไฮไลต์ (%)";
-    public static final String OmKzJapbx = "เกณฑ์ไฮไลต์ (%)";
-    public static final String yotYfLty = "ระยะชัดลึกเบลอเฉพาะเลเยอร์ 3D";
-    public static final String tfOBee = "มุมมอง 3D";
-    public static final String mQ8Xg = "กล้องที่ใช้งาน";
-    public static final String PuxKoQsCl = "มุมมองกำหนดเอง";
-    public static final String thMT7gh = "บน";
-    public static final String eipP52h = "ซ้าย";
-    public static final String E5qKyGe2 = "ไม่ใช่ภาพเรนเดอร์";
-    public static final String MlWa5Jurj = "ปรับมุมมองกำหนดเอง";
-    public static final String g190Ew0u = "หมุนแนวนอน";
-    public static final String gXJUsmP = "หมุนแนวตั้ง";
-    public static final String VE9pta3 = "ระยะ";
-    public static final String wPRFmy = "ยกเลิกเลือก";
-    public static final String IxeTUGf = "แก้ไข";
-    public static final String KYBRJK = "แก้ไขข้อความ";
-    public static final String aRYAXi1y = "ทำแอนิเมชัน";
-    public static final String WSW6ryj = "แอนิเมชันข้อความ";
-    public static final String q6aZsXqMf = "ย้าย";
-    public static final String OB3W7R = "เอฟเฟกต์";
-    public static final String nwFVZElZ = "เพิ่มเอฟเฟกต์";
-    public static final String I0qEEqxL = "เบลนด์";
-    public static final String XgjyEkhlX = "ความเร็ว";
-    public static final String jTq6z = "ระดับเสียง";
-    public static final String yOE6tqvL = "ความแรงเบลนด์";
-    public static final String b7DySOi1y = "มาสก์";
-    public static final String CYkWFktKI = "คลิปปิ้งมาสก์";
-    public static final String fL5ZEZ8 = "แสดงเฉพาะส่วนที่เลเยอร์ด้านล่างมีพิกเซล";
-    public static final String N9K9Osmg = "เลือกเลเยอร์ทั้งหมด";
-    public static final String a1ONs04vw = "เลือกหลายเลเยอร์";
-    public static final String Y9dQek = "เลือกเสร็จ";
-    public static final String YpQWV0i = "จัดกลุ่มเลเยอร์";
-    public static final String gUDwEioZs = "แยกกลุ่ม";
-    public static final String bGaas = "ยุบการแปลง";
-    public static final String vMqUwkAlT = "ยุบแล้ว: กล้องมองเห็นเลเยอร์ข้างใน เปิด 3D เพื่อหมุนเลเยอร์เหล่านั้นใน 3D";
-    public static final String irKhjQ = "ยุบแล้ว: การแปลง 3D ของกลุ่มจะเคลื่อนเลเยอร์ข้างในแต่ละชั้น";
-    public static final String WikIoIJI = "ปิดการยุบ: กลุ่มเรนเดอร์เป็นเลเยอร์แบนชั้นเดียว";
-    public static final String BFKse7ayi = "เพิ่มเข้ากลุ่ม";
-    public static final String MgROj4h = "นำออกจากกลุ่ม";
-    public static final String jjXrY = "เติมผืนผ้าใบ";
-    public static final String XIhlB = "พอดีผืนผ้าใบ";
-    public static final String jg6lviN6h = "พลิกแนวนอน";
-    public static final String XA3eRX = "พลิกแนวตั้ง";
-    public static final String fmQ84 = "สีป้ายกำกับ";
-    public static final String y3LUwV2 = "อัตโนมัติ";
-    public static final String Ogv7kGi = "ข้อมูลสื่อ";
-    public static final String V6BxoNN8m = "แปลงเป็นพาธ";
-    public static final String x1EPk = "ไม่มีอะไรให้แปลง: เลเยอร์นี้ไม่มีเส้นโครงร่าง";
-    public static final String kiikVHx = "เลเยอร์ที่ได้รับผล";
-    public static final String Ny6pvGCir = "เลเยอร์ด้านล่างทั้งหมด";
-    public static final String HdAmwxkXH = "ไม่มีเลเยอร์ใต้เลเยอร์นี้";
-    public static final String Qk1PpbYtY = "แสดงคีย์เฟรมทั้งหมด";
-    public static final String X1e9Mo2D = "ซ่อนคีย์เฟรมทั้งหมด";
-    public static final String q5U0l = "คลิปบอร์ดว่าง";
-    public static final String DPdYBU = "คุณสมบัติ";
-    public static final String ni3GddxR9 = "วางคุณสมบัติ";
-    public static final String ShIIXdx = "เลือกเลเยอร์ที่จะทำสำเนาก่อน";
-    public static final String M5jUNF = "คัดลอกเลเยอร์ก่อน คุณสมบัติของเลเยอร์นั้นคือสิ่งที่จะถูกวาง";
-    public static final String aTUyazfxp = "คัดลอกเพียงเลเยอร์เดียวเพื่อวางคุณสมบัติ";
-    public static final String kNDuw = "เลือกเลเยอร์ที่จะวางทับ เลเยอร์ที่คัดลอกจะถูกข้าม";
-    public static final String Xd8uE = "เลเยอร์ที่เลือกรับคุณสมบัติเหล่านี้ไม่ได้";
-    public static final String m1spDNHM = "ตำแหน่ง";
-    public static final String QfEaUg = "สเกล";
-    public static final String FOGymu = "การหมุน";
-    public static final String bMaz69 = "จุดหมุน";
-    public static final String xfPz6xtJ = "ความทึบ";
-    public static final String ROry8QFPC = "เอฟเฟกต์";
-    public static final String dPEvpmp = "เบลนด์";
-    public static final String Zka3SmW15 = "มาสก์";
-    public static final String TLRZkAio = "สไตล์ข้อความ";
-    public static final String iU0xvO = "คีย์เฟรม";
-    public static final String U9SVu6t = "คัดลอกคีย์เฟรมจากเลนไทม์ไลน์ก่อน";
-    public static final String nxVUxUxp = "ทั้งหมด";
-    public static final String vvxzTABe = "ไม่เลือก";
-    public static final String XKq2fHm9 = "เพิ่ม";
-    public static final String Px2ttb7 = "แทนที่";
-    public static final String tZDwJ = "มีแอนิเมชัน";
-    public static final String LgTHzF = "คงที่";
-    public static final String JqvipCe = "มาร์ก";
-    public static final String OmUWP = "เลเยอร์";
-    public static final String AU4QBGuS = "เลิกทำ";
-    public static final String e4BUi9G = "ทำซ้ำ";
-    public static final String fl3mh3 = "ตารางและเส้นนำ";
-    public static final String vBlBvCZc = "ปรับขนาดพรีวิว (แตะสองครั้งเพื่อรีเซ็ต)";
-    public static final String nGnEu0xuK = "ตาราง";
-    public static final String i4eUlKhCh = "ช่อง";
-    public static final String DljGSvp = "ช่องน้อยลง";
-    public static final String Ndtjd = "ช่องมากขึ้น";
-    public static final String HADI4L1NK = "เส้นบาง";
-    public static final String oZtkEm1 = "กฎสามส่วน";
-    public static final String RWopa = "พื้นที่ปลอดภัย";
-    public static final String VEUll6t1 = "ชื่อเรื่อง / แอ็กชันปลอดภัย";
-    public static final String E042B2bOx = "เส้นทางการเคลื่อนที่";
-    public static final String jGzKz = "คีย์เฟรมตำแหน่งบนแคนวาส";
-    public static final String wphlm = "คีย์เฟรมตำแหน่ง";
-    public static final String hWrXkf = "แฮนเดิลโค้งขาเข้า";
-    public static final String jEfKC = "แฮนเดิลโค้งขาออก";
-    public static final String JobcrRZ = "ซูมเข้า";
-    public static final String nt2w5kYj = "ซูมออก";
-    public static final String BIbGIy7Wf = "พอดี";
-    public static final String cW5EbA = "บีบนิ้วเพื่อซูม";
-    public static final String EAapf = "ซูมและเลื่อนด้วยสองนิ้ว";
-    public static final String HCDT5u = "ความละเอียด";
-    public static final String Dbcgj4OE = "เฟรมเรต";
-    public static final String ruh9Zkc = "อัตราส่วน";
-    public static final String xcKpPL = "มุมชัตเตอร์";
-    public static final String VcK4pvpo = "ความยาวโมชันเบลอ (เลเยอร์ที่เปิดสวิตช์เบลอ)";
-    public static final String U9bDTX = "พื้นหลัง";
-    public static final String Ttgigzj = "ชื่อไฟล์";
-    public static final String bKvTFnzU5 = "ขนาดไฟล์";
-    public static final String pFgXR = "รูปแบบ";
-    public static final String HFHAhMtLz = "ความยาวต้นฉบับ";
-    public static final String qGXFYSSO = "ความยาวคลิป";
-    public static final String z8Yj7 = "โคเดกวิดีโอ";
-    public static final String Whm4qt = "โคเดกเสียง";
-    public static final String YHu5PTB = "บิตเรต";
-    public static final String JBn5p = "แซมเปิลเรต";
-    public static final String of1LO = "แชนเนล";
-    public static final String RuFVU = "โมโน";
-    public static final String ZguRX = "สเตอริโอ";
-    public static final String doIlQFS7Q = "กำลังอ่าน…";
-    public static final String LyM2S = "อ่านไฟล์ต้นฉบับไม่ได้";
-    public static final String rpGjxz = "ตำแหน่ง X";
-    public static final String HIkfds = "ตำแหน่ง Y";
-    public static final String sclU4jWW = "ตำแหน่ง Z";
-    public static final String ozb27H = "สเกล (%)";
-    public static final String y2SOaP60t = "สเกล X (%)";
-    public static final String ChjB7ipXE = "สเกล Y (%)";
-    public static final String J0aYs = "สเกล X";
-    public static final String rz12Ox7 = "สเกล Y";
-    public static final String uq5grBj = "แยกสเกล X/Y";
-    public static final String BpCXa3 = "ล็อกสเกล X/Y";
-    public static final String o0BzguZfK = "ตำแหน่ง";
-    public static final String UeIa1tnGh = "แยกมิติ";
-    public static final String YRoQQi1NB = "รวมมิติ";
-    public static final String RTT4ocz = "โหมดย้าย";
-    public static final String YDJXxHx = "ปัดตรงนี้เพื่อย้ายเลเยอร์";
-    public static final String ulhttGfCu = "ละเอียด";
-    public static final String goRyDhFb = "แนวตรง";
-    public static final String qbqfZ = "รีเซ็ตเป็นค่าเริ่มต้น";
-    public static final String nCVPlxav = "นิพจน์…";
-    public static final String E7l16 = "การหมุน";
-    public static final String QvjT5ll = "การหมุน X";
-    public static final String ILBREiD = "การหมุน Y";
-    public static final String zPZfl = "การหมุน Z";
-    public static final String PykKwCrNJ = "ความทึบ";
-    public static final String ySbnrOhB = "ความทึบ (%)";
-    public static final String OysJFfwE9 = "จุดหมุน X";
-    public static final String Dcf7y = "จุดหมุน Y";
-    public static final String YclJE = "จุดหมุนพรีเซ็ต";
-    public static final String fYUvDJ = "จัดชิดผืนผ้าใบ";
-    public static final String qlVoZui = "แอตทริบิวต์";
-    public static final String nCCX3NG = "จุดหมุนและจัดแนว";
-    public static final String ZEs6HvYC = "ตัวแก้ไขกราฟ";
-    public static final String uheUhko = "เพิ่มคีย์เฟรม";
-    public static final String bzfNCpUGK = "ความเร็วเล่น";
-    public static final String FfkMsfiq = "ระดับเสียง";
-    public static final String zp1rN197 = "ปิดเสียง";
-    public static final String rg4iXDir = "เกิน 100% จะมีผลเฉพาะตอนส่งออก ตัวอย่างเล่นดังกว่าต้นฉบับไม่ได้";
-    public static final String bdA7A = "รีแมปเวลา";
-    public static final String aHWSCITjA = "สปีดแรมป์ใช้ได้กับคลิปวิดีโอและเสียง";
-    public static final String eAB0G = "ลากคีย์เฟรมที่ปลายคลิป ห่างกันมากช้าลง ใกล้กันเร็วขึ้น";
-    public static final String gmbw3u = "คีย์เฟรมกำหนดว่าจะแสดงช่วงไหนของแอนิเมชัน 3D ตรงนี้: ห่างกันมากยิ่งช้า ใกล้กันยิ่งเร็ว ค่าเท่ากันคือหยุดนิ่ง ความยาวเลเยอร์ไม่เปลี่ยน";
-    public static final String uJiQw = "เลือกคลิปแอนิเมชันใน แก้ไข 3D › แอนิเมชัน เพื่อปรับความเร็ว";
-    public static final String ttsFboFV4 = "รีเซ็ต";
-    public static final String utkEm = "การเติมเฟรม";
-    public static final String bJeSc = "ปิด";
-    public static final String JkxGXwEG = "ผสมเฟรม";
+    public static final String EaMcrDf = "犧吭ｸｳ犹犧もｹ霞ｸｲ犹もｸ｡犹犧扉ｸ･";
+    public static final String jjkMY231E = "犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡ 3D";
+    public static final String rryIyb = "犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡";
+    public static final String Zy8sLeM = "犧・ｹ謂ｸｲ犹犧｣犧ｴ犹謂ｸ｡犧歩ｹ霞ｸ・;
+    public static final String KZQH4xdDe = "犧歩ｸｱ犧ｧ犧ｫ犧吭ｸｲ";
+    public static final String zPZt4ZDH = "犧歩ｸｱ犧ｧ犹犧ｭ犧ｵ犧｢犧・;
+    public static final String A18VK = "犧謂ｸｱ犧扉ｹ≒ｸ吭ｸｧ";
+    public static final String E9Jdjt = "犧･犧壟ｸ｡犧ｸ犧｡";
+    public static final String ISKYepzJ = "犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡犧吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ｡犧ｵ犹犧ｪ犹霞ｸ吭ｹもｸ・ｸ｣犧・犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡犧伶ｸｵ犹謂ｸ｡犧ｭ犧・ｹ犧ｫ犹・ｸ吭ｸ･犹謂ｸｲ犧ｪ犧ｸ犧扉ｸ謂ｸｰ犧・ｸ・ｸｭ犧｢犧ｹ犹謂ｸ謂ｸ吭ｸ≒ｸｧ犹謂ｸｲ犧謂ｸｰ犧巵ｹ霞ｸｭ犧吭ｸ歩ｸｱ犧ｧ犧ｭ犧ｱ犧≒ｸｩ犧｣犧伶ｸｵ犹謂ｸ｡犧ｵ犹犧ｪ犹霞ｸ吭ｹもｸ・ｸ｣犧・;
+    public static final String ZvcCxQJ = "犧歩ｸｱ犹霞ｸ・ｸ・ｹ謂ｸｲ犧ｪ犧ｵ犧扉ｹ霞ｸｲ犧吭ｸｫ犧吭ｹ霞ｸｲ 犧扉ｹ霞ｸｲ犧吭ｸもｹ霞ｸｲ犧・犹≒ｸ･犧ｰ犧扉ｹ霞ｸｲ犧吭ｸｫ犧･犧ｱ犧・ｹ・ｸ吭ｹ≒ｸ伶ｹ・ｸ壟ｸｧ犧ｱ犧ｪ犧扉ｸｸ";
+    public static final String JYMJURE = "犧犧ｲ犧・;
+    public static final String qoO48dx = "犧吭ｸｳ犹犧もｹ霞ｸｲ犧犧ｲ犧樅ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String cj4w5rcop = "犧巵ｸｴ犧扉ｸ吭ｸｴ犧樅ｸ謂ｸ吭ｹ呉ｸｪ犧ｵ犧≒ｹ謂ｸｭ犧吭ｹ犧･犧ｷ犧ｭ犧≒ｸ犧ｲ犧・;
+    public static final String rHZZw = "犧歩ｸｱ犧ｧ犧ｭ犧ｱ犧≒ｸｩ犧｣";
+    public static final String H1QG77gck = "GPU 犹犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｹもｸ｡犹犧扉ｸ･ 3D 犹・ｸ｡犹謂ｹ犧ｪ犧｣犹・ｸ・犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・犧ｫ犧｣犧ｷ犧ｭ犹犧･犧ｷ犧ｭ犧≒ｸ・ｸｧ犧ｲ犧｡犧･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｸ伶ｸｵ犹謂ｸ歩ｹ謂ｸｳ犧･犧・;
+    public static final String ywkS2 = "犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｸ扉ｹ霞ｸｧ犧｢ GPU 犧ｫ犧｢犧ｸ犧扉ｸ伶ｸｳ犧・ｸｲ犧・犹犧･犹犧｢犧ｭ犧｣犹・3D 犧謂ｸｶ犧・ｸ籾ｸｹ犧≒ｸ金ｹ謂ｸｭ犧吭ｹ・ｸｧ犹・犹犧巵ｸｴ犧扉ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｹ・ｸｫ犧｡犹謂ｹ犧樅ｸｷ犹謂ｸｭ犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String b8aw51l = "犧伶ｸｸ犧≒ｸｭ犧｢犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸｭ犧｢犧ｹ犹謂ｸ扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・;
+    public static final String OgsYTs = "犹もｸ｡犹犧扉ｸ･ 3D 犹犧ｪ犧ｵ犧｢犧ｫ犧ｲ犧｢犧ｫ犧｣犧ｷ犧ｭ犧｡犧ｵ犧｣犧ｹ犧巵ｸ伶ｸ｣犧・ｹ・ｸ｡犹謂ｸ籾ｸｹ犧≒ｸ歩ｹ霞ｸｭ犧・;
+    public static final String Q6NpCu = "犹もｸ｡犹犧扉ｸ･犧吭ｸｵ犹霞ｹ犧≒ｸｴ犧吭ｸもｸｵ犧扉ｸ謂ｸｳ犧≒ｸｱ犧扉ｸ・ｸｧ犧ｲ犧｡犧巵ｸ･犧ｭ犧扉ｸ犧ｱ犧｢犹・ｸ吭ｸ≒ｸｲ犧｣犧吭ｸｳ犹犧もｹ霞ｸｲ犧壟ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹・;
+    public static final String bIrYQZnc = "犧ｫ犧吭ｹ謂ｸｧ犧｢犧・ｸｧ犧ｲ犧｡犧謂ｸｳ犧伶ｸｳ犧・ｸｲ犧吭ｹ・ｸ｡犹謂ｸ樅ｸｭ犧ｪ犧ｳ犧ｫ犧｣犧ｱ犧壟ｹもｸ｡犹犧扉ｸ･犧吭ｸｵ犹・犧･犧ｭ犧・ｹもｸ｡犹犧扉ｸ･犧伶ｸｵ犹謂ｹ犧･犹・ｸ≒ｸ･犧・ｸｫ犧｣犧ｷ犧ｭ犧巵ｸｴ犧扉ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸｭ犧ｷ犹謂ｸ・;
+    public static final String QEqajtNvz = "犹もｸ｡犹犧扉ｸ･犧吭ｸｵ犹霞ｹ・ｸ癌ｹ霞ｸ游ｸｵ犹犧謂ｸｭ犧｣犹呉ｸ伶ｸｵ犹謂ｹ・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧・犧吭ｸｳ犹犧もｹ霞ｸｲ GLB, glTF (ZIP), VRM, OBJ (ZIP 犧樅ｸ｣犹霞ｸｭ犧｡ MTL), STL 犧ｫ犧｣犧ｷ犧ｭ PLY 犧伶ｸｵ犹謂ｸ｡犧ｵ犧ｫ犧吭ｹ霞ｸｲ犹もｸ樅ｸ･犧ｴ犧≒ｸｭ犧吭ｹ≒ｸ･犧ｰ犹犧伶ｹ・ｸ≒ｸ金ｹ呉ｹ犧謂ｸｭ犧｣犹・PNG, JPEG, WebP, BMP 犧ｫ犧｣犧ｷ犧ｭ TGA";
+    public static final String aAVitH = "犹・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧壟ｹもｸ｡犹犧扉ｸ･犧伶ｸｵ犹謂ｸ壟ｸｵ犧壟ｸｭ犧ｱ犧扉ｸ扉ｹ霞ｸｧ犧｢ Draco 犹・ｸｫ犹霞ｸｪ犹謂ｸ・ｸｭ犧ｭ犧・GLB 犹≒ｸ壟ｸ壟ｹ・ｸ｡犹謂ｸ壟ｸｵ犧壟ｸｭ犧ｱ犧・;
+    public static final String nEZWLFa = "犹・ｸ｡犹謂ｸ樅ｸ壟ｹ・ｸ游ｸ･犹呉ｸ伶ｸｵ犹謂ｹもｸ｡犹犧扉ｸ･犧歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・(犧ｧ犧ｱ犧ｪ犧扉ｸｸ 犹犧伶ｹ・ｸ≒ｸ金ｹ呉ｹ犧謂ｸｭ犧｣犹・犧ｫ犧｣犧ｷ犧ｭ犧壟ｸｱ犧游ｹ犧游ｸｭ犧｣犹・ 犹・ｸｪ犹謂ｹもｸ｡犹犧扉ｸ･犹≒ｸ･犧ｰ犹・ｸ游ｸ･犹呉ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧扉ｸもｸｭ犧・ｸ｡犧ｱ犧吭ｹ・ｸｧ犹霞ｹ・ｸ・ZIP 犹犧扉ｸｵ犧｢犧ｧ犧≒ｸｱ犧・;
+    public static final String v3ytl = "ZIP 犧吭ｸｵ犹霞ｸ｡犧ｵ犧樅ｸｲ犧倨ｸ伶ｸｵ犹謂ｹ・ｸ｡犹謂ｸ巵ｸ･犧ｭ犧扉ｸ犧ｱ犧｢犧ｫ犧｣犧ｷ犧ｭ犹犧≒ｸｴ犧吭ｸもｸｵ犧扉ｸ謂ｸｳ犧≒ｸｱ犧扉ｸ≒ｸｲ犧｣犹≒ｸ歩ｸ≒ｹ・ｸ游ｸ･犹・;
+    public static final String TgaWQ = "ZIP 犧歩ｹ霞ｸｭ犧・ｸ｡犧ｵ犹・ｸ游ｸ･犹呉ｹもｸ｡犹犧扉ｸ･犹犧樅ｸｵ犧｢犧・ｹ・ｸ游ｸ･犹呉ｹ犧扉ｸｵ犧｢犧ｧ (OBJ, glTF, GLB, VRM, STL 犧ｫ犧｣犧ｷ犧ｭ PLY)";
+    public static final String g3Qmkc9 = "犹・ｸ｡犹謂ｸｪ犧ｲ犧｡犧ｲ犧｣犧籾ｸ籾ｸｭ犧扉ｸ｣犧ｫ犧ｱ犧ｪ犹犧伶ｹ・ｸ≒ｸ金ｹ呉ｹ犧謂ｸｭ犧｣犹呉ｸもｸｭ犧・ｹもｸ｡犹犧扉ｸ･犹・ｸ扉ｹ・(PNG, JPEG, WebP, BMP 犧ｫ犧｣犧ｷ犧ｭ TGA)";
+    public static final String WEXH8 = "犧ｭ犹謂ｸｲ犧吭ｸｫ犧｣犧ｷ犧ｭ犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹもｸ｡犹犧扉ｸ･ 3D 犹・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String OpqCGLpaz = "犹≒ｸ樅ｸ･犧歩ｸ游ｸｭ犧｣犹呉ｸ｡犧吭ｸｵ犹霞ｸ｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧壟ｸ≒ｸｲ犧｣犧吭ｸｳ犹犧もｹ霞ｸｲ犹もｸ｡犹犧扉ｸ･ 3D";
+    public static final String WNWt17i = "犹もｸ｡犹犧扉ｸ･犧吭ｸｵ犹霞ｸ｡犧ｵ犧｣犧ｴ犧・犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・犧ｫ犧｣犧ｷ犧ｭ犹犧巵ｹ霞ｸｲ犧ｫ犧｡犧ｲ犧｢犧｡犧ｭ犧｣犹呉ｸ・犧謂ｸｰ犧吭ｸｳ犹犧もｹ霞ｸｲ犹犧巵ｹ・ｸ吭ｸ伶ｹ謂ｸｲ犧吭ｸｴ犹謂ｸ・ｸ歩ｸｭ犧吭ｹ犧｣犧ｴ犹謂ｸ｡犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｹ≒ｸ｣犧・犧ｫ犧｣犧ｷ犧ｭ犧伶ｹ謂ｸｲ犹犧｣犧ｴ犹謂ｸ｡犧歩ｹ霞ｸ吭ｸｫ犧ｲ犧≒ｹ・ｸ｡犹謂ｸ｡犧ｵ犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・;
+    public static final String hI1BdXh = "OBJ 犹犧扉ｸｵ犹謂ｸ｢犧ｧ犧吭ｸｳ犹犧もｹ霞ｸｲ犹・ｸ扉ｹ霞ｹ犧霞ｸ樅ｸｲ犧ｰ犧｣犧ｹ犧巵ｸ伶ｸ｣犧・犹・ｸ癌ｹ・ZIP 犹犧樅ｸｷ犹謂ｸｭ犧｣犧ｧ犧｡犧ｧ犧ｱ犧ｪ犧扉ｸｸ犹≒ｸ･犧ｰ犧樅ｸｷ犹霞ｸ吭ｸ憫ｸｴ犧ｧ";
+    public static final String mTwSo6MX3 = "犧ｧ犧ｱ犧ｪ犧扉ｸｸ OBJ 犧籾ｸｹ犧≒ｹ≒ｸ巵ｸ･犧・ｹ犧巵ｹ・ｸ吭ｸｧ犧ｱ犧ｪ犧扉ｸｸ metallic-roughness 犹もｸ扉ｸ｢犧巵ｸ｣犧ｰ犧｡犧ｲ犧・;
+    public static final String IBQujCqNK = "犹≒ｸ｡犧巵ｸｫ犧｣犧ｷ犧ｭ犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧・MTL 犧壟ｸｲ犧・ｸｭ犧｢犹謂ｸｲ犧・ｹ・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧壟ｹ≒ｸ･犧ｰ犧籾ｸｹ犧≒ｸもｹ霞ｸｲ犧｡犹・ｸ・;
+    public static final String LukGpD = "犹・ｸ｡犹謂ｸ樅ｸ壟ｹ犧伶ｹ・ｸ≒ｸ金ｹ呉ｹ犧謂ｸｭ犧｣犹呉ｸ伶ｸｵ犹謂ｹ・ｸ游ｸ･犹・PLY 犧吭ｸｵ犹霞ｸ｣犧ｰ犧壟ｸｸ 犧謂ｸｶ犧・ｸもｹ霞ｸｲ犧｡犹・ｸ・犹もｸ巵ｸ｣犧扉ｸ吭ｸｳ犹犧もｹ霞ｸｲ犹・ｸ游ｸ･犹・ZIP 犧伶ｸｵ犹謂ｸ｡犧ｵ犹犧伶ｹ・ｸ≒ｸ金ｹ呉ｹ犧謂ｸｭ犧｣犹呉ｸ吭ｸｱ犹霞ｸ・;
+    public static final String Cv9s9ayQ = "犧歩ｸ｣犧ｧ犧謂ｸ謂ｸｱ犧壟ｹ犧游ｸ｣犧｡犧・ｹ霞ｸｲ犧・;
+    public static final String Qaj6kQjxm = "犧ｪ犹≒ｸ≒ｸ吭ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧壟ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧扉ｹ犧樅ｸｷ犹謂ｸｭ犧ｫ犧ｲ犹犧游ｸ｣犧｡犧伶ｸｵ犹謂ｸ金ｹ霞ｸｳ犧ｫ犧｣犧ｷ犧ｭ犧・ｹ霞ｸｲ犧・犹≒ｸｪ犧扉ｸ・ｹ犧ｧ犧･犧ｲ犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧壟ｸ扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・犧犧ｲ犧樅ｸ吭ｸｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｸ歩ｸｱ犹霞ｸ・ｹ・ｸ謂ｸ≒ｹ・ｸｭ犧ｲ犧謂ｸ籾ｸｹ犧≒ｸ伶ｸｳ犹犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸｫ犧｡犧ｲ犧｢犧扉ｹ霞ｸｧ犧｢ 犧謂ｸｱ犧・ｸｫ犧ｧ犧ｰ犹犧ｧ犧･犧ｲ犹・ｸ｡犹謂ｹ犧巵ｸ･犧ｵ犹謂ｸ｢犧・;
+    public static final String cuyukJgsw = "犹犧もｹ霞ｸ｡犧・ｸｧ犧・;
+    public static final String wq7KCH8 = "犧巵ｸ≒ｸ歩ｸｴ";
+    public static final String KjEUYn = "犹・ｸｧ";
+    public static final String ZgcfN = "犧ｪ犹≒ｸ≒ｸ吭ｹ犧游ｸ｣犧｡犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹・ｸ游ｸ･犹呉ｸｫ犧｣犧ｷ犧ｭ犧歩ｸｱ犧ｧ犧籾ｸｭ犧扉ｸ｣犧ｫ犧ｱ犧ｪ犧ｭ犧ｲ犧謂ｹ・ｸ癌ｹ霞ｸ・ｸｲ犧吭ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String N2oP35c = "Tsuki";
+    public static final String oBrRiE0vj = "犧｢犧≒ｹ犧･犧ｴ犧・;
+    public static final String Oniv55y = "犧･犧・;
+    public static final String IeSHm = "犧巵ｸｴ犧・;
+    public static final String IiCqZky = "犧≒ｸ･犧ｱ犧・;
+    public static final String hRkZy9y4 = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧・;
+    public static final String Gtg6c = "犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸ癌ｸｷ犹謂ｸｭ";
+    public static final String IuQVpu28a = "犧伶ｸｳ犧ｪ犧ｳ犹犧吭ｸｲ";
+    public static final String iWnsRg = "犧・ｸｱ犧扉ｸ･犧ｭ犧・;
+    public static final String l8D8scy7d = "犧ｧ犧ｲ犧・;
+    public static final String P4R6v = "犧吭ｸｳ犧ｭ犧ｭ犧・;
+    public static final String q1hLB4 = "犧吭ｸｳ犹犧もｹ霞ｸｲ";
+    public static final String oqUbWdr = "犹・ｸ｡犹謂ｸ｡犧ｵ";
+    public static final String mkerS = "犧≒ｸｲ犧｣犧歩ｸｱ犹霞ｸ・ｸ・ｹ謂ｸｲ";
+    public static final String Ah6rduia = "犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧・;
+    public static final String u1FG3qB = "犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String tPiw8 = "犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｹ・ｸｫ犧｡犹・;
+    public static final String TDDkpbJnh = "犧癌ｸｷ犹謂ｸｭ犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String SdXBdlhcv = "犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸ癌ｸｷ犹謂ｸｭ犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String U1vIYi = "犧･犧壟ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String p18l1 = "犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｹ≒ｸ･犧ｰ犧伶ｸｸ犧≒ｸｭ犧｢犹謂ｸｲ犧・ｹ・ｸ吭ｸ吭ｸｱ犹霞ｸ吭ｸ謂ｸｰ犧籾ｸｹ犧≒ｸ･犧壟ｸｭ犧ｭ犧≒ｸ謂ｸｲ犧≒ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹・犹≒ｸ･犧ｰ犹・ｸ｡犹謂ｸｪ犧ｲ犧｡犧ｲ犧｣犧籾ｸ≒ｸｹ犹霞ｸ・ｸｷ犧吭ｹ・ｸ扉ｹ・;
+    public static final String LUtSgM = "犧｡犧ｵ犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸｭ犧ｷ犹謂ｸ吭ｹ・ｸ癌ｹ霞ｸ癌ｸｷ犹謂ｸｭ犧吭ｸｵ犹霞ｹ≒ｸ･犹霞ｸｧ";
+    public static final String kcpmEQ = "犧ｪ犧｣犹霞ｸｲ犧・ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String m4bYvCvjS = "犧ｭ犧ｱ犧歩ｸ｣犧ｲ犧ｪ犹謂ｸｧ犧吭ｸ犧ｲ犧・;
+    public static final String fhnNz6 = "犧≒ｸｳ犧ｫ犧吭ｸ扉ｹ犧ｭ犧・;
+    public static final String bvXUS = "犹犧游ｸ｣犧｡犹犧｣犧・(FPS)";
+    public static final String HB8Lld = "犹≒ｸ・ｸ吭ｸｧ犧ｲ犧ｪ";
+    public static final String WTB4YtcMm = "犧・ｸｸ犧内ｸ犧ｲ犧樅ｹ≒ｸ･犧ｰ FPS";
+    public static final String pkDLI9 = "犹もｸ歩ｹ癌ｸｰ犧伶ｸｳ犧・ｸｲ犧吭ｸもｸｭ犧・ｸ・ｸｸ犧・;
+    public static final String cOscr = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｡犧ｵ犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String EqMcJppq = "犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹ・ｸ游ｸ･犹呉ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String ntIBe = "犧吭ｸｳ犹犧もｹ霞ｸｲ犹・ｸ游ｸ･犹呉ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String hlInMcT9v = "犹・ｸｫ犧財ｹ謂ｹ犧≒ｸｴ犧吭ｸ≒ｸｧ犹謂ｸｲ犧謂ｸｰ犧ｭ犧ｱ犧巵ｹもｸｫ犧･犧扉ｹ・ｸ巵ｸ｢犧ｱ犧・Discord 犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ・ｸｧ犹・犹≒ｸ･犹霞ｸｧ犧ｪ犹謂ｸ・ｸ憫ｹ謂ｸｲ犧・Google Drive";
+    public static final String FDUUqOx = "犧｣犧ｧ犧｡犧ｪ犧ｷ犹謂ｸｭ";
+    public static final String njk9p = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ｢犧ｱ犧・ｸ・ｸ・ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｹ・ｸｧ犹・犹≒ｸ歩ｹ謂ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ 犧｣犧ｹ犧巵ｸ犧ｲ犧・犹≒ｸ･犧ｰ犹犧ｪ犧ｵ犧｢犧・ｸ謂ｸｰ犧ｫ犧ｲ犧｢犹・ｸ・;
+    public static final String ybHySMqe = "犧≒ｸｳ犧･犧ｱ犧・ｹ≒ｸ樅ｹ・ｸ≫ｦ";
+    public static final String yNIvh7A = "犹≒ｸ癌ｸ｣犹・;
+    public static final String aiTr9M = "犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹ・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・;
+    public static final String wlyTGo = "犧≒ｸｳ犧･犧ｱ犧・ｸｭ犹謂ｸｲ犧吭ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ娯ｦ";
+    public static final String TPBS1O = "犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ謂ｸｲ犧・;
+    public static final String y3OWt = "犹・ｸ游ｸ･犹呉ｸ吭ｸｱ犹霞ｸ吭ｹ・ｸ｡犹謂ｹ・ｸ癌ｹ謂ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・Tsuki";
+    public static final String a38pU = "犧ｪ犧｣犹霞ｸｲ犧・ｸ扉ｹ霞ｸｧ犧｢ Tsuki 犹犧ｧ犧ｭ犧｣犹呉ｸ癌ｸｱ犧吭ｹ・ｸｫ犧｡犹謂ｸ≒ｸｧ犹謂ｸｲ 犧ｭ犧ｱ犧巵ｹ犧扉ｸ歩ｹ≒ｸｭ犧巵ｸ≒ｹ謂ｸｭ犧・;
+    public static final String XhH81k9D = "犧ｭ犹謂ｸｲ犧吭ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸもｹ霞ｸｲ犧・ｹ・ｸ吭ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String BzgPQ = "犧ｭ犹謂ｸｲ犧吭ｹ・ｸ游ｸ･犹呉ｸ吭ｸｱ犹霞ｸ吭ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String JiFoXN1 = "犧樅ｸｷ犹霞ｸ吭ｸ伶ｸｵ犹謂ｸｧ犹謂ｸｲ犧・ｹ・ｸ吭ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ樅ｸｭ犧ｪ犧ｳ犧ｫ犧｣犧ｱ犧壟ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸ吭ｸｱ犹霞ｸ・;
+    public static final String jLEBeR = "犧≒ｸｲ犧｣犧歩ｸｱ犹霞ｸ・ｸ・ｹ謂ｸｲ犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String d15MIt = "犧ｪ犹謂ｸ・ｸｭ犧ｭ犧・;
+    public static final String LhNpRwR = "犹もｸ｡犧癌ｸｱ犧吭ｹ犧壟ｸ･犧ｭ";
+    public static final String X9AvorPge = "犧樅ｸｲ犹犧｣犧吭ｸ歩ｹ・;
+    public static final String wb4yn3 = "犹犧樅ｸｴ犹謂ｸ｡犹犧歩ｸｴ犧｡";
+    public static final String hpecdqBCZ = "犧吭ｸｳ犹犧もｹ霞ｸｲ犧ｪ犧ｷ犹謂ｸｭ";
+    public static final String KFVXOEM = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸもｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡";
+    public static final String KWsiwx2xp = "犹犧･犹犧｢犧ｭ犧｣犹呉ｹもｸ金ｸ･犧ｴ犧・;
+    public static final String QcPIEQ = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ巵ｸ｣犧ｱ犧壟ｹ≒ｸ歩ｹ謂ｸ・;
+    public static final String txjLFkfK = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・;
+    public static final String Ia2SOCR = "犧≒ｸ･犹霞ｸｭ犧・;
+    public static final String kwUGX = "犧ｪ犧ｷ犹謂ｸｭ";
+    public static final String RWmEqU2p = "犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡";
+    public static final String hO8gI = "犹もｸ金ｸ･犧ｴ犧・;
+    public static final String HEa3aGKs = "犧巵ｸ｣犧ｱ犧壟ｹ≒ｸ歩ｹ謂ｸ・;
+    public static final String kcz1d = "犧吭ｸｱ犧･犧･犹・;
+    public static final String OK3eyrL = "犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・;
+    public static final String ufnX8BM = "犧≒ｸ･犹霞ｸｭ犧・;
+    public static final String mtpd5pOCx = "犧金ｸｹ犧｡ (%)";
+    public static final String xzdBJO2 = "犹犧巵ｸｴ犧扉ｸｪ犧ｧ犧ｴ犧歩ｸ癌ｹ・3D 犧もｸｭ犧・ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ犧樅ｸｷ犹謂ｸｭ犧扉ｸｹ犧憫ｹ謂ｸｲ犧吭ｸ≒ｸ･犹霞ｸｭ犧・;
+    public static final String rCIjswu = "犹犧樅ｸｴ犹謂ｸ｡犹犧･犹犧｢犧ｭ犧｣犹呉ｹ犧ｪ犧ｵ犧｢犧・ｸｫ犧｣犧ｷ犧ｭ犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犹・ｸｫ犹霞ｸｪ犹犧巵ｸ≒ｸ歩ｸ｣犧ｱ犧｡犧游ｸｱ犧・;
+    public static final String F0d4p = "犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ呉ｸもｸｭ犧・ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹霞ｸｧ犧ｲ犧扉ｹ・ｸ・3D 犧謂ｸｶ犧・ｸ歩ｹ霞ｸｭ犧・ｹ犧巵ｸｴ犧扉ｸｪ犧ｧ犧ｴ犧歩ｸ癌ｹ・3D 犹・ｸｧ犹・;
+    public static final String lkzyql3 = "犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String E9aJG = "犹≒ｸ歩ｸｰ犹犧ｪ犹霞ｸ吭ｹもｸ・ｹ霞ｸ・ｹ犧樅ｸｷ犹謂ｸｭ犹犧樅ｸｴ犹謂ｸ｡犧謂ｸｸ犧・ﾂｷ 犧･犧ｲ犧≒ｸ謂ｸｸ犧扉ｸｭ犧ｭ犧≒ｸ吭ｸｭ犧≒ｸ歩ｸｲ犧｣犧ｲ犧・ｹ犧樅ｸｷ犹謂ｸｭ犧･犧・;
+    public static final String HlWaGV = "犧癌ｹ謂ｸｭ犧・ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ｡犧ｵ犧謂ｸｸ犧扉ｸｧ犹謂ｸｲ犧・ｹ≒ｸ･犹霞ｸｧ 犧･犧壟ｸｫ犧吭ｸｶ犹謂ｸ・ｸ謂ｸｸ犧扉ｸ≒ｹ謂ｸｭ犧吭ｹ犧樅ｸｴ犹謂ｸ｡犧謂ｸｸ犧扉ｹ・ｸｫ犧｡犹・;
+    public static final String gmLuOJAJ = "犧･犧・;
+    public static final String ChZSH = "犧｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String iNPZF = "犹犧･犧吭ｸｪ犹・;
+    public static final String cVbEQKrjg = "犧｡犧ｸ犧｡犧｡犧ｭ犧・(ﾂｰ)";
+    public static final String gbG8eZdA = "犹もｸ游ｸ≒ｸｱ犧ｪ";
+    public static final String yz5Liz = "犧｣犧ｰ犧｢犧ｰ犧癌ｸｱ犧扉ｸ･犧ｶ犧・;
+    public static final String kPbAR = "犹もｸ游ｸ≒ｸｱ犧ｪ犧伶ｸｵ犹謂ｹ犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String TsMot6ozX = "犧｣犧ｰ犧｢犧ｰ犹もｸ游ｸ≒ｸｱ犧ｪ (px)";
+    public static final String NAGe8g = "犧｣犧ｹ犧｣犧ｱ犧壟ｹ≒ｸｪ犧・(px)";
+    public static final String SvUUO = "犧｣犧ｹ犧巵ｸ伶ｸ｣犧・ｸ｡犹謂ｸｲ犧吭ｸ｣犧ｱ犧壟ｹ≒ｸｪ犧・;
+    public static final String Cbmg8HJ = "犧ｧ犧・ｸ≒ｸ･犧｡";
+    public static final String RnXvTp = "犧ｫ犧｡犧ｸ犧吭ｸ｡犹謂ｸｲ犧吭ｸ｣犧ｱ犧壟ｹ≒ｸｪ犧・(ﾂｰ)";
+    public static final String x1kkxOVU = "犹犧樅ｸｴ犹謂ｸ｡犹・ｸｮ犹・ｸ･犧歩ｹ・(%)";
+    public static final String OmKzJapbx = "犹犧≒ｸ内ｸ隊ｹ呉ｹ・ｸｮ犹・ｸ･犧歩ｹ・(%)";
+    public static final String yotYfLty = "犧｣犧ｰ犧｢犧ｰ犧癌ｸｱ犧扉ｸ･犧ｶ犧≒ｹ犧壟ｸ･犧ｭ犹犧霞ｸ樅ｸｲ犧ｰ犹犧･犹犧｢犧ｭ犧｣犹・3D";
+    public static final String tfOBee = "犧｡犧ｸ犧｡犧｡犧ｭ犧・3D";
+    public static final String mQ8Xg = "犧≒ｸ･犹霞ｸｭ犧・ｸ伶ｸｵ犹謂ｹ・ｸ癌ｹ霞ｸ・ｸｲ犧・;
+    public static final String PuxKoQsCl = "犧｡犧ｸ犧｡犧｡犧ｭ犧・ｸ≒ｸｳ犧ｫ犧吭ｸ扉ｹ犧ｭ犧・;
+    public static final String thMT7gh = "犧壟ｸ・;
+    public static final String eipP52h = "犧金ｹ霞ｸｲ犧｢";
+    public static final String E5qKyGe2 = "犹・ｸ｡犹謂ｹ・ｸ癌ｹ謂ｸ犧ｲ犧樅ｹ犧｣犧吭ｹ犧扉ｸｭ犧｣犹・;
+    public static final String MlWa5Jurj = "犧巵ｸ｣犧ｱ犧壟ｸ｡犧ｸ犧｡犧｡犧ｭ犧・ｸ≒ｸｳ犧ｫ犧吭ｸ扉ｹ犧ｭ犧・;
+    public static final String g190Ew0u = "犧ｫ犧｡犧ｸ犧吭ｹ≒ｸ吭ｸｧ犧吭ｸｭ犧・;
+    public static final String gXJUsmP = "犧ｫ犧｡犧ｸ犧吭ｹ≒ｸ吭ｸｧ犧歩ｸｱ犹霞ｸ・;
+    public static final String VE9pta3 = "犧｣犧ｰ犧｢犧ｰ";
+    public static final String wPRFmy = "犧｢犧≒ｹ犧･犧ｴ犧≒ｹ犧･犧ｷ犧ｭ犧・;
+    public static final String IxeTUGf = "犹≒ｸ≒ｹ霞ｹ・ｸ・;
+    public static final String KYBRJK = "犹≒ｸ≒ｹ霞ｹ・ｸもｸもｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡";
+    public static final String aRYAXi1y = "犧伶ｸｳ犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・;
+    public static final String WSW6ryj = "犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｸもｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡";
+    public static final String q6aZsXqMf = "犧｢犹霞ｸｲ犧｢";
+    public static final String OB3W7R = "犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String nwFVZElZ = "犹犧樅ｸｴ犹謂ｸ｡犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String I0qEEqxL = "犹犧壟ｸ･犧吭ｸ扉ｹ・;
+    public static final String XgjyEkhlX = "犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ";
+    public static final String jTq6z = "犧｣犧ｰ犧扉ｸｱ犧壟ｹ犧ｪ犧ｵ犧｢犧・;
+    public static final String yOE6tqvL = "犧・ｸｧ犧ｲ犧｡犹≒ｸ｣犧・ｹ犧壟ｸ･犧吭ｸ扉ｹ・;
+    public static final String b7DySOi1y = "犧｡犧ｲ犧ｪ犧≒ｹ・;
+    public static final String CYkWFktKI = "犧・ｸ･犧ｴ犧巵ｸ巵ｸｴ犹霞ｸ・ｸ｡犧ｲ犧ｪ犧≒ｹ・;
+    public static final String fL5ZEZ8 = "犹≒ｸｪ犧扉ｸ・ｹ犧霞ｸ樅ｸｲ犧ｰ犧ｪ犹謂ｸｧ犧吭ｸ伶ｸｵ犹謂ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・ｸ｡犧ｵ犧樅ｸｴ犧≒ｹ犧金ｸ･";
+    public static final String N9K9Osmg = "犹犧･犧ｷ犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String a1ONs04vw = "犹犧･犧ｷ犧ｭ犧≒ｸｫ犧･犧ｲ犧｢犹犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String Y9dQek = "犹犧･犧ｷ犧ｭ犧≒ｹ犧ｪ犧｣犹・ｸ・;
+    public static final String YpQWV0i = "犧謂ｸｱ犧扉ｸ≒ｸ･犧ｸ犹謂ｸ｡犹犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String gUDwEioZs = "犹≒ｸ｢犧≒ｸ≒ｸ･犧ｸ犹謂ｸ｡";
+    public static final String bGaas = "犧｢犧ｸ犧壟ｸ≒ｸｲ犧｣犹≒ｸ巵ｸ･犧・;
+    public static final String vMqUwkAlT = "犧｢犧ｸ犧壟ｹ≒ｸ･犹霞ｸｧ: 犧≒ｸ･犹霞ｸｭ犧・ｸ｡犧ｭ犧・ｹ犧ｫ犹・ｸ吭ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸもｹ霞ｸｲ犧・ｹ・ｸ・犹犧巵ｸｴ犧・3D 犹犧樅ｸｷ犹謂ｸｭ犧ｫ犧｡犧ｸ犧吭ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｱ犹霞ｸ吭ｹ・ｸ・3D";
+    public static final String irKhjQ = "犧｢犧ｸ犧壟ｹ≒ｸ･犹霞ｸｧ: 犧≒ｸｲ犧｣犹≒ｸ巵ｸ･犧・3D 犧もｸｭ犧・ｸ≒ｸ･犧ｸ犹謂ｸ｡犧謂ｸｰ犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸもｹ霞ｸｲ犧・ｹ・ｸ吭ｹ≒ｸ歩ｹ謂ｸ･犧ｰ犧癌ｸｱ犹霞ｸ・;
+    public static final String WikIoIJI = "犧巵ｸｴ犧扉ｸ≒ｸｲ犧｣犧｢犧ｸ犧・ 犧≒ｸ･犧ｸ犹謂ｸ｡犹犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｹ犧巵ｹ・ｸ吭ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸ壟ｸ吭ｸ癌ｸｱ犹霞ｸ吭ｹ犧扉ｸｵ犧｢犧ｧ";
+    public static final String BFKse7ayi = "犹犧樅ｸｴ犹謂ｸ｡犹犧もｹ霞ｸｲ犧≒ｸ･犧ｸ犹謂ｸ｡";
+    public static final String MgROj4h = "犧吭ｸｳ犧ｭ犧ｭ犧≒ｸ謂ｸｲ犧≒ｸ≒ｸ･犧ｸ犹謂ｸ｡";
+    public static final String jjXrY = "犹犧歩ｸｴ犧｡犧憫ｸｷ犧吭ｸ憫ｹ霞ｸｲ犹・ｸ・;
+    public static final String XIhlB = "犧樅ｸｭ犧扉ｸｵ犧憫ｸｷ犧吭ｸ憫ｹ霞ｸｲ犹・ｸ・;
+    public static final String jg6lviN6h = "犧樅ｸ･犧ｴ犧≒ｹ≒ｸ吭ｸｧ犧吭ｸｭ犧・;
+    public static final String XA3eRX = "犧樅ｸ･犧ｴ犧≒ｹ≒ｸ吭ｸｧ犧歩ｸｱ犹霞ｸ・;
+    public static final String fmQ84 = "犧ｪ犧ｵ犧巵ｹ霞ｸｲ犧｢犧≒ｸｳ犧≒ｸｱ犧・;
+    public static final String y3LUwV2 = "犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ";
+    public static final String Ogv7kGi = "犧もｹ霞ｸｭ犧｡犧ｹ犧･犧ｪ犧ｷ犹謂ｸｭ";
+    public static final String V6BxoNN8m = "犹≒ｸ巵ｸ･犧・ｹ犧巵ｹ・ｸ吭ｸ樅ｸｲ犧・;
+    public static final String x1EPk = "犹・ｸ｡犹謂ｸ｡犧ｵ犧ｭ犧ｰ犹・ｸ｣犹・ｸｫ犹霞ｹ≒ｸ巵ｸ･犧・ 犹犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ｡犧ｵ犹犧ｪ犹霞ｸ吭ｹもｸ・ｸ｣犧・ｸ｣犹謂ｸｲ犧・;
+    public static final String kiikVHx = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｹ・ｸ扉ｹ霞ｸ｣犧ｱ犧壟ｸ憫ｸ･";
+    public static final String Ny6pvGCir = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String HdAmwxkXH = "犹・ｸ｡犹謂ｸ｡犧ｵ犹犧･犹犧｢犧ｭ犧｣犹呉ｹ・ｸ歩ｹ霞ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹・;
+    public static final String Qk1PpbYtY = "犹≒ｸｪ犧扉ｸ・ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String X1e9Mo2D = "犧金ｹ謂ｸｭ犧吭ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String q5U0l = "犧・ｸ･犧ｴ犧巵ｸ壟ｸｭ犧｣犹呉ｸ扉ｸｧ犹謂ｸｲ犧・;
+    public static final String DPdYBU = "犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ";
+    public static final String ni3GddxR9 = "犧ｧ犧ｲ犧・ｸ・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ";
+    public static final String ShIIXdx = "犹犧･犧ｷ犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｸ謂ｸｰ犧伶ｸｳ犧ｪ犧ｳ犹犧吭ｸｲ犧≒ｹ謂ｸｭ犧・;
+    public static final String M5jUNF = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ≒ｹ謂ｸｭ犧・犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犧もｸｭ犧・ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｱ犹霞ｸ吭ｸ・ｸｷ犧ｭ犧ｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｸ謂ｸｰ犧籾ｸｹ犧≒ｸｧ犧ｲ犧・;
+    public static final String aTUyazfxp = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ犧樅ｸｵ犧｢犧・ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ犧扉ｸｵ犧｢犧ｧ犹犧樅ｸｷ犹謂ｸｭ犧ｧ犧ｲ犧・ｸ・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ";
+    public static final String kNDuw = "犹犧･犧ｷ犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｸ謂ｸｰ犧ｧ犧ｲ犧・ｸ伶ｸｱ犧・犹犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｸ・ｸｱ犧扉ｸ･犧ｭ犧≒ｸ謂ｸｰ犧籾ｸｹ犧≒ｸもｹ霞ｸｲ犧｡";
+    public static final String Xd8uE = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｹ犧･犧ｷ犧ｭ犧≒ｸ｣犧ｱ犧壟ｸ・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犹犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String m1spDNHM = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・;
+    public static final String QfEaUg = "犧ｪ犹犧≒ｸ･";
+    public static final String FOGymu = "犧≒ｸｲ犧｣犧ｫ犧｡犧ｸ犧・;
+    public static final String bMaz69 = "犧謂ｸｸ犧扉ｸｫ犧｡犧ｸ犧・;
+    public static final String xfPz6xtJ = "犧・ｸｧ犧ｲ犧｡犧伶ｸｶ犧・;
+    public static final String ROry8QFPC = "犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String dPEvpmp = "犹犧壟ｸ･犧吭ｸ扉ｹ・;
+    public static final String Zka3SmW15 = "犧｡犧ｲ犧ｪ犧≒ｹ・;
+    public static final String TLRZkAio = "犧ｪ犹・ｸ歩ｸ･犹呉ｸもｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡";
+    public static final String iU0xvO = "犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡";
+    public static final String U9SVu6t = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧謂ｸｲ犧≒ｹ犧･犧吭ｹ・ｸ伶ｸ｡犹呉ｹ・ｸ･犧吭ｹ呉ｸ≒ｹ謂ｸｭ犧・;
+    public static final String nxVUxUxp = "犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String vvxzTABe = "犹・ｸ｡犹謂ｹ犧･犧ｷ犧ｭ犧・;
+    public static final String XKq2fHm9 = "犹犧樅ｸｴ犹謂ｸ｡";
+    public static final String Px2ttb7 = "犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹・;
+    public static final String tZDwJ = "犧｡犧ｵ犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・;
+    public static final String LgTHzF = "犧・ｸ・ｸ伶ｸｵ犹・;
+    public static final String JqvipCe = "犧｡犧ｲ犧｣犹呉ｸ・;
+    public static final String OmUWP = "犹犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String AU4QBGuS = "犹犧･犧ｴ犧≒ｸ伶ｸｳ";
+    public static final String e4BUi9G = "犧伶ｸｳ犧金ｹ霞ｸｳ";
+    public static final String fl3mh3 = "犧歩ｸｲ犧｣犧ｲ犧・ｹ≒ｸ･犧ｰ犹犧ｪ犹霞ｸ吭ｸ吭ｸｳ";
+    public static final String vBlBvCZc = "犧巵ｸ｣犧ｱ犧壟ｸもｸ吭ｸｲ犧扉ｸ樅ｸ｣犧ｵ犧ｧ犧ｴ犧ｧ (犹≒ｸ歩ｸｰ犧ｪ犧ｭ犧・ｸ・ｸ｣犧ｱ犹霞ｸ・ｹ犧樅ｸｷ犹謂ｸｭ犧｣犧ｵ犹犧金ｹ・ｸ・";
+    public static final String nGnEu0xuK = "犧歩ｸｲ犧｣犧ｲ犧・;
+    public static final String i4eUlKhCh = "犧癌ｹ謂ｸｭ犧・;
+    public static final String DljGSvp = "犧癌ｹ謂ｸｭ犧・ｸ吭ｹ霞ｸｭ犧｢犧･犧・;
+    public static final String Ndtjd = "犧癌ｹ謂ｸｭ犧・ｸ｡犧ｲ犧≒ｸもｸｶ犹霞ｸ・;
+    public static final String HADI4L1NK = "犹犧ｪ犹霞ｸ吭ｸ壟ｸｲ犧・;
+    public static final String oZtkEm1 = "犧≒ｸ錫ｸｪ犧ｲ犧｡犧ｪ犹謂ｸｧ犧・;
+    public static final String RWopa = "犧樅ｸｷ犹霞ｸ吭ｸ伶ｸｵ犹謂ｸ巵ｸ･犧ｭ犧扉ｸ犧ｱ犧｢";
+    public static final String VEUll6t1 = "犧癌ｸｷ犹謂ｸｭ犹犧｣犧ｷ犹謂ｸｭ犧・/ 犹≒ｸｭ犹・ｸ≒ｸ癌ｸｱ犧吭ｸ巵ｸ･犧ｭ犧扉ｸ犧ｱ犧｢";
+    public static final String E042B2bOx = "犹犧ｪ犹霞ｸ吭ｸ伶ｸｲ犧・ｸ≒ｸｲ犧｣犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｸ伶ｸｵ犹・;
+    public static final String jGzKz = "犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・ｸ壟ｸ吭ｹ≒ｸ・ｸ吭ｸｧ犧ｲ犧ｪ";
+    public static final String wphlm = "犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・;
+    public static final String hWrXkf = "犹≒ｸｮ犧吭ｹ犧扉ｸｴ犧･犹もｸ・ｹ霞ｸ・ｸもｸｲ犹犧もｹ霞ｸｲ";
+    public static final String jEfKC = "犹≒ｸｮ犧吭ｹ犧扉ｸｴ犧･犹もｸ・ｹ霞ｸ・ｸもｸｲ犧ｭ犧ｭ犧・;
+    public static final String JobcrRZ = "犧金ｸｹ犧｡犹犧もｹ霞ｸｲ";
+    public static final String nt2w5kYj = "犧金ｸｹ犧｡犧ｭ犧ｭ犧・;
+    public static final String BIbGIy7Wf = "犧樅ｸｭ犧扉ｸｵ";
+    public static final String cW5EbA = "犧壟ｸｵ犧壟ｸ吭ｸｴ犹霞ｸｧ犹犧樅ｸｷ犹謂ｸｭ犧金ｸｹ犧｡";
+    public static final String EAapf = "犧金ｸｹ犧｡犹≒ｸ･犧ｰ犹犧･犧ｷ犹謂ｸｭ犧吭ｸ扉ｹ霞ｸｧ犧｢犧ｪ犧ｭ犧・ｸ吭ｸｴ犹霞ｸｧ";
+    public static final String HCDT5u = "犧・ｸｧ犧ｲ犧｡犧･犧ｰ犹犧ｭ犧ｵ犧｢犧・;
+    public static final String Dbcgj4OE = "犹犧游ｸ｣犧｡犹犧｣犧・;
+    public static final String ruh9Zkc = "犧ｭ犧ｱ犧歩ｸ｣犧ｲ犧ｪ犹謂ｸｧ犧・;
+    public static final String xcKpPL = "犧｡犧ｸ犧｡犧癌ｸｱ犧歩ｹ犧歩ｸｭ犧｣犹・;
+    public static final String VcK4pvpo = "犧・ｸｧ犧ｲ犧｡犧｢犧ｲ犧ｧ犹もｸ｡犧癌ｸｱ犧吭ｹ犧壟ｸ･犧ｭ (犹犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｹ犧巵ｸｴ犧扉ｸｪ犧ｧ犧ｴ犧歩ｸ癌ｹ呉ｹ犧壟ｸ･犧ｭ)";
+    public static final String U9bDTX = "犧樅ｸｷ犹霞ｸ吭ｸｫ犧･犧ｱ犧・;
+    public static final String Ttgigzj = "犧癌ｸｷ犹謂ｸｭ犹・ｸ游ｸ･犹・;
+    public static final String bKvTFnzU5 = "犧もｸ吭ｸｲ犧扉ｹ・ｸ游ｸ･犹・;
+    public static final String pFgXR = "犧｣犧ｹ犧巵ｹ≒ｸ壟ｸ・;
+    public static final String HFHAhMtLz = "犧・ｸｧ犧ｲ犧｡犧｢犧ｲ犧ｧ犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧・;
+    public static final String qGXFYSSO = "犧・ｸｧ犧ｲ犧｡犧｢犧ｲ犧ｧ犧・ｸ･犧ｴ犧・;
+    public static final String z8Yj7 = "犹もｸ・ｹ犧扉ｸ≒ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ";
+    public static final String Whm4qt = "犹もｸ・ｹ犧扉ｸ≒ｹ犧ｪ犧ｵ犧｢犧・;
+    public static final String YHu5PTB = "犧壟ｸｴ犧歩ｹ犧｣犧・;
+    public static final String JBn5p = "犹≒ｸ金ｸ｡犹犧巵ｸｴ犧･犹犧｣犧・;
+    public static final String of1LO = "犹≒ｸ癌ｸ吭ｹ犧吭ｸ･";
+    public static final String RuFVU = "犹もｸ｡犹もｸ・;
+    public static final String ZguRX = "犧ｪ犹犧歩ｸｭ犧｣犧ｴ犹もｸｭ";
+    public static final String doIlQFS7Q = "犧≒ｸｳ犧･犧ｱ犧・ｸｭ犹謂ｸｲ犧吮ｦ";
+    public static final String LyM2S = "犧ｭ犹謂ｸｲ犧吭ｹ・ｸ游ｸ･犹呉ｸ歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String rpGjxz = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・X";
+    public static final String HIkfds = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・Y";
+    public static final String sclU4jWW = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・Z";
+    public static final String ozb27H = "犧ｪ犹犧≒ｸ･ (%)";
+    public static final String y2SOaP60t = "犧ｪ犹犧≒ｸ･ X (%)";
+    public static final String ChjB7ipXE = "犧ｪ犹犧≒ｸ･ Y (%)";
+    public static final String J0aYs = "犧ｪ犹犧≒ｸ･ X";
+    public static final String rz12Ox7 = "犧ｪ犹犧≒ｸ･ Y";
+    public static final String uq5grBj = "犹≒ｸ｢犧≒ｸｪ犹犧≒ｸ･ X/Y";
+    public static final String BpCXa3 = "犧･犹・ｸｭ犧≒ｸｪ犹犧≒ｸ･ X/Y";
+    public static final String o0BzguZfK = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・;
+    public static final String UeIa1tnGh = "犹≒ｸ｢犧≒ｸ｡犧ｴ犧歩ｸｴ";
+    public static final String YRoQQi1NB = "犧｣犧ｧ犧｡犧｡犧ｴ犧歩ｸｴ";
+    public static final String RTT4ocz = "犹もｸｫ犧｡犧扉ｸ｢犹霞ｸｲ犧｢";
+    public static final String YDJXxHx = "犧巵ｸｱ犧扉ｸ歩ｸ｣犧・ｸ吭ｸｵ犹霞ｹ犧樅ｸｷ犹謂ｸｭ犧｢犹霞ｸｲ犧｢犹犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String ulhttGfCu = "犧･犧ｰ犹犧ｭ犧ｵ犧｢犧・;
+    public static final String goRyDhFb = "犹≒ｸ吭ｸｧ犧歩ｸ｣犧・;
+    public static final String qbqfZ = "犧｣犧ｵ犹犧金ｹ・ｸ歩ｹ犧巵ｹ・ｸ吭ｸ・ｹ謂ｸｲ犹犧｣犧ｴ犹謂ｸ｡犧歩ｹ霞ｸ・;
+    public static final String nCVPlxav = "犧吭ｸｴ犧樅ｸ謂ｸ吭ｹ娯ｦ";
+    public static final String E7l16 = "犧≒ｸｲ犧｣犧ｫ犧｡犧ｸ犧・;
+    public static final String QvjT5ll = "犧≒ｸｲ犧｣犧ｫ犧｡犧ｸ犧・X";
+    public static final String ILBREiD = "犧≒ｸｲ犧｣犧ｫ犧｡犧ｸ犧・Y";
+    public static final String zPZfl = "犧≒ｸｲ犧｣犧ｫ犧｡犧ｸ犧・Z";
+    public static final String PykKwCrNJ = "犧・ｸｧ犧ｲ犧｡犧伶ｸｶ犧・;
+    public static final String ySbnrOhB = "犧・ｸｧ犧ｲ犧｡犧伶ｸｶ犧・(%)";
+    public static final String OysJFfwE9 = "犧謂ｸｸ犧扉ｸｫ犧｡犧ｸ犧・X";
+    public static final String Dcf7y = "犧謂ｸｸ犧扉ｸｫ犧｡犧ｸ犧・Y";
+    public static final String YclJE = "犧謂ｸｸ犧扉ｸｫ犧｡犧ｸ犧吭ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String fYUvDJ = "犧謂ｸｱ犧扉ｸ癌ｸｴ犧扉ｸ憫ｸｷ犧吭ｸ憫ｹ霞ｸｲ犹・ｸ・;
+    public static final String qlVoZui = "犹≒ｸｭ犧歩ｸ伶ｸ｣犧ｴ犧壟ｸｴ犧ｧ犧歩ｹ・;
+    public static final String nCCX3NG = "犧謂ｸｸ犧扉ｸｫ犧｡犧ｸ犧吭ｹ≒ｸ･犧ｰ犧謂ｸｱ犧扉ｹ≒ｸ吭ｸｧ";
+    public static final String ZEs6HvYC = "犧歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸもｸ≒ｸ｣犧ｲ犧・;
+    public static final String uheUhko = "犹犧樅ｸｴ犹謂ｸ｡犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡";
+    public static final String bzfNCpUGK = "犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ犹犧･犹謂ｸ・;
+    public static final String FfkMsfiq = "犧｣犧ｰ犧扉ｸｱ犧壟ｹ犧ｪ犧ｵ犧｢犧・;
+    public static final String zp1rN197 = "犧巵ｸｴ犧扉ｹ犧ｪ犧ｵ犧｢犧・;
+    public static final String rg4iXDir = "犹犧≒ｸｴ犧・100% 犧謂ｸｰ犧｡犧ｵ犧憫ｸ･犹犧霞ｸ樅ｸｲ犧ｰ犧歩ｸｭ犧吭ｸｪ犹謂ｸ・ｸｭ犧ｭ犧・犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｹ犧･犹謂ｸ吭ｸ扉ｸｱ犧・ｸ≒ｸｧ犹謂ｸｲ犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String bdA7A = "犧｣犧ｵ犹≒ｸ｡犧巵ｹ犧ｧ犧･犧ｲ";
+    public static final String aHWSCITjA = "犧ｪ犧巵ｸｵ犧扉ｹ≒ｸ｣犧｡犧巵ｹ呉ｹ・ｸ癌ｹ霞ｹ・ｸ扉ｹ霞ｸ≒ｸｱ犧壟ｸ・ｸ･犧ｴ犧巵ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犹≒ｸ･犧ｰ犹犧ｪ犧ｵ犧｢犧・;
+    public static final String eAB0G = "犧･犧ｲ犧≒ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧伶ｸｵ犹謂ｸ巵ｸ･犧ｲ犧｢犧・ｸ･犧ｴ犧・犧ｫ犹謂ｸｲ犧・ｸ≒ｸｱ犧吭ｸ｡犧ｲ犧≒ｸ癌ｹ霞ｸｲ犧･犧・犹・ｸ≒ｸ･犹霞ｸ≒ｸｱ犧吭ｹ犧｣犹・ｸｧ犧もｸｶ犹霞ｸ・;
+    public static final String gmbw3u = "犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧≒ｸｳ犧ｫ犧吭ｸ扉ｸｧ犹謂ｸｲ犧謂ｸｰ犹≒ｸｪ犧扉ｸ・ｸ癌ｹ謂ｸｧ犧・ｹ・ｸｫ犧吭ｸもｸｭ犧・ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・3D 犧歩ｸ｣犧・ｸ吭ｸｵ犹・ 犧ｫ犹謂ｸｲ犧・ｸ≒ｸｱ犧吭ｸ｡犧ｲ犧≒ｸ｢犧ｴ犹謂ｸ・ｸ癌ｹ霞ｸｲ 犹・ｸ≒ｸ･犹霞ｸ≒ｸｱ犧吭ｸ｢犧ｴ犹謂ｸ・ｹ犧｣犹・ｸｧ 犧・ｹ謂ｸｲ犹犧伶ｹ謂ｸｲ犧≒ｸｱ犧吭ｸ・ｸｷ犧ｭ犧ｫ犧｢犧ｸ犧扉ｸ吭ｸｴ犹謂ｸ・犧・ｸｧ犧ｲ犧｡犧｢犧ｲ犧ｧ犹犧･犹犧｢犧ｭ犧｣犹呉ｹ・ｸ｡犹謂ｹ犧巵ｸ･犧ｵ犹謂ｸ｢犧・;
+    public static final String uJiQw = "犹犧･犧ｷ犧ｭ犧≒ｸ・ｸ･犧ｴ犧巵ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｹ・ｸ・犹≒ｸ≒ｹ霞ｹ・ｸ・3D 窶ｺ 犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・犹犧樅ｸｷ犹謂ｸｭ犧巵ｸ｣犧ｱ犧壟ｸ・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ";
+    public static final String ttsFboFV4 = "犧｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String utkEm = "犧≒ｸｲ犧｣犹犧歩ｸｴ犧｡犹犧游ｸ｣犧｡";
+    public static final String bJeSc = "犧巵ｸｴ犧・;
+    public static final String JkxGXwEG = "犧憫ｸｪ犧｡犹犧游ｸ｣犧｡";
     public static final String G2tUMZUkZ = "Optical Flow";
-    public static final String kVycTzp = "เติมเฟรมที่คลิปความเร็วช้าลงขาดไป Optical Flow คมชัดกว่าแต่หนักกว่า และอาจทำให้ขอบวัตถุที่เคลื่อนเร็วโค้งงอได้";
-    public static final String igkqwSB = "ข้อความ";
-    public static final String rFqu1 = "แอนิเมเตอร์";
-    public static final String fInga0ew = "ตัวเลือกพาธ";
-    public static final String p2h5R = "พาธ";
-    public static final String LyH4UOJdZ = "ไม่มี";
-    public static final String SDm45RNKd = "วาดพาธในมาสก์ → วาด";
-    public static final String fSrzx9T = "กลับด้านพาธ";
-    public static final String DaKZR = "ตั้งฉากกับพาธ";
-    public static final String YrdZsm2N = "บังคับจัดแนว";
-    public static final String ZsjSaqg = "ระยะขอบแรก";
-    public static final String eR8kdLLD = "ระยะขอบท้าย";
-    public static final String hLp5n = "พิมพ์ข้อความที่นี่...";
-    public static final String bWgUnjt = "ขนาด";
-    public static final String sMrqKdx7 = "ระยะอักษร";
-    public static final String GBntYJi = "บรรทัด";
-    public static final String XUKoRHI = "ฟอนต์";
-    public static final String eD3O29 = "สไตล์";
-    public static final String RGOVY85 = "เลย์เอาต์";
-    public static final String btOOX = "ตัวพิมพ์";
-    public static final String zgUf2R6D3 = "เดิม";
-    public static final String B7MRo = "ตัวพิมพ์ใหญ่ทั้งหมด";
-    public static final String lzpv3 = "ตัวพิมพ์เล็กทั้งหมด";
-    public static final String KJhseckpq = "ตัวแรกพิมพ์ใหญ่";
-    public static final String mPw7q = "ทีละบรรทัด";
-    public static final String ezTY0 = "บล็อก";
-    public static final String X3skV1y = "ระยะขอบ";
-    public static final String XjrT0j = "มุม";
-    public static final String eLrjA = "ด้านนอก";
-    public static final String Br5F9bqv = "กึ่งกลาง";
-    public static final String wAMCTqx = "ด้านใน";
-    public static final String Nn31NjBs = "แหลม";
-    public static final String wglSLK = "กล่องย่อหน้า";
-    public static final String w0C8eZN = "ตัดบรรทัดที่ขอบกล่อง";
-    public static final String T8vEwV = "แนวตั้ง";
-    public static final String qYNPmCh = "เต็มแนว";
-    public static final String RkoK7W2Xg = "บน";
-    public static final String IgLI0pL = "กลาง";
-    public static final String lRtpNGHU = "ล่าง";
-    public static final String Qt5omzVZV = "บันทึกสไตล์";
-    public static final String fl0gBm = "บันทึกสไตล์แล้ว";
-    public static final String iYUn58yo = "ลบสไตล์นี้ใช่ไหม";
-    public static final String kQxWNR = "สไตล์นี้จะถูกลบออกจากทุกโปรเจกต์ ข้อความที่ใช้อยู่แล้วจะยังคงหน้าตาเดิม";
-    public static final String Nm2t6 = "เรียบ";
-    public static final String k8rCoeWM = "เส้นขอบ";
-    public static final String xfi3Z = "คำบรรยาย";
-    public static final String NKNRY = "หรูหรา";
-    public static final String qXx8A = "นีออน";
-    public static final String PDyqTgjB = "ค่าเริ่มต้น";
-    public static final String e3HaO4Wz = "ค้นหาฟอนต์";
-    public static final String bqTDh76uC = "ทั้งหมด";
-    public static final String MRrS92BS = "นำเข้า";
-    public static final String UmM6x = "ระบบ";
-    public static final String azblyrFC = "ไม่พบฟอนต์ที่ตรงกัน";
-    public static final String QQyhf6dn = "ข้อความที่ใช้ฟอนต์นี้ ทั้งในโปรเจกต์นี้และโปรเจกต์อื่น จะเปลี่ยนเป็นฟอนต์ค่าเริ่มต้น ย้อนกลับไม่ได้";
-    public static final String FVqNx = "จัดแนว";
-    public static final String A4AtsLm = "สีเพิ่มเติม";
-    public static final String hATUL = "ตัวเอียง";
-    public static final String bYC1S3WX = "ยังไม่มีแอนิเมเตอร์";
-    public static final String lpcPh4q = "เพิ่มแอนิเมเตอร์";
-    public static final String y0xDAxG = "คัดลอกแอนิเมชัน";
-    public static final String aaN98VJ = "ทำสำเนาแอนิเมชัน";
-    public static final String bUTzCtRc = "คัดลอกแอนิเมชันทั้งหมด";
-    public static final String jum9Kn = "เลเยอร์นี้มีแอนิเมเตอร์อื่นใช้ชื่อนี้แล้ว";
-    public static final String PHYknYa = "วางแอนิเมชัน";
-    public static final String r7hRH7 = "คัดลอกแอนิเมชันแล้ว";
-    public static final String xqZO4 = "ยังไม่ได้คัดลอกแอนิเมชัน";
-    public static final String jHOMB = "หน่วย";
-    public static final String Bd21E = "ทั้งหมด";
-    public static final String BzKHLS36z = "ต่อตัวอักษร";
-    public static final String xSiwlC = "ต่อคำ";
-    public static final String G5CK4 = "ต่อบรรทัด";
-    public static final String yv9I8 = "โฟลว์";
-    public static final String jdDUde7s = "ขาเข้าในครั้งเดียว: ความแรง หน่วง ค่า FROM";
-    public static final String ZnK0p = "ช่วง";
-    public static final String UyMHhyIR3 = "คุณสมบัติที่ขับเคลื่อนด้วยตัวเลือก Range และ Wiggly";
-    public static final String DrZmwry = "เพิ่ม";
-    public static final String G1r4vC = "แอนิเมเตอร์นี้ว่างเปล่า เพิ่มคุณสมบัติเพื่อเริ่มต้น";
-    public static final String i7IS6EX = "คุณสมบัติ";
-    public static final String eG3dD = "ตัวเลือก";
-    public static final String iNOuY1r4 = "เลื่อนขึ้น";
-    public static final String UbQhIB = "เลื่อนลง";
-    public static final String kAIBts8Y = "พรีเซ็ต";
-    public static final String pJTAbfkQ2 = "เข้า";
-    public static final String ILEyUqd = "ออก";
-    public static final String RfzKPzFB = "วนซ้ำ";
-    public static final String BmrIJMWdv = "เร็วๆ นี้";
-    public static final String F4epI96U = "ค้นหาเอฟเฟกต์";
-    public static final String FmY8vzddI = "ล้างการค้นหา";
-    public static final String oqY9M = "ใช้ล่าสุด";
-    public static final String nAaSEL = "ทั้งหมด";
-    public static final String krPVmAa = "ยอดนิยม";
-    public static final String jH8C1Y2 = "บิดเบือน";
-    public static final String aXfJve = "จำลอง";
-    public static final String xRu4xy = "สร้าง";
-    public static final String EEWyZ1C = "โมชัน";
-    public static final String zicgL77 = "ปรับสไตล์";
-    public static final String Quy33 = "คีย์";
-    public static final String tuSvBfW = "ทรานซิชัน";
-    public static final String NtUTusc = "ตัวควบคุม";
-    public static final String zXwLF1 = "รีพีทเตอร์";
-    public static final String aB2c1 = "สูตรสำเร็จแตะครั้งเดียว";
-    public static final String It3EpOWBz = "Repeater ต้องใช้เลเยอร์ที่มีภาพของตัวเอง";
-    public static final String rKI0i = "ต้องมี Repeater อยู่ด้านบน";
-    public static final String GQxcT6qw = "ย้ายไปไว้ใต้ Repeater";
-    public static final String W4v6GKmLV = "ไม่มี Proximity อยู่ด้านบน — ใช้จุดกึ่งกลางของการจัดเรียงแทน";
-    public static final String diPhZ = "ใช้กับ Trail ไม่ได้";
-    public static final String tGzhJS = "เพิ่มตัวปรับแต่ง";
-    public static final String pou64uGr = "เอฟเฟกต์";
-    public static final String ksLEU = "ไม่มีเอฟเฟกต์\nแตะ + เพื่อเพิ่ม";
-    public static final String QXwVLq = "การตั้งค่า";
-    public static final String wjegx6Q = "คัดลอกเอฟเฟกต์";
-    public static final String oX71EPP1j = "ทำสำเนาเอฟเฟกต์";
-    public static final String oLK0r = "คัดลอกเอฟเฟกต์ทั้งหมด";
-    public static final String CfP6GR1 = "วางเอฟเฟกต์";
-    public static final String hhnaPsco = "คัดลอกเอฟเฟกต์แล้ว";
-    public static final String nZGTs = "เปลี่ยนชื่อเอฟเฟกต์";
-    public static final String A13FfAlK = "ชื่อเอฟเฟกต์";
-    public static final String wL8I2CKnm = "เลเยอร์นี้มีเอฟเฟกต์อื่นใช้ชื่อนี้แล้ว";
-    public static final String Rxqdg4xNH = "นิพจน์ที่ใช้ชื่อเดิมต้องอัปเดตเป็นชื่อใหม่";
-    public static final String nP45DG = "คัดลอกการอ้างอิงนิพจน์";
-    public static final String VEr7f = "คัดลอกการอ้างอิงนิพจน์แล้ว";
-    public static final String ESM3nLVWx = "ยังไม่ได้คัดลอกเอฟเฟกต์";
-    public static final String HHd6iUr = "แตะคีย์เฟรมเพื่อเลือก";
-    public static final String JxbFETX8 = "ยังไม่ได้คัดลอกอะไร";
-    public static final String tDduBOG7 = "จานสีที่บันทึก";
-    public static final String RULIFB5Z = "กดค้างเพื่อลบ";
-    public static final String TtszB3WS = "เลือกจากตัวอย่าง";
-    public static final String IFeBVD = "บันทึกสี";
-    public static final String OcMvl8qfV = "ลากเพื่อเลือก";
-    public static final String f0yNULz = "สี";
-    public static final String EXVA7hdZ = "ไม่มี";
-    public static final String qRyk3wvH = "เพิ่มเลเยอร์รูปร่าง";
-    public static final String GrwSxj = "ลบเลเยอร์";
-    public static final String rRSBiCem = "แยกเสียง";
-    public static final String VnaAqpU = "แยกเสียงไปยังแทร็กใหม่แล้ว (ปิดเสียงวิดีโอ)";
-    public static final String Yr17B4 = "เติมสี";
-    public static final String WQnR5 = "เส้นขอบ";
-    public static final String EV8w3vB = "รูปร่าง";
-    public static final String h8reh2LOS = "ปรับ";
-    public static final String UPqvNMx = "กว้าง";
-    public static final String gLyF1RBgU = "สูง";
-    public static final String UAf6bt = "ลึก";
-    public static final String VrcxIKu7L = "มุม";
-    public static final String tTXWGp4 = "ความหนา";
-    public static final String ETDAQXR = "กวาด";
-    public static final String bb8rji = "มุม";
-    public static final String T7yOJhhY = "หัว";
-    public static final String l5YgV1 = "ก้าน";
-    public static final String WEwnLV8 = "แอมพลิจูด";
-    public static final String FtMQq = "ฮับ";
-    public static final String wrzFm = "ขนาด";
-    public static final String OeOmJ = "รูปร่าง";
-    public static final String Kh5JpCl = "กว้างเส้น";
-    public static final String wcazPKFoT = "ล็อกอัตราส่วน";
-    public static final String fj6lJKQ = "ไล่สี";
-    public static final String nldcZ = "เชิงเส้น";
-    public static final String SEijLnmp = "รัศมี";
-    public static final String eWAvqcxt8 = "มุม";
-    public static final String Gq03adhQz = "ศูนย์กลาง X";
-    public static final String oeUUG = "ศูนย์กลาง Y";
-    public static final String l4kDbf2Yf = "เริ่ม";
-    public static final String ykdJZaf9L = "จบ";
-    public static final String BAutgQ1 = "สีเริ่มไล่สี";
-    public static final String s9nJrm = "สีจบไล่สี";
-    public static final String igWi8J = "สลับสี";
-    public static final String qLCGT = "เปิดไล่สีอยู่ (ปรับ) สีนี้จะแสดงเมื่อปิด";
-    public static final String rNdqki = "ขนาดเท่าคอมพ์";
-    public static final String p6neFw = "ขนาดเท่าคอมโพซิชัน";
-    public static final String MJccBRGxk = "เวกเตอร์";
-    public static final String IFTc1ZGJ = "เลเยอร์เวกเตอร์";
-    public static final String xi6mp = "พาธ";
-    public static final String hGdTRFb = "วาด";
-    public static final String AsuoQS5 = "พาธ";
-    public static final String tThc63z = "พาเรนต์ของจุด";
-    public static final String Oy4LmH = "สร้างนัลล์ตรงนี้";
-    public static final String gtauzr = "สร้างนัลล์ให้ทุกจุด";
-    public static final String l4Hvmml8 = "ผูกกับ";
-    public static final String bgTuWPUhH = "เลิกผูก";
-    public static final String YUYLup = "ไม่มีนัลล์ในคอนเทนเนอร์นี้";
-    public static final String wcOHhm = "เพิ่มเติม";
-    public static final String xnEwz9hVh = "ดูตัวอย่าง";
-    public static final String HgK5Vl6 = "กำลังดูตัวอย่าง · หยุดแก้ไขชั่วคราว";
-    public static final String qb1PpZK = "เรียวแหลม";
-    public static final String TxycDRdE = "เรียวต้น";
-    public static final String gMsaley1b = "เรียวปลาย";
-    public static final String yTQFys = "อีซเรียว";
-    public static final String tn9In = "ปัดเพื่อย้าย";
-    public static final String hjjDEj = "ปากกา";
-    public static final String iAExh = "เลือก";
-    public static final String FUVvZxWGi = "เรียบ";
-    public static final String EyEjhLpAO = "มุม";
-    public static final String b1UBBNLYI = "อิสระ";
-    public static final String lV2pJ5 = "ลบ";
-    public static final String wbZUL = "จุดก่อนหน้า";
-    public static final String EwlRESHx = "จุดถัดไป";
-    public static final String VFUyC7YF = "พาธใหม่";
-    public static final String gW0ZUbm = "พาธปิด";
-    public static final String c2PS2zw = "สแนป";
-    public static final String Kl9Om7Ysr = "เสร็จ";
-    public static final String Yr06rg = "รูแบบ Even-odd";
-    public static final String Q8vCfWq2 = "นิ้ว: แตะ = มุม · ลาก = เส้นโค้ง · แตะเส้น = เพิ่มจุด";
-    public static final String TFGZk = "นิ้ว: ลากจุดและแฮนเดิล · แตะเส้น = เพิ่มจุด";
-    public static final String PXcH4bbo = "แตะ";
-    public static final String b043z = "กดค้าง";
-    public static final String aAWX8Fpzo = "ปัด";
-    public static final String NSe0qPs3 = "ยกนิ้วเพื่อปล่อย";
-    public static final String z0RjZJX = "กดค้างไว้…";
-    public static final String HWwJL = "กำลังลาก";
-    public static final String h3AhcO61 = "เพิ่มมุม";
-    public static final String Li6kv4 = "เพิ่มเส้นโค้ง";
-    public static final String fUZep = "เลือก";
-    public static final String QIEm9345 = "ยกเลิกเลือก";
-    public static final String AUtMIa = "ปิดพาธ";
-    public static final String f83ILs3 = "ย้ายจุด";
-    public static final String M3c5f = "ย้ายแฮนเดิล";
-    public static final String qVUD4pxU = "เพิ่มจุดบนเส้น";
-    public static final String UVOsn2il = "เพิ่มจุดตรงกลาง";
-    public static final String oBEEshgjQ = "เพิ่มและลาก";
-    public static final String UZU7M0Kz = "จุดแรก";
-    public static final String jcTOC = "แฮนเดิลเข้า";
-    public static final String ju4Uf6de = "แฮนเดิลออก";
-    public static final String knc4Xfd = "บนเส้น";
-    public static final String e2Vg6c = "กลางเส้น";
-    public static final String VpEmFpT = "เส้นขอบ";
-    public static final String TB40kuC = "ตัดพาธ";
-    public static final String d5ICYTRg = "ปลายเส้น";
-    public static final String fA64O3 = "มุมต่อ";
-    public static final String Txec8rBhB = "ขีด";
-    public static final String I5TTIx = "ช่องว่าง";
-    public static final String kNzuZTi = "ระยะเริ่มขีด";
-    public static final String EScMMx8 = "เริ่ม";
-    public static final String O8bTd5m = "จบ";
-    public static final String ze6Fba = "ออฟเซ็ต";
-    public static final String xJvHhvtyl = "ตัดตรง";
-    public static final String siPoiO5Oc = "มน";
-    public static final String QhCrI = "จัตุรัส";
-    public static final String G8oeKjbx = "แหลม";
-    public static final String mYDcoeFTo = "มน";
-    public static final String PYxtPZ = "ลบมุม";
-    public static final String k3arClo = "มาสก์";
-    public static final String p8uHFfBP = "มาสก์";
-    public static final String BEo3CeU = "ขอบนุ่ม";
-    public static final String HsstD2K = "สี่เหลี่ยม";
-    public static final String IhgDfIcZE = "วงรี";
-    public static final String VV7AWSP = "ปากกา";
-    public static final String v6y7L = "ยังไม่มีมาสก์ เพิ่มมาสก์เพื่อตัดเลเยอร์นี้ให้เป็นรูปร่าง";
-    public static final String Z4ztLr = "เพิ่มหรือเลือกมาสก์ก่อน";
-    public static final String pL8Qp2 = "โหมด";
-    public static final String HtqhYjc = "กลับด้าน";
-    public static final String RwOQt7 = "ลบมาสก์";
-    public static final String ZBeCWe1ka = "ทำสำเนามาสก์";
-    public static final String eoApm = "ขอบนุ่ม";
-    public static final String nW0wwj = "ความทึบมาสก์";
-    public static final String H46R4CHOz = "ขยาย";
-    public static final String CCFXPF0 = "โรโต";
+    public static final String kVycTzp = "犹犧歩ｸｴ犧｡犹犧游ｸ｣犧｡犧伶ｸｵ犹謂ｸ・ｸ･犧ｴ犧巵ｸ・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ犧癌ｹ霞ｸｲ犧･犧・ｸもｸｲ犧扉ｹ・ｸ・Optical Flow 犧・ｸ｡犧癌ｸｱ犧扉ｸ≒ｸｧ犹謂ｸｲ犹≒ｸ歩ｹ謂ｸｫ犧吭ｸｱ犧≒ｸ≒ｸｧ犹謂ｸｲ 犹≒ｸ･犧ｰ犧ｭ犧ｲ犧謂ｸ伶ｸｳ犹・ｸｫ犹霞ｸもｸｭ犧壟ｸｧ犧ｱ犧歩ｸ籾ｸｸ犧伶ｸｵ犹謂ｹ犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ犧｣犹・ｸｧ犹もｸ・ｹ霞ｸ・ｸ・ｸｭ犹・ｸ扉ｹ・;
+    public static final String igkqwSB = "犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡";
+    public static final String rFqu1 = "犹≒ｸｭ犧吭ｸｴ犹犧｡犹犧歩ｸｭ犧｣犹・;
+    public static final String fInga0ew = "犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧≒ｸ樅ｸｲ犧・;
+    public static final String p2h5R = "犧樅ｸｲ犧・;
+    public static final String LyH4UOJdZ = "犹・ｸ｡犹謂ｸ｡犧ｵ";
+    public static final String SDm45RNKd = "犧ｧ犧ｲ犧扉ｸ樅ｸｲ犧倨ｹ・ｸ吭ｸ｡犧ｲ犧ｪ犧≒ｹ・竊・犧ｧ犧ｲ犧・;
+    public static final String fSrzx9T = "犧≒ｸ･犧ｱ犧壟ｸ扉ｹ霞ｸｲ犧吭ｸ樅ｸｲ犧・;
+    public static final String DaKZR = "犧歩ｸｱ犹霞ｸ・ｸ霞ｸｲ犧≒ｸ≒ｸｱ犧壟ｸ樅ｸｲ犧・;
+    public static final String YrdZsm2N = "犧壟ｸｱ犧・ｸ・ｸｱ犧壟ｸ謂ｸｱ犧扉ｹ≒ｸ吭ｸｧ";
+    public static final String ZsjSaqg = "犧｣犧ｰ犧｢犧ｰ犧もｸｭ犧壟ｹ≒ｸ｣犧・;
+    public static final String eR8kdLLD = "犧｣犧ｰ犧｢犧ｰ犧もｸｭ犧壟ｸ伶ｹ霞ｸｲ犧｢";
+    public static final String hLp5n = "犧樅ｸｴ犧｡犧樅ｹ呉ｸもｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡犧伶ｸｵ犹謂ｸ吭ｸｵ犹・..";
+    public static final String bWgUnjt = "犧もｸ吭ｸｲ犧・;
+    public static final String sMrqKdx7 = "犧｣犧ｰ犧｢犧ｰ犧ｭ犧ｱ犧≒ｸｩ犧｣";
+    public static final String GBntYJi = "犧壟ｸ｣犧｣犧伶ｸｱ犧・;
+    public static final String XUKoRHI = "犧游ｸｭ犧吭ｸ歩ｹ・;
+    public static final String eD3O29 = "犧ｪ犹・ｸ歩ｸ･犹・;
+    public static final String RGOVY85 = "犹犧･犧｢犹呉ｹ犧ｭ犧ｲ犧歩ｹ・;
+    public static final String btOOX = "犧歩ｸｱ犧ｧ犧樅ｸｴ犧｡犧樅ｹ・;
+    public static final String zgUf2R6D3 = "犹犧扉ｸｴ犧｡";
+    public static final String B7MRo = "犧歩ｸｱ犧ｧ犧樅ｸｴ犧｡犧樅ｹ呉ｹ・ｸｫ犧財ｹ謂ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String lzpv3 = "犧歩ｸｱ犧ｧ犧樅ｸｴ犧｡犧樅ｹ呉ｹ犧･犹・ｸ≒ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String KJhseckpq = "犧歩ｸｱ犧ｧ犹≒ｸ｣犧≒ｸ樅ｸｴ犧｡犧樅ｹ呉ｹ・ｸｫ犧財ｹ・;
+    public static final String mPw7q = "犧伶ｸｵ犧･犧ｰ犧壟ｸ｣犧｣犧伶ｸｱ犧・;
+    public static final String ezTY0 = "犧壟ｸ･犹・ｸｭ犧・;
+    public static final String X3skV1y = "犧｣犧ｰ犧｢犧ｰ犧もｸｭ犧・;
+    public static final String XjrT0j = "犧｡犧ｸ犧｡";
+    public static final String eLrjA = "犧扉ｹ霞ｸｲ犧吭ｸ吭ｸｭ犧・;
+    public static final String Br5F9bqv = "犧≒ｸｶ犹謂ｸ・ｸ≒ｸ･犧ｲ犧・;
+    public static final String wAMCTqx = "犧扉ｹ霞ｸｲ犧吭ｹ・ｸ・;
+    public static final String Nn31NjBs = "犹≒ｸｫ犧･犧｡";
+    public static final String wglSLK = "犧≒ｸ･犹謂ｸｭ犧・ｸ｢犹謂ｸｭ犧ｫ犧吭ｹ霞ｸｲ";
+    public static final String w0C8eZN = "犧歩ｸｱ犧扉ｸ壟ｸ｣犧｣犧伶ｸｱ犧扉ｸ伶ｸｵ犹謂ｸもｸｭ犧壟ｸ≒ｸ･犹謂ｸｭ犧・;
+    public static final String T8vEwV = "犹≒ｸ吭ｸｧ犧歩ｸｱ犹霞ｸ・;
+    public static final String qYNPmCh = "犹犧歩ｹ・ｸ｡犹≒ｸ吭ｸｧ";
+    public static final String RkoK7W2Xg = "犧壟ｸ・;
+    public static final String IgLI0pL = "犧≒ｸ･犧ｲ犧・;
+    public static final String lRtpNGHU = "犧･犹謂ｸｲ犧・;
+    public static final String Qt5omzVZV = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸｪ犹・ｸ歩ｸ･犹・;
+    public static final String fl0gBm = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸｪ犹・ｸ歩ｸ･犹呉ｹ≒ｸ･犹霞ｸｧ";
+    public static final String iYUn58yo = "犧･犧壟ｸｪ犹・ｸ歩ｸ･犹呉ｸ吭ｸｵ犹霞ｹ・ｸ癌ｹ謂ｹ・ｸｫ犧｡";
+    public static final String kQxWNR = "犧ｪ犹・ｸ歩ｸ･犹呉ｸ吭ｸｵ犹霞ｸ謂ｸｰ犧籾ｸｹ犧≒ｸ･犧壟ｸｭ犧ｭ犧≒ｸ謂ｸｲ犧≒ｸ伶ｸｸ犧≒ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡犧伶ｸｵ犹謂ｹ・ｸ癌ｹ霞ｸｭ犧｢犧ｹ犹謂ｹ≒ｸ･犹霞ｸｧ犧謂ｸｰ犧｢犧ｱ犧・ｸ・ｸ・ｸｫ犧吭ｹ霞ｸｲ犧歩ｸｲ犹犧扉ｸｴ犧｡";
+    public static final String Nm2t6 = "犹犧｣犧ｵ犧｢犧・;
+    public static final String k8rCoeWM = "犹犧ｪ犹霞ｸ吭ｸもｸｭ犧・;
+    public static final String xfi3Z = "犧・ｸｳ犧壟ｸ｣犧｣犧｢犧ｲ犧｢";
+    public static final String NKNRY = "犧ｫ犧｣犧ｹ犧ｫ犧｣犧ｲ";
+    public static final String qXx8A = "犧吭ｸｵ犧ｭ犧ｭ犧・;
+    public static final String PDyqTgjB = "犧・ｹ謂ｸｲ犹犧｣犧ｴ犹謂ｸ｡犧歩ｹ霞ｸ・;
+    public static final String e3HaO4Wz = "犧・ｹ霞ｸ吭ｸｫ犧ｲ犧游ｸｭ犧吭ｸ歩ｹ・;
+    public static final String bqTDh76uC = "犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String MRrS92BS = "犧吭ｸｳ犹犧もｹ霞ｸｲ";
+    public static final String UmM6x = "犧｣犧ｰ犧壟ｸ・;
+    public static final String azblyrFC = "犹・ｸ｡犹謂ｸ樅ｸ壟ｸ游ｸｭ犧吭ｸ歩ｹ呉ｸ伶ｸｵ犹謂ｸ歩ｸ｣犧・ｸ≒ｸｱ犧・;
+    public static final String QQyhf6dn = "犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡犧伶ｸｵ犹謂ｹ・ｸ癌ｹ霞ｸ游ｸｭ犧吭ｸ歩ｹ呉ｸ吭ｸｵ犹・犧伶ｸｱ犹霞ｸ・ｹ・ｸ吭ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸ吭ｸｵ犹霞ｹ≒ｸ･犧ｰ犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸｭ犧ｷ犹謂ｸ・犧謂ｸｰ犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｹ犧巵ｹ・ｸ吭ｸ游ｸｭ犧吭ｸ歩ｹ呉ｸ・ｹ謂ｸｲ犹犧｣犧ｴ犹謂ｸ｡犧歩ｹ霞ｸ・犧｢犹霞ｸｭ犧吭ｸ≒ｸ･犧ｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String FVqNx = "犧謂ｸｱ犧扉ｹ≒ｸ吭ｸｧ";
+    public static final String A4AtsLm = "犧ｪ犧ｵ犹犧樅ｸｴ犹謂ｸ｡犹犧歩ｸｴ犧｡";
+    public static final String hATUL = "犧歩ｸｱ犧ｧ犹犧ｭ犧ｵ犧｢犧・;
+    public static final String bYC1S3WX = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｡犧ｵ犹≒ｸｭ犧吭ｸｴ犹犧｡犹犧歩ｸｭ犧｣犹・;
+    public static final String lpcPh4q = "犹犧樅ｸｴ犹謂ｸ｡犹≒ｸｭ犧吭ｸｴ犹犧｡犹犧歩ｸｭ犧｣犹・;
+    public static final String y0xDAxG = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・;
+    public static final String aaN98VJ = "犧伶ｸｳ犧ｪ犧ｳ犹犧吭ｸｲ犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・;
+    public static final String bUTzCtRc = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String jum9Kn = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹霞ｸ｡犧ｵ犹≒ｸｭ犧吭ｸｴ犹犧｡犹犧歩ｸｭ犧｣犹呉ｸｭ犧ｷ犹謂ｸ吭ｹ・ｸ癌ｹ霞ｸ癌ｸｷ犹謂ｸｭ犧吭ｸｵ犹霞ｹ≒ｸ･犹霞ｸｧ";
+    public static final String PHYknYa = "犧ｧ犧ｲ犧・ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・;
+    public static final String r7hRH7 = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｹ≒ｸ･犹霞ｸｧ";
+    public static final String xqZO4 = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・;
+    public static final String jHOMB = "犧ｫ犧吭ｹ謂ｸｧ犧｢";
+    public static final String Bd21E = "犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String BzKHLS36z = "犧歩ｹ謂ｸｭ犧歩ｸｱ犧ｧ犧ｭ犧ｱ犧≒ｸｩ犧｣";
+    public static final String xSiwlC = "犧歩ｹ謂ｸｭ犧・ｸｳ";
+    public static final String G5CK4 = "犧歩ｹ謂ｸｭ犧壟ｸ｣犧｣犧伶ｸｱ犧・;
+    public static final String yv9I8 = "犹もｸ游ｸ･犧ｧ犹・;
+    public static final String jdDUde7s = "犧もｸｲ犹犧もｹ霞ｸｲ犹・ｸ吭ｸ・ｸ｣犧ｱ犹霞ｸ・ｹ犧扉ｸｵ犧｢犧ｧ: 犧・ｸｧ犧ｲ犧｡犹≒ｸ｣犧・犧ｫ犧吭ｹ謂ｸｧ犧・犧・ｹ謂ｸｲ FROM";
+    public static final String ZnK0p = "犧癌ｹ謂ｸｧ犧・;
+    public static final String UyMHhyIR3 = "犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犧伶ｸｵ犹謂ｸもｸｱ犧壟ｹ犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｸ扉ｹ霞ｸｧ犧｢犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧・Range 犹≒ｸ･犧ｰ Wiggly";
+    public static final String DrZmwry = "犹犧樅ｸｴ犹謂ｸ｡";
+    public static final String G1r4vC = "犹≒ｸｭ犧吭ｸｴ犹犧｡犹犧歩ｸｭ犧｣犹呉ｸ吭ｸｵ犹霞ｸｧ犹謂ｸｲ犧・ｹ犧巵ｸ･犹謂ｸｲ 犹犧樅ｸｴ犹謂ｸ｡犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犹犧樅ｸｷ犹謂ｸｭ犹犧｣犧ｴ犹謂ｸ｡犧歩ｹ霞ｸ・;
+    public static final String i7IS6EX = "犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ";
+    public static final String eG3dD = "犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧・;
+    public static final String iNOuY1r4 = "犹犧･犧ｷ犹謂ｸｭ犧吭ｸもｸｶ犹霞ｸ・;
+    public static final String UbQhIB = "犹犧･犧ｷ犹謂ｸｭ犧吭ｸ･犧・;
+    public static final String kAIBts8Y = "犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String pJTAbfkQ2 = "犹犧もｹ霞ｸｲ";
+    public static final String ILEyUqd = "犧ｭ犧ｭ犧・;
+    public static final String RfzKPzFB = "犧ｧ犧吭ｸ金ｹ霞ｸｳ";
+    public static final String BmrIJMWdv = "犹犧｣犹・ｸｧ犹・犧吭ｸｵ犹・;
+    public static final String F4epI96U = "犧・ｹ霞ｸ吭ｸｫ犧ｲ犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String FmY8vzddI = "犧･犹霞ｸｲ犧・ｸ≒ｸｲ犧｣犧・ｹ霞ｸ吭ｸｫ犧ｲ";
+    public static final String oqY9M = "犹・ｸ癌ｹ霞ｸ･犹謂ｸｲ犧ｪ犧ｸ犧・;
+    public static final String nAaSEL = "犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String krPVmAa = "犧｢犧ｭ犧扉ｸ吭ｸｴ犧｢犧｡";
+    public static final String jH8C1Y2 = "犧壟ｸｴ犧扉ｹ犧壟ｸｷ犧ｭ犧・;
+    public static final String aXfJve = "犧謂ｸｳ犧･犧ｭ犧・;
+    public static final String xRu4xy = "犧ｪ犧｣犹霞ｸｲ犧・;
+    public static final String EEWyZ1C = "犹もｸ｡犧癌ｸｱ犧・;
+    public static final String zicgL77 = "犧巵ｸ｣犧ｱ犧壟ｸｪ犹・ｸ歩ｸ･犹・;
+    public static final String Quy33 = "犧・ｸｵ犧｢犹・;
+    public static final String tuSvBfW = "犧伶ｸ｣犧ｲ犧吭ｸ金ｸｴ犧癌ｸｱ犧・;
+    public static final String NtUTusc = "犧歩ｸｱ犧ｧ犧・ｸｧ犧壟ｸ・ｸｸ犧｡";
+    public static final String zXwLF1 = "犧｣犧ｵ犧樅ｸｵ犧伶ｹ犧歩ｸｭ犧｣犹・;
+    public static final String aB2c1 = "犧ｪ犧ｹ犧歩ｸ｣犧ｪ犧ｳ犹犧｣犹・ｸ謂ｹ≒ｸ歩ｸｰ犧・ｸ｣犧ｱ犹霞ｸ・ｹ犧扉ｸｵ犧｢犧ｧ";
+    public static final String It3EpOWBz = "Repeater 犧歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ霞ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｸ｡犧ｵ犧犧ｲ犧樅ｸもｸｭ犧・ｸ歩ｸｱ犧ｧ犹犧ｭ犧・;
+    public static final String rKI0i = "犧歩ｹ霞ｸｭ犧・ｸ｡犧ｵ Repeater 犧ｭ犧｢犧ｹ犹謂ｸ扉ｹ霞ｸｲ犧吭ｸ壟ｸ・;
+    public static final String GQxcT6qw = "犧｢犹霞ｸｲ犧｢犹・ｸ巵ｹ・ｸｧ犹霞ｹ・ｸ歩ｹ・Repeater";
+    public static final String W4v6GKmLV = "犹・ｸ｡犹謂ｸ｡犧ｵ Proximity 犧ｭ犧｢犧ｹ犹謂ｸ扉ｹ霞ｸｲ犧吭ｸ壟ｸ・窶・犹・ｸ癌ｹ霞ｸ謂ｸｸ犧扉ｸ≒ｸｶ犹謂ｸ・ｸ≒ｸ･犧ｲ犧・ｸもｸｭ犧・ｸ≒ｸｲ犧｣犧謂ｸｱ犧扉ｹ犧｣犧ｵ犧｢犧・ｹ≒ｸ伶ｸ・;
+    public static final String diPhZ = "犹・ｸ癌ｹ霞ｸ≒ｸｱ犧・Trail 犹・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String tGzhJS = "犹犧樅ｸｴ犹謂ｸ｡犧歩ｸｱ犧ｧ犧巵ｸ｣犧ｱ犧壟ｹ≒ｸ歩ｹ謂ｸ・;
+    public static final String pou64uGr = "犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String ksLEU = "犹・ｸ｡犹謂ｸ｡犧ｵ犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ圭n犹≒ｸ歩ｸｰ + 犹犧樅ｸｷ犹謂ｸｭ犹犧樅ｸｴ犹謂ｸ｡";
+    public static final String QXwVLq = "犧≒ｸｲ犧｣犧歩ｸｱ犹霞ｸ・ｸ・ｹ謂ｸｲ";
+    public static final String wjegx6Q = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String oX71EPP1j = "犧伶ｸｳ犧ｪ犧ｳ犹犧吭ｸｲ犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String oLK0r = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ呉ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String CfP6GR1 = "犧ｧ犧ｲ犧・ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String hhnaPsco = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ呉ｹ≒ｸ･犹霞ｸｧ";
+    public static final String nZGTs = "犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸ癌ｸｷ犹謂ｸｭ犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String A13FfAlK = "犧癌ｸｷ犹謂ｸｭ犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String wL8I2CKnm = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹霞ｸ｡犧ｵ犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ呉ｸｭ犧ｷ犹謂ｸ吭ｹ・ｸ癌ｹ霞ｸ癌ｸｷ犹謂ｸｭ犧吭ｸｵ犹霞ｹ≒ｸ･犹霞ｸｧ";
+    public static final String Rxqdg4xNH = "犧吭ｸｴ犧樅ｸ謂ｸ吭ｹ呉ｸ伶ｸｵ犹謂ｹ・ｸ癌ｹ霞ｸ癌ｸｷ犹謂ｸｭ犹犧扉ｸｴ犧｡犧歩ｹ霞ｸｭ犧・ｸｭ犧ｱ犧巵ｹ犧扉ｸ歩ｹ犧巵ｹ・ｸ吭ｸ癌ｸｷ犹謂ｸｭ犹・ｸｫ犧｡犹・;
+    public static final String nP45DG = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｸ≒ｸｲ犧｣犧ｭ犹霞ｸｲ犧・ｸｭ犧ｴ犧・ｸ吭ｸｴ犧樅ｸ謂ｸ吭ｹ・;
+    public static final String VEr7f = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｸ≒ｸｲ犧｣犧ｭ犹霞ｸｲ犧・ｸｭ犧ｴ犧・ｸ吭ｸｴ犧樅ｸ謂ｸ吭ｹ呉ｹ≒ｸ･犹霞ｸｧ";
+    public static final String ESM3nLVWx = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・;
+    public static final String HHd6iUr = "犹≒ｸ歩ｸｰ犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犹犧樅ｸｷ犹謂ｸｭ犹犧･犧ｷ犧ｭ犧・;
+    public static final String JxbFETX8 = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ・ｸｱ犧扉ｸ･犧ｭ犧≒ｸｭ犧ｰ犹・ｸ｣";
+    public static final String tDduBOG7 = "犧謂ｸｲ犧吭ｸｪ犧ｵ犧伶ｸｵ犹謂ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧・;
+    public static final String RULIFB5Z = "犧≒ｸ扉ｸ・ｹ霞ｸｲ犧・ｹ犧樅ｸｷ犹謂ｸｭ犧･犧・;
+    public static final String TtszB3WS = "犹犧･犧ｷ犧ｭ犧≒ｸ謂ｸｲ犧≒ｸ歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・;
+    public static final String IFeBVD = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸｪ犧ｵ";
+    public static final String OcMvl8qfV = "犧･犧ｲ犧≒ｹ犧樅ｸｷ犹謂ｸｭ犹犧･犧ｷ犧ｭ犧・;
+    public static final String f0yNULz = "犧ｪ犧ｵ";
+    public static final String EXVA7hdZ = "犹・ｸ｡犹謂ｸ｡犧ｵ";
+    public static final String qRyk3wvH = "犹犧樅ｸｴ犹謂ｸ｡犹犧･犹犧｢犧ｭ犧｣犹呉ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・;
+    public static final String GrwSxj = "犧･犧壟ｹ犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String rRSBiCem = "犹≒ｸ｢犧≒ｹ犧ｪ犧ｵ犧｢犧・;
+    public static final String VnaAqpU = "犹≒ｸ｢犧≒ｹ犧ｪ犧ｵ犧｢犧・ｹ・ｸ巵ｸ｢犧ｱ犧・ｹ≒ｸ伶ｸ｣犹・ｸ≒ｹ・ｸｫ犧｡犹謂ｹ≒ｸ･犹霞ｸｧ (犧巵ｸｴ犧扉ｹ犧ｪ犧ｵ犧｢犧・ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ)";
+    public static final String Yr17B4 = "犹犧歩ｸｴ犧｡犧ｪ犧ｵ";
+    public static final String WQnR5 = "犹犧ｪ犹霞ｸ吭ｸもｸｭ犧・;
+    public static final String EV8w3vB = "犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・;
+    public static final String h8reh2LOS = "犧巵ｸ｣犧ｱ犧・;
+    public static final String UPqvNMx = "犧≒ｸｧ犹霞ｸｲ犧・;
+    public static final String gLyF1RBgU = "犧ｪ犧ｹ犧・;
+    public static final String UAf6bt = "犧･犧ｶ犧・;
+    public static final String VrcxIKu7L = "犧｡犧ｸ犧｡";
+    public static final String tTXWGp4 = "犧・ｸｧ犧ｲ犧｡犧ｫ犧吭ｸｲ";
+    public static final String ETDAQXR = "犧≒ｸｧ犧ｲ犧・;
+    public static final String bb8rji = "犧｡犧ｸ犧｡";
+    public static final String T7yOJhhY = "犧ｫ犧ｱ犧ｧ";
+    public static final String l5YgV1 = "犧≒ｹ霞ｸｲ犧・;
+    public static final String WEwnLV8 = "犹≒ｸｭ犧｡犧樅ｸ･犧ｴ犧謂ｸｹ犧・;
+    public static final String FtMQq = "犧ｮ犧ｱ犧・;
+    public static final String wrzFm = "犧もｸ吭ｸｲ犧・;
+    public static final String OeOmJ = "犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・;
+    public static final String Kh5JpCl = "犧≒ｸｧ犹霞ｸｲ犧・ｹ犧ｪ犹霞ｸ・;
+    public static final String wcazPKFoT = "犧･犹・ｸｭ犧≒ｸｭ犧ｱ犧歩ｸ｣犧ｲ犧ｪ犹謂ｸｧ犧・;
+    public static final String fj6lJKQ = "犹・ｸ･犹謂ｸｪ犧ｵ";
+    public static final String nldcZ = "犹犧癌ｸｴ犧・ｹ犧ｪ犹霞ｸ・;
+    public static final String SEijLnmp = "犧｣犧ｱ犧ｨ犧｡犧ｵ";
+    public static final String eWAvqcxt8 = "犧｡犧ｸ犧｡";
+    public static final String Gq03adhQz = "犧ｨ犧ｹ犧吭ｸ｢犹呉ｸ≒ｸ･犧ｲ犧・X";
+    public static final String oeUUG = "犧ｨ犧ｹ犧吭ｸ｢犹呉ｸ≒ｸ･犧ｲ犧・Y";
+    public static final String l4kDbf2Yf = "犹犧｣犧ｴ犹謂ｸ｡";
+    public static final String ykdJZaf9L = "犧謂ｸ・;
+    public static final String BAutgQ1 = "犧ｪ犧ｵ犹犧｣犧ｴ犹謂ｸ｡犹・ｸ･犹謂ｸｪ犧ｵ";
+    public static final String s9nJrm = "犧ｪ犧ｵ犧謂ｸ壟ｹ・ｸ･犹謂ｸｪ犧ｵ";
+    public static final String igWi8J = "犧ｪ犧･犧ｱ犧壟ｸｪ犧ｵ";
+    public static final String qLCGT = "犹犧巵ｸｴ犧扉ｹ・ｸ･犹謂ｸｪ犧ｵ犧ｭ犧｢犧ｹ犹・(犧巵ｸ｣犧ｱ犧・ 犧ｪ犧ｵ犧吭ｸｵ犹霞ｸ謂ｸｰ犹≒ｸｪ犧扉ｸ・ｹ犧｡犧ｷ犹謂ｸｭ犧巵ｸｴ犧・;
+    public static final String rNdqki = "犧もｸ吭ｸｲ犧扉ｹ犧伶ｹ謂ｸｲ犧・ｸｭ犧｡犧樅ｹ・;
+    public static final String p6neFw = "犧もｸ吭ｸｲ犧扉ｹ犧伶ｹ謂ｸｲ犧・ｸｭ犧｡犹もｸ樅ｸ金ｸｴ犧癌ｸｱ犧・;
+    public static final String MJccBRGxk = "犹犧ｧ犧≒ｹ犧歩ｸｭ犧｣犹・;
+    public static final String IFTc1ZGJ = "犹犧･犹犧｢犧ｭ犧｣犹呉ｹ犧ｧ犧≒ｹ犧歩ｸｭ犧｣犹・;
+    public static final String xi6mp = "犧樅ｸｲ犧・;
+    public static final String hGdTRFb = "犧ｧ犧ｲ犧・;
+    public static final String AsuoQS5 = "犧樅ｸｲ犧・;
+    public static final String tThc63z = "犧樅ｸｲ犹犧｣犧吭ｸ歩ｹ呉ｸもｸｭ犧・ｸ謂ｸｸ犧・;
+    public static final String Oy4LmH = "犧ｪ犧｣犹霞ｸｲ犧・ｸ吭ｸｱ犧･犧･犹呉ｸ歩ｸ｣犧・ｸ吭ｸｵ犹・;
+    public static final String gtauzr = "犧ｪ犧｣犹霞ｸｲ犧・ｸ吭ｸｱ犧･犧･犹呉ｹ・ｸｫ犹霞ｸ伶ｸｸ犧≒ｸ謂ｸｸ犧・;
+    public static final String l4Hvmml8 = "犧憫ｸｹ犧≒ｸ≒ｸｱ犧・;
+    public static final String bgTuWPUhH = "犹犧･犧ｴ犧≒ｸ憫ｸｹ犧・;
+    public static final String YUYLup = "犹・ｸ｡犹謂ｸ｡犧ｵ犧吭ｸｱ犧･犧･犹呉ｹ・ｸ吭ｸ・ｸｭ犧吭ｹ犧伶ｸ吭ｹ犧吭ｸｭ犧｣犹呉ｸ吭ｸｵ犹・;
+    public static final String wcOHhm = "犹犧樅ｸｴ犹謂ｸ｡犹犧歩ｸｴ犧｡";
+    public static final String xnEwz9hVh = "犧扉ｸｹ犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・;
+    public static final String HgK5Vl6 = "犧≒ｸｳ犧･犧ｱ犧・ｸ扉ｸｹ犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ﾂｷ 犧ｫ犧｢犧ｸ犧扉ｹ≒ｸ≒ｹ霞ｹ・ｸもｸ癌ｸｱ犹謂ｸｧ犧・ｸ｣犧ｲ犧ｧ";
+    public static final String qb1PpZK = "犹犧｣犧ｵ犧｢犧ｧ犹≒ｸｫ犧･犧｡";
+    public static final String TxycDRdE = "犹犧｣犧ｵ犧｢犧ｧ犧歩ｹ霞ｸ・;
+    public static final String gMsaley1b = "犹犧｣犧ｵ犧｢犧ｧ犧巵ｸ･犧ｲ犧｢";
+    public static final String yTQFys = "犧ｭ犧ｵ犧金ｹ犧｣犧ｵ犧｢犧ｧ";
+    public static final String tn9In = "犧巵ｸｱ犧扉ｹ犧樅ｸｷ犹謂ｸｭ犧｢犹霞ｸｲ犧｢";
+    public static final String hjjDEj = "犧巵ｸｲ犧≒ｸ≒ｸｲ";
+    public static final String iAExh = "犹犧･犧ｷ犧ｭ犧・;
+    public static final String FUVvZxWGi = "犹犧｣犧ｵ犧｢犧・;
+    public static final String EyEjhLpAO = "犧｡犧ｸ犧｡";
+    public static final String b1UBBNLYI = "犧ｭ犧ｴ犧ｪ犧｣犧ｰ";
+    public static final String lV2pJ5 = "犧･犧・;
+    public static final String wbZUL = "犧謂ｸｸ犧扉ｸ≒ｹ謂ｸｭ犧吭ｸｫ犧吭ｹ霞ｸｲ";
+    public static final String EwlRESHx = "犧謂ｸｸ犧扉ｸ籾ｸｱ犧扉ｹ・ｸ・;
+    public static final String VFUyC7YF = "犧樅ｸｲ犧倨ｹ・ｸｫ犧｡犹・;
+    public static final String gW0ZUbm = "犧樅ｸｲ犧倨ｸ巵ｸｴ犧・;
+    public static final String c2PS2zw = "犧ｪ犹≒ｸ吭ｸ・;
+    public static final String Kl9Om7Ysr = "犹犧ｪ犧｣犹・ｸ・;
+    public static final String Yr06rg = "犧｣犧ｹ犹≒ｸ壟ｸ・Even-odd";
+    public static final String Q8vCfWq2 = "犧吭ｸｴ犹霞ｸｧ: 犹≒ｸ歩ｸｰ = 犧｡犧ｸ犧｡ ﾂｷ 犧･犧ｲ犧・= 犹犧ｪ犹霞ｸ吭ｹもｸ・ｹ霞ｸ・ﾂｷ 犹≒ｸ歩ｸｰ犹犧ｪ犹霞ｸ・= 犹犧樅ｸｴ犹謂ｸ｡犧謂ｸｸ犧・;
+    public static final String TFGZk = "犧吭ｸｴ犹霞ｸｧ: 犧･犧ｲ犧≒ｸ謂ｸｸ犧扉ｹ≒ｸ･犧ｰ犹≒ｸｮ犧吭ｹ犧扉ｸｴ犧･ ﾂｷ 犹≒ｸ歩ｸｰ犹犧ｪ犹霞ｸ・= 犹犧樅ｸｴ犹謂ｸ｡犧謂ｸｸ犧・;
+    public static final String PXcH4bbo = "犹≒ｸ歩ｸｰ";
+    public static final String b043z = "犧≒ｸ扉ｸ・ｹ霞ｸｲ犧・;
+    public static final String aAWX8Fpzo = "犧巵ｸｱ犧・;
+    public static final String NSe0qPs3 = "犧｢犧≒ｸ吭ｸｴ犹霞ｸｧ犹犧樅ｸｷ犹謂ｸｭ犧巵ｸ･犹謂ｸｭ犧｢";
+    public static final String z0RjZJX = "犧≒ｸ扉ｸ・ｹ霞ｸｲ犧・ｹ・ｸｧ犹俄ｦ";
+    public static final String HWwJL = "犧≒ｸｳ犧･犧ｱ犧・ｸ･犧ｲ犧・;
+    public static final String h3AhcO61 = "犹犧樅ｸｴ犹謂ｸ｡犧｡犧ｸ犧｡";
+    public static final String Li6kv4 = "犹犧樅ｸｴ犹謂ｸ｡犹犧ｪ犹霞ｸ吭ｹもｸ・ｹ霞ｸ・;
+    public static final String fUZep = "犹犧･犧ｷ犧ｭ犧・;
+    public static final String QIEm9345 = "犧｢犧≒ｹ犧･犧ｴ犧≒ｹ犧･犧ｷ犧ｭ犧・;
+    public static final String AUtMIa = "犧巵ｸｴ犧扉ｸ樅ｸｲ犧・;
+    public static final String f83ILs3 = "犧｢犹霞ｸｲ犧｢犧謂ｸｸ犧・;
+    public static final String M3c5f = "犧｢犹霞ｸｲ犧｢犹≒ｸｮ犧吭ｹ犧扉ｸｴ犧･";
+    public static final String qVUD4pxU = "犹犧樅ｸｴ犹謂ｸ｡犧謂ｸｸ犧扉ｸ壟ｸ吭ｹ犧ｪ犹霞ｸ・;
+    public static final String UVOsn2il = "犹犧樅ｸｴ犹謂ｸ｡犧謂ｸｸ犧扉ｸ歩ｸ｣犧・ｸ≒ｸ･犧ｲ犧・;
+    public static final String oBEEshgjQ = "犹犧樅ｸｴ犹謂ｸ｡犹≒ｸ･犧ｰ犧･犧ｲ犧・;
+    public static final String UZU7M0Kz = "犧謂ｸｸ犧扉ｹ≒ｸ｣犧・;
+    public static final String jcTOC = "犹≒ｸｮ犧吭ｹ犧扉ｸｴ犧･犹犧もｹ霞ｸｲ";
+    public static final String ju4Uf6de = "犹≒ｸｮ犧吭ｹ犧扉ｸｴ犧･犧ｭ犧ｭ犧・;
+    public static final String knc4Xfd = "犧壟ｸ吭ｹ犧ｪ犹霞ｸ・;
+    public static final String e2Vg6c = "犧≒ｸ･犧ｲ犧・ｹ犧ｪ犹霞ｸ・;
+    public static final String VpEmFpT = "犹犧ｪ犹霞ｸ吭ｸもｸｭ犧・;
+    public static final String TB40kuC = "犧歩ｸｱ犧扉ｸ樅ｸｲ犧・;
+    public static final String d5ICYTRg = "犧巵ｸ･犧ｲ犧｢犹犧ｪ犹霞ｸ・;
+    public static final String fA64O3 = "犧｡犧ｸ犧｡犧歩ｹ謂ｸｭ";
+    public static final String Txec8rBhB = "犧もｸｵ犧・;
+    public static final String I5TTIx = "犧癌ｹ謂ｸｭ犧・ｸｧ犹謂ｸｲ犧・;
+    public static final String kNzuZTi = "犧｣犧ｰ犧｢犧ｰ犹犧｣犧ｴ犹謂ｸ｡犧もｸｵ犧・;
+    public static final String EScMMx8 = "犹犧｣犧ｴ犹謂ｸ｡";
+    public static final String O8bTd5m = "犧謂ｸ・;
+    public static final String ze6Fba = "犧ｭ犧ｭ犧游ｹ犧金ｹ・ｸ・;
+    public static final String xJvHhvtyl = "犧歩ｸｱ犧扉ｸ歩ｸ｣犧・;
+    public static final String siPoiO5Oc = "犧｡犧・;
+    public static final String QhCrI = "犧謂ｸｱ犧歩ｸｸ犧｣犧ｱ犧ｪ";
+    public static final String G8oeKjbx = "犹≒ｸｫ犧･犧｡";
+    public static final String mYDcoeFTo = "犧｡犧・;
+    public static final String PYxtPZ = "犧･犧壟ｸ｡犧ｸ犧｡";
+    public static final String k3arClo = "犧｡犧ｲ犧ｪ犧≒ｹ・;
+    public static final String p8uHFfBP = "犧｡犧ｲ犧ｪ犧≒ｹ・;
+    public static final String BEo3CeU = "犧もｸｭ犧壟ｸ吭ｸｸ犹謂ｸ｡";
+    public static final String HsstD2K = "犧ｪ犧ｵ犹謂ｹ犧ｫ犧･犧ｵ犹謂ｸ｢犧｡";
+    public static final String IhgDfIcZE = "犧ｧ犧・ｸ｣犧ｵ";
+    public static final String VV7AWSP = "犧巵ｸｲ犧≒ｸ≒ｸｲ";
+    public static final String v6y7L = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｡犧ｵ犧｡犧ｲ犧ｪ犧≒ｹ・犹犧樅ｸｴ犹謂ｸ｡犧｡犧ｲ犧ｪ犧≒ｹ呉ｹ犧樅ｸｷ犹謂ｸｭ犧歩ｸｱ犧扉ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹霞ｹ・ｸｫ犹霞ｹ犧巵ｹ・ｸ吭ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・;
+    public static final String Z4ztLr = "犹犧樅ｸｴ犹謂ｸ｡犧ｫ犧｣犧ｷ犧ｭ犹犧･犧ｷ犧ｭ犧≒ｸ｡犧ｲ犧ｪ犧≒ｹ呉ｸ≒ｹ謂ｸｭ犧・;
+    public static final String pL8Qp2 = "犹もｸｫ犧｡犧・;
+    public static final String HtqhYjc = "犧≒ｸ･犧ｱ犧壟ｸ扉ｹ霞ｸｲ犧・;
+    public static final String RwOQt7 = "犧･犧壟ｸ｡犧ｲ犧ｪ犧≒ｹ・;
+    public static final String ZBeCWe1ka = "犧伶ｸｳ犧ｪ犧ｳ犹犧吭ｸｲ犧｡犧ｲ犧ｪ犧≒ｹ・;
+    public static final String eoApm = "犧もｸｭ犧壟ｸ吭ｸｸ犹謂ｸ｡";
+    public static final String nW0wwj = "犧・ｸｧ犧ｲ犧｡犧伶ｸｶ犧壟ｸ｡犧ｲ犧ｪ犧≒ｹ・;
+    public static final String H46R4CHOz = "犧もｸ｢犧ｲ犧｢";
+    public static final String CCFXPF0 = "犹もｸ｣犹もｸ・;
     public static final String K0MjLsSnP = "Roto Brush";
-    public static final String eBzj9N = "เริ่ม Roto Brush";
-    public static final String ijnPjP = "ระบายทับวัตถุด้วยสีเขียว สลับเป็นพื้นหลังแล้วระบายสีแดงเพื่อเอาบริเวณออก";
-    public static final String ckTbiE = "วัตถุ";
-    public static final String WYmajH = "พื้นหลัง";
-    public static final String V7phbl = "แปรง";
-    public static final String qJTKy = "แทร็กทั้งคลิป";
-    public static final String dXMxY = "อัปเดตเฟรมอื่น";
-    public static final String OAI0V4 = "ยกเลิก";
-    public static final String QVEUB = "เลิกทำเส้นระบาย";
-    public static final String IALHzKX = "กำลังโหลดโมเดลวัตถุ…";
-    public static final String ShT7yzZT5 = "กำลังค้นหาวัตถุ…";
-    public static final String ZlL054B = "กำลังบันทึก…";
-    public static final String nK3JlSVix = "Roto Brush ใช้ได้กับเลเยอร์วิดีโอ";
-    public static final String BIjaL = "ปิดตัวทำให้นิ่งก่อนใช้ Roto Brush กับคลิปนี้";
-    public static final String hulq3 = "ถอดรหัสคลิปนี้สำหรับ Roto Brush ไม่ได้";
-    public static final String poCzwR = "Roto Brush ไม่สำเร็จ ลองอีกครั้ง";
-    public static final String mu5TVBP6 = "เส้นระบายเปลี่ยนไปตั้งแต่แทร็ก อัปเดตเฟรมอื่น";
-    public static final String H0meak = "ทุกเฟรมเป็นปัจจุบันแล้ว";
-    public static final String uSL9nwcI = "ขอบ";
-    public static final String LdM7Xpp7w = "เรียบ";
-    public static final String ZLvIgRiFz = "ไม่มีโมเดลวัตถุ ใช้เฉพาะสีและขอบ";
-    public static final String vc6Poe = "นี่คือมาสก์ Roto Brush ให้ระบายในแท็บโรโต";
-    public static final String btfjPLm = "ช่วงแทร็ก Roto";
-    public static final String y4idVZE = "เฟรมฐาน";
-    public static final String yqUWcfZwO = "แก้ไข";
-    public static final String FpDsn = "เฟรมก่อนหน้า";
-    public static final String fEbMuq = "เฟรมถัดไป";
-    public static final String Thgr2pem = "แสดงผลลัพธ์";
-    public static final String HJSUd = "ส่งออกโปรเจกต์";
-    public static final String SehmFRzp = "รูปแบบวิดีโอที่ส่งออก";
-    public static final String C2nVV = "กำลังเตรียมสื่อ...";
-    public static final String miCrDdKTD = "กำลังบีบอัดวิดีโอ...";
-    public static final String BoG8w = "เกิดข้อผิดพลาดระหว่างส่งออก";
-    public static final String APK7DYvtE = "ส่งออกเสร็จแล้ว!";
-    public static final String B5Ls0 = "กลับไปตัวแก้ไข";
-    public static final String aTnTW = "ดูตัวอย่างที่ส่งออก";
-    public static final String Dmbos = "ตรวจผลลัพธ์ก่อนบันทึก ยังไม่ได้บันทึกลงแกลเลอรี";
-    public static final String S6TGft = "บันทึกลงแกลเลอรี";
-    public static final String V05dejO = "ทิ้ง";
-    public static final String oMuHQPV4C = "กำลังบันทึก...";
-    public static final String CIozqj9 = "ส่งออกไม่สำเร็จ";
-    public static final String t1JJUv4nR = "ลดความละเอียดอัตโนมัติให้เหมาะกับความสามารถของอุปกรณ์";
-    public static final String wJeV5k = "บันทึกวิดีโอโดยไม่มีเสียง เพราะผสมเสียงไม่สำเร็จบนอุปกรณ์นี้";
-    public static final String Xp7Kvkm = "ที่ความละเอียดนี้ โมเดล 3D บางชิ้นที่ทะลุกันถูกวาดตามลำดับเดิม (หน่วยความจำไม่พอ) เลือกความละเอียดต่ำลงเพื่อให้ยังทะลุกันได้";
-    public static final String djPnsU3 = "เกิดข้อผิดพลาดที่ไม่ทราบสาเหตุ";
-    public static final String y8D34pUs = "ขนาดไฟล์โดยประมาณ";
-    public static final String zx489t = "โทรศัพท์เครื่องนี้มีหน่วยความจำน้อย การส่งออกเกิน 720p อาจไม่สำเร็จ แต่ยังลองได้";
-    public static final String EKl9N = "เวลาส่งออกโดยประมาณ";
-    public static final String j2qnGGAf = "อิงจากการส่งออกครั้งล่าสุดของโปรเจกต์นี้บนโทรศัพท์เครื่องนี้";
-    public static final String RAhG6CWS4 = "อัตโนมัติ";
-    public static final String RZJhYR7 = "ต่ำ";
-    public static final String Qu9x6R = "ปานกลาง";
-    public static final String D07Uk = "สูง";
-    public static final String AYxwr = "สูงสุด";
-    public static final String aT7aq4 = "กำหนดเอง";
-    public static final String WoybGk9p = "จับเฟรม (PNG)";
-    public static final String NhfFKqPFY = "กำลังจับเฟรม...";
-    public static final String MaUFXo = "ดูตัวอย่างภาพที่จับ";
-    public static final String zNSx0E = "เพิ่มสื่อ";
-    public static final String xsHoDzb = "เพิ่มเข้าโปรเจกต์";
-    public static final String mmPzE = "รูปภาพ";
-    public static final String vHLkArS = "วิดีโอ";
-    public static final String cV2DUrIoi = "เสียง";
-    public static final String wk4qPw = "ค้นหาเสียงหรือศิลปิน";
-    public static final String gpEBf = "ไม่พบเสียงที่ตรงกัน";
-    public static final String w2Xonsy = "กำลังขอสิทธิ์เข้าถึงสื่อ…";
-    public static final String j1K5669 = "กำลังโหลด…";
-    public static final String U0nEpVm = "ต้องใช้สิทธิ์เข้าถึงสื่อเพื่อแสดงแกลเลอรีของคุณในแอป";
-    public static final String Oibdn4l = "เปิดการตั้งค่า";
-    public static final String TRGYnCml = "ใช้ตัวจัดการไฟล์";
-    public static final String DemLY = "เลือกจากอุปกรณ์";
-    public static final String hz9TjZ7k = "รูปภาพและวิดีโอเลือกด้วยตัวเลือกของ Android เอง Keyflow จึงไม่ขอสิทธิ์เข้าถึง แกลเลอรีทั้งหมดของคุณ กดค้างที่รายการเพื่อดูตัวอย่าง ไม่พบโฟลเดอร์ในอัลบั้ม เลือกเรียกดูทุกโฟลเดอร์แทน";
-    public static final String Loe3uKY8R = "เรียกดูทุกโฟลเดอร์";
-    public static final String t7h0Lw72g = "ทั้งหมด";
-    public static final String o0ZUlGl = "เล่น";
-    public static final String AvJzZCRf = "หยุด";
-    public static final String uAs0Syy = "ไม่รองรับฟอนต์ (.ttf / .otf)";
-    public static final String TNCMbByD = "ไม่รองรับรูปแบบสื่อ";
-    public static final String rI6N8J7d = "เลือกเลเยอร์ที่จะคัดลอกก่อน";
-    public static final String bvnWFGXfW = "คัดลอกเลเยอร์ก่อน";
-    public static final String iRWUz = "เลือกเลเยอร์ที่จะจัดกลุ่มก่อน";
-    public static final String OdyvU546S = "ต้องมีคีย์เฟรมอย่างน้อย 2 อันจึงจะแก้ไขอีซิ่งได้";
-    public static final String rhEsU5 = "นำเข้าสื่อไม่สำเร็จ";
-    public static final String wiWiPZB = "นำเข้า PSD แล้ว";
-    public static final String mepfe = "ไฟล์ PSD: แตะ เรียกดูทุกโฟลเดอร์";
-    public static final String DecJq8XA = "ไม่รองรับไฟล์ PSB (เอกสารขนาดใหญ่) โปรดบันทึกเป็น PSD";
-    public static final String kStmBj4F = "รองรับเฉพาะ PSD แบบ 8 บิต โปรดแปลงเป็น 8 บิตต่อช่องสี";
-    public static final String u4ojcAg = "รองรับเฉพาะ PSD แบบ RGB โปรดเปลี่ยนโหมดสีเป็น RGB";
-    public static final String KXtU40e = "PSD นี้ใช้การบีบอัดแบบ ZIP ซึ่งยังไม่รองรับ";
-    public static final String op5Ry = "PSD นี้ใหญ่เกินกว่าจะนำเข้าในโทรศัพท์เครื่องนี้";
-    public static final String UU8WC0B = "ไฟล์ PSD นี้เสียหายหรืออ่านไม่ได้";
-    public static final String roKxPZAdt = "เลือกรูปภาพหรือวิดีโอเพื่อแทนที่เลเยอร์นี้";
-    public static final String TvTeYHft = "แทนที่สื่อ";
-    public static final String NmW8EW = "วางสื่อใหม่";
-    public static final String gz82Bwwv = "ตำแหน่งเท่านั้น";
-    public static final String qHdqMrr = "พอดี";
-    public static final String zp1t5 = "ยืด";
-    public static final String bIZI8uXQb = "ที่เดิม ด้วยขนาดจริงของสื่อใหม่";
-    public static final String eO26j = "พอดีกรอบของสื่อเดิม คงอัตราส่วนภาพ";
-    public static final String zDGiPpt7 = "เต็มกรอบของสื่อเดิมพอดี อาจดูบีบ";
-    public static final String xx8Cl = "เมื่อเพิ่มหลายไฟล์";
-    public static final String J3JFmSR7 = "ต่อกันไป";
-    public static final String q0e8Yff = "พร้อมกันทั้งหมด";
-    public static final String UpcHuSs = "แต่ละไฟล์เริ่มตรงที่ไฟล์ก่อนหน้าจบ";
-    public static final String z2zRmbNAd = "ทุกไฟล์เริ่มที่เพลย์เฮด ซ้อนกันเป็นเลเยอร์";
-    public static final String v8Q242F = "วางเพลย์เฮดในเลเยอร์เพื่อตัด";
-    public static final String EvVuT9FBt = "เลือกสีจากหน้าจอไม่สำเร็จ";
-    public static final String pOZQrrMu5 = "แอปปิดโดยไม่คาดคิด";
-    public static final String p0xGmRFX9 = "บันทึกรายงานสิ่งที่ผิดพลาดไว้ในอุปกรณ์นี้แล้ว การส่งรายงานเป็นวิธีเดียวที่จะแก้บั๊กนี้ได้ รายงานมีข้อผิดพลาดและรุ่นอุปกรณ์ของคุณ ไม่มีสิ่งใดจากโปรเจกต์ของคุณ";
-    public static final String q6xC4q = "ส่งรายงาน";
-    public static final String BzHJ2 = "ไม่ใช่ตอนนี้";
-    public static final String QENyu4 = "รายงานแอป Keyflow ขัดข้อง";
-    public static final String iC97vg = "โปรเจกต์นี้ยังไม่มีเลเยอร์ให้ส่งออก";
-    public static final String dmwLG9iQp = "โปรเจกต์นี้ไม่มีความยาวให้เรนเดอร์ ให้เลเยอร์มีความยาวก่อน";
-    public static final String zXAtVx4u = "อ่านโปรเจกต์ไม่ได้ เปิดในตัวแก้ไขหนึ่งครั้งแล้วส่งออกอีกครั้ง";
-    public static final String n5IxHaO = "หน่วยความจำหมดขณะเรนเดอร์วิดีโอ ลองความละเอียดที่ต่ำลง หรือส่งออกเฉพาะบางช่วงของโปรเจกต์";
-    public static final String r9phQ = "พื้นที่เก็บข้อมูลว่างไม่พอที่จะเรนเดอร์วิดีโอนี้ เพิ่มพื้นที่ว่างแล้วลองอีกครั้ง";
-    public static final String bAEcY = "ตัวเข้ารหัสวิดีโอของอุปกรณ์นี้ปฏิเสธการส่งออก ลองความละเอียดหรือเฟรมเรตที่ต่ำลง";
-    public static final String Wdbqe = "วิดีโอที่เรนเดอร์ไม่อยู่แล้ว โปรดส่งออกอีกครั้ง";
-    public static final String JPg2Z1L = "บันทึกลงแกลเลอรีไม่ได้ ไฟล์ที่เรนเดอร์ยังเก็บไว้เพื่อลองใหม่ ตรวจสอบพื้นที่ว่างและอนุญาตการเข้าถึงที่เก็บข้อมูลหากมีการขอ แล้วลองบันทึกอีกครั้ง";
-    public static final String mCGmCRW = "ตัวอย่างด้วย GPU ใช้ไม่ได้บนอุปกรณ์นี้ จึงแสดงตัวอย่างพื้นฐานแทน";
-    public static final String IS9v1DpN = "ชื่อมาร์กเกอร์";
-    public static final String gkW2pCA = "ชื่อมาร์กเกอร์";
-    public static final String DlTIRa = "นิพจน์เข้าถึงมาร์กเกอร์นี้ด้วยชื่อได้: marker.key(\"name\")";
-    public static final String I3k2M3 = "แอป";
-    public static final String h7yR2 = "อุปกรณ์นี้";
-    public static final String v2bbm = "วิธีใช้";
-    public static final String eK9rF7 = "ภาษา";
-    public static final String f96LEpA = "ใช้ภาษาของโทรศัพท์";
-    public static final String fTkY3b8 = "บิลด์เมื่อ";
-    public static final String mdb6d = "รุ่น";
+    public static final String eBzj9N = "犹犧｣犧ｴ犹謂ｸ｡ Roto Brush";
+    public static final String ijnPjP = "犧｣犧ｰ犧壟ｸｲ犧｢犧伶ｸｱ犧壟ｸｧ犧ｱ犧歩ｸ籾ｸｸ犧扉ｹ霞ｸｧ犧｢犧ｪ犧ｵ犹犧もｸｵ犧｢犧ｧ 犧ｪ犧･犧ｱ犧壟ｹ犧巵ｹ・ｸ吭ｸ樅ｸｷ犹霞ｸ吭ｸｫ犧･犧ｱ犧・ｹ≒ｸ･犹霞ｸｧ犧｣犧ｰ犧壟ｸｲ犧｢犧ｪ犧ｵ犹≒ｸ扉ｸ・ｹ犧樅ｸｷ犹謂ｸｭ犹犧ｭ犧ｲ犧壟ｸ｣犧ｴ犹犧ｧ犧内ｸｭ犧ｭ犧・;
+    public static final String ckTbiE = "犧ｧ犧ｱ犧歩ｸ籾ｸｸ";
+    public static final String WYmajH = "犧樅ｸｷ犹霞ｸ吭ｸｫ犧･犧ｱ犧・;
+    public static final String V7phbl = "犹≒ｸ巵ｸ｣犧・;
+    public static final String qJTKy = "犹≒ｸ伶ｸ｣犹・ｸ≒ｸ伶ｸｱ犹霞ｸ・ｸ・ｸ･犧ｴ犧・;
+    public static final String dXMxY = "犧ｭ犧ｱ犧巵ｹ犧扉ｸ歩ｹ犧游ｸ｣犧｡犧ｭ犧ｷ犹謂ｸ・;
+    public static final String OAI0V4 = "犧｢犧≒ｹ犧･犧ｴ犧・;
+    public static final String QVEUB = "犹犧･犧ｴ犧≒ｸ伶ｸｳ犹犧ｪ犹霞ｸ吭ｸ｣犧ｰ犧壟ｸｲ犧｢";
+    public static final String IALHzKX = "犧≒ｸｳ犧･犧ｱ犧・ｹもｸｫ犧･犧扉ｹもｸ｡犹犧扉ｸ･犧ｧ犧ｱ犧歩ｸ籾ｸｸ窶ｦ";
+    public static final String ShT7yzZT5 = "犧≒ｸｳ犧･犧ｱ犧・ｸ・ｹ霞ｸ吭ｸｫ犧ｲ犧ｧ犧ｱ犧歩ｸ籾ｸｸ窶ｦ";
+    public static final String ZlL054B = "犧≒ｸｳ犧･犧ｱ犧・ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≫ｦ";
+    public static final String nK3JlSVix = "Roto Brush 犹・ｸ癌ｹ霞ｹ・ｸ扉ｹ霞ｸ≒ｸｱ犧壟ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ";
+    public static final String BIjaL = "犧巵ｸｴ犧扉ｸ歩ｸｱ犧ｧ犧伶ｸｳ犹・ｸｫ犹霞ｸ吭ｸｴ犹謂ｸ・ｸ≒ｹ謂ｸｭ犧吭ｹ・ｸ癌ｹ・Roto Brush 犧≒ｸｱ犧壟ｸ・ｸ･犧ｴ犧巵ｸ吭ｸｵ犹・;
+    public static final String hulq3 = "犧籾ｸｭ犧扉ｸ｣犧ｫ犧ｱ犧ｪ犧・ｸ･犧ｴ犧巵ｸ吭ｸｵ犹霞ｸｪ犧ｳ犧ｫ犧｣犧ｱ犧・Roto Brush 犹・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String poCzwR = "Roto Brush 犹・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String mu5TVBP6 = "犹犧ｪ犹霞ｸ吭ｸ｣犧ｰ犧壟ｸｲ犧｢犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｹ・ｸ巵ｸ歩ｸｱ犹霞ｸ・ｹ≒ｸ歩ｹ謂ｹ≒ｸ伶ｸ｣犹・ｸ・犧ｭ犧ｱ犧巵ｹ犧扉ｸ歩ｹ犧游ｸ｣犧｡犧ｭ犧ｷ犹謂ｸ・;
+    public static final String H0meak = "犧伶ｸｸ犧≒ｹ犧游ｸ｣犧｡犹犧巵ｹ・ｸ吭ｸ巵ｸｱ犧謂ｸ謂ｸｸ犧壟ｸｱ犧吭ｹ≒ｸ･犹霞ｸｧ";
+    public static final String uSL9nwcI = "犧もｸｭ犧・;
+    public static final String LdM7Xpp7w = "犹犧｣犧ｵ犧｢犧・;
+    public static final String ZLvIgRiFz = "犹・ｸ｡犹謂ｸ｡犧ｵ犹もｸ｡犹犧扉ｸ･犧ｧ犧ｱ犧歩ｸ籾ｸｸ 犹・ｸ癌ｹ霞ｹ犧霞ｸ樅ｸｲ犧ｰ犧ｪ犧ｵ犹≒ｸ･犧ｰ犧もｸｭ犧・;
+    public static final String vc6Poe = "犧吭ｸｵ犹謂ｸ・ｸｷ犧ｭ犧｡犧ｲ犧ｪ犧≒ｹ・Roto Brush 犹・ｸｫ犹霞ｸ｣犧ｰ犧壟ｸｲ犧｢犹・ｸ吭ｹ≒ｸ伶ｹ・ｸ壟ｹもｸ｣犹もｸ・;
+    public static final String btfjPLm = "犧癌ｹ謂ｸｧ犧・ｹ≒ｸ伶ｸ｣犹・ｸ・Roto";
+    public static final String y4idVZE = "犹犧游ｸ｣犧｡犧説ｸｲ犧・;
+    public static final String yqUWcfZwO = "犹≒ｸ≒ｹ霞ｹ・ｸ・;
+    public static final String FpDsn = "犹犧游ｸ｣犧｡犧≒ｹ謂ｸｭ犧吭ｸｫ犧吭ｹ霞ｸｲ";
+    public static final String fEbMuq = "犹犧游ｸ｣犧｡犧籾ｸｱ犧扉ｹ・ｸ・;
+    public static final String Thgr2pem = "犹≒ｸｪ犧扉ｸ・ｸ憫ｸ･犧･犧ｱ犧樅ｸ倨ｹ・;
+    public static final String HJSUd = "犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String SehmFRzp = "犧｣犧ｹ犧巵ｹ≒ｸ壟ｸ壟ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犧伶ｸｵ犹謂ｸｪ犹謂ｸ・ｸｭ犧ｭ犧・;
+    public static final String C2nVV = "犧≒ｸｳ犧･犧ｱ犧・ｹ犧歩ｸ｣犧ｵ犧｢犧｡犧ｪ犧ｷ犹謂ｸｭ...";
+    public static final String miCrDdKTD = "犧≒ｸｳ犧･犧ｱ犧・ｸ壟ｸｵ犧壟ｸｭ犧ｱ犧扉ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ...";
+    public static final String BoG8w = "犹犧≒ｸｴ犧扉ｸもｹ霞ｸｭ犧憫ｸｴ犧扉ｸ樅ｸ･犧ｲ犧扉ｸ｣犧ｰ犧ｫ犧ｧ犹謂ｸｲ犧・ｸｪ犹謂ｸ・ｸｭ犧ｭ犧・;
+    public static final String APK7DYvtE = "犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹ犧ｪ犧｣犹・ｸ謂ｹ≒ｸ･犹霞ｸｧ!";
+    public static final String B5Ls0 = "犧≒ｸ･犧ｱ犧壟ｹ・ｸ巵ｸ歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸ・;
+    public static final String aTnTW = "犧扉ｸｹ犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸｪ犹謂ｸ・ｸｭ犧ｭ犧・;
+    public static final String Dmbos = "犧歩ｸ｣犧ｧ犧謂ｸ憫ｸ･犧･犧ｱ犧樅ｸ倨ｹ呉ｸ≒ｹ謂ｸｭ犧吭ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧・犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ･犧・ｹ≒ｸ≒ｸ･犹犧･犧ｭ犧｣犧ｵ";
+    public static final String S6TGft = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ･犧・ｹ≒ｸ≒ｸ･犹犧･犧ｭ犧｣犧ｵ";
+    public static final String V05dejO = "犧伶ｸｴ犹霞ｸ・;
+    public static final String oMuHQPV4C = "犧≒ｸｳ犧･犧ｱ犧・ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧・..";
+    public static final String CIozqj9 = "犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹ・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・;
+    public static final String t1JJUv4nR = "犧･犧扉ｸ・ｸｧ犧ｲ犧｡犧･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｸｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ犹・ｸｫ犹霞ｹ犧ｫ犧｡犧ｲ犧ｰ犧≒ｸｱ犧壟ｸ・ｸｧ犧ｲ犧｡犧ｪ犧ｲ犧｡犧ｲ犧｣犧籾ｸもｸｭ犧・ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ・;
+    public static final String wJeV5k = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犹もｸ扉ｸ｢犹・ｸ｡犹謂ｸ｡犧ｵ犹犧ｪ犧ｵ犧｢犧・犹犧樅ｸ｣犧ｲ犧ｰ犧憫ｸｪ犧｡犹犧ｪ犧ｵ犧｢犧・ｹ・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ謂ｸ壟ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹・;
+    public static final String Xp7Kvkm = "犧伶ｸｵ犹謂ｸ・ｸｧ犧ｲ犧｡犧･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｸ吭ｸｵ犹・犹もｸ｡犹犧扉ｸ･ 3D 犧壟ｸｲ犧・ｸ癌ｸｴ犹霞ｸ吭ｸ伶ｸｵ犹謂ｸ伶ｸｰ犧･犧ｸ犧≒ｸｱ犧吭ｸ籾ｸｹ犧≒ｸｧ犧ｲ犧扉ｸ歩ｸｲ犧｡犧･犧ｳ犧扉ｸｱ犧壟ｹ犧扉ｸｴ犧｡ (犧ｫ犧吭ｹ謂ｸｧ犧｢犧・ｸｧ犧ｲ犧｡犧謂ｸｳ犹・ｸ｡犹謂ｸ樅ｸｭ) 犹犧･犧ｷ犧ｭ犧≒ｸ・ｸｧ犧ｲ犧｡犧･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｸ歩ｹ謂ｸｳ犧･犧・ｹ犧樅ｸｷ犹謂ｸｭ犹・ｸｫ犹霞ｸ｢犧ｱ犧・ｸ伶ｸｰ犧･犧ｸ犧≒ｸｱ犧吭ｹ・ｸ扉ｹ・;
+    public static final String djPnsU3 = "犹犧≒ｸｴ犧扉ｸもｹ霞ｸｭ犧憫ｸｴ犧扉ｸ樅ｸ･犧ｲ犧扉ｸ伶ｸｵ犹謂ｹ・ｸ｡犹謂ｸ伶ｸ｣犧ｲ犧壟ｸｪ犧ｲ犹犧ｫ犧歩ｸｸ";
+    public static final String y8D34pUs = "犧もｸ吭ｸｲ犧扉ｹ・ｸ游ｸ･犹呉ｹもｸ扉ｸ｢犧巵ｸ｣犧ｰ犧｡犧ｲ犧・;
+    public static final String zx489t = "犹もｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹霞ｸ｡犧ｵ犧ｫ犧吭ｹ謂ｸｧ犧｢犧・ｸｧ犧ｲ犧｡犧謂ｸｳ犧吭ｹ霞ｸｭ犧｢ 犧≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹ犧≒ｸｴ犧・720p 犧ｭ犧ｲ犧謂ｹ・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・犹≒ｸ歩ｹ謂ｸ｢犧ｱ犧・ｸ･犧ｭ犧・ｹ・ｸ扉ｹ・;
+    public static final String EKl9N = "犹犧ｧ犧･犧ｲ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹもｸ扉ｸ｢犧巵ｸ｣犧ｰ犧｡犧ｲ犧・;
+    public static final String j2qnGGAf = "犧ｭ犧ｴ犧・ｸ謂ｸｲ犧≒ｸ≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・ｸ･犹謂ｸｲ犧ｪ犧ｸ犧扉ｸもｸｭ犧・ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸ吭ｸｵ犹霞ｸ壟ｸ吭ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹・;
+    public static final String RAhG6CWS4 = "犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ";
+    public static final String RZJhYR7 = "犧歩ｹ謂ｸｳ";
+    public static final String Qu9x6R = "犧巵ｸｲ犧吭ｸ≒ｸ･犧ｲ犧・;
+    public static final String D07Uk = "犧ｪ犧ｹ犧・;
+    public static final String AYxwr = "犧ｪ犧ｹ犧・ｸｪ犧ｸ犧・;
+    public static final String aT7aq4 = "犧≒ｸｳ犧ｫ犧吭ｸ扉ｹ犧ｭ犧・;
+    public static final String WoybGk9p = "犧謂ｸｱ犧壟ｹ犧游ｸ｣犧｡ (PNG)";
+    public static final String NhfFKqPFY = "犧≒ｸｳ犧･犧ｱ犧・ｸ謂ｸｱ犧壟ｹ犧游ｸ｣犧｡...";
+    public static final String MaUFXo = "犧扉ｸｹ犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｸ犧ｲ犧樅ｸ伶ｸｵ犹謂ｸ謂ｸｱ犧・;
+    public static final String zNSx0E = "犹犧樅ｸｴ犹謂ｸ｡犧ｪ犧ｷ犹謂ｸｭ";
+    public static final String xsHoDzb = "犹犧樅ｸｴ犹謂ｸ｡犹犧もｹ霞ｸｲ犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String mmPzE = "犧｣犧ｹ犧巵ｸ犧ｲ犧・;
+    public static final String vHLkArS = "犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ";
+    public static final String cV2DUrIoi = "犹犧ｪ犧ｵ犧｢犧・;
+    public static final String wk4qPw = "犧・ｹ霞ｸ吭ｸｫ犧ｲ犹犧ｪ犧ｵ犧｢犧・ｸｫ犧｣犧ｷ犧ｭ犧ｨ犧ｴ犧･犧巵ｸｴ犧・;
+    public static final String gpEBf = "犹・ｸ｡犹謂ｸ樅ｸ壟ｹ犧ｪ犧ｵ犧｢犧・ｸ伶ｸｵ犹謂ｸ歩ｸ｣犧・ｸ≒ｸｱ犧・;
+    public static final String w2Xonsy = "犧≒ｸｳ犧･犧ｱ犧・ｸもｸｭ犧ｪ犧ｴ犧伶ｸ倨ｸｴ犹呉ｹ犧もｹ霞ｸｲ犧籾ｸｶ犧・ｸｪ犧ｷ犹謂ｸｭ窶ｦ";
+    public static final String j1K5669 = "犧≒ｸｳ犧･犧ｱ犧・ｹもｸｫ犧･犧披ｦ";
+    public static final String U0nEpVm = "犧歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ霞ｸｪ犧ｴ犧伶ｸ倨ｸｴ犹呉ｹ犧もｹ霞ｸｲ犧籾ｸｶ犧・ｸｪ犧ｷ犹謂ｸｭ犹犧樅ｸｷ犹謂ｸｭ犹≒ｸｪ犧扉ｸ・ｹ≒ｸ≒ｸ･犹犧･犧ｭ犧｣犧ｵ犧もｸｭ犧・ｸ・ｸｸ犧内ｹ・ｸ吭ｹ≒ｸｭ犧・;
+    public static final String Oibdn4l = "犹犧巵ｸｴ犧扉ｸ≒ｸｲ犧｣犧歩ｸｱ犹霞ｸ・ｸ・ｹ謂ｸｲ";
+    public static final String TRGYnCml = "犹・ｸ癌ｹ霞ｸ歩ｸｱ犧ｧ犧謂ｸｱ犧扉ｸ≒ｸｲ犧｣犹・ｸ游ｸ･犹・;
+    public static final String DemLY = "犹犧･犧ｷ犧ｭ犧≒ｸ謂ｸｲ犧≒ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ・;
+    public static final String hz9TjZ7k = "犧｣犧ｹ犧巵ｸ犧ｲ犧樅ｹ≒ｸ･犧ｰ犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犹犧･犧ｷ犧ｭ犧≒ｸ扉ｹ霞ｸｧ犧｢犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧≒ｸもｸｭ犧・Android 犹犧ｭ犧・Tsuki 犧謂ｸｶ犧・ｹ・ｸ｡犹謂ｸもｸｭ犧ｪ犧ｴ犧伶ｸ倨ｸｴ犹呉ｹ犧もｹ霞ｸｲ犧籾ｸｶ犧・犹≒ｸ≒ｸ･犹犧･犧ｭ犧｣犧ｵ犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧扉ｸもｸｭ犧・ｸ・ｸｸ犧・犧≒ｸ扉ｸ・ｹ霞ｸｲ犧・ｸ伶ｸｵ犹謂ｸ｣犧ｲ犧｢犧≒ｸｲ犧｣犹犧樅ｸｷ犹謂ｸｭ犧扉ｸｹ犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・犹・ｸ｡犹謂ｸ樅ｸ壟ｹもｸ游ｸ･犹犧扉ｸｭ犧｣犹呉ｹ・ｸ吭ｸｭ犧ｱ犧･犧壟ｸｱ犹霞ｸ｡ 犹犧･犧ｷ犧ｭ犧≒ｹ犧｣犧ｵ犧｢犧≒ｸ扉ｸｹ犧伶ｸｸ犧≒ｹもｸ游ｸ･犹犧扉ｸｭ犧｣犹呉ｹ≒ｸ伶ｸ・;
+    public static final String Loe3uKY8R = "犹犧｣犧ｵ犧｢犧≒ｸ扉ｸｹ犧伶ｸｸ犧≒ｹもｸ游ｸ･犹犧扉ｸｭ犧｣犹・;
+    public static final String t7h0Lw72g = "犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String o0ZUlGl = "犹犧･犹謂ｸ・;
+    public static final String AvJzZCRf = "犧ｫ犧｢犧ｸ犧・;
+    public static final String uAs0Syy = "犹・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧壟ｸ游ｸｭ犧吭ｸ歩ｹ・(.ttf / .otf)";
+    public static final String TNCMbByD = "犹・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧壟ｸ｣犧ｹ犧巵ｹ≒ｸ壟ｸ壟ｸｪ犧ｷ犹謂ｸｭ";
+    public static final String rI6N8J7d = "犹犧･犧ｷ犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｸ謂ｸｰ犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｸ≒ｹ謂ｸｭ犧・;
+    public static final String bvnWFGXfW = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ≒ｹ謂ｸｭ犧・;
+    public static final String iRWUz = "犹犧･犧ｷ犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｸ謂ｸｰ犧謂ｸｱ犧扉ｸ≒ｸ･犧ｸ犹謂ｸ｡犧≒ｹ謂ｸｭ犧・;
+    public static final String OdyvU546S = "犧歩ｹ霞ｸｭ犧・ｸ｡犧ｵ犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧ｭ犧｢犹謂ｸｲ犧・ｸ吭ｹ霞ｸｭ犧｢ 2 犧ｭ犧ｱ犧吭ｸ謂ｸｶ犧・ｸ謂ｸｰ犹≒ｸ≒ｹ霞ｹ・ｸもｸｭ犧ｵ犧金ｸｴ犹謂ｸ・ｹ・ｸ扉ｹ・;
+    public static final String rhEsU5 = "犧吭ｸｳ犹犧もｹ霞ｸｲ犧ｪ犧ｷ犹謂ｸｭ犹・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・;
+    public static final String wiWiPZB = "犧吭ｸｳ犹犧もｹ霞ｸｲ PSD 犹≒ｸ･犹霞ｸｧ";
+    public static final String mepfe = "犹・ｸ游ｸ･犹・PSD: 犹≒ｸ歩ｸｰ 犹犧｣犧ｵ犧｢犧≒ｸ扉ｸｹ犧伶ｸｸ犧≒ｹもｸ游ｸ･犹犧扉ｸｭ犧｣犹・;
+    public static final String DecJq8XA = "犹・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧壟ｹ・ｸ游ｸ･犹・PSB (犹犧ｭ犧≒ｸｪ犧ｲ犧｣犧もｸ吭ｸｲ犧扉ｹ・ｸｫ犧財ｹ・ 犹もｸ巵ｸ｣犧扉ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ犧巵ｹ・ｸ・PSD";
+    public static final String kStmBj4F = "犧｣犧ｭ犧・ｸ｣犧ｱ犧壟ｹ犧霞ｸ樅ｸｲ犧ｰ PSD 犹≒ｸ壟ｸ・8 犧壟ｸｴ犧・犹もｸ巵ｸ｣犧扉ｹ≒ｸ巵ｸ･犧・ｹ犧巵ｹ・ｸ・8 犧壟ｸｴ犧歩ｸ歩ｹ謂ｸｭ犧癌ｹ謂ｸｭ犧・ｸｪ犧ｵ";
+    public static final String u4ojcAg = "犧｣犧ｭ犧・ｸ｣犧ｱ犧壟ｹ犧霞ｸ樅ｸｲ犧ｰ PSD 犹≒ｸ壟ｸ・RGB 犹もｸ巵ｸ｣犧扉ｹ犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｹもｸｫ犧｡犧扉ｸｪ犧ｵ犹犧巵ｹ・ｸ・RGB";
+    public static final String KXtU40e = "PSD 犧吭ｸｵ犹霞ｹ・ｸ癌ｹ霞ｸ≒ｸｲ犧｣犧壟ｸｵ犧壟ｸｭ犧ｱ犧扉ｹ≒ｸ壟ｸ・ZIP 犧金ｸｶ犹謂ｸ・ｸ｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧・;
+    public static final String op5Ry = "PSD 犧吭ｸｵ犹霞ｹ・ｸｫ犧財ｹ謂ｹ犧≒ｸｴ犧吭ｸ≒ｸｧ犹謂ｸｲ犧謂ｸｰ犧吭ｸｳ犹犧もｹ霞ｸｲ犹・ｸ吭ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹・;
+    public static final String UU8WC0B = "犹・ｸ游ｸ･犹・PSD 犧吭ｸｵ犹霞ｹ犧ｪ犧ｵ犧｢犧ｫ犧ｲ犧｢犧ｫ犧｣犧ｷ犧ｭ犧ｭ犹謂ｸｲ犧吭ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String roKxPZAdt = "犹犧･犧ｷ犧ｭ犧≒ｸ｣犧ｹ犧巵ｸ犧ｲ犧樅ｸｫ犧｣犧ｷ犧ｭ犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犹犧樅ｸｷ犹謂ｸｭ犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹謂ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹・;
+    public static final String TvTeYHft = "犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹謂ｸｪ犧ｷ犹謂ｸｭ";
+    public static final String NmW8EW = "犧ｧ犧ｲ犧・ｸｪ犧ｷ犹謂ｸｭ犹・ｸｫ犧｡犹・;
+    public static final String gz82Bwwv = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・ｹ犧伶ｹ謂ｸｲ犧吭ｸｱ犹霞ｸ・;
+    public static final String qHdqMrr = "犧樅ｸｭ犧扉ｸｵ";
+    public static final String zp1t5 = "犧｢犧ｷ犧・;
+    public static final String bIZI8uXQb = "犧伶ｸｵ犹謂ｹ犧扉ｸｴ犧｡ 犧扉ｹ霞ｸｧ犧｢犧もｸ吭ｸｲ犧扉ｸ謂ｸ｣犧ｴ犧・ｸもｸｭ犧・ｸｪ犧ｷ犹謂ｸｭ犹・ｸｫ犧｡犹・;
+    public static final String eO26j = "犧樅ｸｭ犧扉ｸｵ犧≒ｸ｣犧ｭ犧壟ｸもｸｭ犧・ｸｪ犧ｷ犹謂ｸｭ犹犧扉ｸｴ犧｡ 犧・ｸ・ｸｭ犧ｱ犧歩ｸ｣犧ｲ犧ｪ犹謂ｸｧ犧吭ｸ犧ｲ犧・;
+    public static final String zDGiPpt7 = "犹犧歩ｹ・ｸ｡犧≒ｸ｣犧ｭ犧壟ｸもｸｭ犧・ｸｪ犧ｷ犹謂ｸｭ犹犧扉ｸｴ犧｡犧樅ｸｭ犧扉ｸｵ 犧ｭ犧ｲ犧謂ｸ扉ｸｹ犧壟ｸｵ犧・;
+    public static final String xx8Cl = "犹犧｡犧ｷ犹謂ｸｭ犹犧樅ｸｴ犹謂ｸ｡犧ｫ犧･犧ｲ犧｢犹・ｸ游ｸ･犹・;
+    public static final String J3JFmSR7 = "犧歩ｹ謂ｸｭ犧≒ｸｱ犧吭ｹ・ｸ・;
+    public static final String q0e8Yff = "犧樅ｸ｣犹霞ｸｭ犧｡犧≒ｸｱ犧吭ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String UpcHuSs = "犹≒ｸ歩ｹ謂ｸ･犧ｰ犹・ｸ游ｸ･犹呉ｹ犧｣犧ｴ犹謂ｸ｡犧歩ｸ｣犧・ｸ伶ｸｵ犹謂ｹ・ｸ游ｸ･犹呉ｸ≒ｹ謂ｸｭ犧吭ｸｫ犧吭ｹ霞ｸｲ犧謂ｸ・;
+    public static final String z2zRmbNAd = "犧伶ｸｸ犧≒ｹ・ｸ游ｸ･犹呉ｹ犧｣犧ｴ犹謂ｸ｡犧伶ｸｵ犹謂ｹ犧樅ｸ･犧｢犹呉ｹ犧ｮ犧・犧金ｹ霞ｸｭ犧吭ｸ≒ｸｱ犧吭ｹ犧巵ｹ・ｸ吭ｹ犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String v8Q242F = "犧ｧ犧ｲ犧・ｹ犧樅ｸ･犧｢犹呉ｹ犧ｮ犧扉ｹ・ｸ吭ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ犧樅ｸｷ犹謂ｸｭ犧歩ｸｱ犧・;
+    public static final String EvVuT9FBt = "犹犧･犧ｷ犧ｭ犧≒ｸｪ犧ｵ犧謂ｸｲ犧≒ｸｫ犧吭ｹ霞ｸｲ犧謂ｸｭ犹・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・;
+    public static final String pOZQrrMu5 = "犹≒ｸｭ犧巵ｸ巵ｸｴ犧扉ｹもｸ扉ｸ｢犹・ｸ｡犹謂ｸ・ｸｲ犧扉ｸ・ｸｴ犧・;
+    public static final String p0xGmRFX9 = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ｣犧ｲ犧｢犧・ｸｲ犧吭ｸｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｸ憫ｸｴ犧扉ｸ樅ｸ･犧ｲ犧扉ｹ・ｸｧ犹霞ｹ・ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹霞ｹ≒ｸ･犹霞ｸｧ 犧≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸ｣犧ｲ犧｢犧・ｸｲ犧吭ｹ犧巵ｹ・ｸ吭ｸｧ犧ｴ犧倨ｸｵ犹犧扉ｸｵ犧｢犧ｧ犧伶ｸｵ犹謂ｸ謂ｸｰ犹≒ｸ≒ｹ霞ｸ壟ｸｱ犹癌ｸ≒ｸ吭ｸｵ犹霞ｹ・ｸ扉ｹ・犧｣犧ｲ犧｢犧・ｸｲ犧吭ｸ｡犧ｵ犧もｹ霞ｸｭ犧憫ｸｴ犧扉ｸ樅ｸ･犧ｲ犧扉ｹ≒ｸ･犧ｰ犧｣犧ｸ犹謂ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸもｸｭ犧・ｸ・ｸｸ犧・犹・ｸ｡犹謂ｸ｡犧ｵ犧ｪ犧ｴ犹謂ｸ・ｹ・ｸ扉ｸ謂ｸｲ犧≒ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸもｸｭ犧・ｸ・ｸｸ犧・;
+    public static final String q6xC4q = "犧ｪ犹謂ｸ・ｸ｣犧ｲ犧｢犧・ｸｲ犧・;
+    public static final String BzHJ2 = "犹・ｸ｡犹謂ｹ・ｸ癌ｹ謂ｸ歩ｸｭ犧吭ｸ吭ｸｵ犹・;
+    public static final String QENyu4 = "犧｣犧ｲ犧｢犧・ｸｲ犧吭ｹ≒ｸｭ犧・Tsuki 犧もｸｱ犧扉ｸもｹ霞ｸｭ犧・;
+    public static final String iC97vg = "犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸ吭ｸｵ犹霞ｸ｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｡犧ｵ犹犧･犹犧｢犧ｭ犧｣犹呉ｹ・ｸｫ犹霞ｸｪ犹謂ｸ・ｸｭ犧ｭ犧・;
+    public static final String dmwLG9iQp = "犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ｡犧ｵ犧・ｸｧ犧ｲ犧｡犧｢犧ｲ犧ｧ犹・ｸｫ犹霞ｹ犧｣犧吭ｹ犧扉ｸｭ犧｣犹・犹・ｸｫ犹霞ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ｡犧ｵ犧・ｸｧ犧ｲ犧｡犧｢犧ｲ犧ｧ犧≒ｹ謂ｸｭ犧・;
+    public static final String zXAtVx4u = "犧ｭ犹謂ｸｲ犧吭ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹犧巵ｸｴ犧扉ｹ・ｸ吭ｸ歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸもｸｫ犧吭ｸｶ犹謂ｸ・ｸ・ｸ｣犧ｱ犹霞ｸ・ｹ≒ｸ･犹霞ｸｧ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String n5IxHaO = "犧ｫ犧吭ｹ謂ｸｧ犧｢犧・ｸｧ犧ｲ犧｡犧謂ｸｳ犧ｫ犧｡犧扉ｸもｸ内ｸｰ犹犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ 犧･犧ｭ犧・ｸ・ｸｧ犧ｲ犧｡犧･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｸ伶ｸｵ犹謂ｸ歩ｹ謂ｸｳ犧･犧・犧ｫ犧｣犧ｷ犧ｭ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹ犧霞ｸ樅ｸｲ犧ｰ犧壟ｸｲ犧・ｸ癌ｹ謂ｸｧ犧・ｸもｸｭ犧・ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・;
+    public static final String r9phQ = "犧樅ｸｷ犹霞ｸ吭ｸ伶ｸｵ犹謂ｹ犧≒ｹ・ｸ壟ｸもｹ霞ｸｭ犧｡犧ｹ犧･犧ｧ犹謂ｸｲ犧・ｹ・ｸ｡犹謂ｸ樅ｸｭ犧伶ｸｵ犹謂ｸ謂ｸｰ犹犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犧吭ｸｵ犹・犹犧樅ｸｴ犹謂ｸ｡犧樅ｸｷ犹霞ｸ吭ｸ伶ｸｵ犹謂ｸｧ犹謂ｸｲ犧・ｹ≒ｸ･犹霞ｸｧ犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String bAEcY = "犧歩ｸｱ犧ｧ犹犧もｹ霞ｸｲ犧｣犧ｫ犧ｱ犧ｪ犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犧もｸｭ犧・ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹霞ｸ巵ｸ鐘ｸｴ犹犧ｪ犧倨ｸ≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧・犧･犧ｭ犧・ｸ・ｸｧ犧ｲ犧｡犧･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｸｫ犧｣犧ｷ犧ｭ犹犧游ｸ｣犧｡犹犧｣犧歩ｸ伶ｸｵ犹謂ｸ歩ｹ謂ｸｳ犧･犧・;
+    public static final String Wdbqe = "犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犧伶ｸｵ犹謂ｹ犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｹ・ｸ｡犹謂ｸｭ犧｢犧ｹ犹謂ｹ≒ｸ･犹霞ｸｧ 犹もｸ巵ｸ｣犧扉ｸｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String JPg2Z1L = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ･犧・ｹ≒ｸ≒ｸ･犹犧･犧ｭ犧｣犧ｵ犹・ｸ｡犹謂ｹ・ｸ扉ｹ・犹・ｸ游ｸ･犹呉ｸ伶ｸｵ犹謂ｹ犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｸ｢犧ｱ犧・ｹ犧≒ｹ・ｸ壟ｹ・ｸｧ犹霞ｹ犧樅ｸｷ犹謂ｸｭ犧･犧ｭ犧・ｹ・ｸｫ犧｡犹・犧歩ｸ｣犧ｧ犧謂ｸｪ犧ｭ犧壟ｸ樅ｸｷ犹霞ｸ吭ｸ伶ｸｵ犹謂ｸｧ犹謂ｸｲ犧・ｹ≒ｸ･犧ｰ犧ｭ犧吭ｸｸ犧財ｸｲ犧歩ｸ≒ｸｲ犧｣犹犧もｹ霞ｸｲ犧籾ｸｶ犧・ｸ伶ｸｵ犹謂ｹ犧≒ｹ・ｸ壟ｸもｹ霞ｸｭ犧｡犧ｹ犧･犧ｫ犧ｲ犧≒ｸ｡犧ｵ犧≒ｸｲ犧｣犧もｸｭ 犹≒ｸ･犹霞ｸｧ犧･犧ｭ犧・ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String mCGmCRW = "犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｸ扉ｹ霞ｸｧ犧｢ GPU 犹・ｸ癌ｹ霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ壟ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹・犧謂ｸｶ犧・ｹ≒ｸｪ犧扉ｸ・ｸ歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｸ樅ｸｷ犹霞ｸ吭ｸ説ｸｲ犧吭ｹ≒ｸ伶ｸ・;
+    public static final String IS9v1DpN = "犧癌ｸｷ犹謂ｸｭ犧｡犧ｲ犧｣犹呉ｸ≒ｹ犧≒ｸｭ犧｣犹・;
+    public static final String gkW2pCA = "犧癌ｸｷ犹謂ｸｭ犧｡犧ｲ犧｣犹呉ｸ≒ｹ犧≒ｸｭ犧｣犹・;
+    public static final String DlTIRa = "犧吭ｸｴ犧樅ｸ謂ｸ吭ｹ呉ｹ犧もｹ霞ｸｲ犧籾ｸｶ犧・ｸ｡犧ｲ犧｣犹呉ｸ≒ｹ犧≒ｸｭ犧｣犹呉ｸ吭ｸｵ犹霞ｸ扉ｹ霞ｸｧ犧｢犧癌ｸｷ犹謂ｸｭ犹・ｸ扉ｹ・ marker.key(\"name\")";
+    public static final String I3k2M3 = "犹≒ｸｭ犧・;
+    public static final String h7yR2 = "犧ｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹・;
+    public static final String v2bbm = "犧ｧ犧ｴ犧倨ｸｵ犹・ｸ癌ｹ・;
+    public static final String eK9rF7 = "犧犧ｲ犧ｩ犧ｲ";
+    public static final String f96LEpA = "犹・ｸ癌ｹ霞ｸ犧ｲ犧ｩ犧ｲ犧もｸｭ犧・ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ・;
+    public static final String fTkY3b8 = "犧壟ｸｴ犧･犧扉ｹ呉ｹ犧｡犧ｷ犹謂ｸｭ";
+    public static final String mdb6d = "犧｣犧ｸ犹謂ｸ・;
     public static final String jQ5FNQp = "Android";
     public static final String mJ0Y7QkZ = "GPU";
-    public static final String qpa2lv = "ทราบหลังเปิดโปรเจกต์หนึ่งครั้ง";
-    public static final String CXeYg = "คัดลอกข้อมูลอุปกรณ์";
-    public static final String rwjeq = "คัดลอกแล้ว";
-    public static final String ZzGvp9z = "ส่งรายงานขัดข้องล่าสุด";
-    public static final String P6ghhKX = "Keyflow ปิดโดยไม่คาดคิดในบางครั้ง และรายงานยังอยู่ในโทรศัพท์เครื่องนี้ การส่งรายงานเป็นวิธีเดียวที่จะแก้ปัญหาขัดข้องนั้นได้";
-    public static final String dHE3mJna = "เข้าร่วม Discord ของ Keyflow";
-    public static final String CYlxBT = "ถามคำถาม แชร์งานตัดต่อ และรู้เรื่องอัปเดตก่อนใคร";
-    public static final String Z2qTR3J = "ขนาดอินเทอร์เฟซ";
-    public static final String aAKFOgtZF = "อัตโนมัติ";
-    public static final String OJBakbOE = "คงปุ่มและแผงไว้ที่ขนาดปกติของโทรศัพท์เครื่องนี้ แม้ ความกว้างต่ำสุด (ตัวเลือกนักพัฒนา) หรือขนาดการแสดงผลจะทำให้ทุกอย่างเล็กลง";
-    public static final String V0lNCJI = "เล็กมาก (70%)";
-    public static final String lwpHdgN8 = "เล็ก (85%)";
-    public static final String VXtlSxY1 = "ใหญ่ (115%)";
-    public static final String KZnCc = "ใหญ่มาก (130%)";
-    public static final String oQpyb = "ตาม Android";
-    public static final String CQOy3m = "ใช้ขนาดจากการตั้งค่าการแสดงผลของ Android ตามเดิม";
-    public static final String rUC2C = "ขนาดที่ใช้ (เทียบ Android)";
-    public static final String AfvYCn = "รายงานปัญหา";
-    public static final String abfa99w = "อธิบายสิ่งที่ผิดพลาด ข้อมูลบิลด์และอุปกรณ์ของคุณจะแนบไปโดยอัตโนมัติ ซึ่งมักเป็นสิ่งที่ตัดสินว่าจะหาบั๊กเจอหรือไม่ ไม่มีสิ่งใดจากโปรเจกต์ของคุณถูกรวมไป";
-    public static final String xqv9LS = "สรุปหนึ่งบรรทัด";
-    public static final String nntB6 = "เช่น ข้อความหายไปหลังเพิ่ม Glow";
-    public static final String aVT8UTdKa = "สิ่งที่ผิดพลาด";
-    public static final String qXVWGl = "สิ่งที่คุณคาดหวัง และสิ่งที่เกิดขึ้นจริง";
-    public static final String DbGQX10CH = "สิ่งที่ทำก่อนหน้านั้น (ไม่บังคับ)";
-    public static final String Y2tFac8KB = "ขั้นตอนที่นำไปสู่ปัญหา หากทำซ้ำได้";
-    public static final String OnwhP = "แนบโดยอัตโนมัติ";
-    public static final String D8X9FKl = "ส่ง";
-    public static final String CzTLs = "รายงานปัญหา Keyflow";
+    public static final String qpa2lv = "犧伶ｸ｣犧ｲ犧壟ｸｫ犧･犧ｱ犧・ｹ犧巵ｸｴ犧扉ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸｫ犧吭ｸｶ犹謂ｸ・ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String CXeYg = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｸもｹ霞ｸｭ犧｡犧ｹ犧･犧ｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ・;
+    public static final String rwjeq = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ≒ｸ･犹霞ｸｧ";
+    public static final String ZzGvp9z = "犧ｪ犹謂ｸ・ｸ｣犧ｲ犧｢犧・ｸｲ犧吭ｸもｸｱ犧扉ｸもｹ霞ｸｭ犧・ｸ･犹謂ｸｲ犧ｪ犧ｸ犧・;
+    public static final String P6ghhKX = "Tsuki 犧巵ｸｴ犧扉ｹもｸ扉ｸ｢犹・ｸ｡犹謂ｸ・ｸｲ犧扉ｸ・ｸｴ犧扉ｹ・ｸ吭ｸ壟ｸｲ犧・ｸ・ｸ｣犧ｱ犹霞ｸ・犹≒ｸ･犧ｰ犧｣犧ｲ犧｢犧・ｸｲ犧吭ｸ｢犧ｱ犧・ｸｭ犧｢犧ｹ犹謂ｹ・ｸ吭ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹・犧≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸ｣犧ｲ犧｢犧・ｸｲ犧吭ｹ犧巵ｹ・ｸ吭ｸｧ犧ｴ犧倨ｸｵ犹犧扉ｸｵ犧｢犧ｧ犧伶ｸｵ犹謂ｸ謂ｸｰ犹≒ｸ≒ｹ霞ｸ巵ｸｱ犧財ｸｫ犧ｲ犧もｸｱ犧扉ｸもｹ霞ｸｭ犧・ｸ吭ｸｱ犹霞ｸ吭ｹ・ｸ扉ｹ・;
+    public static final String dHE3mJna = "犹犧もｹ霞ｸｲ犧｣犹謂ｸｧ犧｡ Discord 犧もｸｭ犧・Tsuki";
+    public static final String CYlxBT = "犧籾ｸｲ犧｡犧・ｸｳ犧籾ｸｲ犧｡ 犹≒ｸ癌ｸ｣犹呉ｸ・ｸｲ犧吭ｸ歩ｸｱ犧扉ｸ歩ｹ謂ｸｭ 犹≒ｸ･犧ｰ犧｣犧ｹ犹霞ｹ犧｣犧ｷ犹謂ｸｭ犧・ｸｭ犧ｱ犧巵ｹ犧扉ｸ歩ｸ≒ｹ謂ｸｭ犧吭ｹ・ｸ・ｸ｣";
+    public static final String Z2qTR3J = "犧もｸ吭ｸｲ犧扉ｸｭ犧ｴ犧吭ｹ犧伶ｸｭ犧｣犹呉ｹ犧游ｸ・;
+    public static final String aAKFOgtZF = "犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ";
+    public static final String OJBakbOE = "犧・ｸ・ｸ巵ｸｸ犹謂ｸ｡犹≒ｸ･犧ｰ犹≒ｸ憫ｸ・ｹ・ｸｧ犹霞ｸ伶ｸｵ犹謂ｸもｸ吭ｸｲ犧扉ｸ巵ｸ≒ｸ歩ｸｴ犧もｸｭ犧・ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹・犹≒ｸ｡犹・犧・ｸｧ犧ｲ犧｡犧≒ｸｧ犹霞ｸｲ犧・ｸ歩ｹ謂ｸｳ犧ｪ犧ｸ犧・(犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧≒ｸ吭ｸｱ犧≒ｸ樅ｸｱ犧亭ｸ吭ｸｲ) 犧ｫ犧｣犧ｷ犧ｭ犧もｸ吭ｸｲ犧扉ｸ≒ｸｲ犧｣犹≒ｸｪ犧扉ｸ・ｸ憫ｸ･犧謂ｸｰ犧伶ｸｳ犹・ｸｫ犹霞ｸ伶ｸｸ犧≒ｸｭ犧｢犹謂ｸｲ犧・ｹ犧･犹・ｸ≒ｸ･犧・;
+    public static final String V0lNCJI = "犹犧･犹・ｸ≒ｸ｡犧ｲ犧・(70%)";
+    public static final String lwpHdgN8 = "犹犧･犹・ｸ・(85%)";
+    public static final String VXtlSxY1 = "犹・ｸｫ犧財ｹ・(115%)";
+    public static final String KZnCc = "犹・ｸｫ犧財ｹ謂ｸ｡犧ｲ犧・(130%)";
+    public static final String oQpyb = "犧歩ｸｲ犧｡ Android";
+    public static final String CQOy3m = "犹・ｸ癌ｹ霞ｸもｸ吭ｸｲ犧扉ｸ謂ｸｲ犧≒ｸ≒ｸｲ犧｣犧歩ｸｱ犹霞ｸ・ｸ・ｹ謂ｸｲ犧≒ｸｲ犧｣犹≒ｸｪ犧扉ｸ・ｸ憫ｸ･犧もｸｭ犧・Android 犧歩ｸｲ犧｡犹犧扉ｸｴ犧｡";
+    public static final String rUC2C = "犧もｸ吭ｸｲ犧扉ｸ伶ｸｵ犹謂ｹ・ｸ癌ｹ・(犹犧伶ｸｵ犧｢犧・Android)";
+    public static final String AfvYCn = "犧｣犧ｲ犧｢犧・ｸｲ犧吭ｸ巵ｸｱ犧財ｸｫ犧ｲ";
+    public static final String abfa99w = "犧ｭ犧倨ｸｴ犧壟ｸｲ犧｢犧ｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｸ憫ｸｴ犧扉ｸ樅ｸ･犧ｲ犧・犧もｹ霞ｸｭ犧｡犧ｹ犧･犧壟ｸｴ犧･犧扉ｹ呉ｹ≒ｸ･犧ｰ犧ｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸもｸｭ犧・ｸ・ｸｸ犧内ｸ謂ｸｰ犹≒ｸ吭ｸ壟ｹ・ｸ巵ｹもｸ扉ｸ｢犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ 犧金ｸｶ犹謂ｸ・ｸ｡犧ｱ犧≒ｹ犧巵ｹ・ｸ吭ｸｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｸ歩ｸｱ犧扉ｸｪ犧ｴ犧吭ｸｧ犹謂ｸｲ犧謂ｸｰ犧ｫ犧ｲ犧壟ｸｱ犹癌ｸ≒ｹ犧謂ｸｭ犧ｫ犧｣犧ｷ犧ｭ犹・ｸ｡犹・犹・ｸ｡犹謂ｸ｡犧ｵ犧ｪ犧ｴ犹謂ｸ・ｹ・ｸ扉ｸ謂ｸｲ犧≒ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸもｸｭ犧・ｸ・ｸｸ犧内ｸ籾ｸｹ犧≒ｸ｣犧ｧ犧｡犹・ｸ・;
+    public static final String xqv9LS = "犧ｪ犧｣犧ｸ犧巵ｸｫ犧吭ｸｶ犹謂ｸ・ｸ壟ｸ｣犧｣犧伶ｸｱ犧・;
+    public static final String nntB6 = "犹犧癌ｹ謂ｸ・犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡犧ｫ犧ｲ犧｢犹・ｸ巵ｸｫ犧･犧ｱ犧・ｹ犧樅ｸｴ犹謂ｸ｡ Glow";
+    public static final String aVT8UTdKa = "犧ｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｸ憫ｸｴ犧扉ｸ樅ｸ･犧ｲ犧・;
+    public static final String qXVWGl = "犧ｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｸ・ｸｸ犧内ｸ・ｸｲ犧扉ｸｫ犧ｧ犧ｱ犧・犹≒ｸ･犧ｰ犧ｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｹ犧≒ｸｴ犧扉ｸもｸｶ犹霞ｸ吭ｸ謂ｸ｣犧ｴ犧・;
+    public static final String DbGQX10CH = "犧ｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｸ伶ｸｳ犧≒ｹ謂ｸｭ犧吭ｸｫ犧吭ｹ霞ｸｲ犧吭ｸｱ犹霞ｸ・(犹・ｸ｡犹謂ｸ壟ｸｱ犧・ｸ・ｸｱ犧・";
+    public static final String Y2tFac8KB = "犧もｸｱ犹霞ｸ吭ｸ歩ｸｭ犧吭ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹・ｸ巵ｸｪ犧ｹ犹謂ｸ巵ｸｱ犧財ｸｫ犧ｲ 犧ｫ犧ｲ犧≒ｸ伶ｸｳ犧金ｹ霞ｸｳ犹・ｸ扉ｹ・;
+    public static final String OnwhP = "犹≒ｸ吭ｸ壟ｹもｸ扉ｸ｢犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ";
+    public static final String D8X9FKl = "犧ｪ犹謂ｸ・;
+    public static final String CzTLs = "犧｣犧ｲ犧｢犧・ｸｲ犧吭ｸ巵ｸｱ犧財ｸｫ犧ｲ Tsuki";
     public static final String yRmmncVe = "PRO";
-    public static final String SWovo0uRZ = "Keyflow Pro";
-    public static final String iUuhCJp = "ปลดล็อกทุกเอฟเฟกต์และเครื่องมือ";
-    public static final String xSHCvGQ = "เอฟเฟกต์ Pro ทั้งหมด: Glow, Particles, Chroma Key และอื่นๆ";
-    public static final String u7QQRBvi = "เลเยอร์กล้อง 3D";
-    public static final String MITR2QJIt = "สปีดแรมป์";
-    public static final String Eubmlj9pJ = "ตัวทำให้วิดีโอนิ่ง";
-    public static final String B9GrEyG = "สนับสนุนการพัฒนาอิสระ";
-    public static final String brRiCPTB = "Pro ใช้งานอยู่";
-    public static final String PkewBYc = "ขอบคุณที่สนับสนุน Keyflow ปลดล็อกเอฟเฟกต์และฟีเจอร์ Pro ทั้งหมดแล้ว";
-    public static final String UQmw74 = "จัดการการสมัคร";
-    public static final String d0dAe4g27 = "กู้คืนการซื้อ";
-    public static final String zvF04kB3 = "กู้คืน Pro แล้ว";
-    public static final String kppSbArm = "ไม่มีการสมัคร Keyflow Pro ที่ใช้งานอยู่ในบัญชี Google นี้";
-    public static final String VYA65X = "เชื่อมต่อ Google Play ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง";
-    public static final String xOB9v = "รายสัปดาห์";
-    public static final String pmP4T3 = "รายเดือน";
-    public static final String OfgwsMjT = "รายปี";
-    public static final String JHrN3W = "สัปดาห์";
-    public static final String F0MdPqD = "เดือน";
-    public static final String dJwVW = "ปี";
-    public static final String kKMXOGsie = "คุ้มที่สุด";
-    public static final String vTfV1sc9 = "สมัคร";
-    public static final String mabtIzrE = "รอการชำระเงิน Pro จะปลดล็อกทันทีที่ชำระเงินเสร็จ";
-    public static final String r8XD9sx = "การซื้อไม่สำเร็จ โปรดลองอีกครั้ง";
-    public static final String GNxzq85x = "ยินดีต้อนรับสู่ Keyflow Pro!";
-    public static final String fxCD7W = "ใช้การเรียกเก็บเงินของ Google Play บนอุปกรณ์นี้ไม่ได้ ตรวจสอบว่าติดตั้ง Play Store และลงชื่อเข้าใช้แล้ว";
-    public static final String DKrJny = "โหลดแพ็กเกจการสมัครไม่ได้ในขณะนี้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง";
-    public static final String ilR1z1Z = "ลองอีกครั้ง";
+    public static final String SWovo0uRZ = "Tsuki Pro";
+    public static final String iUuhCJp = "犧巵ｸ･犧扉ｸ･犹・ｸｭ犧≒ｸ伶ｸｸ犧≒ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ呉ｹ≒ｸ･犧ｰ犹犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ｡犧ｷ犧ｭ";
+    public static final String xSHCvGQ = "犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・Pro 犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・ Glow, Particles, Chroma Key 犹≒ｸ･犧ｰ犧ｭ犧ｷ犹謂ｸ吭ｹ・;
+    public static final String u7QQRBvi = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ≒ｸ･犹霞ｸｭ犧・3D";
+    public static final String MITR2QJIt = "犧ｪ犧巵ｸｵ犧扉ｹ≒ｸ｣犧｡犧巵ｹ・;
+    public static final String Eubmlj9pJ = "犧歩ｸｱ犧ｧ犧伶ｸｳ犹・ｸｫ犹霞ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犧吭ｸｴ犹謂ｸ・;
+    public static final String B9GrEyG = "犧ｪ犧吭ｸｱ犧壟ｸｪ犧吭ｸｸ犧吭ｸ≒ｸｲ犧｣犧樅ｸｱ犧亭ｸ吭ｸｲ犧ｭ犧ｴ犧ｪ犧｣犧ｰ";
+    public static final String brRiCPTB = "Pro 犹・ｸ癌ｹ霞ｸ・ｸｲ犧吭ｸｭ犧｢犧ｹ犹・;
+    public static final String PkewBYc = "犧もｸｭ犧壟ｸ・ｸｸ犧内ｸ伶ｸｵ犹謂ｸｪ犧吭ｸｱ犧壟ｸｪ犧吭ｸｸ犧・Tsuki 犧巵ｸ･犧扉ｸ･犹・ｸｭ犧≒ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ呉ｹ≒ｸ･犧ｰ犧游ｸｵ犹犧謂ｸｭ犧｣犹・Pro 犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧扉ｹ≒ｸ･犹霞ｸｧ";
+    public static final String UQmw74 = "犧謂ｸｱ犧扉ｸ≒ｸｲ犧｣犧≒ｸｲ犧｣犧ｪ犧｡犧ｱ犧・ｸ｣";
+    public static final String d0dAe4g27 = "犧≒ｸｹ犹霞ｸ・ｸｷ犧吭ｸ≒ｸｲ犧｣犧金ｸｷ犹霞ｸｭ";
+    public static final String zvF04kB3 = "犧≒ｸｹ犹霞ｸ・ｸｷ犧・Pro 犹≒ｸ･犹霞ｸｧ";
+    public static final String kppSbArm = "犹・ｸ｡犹謂ｸ｡犧ｵ犧≒ｸｲ犧｣犧ｪ犧｡犧ｱ犧・ｸ｣ Tsuki Pro 犧伶ｸｵ犹謂ｹ・ｸ癌ｹ霞ｸ・ｸｲ犧吭ｸｭ犧｢犧ｹ犹謂ｹ・ｸ吭ｸ壟ｸｱ犧財ｸ癌ｸｵ Google 犧吭ｸｵ犹・;
+    public static final String VYA65X = "犹犧癌ｸｷ犹謂ｸｭ犧｡犧歩ｹ謂ｸｭ Google Play 犹・ｸ｡犹謂ｹ・ｸ扉ｹ・犧歩ｸ｣犧ｧ犧謂ｸｪ犧ｭ犧壟ｸ≒ｸｲ犧｣犹犧癌ｸｷ犹謂ｸｭ犧｡犧歩ｹ謂ｸｭ犹≒ｸ･犹霞ｸｧ犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String xOB9v = "犧｣犧ｲ犧｢犧ｪ犧ｱ犧巵ｸ扉ｸｲ犧ｫ犹・;
+    public static final String pmP4T3 = "犧｣犧ｲ犧｢犹犧扉ｸｷ犧ｭ犧・;
+    public static final String OfgwsMjT = "犧｣犧ｲ犧｢犧巵ｸｵ";
+    public static final String JHrN3W = "犧ｪ犧ｱ犧巵ｸ扉ｸｲ犧ｫ犹・;
+    public static final String F0MdPqD = "犹犧扉ｸｷ犧ｭ犧・;
+    public static final String dJwVW = "犧巵ｸｵ";
+    public static final String kKMXOGsie = "犧・ｸｸ犹霞ｸ｡犧伶ｸｵ犹謂ｸｪ犧ｸ犧・;
+    public static final String vTfV1sc9 = "犧ｪ犧｡犧ｱ犧・ｸ｣";
+    public static final String mabtIzrE = "犧｣犧ｭ犧≒ｸｲ犧｣犧癌ｸｳ犧｣犧ｰ犹犧・ｸｴ犧・Pro 犧謂ｸｰ犧巵ｸ･犧扉ｸ･犹・ｸｭ犧≒ｸ伶ｸｱ犧吭ｸ伶ｸｵ犧伶ｸｵ犹謂ｸ癌ｸｳ犧｣犧ｰ犹犧・ｸｴ犧吭ｹ犧ｪ犧｣犹・ｸ・;
+    public static final String r8XD9sx = "犧≒ｸｲ犧｣犧金ｸｷ犹霞ｸｭ犹・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・犹もｸ巵ｸ｣犧扉ｸ･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String GNxzq85x = "犧｢犧ｴ犧吭ｸ扉ｸｵ犧歩ｹ霞ｸｭ犧吭ｸ｣犧ｱ犧壟ｸｪ犧ｹ犹・Tsuki Pro!";
+    public static final String fxCD7W = "犹・ｸ癌ｹ霞ｸ≒ｸｲ犧｣犹犧｣犧ｵ犧｢犧≒ｹ犧≒ｹ・ｸ壟ｹ犧・ｸｴ犧吭ｸもｸｭ犧・Google Play 犧壟ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犧歩ｸ｣犧ｧ犧謂ｸｪ犧ｭ犧壟ｸｧ犹謂ｸｲ犧歩ｸｴ犧扉ｸ歩ｸｱ犹霞ｸ・Play Store 犹≒ｸ･犧ｰ犧･犧・ｸ癌ｸｷ犹謂ｸｭ犹犧もｹ霞ｸｲ犹・ｸ癌ｹ霞ｹ≒ｸ･犹霞ｸｧ";
+    public static final String DKrJny = "犹もｸｫ犧･犧扉ｹ≒ｸ樅ｹ・ｸ≒ｹ犧≒ｸ謂ｸ≒ｸｲ犧｣犧ｪ犧｡犧ｱ犧・ｸ｣犹・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｹ・ｸ吭ｸもｸ内ｸｰ犧吭ｸｵ犹・犧歩ｸ｣犧ｧ犧謂ｸｪ犧ｭ犧壟ｸ≒ｸｲ犧｣犹犧癌ｸｷ犹謂ｸｭ犧｡犧歩ｹ謂ｸｭ犹≒ｸ･犹霞ｸｧ犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String ilR1z1Z = "犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
     public static final String zs92pkwM = Y4rQFLLv(new int[]{17, 63, 35, 60, 54, 53, 45, Token.f144DO, 3696, 3689, 3610, 3651, 3688, 3651, 3695, 3603, 3660, 3683, 3675, 3662, 3691, 3662, 3611, 3649, 3711, 3677, Token.f144DO, 3666, 3692, 3677, 3649, 3711, 3662, 3711, 3613, 3703, 3675, Token.f144DO, 10, 40, 53, Token.f144DO, 3614, 3707, 3602, 3614, 3662, 3603, Token.f144DO, 10, 40, 53, Token.f144DO, 3707, 3695, 3610, 3667, 3652, 3688, 3690, 3609, 3651, 3611, 3703, 3649, 3661, 3688, 3677, 3675, 3688, 3705, 3666, 3688, 3675, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35});
-    public static final String WKGzlHT = "เปิด Google Play";
-    public static final String xHNU6P = "เอฟเฟกต์ Pro ต้องใช้ Keyflow ตัวทางการ";
+    public static final String WKGzlHT = "犹犧巵ｸｴ犧・Google Play";
+    public static final String xHNU6P = "犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・Pro 犧歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・Tsuki 犧歩ｸｱ犧ｧ犧伶ｸｲ犧・ｸ≒ｸｲ犧｣";
     public static final String nwJRr = Y4rQFLLv(new int[]{17, 63, 35, 60, 54, 53, 45, Token.f144DO, 3696, 3689, 3610, 3651, 3688, 3651, 3695, 3603, 3660, 3683, 3675, 3662, 3691, 3662, 3611, 3649, 3711, 3677, 3611, 3711, 3690, 3614, 3707, 3602, 3609, 3664, 3602, 3663, 3691, 3709, 3666, 3688, 3675, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.f144DO, 3610, 3703, 3653, 3610, 3653, 3675, 3663, 3606, Token.f144DO, 10, 40, 53, Token.f144DO, 3666, 3692, 3677, 3614, 3707, 3602, 3611, 3696, 3662, 3677, Token.f144DO, 3611, 3703, 3649, 3661, 3688, 3677, 3675, 3688, 3705, 3663, 3694, 3662, 3663, 3691, 3603, 3677, 3653, 3705, 3695, 3648, 3651, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.f144DO, 3611, 3711, 3690, 3711, 3703, 3677, 3610, 3703, 3653, 3610, 3653, 3675, 3663, 3606, Token.f144DO, 10, 40, 53, Token.f144DO, 3614, 3662, 3603, 3661, 3682, 3675, 3611, 3648, 3648, 3661, 3695, 3602, 3651, 3691, 3602, 3651, 80, 80, 3675, 3688, 3705, 3663, 3694, 3662, 3663, 3691, 3603, 3677, 3663, 3603, 3703, 3677, 3711, 3648, 3696, 3689, 3610, 3651, 3688, 3651, 3695, 3603, 3675, 3602, 3703, 3651, Token.f144DO, 3665, 3692, 3602, 3677, 3666, 3690, 3711, 3648, 3608, 3649, 3705, 3610, 3666, 3675, 3663, 3606, 3609, 3651, 3651, 3691, 3603, 3651, 3662, 3603, 3709, 3704, Token.f144DO, 3648, 3691, 3651, 3661, 3692, 3675, 3611, 3663, 3602, 3711, 3690, 3608, 3649, 3705, 3610, 3666, 3675, 3663, 3606, 3662, 3603, 3709, 3704, Token.f144DO, 8262, 3696, 3602, 3677, 3703, 3703, 3675, 3614, 3653, 3711, 3606, 3608, 3649, 3705, 3610, 3666, 3675, 3663, 3606, 8263, Token.f144DO, 3675, 3602, 3703, 3651});
-    public static final String k9rivCfb = "ไม่ใช่ตอนนี้";
-    public static final String iDnL9k = "ใช้งานอยู่";
-    public static final String dY7ONH = "ปลดล็อกเอฟเฟกต์ Pro กล้อง และสปีดแรมป์ทั้งหมด";
-    public static final String UmR2BZ = "โปรเจกต์นี้ใช้ฟีเจอร์ Pro";
-    public static final String qrcXwAQp = "ทุกอย่างใช้งานได้ในตัวแก้ไข แต่การส่งออกต้องใช้ Keyflow Pro";
-    public static final String cs0u1pGu1 = "ยืนยัน Pro ของคุณไม่ได้";
-    public static final String VYE07zCf = "Keyflow ยืนยันการสมัครของคุณกับ Google Play ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง";
-    public static final String hmT0cRsn = "ปลดล็อก Pro เพื่อส่งออก";
-    public static final String KnBfO = "กล้อง";
-    public static final String UsdDl = "สปีดแรมป์";
-    public static final String knBULd74 = "ตัวทำให้นิ่ง";
+    public static final String k9rivCfb = "犹・ｸ｡犹謂ｹ・ｸ癌ｹ謂ｸ歩ｸｭ犧吭ｸ吭ｸｵ犹・;
+    public static final String iDnL9k = "犹・ｸ癌ｹ霞ｸ・ｸｲ犧吭ｸｭ犧｢犧ｹ犹・;
+    public static final String dY7ONH = "犧巵ｸ･犧扉ｸ･犹・ｸｭ犧≒ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・Pro 犧≒ｸ･犹霞ｸｭ犧・犹≒ｸ･犧ｰ犧ｪ犧巵ｸｵ犧扉ｹ≒ｸ｣犧｡犧巵ｹ呉ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String UmR2BZ = "犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸ吭ｸｵ犹霞ｹ・ｸ癌ｹ霞ｸ游ｸｵ犹犧謂ｸｭ犧｣犹・Pro";
+    public static final String qrcXwAQp = "犧伶ｸｸ犧≒ｸｭ犧｢犹謂ｸｲ犧・ｹ・ｸ癌ｹ霞ｸ・ｸｲ犧吭ｹ・ｸ扉ｹ霞ｹ・ｸ吭ｸ歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸ・犹≒ｸ歩ｹ謂ｸ≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・Tsuki Pro";
+    public static final String cs0u1pGu1 = "犧｢犧ｷ犧吭ｸ｢犧ｱ犧・Pro 犧もｸｭ犧・ｸ・ｸｸ犧内ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String VYE07zCf = "Tsuki 犧｢犧ｷ犧吭ｸ｢犧ｱ犧吭ｸ≒ｸｲ犧｣犧ｪ犧｡犧ｱ犧・ｸ｣犧もｸｭ犧・ｸ・ｸｸ犧内ｸ≒ｸｱ犧・Google Play 犹・ｸ｡犹謂ｹ・ｸ扉ｹ・犧歩ｸ｣犧ｧ犧謂ｸｪ犧ｭ犧壟ｸ≒ｸｲ犧｣犹犧癌ｸｷ犹謂ｸｭ犧｡犧歩ｹ謂ｸｭ犹≒ｸ･犹霞ｸｧ犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String hmT0cRsn = "犧巵ｸ･犧扉ｸ･犹・ｸｭ犧・Pro 犹犧樅ｸｷ犹謂ｸｭ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧・;
+    public static final String KnBfO = "犧≒ｸ･犹霞ｸｭ犧・;
+    public static final String UsdDl = "犧ｪ犧巵ｸｵ犧扉ｹ≒ｸ｣犧｡犧巵ｹ・;
+    public static final String knBULd74 = "犧歩ｸｱ犧ｧ犧伶ｸｳ犹・ｸｫ犹霞ｸ吭ｸｴ犹謂ｸ・;
     public static final String bQsic6 = "Roto Brush";
-    public static final String YaCQAHPC = "ความเร็วที่เปลี่ยนตามเวลา (แรมป์) ต้องใช้ Pro ในการส่งออก ความเร็วคงที่ใช้ฟรี";
-    public static final String Au3hwFUl8 = "หรือนำออกเพื่อส่งออกฟรี คุณยังดูโฆษณาสั้นๆ ที่หน้าส่งออกเพื่อส่งออกได้หนึ่งครั้ง";
-    public static final String Ud7FOmK = "เข้าใจแล้ว";
-    public static final String EzB2z = "ไม่ต้องแสดงอีก";
-    public static final String zlU84Yv = "กำลังโหลดโฆษณา…";
-    public static final String ndwugv5d = "วันนี้ส่งออกด้วยโฆษณาครบแล้ว ลองใหม่พรุ่งนี้ หรือใช้ Pro";
-    public static final String vUcOKr = "ขณะนี้ไม่มีโฆษณา เนื่องจากโฆษณาถูกจำกัดชั่วคราว แตะอีกครั้ง หากยังไม่มีโฆษณา การส่งออกจะปลดล็อกโดยไม่ต้องดูโฆษณา";
-    public static final String qwtWiNX = "ปิดโฆษณาก่อนจบ จึงไม่ได้ปลดล็อกการส่งออก";
-    public static final String xaGF33ZL = "ตัวเลือกความเป็นส่วนตัวของโฆษณา";
-    public static final String jJYkNcD = "เปลี่ยนวิธีที่โฆษณาส่งออกใช้ข้อมูลของคุณ";
-    public static final String i0xLLSmeV = "โปรไฟล์";
-    public static final String hAKD4YNtH = "ฟรี";
-    public static final String O95VA2YRY = "แพ็กเกจฟรี";
-    public static final String YhnlD = "เอฟเฟกต์ Pro กล้อง และสปีดแรมป์ใช้ได้ในตัวแก้ไข แต่การส่งออกต้องใช้ Keyflow Pro";
-    public static final String xggp5 = "การสมัคร";
-    public static final String HxfeV = "สถานะ";
-    public static final String Vx3tbBBaR = "ยังไม่ได้สมัคร";
-    public static final String wle3RIFd = "รอการชำระเงิน";
-    public static final String GWHEhs8x = "การต่ออายุ";
-    public static final String zIrTe = "ต่ออายุอัตโนมัติ";
-    public static final String de7EoyJjq = "ยกเลิกแล้ว · ใช้ Pro ได้จนสิ้นรอบ";
-    public static final String ibFvTM = "ตั้งแต่";
-    public static final String p0AC7 = "รหัสคำสั่งซื้อ";
-    public static final String hLzUM = "ตรวจกับ Google Play";
-    public static final String SREosBPU3 = "ยังไม่เคย";
-    public static final String DsV1b = "อัปเกรดเป็น Pro";
-    public static final String qn7s9G = "รีเฟรชสถานะ";
-    public static final String Q5K9j2MhL = "สิ่งที่ Pro ปลดล็อก";
-    public static final String cgqG9 = "ปลดล็อกแล้ว";
-    public static final String ilanp = "ต้องใช้ Pro เพื่อส่งออก";
-    public static final String LS2lZonX = "แทร็กกิ้ง";
-    public static final String KDTYvFGP = "วิเคราะห์ฟุตเทจและสร้างกล้อง 3D ที่เคลื่อนที่เหมือนกล้องจริง ได้ผลดีที่สุดเมื่อกล้องเคลื่อนไปด้านข้างผ่านฉากที่นิ่ง";
-    public static final String yKzICv9tX = "แทร็กกล้อง";
-    public static final String Uh8mXh3Y = "แทร็กอีกครั้ง";
-    public static final String VOJbUaEdM = "ยกเลิก";
-    public static final String xHxmWv2R = " · แพนขาตั้ง";
-    public static final String zLI4fV = "แตะจุดแทร็กที่ต้องการวางเลเยอร์ใหม่";
-    public static final String eNaADAB = "สร้างเลเยอร์ 3D บนเป้าหมาย:";
-    public static final String wGv8e = "ข้อความ";
-    public static final String bFhmAs4TF = "โซลิด";
-    public static final String mN2S8r5E8 = "นัลล์";
-    public static final String i2jku9G = "ขนาดเป้าหมาย";
-    public static final String mfpnsH1J = "กล้องแทร็กเกอร์ 3D";
-    public static final String Baz7OvVG = "สร้างกล้อง 3D แล้ว แตะจุดแทร็กเพื่อเพิ่มเลเยอร์";
-    public static final String cwCQ3M = "จังหวะเวลาของคลิปเปลี่ยนหลังการแทร็ก (ความเร็ว, time remap หรือการตัด) — กล้องไม่ตรงแล้ว";
-    public static final String BU6QCgHd = "ปรับกล้องใหม่";
-    public static final String DI7PshGiJ = "ปรับกล้องให้ตรงกับเวลาใหม่แล้ว";
-    public static final String QeEe75E3 = "รายละเอียดไม่พอที่จะแทร็ก ใช้ฟุตเทจที่มีพื้นผิวมากและเบลอน้อยกว่านี้";
-    public static final String Yr1fmu = "แก้กล้องไม่ได้ กล้องต้องเคลื่อนที่ (ไม่ใช่แค่ซูม) ผ่านฉากที่อยู่นิ่ง";
-    public static final String f9ngf = "จัดวิดีโอให้อยู่กลางเฟรมก่อนแทร็ก (จัดแนว → กึ่งกลาง)";
-    public static final String iQ4f0Yv = "วิดีโอถูกยืด ตั้งสเกล X และ Y ให้เท่ากันก่อนแทร็ก";
-    public static final String rwRjel = "เลเยอร์วิดีโอเคลื่อนที่อยู่ ลบแอนิเมชันตำแหน่ง สเกล และการหมุนออกก่อนแทร็ก";
-    public static final String YdqlSklH5 = "ปิดสวิตช์ 3D ของวิดีโอ เพราะฟุตเทจคือสิ่งที่ใช้แก้กล้อง";
-    public static final String vG0TgZt = "การแทร็ก 3D อ่านวิดีโอนี้บนอุปกรณ์นี้ไม่ได้";
-    public static final String Ddy3Owkg = "แทร็กไม่สำเร็จ";
-    public static final String Cby0QUZ = "ลบจุด";
-    public static final String SlUSlF5 = "ระบายทับจุดที่ไม่ใช่ส่วนของฉากนิ่ง เช่น คน รถ เงาสะท้อน แตะจุดเพื่อสลับ";
-    public static final String rh5wJ = "ตั้งเป็นพื้น";
-    public static final String zEzLgXWXs = "ตั้งพื้นแล้ว การย้าย X หรือ Z จะเลื่อนไปตามพื้น";
-    public static final String tsNjAW75 = " · ตั้งพื้นแล้ว";
-    public static final String ATeIoEz = "ตัวทำให้นิ่ง";
-    public static final String bcFS3sd = "กล้อง 3D";
-    public static final String sLftYO = "ทำให้ภาพสั่นจากการถือกล้องนุ่มนวลขึ้น วิเคราะห์ฟุตเทจเพียงครั้งเดียว จากนั้นทุกการตั้งค่าด้านล่างจะอัปเดตตัวอย่างทันที";
-    public static final String tq1BRfOLJ = "ทำให้นิ่ง";
-    public static final String SeEEn4uU = "ทำให้นิ่งแล้ว · แสดงขอบ";
-    public static final String KrR7VsEwm = "ปิดตัวทำให้นิ่ง";
-    public static final String B8CclnT5 = "คลิปนี้มีแทร็กกล้อง 3D ด้วย กล้องจะนิ่งตามไปด้วย เลเยอร์ที่วางไว้จึงยังติดกับฟุตเทจ";
-    public static final String WBG7H = "ผลลัพธ์";
-    public static final String Ik2cBn = "การเคลื่อนไหวนุ่มนวล";
-    public static final String hwtiy2jFx = "ไม่เคลื่อนไหว";
-    public static final String NslaacaoU = "ความนุ่มนวล";
-    public static final String R6EdoVk = "วิธี";
-    public static final String J92e0 = "ตำแหน่ง";
-    public static final String qzAK4 = "ตำแหน่ง · สเกล · หมุน";
-    public static final String MAEOR1cP = "การจัดเฟรม";
-    public static final String yDcn75H1 = "ครอปและสเกลอัตโนมัติ";
-    public static final String sqfTN7h = "แสดงขอบ";
-    public static final String VRAtBMqJ = "ขยับวิดีโอ";
-    public static final String SrCp1ZDS = "วิดีโอทั้งภาพขยับเพื่อหักล้างการสั่น ไม่มีส่วนใดถูกตัดหรือซูม อาจเห็นแคนวาสรอบ ๆ";
-    public static final String CBKM0r = "ทำให้นิ่งแล้ว · วิดีโอขยับ";
-    public static final String BD3Vg = "แสดงจุดติดตาม";
-    public static final String ol2rVLL = "สีเขียว: จุดที่ติดตาม · สีเทา: ถูกละเว้น (เคลื่อนที่เอง)";
-    public static final String DQzGl = "สเกลสูงสุด";
-    public static final String RgbJj = "วิเคราะห์ใหม่";
-    public static final String La7z4 = "นำออก";
-    public static final String P8d6JZ = "เป้าหมาย";
-    public static final String h4xgEb = "ทั้งเฟรม";
-    public static final String Is71g = "วัตถุ";
-    public static final String QQiOq43Tg = "ลากกรอบไปที่วัตถุที่ต้องการล็อก ลากมุมเพื่อปรับขนาด วัตถุจะอยู่ที่ตำแหน่งเดิมในเฟรมนี้";
-    public static final String adWAG = "ล็อกวัตถุ";
-    public static final String E3McfIvY5 = "เลือกวัตถุใหม่";
-    public static final String QNnVU8 = "เลื่อนหัวอ่านเข้าไปในคลิปเพื่อวางกรอบ";
-    public static final String HniPpUVAw = "เลือกวัตถุ";
-    public static final String PQh0UtMVR = "วางกรอบบนวัตถุเพื่อล็อก การกันสั่นปัจจุบันยังใช้อยู่จนกว่าจะล็อก";
-    public static final String Pm93M = "วิเคราะห์ทั้งเฟรมอีกครั้งแทนวัตถุ";
-    public static final String ZGHxGw = "แปลงเป็นคีย์เฟรม";
-    public static final String c1RDac = "แปลงเป็นคีย์เฟรมแล้ว";
-    public static final String MlITu3Std = "การเคลื่อนไหวของตัวกันสั่นอยู่ในคีย์เฟรมตำแหน่ง สเกล และการหมุนแล้ว กดคืนค่าเพื่อแก้การตั้งค่าอีกครั้ง";
-    public static final String xNkxVAt = "คืนค่าตัวกันสั่น";
-    public static final String TBLtd = "แปลงตัวกันสั่นเป็นคีย์เฟรมแล้ว";
-    public static final String px7MTZ = "คืนค่าตัวกันสั่นแล้ว";
-    public static final String PjvLP5zd = "อ่านวิดีโอนี้บนอุปกรณ์นี้ไม่ได้";
-    public static final String BBEOTEU = "อีซ";
-    public static final String gCTHDpC = "ค่า";
-    public static final String KXzxTojGs = "ความเร็ว";
-    public static final String vmERt = "เบซิเยร์";
-    public static final String i8tsV = "ยืดหยุ่น";
-    public static final String C1U6j0z = "เด้ง";
-    public static final String thpXMJrvj = "คลื่น";
-    public static final String bEtTS7u5R = "ขั้นบันได";
-    public static final String iC5jDL = "ชนิดเส้นโค้ง";
-    public static final String JixDtWZg8 = "การแกว่ง";
-    public static final String wpy6DFd = "การเด้ง";
-    public static final String wmZ4U = "คลื่น";
-    public static final String oo0TDXyig = "ขั้น";
-    public static final String mvyHz1wj = "ปิด";
-    public static final String ax73ys6 = "กลับด้าน";
-    public static final String QE3ZRjl7 = "คัดลอกเส้นโค้ง";
-    public static final String aL3qecnNs = "วางเส้นโค้ง";
-    public static final String Bz2LOT = "รีเซ็ตเส้นโค้งเป็นเชิงเส้น";
-    public static final String CEZkj = "บันทึกเป็นพรีเซ็ต";
-    public static final String EcTE43QjJ = "บันทึกพรีเซ็ตแล้ว";
-    public static final String BgB5JR2b = "ล่าสุด";
-    public static final String xpLKS = "ใช้กับทุกช่วง";
-    public static final String mGvT2NJD = "ปักหมุดไว้บนสุด";
-    public static final String skrR3dy5 = "เลิกปัก";
-    public static final String wIIV3aQIC = "ลบพรีเซ็ต";
-    public static final String XwahAdC0s = "พรีเซ็ตในตัว";
-    public static final String Pn6a3 = "ค่าเดียวกันทั้งสองคีย์ ปรับได้เฉพาะจังหวะเวลา";
-    public static final String sKmvvSY = "ปรับรูปเส้นโค้งนี้ในแท็บอีซ";
-    public static final String gc1LjEOa = "4x+ · ตัวอย่างหนัก";
-    public static final String G2jUC = "พอดีมุมมอง";
-    public static final String Lf26X = "แก้ไข 3D";
-    public static final String MJwbab = "นิ้วเดียวเพื่อหมุนมุมมอง · สองนิ้วเพื่อเลื่อนและบีบ · แตะสองครั้งที่โมเดลเพื่อโฟกัสตรงนั้น";
-    public static final String I0LX3UEG = "กำลังโหลดโมเดล…";
-    public static final String XWfOImR2 = "ทั้งโมเดล";
-    public static final String qiFQK2 = "แตะส่วนหนึ่งของโมเดลเพื่อเปลี่ยนเฉพาะส่วนนั้น";
-    public static final String bBYynVQU0 = "แตะส่วนอื่น หรือพื้นที่ว่างเพื่อเลือกทั้งโมเดล";
-    public static final String NsycAc6 = "ลักษณะ";
-    public static final String iKXk9O = "ความเงา";
-    public static final String lrvR59urb = "เลือกส่วนหนึ่งเพื่อเปลี่ยนสีและแสงเรือง";
-    public static final String FVaFT = "เลิกทำการเปลี่ยนแปลง";
-    public static final String Tl0IEzVd = "เลิกทำการเปลี่ยนแปลงทั้งหมด";
-    public static final String f2he3NDMX = "โหลดโมเดลนี้ที่นี่ไม่ได้ ไฟล์อาจหายไป หรือโทรศัพท์หน่วยความจำไม่พอ";
-    public static final String CVrfXF = "ตัวเลือกเหล่านี้เปลี่ยนเฉพาะวิธีมองโมเดลที่นี่ ไม่เปลี่ยนโปรเจกต์ ตำแหน่งคือจุดที่มุมมองหมุนรอบ และการซูมจะเคลื่อนเข้าหาจุดนั้น";
-    public static final String XIdXy = "หมุน";
-    public static final String J0dJW11v = "เอียง";
-    public static final String T1dbH1PhV = "ซูม";
-    public static final String AvxT7 = "เลนส์";
-    public static final String MlwePZr = "ตำแหน่ง X";
-    public static final String fEP3A = "ตำแหน่ง Y";
-    public static final String U9NDJ = "ตำแหน่ง Z";
-    public static final String yKqBu = "ซ่อนแผง";
-    public static final String QtK94 = "ซ่อนกระดูก";
-    public static final String V48VRQ = "แสดงกระดูก";
-    public static final String F8QnQ = "ตาราง";
-    public static final String oxMdjwE = "เอกซเรย์";
-    public static final String BbCaqb = "แสดงแผง";
-    public static final String PbssQT = "รีเซ็ตมุมมอง";
-    public static final String mKkdeh1n = "ขั้นสูง";
-    public static final String hSbmOOYpS = "ตัวอย่างกลางๆ · คงพื้นผิว สี และแอนิเมชันของคุณไว้";
-    public static final String skHLVV3N = "คำนวณโดยนิพจน์ · แก้ไขจากไทม์ไลน์";
-    public static final String PoYmn8 = "ไม่ได้บันทึกไว้สำหรับการนำเข้านี้";
-    public static final String o46sS24v = "โมเดลนิ่ง";
-    public static final String yQ9WjVhx = "ต้นฉบับ";
-    public static final String l5elqu = "สามเหลี่ยม";
-    public static final String EK0fh = "พื้นผิว";
-    public static final String Nx6I69Okh = "ท่าทาง";
-    public static final String puctOas = "เชเดอร์";
-    public static final String v6O74 = "สี";
-    public static final String yAUw8y4 = "แสงเรือง";
-    public static final String twUyv = "ในโปรเจกต์ เมื่อโมเดลหมุน แสง…";
-    public static final String mIcXH = "เงา";
-    public static final String WcJQ8TJs = "พื้นรับเงา";
-    public static final String SgbvQYz = "ความเข้มเงา";
-    public static final String GyIhdqP = "ความนุ่มเงา";
-    public static final String ZgRwyff = "ระยะพื้น";
-    public static final String eIQ1zDi = "สี";
-    public static final String ktvBo0L = "ทิศทาง";
-    public static final String TxtvkB = "แอซิมัท";
-    public static final String Ionr5 = "มุมเงย";
-    public static final String SMMcYUt = "แสงมีผลกับลุค Realistic และ Toon";
-    public static final String Q2clnpx = "ลากจุดเพื่อย้ายแสงนั้น จุดสว่างบนลูกบอลคือไฮไลต์ของแสง";
-    public static final String K802TLKgl = "ด้านหน้า";
-    public static final String AJsUy = "ด้านหลัง";
-    public static final String Hn9f5 = "เกี่ยวกับโมเดลนี้";
-    public static final String XrnXK = "โมเดลนี้ไม่มีแอนิเมชันในตัว";
-    public static final String gtp81z = "ท่านิ่ง";
-    public static final String K7J2i7 = "เลือกคลิปเพื่อเล่นแอนิเมชันในตัวของโมเดล";
-    public static final String Lr9cY = "เล่น";
-    public static final String BpOIqxlg = "หยุด";
-    public static final String A8piLJ = "วนซ้ำ";
-    public static final String nDfyRj = "ความเร็ว";
-    public static final String M3FHZtEgl = "เริ่มตรงนี้";
-    public static final String ubASm = "คลิปเล่นตามเวลาของเลเยอร์เอง ทั้งในตัวแก้ไข การเรนเดอร์ล่วงหน้า และการส่งออก";
-    public static final String qeHVffBS = "ความเร็วและจุดเริ่มตอนนี้เป็นไปตามคีย์เฟรมรีแมปเวลาของเลเยอร์นี้ (แผงความเร็วบนไทม์ไลน์หลัก) การวนซ้ำยังมีผล";
-    public static final String V1Nyfy8 = "โหลดโมเดล 3D ไม่สำเร็จ ลองโหลดอีกครั้งหรือตรวจสอบไฟล์";
-    public static final String xLGVs = "แก้ไขตาราง";
-    public static final String sWTgFpF = "นำเข้า CSV";
-    public static final String cuxJalo = "คลิปบอร์ดไม่มีตารางให้วาง";
-    public static final String q1Kn5 = "อ่านตารางจากไฟล์นั้นไม่ได้";
-    public static final String nk5V1 = "ตารางใหญ่เกินไป — ไม่เกิน 256 KB";
-    public static final String Vmx5y = "แถวแรก = ชื่อคอลัมน์";
-    public static final String AolgDABUP = "คอลัมน์";
-    public static final String aAzyXjY = "เพิ่มคอลัมน์";
-    public static final String mR9lCDKMT = "ลบคอลัมน์";
-    public static final String TI6MlN7X = "เพิ่มแถว";
-    public static final String Ovbds = "ลบแถว";
-    public static final String Vua6fIbB0 = "ปิด";
-    public static final String gppYSf8ze = "ลิงก์และพฤติกรรม…";
-    public static final String zGimHmR = "ลิงก์";
-    public static final String r8HydocZN = "นอยส์";
-    public static final String tYwiBV = "แกว่ง";
-    public static final String QdcaHa69 = "วนคีย์เฟรม";
-    public static final String jPKe5h = "เป็นขั้น";
-    public static final String wReBNmU = "เพิ่มการ์ดด้านล่าง: ลิงก์จะขับคุณสมบัตินี้จากเลเยอร์อื่น การ์ดอื่นใส่การเคลื่อนไหว การ์ดทำงานจากบนลงล่าง";
-    public static final String MBoqIHG = "คุณสมบัตินี้มีโค้ดที่เขียนเองอยู่แล้ว การเพิ่มการ์ดจะแทนที่โค้ดนั้น";
-    public static final String BLW58Hib = "แสดงโค้ด";
-    public static final String YhNIBo = "ซ่อนโค้ด";
-    public static final String tWCCspag = "ตัวแก้ไขโค้ด";
-    public static final String k82znm5Q = "แปลงเป็นนิพจน์";
-    public static final String lCm5r = "เสร็จ";
-    public static final String UFqkv = "ลิงก์กับเลเยอร์ไหน?";
-    public static final String IpnRs = "คุณสมบัติไหน?";
-    public static final String R3HqM = "(เลเยอร์นี้)";
-    public static final String B2Xz6HPY = "ไม่พบเลเยอร์";
-    public static final String OdnpPXyg = "แทนที่";
-    public static final String x83PT3c = "บวกเพิ่ม";
-    public static final String mDBDhw = "แกน";
-    public static final String ruTIIP = "ทั้งหมด";
-    public static final String Wr9bod = "แมปช่วงค่า";
-    public static final String b3DvlD2IU = "จำกัดค่า";
-    public static final String ntTgPntK = "อินพุตจาก";
-    public static final String n9O0k = "อินพุตถึง";
-    public static final String ezIpL = "เอาต์พุตจาก";
-    public static final String FZAHrWL = "เอาต์พุตถึง";
-    public static final String qO6lvfHF = "คูณ";
-    public static final String xyWye = "ชดเชย";
-    public static final String ViD5PPkmk = "หน่วง (วินาที)";
-    public static final String I52ap = "ปริมาณ";
-    public static final String lRjxkm = "ความเร็ว (Hz)";
-    public static final String dK8NK = "ซีด";
-    public static final String rr9b1UDe = "เฟส (°)";
-    public static final String YRIYBg9M7 = "วนซ้ำ";
-    public static final String DLvq4 = "ไปกลับ";
-    public static final String DnaEf = "ซ้อนต่อ";
-    public static final String gewAgjjDL = "ไปต่อ";
-    public static final String ahiS5aTd = "ขั้น / วินาที";
-    public static final String lILWD = "ตำแหน่ง (ทั้งหมด)";
-    public static final String yH1Tibe = "สเกล (ทั้งสองแกน)";
-    public static final String PPBph5 = "เลื่อนขึ้น";
-    public static final String jI7E8j0kt = "ลบการ์ด";
-    public static final String u8iKB1q = "เปิดหรือปิดการ์ด";
-    public static final String rUsYl = "เพิ่มการ์ด";
-    public static final String gHgwQX4 = "โหมด";
-    public static final String UX4QT = "แหล่งที่มา";
-    public static final String mnhdeYF = "ขับจากคุณสมบัติอื่นหรือสไลเดอร์";
-    public static final String FKbd3xY = "สั่นแบบสุ่ม";
-    public static final String p08muzCW = "แกว่งไปมา";
-    public static final String QyROnT = "วนคีย์เฟรมซ้ำ";
-    public static final String YYlOdBqV = "ขยับเป็นขั้น";
-    public static final String DqirW = "เลือก";
-    public static final String iXuPi = "เลือกจากเลเยอร์ไหน?";
-    public static final String aX95f = "ทรานส์ฟอร์ม";
-    public static final String ioKTpZ = "สเกล";
-    public static final String AnNgxL = "จุดหมุน";
-    public static final String NMgNnpiEw = "ตัวควบคุม";
-    public static final String VeU8L = "เพิ่มตัวควบคุมแบบไหน?";
-    public static final String Nr4zlJD4 = "พรีเซ็ต";
-    public static final String tEOHHpp = "เลือกหนึ่งเลเยอร์เพื่อบันทึกเป็นพรีเซ็ต";
-    public static final String W9lws = "เลเยอร์เสียงไม่มีอะไรให้บันทึกเป็นพรีเซ็ต";
-    public static final String h2fRkSbJ = "บันทึกพรีเซ็ต";
-    public static final String BoLccl = "ชื่อพรีเซ็ต";
-    public static final String xGB1Pgx = "บันทึกพรีเซ็ต";
-    public static final String p4n5oRHB = "บันทึกพรีเซ็ตไม่ได้";
-    public static final String uAph957O = "อ่านพรีเซ็ตของคุณไม่ได้ จึงไม่มีการเปลี่ยนแปลงใด ๆ รีสตาร์ต Keyflow แล้วลองอีกครั้ง";
-    public static final String j1o6b = "พรีเซ็ต";
-    public static final String IA2DUy = "นำเข้า";
-    public static final String SIymU = "ยังไม่มีพรีเซ็ต เลือกเลเยอร์ แล้วไปที่ Layers › พรีเซ็ต เพื่อบันทึก";
-    public static final String tY7m5zs = "คงที่";
-    public static final String hPGHGLCb = "เอกซ์เพรสชัน";
-    public static final String kkmNj4q = "เพิ่มเติม";
-    public static final String m3vXUA3D = "อัปเดตจากเลเยอร์";
-    public static final String Cib9uFq = "แชร์…";
-    public static final String zhic5 = "เปลี่ยนชื่อพรีเซ็ต";
-    public static final String C43Scbnp = "เลือกเลเยอร์ก่อน";
-    public static final String rYUmK0mzt = "แชร์พรีเซ็ต";
-    public static final String EW2ye2cOl = "เลือกอย่างน้อยหนึ่งรายการ ทั้งหมดจะส่งเป็นไฟล์เล็กไฟล์เดียว";
-    public static final String Occ3s = "ชื่อแพ็ก";
-    public static final String QbdNPN = "บันทึกลงเครื่อง";
-    public static final String vaAlQLFWD = "แชร์ไฟล์ไม่ได้";
-    public static final String w0hAi = "ในไฟล์นี้";
-    public static final String ajxYnc8 = "เอฟเฟกต์ Pro เล่นได้ในตัวแก้ไข การส่งออกต้องใช้ Pro";
-    public static final String u6dVVfDh7 = "ไฟล์นี้ไม่ใช่ไฟล์พรีเซ็ตของ Keyflow";
-    public static final String g8qYjP = "ไฟล์พรีเซ็ตนี้สร้างด้วย Keyflow เวอร์ชันใหม่กว่า อัปเดตแอปเพื่อเปิด";
-    public static final String JcKZFJQve = "ไฟล์นี้ใหญ่เกินกว่าจะเป็นไฟล์พรีเซ็ต";
-    public static final String E6RLb2C = "ไฟล์พรีเซ็ตนี้เสียหายและอ่านไม่ได้";
-    public static final String y3HHov = "อยู่ด้านหน้า";
-    public static final String PBLX9 = "ระยะ";
-    public static final String tghk91g58 = "ตรงที่ภาพซ้อนทับกันเอง บริเวณรอบหมุด Front จะวาดไว้ด้านบน ค่าต่ำกว่า 0 จะส่งไปไว้ด้านหลัง ระยะวัดไปตามแนวภาพ";
-    public static final String i0XyEa = "บันทึก";
-    public static final String UvmACzv = "ความเร็ว";
-    public static final String PltOS = "ความนุ่มนวล";
-    public static final String dh902MtP9 = "กดหมุดค้างแล้วลาก: หัวเล่นจะวิ่งและการเคลื่อนไหวจะกลายเป็นคีย์ สองนิ้วเพื่อยกเลิก";
-    public static final String M0vJUkky = "Null ที่หมุด";
-    public static final String Mcml6r = "ผูกกับ Null";
-    public static final String YHKDZ = "ไม่ผูก";
-    public static final String m7Td3MS0 = "ยังไม่มีเลเยอร์ Null";
-    public static final String KRcImUyU = "พารามิเตอร์";
-    public static final String RrZNvaJgJ = "พารามิเตอร์";
-    public static final String xTirdsCZF = "ตั้งรูปทรง";
+    public static final String YaCQAHPC = "犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ犧伶ｸｵ犹謂ｹ犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸ歩ｸｲ犧｡犹犧ｧ犧･犧ｲ (犹≒ｸ｣犧｡犧巵ｹ・ 犧歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・Pro 犹・ｸ吭ｸ≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧・犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ犧・ｸ・ｸ伶ｸｵ犹謂ｹ・ｸ癌ｹ霞ｸ游ｸ｣犧ｵ";
+    public static final String Au3hwFUl8 = "犧ｫ犧｣犧ｷ犧ｭ犧吭ｸｳ犧ｭ犧ｭ犧≒ｹ犧樅ｸｷ犹謂ｸｭ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ游ｸ｣犧ｵ 犧・ｸｸ犧内ｸ｢犧ｱ犧・ｸ扉ｸｹ犹もｸ・ｸｩ犧内ｸｲ犧ｪ犧ｱ犹霞ｸ吭ｹ・犧伶ｸｵ犹謂ｸｫ犧吭ｹ霞ｸｲ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹ犧樅ｸｷ犹謂ｸｭ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹ・ｸ扉ｹ霞ｸｫ犧吭ｸｶ犹謂ｸ・ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String Ud7FOmK = "犹犧もｹ霞ｸｲ犹・ｸ謂ｹ≒ｸ･犹霞ｸｧ";
+    public static final String EzB2z = "犹・ｸ｡犹謂ｸ歩ｹ霞ｸｭ犧・ｹ≒ｸｪ犧扉ｸ・ｸｭ犧ｵ犧・;
+    public static final String zlU84Yv = "犧≒ｸｳ犧･犧ｱ犧・ｹもｸｫ犧･犧扉ｹもｸ・ｸｩ犧内ｸｲ窶ｦ";
+    public static final String ndwugv5d = "犧ｧ犧ｱ犧吭ｸ吭ｸｵ犹霞ｸｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ扉ｹ霞ｸｧ犧｢犹もｸ・ｸｩ犧内ｸｲ犧・ｸ｣犧壟ｹ≒ｸ･犹霞ｸｧ 犧･犧ｭ犧・ｹ・ｸｫ犧｡犹謂ｸ樅ｸ｣犧ｸ犹謂ｸ・ｸ吭ｸｵ犹・犧ｫ犧｣犧ｷ犧ｭ犹・ｸ癌ｹ・Pro";
+    public static final String vUcOKr = "犧もｸ内ｸｰ犧吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ｡犧ｵ犹もｸ・ｸｩ犧内ｸｲ 犹犧吭ｸｷ犹謂ｸｭ犧・ｸ謂ｸｲ犧≒ｹもｸ・ｸｩ犧内ｸｲ犧籾ｸｹ犧≒ｸ謂ｸｳ犧≒ｸｱ犧扉ｸ癌ｸｱ犹謂ｸｧ犧・ｸ｣犧ｲ犧ｧ 犹≒ｸ歩ｸｰ犧ｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・犧ｫ犧ｲ犧≒ｸ｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｡犧ｵ犹もｸ・ｸｩ犧内ｸｲ 犧≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ謂ｸｰ犧巵ｸ･犧扉ｸ･犹・ｸｭ犧≒ｹもｸ扉ｸ｢犹・ｸ｡犹謂ｸ歩ｹ霞ｸｭ犧・ｸ扉ｸｹ犹もｸ・ｸｩ犧内ｸｲ";
+    public static final String qwtWiNX = "犧巵ｸｴ犧扉ｹもｸ・ｸｩ犧内ｸｲ犧≒ｹ謂ｸｭ犧吭ｸ謂ｸ・犧謂ｸｶ犧・ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ巵ｸ･犧扉ｸ･犹・ｸｭ犧≒ｸ≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧・;
+    public static final String xaGF33ZL = "犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧≒ｸ・ｸｧ犧ｲ犧｡犹犧巵ｹ・ｸ吭ｸｪ犹謂ｸｧ犧吭ｸ歩ｸｱ犧ｧ犧もｸｭ犧・ｹもｸ・ｸｩ犧内ｸｲ";
+    public static final String jJYkNcD = "犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸｧ犧ｴ犧倨ｸｵ犧伶ｸｵ犹謂ｹもｸ・ｸｩ犧内ｸｲ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹ・ｸ癌ｹ霞ｸもｹ霞ｸｭ犧｡犧ｹ犧･犧もｸｭ犧・ｸ・ｸｸ犧・;
+    public static final String i0xLLSmeV = "犹もｸ巵ｸ｣犹・ｸ游ｸ･犹・;
+    public static final String hAKD4YNtH = "犧游ｸ｣犧ｵ";
+    public static final String O95VA2YRY = "犹≒ｸ樅ｹ・ｸ≒ｹ犧≒ｸ謂ｸ游ｸ｣犧ｵ";
+    public static final String YhnlD = "犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・Pro 犧≒ｸ･犹霞ｸｭ犧・犹≒ｸ･犧ｰ犧ｪ犧巵ｸｵ犧扉ｹ≒ｸ｣犧｡犧巵ｹ呉ｹ・ｸ癌ｹ霞ｹ・ｸ扉ｹ霞ｹ・ｸ吭ｸ歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸ・犹≒ｸ歩ｹ謂ｸ≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・Tsuki Pro";
+    public static final String xggp5 = "犧≒ｸｲ犧｣犧ｪ犧｡犧ｱ犧・ｸ｣";
+    public static final String HxfeV = "犧ｪ犧籾ｸｲ犧吭ｸｰ";
+    public static final String Vx3tbBBaR = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸｪ犧｡犧ｱ犧・ｸ｣";
+    public static final String wle3RIFd = "犧｣犧ｭ犧≒ｸｲ犧｣犧癌ｸｳ犧｣犧ｰ犹犧・ｸｴ犧・;
+    public static final String GWHEhs8x = "犧≒ｸｲ犧｣犧歩ｹ謂ｸｭ犧ｭ犧ｲ犧｢犧ｸ";
+    public static final String zIrTe = "犧歩ｹ謂ｸｭ犧ｭ犧ｲ犧｢犧ｸ犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ";
+    public static final String de7EoyJjq = "犧｢犧≒ｹ犧･犧ｴ犧≒ｹ≒ｸ･犹霞ｸｧ ﾂｷ 犹・ｸ癌ｹ・Pro 犹・ｸ扉ｹ霞ｸ謂ｸ吭ｸｪ犧ｴ犹霞ｸ吭ｸ｣犧ｭ犧・;
+    public static final String ibFvTM = "犧歩ｸｱ犹霞ｸ・ｹ≒ｸ歩ｹ・;
+    public static final String p0AC7 = "犧｣犧ｫ犧ｱ犧ｪ犧・ｸｳ犧ｪ犧ｱ犹謂ｸ・ｸ金ｸｷ犹霞ｸｭ";
+    public static final String hLzUM = "犧歩ｸ｣犧ｧ犧謂ｸ≒ｸｱ犧・Google Play";
+    public static final String SREosBPU3 = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｹ犧・ｸ｢";
+    public static final String DsV1b = "犧ｭ犧ｱ犧巵ｹ犧≒ｸ｣犧扉ｹ犧巵ｹ・ｸ・Pro";
+    public static final String qn7s9G = "犧｣犧ｵ犹犧游ｸ｣犧癌ｸｪ犧籾ｸｲ犧吭ｸｰ";
+    public static final String Q5K9j2MhL = "犧ｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹・Pro 犧巵ｸ･犧扉ｸ･犹・ｸｭ犧・;
+    public static final String cgqG9 = "犧巵ｸ･犧扉ｸ･犹・ｸｭ犧≒ｹ≒ｸ･犹霞ｸｧ";
+    public static final String ilanp = "犧歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・Pro 犹犧樅ｸｷ犹謂ｸｭ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧・;
+    public static final String LS2lZonX = "犹≒ｸ伶ｸ｣犹・ｸ≒ｸ≒ｸｴ犹霞ｸ・;
+    public static final String KDTYvFGP = "犧ｧ犧ｴ犹犧・ｸ｣犧ｲ犧ｰ犧ｫ犹呉ｸ游ｸｸ犧歩ｹ犧伶ｸ謂ｹ≒ｸ･犧ｰ犧ｪ犧｣犹霞ｸｲ犧・ｸ≒ｸ･犹霞ｸｭ犧・3D 犧伶ｸｵ犹謂ｹ犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｸ伶ｸｵ犹謂ｹ犧ｫ犧｡犧ｷ犧ｭ犧吭ｸ≒ｸ･犹霞ｸｭ犧・ｸ謂ｸ｣犧ｴ犧・犹・ｸ扉ｹ霞ｸ憫ｸ･犧扉ｸｵ犧伶ｸｵ犹謂ｸｪ犧ｸ犧扉ｹ犧｡犧ｷ犹謂ｸｭ犧≒ｸ･犹霞ｸｭ犧・ｹ犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸ巵ｸ扉ｹ霞ｸｲ犧吭ｸもｹ霞ｸｲ犧・ｸ憫ｹ謂ｸｲ犧吭ｸ霞ｸｲ犧≒ｸ伶ｸｵ犹謂ｸ吭ｸｴ犹謂ｸ・;
+    public static final String yKzICv9tX = "犹≒ｸ伶ｸ｣犹・ｸ≒ｸ≒ｸ･犹霞ｸｭ犧・;
+    public static final String Uh8mXh3Y = "犹≒ｸ伶ｸ｣犹・ｸ≒ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String VOJbUaEdM = "犧｢犧≒ｹ犧･犧ｴ犧・;
+    public static final String xHxmWv2R = " ﾂｷ 犹≒ｸ樅ｸ吭ｸもｸｲ犧歩ｸｱ犹霞ｸ・;
+    public static final String zLI4fV = "犹≒ｸ歩ｸｰ犧謂ｸｸ犧扉ｹ≒ｸ伶ｸ｣犹・ｸ≒ｸ伶ｸｵ犹謂ｸ歩ｹ霞ｸｭ犧・ｸ≒ｸｲ犧｣犧ｧ犧ｲ犧・ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ・ｸｫ犧｡犹・;
+    public static final String eNaADAB = "犧ｪ犧｣犹霞ｸｲ犧・ｹ犧･犹犧｢犧ｭ犧｣犹・3D 犧壟ｸ吭ｹ犧巵ｹ霞ｸｲ犧ｫ犧｡犧ｲ犧｢:";
+    public static final String wGv8e = "犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡";
+    public static final String bFhmAs4TF = "犹もｸ金ｸ･犧ｴ犧・;
+    public static final String mN2S8r5E8 = "犧吭ｸｱ犧･犧･犹・;
+    public static final String i2jku9G = "犧もｸ吭ｸｲ犧扉ｹ犧巵ｹ霞ｸｲ犧ｫ犧｡犧ｲ犧｢";
+    public static final String mfpnsH1J = "犧≒ｸ･犹霞ｸｭ犧・ｹ≒ｸ伶ｸ｣犹・ｸ≒ｹ犧≒ｸｭ犧｣犹・3D";
+    public static final String Baz7OvVG = "犧ｪ犧｣犹霞ｸｲ犧・ｸ≒ｸ･犹霞ｸｭ犧・3D 犹≒ｸ･犹霞ｸｧ 犹≒ｸ歩ｸｰ犧謂ｸｸ犧扉ｹ≒ｸ伶ｸ｣犹・ｸ≒ｹ犧樅ｸｷ犹謂ｸｭ犹犧樅ｸｴ犹謂ｸ｡犹犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String cwCQ3M = "犧謂ｸｱ犧・ｸｫ犧ｧ犧ｰ犹犧ｧ犧･犧ｲ犧もｸｭ犧・ｸ・ｸ･犧ｴ犧巵ｹ犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸｫ犧･犧ｱ犧・ｸ≒ｸｲ犧｣犹≒ｸ伶ｸ｣犹・ｸ・(犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ, time remap 犧ｫ犧｣犧ｷ犧ｭ犧≒ｸｲ犧｣犧歩ｸｱ犧・ 窶・犧≒ｸ･犹霞ｸｭ犧・ｹ・ｸ｡犹謂ｸ歩ｸ｣犧・ｹ≒ｸ･犹霞ｸｧ";
+    public static final String BU6QCgHd = "犧巵ｸ｣犧ｱ犧壟ｸ≒ｸ･犹霞ｸｭ犧・ｹ・ｸｫ犧｡犹・;
+    public static final String DI7PshGiJ = "犧巵ｸ｣犧ｱ犧壟ｸ≒ｸ･犹霞ｸｭ犧・ｹ・ｸｫ犹霞ｸ歩ｸ｣犧・ｸ≒ｸｱ犧壟ｹ犧ｧ犧･犧ｲ犹・ｸｫ犧｡犹謂ｹ≒ｸ･犹霞ｸｧ";
+    public static final String QeEe75E3 = "犧｣犧ｲ犧｢犧･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｹ・ｸ｡犹謂ｸ樅ｸｭ犧伶ｸｵ犹謂ｸ謂ｸｰ犹≒ｸ伶ｸ｣犹・ｸ・犹・ｸ癌ｹ霞ｸ游ｸｸ犧歩ｹ犧伶ｸ謂ｸ伶ｸｵ犹謂ｸ｡犧ｵ犧樅ｸｷ犹霞ｸ吭ｸ憫ｸｴ犧ｧ犧｡犧ｲ犧≒ｹ≒ｸ･犧ｰ犹犧壟ｸ･犧ｭ犧吭ｹ霞ｸｭ犧｢犧≒ｸｧ犹謂ｸｲ犧吭ｸｵ犹・;
+    public static final String Yr1fmu = "犹≒ｸ≒ｹ霞ｸ≒ｸ･犹霞ｸｭ犧・ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犧≒ｸ･犹霞ｸｭ犧・ｸ歩ｹ霞ｸｭ犧・ｹ犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｸ伶ｸｵ犹・(犹・ｸ｡犹謂ｹ・ｸ癌ｹ謂ｹ≒ｸ・ｹ謂ｸ金ｸｹ犧｡) 犧憫ｹ謂ｸｲ犧吭ｸ霞ｸｲ犧≒ｸ伶ｸｵ犹謂ｸｭ犧｢犧ｹ犹謂ｸ吭ｸｴ犹謂ｸ・;
+    public static final String f9ngf = "犧謂ｸｱ犧扉ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犹・ｸｫ犹霞ｸｭ犧｢犧ｹ犹謂ｸ≒ｸ･犧ｲ犧・ｹ犧游ｸ｣犧｡犧≒ｹ謂ｸｭ犧吭ｹ≒ｸ伶ｸ｣犹・ｸ・(犧謂ｸｱ犧扉ｹ≒ｸ吭ｸｧ 竊・犧≒ｸｶ犹謂ｸ・ｸ≒ｸ･犧ｲ犧・";
+    public static final String iQ4f0Yv = "犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犧籾ｸｹ犧≒ｸ｢犧ｷ犧・犧歩ｸｱ犹霞ｸ・ｸｪ犹犧≒ｸ･ X 犹≒ｸ･犧ｰ Y 犹・ｸｫ犹霞ｹ犧伶ｹ謂ｸｲ犧≒ｸｱ犧吭ｸ≒ｹ謂ｸｭ犧吭ｹ≒ｸ伶ｸ｣犹・ｸ・;
+    public static final String rwRjel = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｸ伶ｸｵ犹謂ｸｭ犧｢犧ｹ犹・犧･犧壟ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｸ歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・犧ｪ犹犧≒ｸ･ 犹≒ｸ･犧ｰ犧≒ｸｲ犧｣犧ｫ犧｡犧ｸ犧吭ｸｭ犧ｭ犧≒ｸ≒ｹ謂ｸｭ犧吭ｹ≒ｸ伶ｸ｣犹・ｸ・;
+    public static final String YdqlSklH5 = "犧巵ｸｴ犧扉ｸｪ犧ｧ犧ｴ犧歩ｸ癌ｹ・3D 犧もｸｭ犧・ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ 犹犧樅ｸ｣犧ｲ犧ｰ犧游ｸｸ犧歩ｹ犧伶ｸ謂ｸ・ｸｷ犧ｭ犧ｪ犧ｴ犹謂ｸ・ｸ伶ｸｵ犹謂ｹ・ｸ癌ｹ霞ｹ≒ｸ≒ｹ霞ｸ≒ｸ･犹霞ｸｭ犧・;
+    public static final String vG0TgZt = "犧≒ｸｲ犧｣犹≒ｸ伶ｸ｣犹・ｸ・3D 犧ｭ犹謂ｸｲ犧吭ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犧吭ｸｵ犹霞ｸ壟ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String Ddy3Owkg = "犹≒ｸ伶ｸ｣犹・ｸ≒ｹ・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・;
+    public static final String Cby0QUZ = "犧･犧壟ｸ謂ｸｸ犧・;
+    public static final String SlUSlF5 = "犧｣犧ｰ犧壟ｸｲ犧｢犧伶ｸｱ犧壟ｸ謂ｸｸ犧扉ｸ伶ｸｵ犹謂ｹ・ｸ｡犹謂ｹ・ｸ癌ｹ謂ｸｪ犹謂ｸｧ犧吭ｸもｸｭ犧・ｸ霞ｸｲ犧≒ｸ吭ｸｴ犹謂ｸ・犹犧癌ｹ謂ｸ・犧・ｸ・犧｣犧・犹犧・ｸｲ犧ｪ犧ｰ犧伶ｹ霞ｸｭ犧・犹≒ｸ歩ｸｰ犧謂ｸｸ犧扉ｹ犧樅ｸｷ犹謂ｸｭ犧ｪ犧･犧ｱ犧・;
+    public static final String rh5wJ = "犧歩ｸｱ犹霞ｸ・ｹ犧巵ｹ・ｸ吭ｸ樅ｸｷ犹霞ｸ・;
+    public static final String zEzLgXWXs = "犧歩ｸｱ犹霞ｸ・ｸ樅ｸｷ犹霞ｸ吭ｹ≒ｸ･犹霞ｸｧ 犧≒ｸｲ犧｣犧｢犹霞ｸｲ犧｢ X 犧ｫ犧｣犧ｷ犧ｭ Z 犧謂ｸｰ犹犧･犧ｷ犹謂ｸｭ犧吭ｹ・ｸ巵ｸ歩ｸｲ犧｡犧樅ｸｷ犹霞ｸ・;
+    public static final String tsNjAW75 = " ﾂｷ 犧歩ｸｱ犹霞ｸ・ｸ樅ｸｷ犹霞ｸ吭ｹ≒ｸ･犹霞ｸｧ";
+    public static final String ATeIoEz = "犧歩ｸｱ犧ｧ犧伶ｸｳ犹・ｸｫ犹霞ｸ吭ｸｴ犹謂ｸ・;
+    public static final String bcFS3sd = "犧≒ｸ･犹霞ｸｭ犧・3D";
+    public static final String sLftYO = "犧伶ｸｳ犹・ｸｫ犹霞ｸ犧ｲ犧樅ｸｪ犧ｱ犹謂ｸ吭ｸ謂ｸｲ犧≒ｸ≒ｸｲ犧｣犧籾ｸｷ犧ｭ犧≒ｸ･犹霞ｸｭ犧・ｸ吭ｸｸ犹謂ｸ｡犧吭ｸｧ犧･犧もｸｶ犹霞ｸ・犧ｧ犧ｴ犹犧・ｸ｣犧ｲ犧ｰ犧ｫ犹呉ｸ游ｸｸ犧歩ｹ犧伶ｸ謂ｹ犧樅ｸｵ犧｢犧・ｸ・ｸ｣犧ｱ犹霞ｸ・ｹ犧扉ｸｵ犧｢犧ｧ 犧謂ｸｲ犧≒ｸ吭ｸｱ犹霞ｸ吭ｸ伶ｸｸ犧≒ｸ≒ｸｲ犧｣犧歩ｸｱ犹霞ｸ・ｸ・ｹ謂ｸｲ犧扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・ｸ謂ｸｰ犧ｭ犧ｱ犧巵ｹ犧扉ｸ歩ｸ歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｸ伶ｸｱ犧吭ｸ伶ｸｵ";
+    public static final String tq1BRfOLJ = "犧伶ｸｳ犹・ｸｫ犹霞ｸ吭ｸｴ犹謂ｸ・;
+    public static final String SeEEn4uU = "犧伶ｸｳ犹・ｸｫ犹霞ｸ吭ｸｴ犹謂ｸ・ｹ≒ｸ･犹霞ｸｧ ﾂｷ 犹≒ｸｪ犧扉ｸ・ｸもｸｭ犧・;
+    public static final String KrR7VsEwm = "犧巵ｸｴ犧扉ｸ歩ｸｱ犧ｧ犧伶ｸｳ犹・ｸｫ犹霞ｸ吭ｸｴ犹謂ｸ・;
+    public static final String B8CclnT5 = "犧・ｸ･犧ｴ犧巵ｸ吭ｸｵ犹霞ｸ｡犧ｵ犹≒ｸ伶ｸ｣犹・ｸ≒ｸ≒ｸ･犹霞ｸｭ犧・3D 犧扉ｹ霞ｸｧ犧｢ 犧≒ｸ･犹霞ｸｭ犧・ｸ謂ｸｰ犧吭ｸｴ犹謂ｸ・ｸ歩ｸｲ犧｡犹・ｸ巵ｸ扉ｹ霞ｸｧ犧｢ 犹犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｸｧ犧ｲ犧・ｹ・ｸｧ犹霞ｸ謂ｸｶ犧・ｸ｢犧ｱ犧・ｸ歩ｸｴ犧扉ｸ≒ｸｱ犧壟ｸ游ｸｸ犧歩ｹ犧伶ｸ・;
+    public static final String WBG7H = "犧憫ｸ･犧･犧ｱ犧樅ｸ倨ｹ・;
+    public static final String Ik2cBn = "犧≒ｸｲ犧｣犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ犧吭ｸｸ犹謂ｸ｡犧吭ｸｧ犧･";
+    public static final String hwtiy2jFx = "犹・ｸ｡犹謂ｹ犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ";
+    public static final String NslaacaoU = "犧・ｸｧ犧ｲ犧｡犧吭ｸｸ犹謂ｸ｡犧吭ｸｧ犧･";
+    public static final String R6EdoVk = "犧ｧ犧ｴ犧倨ｸｵ";
+    public static final String J92e0 = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・;
+    public static final String qzAK4 = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・ﾂｷ 犧ｪ犹犧≒ｸ･ ﾂｷ 犧ｫ犧｡犧ｸ犧・;
+    public static final String MAEOR1cP = "犧≒ｸｲ犧｣犧謂ｸｱ犧扉ｹ犧游ｸ｣犧｡";
+    public static final String yDcn75H1 = "犧・ｸ｣犧ｭ犧巵ｹ≒ｸ･犧ｰ犧ｪ犹犧≒ｸ･犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ";
+    public static final String sqfTN7h = "犹≒ｸｪ犧扉ｸ・ｸもｸｭ犧・;
+    public static final String VRAtBMqJ = "犧もｸ｢犧ｱ犧壟ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ";
+    public static final String SrCp1ZDS = "犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犧伶ｸｱ犹霞ｸ・ｸ犧ｲ犧樅ｸもｸ｢犧ｱ犧壟ｹ犧樅ｸｷ犹謂ｸｭ犧ｫ犧ｱ犧≒ｸ･犹霞ｸｲ犧・ｸ≒ｸｲ犧｣犧ｪ犧ｱ犹謂ｸ・犹・ｸ｡犹謂ｸ｡犧ｵ犧ｪ犹謂ｸｧ犧吭ｹ・ｸ扉ｸ籾ｸｹ犧≒ｸ歩ｸｱ犧扉ｸｫ犧｣犧ｷ犧ｭ犧金ｸｹ犧｡ 犧ｭ犧ｲ犧謂ｹ犧ｫ犹・ｸ吭ｹ≒ｸ・ｸ吭ｸｧ犧ｲ犧ｪ犧｣犧ｭ犧・犹・;
+    public static final String CBKM0r = "犧伶ｸｳ犹・ｸｫ犹霞ｸ吭ｸｴ犹謂ｸ・ｹ≒ｸ･犹霞ｸｧ ﾂｷ 犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犧もｸ｢犧ｱ犧・;
+    public static final String BD3Vg = "犹≒ｸｪ犧扉ｸ・ｸ謂ｸｸ犧扉ｸ歩ｸｴ犧扉ｸ歩ｸｲ犧｡";
+    public static final String ol2rVLL = "犧ｪ犧ｵ犹犧もｸｵ犧｢犧ｧ: 犧謂ｸｸ犧扉ｸ伶ｸｵ犹謂ｸ歩ｸｴ犧扉ｸ歩ｸｲ犧｡ ﾂｷ 犧ｪ犧ｵ犹犧伶ｸｲ: 犧籾ｸｹ犧≒ｸ･犧ｰ犹犧ｧ犹霞ｸ・(犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｸ伶ｸｵ犹謂ｹ犧ｭ犧・";
+    public static final String DQzGl = "犧ｪ犹犧≒ｸ･犧ｪ犧ｹ犧・ｸｪ犧ｸ犧・;
+    public static final String RgbJj = "犧ｧ犧ｴ犹犧・ｸ｣犧ｲ犧ｰ犧ｫ犹呉ｹ・ｸｫ犧｡犹・;
+    public static final String La7z4 = "犧吭ｸｳ犧ｭ犧ｭ犧・;
+    public static final String P8d6JZ = "犹犧巵ｹ霞ｸｲ犧ｫ犧｡犧ｲ犧｢";
+    public static final String h4xgEb = "犧伶ｸｱ犹霞ｸ・ｹ犧游ｸ｣犧｡";
+    public static final String Is71g = "犧ｧ犧ｱ犧歩ｸ籾ｸｸ";
+    public static final String QQiOq43Tg = "犧･犧ｲ犧≒ｸ≒ｸ｣犧ｭ犧壟ｹ・ｸ巵ｸ伶ｸｵ犹謂ｸｧ犧ｱ犧歩ｸ籾ｸｸ犧伶ｸｵ犹謂ｸ歩ｹ霞ｸｭ犧・ｸ≒ｸｲ犧｣犧･犹・ｸｭ犧・犧･犧ｲ犧≒ｸ｡犧ｸ犧｡犹犧樅ｸｷ犹謂ｸｭ犧巵ｸ｣犧ｱ犧壟ｸもｸ吭ｸｲ犧・犧ｧ犧ｱ犧歩ｸ籾ｸｸ犧謂ｸｰ犧ｭ犧｢犧ｹ犹謂ｸ伶ｸｵ犹謂ｸ歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・ｹ犧扉ｸｴ犧｡犹・ｸ吭ｹ犧游ｸ｣犧｡犧吭ｸｵ犹・;
+    public static final String adWAG = "犧･犹・ｸｭ犧≒ｸｧ犧ｱ犧歩ｸ籾ｸｸ";
+    public static final String E3McfIvY5 = "犹犧･犧ｷ犧ｭ犧≒ｸｧ犧ｱ犧歩ｸ籾ｸｸ犹・ｸｫ犧｡犹・;
+    public static final String QNnVU8 = "犹犧･犧ｷ犹謂ｸｭ犧吭ｸｫ犧ｱ犧ｧ犧ｭ犹謂ｸｲ犧吭ｹ犧もｹ霞ｸｲ犹・ｸ巵ｹ・ｸ吭ｸ・ｸ･犧ｴ犧巵ｹ犧樅ｸｷ犹謂ｸｭ犧ｧ犧ｲ犧・ｸ≒ｸ｣犧ｭ犧・;
+    public static final String HniPpUVAw = "犹犧･犧ｷ犧ｭ犧≒ｸｧ犧ｱ犧歩ｸ籾ｸｸ";
+    public static final String PQh0UtMVR = "犧ｧ犧ｲ犧・ｸ≒ｸ｣犧ｭ犧壟ｸ壟ｸ吭ｸｧ犧ｱ犧歩ｸ籾ｸｸ犹犧樅ｸｷ犹謂ｸｭ犧･犹・ｸｭ犧・犧≒ｸｲ犧｣犧≒ｸｱ犧吭ｸｪ犧ｱ犹謂ｸ吭ｸ巵ｸｱ犧謂ｸ謂ｸｸ犧壟ｸｱ犧吭ｸ｢犧ｱ犧・ｹ・ｸ癌ｹ霞ｸｭ犧｢犧ｹ犹謂ｸ謂ｸ吭ｸ≒ｸｧ犹謂ｸｲ犧謂ｸｰ犧･犹・ｸｭ犧・;
+    public static final String Pm93M = "犧ｧ犧ｴ犹犧・ｸ｣犧ｲ犧ｰ犧ｫ犹呉ｸ伶ｸｱ犹霞ｸ・ｹ犧游ｸ｣犧｡犧ｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・ｹ≒ｸ伶ｸ吭ｸｧ犧ｱ犧歩ｸ籾ｸｸ";
+    public static final String ZGHxGw = "犹≒ｸ巵ｸ･犧・ｹ犧巵ｹ・ｸ吭ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡";
+    public static final String c1RDac = "犹≒ｸ巵ｸ･犧・ｹ犧巵ｹ・ｸ吭ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犹≒ｸ･犹霞ｸｧ";
+    public static final String MlITu3Std = "犧≒ｸｲ犧｣犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ犧もｸｭ犧・ｸ歩ｸｱ犧ｧ犧≒ｸｱ犧吭ｸｪ犧ｱ犹謂ｸ吭ｸｭ犧｢犧ｹ犹謂ｹ・ｸ吭ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・犧ｪ犹犧≒ｸ･ 犹≒ｸ･犧ｰ犧≒ｸｲ犧｣犧ｫ犧｡犧ｸ犧吭ｹ≒ｸ･犹霞ｸｧ 犧≒ｸ扉ｸ・ｸｷ犧吭ｸ・ｹ謂ｸｲ犹犧樅ｸｷ犹謂ｸｭ犹≒ｸ≒ｹ霞ｸ≒ｸｲ犧｣犧歩ｸｱ犹霞ｸ・ｸ・ｹ謂ｸｲ犧ｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String xNkxVAt = "犧・ｸｷ犧吭ｸ・ｹ謂ｸｲ犧歩ｸｱ犧ｧ犧≒ｸｱ犧吭ｸｪ犧ｱ犹謂ｸ・;
+    public static final String TBLtd = "犹≒ｸ巵ｸ･犧・ｸ歩ｸｱ犧ｧ犧≒ｸｱ犧吭ｸｪ犧ｱ犹謂ｸ吭ｹ犧巵ｹ・ｸ吭ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犹≒ｸ･犹霞ｸｧ";
+    public static final String px7MTZ = "犧・ｸｷ犧吭ｸ・ｹ謂ｸｲ犧歩ｸｱ犧ｧ犧≒ｸｱ犧吭ｸｪ犧ｱ犹謂ｸ吭ｹ≒ｸ･犹霞ｸｧ";
+    public static final String PjvLP5zd = "犧ｭ犹謂ｸｲ犧吭ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犧吭ｸｵ犹霞ｸ壟ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String BBEOTEU = "犧ｭ犧ｵ犧・;
+    public static final String gCTHDpC = "犧・ｹ謂ｸｲ";
+    public static final String KXzxTojGs = "犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ";
+    public static final String vmERt = "犹犧壟ｸ金ｸｴ犹犧｢犧｣犹・;
+    public static final String i8tsV = "犧｢犧ｷ犧扉ｸｫ犧｢犧ｸ犹謂ｸ・;
+    public static final String C1U6j0z = "犹犧扉ｹ霞ｸ・;
+    public static final String thpXMJrvj = "犧・ｸ･犧ｷ犹謂ｸ・;
+    public static final String bEtTS7u5R = "犧もｸｱ犹霞ｸ吭ｸ壟ｸｱ犧吭ｹ・ｸ・;
+    public static final String iC5jDL = "犧癌ｸ吭ｸｴ犧扉ｹ犧ｪ犹霞ｸ吭ｹもｸ・ｹ霞ｸ・;
+    public static final String JixDtWZg8 = "犧≒ｸｲ犧｣犹≒ｸ≒ｸｧ犹謂ｸ・;
+    public static final String wpy6DFd = "犧≒ｸｲ犧｣犹犧扉ｹ霞ｸ・;
+    public static final String wmZ4U = "犧・ｸ･犧ｷ犹謂ｸ・;
+    public static final String oo0TDXyig = "犧もｸｱ犹霞ｸ・;
+    public static final String mvyHz1wj = "犧巵ｸｴ犧・;
+    public static final String ax73ys6 = "犧≒ｸ･犧ｱ犧壟ｸ扉ｹ霞ｸｲ犧・;
+    public static final String QE3ZRjl7 = "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｹ犧ｪ犹霞ｸ吭ｹもｸ・ｹ霞ｸ・;
+    public static final String aL3qecnNs = "犧ｧ犧ｲ犧・ｹ犧ｪ犹霞ｸ吭ｹもｸ・ｹ霞ｸ・;
+    public static final String Bz2LOT = "犧｣犧ｵ犹犧金ｹ・ｸ歩ｹ犧ｪ犹霞ｸ吭ｹもｸ・ｹ霞ｸ・ｹ犧巵ｹ・ｸ吭ｹ犧癌ｸｴ犧・ｹ犧ｪ犹霞ｸ・;
+    public static final String CEZkj = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ犧巵ｹ・ｸ吭ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String EcTE43QjJ = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ歩ｹ≒ｸ･犹霞ｸｧ";
+    public static final String BgB5JR2b = "犧･犹謂ｸｲ犧ｪ犧ｸ犧・;
+    public static final String xpLKS = "犹・ｸ癌ｹ霞ｸ≒ｸｱ犧壟ｸ伶ｸｸ犧≒ｸ癌ｹ謂ｸｧ犧・;
+    public static final String mGvT2NJD = "犧巵ｸｱ犧≒ｸｫ犧｡犧ｸ犧扉ｹ・ｸｧ犹霞ｸ壟ｸ吭ｸｪ犧ｸ犧・;
+    public static final String skrR3dy5 = "犹犧･犧ｴ犧≒ｸ巵ｸｱ犧・;
+    public static final String wIIV3aQIC = "犧･犧壟ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String XwahAdC0s = "犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ歩ｹ・ｸ吭ｸ歩ｸｱ犧ｧ";
+    public static final String Pn6a3 = "犧・ｹ謂ｸｲ犹犧扉ｸｵ犧｢犧ｧ犧≒ｸｱ犧吭ｸ伶ｸｱ犹霞ｸ・ｸｪ犧ｭ犧・ｸ・ｸｵ犧｢犹・犧巵ｸ｣犧ｱ犧壟ｹ・ｸ扉ｹ霞ｹ犧霞ｸ樅ｸｲ犧ｰ犧謂ｸｱ犧・ｸｫ犧ｧ犧ｰ犹犧ｧ犧･犧ｲ";
+    public static final String sKmvvSY = "犧巵ｸ｣犧ｱ犧壟ｸ｣犧ｹ犧巵ｹ犧ｪ犹霞ｸ吭ｹもｸ・ｹ霞ｸ・ｸ吭ｸｵ犹霞ｹ・ｸ吭ｹ≒ｸ伶ｹ・ｸ壟ｸｭ犧ｵ犧・;
+    public static final String gc1LjEOa = "4x+ ﾂｷ 犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｸｫ犧吭ｸｱ犧・;
+    public static final String G2jUC = "犧樅ｸｭ犧扉ｸｵ犧｡犧ｸ犧｡犧｡犧ｭ犧・;
+    public static final String Lf26X = "犹≒ｸ≒ｹ霞ｹ・ｸ・3D";
+    public static final String MJwbab = "犧吭ｸｴ犹霞ｸｧ犹犧扉ｸｵ犧｢犧ｧ犹犧樅ｸｷ犹謂ｸｭ犧ｫ犧｡犧ｸ犧吭ｸ｡犧ｸ犧｡犧｡犧ｭ犧・ﾂｷ 犧ｪ犧ｭ犧・ｸ吭ｸｴ犹霞ｸｧ犹犧樅ｸｷ犹謂ｸｭ犹犧･犧ｷ犹謂ｸｭ犧吭ｹ≒ｸ･犧ｰ犧壟ｸｵ犧・ﾂｷ 犹≒ｸ歩ｸｰ犧ｪ犧ｭ犧・ｸ・ｸ｣犧ｱ犹霞ｸ・ｸ伶ｸｵ犹謂ｹもｸ｡犹犧扉ｸ･犹犧樅ｸｷ犹謂ｸｭ犹もｸ游ｸ≒ｸｱ犧ｪ犧歩ｸ｣犧・ｸ吭ｸｱ犹霞ｸ・;
+    public static final String I0LX3UEG = "犧≒ｸｳ犧･犧ｱ犧・ｹもｸｫ犧･犧扉ｹもｸ｡犹犧扉ｸ･窶ｦ";
+    public static final String XWfOImR2 = "犧伶ｸｱ犹霞ｸ・ｹもｸ｡犹犧扉ｸ･";
+    public static final String qiFQK2 = "犹≒ｸ歩ｸｰ犧ｪ犹謂ｸｧ犧吭ｸｫ犧吭ｸｶ犹謂ｸ・ｸもｸｭ犧・ｹもｸ｡犹犧扉ｸ･犹犧樅ｸｷ犹謂ｸｭ犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｹ犧霞ｸ樅ｸｲ犧ｰ犧ｪ犹謂ｸｧ犧吭ｸ吭ｸｱ犹霞ｸ・;
+    public static final String bBYynVQU0 = "犹≒ｸ歩ｸｰ犧ｪ犹謂ｸｧ犧吭ｸｭ犧ｷ犹謂ｸ・犧ｫ犧｣犧ｷ犧ｭ犧樅ｸｷ犹霞ｸ吭ｸ伶ｸｵ犹謂ｸｧ犹謂ｸｲ犧・ｹ犧樅ｸｷ犹謂ｸｭ犹犧･犧ｷ犧ｭ犧≒ｸ伶ｸｱ犹霞ｸ・ｹもｸ｡犹犧扉ｸ･";
+    public static final String NsycAc6 = "犧･犧ｱ犧≒ｸｩ犧内ｸｰ";
+    public static final String iKXk9O = "犧・ｸｧ犧ｲ犧｡犹犧・ｸｲ";
+    public static final String lrvR59urb = "犹犧･犧ｷ犧ｭ犧≒ｸｪ犹謂ｸｧ犧吭ｸｫ犧吭ｸｶ犹謂ｸ・ｹ犧樅ｸｷ犹謂ｸｭ犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸｪ犧ｵ犹≒ｸ･犧ｰ犹≒ｸｪ犧・ｹ犧｣犧ｷ犧ｭ犧・;
+    public static final String FVaFT = "犹犧･犧ｴ犧≒ｸ伶ｸｳ犧≒ｸｲ犧｣犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｹ≒ｸ巵ｸ･犧・;
+    public static final String Tl0IEzVd = "犹犧･犧ｴ犧≒ｸ伶ｸｳ犧≒ｸｲ犧｣犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｹ≒ｸ巵ｸ･犧・ｸ伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String f2he3NDMX = "犹もｸｫ犧･犧扉ｹもｸ｡犹犧扉ｸ･犧吭ｸｵ犹霞ｸ伶ｸｵ犹謂ｸ吭ｸｵ犹謂ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹・ｸ游ｸ･犹呉ｸｭ犧ｲ犧謂ｸｫ犧ｲ犧｢犹・ｸ・犧ｫ犧｣犧ｷ犧ｭ犹もｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｸｫ犧吭ｹ謂ｸｧ犧｢犧・ｸｧ犧ｲ犧｡犧謂ｸｳ犹・ｸ｡犹謂ｸ樅ｸｭ";
+    public static final String CVrfXF = "犧歩ｸｱ犧ｧ犹犧･犧ｷ犧ｭ犧≒ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｹ犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｹ犧霞ｸ樅ｸｲ犧ｰ犧ｧ犧ｴ犧倨ｸｵ犧｡犧ｭ犧・ｹもｸ｡犹犧扉ｸ･犧伶ｸｵ犹謂ｸ吭ｸｵ犹・犹・ｸ｡犹謂ｹ犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・ｸ・ｸｷ犧ｭ犧謂ｸｸ犧扉ｸ伶ｸｵ犹謂ｸ｡犧ｸ犧｡犧｡犧ｭ犧・ｸｫ犧｡犧ｸ犧吭ｸ｣犧ｭ犧・犹≒ｸ･犧ｰ犧≒ｸｲ犧｣犧金ｸｹ犧｡犧謂ｸｰ犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ犧もｹ霞ｸｲ犧ｫ犧ｲ犧謂ｸｸ犧扉ｸ吭ｸｱ犹霞ｸ・;
+    public static final String XIdXy = "犧ｫ犧｡犧ｸ犧・;
+    public static final String J0dJW11v = "犹犧ｭ犧ｵ犧｢犧・;
+    public static final String T1dbH1PhV = "犧金ｸｹ犧｡";
+    public static final String AvxT7 = "犹犧･犧吭ｸｪ犹・;
+    public static final String MlwePZr = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・X";
+    public static final String fEP3A = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・Y";
+    public static final String U9NDJ = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・Z";
+    public static final String yKqBu = "犧金ｹ謂ｸｭ犧吭ｹ≒ｸ憫ｸ・;
+    public static final String QtK94 = "犧金ｹ謂ｸｭ犧吭ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧・;
+    public static final String V48VRQ = "犹≒ｸｪ犧扉ｸ・ｸ≒ｸ｣犧ｰ犧扉ｸｹ犧・;
+    public static final String F8QnQ = "犧歩ｸｲ犧｣犧ｲ犧・;
+    public static final String oxMdjwE = "犹犧ｭ犧≒ｸ金ｹ犧｣犧｢犹・;
+    public static final String BbCaqb = "犹≒ｸｪ犧扉ｸ・ｹ≒ｸ憫ｸ・;
+    public static final String PbssQT = "犧｣犧ｵ犹犧金ｹ・ｸ歩ｸ｡犧ｸ犧｡犧｡犧ｭ犧・;
+    public static final String mKkdeh1n = "犧もｸｱ犹霞ｸ吭ｸｪ犧ｹ犧・;
+    public static final String hSbmOOYpS = "犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｸ≒ｸ･犧ｲ犧・ｹ・ﾂｷ 犧・ｸ・ｸ樅ｸｷ犹霞ｸ吭ｸ憫ｸｴ犧ｧ 犧ｪ犧ｵ 犹≒ｸ･犧ｰ犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｸもｸｭ犧・ｸ・ｸｸ犧内ｹ・ｸｧ犹・;
+    public static final String skHLVV3N = "犧・ｸｳ犧吭ｸｧ犧内ｹもｸ扉ｸ｢犧吭ｸｴ犧樅ｸ謂ｸ吭ｹ・ﾂｷ 犹≒ｸ≒ｹ霞ｹ・ｸもｸ謂ｸｲ犧≒ｹ・ｸ伶ｸ｡犹呉ｹ・ｸ･犧吭ｹ・;
+    public static final String PoYmn8 = "犹・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ・ｸｧ犹霞ｸｪ犧ｳ犧ｫ犧｣犧ｱ犧壟ｸ≒ｸｲ犧｣犧吭ｸｳ犹犧もｹ霞ｸｲ犧吭ｸｵ犹・;
+    public static final String o46sS24v = "犹もｸ｡犹犧扉ｸ･犧吭ｸｴ犹謂ｸ・;
+    public static final String yQ9WjVhx = "犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧・;
+    public static final String l5elqu = "犧ｪ犧ｲ犧｡犹犧ｫ犧･犧ｵ犹謂ｸ｢犧｡";
+    public static final String EK0fh = "犧樅ｸｷ犹霞ｸ吭ｸ憫ｸｴ犧ｧ";
+    public static final String Nx6I69Okh = "犧伶ｹ謂ｸｲ犧伶ｸｲ犧・;
+    public static final String puctOas = "犹犧癌ｹ犧扉ｸｭ犧｣犹・;
+    public static final String v6O74 = "犧ｪ犧ｵ";
+    public static final String yAUw8y4 = "犹≒ｸｪ犧・ｹ犧｣犧ｷ犧ｭ犧・;
+    public static final String twUyv = "犹・ｸ吭ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・犹犧｡犧ｷ犹謂ｸｭ犹もｸ｡犹犧扉ｸ･犧ｫ犧｡犧ｸ犧・犹≒ｸｪ犧・ｦ";
+    public static final String mIcXH = "犹犧・ｸｲ";
+    public static final String WcJQ8TJs = "犧樅ｸｷ犹霞ｸ吭ｸ｣犧ｱ犧壟ｹ犧・ｸｲ";
+    public static final String SgbvQYz = "犧・ｸｧ犧ｲ犧｡犹犧もｹ霞ｸ｡犹犧・ｸｲ";
+    public static final String GyIhdqP = "犧・ｸｧ犧ｲ犧｡犧吭ｸｸ犹謂ｸ｡犹犧・ｸｲ";
+    public static final String ZgRwyff = "犧｣犧ｰ犧｢犧ｰ犧樅ｸｷ犹霞ｸ・;
+    public static final String eIQ1zDi = "犧ｪ犧ｵ";
+    public static final String ktvBo0L = "犧伶ｸｴ犧ｨ犧伶ｸｲ犧・;
+    public static final String TxtvkB = "犹≒ｸｭ犧金ｸｴ犧｡犧ｱ犧・;
+    public static final String Ionr5 = "犧｡犧ｸ犧｡犹犧・ｸ｢";
+    public static final String SMMcYUt = "犹≒ｸｪ犧・ｸ｡犧ｵ犧憫ｸ･犧≒ｸｱ犧壟ｸ･犧ｸ犧・Realistic 犹≒ｸ･犧ｰ Toon";
+    public static final String Q2clnpx = "犧･犧ｲ犧≒ｸ謂ｸｸ犧扉ｹ犧樅ｸｷ犹謂ｸｭ犧｢犹霞ｸｲ犧｢犹≒ｸｪ犧・ｸ吭ｸｱ犹霞ｸ・犧謂ｸｸ犧扉ｸｪ犧ｧ犹謂ｸｲ犧・ｸ壟ｸ吭ｸ･犧ｹ犧≒ｸ壟ｸｭ犧･犧・ｸｷ犧ｭ犹・ｸｮ犹・ｸ･犧歩ｹ呉ｸもｸｭ犧・ｹ≒ｸｪ犧・;
+    public static final String K802TLKgl = "犧扉ｹ霞ｸｲ犧吭ｸｫ犧吭ｹ霞ｸｲ";
+    public static final String AJsUy = "犧扉ｹ霞ｸｲ犧吭ｸｫ犧･犧ｱ犧・;
+    public static final String Hn9f5 = "犹犧≒ｸｵ犹謂ｸ｢犧ｧ犧≒ｸｱ犧壟ｹもｸ｡犹犧扉ｸ･犧吭ｸｵ犹・;
+    public static final String XrnXK = "犹もｸ｡犹犧扉ｸ･犧吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ｡犧ｵ犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｹ・ｸ吭ｸ歩ｸｱ犧ｧ";
+    public static final String gtp81z = "犧伶ｹ謂ｸｲ犧吭ｸｴ犹謂ｸ・;
+    public static final String K7J2i7 = "犹犧･犧ｷ犧ｭ犧≒ｸ・ｸ･犧ｴ犧巵ｹ犧樅ｸｷ犹謂ｸｭ犹犧･犹謂ｸ吭ｹ≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｹ・ｸ吭ｸ歩ｸｱ犧ｧ犧もｸｭ犧・ｹもｸ｡犹犧扉ｸ･";
+    public static final String Lr9cY = "犹犧･犹謂ｸ・;
+    public static final String BpOIqxlg = "犧ｫ犧｢犧ｸ犧・;
+    public static final String A8piLJ = "犧ｧ犧吭ｸ金ｹ霞ｸｳ";
+    public static final String nDfyRj = "犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ";
+    public static final String M3FHZtEgl = "犹犧｣犧ｴ犹謂ｸ｡犧歩ｸ｣犧・ｸ吭ｸｵ犹・;
+    public static final String ubASm = "犧・ｸ･犧ｴ犧巵ｹ犧･犹謂ｸ吭ｸ歩ｸｲ犧｡犹犧ｧ犧･犧ｲ犧もｸｭ犧・ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ犧ｭ犧・犧伶ｸｱ犹霞ｸ・ｹ・ｸ吭ｸ歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸ・犧≒ｸｲ犧｣犹犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｸ･犹謂ｸｧ犧・ｸｫ犧吭ｹ霞ｸｲ 犹≒ｸ･犧ｰ犧≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧・;
+    public static final String qeHVffBS = "犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ犹≒ｸ･犧ｰ犧謂ｸｸ犧扉ｹ犧｣犧ｴ犹謂ｸ｡犧歩ｸｭ犧吭ｸ吭ｸｵ犹霞ｹ犧巵ｹ・ｸ吭ｹ・ｸ巵ｸ歩ｸｲ犧｡犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧｣犧ｵ犹≒ｸ｡犧巵ｹ犧ｧ犧･犧ｲ犧もｸｭ犧・ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹・(犹≒ｸ憫ｸ・ｸ・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ犧壟ｸ吭ｹ・ｸ伶ｸ｡犹呉ｹ・ｸ･犧吭ｹ呉ｸｫ犧･犧ｱ犧・ 犧≒ｸｲ犧｣犧ｧ犧吭ｸ金ｹ霞ｸｳ犧｢犧ｱ犧・ｸ｡犧ｵ犧憫ｸ･";
+    public static final String V1Nyfy8 = "犹もｸｫ犧･犧扉ｹもｸ｡犹犧扉ｸ･ 3D 犹・ｸ｡犹謂ｸｪ犧ｳ犹犧｣犹・ｸ・犧･犧ｭ犧・ｹもｸｫ犧･犧扉ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・ｸｫ犧｣犧ｷ犧ｭ犧歩ｸ｣犧ｧ犧謂ｸｪ犧ｭ犧壟ｹ・ｸ游ｸ･犹・;
+    public static final String xLGVs = "犹≒ｸ≒ｹ霞ｹ・ｸもｸ歩ｸｲ犧｣犧ｲ犧・;
+    public static final String sWTgFpF = "犧吭ｸｳ犹犧もｹ霞ｸｲ CSV";
+    public static final String cuxJalo = "犧・ｸ･犧ｴ犧巵ｸ壟ｸｭ犧｣犹呉ｸ扉ｹ・ｸ｡犹謂ｸ｡犧ｵ犧歩ｸｲ犧｣犧ｲ犧・ｹ・ｸｫ犹霞ｸｧ犧ｲ犧・;
+    public static final String q1Kn5 = "犧ｭ犹謂ｸｲ犧吭ｸ歩ｸｲ犧｣犧ｲ犧・ｸ謂ｸｲ犧≒ｹ・ｸ游ｸ･犹呉ｸ吭ｸｱ犹霞ｸ吭ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String nk5V1 = "犧歩ｸｲ犧｣犧ｲ犧・ｹ・ｸｫ犧財ｹ謂ｹ犧≒ｸｴ犧吭ｹ・ｸ・窶・犹・ｸ｡犹謂ｹ犧≒ｸｴ犧・256 KB";
+    public static final String Vmx5y = "犹≒ｸ籾ｸｧ犹≒ｸ｣犧・= 犧癌ｸｷ犹謂ｸｭ犧・ｸｭ犧･犧ｱ犧｡犧吭ｹ・;
+    public static final String AolgDABUP = "犧・ｸｭ犧･犧ｱ犧｡犧吭ｹ・;
+    public static final String aAzyXjY = "犹犧樅ｸｴ犹謂ｸ｡犧・ｸｭ犧･犧ｱ犧｡犧吭ｹ・;
+    public static final String mR9lCDKMT = "犧･犧壟ｸ・ｸｭ犧･犧ｱ犧｡犧吭ｹ・;
+    public static final String TI6MlN7X = "犹犧樅ｸｴ犹謂ｸ｡犹≒ｸ籾ｸｧ";
+    public static final String Ovbds = "犧･犧壟ｹ≒ｸ籾ｸｧ";
+    public static final String Vua6fIbB0 = "犧巵ｸｴ犧・;
+    public static final String gppYSf8ze = "犧･犧ｴ犧・ｸ≒ｹ呉ｹ≒ｸ･犧ｰ犧樅ｸ､犧歩ｸｴ犧≒ｸ｣犧｣犧｡窶ｦ";
+    public static final String zGimHmR = "犧･犧ｴ犧・ｸ≒ｹ・;
+    public static final String r8HydocZN = "犧吭ｸｭ犧｢犧ｪ犹・;
+    public static final String tYwiBV = "犹≒ｸ≒ｸｧ犹謂ｸ・;
+    public static final String QdcaHa69 = "犧ｧ犧吭ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡";
+    public static final String jPKe5h = "犹犧巵ｹ・ｸ吭ｸもｸｱ犹霞ｸ・;
+    public static final String wReBNmU = "犹犧樅ｸｴ犹謂ｸ｡犧≒ｸｲ犧｣犹呉ｸ扉ｸ扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・ 犧･犧ｴ犧・ｸ≒ｹ呉ｸ謂ｸｰ犧もｸｱ犧壟ｸ・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犧吭ｸｵ犹霞ｸ謂ｸｲ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸｭ犧ｷ犹謂ｸ・犧≒ｸｲ犧｣犹呉ｸ扉ｸｭ犧ｷ犹謂ｸ吭ｹ・ｸｪ犹謂ｸ≒ｸｲ犧｣犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ 犧≒ｸｲ犧｣犹呉ｸ扉ｸ伶ｸｳ犧・ｸｲ犧吭ｸ謂ｸｲ犧≒ｸ壟ｸ吭ｸ･犧・ｸ･犹謂ｸｲ犧・;
+    public static final String MBoqIHG = "犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犧吭ｸｵ犹霞ｸ｡犧ｵ犹もｸ・ｹ霞ｸ扉ｸ伶ｸｵ犹謂ｹ犧もｸｵ犧｢犧吭ｹ犧ｭ犧・ｸｭ犧｢犧ｹ犹謂ｹ≒ｸ･犹霞ｸｧ 犧≒ｸｲ犧｣犹犧樅ｸｴ犹謂ｸ｡犧≒ｸｲ犧｣犹呉ｸ扉ｸ謂ｸｰ犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹謂ｹもｸ・ｹ霞ｸ扉ｸ吭ｸｱ犹霞ｸ・;
+    public static final String BLW58Hib = "犹≒ｸｪ犧扉ｸ・ｹもｸ・ｹ霞ｸ・;
+    public static final String YhNIBo = "犧金ｹ謂ｸｭ犧吭ｹもｸ・ｹ霞ｸ・;
+    public static final String tWCCspag = "犧歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸもｹもｸ・ｹ霞ｸ・;
+    public static final String k82znm5Q = "犹≒ｸ巵ｸ･犧・ｹ犧巵ｹ・ｸ吭ｸ吭ｸｴ犧樅ｸ謂ｸ吭ｹ・;
+    public static final String lCm5r = "犹犧ｪ犧｣犹・ｸ・;
+    public static final String UFqkv = "犧･犧ｴ犧・ｸ≒ｹ呉ｸ≒ｸｱ犧壟ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ・ｸｫ犧・";
+    public static final String IpnRs = "犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犹・ｸｫ犧・";
+    public static final String R3HqM = "(犹犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹・";
+    public static final String B2Xz6HPY = "犹・ｸ｡犹謂ｸ樅ｸ壟ｹ犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String OdnpPXyg = "犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹・;
+    public static final String x83PT3c = "犧壟ｸｧ犧≒ｹ犧樅ｸｴ犹謂ｸ｡";
+    public static final String mDBDhw = "犹≒ｸ≒ｸ・;
+    public static final String ruTIIP = "犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・;
+    public static final String Wr9bod = "犹≒ｸ｡犧巵ｸ癌ｹ謂ｸｧ犧・ｸ・ｹ謂ｸｲ";
+    public static final String b3DvlD2IU = "犧謂ｸｳ犧≒ｸｱ犧扉ｸ・ｹ謂ｸｲ";
+    public static final String ntTgPntK = "犧ｭ犧ｴ犧吭ｸ樅ｸｸ犧歩ｸ謂ｸｲ犧・;
+    public static final String n9O0k = "犧ｭ犧ｴ犧吭ｸ樅ｸｸ犧歩ｸ籾ｸｶ犧・;
+    public static final String ezIpL = "犹犧ｭ犧ｲ犧歩ｹ呉ｸ樅ｸｸ犧歩ｸ謂ｸｲ犧・;
+    public static final String FZAHrWL = "犹犧ｭ犧ｲ犧歩ｹ呉ｸ樅ｸｸ犧歩ｸ籾ｸｶ犧・;
+    public static final String qO6lvfHF = "犧・ｸｹ犧・;
+    public static final String xyWye = "犧癌ｸ扉ｹ犧癌ｸ｢";
+    public static final String ViD5PPkmk = "犧ｫ犧吭ｹ謂ｸｧ犧・(犧ｧ犧ｴ犧吭ｸｲ犧伶ｸｵ)";
+    public static final String I52ap = "犧巵ｸ｣犧ｴ犧｡犧ｲ犧・;
+    public static final String lRjxkm = "犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ (Hz)";
+    public static final String dK8NK = "犧金ｸｵ犧・;
+    public static final String rr9b1UDe = "犹犧游ｸｪ (ﾂｰ)";
+    public static final String YRIYBg9M7 = "犧ｧ犧吭ｸ金ｹ霞ｸｳ";
+    public static final String DLvq4 = "犹・ｸ巵ｸ≒ｸ･犧ｱ犧・;
+    public static final String DnaEf = "犧金ｹ霞ｸｭ犧吭ｸ歩ｹ謂ｸｭ";
+    public static final String gewAgjjDL = "犹・ｸ巵ｸ歩ｹ謂ｸｭ";
+    public static final String ahiS5aTd = "犧もｸｱ犹霞ｸ・/ 犧ｧ犧ｴ犧吭ｸｲ犧伶ｸｵ";
+    public static final String lILWD = "犧歩ｸｳ犹≒ｸｫ犧吭ｹ謂ｸ・(犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・";
+    public static final String yH1Tibe = "犧ｪ犹犧≒ｸ･ (犧伶ｸｱ犹霞ｸ・ｸｪ犧ｭ犧・ｹ≒ｸ≒ｸ・";
+    public static final String PPBph5 = "犹犧･犧ｷ犹謂ｸｭ犧吭ｸもｸｶ犹霞ｸ・;
+    public static final String jI7E8j0kt = "犧･犧壟ｸ≒ｸｲ犧｣犹呉ｸ・;
+    public static final String u8iKB1q = "犹犧巵ｸｴ犧扉ｸｫ犧｣犧ｷ犧ｭ犧巵ｸｴ犧扉ｸ≒ｸｲ犧｣犹呉ｸ・;
+    public static final String rUsYl = "犹犧樅ｸｴ犹謂ｸ｡犧≒ｸｲ犧｣犹呉ｸ・;
+    public static final String gHgwQX4 = "犹もｸｫ犧｡犧・;
+    public static final String UX4QT = "犹≒ｸｫ犧･犹謂ｸ・ｸ伶ｸｵ犹謂ｸ｡犧ｲ";
+    public static final String mnhdeYF = "犧もｸｱ犧壟ｸ謂ｸｲ犧≒ｸ・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犧ｭ犧ｷ犹謂ｸ吭ｸｫ犧｣犧ｷ犧ｭ犧ｪ犹・ｸ･犹犧扉ｸｭ犧｣犹・;
+    public static final String FKbd3xY = "犧ｪ犧ｱ犹謂ｸ吭ｹ≒ｸ壟ｸ壟ｸｪ犧ｸ犹謂ｸ｡";
+    public static final String p08muzCW = "犹≒ｸ≒ｸｧ犹謂ｸ・ｹ・ｸ巵ｸ｡犧ｲ";
+    public static final String QyROnT = "犧ｧ犧吭ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧金ｹ霞ｸｳ";
+    public static final String YYlOdBqV = "犧もｸ｢犧ｱ犧壟ｹ犧巵ｹ・ｸ吭ｸもｸｱ犹霞ｸ・;
+    public static final String DqirW = "犹犧･犧ｷ犧ｭ犧・;
+    public static final String iXuPi = "犹犧･犧ｷ犧ｭ犧≒ｸ謂ｸｲ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ・ｸｫ犧・";
+    public static final String aX95f = "犧伶ｸ｣犧ｲ犧吭ｸｪ犹呉ｸ游ｸｭ犧｣犹呉ｸ｡";
+    public static final String ioKTpZ = "犧ｪ犹犧≒ｸ･";
+    public static final String AnNgxL = "犧謂ｸｸ犧扉ｸｫ犧｡犧ｸ犧・;
+    public static final String NMgNnpiEw = "犧歩ｸｱ犧ｧ犧・ｸｧ犧壟ｸ・ｸｸ犧｡";
+    public static final String VeU8L = "犹犧樅ｸｴ犹謂ｸ｡犧歩ｸｱ犧ｧ犧・ｸｧ犧壟ｸ・ｸｸ犧｡犹≒ｸ壟ｸ壟ｹ・ｸｫ犧・";
+    public static final String Nr4zlJD4 = "犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String tEOHHpp = "犹犧･犧ｷ犧ｭ犧≒ｸｫ犧吭ｸｶ犹謂ｸ・ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ犧樅ｸｷ犹謂ｸｭ犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ犧巵ｹ・ｸ吭ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String W9lws = "犹犧･犹犧｢犧ｭ犧｣犹呉ｹ犧ｪ犧ｵ犧｢犧・ｹ・ｸ｡犹謂ｸ｡犧ｵ犧ｭ犧ｰ犹・ｸ｣犹・ｸｫ犹霞ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ犧巵ｹ・ｸ吭ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String h2fRkSbJ = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String BoLccl = "犧癌ｸｷ犹謂ｸｭ犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String xGB1Pgx = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String p4n5oRHB = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ歩ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String uAph957O = "犧ｭ犹謂ｸｲ犧吭ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ歩ｸもｸｭ犧・ｸ・ｸｸ犧内ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犧謂ｸｶ犧・ｹ・ｸ｡犹謂ｸ｡犧ｵ犧≒ｸｲ犧｣犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｹ≒ｸ巵ｸ･犧・ｹ・ｸ・犹・犧｣犧ｵ犧ｪ犧歩ｸｲ犧｣犹呉ｸ・Tsuki 犹≒ｸ･犹霞ｸｧ犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・;
+    public static final String j1o6b = "犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String IA2DUy = "犧吭ｸｳ犹犧もｹ霞ｸｲ";
+    public static final String SIymU = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｡犧ｵ犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・犹犧･犧ｷ犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹・犹≒ｸ･犹霞ｸｧ犹・ｸ巵ｸ伶ｸｵ犹・Layers 窶ｺ 犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・犹犧樅ｸｷ犹謂ｸｭ犧壟ｸｱ犧吭ｸ伶ｸｶ犧・;
+    public static final String tY7m5zs = "犧・ｸ・ｸ伶ｸｵ犹・;
+    public static final String hPGHGLCb = "犹犧ｭ犧≒ｸ金ｹ呉ｹ犧樅ｸ｣犧ｪ犧癌ｸｱ犧・;
+    public static final String kkmNj4q = "犹犧樅ｸｴ犹謂ｸ｡犹犧歩ｸｴ犧｡";
+    public static final String m3vXUA3D = "犧ｭ犧ｱ犧巵ｹ犧扉ｸ歩ｸ謂ｸｲ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹・;
+    public static final String Cib9uFq = "犹≒ｸ癌ｸ｣犹娯ｦ";
+    public static final String zhic5 = "犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸ癌ｸｷ犹謂ｸｭ犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String C43Scbnp = "犹犧･犧ｷ犧ｭ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ≒ｹ謂ｸｭ犧・;
+    public static final String rYUmK0mzt = "犹≒ｸ癌ｸ｣犹呉ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String EW2ye2cOl = "犹犧･犧ｷ犧ｭ犧≒ｸｭ犧｢犹謂ｸｲ犧・ｸ吭ｹ霞ｸｭ犧｢犧ｫ犧吭ｸｶ犹謂ｸ・ｸ｣犧ｲ犧｢犧≒ｸｲ犧｣ 犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧扉ｸ謂ｸｰ犧ｪ犹謂ｸ・ｹ犧巵ｹ・ｸ吭ｹ・ｸ游ｸ･犹呉ｹ犧･犹・ｸ≒ｹ・ｸ游ｸ･犹呉ｹ犧扉ｸｵ犧｢犧ｧ";
+    public static final String Occ3s = "犧癌ｸｷ犹謂ｸｭ犹≒ｸ樅ｹ・ｸ・;
+    public static final String QbdNPN = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ･犧・ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・;
+    public static final String vaAlQLFWD = "犹≒ｸ癌ｸ｣犹呉ｹ・ｸ游ｸ･犹呉ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String w0hAi = "犹・ｸ吭ｹ・ｸ游ｸ･犹呉ｸ吭ｸｵ犹・;
+    public static final String ajxYnc8 = "犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・Pro 犹犧･犹謂ｸ吭ｹ・ｸ扉ｹ霞ｹ・ｸ吭ｸ歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸ・犧≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・Pro";
+    public static final String u6dVVfDh7 = "犹・ｸ游ｸ･犹呉ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ癌ｹ謂ｹ・ｸ游ｸ･犹呉ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ歩ｸもｸｭ犧・Tsuki";
+    public static final String g8qYjP = "犹・ｸ游ｸ･犹呉ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ歩ｸ吭ｸｵ犹霞ｸｪ犧｣犹霞ｸｲ犧・ｸ扉ｹ霞ｸｧ犧｢ Tsuki 犹犧ｧ犧ｭ犧｣犹呉ｸ癌ｸｱ犧吭ｹ・ｸｫ犧｡犹謂ｸ≒ｸｧ犹謂ｸｲ 犧ｭ犧ｱ犧巵ｹ犧扉ｸ歩ｹ≒ｸｭ犧巵ｹ犧樅ｸｷ犹謂ｸｭ犹犧巵ｸｴ犧・;
+    public static final String JcKZFJQve = "犹・ｸ游ｸ･犹呉ｸ吭ｸｵ犹霞ｹ・ｸｫ犧財ｹ謂ｹ犧≒ｸｴ犧吭ｸ≒ｸｧ犹謂ｸｲ犧謂ｸｰ犹犧巵ｹ・ｸ吭ｹ・ｸ游ｸ･犹呉ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String E6RLb2C = "犹・ｸ游ｸ･犹呉ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ歩ｸ吭ｸｵ犹霞ｹ犧ｪ犧ｵ犧｢犧ｫ犧ｲ犧｢犹≒ｸ･犧ｰ犧ｭ犹謂ｸｲ犧吭ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String y3HHov = "犧ｭ犧｢犧ｹ犹謂ｸ扉ｹ霞ｸｲ犧吭ｸｫ犧吭ｹ霞ｸｲ";
+    public static final String PBLX9 = "犧｣犧ｰ犧｢犧ｰ";
+    public static final String tghk91g58 = "犧歩ｸ｣犧・ｸ伶ｸｵ犹謂ｸ犧ｲ犧樅ｸ金ｹ霞ｸｭ犧吭ｸ伶ｸｱ犧壟ｸ≒ｸｱ犧吭ｹ犧ｭ犧・犧壟ｸ｣犧ｴ犹犧ｧ犧内ｸ｣犧ｭ犧壟ｸｫ犧｡犧ｸ犧・Front 犧謂ｸｰ犧ｧ犧ｲ犧扉ｹ・ｸｧ犹霞ｸ扉ｹ霞ｸｲ犧吭ｸ壟ｸ・犧・ｹ謂ｸｲ犧歩ｹ謂ｸｳ犧≒ｸｧ犹謂ｸｲ 0 犧謂ｸｰ犧ｪ犹謂ｸ・ｹ・ｸ巵ｹ・ｸｧ犹霞ｸ扉ｹ霞ｸｲ犧吭ｸｫ犧･犧ｱ犧・犧｣犧ｰ犧｢犧ｰ犧ｧ犧ｱ犧扉ｹ・ｸ巵ｸ歩ｸｲ犧｡犹≒ｸ吭ｸｧ犧犧ｲ犧・;
+    public static final String i0XyEa = "犧壟ｸｱ犧吭ｸ伶ｸｶ犧・;
+    public static final String UvmACzv = "犧・ｸｧ犧ｲ犧｡犹犧｣犹・ｸｧ";
+    public static final String PltOS = "犧・ｸｧ犧ｲ犧｡犧吭ｸｸ犹謂ｸ｡犧吭ｸｧ犧･";
+    public static final String dh902MtP9 = "犧≒ｸ扉ｸｫ犧｡犧ｸ犧扉ｸ・ｹ霞ｸｲ犧・ｹ≒ｸ･犹霞ｸｧ犧･犧ｲ犧・ 犧ｫ犧ｱ犧ｧ犹犧･犹謂ｸ吭ｸ謂ｸｰ犧ｧ犧ｴ犹謂ｸ・ｹ≒ｸ･犧ｰ犧≒ｸｲ犧｣犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ犧謂ｸｰ犧≒ｸ･犧ｲ犧｢犹犧巵ｹ・ｸ吭ｸ・ｸｵ犧｢犹・犧ｪ犧ｭ犧・ｸ吭ｸｴ犹霞ｸｧ犹犧樅ｸｷ犹謂ｸｭ犧｢犧≒ｹ犧･犧ｴ犧・;
+    public static final String M0vJUkky = "Null 犧伶ｸｵ犹謂ｸｫ犧｡犧ｸ犧・;
+    public static final String Mcml6r = "犧憫ｸｹ犧≒ｸ≒ｸｱ犧・Null";
+    public static final String YHKDZ = "犹・ｸ｡犹謂ｸ憫ｸｹ犧・;
+    public static final String m7Td3MS0 = "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｡犧ｵ犹犧･犹犧｢犧ｭ犧｣犹・Null";
+    public static final String KRcImUyU = "犧樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹・;
+    public static final String RrZNvaJgJ = "犧樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹・;
+    public static final String xTirdsCZF = "犧歩ｸｱ犹霞ｸ・ｸ｣犧ｹ犧巵ｸ伶ｸ｣犧・;
     public static final String IzZIzfA = "Warp";
-    public static final String ViHNOGjvD = "กะพริบตาอัตโนมัติ";
-    public static final String DZiAEa8a = "ขยับปาก (เสียง)";
-    public static final String noDzM1cI9 = "ริกใบหน้าด่วน";
-    public static final String oipjGSO = "พารามิเตอร์คือแถบเลื่อนที่ขับรูปทรงที่บันทึกไว้ของเลเยอร์นี้และเลเยอร์ที่อยู่ข้างใน";
-    public static final String jwhq4Tl = "เพิ่มพารามิเตอร์";
-    public static final String YaRCkX = "หันหน้า";
-    public static final String KXDKy6VS = "พยักหน้า";
-    public static final String x89T44 = "เอียงหัว";
-    public static final String AyRzAj = "ลืมตาซ้าย";
-    public static final String cYDAC = "ลืมตาขวา";
-    public static final String MkA1Ef = "อ้าปาก";
-    public static final String VDY5eRwen = "ลำตัว";
-    public static final String BiACEwx = "ช่วง";
-    public static final String CdOtRs = "ต่ำสุด";
-    public static final String cfYo74I = "สูงสุด";
-    public static final String xA9snrtB = "ค่าพัก";
-    public static final String BIAphC = "ลบรูปทรงที่ค่านี้";
-    public static final String wQq6P = "ลบพารามิเตอร์";
-    public static final String kKNQMheG = "ไม่มีรูปทรงที่บันทึกไว้ที่ค่านี้";
-    public static final String Cj5dcbNqg = "ลบรูปทรงแล้ว";
-    public static final String Exbo7p = "รวมกับ…";
-    public static final String GRG5ciOJY = "กำลังบันทึกรูปทรง: แก้ไขเลเยอร์ แล้วแตะบันทึกบนแคนวาส";
-    public static final String osynhCxY = "เลื่อนแถบออกจากค่าพักก่อน";
-    public static final String DM851jHaj = "ไม่มีอะไรเปลี่ยน จึงไม่ได้บันทึกรูปทรง";
-    public static final String yee1uIs = "ข้ามคุณสมบัติที่มี expression ทำงานอยู่";
-    public static final String pw8t1d = "เลเยอร์นี้มีพารามิเตอร์ครบจำนวนสูงสุดแล้ว";
-    public static final String OYcW4 = "ไม่มีพารามิเตอร์อื่นให้รวม";
-    public static final String SPBvN2 = "เปิด Warp";
-    public static final String guuj97 = "คอลัมน์";
-    public static final String zvVt8V1ny = "แถว";
-    public static final String ZMUExkYtf = "นุ่มนวล";
-    public static final String myPf3U3b = "ตรง";
-    public static final String C70TrQ = "จุด";
-    public static final String fTW8PVxf = "กรอบ";
-    public static final String z5X76 = "รีเซ็ต";
-    public static final String RaEV3q = "ลบ Warp";
-    public static final String K1ZYs = "ใช้ Warp ในตัวแก้ไขได้ฟรี การส่งออกต้องใช้ Pro";
-    public static final String xud3bMvuI = "ลากจุดบนแคนวาสเพื่อดัดภาพ ใช้ตั้งรูปทรงบนพารามิเตอร์เพื่อทำให้เคลื่อนไหว";
-    public static final String cf6jIWG = "เปลี่ยนขนาดตารางหลังบันทึกเสร็จ";
-    public static final String nV4sM42 = "ตาราง Warp";
-    public static final String gmwDG8 = "ระยะห่างเฉลี่ย";
-    public static final String i1xHil7q = "ความสุ่ม";
-    public static final String W2cV2SiD = "หลับตา";
-    public static final String WOvcIp = "ค้างหลับ";
-    public static final String ETJKZ = "ลืมตา";
-    public static final String gV37I = "กะพริบสองครั้ง";
+    public static final String ViHNOGjvD = "犧≒ｸｰ犧樅ｸ｣犧ｴ犧壟ｸ歩ｸｲ犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ";
+    public static final String DZiAEa8a = "犧もｸ｢犧ｱ犧壟ｸ巵ｸｲ犧・(犹犧ｪ犧ｵ犧｢犧・";
+    public static final String noDzM1cI9 = "犧｣犧ｴ犧≒ｹ・ｸ壟ｸｫ犧吭ｹ霞ｸｲ犧扉ｹ謂ｸｧ犧・;
+    public static final String oipjGSO = "犧樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹呉ｸ・ｸｷ犧ｭ犹≒ｸ籾ｸ壟ｹ犧･犧ｷ犹謂ｸｭ犧吭ｸ伶ｸｵ犹謂ｸもｸｱ犧壟ｸ｣犧ｹ犧巵ｸ伶ｸ｣犧・ｸ伶ｸｵ犹謂ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ・ｸｧ犹霞ｸもｸｭ犧・ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹霞ｹ≒ｸ･犧ｰ犹犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｸｭ犧｢犧ｹ犹謂ｸもｹ霞ｸｲ犧・ｹ・ｸ・;
+    public static final String jwhq4Tl = "犹犧樅ｸｴ犹謂ｸ｡犧樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹・;
+    public static final String YaRCkX = "犧ｫ犧ｱ犧吭ｸｫ犧吭ｹ霞ｸｲ";
+    public static final String KXDKy6VS = "犧樅ｸ｢犧ｱ犧≒ｸｫ犧吭ｹ霞ｸｲ";
+    public static final String x89T44 = "犹犧ｭ犧ｵ犧｢犧・ｸｫ犧ｱ犧ｧ";
+    public static final String AyRzAj = "犧･犧ｷ犧｡犧歩ｸｲ犧金ｹ霞ｸｲ犧｢";
+    public static final String cYDAC = "犧･犧ｷ犧｡犧歩ｸｲ犧もｸｧ犧ｲ";
+    public static final String MkA1Ef = "犧ｭ犹霞ｸｲ犧巵ｸｲ犧・;
+    public static final String VDY5eRwen = "犧･犧ｳ犧歩ｸｱ犧ｧ";
+    public static final String BiACEwx = "犧癌ｹ謂ｸｧ犧・;
+    public static final String CdOtRs = "犧歩ｹ謂ｸｳ犧ｪ犧ｸ犧・;
+    public static final String cfYo74I = "犧ｪ犧ｹ犧・ｸｪ犧ｸ犧・;
+    public static final String xA9snrtB = "犧・ｹ謂ｸｲ犧樅ｸｱ犧・;
+    public static final String BIAphC = "犧･犧壟ｸ｣犧ｹ犧巵ｸ伶ｸ｣犧・ｸ伶ｸｵ犹謂ｸ・ｹ謂ｸｲ犧吭ｸｵ犹・;
+    public static final String wQq6P = "犧･犧壟ｸ樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹・;
+    public static final String kKNQMheG = "犹・ｸ｡犹謂ｸ｡犧ｵ犧｣犧ｹ犧巵ｸ伶ｸ｣犧・ｸ伶ｸｵ犹謂ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ・ｸｧ犹霞ｸ伶ｸｵ犹謂ｸ・ｹ謂ｸｲ犧吭ｸｵ犹・;
+    public static final String Cj5dcbNqg = "犧･犧壟ｸ｣犧ｹ犧巵ｸ伶ｸ｣犧・ｹ≒ｸ･犹霞ｸｧ";
+    public static final String Exbo7p = "犧｣犧ｧ犧｡犧≒ｸｱ犧壺ｦ";
+    public static final String GRG5ciOJY = "犧≒ｸｳ犧･犧ｱ犧・ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ｣犧ｹ犧巵ｸ伶ｸ｣犧・ 犹≒ｸ≒ｹ霞ｹ・ｸもｹ犧･犹犧｢犧ｭ犧｣犹・犹≒ｸ･犹霞ｸｧ犹≒ｸ歩ｸｰ犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ壟ｸ吭ｹ≒ｸ・ｸ吭ｸｧ犧ｲ犧ｪ";
+    public static final String osynhCxY = "犹犧･犧ｷ犹謂ｸｭ犧吭ｹ≒ｸ籾ｸ壟ｸｭ犧ｭ犧≒ｸ謂ｸｲ犧≒ｸ・ｹ謂ｸｲ犧樅ｸｱ犧≒ｸ≒ｹ謂ｸｭ犧・;
+    public static final String DM851jHaj = "犹・ｸ｡犹謂ｸ｡犧ｵ犧ｭ犧ｰ犹・ｸ｣犹犧巵ｸ･犧ｵ犹謂ｸ｢犧・犧謂ｸｶ犧・ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ｣犧ｹ犧巵ｸ伶ｸ｣犧・;
+    public static final String yee1uIs = "犧もｹ霞ｸｲ犧｡犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犧伶ｸｵ犹謂ｸ｡犧ｵ expression 犧伶ｸｳ犧・ｸｲ犧吭ｸｭ犧｢犧ｹ犹・;
+    public static final String pw8t1d = "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹霞ｸ｡犧ｵ犧樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹呉ｸ・ｸ｣犧壟ｸ謂ｸｳ犧吭ｸｧ犧吭ｸｪ犧ｹ犧・ｸｪ犧ｸ犧扉ｹ≒ｸ･犹霞ｸｧ";
+    public static final String OYcW4 = "犹・ｸ｡犹謂ｸ｡犧ｵ犧樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹呉ｸｭ犧ｷ犹謂ｸ吭ｹ・ｸｫ犹霞ｸ｣犧ｧ犧｡";
+    public static final String SPBvN2 = "犹犧巵ｸｴ犧・Warp";
+    public static final String guuj97 = "犧・ｸｭ犧･犧ｱ犧｡犧吭ｹ・;
+    public static final String zvVt8V1ny = "犹≒ｸ籾ｸｧ";
+    public static final String ZMUExkYtf = "犧吭ｸｸ犹謂ｸ｡犧吭ｸｧ犧･";
+    public static final String myPf3U3b = "犧歩ｸ｣犧・;
+    public static final String C70TrQ = "犧謂ｸｸ犧・;
+    public static final String fTW8PVxf = "犧≒ｸ｣犧ｭ犧・;
+    public static final String z5X76 = "犧｣犧ｵ犹犧金ｹ・ｸ・;
+    public static final String RaEV3q = "犧･犧・Warp";
+    public static final String K1ZYs = "犹・ｸ癌ｹ・Warp 犹・ｸ吭ｸ歩ｸｱ犧ｧ犹≒ｸ≒ｹ霞ｹ・ｸもｹ・ｸ扉ｹ霞ｸ游ｸ｣犧ｵ 犧≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・Pro";
+    public static final String xud3bMvuI = "犧･犧ｲ犧≒ｸ謂ｸｸ犧扉ｸ壟ｸ吭ｹ≒ｸ・ｸ吭ｸｧ犧ｲ犧ｪ犹犧樅ｸｷ犹謂ｸｭ犧扉ｸｱ犧扉ｸ犧ｲ犧・犹・ｸ癌ｹ霞ｸ歩ｸｱ犹霞ｸ・ｸ｣犧ｹ犧巵ｸ伶ｸ｣犧・ｸ壟ｸ吭ｸ樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹呉ｹ犧樅ｸｷ犹謂ｸｭ犧伶ｸｳ犹・ｸｫ犹霞ｹ犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ";
+    public static final String cf6jIWG = "犹犧巵ｸ･犧ｵ犹謂ｸ｢犧吭ｸもｸ吭ｸｲ犧扉ｸ歩ｸｲ犧｣犧ｲ犧・ｸｫ犧･犧ｱ犧・ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ犧ｪ犧｣犹・ｸ・;
+    public static final String nV4sM42 = "犧歩ｸｲ犧｣犧ｲ犧・Warp";
+    public static final String gmwDG8 = "犧｣犧ｰ犧｢犧ｰ犧ｫ犹謂ｸｲ犧・ｹ犧霞ｸ･犧ｵ犹謂ｸ｢";
+    public static final String i1xHil7q = "犧・ｸｧ犧ｲ犧｡犧ｪ犧ｸ犹謂ｸ｡";
+    public static final String W2cV2SiD = "犧ｫ犧･犧ｱ犧壟ｸ歩ｸｲ";
+    public static final String WOvcIp = "犧・ｹ霞ｸｲ犧・ｸｫ犧･犧ｱ犧・;
+    public static final String ETJKZ = "犧･犧ｷ犧｡犧歩ｸｲ";
+    public static final String gV37I = "犧≒ｸｰ犧樅ｸ｣犧ｴ犧壟ｸｪ犧ｭ犧・ｸ・ｸ｣犧ｱ犹霞ｸ・;
     public static final String uY5ba5R = "Seed";
-    public static final String A2yDED = "ค่าตอนปิด";
-    public static final String vhatE = "ค่าตอนเปิด";
-    public static final String MIsga1 = "เสียงจาก";
-    public static final String mmKyTe = "เพิ่มเลเยอร์เสียงหรือวิดีโอก่อน";
-    public static final String v4nM7k = "อัตราขยาย";
-    public static final String lOM56Qgp = "เกณฑ์เงียบ";
-    public static final String DihUC = "ขึ้น";
-    public static final String E2gbl0 = "ลง";
-    public static final String ODTyEQI = "รายละเอียด";
-    public static final String rtKoZu = "กำลังอ่านเสียง…";
-    public static final String Bz57Kiw = "อ่านเสียงนี้ไม่ได้";
-    public static final String NlGnwG = "สร้างคีย์เฟรม";
-    public static final String zNW1K = "แทนที่";
+    public static final String A2yDED = "犧・ｹ謂ｸｲ犧歩ｸｭ犧吭ｸ巵ｸｴ犧・;
+    public static final String vhatE = "犧・ｹ謂ｸｲ犧歩ｸｭ犧吭ｹ犧巵ｸｴ犧・;
+    public static final String MIsga1 = "犹犧ｪ犧ｵ犧｢犧・ｸ謂ｸｲ犧・;
+    public static final String mmKyTe = "犹犧樅ｸｴ犹謂ｸ｡犹犧･犹犧｢犧ｭ犧｣犹呉ｹ犧ｪ犧ｵ犧｢犧・ｸｫ犧｣犧ｷ犧ｭ犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犧≒ｹ謂ｸｭ犧・;
+    public static final String v4nM7k = "犧ｭ犧ｱ犧歩ｸ｣犧ｲ犧もｸ｢犧ｲ犧｢";
+    public static final String lOM56Qgp = "犹犧≒ｸ内ｸ隊ｹ呉ｹ犧・ｸｵ犧｢犧・;
+    public static final String DihUC = "犧もｸｶ犹霞ｸ・;
+    public static final String E2gbl0 = "犧･犧・;
+    public static final String ODTyEQI = "犧｣犧ｲ犧｢犧･犧ｰ犹犧ｭ犧ｵ犧｢犧・;
+    public static final String rtKoZu = "犧≒ｸｳ犧･犧ｱ犧・ｸｭ犹謂ｸｲ犧吭ｹ犧ｪ犧ｵ犧｢犧・ｦ";
+    public static final String Bz57Kiw = "犧ｭ犹謂ｸｲ犧吭ｹ犧ｪ犧ｵ犧｢犧・ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・;
+    public static final String NlGnwG = "犧ｪ犧｣犹霞ｸｲ犧・ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡";
+    public static final String zNW1K = "犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹・;
     public static final String CF1qAa = "Warp";
-    public static final String Z9QB9l = "ตาราง Warp สำหรับเลเยอร์และกลุ่ม";
-    public static final String Fll936DY = "ขนาด";
-    public static final String bkmzgIGm9 = "หมุนและปรับขนาดภาพรอบจุดนี้ หมุดอื่นอยู่กับที่ หมุดนี้จะอยู่ตรงที่วางไว้";
-    public static final String M4CMoUT = "เลื่อน หมุน และปรับขนาดภาพรอบจุดนี้ เกินราว 100° สามเหลี่ยมใกล้หมุดอาจพับ และ 360° จะเหมือนกับ 0°";
+    public static final String Z9QB9l = "犧歩ｸｲ犧｣犧ｲ犧・Warp 犧ｪ犧ｳ犧ｫ犧｣犧ｱ犧壟ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸ･犧ｰ犧≒ｸ･犧ｸ犹謂ｸ｡";
+    public static final String Fll936DY = "犧もｸ吭ｸｲ犧・;
+    public static final String bkmzgIGm9 = "犧ｫ犧｡犧ｸ犧吭ｹ≒ｸ･犧ｰ犧巵ｸ｣犧ｱ犧壟ｸもｸ吭ｸｲ犧扉ｸ犧ｲ犧樅ｸ｣犧ｭ犧壟ｸ謂ｸｸ犧扉ｸ吭ｸｵ犹・犧ｫ犧｡犧ｸ犧扉ｸｭ犧ｷ犹謂ｸ吭ｸｭ犧｢犧ｹ犹謂ｸ≒ｸｱ犧壟ｸ伶ｸｵ犹・犧ｫ犧｡犧ｸ犧扉ｸ吭ｸｵ犹霞ｸ謂ｸｰ犧ｭ犧｢犧ｹ犹謂ｸ歩ｸ｣犧・ｸ伶ｸｵ犹謂ｸｧ犧ｲ犧・ｹ・ｸｧ犹・;
+    public static final String M4CMoUT = "犹犧･犧ｷ犹謂ｸｭ犧・犧ｫ犧｡犧ｸ犧・犹≒ｸ･犧ｰ犧巵ｸ｣犧ｱ犧壟ｸもｸ吭ｸｲ犧扉ｸ犧ｲ犧樅ｸ｣犧ｭ犧壟ｸ謂ｸｸ犧扉ｸ吭ｸｵ犹・犹犧≒ｸｴ犧吭ｸ｣犧ｲ犧ｧ 100ﾂｰ 犧ｪ犧ｲ犧｡犹犧ｫ犧･犧ｵ犹謂ｸ｢犧｡犹・ｸ≒ｸ･犹霞ｸｫ犧｡犧ｸ犧扉ｸｭ犧ｲ犧謂ｸ樅ｸｱ犧・犹≒ｸ･犧ｰ 360ﾂｰ 犧謂ｸｰ犹犧ｫ犧｡犧ｷ犧ｭ犧吭ｸ≒ｸｱ犧・0ﾂｰ";
 
     public static String W2CfFaub(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " คีย์เฟรม");
+        return v9PYFr2V.HFMOOd6dn(i, " 犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡");
     }
 
     public static String Y4rQFLLv(int[] iArr) {
@@ -1340,7 +1340,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AAWjF6fH(String str) {
-        return str.concat(" ตรงนี้");
+        return str.concat(" 犧歩ｸ｣犧・ｸ吭ｸｵ犹・);
     }
 
     @Override // core.clnTCv2M
@@ -1371,9 +1371,9 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String APK7DYvtE(float f) {
         if (f < 0.8f) {
-            return "กว้าง";
+            return "犧≒ｸｧ犹霞ｸｲ犧・;
         }
-        return f > 1.25f ? "เทเล" : "ปกติ";
+        return f > 1.25f ? "犹犧伶ｹ犧･" : "犧巵ｸ≒ｸ歩ｸｴ";
     }
 
     @Override // core.clnTCv2M
@@ -1394,7 +1394,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AYxwr(String str) {
-        return FrFCZD.M2b6zB(str) ? "ค่าน้ำหนัก" : "ค่าน้ำหนัก · ".concat(str);
+        return FrFCZD.M2b6zB(str) ? "犧・ｹ謂ｸｲ犧吭ｹ霞ｸｳ犧ｫ犧吭ｸｱ犧・ : "犧・ｹ謂ｸｲ犧吭ｹ霞ｸｳ犧ｫ犧吭ｸｱ犧・ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1450,7 +1450,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Au3hwFUl8(int i) {
-        return i > 0 ? H6OWkXZ5h.VqSO4Lt("ลบ ", W2CfFaub(i), " ที่เลือก") : "ลบคีย์เฟรมที่เลือก";
+        return i > 0 ? H6OWkXZ5h.VqSO4Lt("犧･犧・", W2CfFaub(i), " 犧伶ｸｵ犹謂ｹ犧･犧ｷ犧ｭ犧・) : "犧･犧壟ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧伶ｸｵ犹謂ｹ犧･犧ｷ犧ｭ犧・;
     }
 
     @Override // core.clnTCv2M
@@ -1480,7 +1480,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String B7IKWc(String str) {
-        return H6OWkXZ5h.VqSO4Lt("ไม่มี", str, "ที่นี่");
+        return H6OWkXZ5h.VqSO4Lt("犹・ｸ｡犹謂ｸ｡犧ｵ", str, "犧伶ｸｵ犹謂ｸ吭ｸｵ犹・);
     }
 
     @Override // core.clnTCv2M
@@ -1517,7 +1517,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String BEo3CeU(String str) {
         str.getClass();
-        return "บันทึกไว้ที่ ".concat(str);
+        return "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ・ｸｧ犹霞ｸ伶ｸｵ犹・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1582,7 +1582,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String BbCaqb(int i, boolean z) {
-        return z ? lwH0w.ADIKda(i, "กำลังปรับวิดีโอให้เหมาะสม · ", "% · หยุดชั่วคราวขณะเล่น") : lwH0w.ADIKda(i, "กำลังปรับวิดีโอให้เหมาะกับตัวอย่าง · ", "%");
+        return z ? lwH0w.ADIKda(i, "犧≒ｸｳ犧･犧ｱ犧・ｸ巵ｸ｣犧ｱ犧壟ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犹・ｸｫ犹霞ｹ犧ｫ犧｡犧ｲ犧ｰ犧ｪ犧｡ ﾂｷ ", "% ﾂｷ 犧ｫ犧｢犧ｸ犧扉ｸ癌ｸｱ犹謂ｸｧ犧・ｸ｣犧ｲ犧ｧ犧もｸ内ｸｰ犹犧･犹謂ｸ・) : lwH0w.ADIKda(i, "犧≒ｸｳ犧･犧ｱ犧・ｸ巵ｸ｣犧ｱ犧壟ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犹・ｸｫ犹霞ｹ犧ｫ犧｡犧ｲ犧ｰ犧≒ｸｱ犧壟ｸ歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ﾂｷ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -1608,7 +1608,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String BmrIJMWdv(String str) {
         str.getClass();
-        return "ผลลัพธ์ ".concat(str);
+        return "犧憫ｸ･犧･犧ｱ犧樅ｸ倨ｹ・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1705,12 +1705,12 @@ public final class reWT2Wwam implements clnTCv2M {
     public final String C2nVV(String str, String str2) {
         str.getClass();
         str2.getClass();
-        return str + " สาเหตุ: " + str2;
+        return str + " 犧ｪ犧ｲ犹犧ｫ犧歩ｸｸ: " + str2;
     }
 
     @Override // core.clnTCv2M
     public final String C43Scbnp(int i) {
-        return lwH0w.ADIKda(i, "เวลาเหลื่อม: เรนเดอร์เพิ่มสูงสุด ", " ครั้งต่อเฟรม");
+        return lwH0w.ADIKda(i, "犹犧ｧ犧･犧ｲ犹犧ｫ犧･犧ｷ犹謂ｸｭ犧｡: 犹犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｹ犧樅ｸｴ犹謂ｸ｡犧ｪ犧ｹ犧・ｸｪ犧ｸ犧・", " 犧・ｸ｣犧ｱ犹霞ｸ・ｸ歩ｹ謂ｸｭ犹犧游ｸ｣犧｡");
     }
 
     @Override // core.clnTCv2M
@@ -1741,7 +1741,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String CCFXPF0(int i) {
-        return lwH0w.ADIKda(i, "ย้ายวัตถุ ", " ชิ้นเข้าฉากแล้ว");
+        return lwH0w.ADIKda(i, "犧｢犹霞ｸｲ犧｢犧ｧ犧ｱ犧歩ｸ籾ｸｸ ", " 犧癌ｸｴ犹霞ｸ吭ｹ犧もｹ霞ｸｲ犧霞ｸｲ犧≒ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -1792,7 +1792,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String CYlxBT(int i) {
-        return lwH0w.pCMOplmOO(i, "จุด ");
+        return lwH0w.pCMOplmOO(i, "犧謂ｸｸ犧・");
     }
 
     @Override // core.clnTCv2M
@@ -1855,7 +1855,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Cib9uFq(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("วัสดุ", "แสง", "มุมมอง", "ข้อความ").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("犧ｧ犧ｱ犧ｪ犧扉ｸｸ", "犹≒ｸｪ犧・, "犧｡犧ｸ犧｡犧｡犧ｭ犧・, "犧もｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡").get(i);
     }
 
     @Override // core.clnTCv2M
@@ -1905,7 +1905,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DI7PshGiJ(int i, int i2) {
-        return i == 0 ? "ไม่พบเฟรมซ้ำ" : v9PYFr2V.ADIKda(" ช่วงที่น่าสงสัย · ", i, " เฟรมซ้ำ", i2);
+        return i == 0 ? "犹・ｸ｡犹謂ｸ樅ｸ壟ｹ犧游ｸ｣犧｡犧金ｹ霞ｸｳ" : v9PYFr2V.ADIKda(" 犧癌ｹ謂ｸｧ犧・ｸ伶ｸｵ犹謂ｸ吭ｹ謂ｸｲ犧ｪ犧・ｸｪ犧ｱ犧｢ ﾂｷ ", i, " 犹犧游ｸ｣犧｡犧金ｹ霞ｸｳ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -1935,7 +1935,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DPdYBU(int i) {
-        return lwH0w.pCMOplmOO(i, "พารามิเตอร์ ");
+        return lwH0w.pCMOplmOO(i, "犧樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹・");
     }
 
     @Override // core.clnTCv2M
@@ -1950,7 +1950,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DVehOvVpO(String str) {
-        return H6OWkXZ5h.VqSO4Lt("ใช้เอฟเฟกต์ Pro: ", str, " การแก้ไขใช้ได้ฟรี แต่การส่งออกที่มีเอฟเฟกต์นี้ต้องใช้ Pro");
+        return H6OWkXZ5h.VqSO4Lt("犹・ｸ癌ｹ霞ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・Pro: ", str, " 犧≒ｸｲ犧｣犹≒ｸ≒ｹ霞ｹ・ｸもｹ・ｸ癌ｹ霞ｹ・ｸ扉ｹ霞ｸ游ｸ｣犧ｵ 犹≒ｸ歩ｹ謂ｸ≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ伶ｸｵ犹謂ｸ｡犧ｵ犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ呉ｸ吭ｸｵ犹霞ｸ歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・Pro");
     }
 
     @Override // core.clnTCv2M
@@ -1961,7 +1961,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DaKZR(int i, int i2) {
-        return lwH0w.QVd7WzeM(" px)", i2, lwH0w.qLct9R1Ik("ข้าม ", " รายการเพราะใหญ่เกินไป (เกิน ", i, " × ", i2));
+        return lwH0w.QVd7WzeM(" px)", i2, lwH0w.qLct9R1Ik("犧もｹ霞ｸｲ犧｡ ", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣犹犧樅ｸ｣犧ｲ犧ｰ犹・ｸｫ犧財ｹ謂ｹ犧≒ｸｴ犧吭ｹ・ｸ・(犹犧≒ｸｴ犧・", i, " ﾃ・", i2));
     }
 
     @Override // core.clnTCv2M
@@ -2100,7 +2100,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E7vkrM5kx(int i, boolean z) {
-        return H6OWkXZ5h.qLct9R1Ik("กำลังแทร็ก", z ? "ไปข้างหน้า" : "ย้อนกลับ", " ", i, "%");
+        return H6OWkXZ5h.qLct9R1Ik("犧≒ｸｳ犧･犧ｱ犧・ｹ≒ｸ伶ｸ｣犹・ｸ・, z ? "犹・ｸ巵ｸもｹ霞ｸｲ犧・ｸｫ犧吭ｹ霞ｸｲ" : "犧｢犹霞ｸｭ犧吭ｸ≒ｸ･犧ｱ犧・, " ", i, "%");
     }
 
     @Override // core.clnTCv2M
@@ -2115,7 +2115,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E9aJG(int i, int i2) {
-        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, " จุด") : v9PYFr2V.ADIKda(" จุด · ", i, " พาธ", i2);
+        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, " 犧謂ｸｸ犧・) : v9PYFr2V.ADIKda(" 犧謂ｸｸ犧・ﾂｷ ", i, " 犧樅ｸｲ犧・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -2140,7 +2140,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String EKl9N(String str) {
-        return x81uH1X.ETXmI(str, "ตัวเข้ารหัสของโทรศัพท์เครื่องนี้จำกัดไว้ที่ ", str, " Mbps");
+        return x81uH1X.ETXmI(str, "犧歩ｸｱ犧ｧ犹犧もｹ霞ｸｲ犧｣犧ｫ犧ｱ犧ｪ犧もｸｭ犧・ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹霞ｸ謂ｸｳ犧≒ｸｱ犧扉ｹ・ｸｧ犹霞ｸ伶ｸｵ犹・", str, " Mbps");
     }
 
     @Override // core.clnTCv2M
@@ -2274,7 +2274,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String EzB2z(int i) {
-        return lwH0w.ADIKda(i, "เลือก ", " เลเยอร์");
+        return lwH0w.ADIKda(i, "犹犧･犧ｷ犧ｭ犧・", " 犹犧･犹犧｢犧ｭ犧｣犹・);
     }
 
     @Override // core.clnTCv2M
@@ -2435,7 +2435,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String G8oeKjbx(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("กำลังบันทึกรูปทรง · ", str, " = ", str2);
+        return H6OWkXZ5h.rj2oTU("犧≒ｸｳ犧･犧ｱ犧・ｸ壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ｣犧ｹ犧巵ｸ伶ｸ｣犧・ﾂｷ ", str, " = ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -2463,7 +2463,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GRG5ciOJY(int i) {
-        return lwH0w.ADIKda(i, "กำลังคำนวณค่าน้ำหนักผิว… ", "%");
+        return lwH0w.ADIKda(i, "犧≒ｸｳ犧･犧ｱ犧・ｸ・ｸｳ犧吭ｸｧ犧内ｸ・ｹ謂ｸｲ犧吭ｹ霞ｸｳ犧ｫ犧吭ｸｱ犧≒ｸ憫ｸｴ犧ｧ窶ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -2473,7 +2473,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GbjrS(String str) {
-        return "ลองอีกครั้งใน ".concat(str);
+        return "犧･犧ｭ犧・ｸｭ犧ｵ犧≒ｸ・ｸ｣犧ｱ犹霞ｸ・ｹ・ｸ・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -2500,7 +2500,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GsgECIv15(int i) {
-        return lwH0w.ADIKda(i, "นำเข้าเลเยอร์ที่คลิปไว้ ", " รายการโดยไม่มีคลิปปิ้ง");
+        return lwH0w.ADIKda(i, "犧吭ｸｳ犹犧もｹ霞ｸｲ犹犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｸ・ｸ･犧ｴ犧巵ｹ・ｸｧ犹・", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣犹もｸ扉ｸ｢犹・ｸ｡犹謂ｸ｡犧ｵ犧・ｸ･犧ｴ犧巵ｸ巵ｸｴ犹霞ｸ・);
     }
 
     @Override // core.clnTCv2M
@@ -2611,7 +2611,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Hn9f5(int i, int i2) {
-        return lwH0w.AAWjF6fH("◆", i, " → ◆", i2);
+        return lwH0w.AAWjF6fH("笳・, i, " 竊・笳・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -2671,7 +2671,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String I98Im(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " แถว");
+        return v9PYFr2V.HFMOOd6dn(i, " 犹≒ｸ籾ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -2737,7 +2737,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ISKYepzJ(int i, int i2, String str) {
-        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, " พรีเซ็ต"), " · ", str, i2 > 0 ? lwH0w.ADIKda(i2, " · มี ", " รายการ Pro") : "");
+        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, " 犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・), " ﾂｷ ", str, i2 > 0 ? lwH0w.ADIKda(i2, " ﾂｷ 犧｡犧ｵ ", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣ Pro") : "");
     }
 
     @Override // core.clnTCv2M
@@ -2759,7 +2759,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String IeSHm(int i) {
-        return i == 1 ? "ได้รับแสงจากฉาก 1 ดวง แสงของตัวเองด้านล่างปิดอยู่" : lwH0w.ADIKda(i, "ได้รับแสงจากฉาก ", " ดวง แสงของตัวเองด้านล่างปิดอยู่");
+        return i == 1 ? "犹・ｸ扉ｹ霞ｸ｣犧ｱ犧壟ｹ≒ｸｪ犧・ｸ謂ｸｲ犧≒ｸ霞ｸｲ犧・1 犧扉ｸｧ犧・犹≒ｸｪ犧・ｸもｸｭ犧・ｸ歩ｸｱ犧ｧ犹犧ｭ犧・ｸ扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・ｸ巵ｸｴ犧扉ｸｭ犧｢犧ｹ犹・ : lwH0w.ADIKda(i, "犹・ｸ扉ｹ霞ｸ｣犧ｱ犧壟ｹ≒ｸｪ犧・ｸ謂ｸｲ犧≒ｸ霞ｸｲ犧・", " 犧扉ｸｧ犧・犹≒ｸｪ犧・ｸもｸｭ犧・ｸ歩ｸｱ犧ｧ犹犧ｭ犧・ｸ扉ｹ霞ｸｲ犧吭ｸ･犹謂ｸｲ犧・ｸ巵ｸｴ犧扉ｸｭ犧｢犧ｹ犹・);
     }
 
     @Override // core.clnTCv2M
@@ -2811,7 +2811,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Is71g(String str, String str2) {
-        return cJndfciT.qLct9R1Ik("ไม่มีในเครื่องนี้: ", str, " ส่วนอื่นของ ", str2, " ยังใช้ได้");
+        return cJndfciT.qLct9R1Ik("犹・ｸ｡犹謂ｸ｡犧ｵ犹・ｸ吭ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹・ ", str, " 犧ｪ犹謂ｸｧ犧吭ｸｭ犧ｷ犹謂ｸ吭ｸもｸｭ犧・", str2, " 犧｢犧ｱ犧・ｹ・ｸ癌ｹ霞ｹ・ｸ扉ｹ・);
     }
 
     @Override // core.clnTCv2M
@@ -2897,7 +2897,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String JKtwh() {
         this.f6rOkeW.getClass();
-        return "No handles yet. Make them in Edit 3D → Rig → Handles.";
+        return "No handles yet. Make them in Edit 3D 竊・Rig 竊・Handles.";
     }
 
     @Override // core.clnTCv2M
@@ -2909,13 +2909,13 @@ public final class reWT2Wwam implements clnTCv2M {
     public final String JPg2Z1L(String str) {
         switch (str) {
             case "ambient":
-                return "ยกเงาทุกส่วนให้สว่างเท่ากัน ลดค่าเพื่อให้คอนทราสต์มากขึ้น";
+                return "犧｢犧≒ｹ犧・ｸｲ犧伶ｸｸ犧≒ｸｪ犹謂ｸｧ犧吭ｹ・ｸｫ犹霞ｸｪ犧ｧ犹謂ｸｲ犧・ｹ犧伶ｹ謂ｸｲ犧≒ｸｱ犧・犧･犧扉ｸ・ｹ謂ｸｲ犹犧樅ｸｷ犹謂ｸｭ犹・ｸｫ犹霞ｸ・ｸｭ犧吭ｸ伶ｸ｣犧ｲ犧ｪ犧歩ｹ呉ｸ｡犧ｲ犧≒ｸもｸｶ犹霞ｸ・;
             case "key":
-                return "แสงที่แรงที่สุด ให้ไฮไลต์สว่างและเงาหลัก";
+                return "犹≒ｸｪ犧・ｸ伶ｸｵ犹謂ｹ≒ｸ｣犧・ｸ伶ｸｵ犹謂ｸｪ犧ｸ犧・犹・ｸｫ犹霞ｹ・ｸｮ犹・ｸ･犧歩ｹ呉ｸｪ犧ｧ犹謂ｸｲ犧・ｹ≒ｸ･犧ｰ犹犧・ｸｲ犧ｫ犧･犧ｱ犧・;
             case "rim":
-                return "ส่องจากด้านหลังและเน้นขอบของโมเดล";
+                return "犧ｪ犹謂ｸｭ犧・ｸ謂ｸｲ犧≒ｸ扉ｹ霞ｸｲ犧吭ｸｫ犧･犧ｱ犧・ｹ≒ｸ･犧ｰ犹犧吭ｹ霞ｸ吭ｸもｸｭ犧壟ｸもｸｭ犧・ｹもｸ｡犹犧扉ｸ･";
             case "fill":
-                return "แสงที่นุ่มกว่าจากอีกด้าน เพื่อไม่ให้เงาดำสนิท";
+                return "犹≒ｸｪ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｸ犹謂ｸ｡犧≒ｸｧ犹謂ｸｲ犧謂ｸｲ犧≒ｸｭ犧ｵ犧≒ｸ扉ｹ霞ｸｲ犧・犹犧樅ｸｷ犹謂ｸｭ犹・ｸ｡犹謂ｹ・ｸｫ犹霞ｹ犧・ｸｲ犧扉ｸｳ犧ｪ犧吭ｸｴ犧・;
             default:
                 return str;
         }
@@ -3102,12 +3102,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String KYBRJK(int i) {
-        return lwH0w.ADIKda(i, "เวอร์ชันนี้ใช้ ", " รายการในไฟล์นี้ไม่ได้");
+        return lwH0w.ADIKda(i, "犹犧ｧ犧ｭ犧｣犹呉ｸ癌ｸｱ犧吭ｸ吭ｸｵ犹霞ｹ・ｸ癌ｹ・", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣犹・ｸ吭ｹ・ｸ游ｸ･犹呉ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・);
     }
 
     @Override // core.clnTCv2M
     public final String KYmEY(String str) {
-        return H6OWkXZ5h.VqSO4Lt("ลบ “", str, "” ไหม");
+        return H6OWkXZ5h.VqSO4Lt("犧･犧・窶・, str, "窶・犹・ｸｫ犧｡");
     }
 
     @Override // core.clnTCv2M
@@ -3140,7 +3140,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String KjEUYn(String str) {
         str.getClass();
-        return "สำหรับ: ".concat(str);
+        return "犧ｪ犧ｳ犧ｫ犧｣犧ｱ犧・ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3230,7 +3230,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String LZj9Mk(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " เอฟเฟกต์ Pro");
+        return v9PYFr2V.HFMOOd6dn(i, " 犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・Pro");
     }
 
     @Override // core.clnTCv2M
@@ -3270,7 +3270,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String LjzdkTaiR(int i) {
-        return lwH0w.ADIKda(i, "สร้างกลุ่มสำหรับ ", " เลเยอร์แล้ว");
+        return lwH0w.ADIKda(i, "犧ｪ犧｣犹霞ｸｲ犧・ｸ≒ｸ･犧ｸ犹謂ｸ｡犧ｪ犧ｳ犧ｫ犧｣犧ｱ犧・", " 犹犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -3308,19 +3308,19 @@ public final class reWT2Wwam implements clnTCv2M {
         jkjpnh.getClass();
         switch (v4Byi3w.f6rOkeW[jkjpnh.ordinal()]) {
             case 1:
-                return "ไม่มี";
+                return "犹・ｸ｡犹謂ｸ｡犧ｵ";
             case 2:
-                return "บวก";
+                return "犧壟ｸｧ犧・;
             case 3:
-                return "ลบ";
+                return "犧･犧・;
             case 4:
-                return "ตัดกัน";
+                return "犧歩ｸｱ犧扉ｸ≒ｸｱ犧・;
             case 5:
-                return "สว่างขึ้น";
+                return "犧ｪ犧ｧ犹謂ｸｲ犧・ｸもｸｶ犹霞ｸ・;
             case 6:
-                return "มืดลง";
+                return "犧｡犧ｷ犧扉ｸ･犧・;
             case 7:
-                return "ผลต่าง";
+                return "犧憫ｸ･犧歩ｹ謂ｸｲ犧・;
             default:
                 hLre3N.ADIKda();
                 return null;
@@ -3425,7 +3425,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MPSftFi5(String str) {
-        return str.concat(" ไม่ใช่เลเยอร์ข้อความ");
+        return str.concat(" 犹・ｸ｡犹謂ｹ・ｸ癌ｹ謂ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸもｹ霞ｸｭ犧・ｸｧ犧ｲ犧｡");
     }
 
     @Override // core.clnTCv2M
@@ -3435,7 +3435,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MaUFXo(int i) {
-        return lwH0w.ADIKda(i, "แก้ได้ ", "% ของคลิป กล้องจะอยู่กับที่นอกช่วงนั้น");
+        return lwH0w.ADIKda(i, "犹≒ｸ≒ｹ霞ｹ・ｸ扉ｹ・", "% 犧もｸｭ犧・ｸ・ｸ･犧ｴ犧・犧≒ｸ･犹霞ｸｭ犧・ｸ謂ｸｰ犧ｭ犧｢犧ｹ犹謂ｸ≒ｸｱ犧壟ｸ伶ｸｵ犹謂ｸ吭ｸｭ犧≒ｸ癌ｹ謂ｸｧ犧・ｸ吭ｸｱ犹霞ｸ・);
     }
 
     @Override // core.clnTCv2M
@@ -3476,7 +3476,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MlwePZr(int i) {
-        return lwH0w.ADIKda(i, "โฟลเดอร์ ", " รายการกลายเป็นกลุ่ม");
+        return lwH0w.ADIKda(i, "犹もｸ游ｸ･犹犧扉ｸｭ犧｣犹・", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣犧≒ｸ･犧ｲ犧｢犹犧巵ｹ・ｸ吭ｸ≒ｸ･犧ｸ犹謂ｸ｡");
     }
 
     @Override // core.clnTCv2M
@@ -3497,7 +3497,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String N9K9Osmg(String str) {
-        return "ยังไม่รองรับ: ".concat(str);
+        return "犧｢犧ｱ犧・ｹ・ｸ｡犹謂ｸ｣犧ｭ犧・ｸ｣犧ｱ犧・ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3584,7 +3584,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String NmW8EW(String str) {
         str.getClass();
-        return str.equals("camera") ? "อยู่กับมุมมอง" : "หมุนตามโมเดล";
+        return str.equals("camera") ? "犧ｭ犧｢犧ｹ犹謂ｸ≒ｸｱ犧壟ｸ｡犧ｸ犧｡犧｡犧ｭ犧・ : "犧ｫ犧｡犧ｸ犧吭ｸ歩ｸｲ犧｡犹もｸ｡犹犧扉ｸ･";
     }
 
     @Override // core.clnTCv2M
@@ -3658,8 +3658,8 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String O2mmy7(int i) {
-        Object obj = "เพิ่ม";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("เพิ่ม", "ลบออก", "เกลี่ย");
+        Object obj = "犹犧樅ｸｴ犹謂ｸ｡";
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("犹犧樅ｸｴ犹謂ｸ｡", "犧･犧壟ｸｭ犧ｭ犧・, "犹犧≒ｸ･犧ｵ犹謂ｸ｢");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -3708,15 +3708,15 @@ public final class reWT2Wwam implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "EXIT":
-                return "ออก";
+                return "犧ｭ犧ｭ犧・;
             case "SPIN":
-                return "หมุน";
+                return "犧ｫ犧｡犧ｸ犧・;
             case "ENTER":
-                return "เข้า";
+                return "犹犧もｹ霞ｸｲ";
             case "FLOAT":
-                return "ลอย";
+                return "犧･犧ｭ犧｢";
             case "ORBIT":
-                return "โคจร";
+                return "犹もｸ・ｸ謂ｸ｣";
             default:
                 return str;
         }
@@ -3755,7 +3755,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String OPkSpYt(int i) {
-        return lwH0w.pCMOplmOO(i + 1, "วัสดุ ");
+        return lwH0w.pCMOplmOO(i + 1, "犧ｧ犧ｱ犧ｪ犧扉ｸｸ ");
     }
 
     @Override // core.clnTCv2M
@@ -3775,7 +3775,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Occ3s(int i) {
-        return v9PYFr2V.QVd7WzeM(" ", "ไฟล์", i, "ไม่อยู่ในโทรศัพท์เครื่องนี้แล้วและรวมไม่ได้");
+        return v9PYFr2V.QVd7WzeM(" ", "犹・ｸ游ｸ･犹・, i, "犹・ｸ｡犹謂ｸｭ犧｢犧ｹ犹謂ｹ・ｸ吭ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹霞ｹ≒ｸ･犹霞ｸｧ犹≒ｸ･犧ｰ犧｣犧ｧ犧｡犹・ｸ｡犹謂ｹ・ｸ扉ｹ・);
     }
 
     @Override // core.clnTCv2M
@@ -3864,7 +3864,7 @@ public final class reWT2Wwam implements clnTCv2M {
     public final String Ovbds(String str) {
         str.getClass();
         this.f6rOkeW.getClass();
-        return "Physics · ".concat(str);
+        return "Physics ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3890,7 +3890,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String P7xmDpJpu(int i) {
-        return lwH0w.pCMOplmOO(i + 1, "คลิป ");
+        return lwH0w.pCMOplmOO(i + 1, "犧・ｸ･犧ｴ犧・");
     }
 
     @Override // core.clnTCv2M
@@ -3941,7 +3941,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String PbssQT(int i) {
-        return lwH0w.pCMOplmOO(i, "ดูโฆษณาเพื่อส่งออก · วันนี้เหลือ ");
+        return lwH0w.pCMOplmOO(i, "犧扉ｸｹ犹もｸ・ｸｩ犧内ｸｲ犹犧樅ｸｷ犹謂ｸｭ犧ｪ犹謂ｸ・ｸｭ犧ｭ犧・ﾂｷ 犧ｧ犧ｱ犧吭ｸ吭ｸｵ犹霞ｹ犧ｫ犧･犧ｷ犧ｭ ");
     }
 
     @Override // core.clnTCv2M
@@ -3982,12 +3982,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Pndr9Bgd(int i) {
-        return lwH0w.ADIKda(i, "วาง (", ")");
+        return lwH0w.ADIKda(i, "犧ｧ犧ｲ犧・(", ")");
     }
 
     @Override // core.clnTCv2M
     public final String PoYmn8(int i) {
-        return lwH0w.ADIKda(i, "ทำให้นิ่งแล้ว · สเกลอัตโนมัติ ", "%");
+        return lwH0w.ADIKda(i, "犧伶ｸｳ犹・ｸｫ犹霞ｸ吭ｸｴ犹謂ｸ・ｹ≒ｸ･犹霞ｸｧ ﾂｷ 犧ｪ犹犧≒ｸ･犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4026,27 +4026,27 @@ public final class reWT2Wwam implements clnTCv2M {
                 return str;
             case -892145000:
                 if (str.equals("ambient")) {
-                    return "แสงรวม";
+                    return "犹≒ｸｪ犧・ｸ｣犧ｧ犧｡";
                 }
                 return str;
             case -85904877:
                 if (str.equals("environment")) {
-                    return "ภาพสะท้อน";
+                    return "犧犧ｲ犧樅ｸｪ犧ｰ犧伶ｹ霞ｸｭ犧・;
                 }
                 return str;
             case 106079:
                 if (str.equals("key")) {
-                    return "แสงหลัก";
+                    return "犹≒ｸｪ犧・ｸｫ犧･犧ｱ犧・;
                 }
                 return str;
             case 112918:
                 if (str.equals("rim")) {
-                    return "แสงหลัง";
+                    return "犹≒ｸｪ犧・ｸｫ犧･犧ｱ犧・;
                 }
                 return str;
             case 3143043:
                 if (str.equals("fill")) {
-                    return "แสงเสริม";
+                    return "犹≒ｸｪ犧・ｹ犧ｪ犧｣犧ｴ犧｡";
                 }
                 return str;
             default:
@@ -4085,17 +4085,17 @@ public final class reWT2Wwam implements clnTCv2M {
         str.getClass();
         switch (str.hashCode()) {
             case -2024427263:
-                return !str.equals("MEMORY") ? "มอร์ฟเหล่านี้ขยับไม่ได้ โมเดลจะคงรูปร่างที่นำเข้า" : "หน่วยความจำกราฟิกไม่พอที่จะขยับมอร์ฟ โมเดลจะคงรูปร่างที่นำเข้า";
+                return !str.equals("MEMORY") ? "犧｡犧ｭ犧｣犹呉ｸ游ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｸもｸ｢犧ｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ" : "犧ｫ犧吭ｹ謂ｸｧ犧｢犧・ｸｧ犧ｲ犧｡犧謂ｸｳ犧≒ｸ｣犧ｲ犧游ｸｴ犧≒ｹ・ｸ｡犹謂ｸ樅ｸｭ犧伶ｸｵ犹謂ｸ謂ｸｰ犧もｸ｢犧ｱ犧壟ｸ｡犧ｭ犧｣犹呉ｸ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ";
             case -1368935344:
-                return !str.equals("TOO_LARGE") ? "มอร์ฟเหล่านี้ขยับไม่ได้ โมเดลจะคงรูปร่างที่นำเข้า" : "มอร์ฟเหล่านี้ใหญ่เกินกว่าจะขยับบนอุปกรณ์นี้ โมเดลจะคงรูปร่างที่นำเข้า";
+                return !str.equals("TOO_LARGE") ? "犧｡犧ｭ犧｣犹呉ｸ游ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｸもｸ｢犧ｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ" : "犧｡犧ｭ犧｣犹呉ｸ游ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｹ・ｸｫ犧財ｹ謂ｹ犧≒ｸｴ犧吭ｸ≒ｸｧ犹謂ｸｲ犧謂ｸｰ犧もｸ｢犧ｱ犧壟ｸ壟ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ";
             case -909445897:
-                return !str.equals("MANUAL_RIG") ? "มอร์ฟเหล่านี้ขยับไม่ได้ โมเดลจะคงรูปร่างที่นำเข้า" : "มอร์ฟขยับร่วมกับริกแบบแมนนวลนี้ไม่ได้ โมเดลจะคงรูปร่างที่นำเข้า";
+                return !str.equals("MANUAL_RIG") ? "犧｡犧ｭ犧｣犹呉ｸ游ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｸもｸ｢犧ｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ" : "犧｡犧ｭ犧｣犹呉ｸ游ｸもｸ｢犧ｱ犧壟ｸ｣犹謂ｸｧ犧｡犧≒ｸｱ犧壟ｸ｣犧ｴ犧≒ｹ≒ｸ壟ｸ壟ｹ≒ｸ｡犧吭ｸ吭ｸｧ犧･犧吭ｸｵ犹霞ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ";
             case 68932:
-                return !str.equals("ES2") ? "มอร์ฟเหล่านี้ขยับไม่ได้ โมเดลจะคงรูปร่างที่นำเข้า" : "กราฟิกของโทรศัพท์เครื่องนี้ขยับมอร์ฟไม่ได้ โมเดลจะคงรูปร่างที่นำเข้า";
+                return !str.equals("ES2") ? "犧｡犧ｭ犧｣犹呉ｸ游ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｸもｸ｢犧ｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ" : "犧≒ｸ｣犧ｲ犧游ｸｴ犧≒ｸもｸｭ犧・ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹霞ｸもｸ｢犧ｱ犧壟ｸ｡犧ｭ犧｣犹呉ｸ游ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ";
             case 70796:
-                return !str.equals("GPU") ? "มอร์ฟเหล่านี้ขยับไม่ได้ โมเดลจะคงรูปร่างที่นำเข้า" : "หน่วยความจำกราฟิกไม่พอที่จะขยับมอร์ฟ โมเดลจะคงรูปร่างที่นำเข้า";
+                return !str.equals("GPU") ? "犧｡犧ｭ犧｣犹呉ｸ游ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｸもｸ｢犧ｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ" : "犧ｫ犧吭ｹ謂ｸｧ犧｢犧・ｸｧ犧ｲ犧｡犧謂ｸｳ犧≒ｸ｣犧ｲ犧游ｸｴ犧≒ｹ・ｸ｡犹謂ｸ樅ｸｭ犧伶ｸｵ犹謂ｸ謂ｸｰ犧もｸ｢犧ｱ犧壟ｸ｡犧ｭ犧｣犹呉ｸ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ";
             default:
-                return "มอร์ฟเหล่านี้ขยับไม่ได้ โมเดลจะคงรูปร่างที่นำเข้า";
+                return "犧｡犧ｭ犧｣犹呉ｸ游ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｸもｸ｢犧ｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犹もｸ｡犹犧扉ｸ･犧謂ｸｰ犧・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ伶ｸｵ犹謂ｸ吭ｸｳ犹犧もｹ霞ｸｲ";
         }
     }
 
@@ -4106,7 +4106,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QEqajtNvz(int i) {
-        return lwH0w.ADIKda(i, "บันทึกรูปทรงบน ", " เลเยอร์แล้ว");
+        return lwH0w.ADIKda(i, "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ｣犧ｹ犧巵ｸ伶ｸ｣犧・ｸ壟ｸ・", " 犹犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -4149,7 +4149,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String QVEUB(float f) {
         int i = (int) f;
-        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "×");
+        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "ﾃ・);
     }
 
     @Override // core.clnTCv2M
@@ -4199,7 +4199,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QhCrI(int i) {
-        return lwH0w.ADIKda(i, "ลบ ", " และแก้ใหม่");
+        return lwH0w.ADIKda(i, "犧･犧・", " 犹≒ｸ･犧ｰ犹≒ｸ≒ｹ霞ｹ・ｸｫ犧｡犹・);
     }
 
     @Override // core.clnTCv2M
@@ -4219,9 +4219,9 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qt5omzVZV(int i, int i2) {
-        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("ตัวเข้ารหัสวิดีโอของโทรศัพท์นี้รองรับสูงสุด ", "×", i, " ไฟล์จะมีขนาด ", i2);
+        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("犧歩ｸｱ犧ｧ犹犧もｹ霞ｸｲ犧｣犧ｫ犧ｱ犧ｪ犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ犧もｸｭ犧・ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｸ吭ｸｵ犹霞ｸ｣犧ｭ犧・ｸ｣犧ｱ犧壟ｸｪ犧ｹ犧・ｸｪ犧ｸ犧・", "ﾃ・, i, " 犹・ｸ游ｸ･犹呉ｸ謂ｸｰ犧｡犧ｵ犧もｸ吭ｸｲ犧・", i2);
         sbQLct9R1Ik.append(i);
-        sbQLct9R1Ik.append("×");
+        sbQLct9R1Ik.append("ﾃ・);
         sbQLct9R1Ik.append(i2);
         return sbQLct9R1Ik.toString();
     }
@@ -4233,7 +4233,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qu9x6R(int i) {
-        return lwH0w.ADIKda(i, "บันทึกพรีเซ็ต (", ")");
+        return lwH0w.ADIKda(i, "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ・(", ")");
     }
 
     @Override // core.clnTCv2M
@@ -4411,7 +4411,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String RrZNvaJgJ(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " เลเยอร์");
+        return v9PYFr2V.HFMOOd6dn(i, " 犹犧･犹犧｢犧ｭ犧｣犹・);
     }
 
     @Override // core.clnTCv2M
@@ -4431,7 +4431,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String RuFVU(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("เปอร์สเปกทีฟ", "หน้า", "หลัง", "ซ้าย", "ขวา", "บน", "ล่าง").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("犹犧巵ｸｭ犧｣犹呉ｸｪ犹犧巵ｸ≒ｸ伶ｸｵ犧・, "犧ｫ犧吭ｹ霞ｸｲ", "犧ｫ犧･犧ｱ犧・, "犧金ｹ霞ｸｲ犧｢", "犧もｸｧ犧ｲ", "犧壟ｸ・, "犧･犹謂ｸｲ犧・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -4477,7 +4477,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String SELLX(String str) {
-        return "ลองที่ ".concat(str);
+        return "犧･犧ｭ犧・ｸ伶ｸｵ犹・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -4491,9 +4491,9 @@ public final class reWT2Wwam implements clnTCv2M {
             case "toon":
                 return "Toon";
             case "matte":
-                return "ด้าน";
+                return "犧扉ｹ霞ｸｲ犧・;
             case "metal":
-                return "โลหะ";
+                return "犹もｸ･犧ｫ犧ｰ";
             case "unlit":
                 return "Flat";
             default:
@@ -4513,7 +4513,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String SPBvN2(int i) {
-        return lwH0w.ADIKda(i, "รวมคลิปปิ้งมาสก์ ", " รายการแล้ว");
+        return lwH0w.ADIKda(i, "犧｣犧ｧ犧｡犧・ｸ･犧ｴ犧巵ｸ巵ｸｴ犹霞ｸ・ｸ｡犧ｲ犧ｪ犧≒ｹ・", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -4652,7 +4652,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String T7yOJhhY(String str) {
-        return x81uH1X.ETXmI(str, "ไม่ได้ติดตั้งฟอนต์ “", str, "” จะใช้ฟอนต์เริ่มต้นแทน");
+        return x81uH1X.ETXmI(str, "犹・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ歩ｸｴ犧扉ｸ歩ｸｱ犹霞ｸ・ｸ游ｸｭ犧吭ｸ歩ｹ・窶・, str, "窶・犧謂ｸｰ犹・ｸ癌ｹ霞ｸ游ｸｭ犧吭ｸ歩ｹ呉ｹ犧｣犧ｴ犹謂ｸ｡犧歩ｹ霞ｸ吭ｹ≒ｸ伶ｸ・);
     }
 
     @Override // core.clnTCv2M
@@ -4678,7 +4678,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String TFGZk(String str, float f) {
         str.getClass();
-        return v9PYFr2V.ETXmI(str, " · ", YjBKwjV(f));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", YjBKwjV(f));
     }
 
     @Override // core.clnTCv2M
@@ -4729,7 +4729,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String TsMot6ozX(String str) {
-        return x81uH1X.ETXmI(str, "แทนที่สื่อด้วย ", str, " แล้ว");
+        return x81uH1X.ETXmI(str, "犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹謂ｸｪ犧ｷ犹謂ｸｭ犧扉ｹ霞ｸｧ犧｢ ", str, " 犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -4816,7 +4816,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UNR1D(String str, String str2) {
-        return H6OWkXZ5h.rGxYDgGQl(str2, " แล้ว", v9PYFr2V.VqSO4Lt(str, str2, "เพิ่ม ", str, " ให้ "));
+        return H6OWkXZ5h.rGxYDgGQl(str2, " 犹≒ｸ･犹霞ｸｧ", v9PYFr2V.VqSO4Lt(str, str2, "犹犧樅ｸｴ犹謂ｸ｡ ", str, " 犹・ｸｫ犹・"));
     }
 
     @Override // core.clnTCv2M
@@ -4846,7 +4846,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UX4QT(boolean z) {
-        return z ? "เปิด" : "ปิด";
+        return z ? "犹犧巵ｸｴ犧・ : "犧巵ｸｴ犧・;
     }
 
     @Override // core.clnTCv2M
@@ -4867,7 +4867,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ud7FOmK(int i) {
-        return lwH0w.ADIKda(i, "เริ่มทดลองฟรี ", " วัน");
+        return lwH0w.ADIKda(i, "犹犧｣犧ｴ犹謂ｸ｡犧伶ｸ扉ｸ･犧ｭ犧・ｸ游ｸ｣犧ｵ ", " 犧ｧ犧ｱ犧・);
     }
 
     @Override // core.clnTCv2M
@@ -4892,7 +4892,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UkA3C7b(int i) {
-        return lwH0w.ADIKda(i, "กำลังวิเคราะห์ฟุตเทจ… ", "%");
+        return lwH0w.ADIKda(i, "犧≒ｸｳ犧･犧ｱ犧・ｸｧ犧ｴ犹犧・ｸ｣犧ｲ犧ｰ犧ｫ犹呉ｸ游ｸｸ犧歩ｹ犧伶ｸ遺ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4902,13 +4902,13 @@ public final class reWT2Wwam implements clnTCv2M {
         if (iHashCode != -1957365727) {
             if (iHashCode != 2359020) {
                 if (iHashCode == 63285297 && str.equals("BLEND")) {
-                    return "โปร่งใส";
+                    return "犹もｸ巵ｸ｣犹謂ｸ・ｹ・ｸｪ";
                 }
             } else if (str.equals("MASK")) {
-                return "ตัดขอบ";
+                return "犧歩ｸｱ犧扉ｸもｸｭ犧・;
             }
         } else if (str.equals("OPAQUE")) {
-            return "ทึบ";
+            return "犧伶ｸｶ犧・;
         }
         return str;
     }
@@ -4931,12 +4931,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UsdDl(int i) {
-        return lwH0w.ADIKda(i, "วาง ", " เลเยอร์แล้ว");
+        return lwH0w.ADIKda(i, "犧ｧ犧ｲ犧・", " 犹犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
     public final String Uu0YF(int i) {
-        return lwH0w.ADIKda(i, "เพิ่ม ", " พรีเซ็ตแล้ว");
+        return lwH0w.ADIKda(i, "犹犧樅ｸｴ犹謂ｸ｡ ", " 犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ歩ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -4996,7 +4996,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String V6BxoNN8m(String str) {
-        return x81uH1X.ETXmI(str, "นำออกจาก ", str, " แล้ว");
+        return x81uH1X.ETXmI(str, "犧吭ｸｳ犧ｭ犧ｭ犧≒ｸ謂ｸｲ犧・", str, " 犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -5022,7 +5022,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String VEUll6t1(String str, String str2) {
-        return x81uH1X.yzolvGg(str2, "ข้าม ", str, " บน ", str2);
+        return x81uH1X.yzolvGg(str2, "犧もｹ霞ｸｲ犧｡ ", str, " 犧壟ｸ・", str2);
     }
 
     @Override // core.clnTCv2M
@@ -5136,12 +5136,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String VnaAqpU(int i) {
-        return lwH0w.pCMOplmOO(i, "มาสก์ ");
+        return lwH0w.pCMOplmOO(i, "犧｡犧ｲ犧ｪ犧≒ｹ・");
     }
 
     @Override // core.clnTCv2M
     public final String VpEmFpT(int i) {
-        return lwH0w.ADIKda(i, "ฟรี ", " วัน");
+        return lwH0w.ADIKda(i, "犧游ｸ｣犧ｵ ", " 犧ｧ犧ｱ犧・);
     }
 
     @Override // core.clnTCv2M
@@ -5223,7 +5223,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WGSxmQ(int i) {
-        return lwH0w.ADIKda(i, "นำเข้าเลเยอร์ ", " รายการ");
+        return lwH0w.ADIKda(i, "犧吭ｸｳ犹犧もｹ霞ｸｲ犹犧･犹犧｢犧ｭ犧｣犹・", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣");
     }
 
     @Override // core.clnTCv2M
@@ -5248,7 +5248,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WNnHyU(int i, int i2) {
-        return lwH0w.yzolvGg("แคนวาส PSD (", " × ", i, ") ใหญ่กว่าคอมโพสิชัน จึงล้นออกนอกเฟรม", i2);
+        return lwH0w.yzolvGg("犹≒ｸ・ｸ吭ｸｧ犧ｲ犧ｪ PSD (", " ﾃ・", i, ") 犹・ｸｫ犧財ｹ謂ｸ≒ｸｧ犹謂ｸｲ犧・ｸｭ犧｡犹もｸ樅ｸｪ犧ｴ犧癌ｸｱ犧・犧謂ｸｶ犧・ｸ･犹霞ｸ吭ｸｭ犧ｭ犧≒ｸ吭ｸｭ犧≒ｹ犧游ｸ｣犧｡", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5285,7 +5285,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String WcJQ8TJs(String str, String str2) {
         str2.getClass();
-        return str + " ต่อ" + str2 + " ต่ออายุอัตโนมัติจนกว่าจะยกเลิก ยกเลิกได้ทุกเมื่อใน Google Play";
+        return str + " 犧歩ｹ謂ｸｭ" + str2 + " 犧歩ｹ謂ｸｭ犧ｭ犧ｲ犧｢犧ｸ犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ犧謂ｸ吭ｸ≒ｸｧ犹謂ｸｲ犧謂ｸｰ犧｢犧≒ｹ犧･犧ｴ犧・犧｢犧≒ｹ犧･犧ｴ犧≒ｹ・ｸ扉ｹ霞ｸ伶ｸｸ犧≒ｹ犧｡犧ｷ犹謂ｸｭ犹・ｸ・Google Play";
     }
 
     @Override // core.clnTCv2M
@@ -5306,7 +5306,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Whm4qt(int i) {
-        return lwH0w.ADIKda(i, "กำลังแก้กล้อง… ", "%");
+        return lwH0w.ADIKda(i, "犧≒ｸｳ犧･犧ｱ犧・ｹ≒ｸ≒ｹ霞ｸ≒ｸ･犹霞ｸｭ犧・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -5387,7 +5387,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String XUKoRHI(int i, int i2) {
-        return lwH0w.yzolvGg("คอมโพซิชันมีขนาด ", " × ", i, " px", i2);
+        return lwH0w.yzolvGg("犧・ｸｭ犧｡犹もｸ樅ｸ金ｸｴ犧癌ｸｱ犧吭ｸ｡犧ｵ犧もｸ吭ｸｲ犧・", " ﾃ・", i, " px", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5468,7 +5468,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Y9dQek(int i) {
-        return lwH0w.pCMOplmOO(i, "แถว ");
+        return lwH0w.pCMOplmOO(i, "犹≒ｸ籾ｸｧ ");
     }
 
     @Override // core.clnTCv2M
@@ -5479,13 +5479,13 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String YGS7NA(String str) {
         str.getClass();
-        return "จาก ".concat(str);
+        return "犧謂ｸｲ犧・".concat(str);
     }
 
     @Override // core.clnTCv2M
     public final String YHKDZ(String str) {
         str.getClass();
-        return "เปิดใน ".concat(str);
+        return "犹犧巵ｸｴ犧扉ｹ・ｸ・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -5695,7 +5695,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ze6oUn(String str) {
-        return H6OWkXZ5h.VqSO4Lt("อัปเดต “", str, "” แล้ว");
+        return H6OWkXZ5h.VqSO4Lt("犧ｭ犧ｱ犧巵ｹ犧扉ｸ・窶・, str, "窶・犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -5705,7 +5705,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ZgcfN(int i) {
-        return lwH0w.ADIKda(i, "คัดลอก ", " แอนิเมชันแล้ว");
+        return lwH0w.ADIKda(i, "犧・ｸｱ犧扉ｸ･犧ｭ犧・", " 犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧吭ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -5791,7 +5791,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String aAVitH(String str) {
-        return str.concat(" วิ");
+        return str.concat(" 犧ｧ犧ｴ");
     }
 
     @Override // core.clnTCv2M
@@ -5877,23 +5877,23 @@ public final class reWT2Wwam implements clnTCv2M {
             if (iHashCode != 98) {
                 if (iHashCode != 103) {
                     if (iHashCode == 114 && str.equals("r")) {
-                        return "แดง";
+                        return "犹≒ｸ扉ｸ・;
                     }
                 } else if (str.equals("g")) {
-                    return "เขียว";
+                    return "犹犧もｸｵ犧｢犧ｧ";
                 }
             } else if (str.equals("b")) {
-                return "น้ำเงิน";
+                return "犧吭ｹ霞ｸｳ犹犧・ｸｴ犧・;
             }
         } else if (str.equals("a")) {
-            return "อัลฟา";
+            return "犧ｭ犧ｱ犧･犧游ｸｲ";
         }
         return str;
     }
 
     @Override // core.clnTCv2M
     public final String aaN98VJ(int i) {
-        return i > 0 ? "วาง ".concat(W2CfFaub(i)) : "วางคีย์เฟรม";
+        return i > 0 ? "犧ｧ犧ｲ犧・".concat(W2CfFaub(i)) : "犧ｧ犧ｲ犧・ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡";
     }
 
     @Override // core.clnTCv2M
@@ -5909,7 +5909,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String adWAG(String str, String str2) {
         str.getClass();
-        return str2 + " ไม่มี" + str;
+        return str2 + " 犹・ｸ｡犹謂ｸ｡犧ｵ" + str;
     }
 
     @Override // core.clnTCv2M
@@ -5952,9 +5952,9 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String b13inq7n(int i, Integer num) {
         if (num == null) {
-            return lwH0w.ADIKda(i, "ถึงสเกลสูงสุด ", "% แล้ว — ยังคงการสั่นไว้บางส่วน เพิ่มสเกลสูงสุด หรือใช้การเคลื่อนไหวนุ่มนวลหรือแสดงขอบ");
+            return lwH0w.ADIKda(i, "犧籾ｸｶ犧・ｸｪ犹犧≒ｸ･犧ｪ犧ｹ犧・ｸｪ犧ｸ犧・", "% 犹≒ｸ･犹霞ｸｧ 窶・犧｢犧ｱ犧・ｸ・ｸ・ｸ≒ｸｲ犧｣犧ｪ犧ｱ犹謂ｸ吭ｹ・ｸｧ犹霞ｸ壟ｸｲ犧・ｸｪ犹謂ｸｧ犧・犹犧樅ｸｴ犹謂ｸ｡犧ｪ犹犧≒ｸ･犧ｪ犧ｹ犧・ｸｪ犧ｸ犧・犧ｫ犧｣犧ｷ犧ｭ犹・ｸ癌ｹ霞ｸ≒ｸｲ犧｣犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ犧吭ｸｸ犹謂ｸ｡犧吭ｸｧ犧･犧ｫ犧｣犧ｷ犧ｭ犹≒ｸｪ犧扉ｸ・ｸもｸｭ犧・);
         }
-        return "ถึงสเกลสูงสุด " + i + "% แล้ว — ต้องใช้ " + num + "% เพื่อกันสั่นเต็มที่ ยังคงการสั่นไว้บางส่วน เพิ่มสเกลสูงสุด หรือใช้การเคลื่อนไหวนุ่มนวลหรือแสดงขอบ";
+        return "犧籾ｸｶ犧・ｸｪ犹犧≒ｸ･犧ｪ犧ｹ犧・ｸｪ犧ｸ犧・" + i + "% 犹≒ｸ･犹霞ｸｧ 窶・犧歩ｹ霞ｸｭ犧・ｹ・ｸ癌ｹ・" + num + "% 犹犧樅ｸｷ犹謂ｸｭ犧≒ｸｱ犧吭ｸｪ犧ｱ犹謂ｸ吭ｹ犧歩ｹ・ｸ｡犧伶ｸｵ犹・犧｢犧ｱ犧・ｸ・ｸ・ｸ≒ｸｲ犧｣犧ｪ犧ｱ犹謂ｸ吭ｹ・ｸｧ犹霞ｸ壟ｸｲ犧・ｸｪ犹謂ｸｧ犧・犹犧樅ｸｴ犹謂ｸ｡犧ｪ犹犧≒ｸ･犧ｪ犧ｹ犧・ｸｪ犧ｸ犧・犧ｫ犧｣犧ｷ犧ｭ犹・ｸ癌ｹ霞ｸ≒ｸｲ犧｣犹犧・ｸ･犧ｷ犹謂ｸｭ犧吭ｹ・ｸｫ犧ｧ犧吭ｸｸ犹謂ｸ｡犧吭ｸｧ犧･犧ｫ犧｣犧ｷ犧ｭ犹≒ｸｪ犧扉ｸ・ｸもｸｭ犧・;
     }
 
     @Override // core.clnTCv2M
@@ -5978,11 +5978,11 @@ public final class reWT2Wwam implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "chrome":
-                return "โครเมียม";
+                return "犹もｸ・ｸ｣犹犧｡犧ｵ犧｢犧｡";
             case "clay":
-                return "ดินเหนียว";
+                return "犧扉ｸｴ犧吭ｹ犧ｫ犧吭ｸｵ犧｢犧ｧ";
             case "jade":
-                return "หยก";
+                return "犧ｫ犧｢犧・;
             case "toon":
                 return "Toon";
             default:
@@ -5995,13 +5995,13 @@ public final class reWT2Wwam implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "UNSUPPORTED":
-                return "รูปร่างนี้ตามต้นฉบับไม่ได้ จึงคงรูปร่างล่าสุดไว้";
+                return "犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ吭ｸｵ犹霞ｸ歩ｸｲ犧｡犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧壟ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・犧謂ｸｶ犧・ｸ・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ･犹謂ｸｲ犧ｪ犧ｸ犧扉ｹ・ｸｧ犹・;
             case "PREVIEW_MAY_LAG":
-                return "เส้นโครงนี้ละเอียดมาก ตัวอย่างอาจกระตุกขณะเปลี่ยน การเรนเดอร์ล่วงหน้าและการส่งออกยังคงแม่นยำ";
+                return "犹犧ｪ犹霞ｸ吭ｹもｸ・ｸ｣犧・ｸ吭ｸｵ犹霞ｸ･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｸ｡犧ｲ犧・犧歩ｸｱ犧ｧ犧ｭ犧｢犹謂ｸｲ犧・ｸｭ犧ｲ犧謂ｸ≒ｸ｣犧ｰ犧歩ｸｸ犧≒ｸもｸ内ｸｰ犹犧巵ｸ･犧ｵ犹謂ｸ｢犧・犧≒ｸｲ犧｣犹犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｸ･犹謂ｸｧ犧・ｸｫ犧吭ｹ霞ｸｲ犹≒ｸ･犧ｰ犧≒ｸｲ犧｣犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｸ｢犧ｱ犧・ｸ・ｸ・ｹ≒ｸ｡犹謂ｸ吭ｸ｢犧ｳ";
             case "INVALID_SOURCE":
-                return "ต้นฉบับ 2D ไม่มีพื้นที่เติมสีแบบปิดหรือเส้นขอบที่มองเห็นในตอนนี้ จึงคงรูปร่างล่าสุดไว้";
+                return "犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧・2D 犹・ｸ｡犹謂ｸ｡犧ｵ犧樅ｸｷ犹霞ｸ吭ｸ伶ｸｵ犹謂ｹ犧歩ｸｴ犧｡犧ｪ犧ｵ犹≒ｸ壟ｸ壟ｸ巵ｸｴ犧扉ｸｫ犧｣犧ｷ犧ｭ犹犧ｪ犹霞ｸ吭ｸもｸｭ犧壟ｸ伶ｸｵ犹謂ｸ｡犧ｭ犧・ｹ犧ｫ犹・ｸ吭ｹ・ｸ吭ｸ歩ｸｭ犧吭ｸ吭ｸｵ犹・犧謂ｸｶ犧・ｸ・ｸ・ｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ･犹謂ｸｲ犧ｪ犧ｸ犧扉ｹ・ｸｧ犹・;
             case "RIG_LOCKED":
-                return "การติดตามหยุดไว้ขณะรูปร่างนี้มีริกแบบแมนนวล";
+                return "犧≒ｸｲ犧｣犧歩ｸｴ犧扉ｸ歩ｸｲ犧｡犧ｫ犧｢犧ｸ犧扉ｹ・ｸｧ犹霞ｸもｸ内ｸｰ犧｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・ｸ吭ｸｵ犹霞ｸ｡犧ｵ犧｣犧ｴ犧≒ｹ≒ｸ壟ｸ壟ｹ≒ｸ｡犧吭ｸ吭ｸｧ犧･";
             default:
                 return null;
         }
@@ -6014,7 +6014,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bBYynVQU0(int i, String str, String str2) {
-        return str + "–" + str2 + "s · ซ้ำ " + i;
+        return str + "窶・ + str2 + "s ﾂｷ 犧金ｹ霞ｸｳ " + i;
     }
 
     @Override // core.clnTCv2M
@@ -6061,7 +6061,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String bJs3AND(String str) {
         str.getClass();
-        return "จากจุด: ".concat(str);
+        return "犧謂ｸｲ犧≒ｸ謂ｸｸ犧・ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -6107,12 +6107,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bb8rji(int i) {
-        return lwH0w.ADIKda(i, "เพิ่มสไตล์เลเยอร์ ", " รายการเป็นเอฟเฟกต์");
+        return lwH0w.ADIKda(i, "犹犧樅ｸｴ犹謂ｸ｡犧ｪ犹・ｸ歩ｸ･犹呉ｹ犧･犹犧｢犧ｭ犧｣犹・", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣犹犧巵ｹ・ｸ吭ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・);
     }
 
     @Override // core.clnTCv2M
     public final String bbpV7(int i) {
-        return H6OWkXZ5h.VqSO4Lt("ลบ ", W2CfFaub(i), " แล้ว");
+        return H6OWkXZ5h.VqSO4Lt("犧･犧・", W2CfFaub(i), " 犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -6142,7 +6142,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String brRiCPTB(String str) {
-        return x81uH1X.ETXmI(str, "ลบ \"", str, "\"? รูปทรงบนทุกเลเยอร์และคีย์เฟรมของมันจะถูกลบด้วย");
+        return x81uH1X.ETXmI(str, "犧･犧・\"", str, "\"? 犧｣犧ｹ犧巵ｸ伶ｸ｣犧・ｸ壟ｸ吭ｸ伶ｸｸ犧≒ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸ･犧ｰ犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧もｸｭ犧・ｸ｡犧ｱ犧吭ｸ謂ｸｰ犧籾ｸｹ犧≒ｸ･犧壟ｸ扉ｹ霞ｸｧ犧｢");
     }
 
     @Override // core.clnTCv2M
@@ -6172,7 +6172,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bzfNCpUGK(int i) {
-        return lwH0w.pCMOplmOO(i, "ชื่อคอลัมน์ ");
+        return lwH0w.pCMOplmOO(i, "犧癌ｸｷ犹謂ｸｭ犧・ｸｭ犧･犧ｱ犧｡犧吭ｹ・");
     }
 
     @Override // core.clnTCv2M
@@ -6314,20 +6314,20 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String d15MIt(long j, String str) {
         str.getClass();
-        StringBuilder sb = new StringBuilder("ต้นฉบับ: ");
+        StringBuilder sb = new StringBuilder("犧歩ｹ霞ｸ吭ｸ霞ｸ壟ｸｱ犧・ ");
         sb.append(str);
-        sb.append(" · ");
+        sb.append(" ﾂｷ ");
         return x81uH1X.ADIKda(j, " ms", sb);
     }
 
     @Override // core.clnTCv2M
     public final String d5ICYTRg(int i) {
-        return lwH0w.ADIKda(i, "คัดลอก ", " เอฟเฟกต์แล้ว");
+        return lwH0w.ADIKda(i, "犧・ｸｱ犧扉ｸ･犧ｭ犧・", " 犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ呉ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
     public final String d9Pwyl1I1(String str) {
-        return H6OWkXZ5h.VqSO4Lt("กำลังแก้ไขที่ ", str, " · เพลย์เฮดหยุดอยู่");
+        return H6OWkXZ5h.VqSO4Lt("犧≒ｸｳ犧･犧ｱ犧・ｹ≒ｸ≒ｹ霞ｹ・ｸもｸ伶ｸｵ犹・", str, " ﾂｷ 犹犧樅ｸ･犧｢犹呉ｹ犧ｮ犧扉ｸｫ犧｢犧ｸ犧扉ｸｭ犧｢犧ｹ犹・);
     }
 
     @Override // core.clnTCv2M
@@ -6363,7 +6363,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String dY7ONH(int i) {
-        return lwH0w.ADIKda(i, "สร้าง ", " คีย์เฟรมแล้ว");
+        return lwH0w.ADIKda(i, "犧ｪ犧｣犹霞ｸｲ犧・", " 犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -6410,12 +6410,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String doIlQFS7Q(int i) {
-        return lwH0w.ADIKda(i, "โหมดผสม ", " รายการไม่มีให้ใช้ จึงตั้งเป็น Normal");
+        return lwH0w.ADIKda(i, "犹もｸｫ犧｡犧扉ｸ憫ｸｪ犧｡ ", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣犹・ｸ｡犹謂ｸ｡犧ｵ犹・ｸｫ犹霞ｹ・ｸ癌ｹ・犧謂ｸｶ犧・ｸ歩ｸｱ犹霞ｸ・ｹ犧巵ｹ・ｸ・Normal");
     }
 
     @Override // core.clnTCv2M
     public final String dplFgy(int i, String str) {
-        return cJndfciT.qLct9R1Ik("วาง ", W2CfFaub(i), " ไปที่ ", str, " แล้ว");
+        return cJndfciT.qLct9R1Ik("犧ｧ犧ｲ犧・", W2CfFaub(i), " 犹・ｸ巵ｸ伶ｸｵ犹・", str, " 犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -6478,7 +6478,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String eK9rF7(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("เฟรมที่ ", str, " · ", str2);
+        return H6OWkXZ5h.rj2oTU("犹犧游ｸ｣犧｡犧伶ｸｵ犹・", str, " ﾂｷ ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -6489,7 +6489,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String eNaADAB(String str) {
         str.getClass();
-        return "เลเยอร์นี้ไม่มี ".concat(str);
+        return "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹霞ｹ・ｸ｡犹謂ｸ｡犧ｵ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -6624,12 +6624,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String f9ngf(int i) {
-        return lwH0w.pCMOplmOO(i, "ส่งออกโดยไม่ต้องดูโฆษณา · วันนี้เหลือ ");
+        return lwH0w.pCMOplmOO(i, "犧ｪ犹謂ｸ・ｸｭ犧ｭ犧≒ｹもｸ扉ｸ｢犹・ｸ｡犹謂ｸ歩ｹ霞ｸｭ犧・ｸ扉ｸｹ犹もｸ・ｸｩ犧内ｸｲ ﾂｷ 犧ｧ犧ｱ犧吭ｸ吭ｸｵ犹霞ｹ犧ｫ犧･犧ｷ犧ｭ ");
     }
 
     @Override // core.clnTCv2M
     public final String fA64O3(int i) {
-        return lwH0w.ADIKda(i, "แยกกลุ่ม ", " เลเยอร์แล้ว");
+        return lwH0w.ADIKda(i, "犹≒ｸ｢犧≒ｸ≒ｸ･犧ｸ犹謂ｸ｡ ", " 犹犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -6695,7 +6695,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String fTkY3b8(int i, String str) {
-        return x81uH1X.QVd7WzeM(str, " (บิลด์ ", i, ")");
+        return x81uH1X.QVd7WzeM(str, " (犧壟ｸｴ犧･犧扉ｹ・", i, ")");
     }
 
     @Override // core.clnTCv2M
@@ -6771,7 +6771,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String g190Ew0u(String str) {
         str.getClass();
-        return "เหลืออีกประมาณ ".concat(str);
+        return "犹犧ｫ犧･犧ｷ犧ｭ犧ｭ犧ｵ犧≒ｸ巵ｸ｣犧ｰ犧｡犧ｲ犧・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -6802,7 +6802,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gELwJXF(int i) {
-        return i > 0 ? H6OWkXZ5h.VqSO4Lt("คัดลอก ", W2CfFaub(i), " ที่เลือก") : "คัดลอกคีย์เฟรมที่เลือก";
+        return i > 0 ? H6OWkXZ5h.VqSO4Lt("犧・ｸｱ犧扉ｸ･犧ｭ犧・", W2CfFaub(i), " 犧伶ｸｵ犹謂ｹ犧･犧ｷ犧ｭ犧・) : "犧・ｸｱ犧扉ｸ･犧ｭ犧≒ｸ・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧伶ｸｵ犹謂ｹ犧･犧ｷ犧ｭ犧・;
     }
 
     @Override // core.clnTCv2M
@@ -6857,15 +6857,15 @@ public final class reWT2Wwam implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "Perbedaan":
-                return "ผลต่าง";
+                return "犧憫ｸ･犧歩ｹ謂ｸｲ犧・;
             case "Terangkan":
-                return "ทำให้สว่าง";
+                return "犧伶ｸｳ犹・ｸｫ犹霞ｸｪ犧ｧ犹謂ｸｲ犧・;
             case "Warna":
-                return "สี";
+                return "犧ｪ犧ｵ";
             case "Kontras":
-                return "คอนทราสต์";
+                return "犧・ｸｭ犧吭ｸ伶ｸ｣犧ｲ犧ｪ犧歩ｹ・;
             case "Gelapkan":
-                return "ทำให้มืด";
+                return "犧伶ｸｳ犹・ｸｫ犹霞ｸ｡犧ｷ犧・;
             default:
                 return str;
         }
@@ -6945,7 +6945,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gkW2pCA(int i) {
-        return lwH0w.ADIKda(i, "วิเคราะห์ ", "% ของคลิป การแก้ไขจะอยู่กับที่นอกช่วงนั้น วิเคราะห์ใหม่หลังตัดแต่ง");
+        return lwH0w.ADIKda(i, "犧ｧ犧ｴ犹犧・ｸ｣犧ｲ犧ｰ犧ｫ犹・", "% 犧もｸｭ犧・ｸ・ｸ･犧ｴ犧・犧≒ｸｲ犧｣犹≒ｸ≒ｹ霞ｹ・ｸもｸ謂ｸｰ犧ｭ犧｢犧ｹ犹謂ｸ≒ｸｱ犧壟ｸ伶ｸｵ犹謂ｸ吭ｸｭ犧≒ｸ癌ｹ謂ｸｧ犧・ｸ吭ｸｱ犹霞ｸ・犧ｧ犧ｴ犹犧・ｸ｣犧ｲ犧ｰ犧ｫ犹呉ｹ・ｸｫ犧｡犹謂ｸｫ犧･犧ｱ犧・ｸ歩ｸｱ犧扉ｹ≒ｸ歩ｹ謂ｸ・);
     }
 
     @Override // core.clnTCv2M
@@ -6955,7 +6955,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gmbw3u(int i, String str) {
-        return v9PYFr2V.ETXmI(str, " · ", v9PYFr2V.HFMOOd6dn(i, " พรีเซ็ต"));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", v9PYFr2V.HFMOOd6dn(i, " 犧樅ｸ｣犧ｵ犹犧金ｹ・ｸ・));
     }
 
     @Override // core.clnTCv2M
@@ -7054,7 +7054,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String h8reh2LOS(int i) {
-        return lwH0w.ADIKda(i, "ทำสำเนา ", " เลเยอร์แล้ว");
+        return lwH0w.ADIKda(i, "犧伶ｸｳ犧ｪ犧ｳ犹犧吭ｸｲ ", " 犹犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -7135,13 +7135,13 @@ public final class reWT2Wwam implements clnTCv2M {
         if (iHashCode != -891901482) {
             if (iHashCode != -835725113) {
                 if (iHashCode == 3535914 && str.equals("soft")) {
-                    return "นุ่ม";
+                    return "犧吭ｸｸ犹謂ｸ｡";
                 }
             } else if (str.equals("dramatic")) {
-                return "ดราม่า";
+                return "犧扉ｸ｣犧ｲ犧｡犹謂ｸｲ";
             }
         } else if (str.equals("studio")) {
-            return "สตูดิโอ";
+            return "犧ｪ犧歩ｸｹ犧扉ｸｴ犹もｸｭ";
         }
         return str;
     }
@@ -7158,7 +7158,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String hjm9lkSA(int i) {
-        return lwH0w.ADIKda(i, "วาง ", " แอนิเมชัน");
+        return lwH0w.ADIKda(i, "犧ｧ犧ｲ犧・", " 犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・);
     }
 
     @Override // core.clnTCv2M
@@ -7269,7 +7269,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String i8tsV(String str) {
         str.getClass();
-        return "กำลังแก้ไขรูปร่าง 2D ของ ".concat(str);
+        return "犧≒ｸｳ犧･犧ｱ犧・ｹ≒ｸ≒ｹ霞ｹ・ｸもｸ｣犧ｹ犧巵ｸ｣犹謂ｸｲ犧・2D 犧もｸｭ犧・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7315,7 +7315,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String iNOuY1r4(int i) {
-        return lwH0w.ADIKda(i, "รวมมาสก์เลเยอร์ ", " รายการเข้ากับความโปร่งใส");
+        return lwH0w.ADIKda(i, "犧｣犧ｧ犧｡犧｡犧ｲ犧ｪ犧≒ｹ呉ｹ犧･犹犧｢犧ｭ犧｣犹・", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣犹犧もｹ霞ｸｲ犧≒ｸｱ犧壟ｸ・ｸｧ犧ｲ犧｡犹もｸ巵ｸ｣犹謂ｸ・ｹ・ｸｪ");
     }
 
     @Override // core.clnTCv2M
@@ -7345,7 +7345,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String iTWZIFq(long j, long j2) {
-        return j + " ชม. " + j2 + " นาที";
+        return j + " 犧癌ｸ｡. " + j2 + " 犧吭ｸｲ犧伶ｸｵ";
     }
 
     @Override // core.clnTCv2M
@@ -7386,12 +7386,12 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String igWi8J(String str) {
         str.getClass();
-        return "มอร์ฟ ".concat(str);
+        return "犧｡犧ｭ犧｣犹呉ｸ・".concat(str);
     }
 
     @Override // core.clnTCv2M
     public final String igkqwSB(String str) {
-        return x81uH1X.ETXmI(str, "ลบ \"", str, "\" หรือไม่?");
+        return x81uH1X.ETXmI(str, "犧･犧・\"", str, "\" 犧ｫ犧｣犧ｷ犧ｭ犹・ｸ｡犹・");
     }
 
     @Override // core.clnTCv2M
@@ -7451,12 +7451,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String j5KFw(String str) {
-        return x81uH1X.ETXmI(str, "เลเยอร์ที่เลือกรับ", str, "ไม่ได้");
+        return x81uH1X.ETXmI(str, "犹犧･犹犧｢犧ｭ犧｣犹呉ｸ伶ｸｵ犹謂ｹ犧･犧ｷ犧ｭ犧≒ｸ｣犧ｱ犧・, str, "犹・ｸ｡犹謂ｹ・ｸ扉ｹ・);
     }
 
     @Override // core.clnTCv2M
     public final String j8bBm6Bc(String str) {
-        return x81uH1X.ETXmI(str, "ย้ายเข้า ", str, " แล้ว");
+        return x81uH1X.ETXmI(str, "犧｢犹霞ｸｲ犧｢犹犧もｹ霞ｸｲ ", str, " 犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -7497,7 +7497,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String jLEBeR(int i) {
-        return lwH0w.ADIKda(i, "ข้าม ", " (ไม่มีในเลเยอร์นี้)");
+        return lwH0w.ADIKda(i, "犧もｹ霞ｸｲ犧｡ ", " (犹・ｸ｡犹謂ｸ｡犧ｵ犹・ｸ吭ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸ吭ｸｵ犹・");
     }
 
     @Override // core.clnTCv2M
@@ -7513,7 +7513,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String jSvze(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " ฟีเจอร์ Pro ในโปรเจกต์นี้");
+        return v9PYFr2V.HFMOOd6dn(i, " 犧游ｸｵ犹犧謂ｸｭ犧｣犹・Pro 犹・ｸ吭ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸ吭ｸｵ犹・);
     }
 
     @Override // core.clnTCv2M
@@ -7552,7 +7552,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String jenUdAn(int i, String str) {
         str.getClass();
-        return str + " · จุด " + i;
+        return str + " ﾂｷ 犧謂ｸｸ犧・" + i;
     }
 
     @Override // core.clnTCv2M
@@ -7612,8 +7612,8 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String k3arClo(int i) {
-        Object obj = "การ์ดหนา";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("ตามความโปร่งใส", "การ์ดหนา", "นูน");
+        Object obj = "犧≒ｸｲ犧｣犹呉ｸ扉ｸｫ犧吭ｸｲ";
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("犧歩ｸｲ犧｡犧・ｸｧ犧ｲ犧｡犹もｸ巵ｸ｣犹謂ｸ・ｹ・ｸｪ", "犧≒ｸｲ犧｣犹呉ｸ扉ｸｫ犧吭ｸｲ", "犧吭ｸｹ犧・);
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -7632,12 +7632,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String k82znm5Q(int i) {
-        return lwH0w.ADIKda(i, "ประหยัด ", "%");
+        return lwH0w.ADIKda(i, "犧巵ｸ｣犧ｰ犧ｫ犧｢犧ｱ犧・", "%");
     }
 
     @Override // core.clnTCv2M
     public final String k8Nyrg(int i, int i2) {
-        return lwH0w.AAWjF6fH("นำเข้า ", i, " ฟอนต์ ข้าม ", i2);
+        return lwH0w.AAWjF6fH("犧吭ｸｳ犹犧もｹ霞ｸｲ ", i, " 犧游ｸｭ犧吭ｸ歩ｹ・犧もｹ霞ｸｲ犧｡ ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -7669,7 +7669,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kKNQMheG(String str) {
         str.getClass();
-        return "กระดูก ".concat(str);
+        return "犧≒ｸ｣犧ｰ犧扉ｸｹ犧・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7729,7 +7729,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String kZeqQfM(int i) {
-        return lwH0w.ADIKda(i, "ระยะโฟกัส: ", " px");
+        return lwH0w.ADIKda(i, "犧｣犧ｰ犧｢犧ｰ犹もｸ游ｸ≒ｸｱ犧ｪ: ", " px");
     }
 
     @Override // core.clnTCv2M
@@ -7748,18 +7748,18 @@ public final class reWT2Wwam implements clnTCv2M {
         int iHashCode = str.hashCode();
         if (iHashCode == 1081693479) {
             if (str.equals("MATERIAL")) {
-                return "Ambient occlusion แสดงเฉพาะพื้นผิวแบบ Realistic และ Toon";
+                return "Ambient occlusion 犹≒ｸｪ犧扉ｸ・ｹ犧霞ｸ樅ｸｲ犧ｰ犧樅ｸｷ犹霞ｸ吭ｸ憫ｸｴ犧ｧ犹≒ｸ壟ｸ・Realistic 犹≒ｸ･犧ｰ Toon";
             }
             return null;
         }
         if (iHashCode == 1970119493) {
             if (str.equals("BUDGET")) {
-                return "ข้าม Ambient occlusion เพราะโมเดลนี้ใช้หน่วยความจำกราฟิกเต็มแล้ว";
+                return "犧もｹ霞ｸｲ犧｡ Ambient occlusion 犹犧樅ｸ｣犧ｲ犧ｰ犹もｸ｡犹犧扉ｸ･犧吭ｸｵ犹霞ｹ・ｸ癌ｹ霞ｸｫ犧吭ｹ謂ｸｧ犧｢犧・ｸｧ犧ｲ犧｡犧謂ｸｳ犧≒ｸ｣犧ｲ犧游ｸｴ犧≒ｹ犧歩ｹ・ｸ｡犹≒ｸ･犹霞ｸｧ";
             }
             return null;
         }
         if (iHashCode == 2013139542 && str.equals("DEVICE")) {
-            return "กราฟิกของโทรศัพท์เครื่องนี้วาด Ambient occlusion ไม่ได้ จึงข้ามไป";
+            return "犧≒ｸ｣犧ｲ犧游ｸｴ犧≒ｸもｸｭ犧・ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹霞ｸｧ犧ｲ犧・Ambient occlusion 犹・ｸ｡犹謂ｹ・ｸ扉ｹ・犧謂ｸｶ犧・ｸもｹ霞ｸｲ犧｡犹・ｸ・;
         }
         return null;
     }
@@ -7773,7 +7773,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kkmNj4q(String str) {
         str.getClass();
-        return "คลิปบอร์ด · ".concat(str);
+        return "犧・ｸ･犧ｴ犧巵ｸ壟ｸｭ犧｣犹呉ｸ・ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7813,7 +7813,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ksLEU(String str) {
-        return H6OWkXZ5h.VqSO4Lt("บันทึกวิดีโอลงแกลเลอรี (Movies/Keyflow) ที่ ", str, " แล้ว");
+        return H6OWkXZ5h.VqSO4Lt("犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸｧ犧ｴ犧扉ｸｵ犹もｸｭ犧･犧・ｹ≒ｸ≒ｸ･犹犧･犧ｭ犧｣犧ｵ (Movies/Tsuki) 犧伶ｸｵ犹・", str, " 犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -7883,13 +7883,13 @@ public final class reWT2Wwam implements clnTCv2M {
         if (iHashCode != 106079) {
             if (iHashCode != 112918) {
                 if (iHashCode == 3143043 && str.equals("fill")) {
-                    return "เสริม";
+                    return "犹犧ｪ犧｣犧ｴ犧｡";
                 }
             } else if (str.equals("rim")) {
-                return "หลัง";
+                return "犧ｫ犧･犧ｱ犧・;
             }
         } else if (str.equals("key")) {
-            return "หลัก";
+            return "犧ｫ犧･犧ｱ犧・;
         }
         return str;
     }
@@ -8022,37 +8022,37 @@ public final class reWT2Wwam implements clnTCv2M {
         switch (str.hashCode()) {
             case -1631835703:
                 if (str.equals("direction.x")) {
-                    return "ทิศทาง X";
+                    return "犧伶ｸｴ犧ｨ犧伶ｸｲ犧・X";
                 }
                 return str;
             case -1631835702:
                 if (str.equals("direction.y")) {
-                    return "ทิศทาง Y";
+                    return "犧伶ｸｴ犧ｨ犧伶ｸｲ犧・Y";
                 }
                 return str;
             case -1631835701:
                 if (str.equals("direction.z")) {
-                    return "ทิศทาง Z";
+                    return "犧伶ｸｴ犧ｨ犧伶ｸｲ犧・Z";
                 }
                 return str;
             case -1629152100:
                 if (str.equals("doubleSided")) {
-                    return "แสดงด้านหลังของหน้า";
+                    return "犹≒ｸｪ犧扉ｸ・ｸ扉ｹ霞ｸｲ犧吭ｸｫ犧･犧ｱ犧・ｸもｸｭ犧・ｸｫ犧吭ｹ霞ｸｲ";
                 }
                 return str;
             case -1444508724:
                 if (str.equals("toonShininess")) {
-                    return "ความคมสเปกคูลาร์";
+                    return "犧・ｸｧ犧ｲ犧｡犧・ｸ｡犧ｪ犹犧巵ｸ≒ｸ・ｸｹ犧･犧ｲ犧｣犹・;
                 }
                 return str;
             case -1081254286:
                 if (str.equals("matcap")) {
-                    return "สไตล์ Matcap";
+                    return "犧ｪ犹・ｸ歩ｸ･犹・Matcap";
                 }
                 return str;
             case -1058128892:
                 if (str.equals("glowAsColor")) {
-                    return "ใช้พื้นผิวแสงเรืองเป็นสี";
+                    return "犹・ｸ癌ｹ霞ｸ樅ｸｷ犹霞ｸ吭ｸ憫ｸｴ犧ｧ犹≒ｸｪ犧・ｹ犧｣犧ｷ犧ｭ犧・ｹ犧巵ｹ・ｸ吭ｸｪ犧ｵ";
                 }
                 return str;
             case -903579675:
@@ -8062,57 +8062,57 @@ public final class reWT2Wwam implements clnTCv2M {
                 return str;
             case -593854431:
                 if (str.equals("alphaMode")) {
-                    return "ความโปร่งใส";
+                    return "犧・ｸｧ犧ｲ犧｡犹もｸ巵ｸ｣犹謂ｸ・ｹ・ｸｪ";
                 }
                 return str;
             case -386050204:
                 if (str.equals("toonBands")) {
-                    return "แถบสี";
+                    return "犹≒ｸ籾ｸ壟ｸｪ犧ｵ";
                 }
                 return str;
             case -348196865:
                 if (str.equals("roughnessFactor")) {
-                    return "ความหยาบ";
+                    return "犧・ｸｧ犧ｲ犧｡犧ｫ犧｢犧ｲ犧・;
                 }
                 return str;
             case -40300674:
                 if (str.equals("rotation")) {
-                    return "การหมุน";
+                    return "犧≒ｸｲ犧｣犧ｫ犧｡犧ｸ犧・;
                 }
                 return str;
             case 109250890:
                 if (str.equals("scale")) {
-                    return "รายละเอียดผิว (normal map)";
+                    return "犧｣犧ｲ犧｢犧･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｸ憫ｸｴ犧ｧ (normal map)";
                 }
                 return str;
             case 256281323:
                 if (str.equals("alphaCutoff")) {
-                    return "เกณฑ์ตัดขอบ";
+                    return "犹犧≒ｸ内ｸ隊ｹ呉ｸ歩ｸｱ犧扉ｸもｸｭ犧・;
                 }
                 return str;
             case 400597944:
                 if (str.equals("emissiveStrength")) {
-                    return "ความแรงแสงเรือง";
+                    return "犧・ｸｧ犧ｲ犧｡犹≒ｸ｣犧・ｹ≒ｸｪ犧・ｹ犧｣犧ｷ犧ｭ犧・;
                 }
                 return str;
             case 499324979:
                 if (str.equals("intensity")) {
-                    return "ความสว่าง";
+                    return "犧・ｸｧ犧ｲ犧｡犧ｪ犧ｧ犹謂ｸｲ犧・;
                 }
                 return str;
             case 833029885:
                 if (str.equals("toonSpecular")) {
-                    return "ความแรงสเปกคูลาร์";
+                    return "犧・ｸｧ犧ｲ犧｡犹≒ｸ｣犧・ｸｪ犹犧巵ｸ≒ｸ・ｸｹ犧･犧ｲ犧｣犹・;
                 }
                 return str;
             case 1434376270:
                 if (str.equals("metallicFactor")) {
-                    return "ความเป็นโลหะ";
+                    return "犧・ｸｧ犧ｲ犧｡犹犧巵ｹ・ｸ吭ｹもｸ･犧ｫ犧ｰ";
                 }
                 return str;
             case 1791316033:
                 if (str.equals("strength")) {
-                    return "เงารอยพับ (occlusion)";
+                    return "犹犧・ｸｲ犧｣犧ｭ犧｢犧樅ｸｱ犧・(occlusion)";
                 }
                 return str;
             default:
@@ -8138,7 +8138,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mIcXH(int i, int i2) {
-        return lwH0w.AAWjF6fH("เข้า ", i, " · ออก ", i2);
+        return lwH0w.AAWjF6fH("犹犧もｹ霞ｸｲ ", i, " ﾂｷ 犧ｭ犧ｭ犧・", i2);
     }
 
     @Override // core.clnTCv2M
@@ -8158,7 +8158,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mN2S8r5E8(String str) {
-        return H6OWkXZ5h.VqSO4Lt("บันทึก “", str, "” ลงในพรีเซ็ตแล้ว");
+        return H6OWkXZ5h.VqSO4Lt("犧壟ｸｱ犧吭ｸ伶ｸｶ犧・窶・, str, "窶・犧･犧・ｹ・ｸ吭ｸ樅ｸ｣犧ｵ犹犧金ｹ・ｸ歩ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -8173,7 +8173,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mQcgmB(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("เรียบ", "มน").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("犹犧｣犧ｵ犧｢犧・, "犧｡犧・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -8221,7 +8221,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mdb6d(String str) {
-        return x81uH1X.ETXmI(str, "ไม่พบเอฟเฟกต์ที่ตรงกับ “", str, "”");
+        return x81uH1X.ETXmI(str, "犹・ｸ｡犹謂ｸ樅ｸ壟ｹ犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ呉ｸ伶ｸｵ犹謂ｸ歩ｸ｣犧・ｸ≒ｸｱ犧・窶・, str, "窶・);
     }
 
     @Override // core.clnTCv2M
@@ -8241,7 +8241,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mkerS(long j) {
-        return "ขอสำเนา " + j + " ชิ้น — วาดแค่ 1024 ชิ้นแรก";
+        return "犧もｸｭ犧ｪ犧ｳ犹犧吭ｸｲ " + j + " 犧癌ｸｴ犹霞ｸ・窶・犧ｧ犧ｲ犧扉ｹ≒ｸ・ｹ・1024 犧癌ｸｴ犹霞ｸ吭ｹ≒ｸ｣犧・;
     }
 
     @Override // core.clnTCv2M
@@ -8273,7 +8273,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mtpd5pOCx(int i) {
-        return lwH0w.ADIKda(i, "ละเว้นเวกเตอร์มาสก์ ", " รายการ");
+        return lwH0w.ADIKda(i, "犧･犧ｰ犹犧ｧ犹霞ｸ吭ｹ犧ｧ犧≒ｹ犧歩ｸｭ犧｣犹呉ｸ｡犧ｲ犧ｪ犧≒ｹ・", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣");
     }
 
     @Override // core.clnTCv2M
@@ -8302,18 +8302,18 @@ public final class reWT2Wwam implements clnTCv2M {
         int iHashCode = str.hashCode();
         if (iHashCode == 894099834) {
             if (str.equals("LIMITED")) {
-                return lwH0w.ADIKda(i, "รายละเอียดงานนูนลดลงบนอุปกรณ์นี้ (", " px)");
+                return lwH0w.ADIKda(i, "犧｣犧ｲ犧｢犧･犧ｰ犹犧ｭ犧ｵ犧｢犧扉ｸ・ｸｲ犧吭ｸ吭ｸｹ犧吭ｸ･犧扉ｸ･犧・ｸ壟ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹・(", " px)");
             }
             return null;
         }
         if (iHashCode == 1054633244) {
             if (str.equals("LOADING")) {
-                return "กำลังสร้างงานนูน…";
+                return "犧≒ｸｳ犧･犧ｱ犧・ｸｪ犧｣犹霞ｸｲ犧・ｸ・ｸｲ犧吭ｸ吭ｸｹ犧吮ｦ";
             }
             return null;
         }
         if (iHashCode == 2066319421 && str.equals("FAILED")) {
-            return "ไม่สามารถสร้างงานนูนจากภาพนี้ได้";
+            return "犹・ｸ｡犹謂ｸｪ犧ｲ犧｡犧ｲ犧｣犧籾ｸｪ犧｣犹霞ｸｲ犧・ｸ・ｸｲ犧吭ｸ吭ｸｹ犧吭ｸ謂ｸｲ犧≒ｸ犧ｲ犧樅ｸ吭ｸｵ犹霞ｹ・ｸ扉ｹ・;
         }
         return null;
     }
@@ -8345,7 +8345,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nCVPlxav(int i) {
-        return lwH0w.ADIKda(i, "ข้าม ", " เลเยอร์: ใส่ได้เฉพาะวัตถุ 3D ไฟ และ null ในฉาก");
+        return lwH0w.ADIKda(i, "犧もｹ霞ｸｲ犧｡ ", " 犹犧･犹犧｢犧ｭ犧｣犹・ 犹・ｸｪ犹謂ｹ・ｸ扉ｹ霞ｹ犧霞ｸ樅ｸｲ犧ｰ犧ｧ犧ｱ犧歩ｸ籾ｸｸ 3D 犹・ｸ・犹≒ｸ･犧ｰ null 犹・ｸ吭ｸ霞ｸｲ犧・);
     }
 
     @Override // core.clnTCv2M
@@ -8397,7 +8397,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String nZGTs(String str) {
         str.getClass();
-        return "เลเยอร์เริ่มคลิปที่ ".concat(str);
+        return "犹犧･犹犧｢犧ｭ犧｣犹呉ｹ犧｣犧ｴ犹謂ｸ｡犧・ｸ･犧ｴ犧巵ｸ伶ｸｵ犹・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -8438,7 +8438,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nlqKlak(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("โมเดล", "ริก", "แอนิเมชัน").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("犹もｸ｡犹犧扉ｸ･", "犧｣犧ｴ犧・, "犹≒ｸｭ犧吭ｸｴ犹犧｡犧癌ｸｱ犧・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -8475,7 +8475,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ntTgPntK(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " นาที");
+        return v9PYFr2V.pCMOplmOO(j, " 犧吭ｸｲ犧伶ｸｵ");
     }
 
     @Override // core.clnTCv2M
@@ -8485,7 +8485,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nwJRr(int i) {
-        return lwH0w.ADIKda(i, "ข้าม ", " เลเยอร์: อยู่ในฉากอยู่แล้ว");
+        return lwH0w.ADIKda(i, "犧もｹ霞ｸｲ犧｡ ", " 犹犧･犹犧｢犧ｭ犧｣犹・ 犧ｭ犧｢犧ｹ犹謂ｹ・ｸ吭ｸ霞ｸｲ犧≒ｸｭ犧｢犧ｹ犹謂ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -8512,7 +8512,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String o0VMb(int i) {
-        return lwH0w.ADIKda(i, "ระบายแล้ว ", " เฟรม");
+        return lwH0w.ADIKda(i, "犧｣犧ｰ犧壟ｸｲ犧｢犹≒ｸ･犹霞ｸｧ ", " 犹犧游ｸ｣犧｡");
     }
 
     @Override // core.clnTCv2M
@@ -8550,7 +8550,7 @@ public final class reWT2Wwam implements clnTCv2M {
     public final String oBrRiE0vj(String str) {
         str.getClass();
         this.f6rOkeW.getClass();
-        return "Mirror shapes · ".concat(str);
+        return "Mirror shapes ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -8566,7 +8566,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String oLK0r(String str, String str2) {
-        StringBuilder sbVqSO4Lt = v9PYFr2V.VqSO4Lt(str, str2, "ป้อนค่าตั้งแต่ ", str, " ถึง ");
+        StringBuilder sbVqSO4Lt = v9PYFr2V.VqSO4Lt(str, str2, "犧巵ｹ霞ｸｭ犧吭ｸ・ｹ謂ｸｲ犧歩ｸｱ犹霞ｸ・ｹ≒ｸ歩ｹ・", str, " 犧籾ｸｶ犧・");
         sbVqSO4Lt.append(str2);
         return sbVqSO4Lt.toString();
     }
@@ -8614,8 +8614,8 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String oeUUG(int i) {
-        Object obj = "ระยะ";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("ระยะ", "ผูกชิ้นส่วน", "แปรง");
+        Object obj = "犧｣犧ｰ犧｢犧ｰ";
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("犧｣犧ｰ犧｢犧ｰ", "犧憫ｸｹ犧≒ｸ癌ｸｴ犹霞ｸ吭ｸｪ犹謂ｸｧ犧・, "犹≒ｸ巵ｸ｣犧・);
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -8624,7 +8624,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String of1LO(String str) {
-        return str.concat(" ไม่มีส่วนที่เลเยอร์เหล่านี้รับได้");
+        return str.concat(" 犹・ｸ｡犹謂ｸ｡犧ｵ犧ｪ犹謂ｸｧ犧吭ｸ伶ｸｵ犹謂ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｵ犹霞ｸ｣犧ｱ犧壟ｹ・ｸ扉ｹ・);
     }
 
     @Override // core.clnTCv2M
@@ -8676,9 +8676,9 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String op5Ry(int i, String str) {
         if (i == 0) {
-            return "ไม่มีสื่อในโปรเจกต์นี้ · ".concat(str);
+            return "犹・ｸ｡犹謂ｸ｡犧ｵ犧ｪ犧ｷ犹謂ｸｭ犹・ｸ吭ｹもｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ呉ｸ吭ｸｵ犹・ﾂｷ ".concat(str);
         }
-        return "สื่อ " + i + " ไฟล์ · " + str;
+        return "犧ｪ犧ｷ犹謂ｸｭ " + i + " 犹・ｸ游ｸ･犹・ﾂｷ " + str;
     }
 
     @Override // core.clnTCv2M
@@ -8702,10 +8702,10 @@ public final class reWT2Wwam implements clnTCv2M {
         str.getClass();
         str2.getClass();
         str3.getClass();
-        StringBuilder sb = new StringBuilder("แสงแฟลร์มาจากไฟ ");
+        StringBuilder sb = new StringBuilder("犹≒ｸｪ犧・ｹ≒ｸ游ｸ･犧｣犹呉ｸ｡犧ｲ犧謂ｸｲ犧≒ｹ・ｸ・");
         sb.append(str);
-        x81uH1X.O6GpiiET(sb, " และ ", str2, " ที่อยู่ในจอ (ไฟ ", str3);
-        sb.append(" เฉพาะเมื่อส่องเข้าหากล้อง) วัตถุที่บังไฟจะทำให้แฟลร์จางลง");
+        x81uH1X.O6GpiiET(sb, " 犹≒ｸ･犧ｰ ", str2, " 犧伶ｸｵ犹謂ｸｭ犧｢犧ｹ犹謂ｹ・ｸ吭ｸ謂ｸｭ (犹・ｸ・", str3);
+        sb.append(" 犹犧霞ｸ樅ｸｲ犧ｰ犹犧｡犧ｷ犹謂ｸｭ犧ｪ犹謂ｸｭ犧・ｹ犧もｹ霞ｸｲ犧ｫ犧ｲ犧≒ｸ･犹霞ｸｭ犧・ 犧ｧ犧ｱ犧歩ｸ籾ｸｸ犧伶ｸｵ犹謂ｸ壟ｸｱ犧・ｹ・ｸ游ｸ謂ｸｰ犧伶ｸｳ犹・ｸｫ犹霞ｹ≒ｸ游ｸ･犧｣犹呉ｸ謂ｸｲ犧・ｸ･犧・);
         return sb.toString();
     }
 
@@ -8741,7 +8741,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ozb27H(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " วินาที");
+        return v9PYFr2V.pCMOplmOO(j, " 犧ｧ犧ｴ犧吭ｸｲ犧伶ｸｵ");
     }
 
     @Override // core.clnTCv2M
@@ -8801,7 +8801,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pEOZpdvmo(int i) {
-        return lwH0w.ADIKda(i, "คัดลอก ", " เลเยอร์แล้ว");
+        return lwH0w.ADIKda(i, "犧・ｸｱ犧扉ｸ･犧ｭ犧・", " 犹犧･犹犧｢犧ｭ犧｣犹呉ｹ≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -8896,7 +8896,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pyd8GKq(int i) {
-        return lwH0w.ADIKda(i, "กำลังนำเข้า ", " ไฟล์…");
+        return lwH0w.ADIKda(i, "犧≒ｸｳ犧･犧ｱ犧・ｸ吭ｸｳ犹犧もｹ霞ｸｲ ", " 犹・ｸ游ｸ･犹娯ｦ");
     }
 
     @Override // core.clnTCv2M
@@ -8968,7 +8968,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qKXwb9(int i) {
-        return lwH0w.ADIKda(i, "เพิ่มลงคลัง (", ")");
+        return lwH0w.ADIKda(i, "犹犧樅ｸｴ犹謂ｸ｡犧･犧・ｸ・ｸ･犧ｱ犧・(", ")");
     }
 
     @Override // core.clnTCv2M
@@ -8978,7 +8978,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qLct9R1Ik(int i) {
-        return lwH0w.ADIKda(i, "แทนที่ ", " คีย์เฟรมบนพารามิเตอร์นี้?");
+        return lwH0w.ADIKda(i, "犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹・", " 犧・ｸｵ犧｢犹呉ｹ犧游ｸ｣犧｡犧壟ｸ吭ｸ樅ｸｲ犧｣犧ｲ犧｡犧ｴ犹犧歩ｸｭ犧｣犹呉ｸ吭ｸｵ犹・");
     }
 
     @Override // core.clnTCv2M
@@ -9004,7 +9004,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qXVWGl(int i) {
-        return lwH0w.ADIKda(i, "วาง ", " เอฟเฟกต์");
+        return lwH0w.ADIKda(i, "犧ｧ犧ｲ犧・", " 犹犧ｭ犧游ｹ犧游ｸ≒ｸ歩ｹ・);
     }
 
     @Override // core.clnTCv2M
@@ -9025,12 +9025,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qb1PpZK(int i) {
-        return lwH0w.ADIKda(i, "ใช้เวลานานขึ้นบนโทรศัพท์เครื่องนี้ ไฟล์ยังคงเป็น ", " FPS");
+        return lwH0w.ADIKda(i, "犹・ｸ癌ｹ霞ｹ犧ｧ犧･犧ｲ犧吭ｸｲ犧吭ｸもｸｶ犹霞ｸ吭ｸ壟ｸ吭ｹもｸ伶ｸ｣犧ｨ犧ｱ犧樅ｸ伶ｹ呉ｹ犧・ｸ｣犧ｷ犹謂ｸｭ犧・ｸ吭ｸｵ犹・犹・ｸ游ｸ･犹呉ｸ｢犧ｱ犧・ｸ・ｸ・ｹ犧巵ｹ・ｸ・", " FPS");
     }
 
     @Override // core.clnTCv2M
     public final String qbqfZ(String str) {
-        return x81uH1X.ETXmI(str, "นำออกจาก ", str, " แล้ว");
+        return x81uH1X.ETXmI(str, "犧吭ｸｳ犧ｭ犧ｭ犧≒ｸ謂ｸｲ犧・", str, " 犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -9188,7 +9188,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String rV82kHB3(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " เหลี่ยม");
+        return v9PYFr2V.HFMOOd6dn(i, " 犹犧ｫ犧･犧ｵ犹謂ｸ｢犧｡");
     }
 
     @Override // core.clnTCv2M
@@ -9219,7 +9219,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String rhcemTaC(int i) {
-        return lwH0w.ADIKda(i, "แสงส่องถึงวัตถุหนึ่งชิ้นได้สูงสุด 3 ดวง อีก ", " ดวงถูกละเว้น (ที่อยู่ล่างสุดในไทม์ไลน์)");
+        return lwH0w.ADIKda(i, "犹≒ｸｪ犧・ｸｪ犹謂ｸｭ犧・ｸ籾ｸｶ犧・ｸｧ犧ｱ犧歩ｸ籾ｸｸ犧ｫ犧吭ｸｶ犹謂ｸ・ｸ癌ｸｴ犹霞ｸ吭ｹ・ｸ扉ｹ霞ｸｪ犧ｹ犧・ｸｪ犧ｸ犧・3 犧扉ｸｧ犧・犧ｭ犧ｵ犧・", " 犧扉ｸｧ犧・ｸ籾ｸｹ犧≒ｸ･犧ｰ犹犧ｧ犹霞ｸ・(犧伶ｸｵ犹謂ｸｭ犧｢犧ｹ犹謂ｸ･犹謂ｸｲ犧・ｸｪ犧ｸ犧扉ｹ・ｸ吭ｹ・ｸ伶ｸ｡犹呉ｹ・ｸ･犧吭ｹ・");
     }
 
     @Override // core.clnTCv2M
@@ -9246,7 +9246,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String rpGjxz(String str) {
         str.getClass();
-        return "ข้าม".concat(str);
+        return "犧もｹ霞ｸｲ犧｡".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -9264,15 +9264,15 @@ public final class reWT2Wwam implements clnTCv2M {
         str.getClass();
         switch (str.hashCode()) {
             case 2142494:
-                return !str.equals("EXIT") ? "" : "หดหายไปจากตัวชี้เวลา";
+                return !str.equals("EXIT") ? "" : "犧ｫ犧扉ｸｫ犧ｲ犧｢犹・ｸ巵ｸ謂ｸｲ犧≒ｸ歩ｸｱ犧ｧ犧癌ｸｵ犹霞ｹ犧ｧ犧･犧ｲ";
             case 2551874:
-                return !str.equals("SPIN") ? "" : "หมุนหนึ่งรอบทุก 3 วิ";
+                return !str.equals("SPIN") ? "" : "犧ｫ犧｡犧ｸ犧吭ｸｫ犧吭ｸｶ犹謂ｸ・ｸ｣犧ｭ犧壟ｸ伶ｸｸ犧・3 犧ｧ犧ｴ";
             case 66129592:
-                return !str.equals("ENTER") ? "" : "ขยายเข้ามาจากตัวชี้เวลา";
+                return !str.equals("ENTER") ? "" : "犧もｸ｢犧ｲ犧｢犹犧もｹ霞ｸｲ犧｡犧ｲ犧謂ｸｲ犧≒ｸ歩ｸｱ犧ｧ犧癌ｸｵ犹霞ｹ犧ｧ犧･犧ｲ";
             case 66988604:
-                return !str.equals("FLOAT") ? "" : "ลอยขึ้นลงทุก 2 วิ";
+                return !str.equals("FLOAT") ? "" : "犧･犧ｭ犧｢犧もｸｶ犹霞ｸ吭ｸ･犧・ｸ伶ｸｸ犧・2 犧ｧ犧ｴ";
             case 75466794:
-                return !str.equals("ORBIT") ? "" : "วนรอบ 300 px ทุก 4 วิ";
+                return !str.equals("ORBIT") ? "" : "犧ｧ犧吭ｸ｣犧ｭ犧・300 px 犧伶ｸｸ犧・4 犧ｧ犧ｴ";
             default:
                 return "";
         }
@@ -9290,12 +9290,12 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ruTIIP(int i, String str) {
-        return H6OWkXZ5h.qLct9R1Ik("แก้สำเร็จ · คลาดเคลื่อน ", str, " px · ", i, " จุด");
+        return H6OWkXZ5h.qLct9R1Ik("犹≒ｸ≒ｹ霞ｸｪ犧ｳ犹犧｣犹・ｸ・ﾂｷ 犧・ｸ･犧ｲ犧扉ｹ犧・ｸ･犧ｷ犹謂ｸｭ犧・", str, " px ﾂｷ ", i, " 犧謂ｸｸ犧・);
     }
 
     @Override // core.clnTCv2M
     public final String ruh9Zkc(int i) {
-        return lwH0w.ADIKda(i, "ข้าม ", " รายการ (เลเยอร์ปรับแต่ง เลเยอร์เติม หรือเลเยอร์ว่าง)");
+        return lwH0w.ADIKda(i, "犧もｹ霞ｸｲ犧｡ ", " 犧｣犧ｲ犧｢犧≒ｸｲ犧｣ (犹犧･犹犧｢犧ｭ犧｣犹呉ｸ巵ｸ｣犧ｱ犧壟ｹ≒ｸ歩ｹ謂ｸ・犹犧･犹犧｢犧ｭ犧｣犹呉ｹ犧歩ｸｴ犧｡ 犧ｫ犧｣犧ｷ犧ｭ犹犧･犹犧｢犧ｭ犧｣犹呉ｸｧ犹謂ｸｲ犧・");
     }
 
     @Override // core.clnTCv2M
@@ -9361,11 +9361,11 @@ public final class reWT2Wwam implements clnTCv2M {
     public final String sMTcF(String str) {
         str.getClass();
         if (str.length() == 0) {
-            return "การหมุน";
+            return "犧≒ｸｲ犧｣犧ｫ犧｡犧ｸ犧・;
         }
         String upperCase = str.toUpperCase(Locale.ROOT);
         upperCase.getClass();
-        return "หมุน ".concat(upperCase);
+        return "犧ｫ犧｡犧ｸ犧・".concat(upperCase);
     }
 
     @Override // core.clnTCv2M
@@ -9381,7 +9381,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String sUIDbO(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("ซ้าย", "กลาง", "ขวา").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("犧金ｹ霞ｸｲ犧｢", "犧≒ｸ･犧ｲ犧・, "犧もｸｧ犧ｲ").get(i);
     }
 
     @Override // core.clnTCv2M
@@ -9669,7 +9669,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String uSL9nwcI(long j, long j2, String str) {
         str.getClass();
-        return "โมเดล " + str + ": " + j + " ขีดจำกัดของอุปกรณ์นี้: " + j2;
+        return "犹もｸ｡犹犧扉ｸ･ " + str + ": " + j + " 犧もｸｵ犧扉ｸ謂ｸｳ犧≒ｸｱ犧扉ｸもｸｭ犧・ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ呉ｸ吭ｸｵ犹・ " + j2;
     }
 
     @Override // core.clnTCv2M
@@ -9689,7 +9689,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ubMtR(int i) {
-        return lwH0w.ADIKda(i, "อ่านสไตล์เลเยอร์ของ ", " เลเยอร์ไม่ได้");
+        return lwH0w.ADIKda(i, "犧ｭ犹謂ｸｲ犧吭ｸｪ犹・ｸ歩ｸ･犹呉ｹ犧･犹犧｢犧ｭ犧｣犹呉ｸもｸｭ犧・", " 犹犧･犹犧｢犧ｭ犧｣犹呉ｹ・ｸ｡犹謂ｹ・ｸ扉ｹ・);
     }
 
     @Override // core.clnTCv2M
@@ -9704,7 +9704,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String uheUhko(int i) {
-        return "ไม่ได้รวมสื่อ " + i + " ไฟล์ ใช้แทนที่สื่อกับเลเยอร์เหล่านั้น";
+        return "犹・ｸ｡犹謂ｹ・ｸ扉ｹ霞ｸ｣犧ｧ犧｡犧ｪ犧ｷ犹謂ｸｭ " + i + " 犹・ｸ游ｸ･犹・犹・ｸ癌ｹ霞ｹ≒ｸ伶ｸ吭ｸ伶ｸｵ犹謂ｸｪ犧ｷ犹謂ｸｭ犧≒ｸｱ犧壟ｹ犧･犹犧｢犧ｭ犧｣犹呉ｹ犧ｫ犧･犹謂ｸｲ犧吭ｸｱ犹霞ｸ・;
     }
 
     @Override // core.clnTCv2M
@@ -9735,7 +9735,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String uwu3zPk3(int i, String str) {
         str.getClass();
-        return cJndfciT.qLct9R1Ik("คัดลอก ", W2CfFaub(i), " จาก ", str, " แล้ว");
+        return cJndfciT.qLct9R1Ik("犧・ｸｱ犧扉ｸ･犧ｭ犧・", W2CfFaub(i), " 犧謂ｸｲ犧・", str, " 犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -9757,37 +9757,37 @@ public final class reWT2Wwam implements clnTCv2M {
     public final String v2bbm(String str) {
         switch (str) {
             case "floor.blur":
-                return "เบลอเงาสะท้อน";
+                return "犹犧壟ｸ･犧ｭ犹犧・ｸｲ犧ｪ犧ｰ犧伶ｹ霞ｸｭ犧・;
             case "floor.fade":
-                return "การจางของเงาสะท้อน";
+                return "犧≒ｸｲ犧｣犧謂ｸｲ犧・ｸもｸｭ犧・ｹ犧・ｸｲ犧ｪ犧ｰ犧伶ｹ霞ｸｭ犧・;
             case "floor.size":
-                return "ขนาด";
+                return "犧もｸ吭ｸｲ犧・;
             case "flare.intensity":
-                return "ความเข้ม";
+                return "犧・ｸｧ犧ｲ犧｡犹犧もｹ霞ｸ｡";
             case "fog.start":
-                return "เริ่ม";
+                return "犹犧｣犧ｴ犹謂ｸ｡";
             case "floor.y":
-                return "ความสูง";
+                return "犧・ｸｧ犧ｲ犧｡犧ｪ犧ｹ犧・;
             case "fog.end":
-                return "สิ้นสุด";
+                return "犧ｪ犧ｴ犹霞ｸ吭ｸｪ犧ｸ犧・;
             case "bloom.intensity":
-                return "ความเข้ม";
+                return "犧・ｸｧ犧ｲ犧｡犹犧もｹ霞ｸ｡";
             case "floor.reflectivity":
-                return "การสะท้อน";
+                return "犧≒ｸｲ犧｣犧ｪ犧ｰ犧伶ｹ霞ｸｭ犧・;
             case "fog.density":
-                return "ความหนาแน่น";
+                return "犧・ｸｧ犧ｲ犧｡犧ｫ犧吭ｸｲ犹≒ｸ吭ｹ謂ｸ・;
             case "floor.opacity":
-                return "ความทึบ";
+                return "犧・ｸｧ犧ｲ犧｡犧伶ｸｶ犧・;
             case "flare.streaks":
-                return "แฉกดาว";
+                return "犹≒ｸ霞ｸ≒ｸ扉ｸｲ犧ｧ";
             case "bloom.threshold":
-                return "เกณฑ์";
+                return "犹犧≒ｸ内ｸ隊ｹ・;
             case "flare.haze":
-                return "หมอกแสง";
+                return "犧ｫ犧｡犧ｭ犧≒ｹ≒ｸｪ犧・;
             case "flare.size":
-                return "ขนาด";
+                return "犧もｸ吭ｸｲ犧・;
             case "bloom.radius":
-                return "รัศมี";
+                return "犧｣犧ｱ犧ｨ犧｡犧ｵ";
             default:
                 return str;
         }
@@ -9795,7 +9795,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String v3ytl(String str) {
-        return "ลบ ".concat(str);
+        return "犧･犧・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -9845,7 +9845,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vQQJd5K(int i) {
-        return lwH0w.ADIKda(i, "กำลังทำงาน… ", "%");
+        return lwH0w.ADIKda(i, "犧≒ｸｳ犧･犧ｱ犧・ｸ伶ｸｳ犧・ｸｲ犧吮ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -9856,7 +9856,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vUB1r(String str) {
-        return x81uH1X.ETXmI(str, "ตัวเข้ารหัสจะใช้ ", str, " Mbps");
+        return x81uH1X.ETXmI(str, "犧歩ｸｱ犧ｧ犹犧もｹ霞ｸｲ犧｣犧ｫ犧ｱ犧ｪ犧謂ｸｰ犹・ｸ癌ｹ・", str, " Mbps");
     }
 
     @Override // core.clnTCv2M
@@ -9892,7 +9892,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vhatE(String str, String str2) {
-        return x81uH1X.yzolvGg(str, "ไปที่ ", str, " ตอน ", str2);
+        return x81uH1X.yzolvGg(str, "犹・ｸ巵ｸ伶ｸｵ犹・", str, " 犧歩ｸｭ犧・", str2);
     }
 
     @Override // core.clnTCv2M
@@ -9946,8 +9946,8 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String w1oFEcp8(int i, String str) {
-        String strLyrUgTu = H6OWkXZ5h.LyrUgTu(i, " ", "โปรเจกต์");
-        return str == null ? strLyrUgTu : cJndfciT.VqSO4Lt(strLyrUgTu, " · ", str, " บนอุปกรณ์");
+        String strLyrUgTu = H6OWkXZ5h.LyrUgTu(i, " ", "犹もｸ巵ｸ｣犹犧謂ｸ≒ｸ歩ｹ・);
+        return str == null ? strLyrUgTu : cJndfciT.VqSO4Lt(strLyrUgTu, " ﾂｷ ", str, " 犧壟ｸ吭ｸｭ犧ｸ犧巵ｸ≒ｸ｣犧内ｹ・);
     }
 
     @Override // core.clnTCv2M
@@ -9967,7 +9967,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wDcZsq(int i, int i2) {
-        return lwH0w.yzolvGg("นำเข้าไม่ได้ ", " จาก ", i, " ไฟล์", i2);
+        return lwH0w.yzolvGg("犧吭ｸｳ犹犧もｹ霞ｸｲ犹・ｸ｡犹謂ｹ・ｸ扉ｹ・", " 犧謂ｸｲ犧・", i, " 犹・ｸ游ｸ･犹・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -10012,7 +10012,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wReBNmU(int i) {
-        return lwH0w.pCMOplmOO(i, "สไตล์ของฉัน ");
+        return lwH0w.pCMOplmOO(i, "犧ｪ犹・ｸ歩ｸ･犹呉ｸもｸｭ犧・ｸ霞ｸｱ犧・");
     }
 
     @Override // core.clnTCv2M
@@ -10027,7 +10027,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wbZUL(int i) {
-        return lwH0w.ADIKda(i, "แชร์ (", ")");
+        return lwH0w.ADIKda(i, "犹≒ｸ癌ｸ｣犹・(", ")");
     }
 
     @Override // core.clnTCv2M
@@ -10042,7 +10042,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wcf87(String str) {
-        return H6OWkXZ5h.VqSO4Lt("บันทึกภาพลงแกลเลอรี (Pictures/Keyflow) ที่ ", str, " แล้ว");
+        return H6OWkXZ5h.VqSO4Lt("犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｸ犧ｲ犧樅ｸ･犧・ｹ≒ｸ≒ｸ･犹犧･犧ｭ犧｣犧ｵ (Pictures/Tsuki) 犧伶ｸｵ犹・", str, " 犹≒ｸ･犹霞ｸｧ");
     }
 
     @Override // core.clnTCv2M
@@ -10121,7 +10121,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String x1kkxOVU(String str) {
-        return H6OWkXZ5h.VqSO4Lt("ลบ \"", str, "\" ไหม?");
+        return H6OWkXZ5h.VqSO4Lt("犧･犧・\"", str, "\" 犹・ｸｫ犧｡?");
     }
 
     @Override // core.clnTCv2M
@@ -10204,7 +10204,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String xNkxVAt(int i) {
-        return lwH0w.ADIKda(i, "กำลังเรนเดอร์เฟรมวิดีโอ (", "%)...");
+        return lwH0w.ADIKda(i, "犧≒ｸｳ犧･犧ｱ犧・ｹ犧｣犧吭ｹ犧扉ｸｭ犧｣犹呉ｹ犧游ｸ｣犧｡犧ｧ犧ｴ犧扉ｸｵ犹もｸｭ (", "%)...");
     }
 
     @Override // core.clnTCv2M
@@ -10311,7 +10311,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String xsHoDzb(String str) {
-        return x81uH1X.ETXmI(str, "นำเข้าเป็น “", str, "”");
+        return x81uH1X.ETXmI(str, "犧吭ｸｳ犹犧もｹ霞ｸｲ犹犧巵ｹ・ｸ・窶・, str, "窶・);
     }
 
     @Override // core.clnTCv2M
@@ -10432,7 +10432,7 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String yQ9WjVhx(int i, String str) {
         str.getClass();
-        return "คัดลอก " + str + " ทั้งหมด (" + i + ")";
+        return "犧・ｸｱ犧扉ｸ･犧ｭ犧・" + str + " 犧伶ｸｱ犹霞ｸ・ｸｫ犧｡犧・(" + i + ")";
     }
 
     @Override // core.clnTCv2M
@@ -10449,9 +10449,9 @@ public final class reWT2Wwam implements clnTCv2M {
     public final String ySrvX(int i, String str) {
         str.getClass();
         if (i == 1) {
-            return "วาง 1 คุณสมบัติไปที่ ".concat(str);
+            return "犧ｧ犧ｲ犧・1 犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犹・ｸ巵ｸ伶ｸｵ犹・".concat(str);
         }
-        return "วาง " + i + " คุณสมบัติไปที่ " + str;
+        return "犧ｧ犧ｲ犧・" + i + " 犧・ｸｸ犧内ｸｪ犧｡犧壟ｸｱ犧歩ｸｴ犹・ｸ巵ｸ伶ｸｵ犹・" + str;
     }
 
     @Override // core.clnTCv2M
@@ -10590,11 +10590,11 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String zIrTe(int i, String str, String str2) {
         str2.getClass();
-        StringBuilder sb = new StringBuilder("ฟรี ");
+        StringBuilder sb = new StringBuilder("犧游ｸ｣犧ｵ ");
         sb.append(i);
-        sb.append(" วัน จากนั้น ");
+        sb.append(" 犧ｧ犧ｱ犧・犧謂ｸｲ犧≒ｸ吭ｸｱ犹霞ｸ・");
         sb.append(str);
-        return lwH0w.LyrUgTu(" ต่อ", str2, " ต่ออายุอัตโนมัติจนกว่าจะยกเลิก ยกเลิกได้ทุกเมื่อใน Google Play", sb);
+        return lwH0w.LyrUgTu(" 犧歩ｹ謂ｸｭ", str2, " 犧歩ｹ謂ｸｭ犧ｭ犧ｲ犧｢犧ｸ犧ｭ犧ｱ犧歩ｹもｸ吭ｸ｡犧ｱ犧歩ｸｴ犧謂ｸ吭ｸ≒ｸｧ犹謂ｸｲ犧謂ｸｰ犧｢犧≒ｹ犧･犧ｴ犧・犧｢犧≒ｹ犧･犧ｴ犧≒ｹ・ｸ扉ｹ霞ｸ伶ｸｸ犧≒ｹ犧｡犧ｷ犹謂ｸｭ犹・ｸ・Google Play", sb);
     }
 
     @Override // core.clnTCv2M
@@ -10621,12 +10621,12 @@ public final class reWT2Wwam implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String zPZfl(String str, String str2) {
         str2.getClass();
-        return "ใช้ " + str + " กับ " + str2 + " แล้ว";
+        return "犹・ｸ癌ｹ・" + str + " 犧≒ｸｱ犧・" + str2 + " 犹≒ｸ･犹霞ｸｧ";
     }
 
     @Override // core.clnTCv2M
     public final String zPZt4ZDH(String str) {
-        return "บันทึกไว้ที่ ".concat(str);
+        return "犧壟ｸｱ犧吭ｸ伶ｸｶ犧≒ｹ・ｸｧ犹霞ｸ伶ｸｵ犹・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -10662,7 +10662,7 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String zh5wx(int i) {
-        return lwH0w.pCMOplmOO(i, "แทนที่ ");
+        return lwH0w.pCMOplmOO(i, "犹≒ｸ伶ｸ吭ｸ伶ｸｵ犹・");
     }
 
     @Override // core.clnTCv2M
@@ -10682,8 +10682,8 @@ public final class reWT2Wwam implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String znGojyAQ(int i) {
-        Object obj = "ขนาน";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("ขนาน", "จุด", "สปอต", "แวดล้อม");
+        Object obj = "犧もｸ吭ｸｲ犧・;
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("犧もｸ吭ｸｲ犧・, "犧謂ｸｸ犧・, "犧ｪ犧巵ｸｭ犧・, "犹≒ｸｧ犧扉ｸ･犹霞ｸｭ犧｡");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -10741,3 +10741,4 @@ public final class reWT2Wwam implements clnTCv2M {
         return DQzGl;
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.app.Activity;
 import android.content.ContentResolver;
@@ -1767,7 +1767,7 @@ public final class MxOrvpb7 implements uv2HvE, l3RCqHWn, MQJI7Wx, djjszFd, aPoUV
 
     public static Uri vm8bbaTX(Context context, File file) {
         context.getClass();
-        dy9yG dy9ygEzDzCv6 = FileProvider.ezDzCv6(0, context, "com.angkin.keyflow".concat(".fileprovider"));
+        dy9yG dy9ygEzDzCv6 = FileProvider.ezDzCv6(0, context, "com.tsuki.tsuki".concat(".fileprovider"));
         try {
             String canonicalPath = file.getCanonicalPath();
             Map.Entry entry = null;
@@ -1804,7 +1804,7 @@ public final class MxOrvpb7 implements uv2HvE, l3RCqHWn, MQJI7Wx, djjszFd, aPoUV
                 ContentValues contentValues = new ContentValues();
                 contentValues.put("_display_name", str);
                 contentValues.put("mime_type", str2);
-                contentValues.put("relative_path", Environment.DIRECTORY_DOWNLOADS + "/Keyflow");
+                contentValues.put("relative_path", Environment.DIRECTORY_DOWNLOADS + "/Tsuki");
                 contentValues.put("is_pending", (Integer) 1);
                 Uri contentUri = MediaStore.Downloads.getContentUri("external_primary");
                 contentUri.getClass();
@@ -1847,7 +1847,7 @@ public final class MxOrvpb7 implements uv2HvE, l3RCqHWn, MQJI7Wx, djjszFd, aPoUV
             }
             if (uriInsert != null) {
                 file.delete();
-                return new oxz33(uriInsert, v9PYFr2V.AAWjF6fH(Environment.DIRECTORY_DOWNLOADS, "/Keyflow"));
+                return new oxz33(uriInsert, v9PYFr2V.AAWjF6fH(Environment.DIRECTORY_DOWNLOADS, "/Tsuki"));
             }
         }
         try {
@@ -1855,7 +1855,7 @@ public final class MxOrvpb7 implements uv2HvE, l3RCqHWn, MQJI7Wx, djjszFd, aPoUV
             if (externalFilesDir == null) {
                 externalFilesDir = context.getFilesDir();
             }
-            File file2 = new File(externalFilesDir, "Keyflow");
+            File file2 = new File(externalFilesDir, "Tsuki");
             file2.mkdirs();
             File file3 = new File(file2, str);
             FileInputStream fileInputStream2 = new FileInputStream(file);
@@ -1866,7 +1866,7 @@ public final class MxOrvpb7 implements uv2HvE, l3RCqHWn, MQJI7Wx, djjszFd, aPoUV
                     fileOutputStream.close();
                     fileInputStream2.close();
                     file.delete();
-                    return new oxz33(vm8bbaTX(context, file3), "Android/data/com.angkin.keyflow/…/Keyflow");
+                    return new oxz33(vm8bbaTX(context, file3), "Android/data/com.tsuki.tsuki/窶ｦ/Tsuki");
                 } catch (Throwable th5) {
                     try {
                         throw th5;
@@ -2853,3 +2853,4 @@ public final class MxOrvpb7 implements uv2HvE, l3RCqHWn, MQJI7Wx, djjszFd, aPoUV
         thljbjy.ADIKda.write(T2AXuk0.IexGxNR(BIDjF.ul9uLJUM.whjgU(vIVJbt2.Companion.serializer(), (vIVJbt2) obj)));
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.ClipData;
 import android.content.ClipboardManager;
@@ -220,7 +220,7 @@ public final /* synthetic */ class tvhOt implements OeH2scV0n {
                 Object systemService = context.getSystemService("clipboard");
                 ClipboardManager clipboardManager = systemService instanceof ClipboardManager ? (ClipboardManager) systemService : null;
                 if (clipboardManager != null) {
-                    clipboardManager.setPrimaryClip(ClipData.newPlainText("Keyflow", strU7AVZt5));
+                    clipboardManager.setPrimaryClip(ClipData.newPlainText("Tsuki", strU7AVZt5));
                 }
                 kpF3wsvz.udFZ2CUi(umloksz, null, null, new FIMN2b8H(rbHtkTk, clntcv2m2, skjdi, i2), 3);
                 return rHta768t;
@@ -292,3 +292,4 @@ public final /* synthetic */ class tvhOt implements OeH2scV0n {
         this.ETXmI = obj4;
     }
 }
+

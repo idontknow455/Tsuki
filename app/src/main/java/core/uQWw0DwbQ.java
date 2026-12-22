@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import com.google.mediapipe.framework.AssetCacheDbHelper;
 import java.util.ArrayList;
@@ -330,7 +330,7 @@ public abstract class uQWw0DwbQ {
                     i4 = 0;
                     while (true) {
                         if (i4 < 9) {
-                            arrayList.add(new rZajfrK("pass.scale", lwH0w.ADIKda(i8, "pass ", " scale must be 1, 1/2, 1/4 … 1/256"), 8, str3));
+                            arrayList.add(new rZajfrK("pass.scale", lwH0w.ADIKda(i8, "pass ", " scale must be 1, 1/2, 1/4 窶ｦ 1/256"), 8, str3));
                             break;
                         }
                         if (dDoubleValue == d2) {
@@ -361,7 +361,7 @@ public abstract class uQWw0DwbQ {
                 i4 = 0;
                 while (true) {
                     if (i4 < 9) {
-                        arrayList.add(new rZajfrK("pass.scale", lwH0w.ADIKda(i8, "pass ", " scale must be 1, 1/2, 1/4 … 1/256"), 8, str3));
+                        arrayList.add(new rZajfrK("pass.scale", lwH0w.ADIKda(i8, "pass ", " scale must be 1, 1/2, 1/4 窶ｦ 1/256"), 8, str3));
                         break;
                     }
                     if (dDoubleValue == d2) {
@@ -589,12 +589,12 @@ public abstract class uQWw0DwbQ {
         List list4 = v1flrAY6.AAWjF6fH;
         int i4 = v1flrAY6.f6rOkeW;
         if (i4 < 1 || i4 > 1) {
-            arrayList.add(new rZajfrK("manifest.format", lwH0w.ADIKda(i4, "format ", " is not supported by this version of Keyflow (update Keyflow)"), 8, "manifest.json"));
+            arrayList.add(new rZajfrK("manifest.format", lwH0w.ADIKda(i4, "format ", " is not supported by this version of Tsuki (update Tsuki)"), 8, "manifest.json"));
         }
         int i5 = v1flrAY6.whjgU;
         if (i5 < 1 || i5 > 1) {
             i = 8;
-            arrayList.add(new rZajfrK("manifest.api", lwH0w.ADIKda(i5, "api ", " is not supported by this version of Keyflow (update Keyflow)"), 8, "manifest.json"));
+            arrayList.add(new rZajfrK("manifest.api", lwH0w.ADIKda(i5, "api ", " is not supported by this version of Tsuki (update Tsuki)"), 8, "manifest.json"));
         } else {
             i = 8;
         }
@@ -721,10 +721,10 @@ public abstract class uQWw0DwbQ {
                 if (number.intValue() <= 256) {
                     Number number2 = (Number) obj5;
                     if (number2.intValue() > 256 || number.intValue() <= 0 || number2.intValue() <= 0) {
-                        arrayList.add(new rZajfrK("icon.size", "icon.png is " + obj6 + "×" + obj5 + "; the limit is 256×256", 8, str22));
+                        arrayList.add(new rZajfrK("icon.size", "icon.png is " + obj6 + "ﾃ・ + obj5 + "; the limit is 256ﾃ・56", 8, str22));
                     }
                 } else {
-                    arrayList.add(new rZajfrK("icon.size", "icon.png is " + obj6 + "×" + obj5 + "; the limit is 256×256", 8, str22));
+                    arrayList.add(new rZajfrK("icon.size", "icon.png is " + obj6 + "ﾃ・ + obj5 + "; the limit is 256ﾃ・56", 8, str22));
                 }
             }
         }
@@ -1078,3 +1078,4 @@ public abstract class uQWw0DwbQ {
         }
     }
 }
+

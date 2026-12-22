@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 
@@ -87,7 +87,7 @@ public final class bq2tsiGl0 extends ml5g8EE implements HZG6iE9 {
                 long j = this.AAWjF6fH;
                 if (j > 0 && i4 > 0) {
                     try {
-                        IUHvM iUHvMETXmI = ZbzY8.ETXmI(context.getSharedPreferences("keyflow_export_speed", 0).getString(str, null));
+                        IUHvM iUHvMETXmI = ZbzY8.ETXmI(context.getSharedPreferences("tsuki_export_speed", 0).getString(str, null));
                         int iMax = Math.max(1, (int) Math.ceil((j / 1000.0d) * ((double) i4)));
                         qTFpCLH = ZbzY8.wZgCypW(iUHvMETXmI, (i2 <= 0 || i3 <= 0 || iMax <= 0) ? null : Double.valueOf(((double) i2) * ((double) i3) * ((double) iMax)));
                     } catch (Throwable th) {
@@ -123,3 +123,4 @@ public final class bq2tsiGl0 extends ml5g8EE implements HZG6iE9 {
         this.K9OlLG = fgwhn;
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -18,7 +18,7 @@ public final /* synthetic */ class l6ign extends igZqu implements dLG4I {
     public final /* synthetic */ xIoW1C v1apS;
 
     public l6ign(List list, boolean z, Map map, Map map2, ixiNe ixine, xIoW1C xiow1c, jAL4kp1Rj jal4kp1rj, long j, long j2, Map map3, LinkedHashMap linkedHashMap) {
-        super(1, VVuLd.class, "foldFor", "EditorCanvas_dmKeXIk$foldFor(Ljava/util/List;ZLjava/util/Map;Ljava/util/Map;Lcom/angkin/keyflow/gl/GlUtil$Camera3D;Lcom/angkin/keyflow/model/Composition;Ljava/util/Map;JJLjava/util/Map;Ljava/util/Map;Lcom/angkin/keyflow/model/Layer;)Lcom/angkin/keyflow/ui/screens/editor/canvas/GroupFold;", 0);
+        super(1, VVuLd.class, "foldFor", "EditorCanvas_dmKeXIk$foldFor(Ljava/util/List;ZLjava/util/Map;Ljava/util/Map;Lcom/tsuki/tsuki/gl/GlUtil$Camera3D;Lcom/tsuki/tsuki/model/Composition;Ljava/util/Map;JJLjava/util/Map;Ljava/util/Map;Lcom/tsuki/tsuki/model/Layer;)Lcom/tsuki/tsuki/ui/screens/editor/canvas/GroupFold;", 0);
         this.VqSO4Lt = list;
         this.qLct9R1Ik = z;
         this.rj2oTU = map;
@@ -43,3 +43,4 @@ public final /* synthetic */ class l6ign extends igZqu implements dLG4I {
         return yhKfRoIU.NypfFTf(wrzndvw, list, new d06eAR(wrzndvw, z, map, map2, list, this.O6GpiiET, this.v1apS, this.LjzdkTaiR, this.kYyJL6z, this.u7AVZt5, this.nccOKIk2y, this.efpUr));
     }
 }
+

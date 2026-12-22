@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.concurrent.ThreadFactory;
 
@@ -14,7 +14,7 @@ public final /* synthetic */ class sQ0XsBTfx implements ThreadFactory {
                 thread.setPriority(4);
                 return thread;
             case 1:
-                Thread thread2 = new Thread(runnable, "keyflow-spectrum");
+                Thread thread2 = new Thread(runnable, "tsuki-spectrum");
                 thread2.setDaemon(true);
                 thread2.setPriority(1);
                 return thread2;
@@ -24,11 +24,11 @@ public final /* synthetic */ class sQ0XsBTfx implements ThreadFactory {
                 thread3.setPriority(1);
                 return thread3;
             case 3:
-                Thread thread4 = new Thread(runnable, "keyflow-audio-open");
+                Thread thread4 = new Thread(runnable, "tsuki-audio-open");
                 thread4.setDaemon(true);
                 return thread4;
             case 4:
-                Thread thread5 = new Thread(runnable, "keyflow-audio-release");
+                Thread thread5 = new Thread(runnable, "tsuki-audio-release");
                 thread5.setDaemon(true);
                 return thread5;
             case 5:
@@ -37,7 +37,7 @@ public final /* synthetic */ class sQ0XsBTfx implements ThreadFactory {
                 thread6.setPriority(1);
                 return thread6;
             case 6:
-                Thread thread7 = new Thread(runnable, "keyflow-spring-rig");
+                Thread thread7 = new Thread(runnable, "tsuki-spring-rig");
                 thread7.setDaemon(true);
                 return thread7;
             case 7:
@@ -50,7 +50,7 @@ public final /* synthetic */ class sQ0XsBTfx implements ThreadFactory {
                 thread9.setPriority(1);
                 return thread9;
             case 9:
-                Thread thread10 = new Thread(runnable, "keyflow-pcm-prepare");
+                Thread thread10 = new Thread(runnable, "tsuki-pcm-prepare");
                 thread10.setDaemon(true);
                 thread10.setPriority(1);
                 return thread10;
@@ -70,3 +70,4 @@ public final /* synthetic */ class sQ0XsBTfx implements ThreadFactory {
         }
     }
 }
+

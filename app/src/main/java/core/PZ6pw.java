@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class PZ6pw extends igZqu implements OeH2scV0n {
     public final /* synthetic */ xDn4fNikm VqSO4Lt;
@@ -7,7 +7,7 @@ public final /* synthetic */ class PZ6pw extends igZqu implements OeH2scV0n {
     public final /* synthetic */ I3SCFW rj2oTU;
 
     public PZ6pw(xDn4fNikm xdn4fnikm, dLG4I dlg4i, I3SCFW i3scfw, DiUbf diUbf) {
-        super(0, VVuLd.class, "deletePoint", "PointRow$deletePoint(Lcom/angkin/keyflow/vector/PathEdit$Ref;Lkotlin/jvm/functions/Function1;Lcom/angkin/keyflow/model/LayerContent$VectorPath;Lcom/angkin/keyflow/ui/screens/editor/canvas/PathEditSession;)V", 0);
+        super(0, VVuLd.class, "deletePoint", "PointRow$deletePoint(Lcom/tsuki/tsuki/vector/PathEdit$Ref;Lkotlin/jvm/functions/Function1;Lcom/tsuki/tsuki/model/LayerContent$VectorPath;Lcom/tsuki/tsuki/ui/screens/editor/canvas/PathEditSession;)V", 0);
         this.VqSO4Lt = xdn4fnikm;
         this.qLct9R1Ik = dlg4i;
         this.rj2oTU = i3scfw;
@@ -25,3 +25,4 @@ public final /* synthetic */ class PZ6pw extends igZqu implements OeH2scV0n {
         return RHta768t.f6rOkeW;
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.ListIterator;
 
@@ -8,7 +8,7 @@ public final /* synthetic */ class JFbgS extends igZqu implements dLG4I {
     public final /* synthetic */ String rj2oTU;
 
     public JFbgS(ku1nCC8J ku1ncc8j, String str, int i) {
-        super(1, VVuLd.class, "setContent", "EditorScreenContent$lambda$2210$CameraPanelSection$setContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/angkin/keyflow/model/LayerContent$Camera;)V", 0);
+        super(1, VVuLd.class, "setContent", "EditorScreenContent$lambda$2210$CameraPanelSection$setContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/tsuki/tsuki/model/LayerContent$Camera;)V", 0);
         this.VqSO4Lt = i;
         switch (i) {
             case 1:
@@ -19,27 +19,27 @@ public final /* synthetic */ class JFbgS extends igZqu implements dLG4I {
             case 2:
                 this.qLct9R1Ik = ku1ncc8j;
                 this.rj2oTU = str;
-                super(1, VVuLd.class, "setContent", "EditorScreenContent$lambda$2210$LightPanelSection$setContent$1781(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/angkin/keyflow/model/LayerContent$Light;)V", 0);
+                super(1, VVuLd.class, "setContent", "EditorScreenContent$lambda$2210$LightPanelSection$setContent$1781(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/tsuki/tsuki/model/LayerContent$Light;)V", 0);
                 break;
             case 3:
                 this.qLct9R1Ik = ku1ncc8j;
                 this.rj2oTU = str;
-                super(1, VVuLd.class, "setContent", "EditorScreenContent$lambda$2210$LightPanelSection$setContent$1781(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/angkin/keyflow/model/LayerContent$Light;)V", 0);
+                super(1, VVuLd.class, "setContent", "EditorScreenContent$lambda$2210$LightPanelSection$setContent$1781(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/tsuki/tsuki/model/LayerContent$Light;)V", 0);
                 break;
             case 4:
                 this.qLct9R1Ik = ku1ncc8j;
                 this.rj2oTU = str;
-                super(1, VVuLd.class, "setPath", "EditorScreenContent$lambda$2210$PathEditPanelSection$setPath(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/angkin/keyflow/model/LayerContent$VectorPath;)V", 0);
+                super(1, VVuLd.class, "setPath", "EditorScreenContent$lambda$2210$PathEditPanelSection$setPath(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/tsuki/tsuki/model/LayerContent$VectorPath;)V", 0);
                 break;
             case 5:
                 this.qLct9R1Ik = ku1ncc8j;
                 this.rj2oTU = str;
-                super(1, VVuLd.class, "setSettings", "EditorScreenContent$lambda$2210$SceneLabHost$setSettings(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/angkin/keyflow/model3d/scene/SceneSettings;)V", 0);
+                super(1, VVuLd.class, "setSettings", "EditorScreenContent$lambda$2210$SceneLabHost$setSettings(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/tsuki/tsuki/model3d/scene/SceneSettings;)V", 0);
                 break;
             case 6:
                 this.qLct9R1Ik = ku1ncc8j;
                 this.rj2oTU = str;
-                super(1, VVuLd.class, "setSettings", "EditorScreenContent$lambda$2210$SceneLabHost$setSettings(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/angkin/keyflow/model3d/scene/SceneSettings;)V", 0);
+                super(1, VVuLd.class, "setSettings", "EditorScreenContent$lambda$2210$SceneLabHost$setSettings(Landroidx/compose/runtime/snapshots/SnapshotStateList;Ljava/lang/String;Lcom/tsuki/tsuki/model3d/scene/SceneSettings;)V", 0);
                 break;
             default:
                 this.qLct9R1Ik = ku1ncc8j;
@@ -130,3 +130,4 @@ public final /* synthetic */ class JFbgS extends igZqu implements dLG4I {
         return rHta768t;
     }
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.graphics.DashPathEffect;
@@ -409,12 +409,12 @@ public final class ucfY3hUbt implements SyYIMECNS {
             qTFpCLH = null;
         }
         JSONObject jSONObject = (JSONObject) qTFpCLH;
-        if (jSONObject == null || !kpF3wsvz.efpUr(jSONObject.optString("packageName"), "com.angkin.keyflow") || jSONObject.optInt("purchaseState", 0) == 4) {
+        if (jSONObject == null || !kpF3wsvz.efpUr(jSONObject.optString("packageName"), "com.tsuki.tsuki") || jSONObject.optInt("purchaseState", 0) == 4) {
             return false;
         }
         JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("productIds");
         if (jSONArrayOptJSONArray == null) {
-            return kpF3wsvz.efpUr(jSONObject.optString("productId"), "keyflow_pro");
+            return kpF3wsvz.efpUr(jSONObject.optString("productId"), "tsuki_pro");
         }
         Iterable iterableRinpGNjq6 = p54LN8d.rinpGNjq6(0, jSONArrayOptJSONArray.length());
         if ((iterableRinpGNjq6 instanceof Collection) && ((Collection) iterableRinpGNjq6).isEmpty()) {
@@ -426,7 +426,7 @@ public final class ucfY3hUbt implements SyYIMECNS {
             if (!vga4y9fVar.QVd7WzeM) {
                 return false;
             }
-        } while (!kpF3wsvz.efpUr(jSONArrayOptJSONArray.optString(vga4y9fVar.nextInt()), "keyflow_pro"));
+        } while (!kpF3wsvz.efpUr(jSONArrayOptJSONArray.optString(vga4y9fVar.nextInt()), "tsuki_pro"));
         return true;
     }
 
@@ -6013,3 +6013,4 @@ public final class ucfY3hUbt implements SyYIMECNS {
         }
     }
 }
+

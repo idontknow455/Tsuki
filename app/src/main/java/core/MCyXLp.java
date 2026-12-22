@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class MCyXLp extends igZqu implements dLG4I {
     public final /* synthetic */ int VqSO4Lt = 0;
@@ -34,7 +34,8 @@ public final /* synthetic */ class MCyXLp extends igZqu implements dLG4I {
     }
 
     public MCyXLp(bVWC7MU bvwc7mu) {
-        super(1, VVuLd.class, "unitCountOf", "rememberTextAnimatorStack$unitCountOf(Lcom/angkin/keyflow/engine/TextAnimationSolver$Structure;Lcom/angkin/keyflow/model/TextAeBasedOn;)I", 0);
+        super(1, VVuLd.class, "unitCountOf", "rememberTextAnimatorStack$unitCountOf(Lcom/tsuki/tsuki/engine/TextAnimationSolver$Structure;Lcom/tsuki/tsuki/model/TextAeBasedOn;)I", 0);
         this.qLct9R1Ik = bvwc7mu;
     }
 }
+

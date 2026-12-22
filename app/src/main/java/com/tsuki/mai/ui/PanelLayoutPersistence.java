@@ -1,4 +1,4 @@
-package com.tsuki.mai.ui;
+﻿package com.tsuki.mai.ui;
 
 import android.app.Activity;
 import android.content.Context;
@@ -106,7 +106,7 @@ public final class PanelLayoutPersistence {
             if (contextUHRdfFZU2 == null || (contextUHRdfFZU = contextUHRdfFZU2.getApplicationContext()) == null) {
                 contextUHRdfFZU = UHRdfFZU();
             }
-            if (contextUHRdfFZU != null && (sharedPreferences = contextUHRdfFZU.getSharedPreferences("keyflow_settings", 0)) != null && (editorEdit = sharedPreferences.edit()) != null) {
+            if (contextUHRdfFZU != null && (sharedPreferences = contextUHRdfFZU.getSharedPreferences("tsuki_settings", 0)) != null && (editorEdit = sharedPreferences.edit()) != null) {
                 if (f <= 0.0f || Math.abs(f) > Float.MAX_VALUE) {
                     editorEdit.remove(str);
                 } else {
@@ -227,7 +227,7 @@ public final class PanelLayoutPersistence {
                 if (contextUHRdfFZU2 == null || (contextUHRdfFZU = contextUHRdfFZU2.getApplicationContext()) == null) {
                     contextUHRdfFZU = UHRdfFZU();
                 }
-                SharedPreferences sharedPreferences = contextUHRdfFZU != null ? contextUHRdfFZU.getSharedPreferences("keyflow_settings", 0) : null;
+                SharedPreferences sharedPreferences = contextUHRdfFZU != null ? contextUHRdfFZU.getSharedPreferences("tsuki_settings", 0) : null;
                 if (sharedPreferences != null) {
                     CGCJaHsiIM = sharedPreferences.getFloat("Tsuki_panel_land_right_width_dp", -1.0f);
                     gF9zmS4 = sharedPreferences.getFloat("Tsuki_panel_portrait_preview_h_dp", -1.0f);
@@ -239,3 +239,4 @@ public final class PanelLayoutPersistence {
         }
     }
 }
+

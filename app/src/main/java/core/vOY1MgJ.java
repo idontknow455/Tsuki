@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.R;
 import android.content.Context;
@@ -475,7 +475,7 @@ public abstract class vOY1MgJ {
                 upperCase.getClass();
                 long jKYyJL6z = swMCD5Wa.kYyJL6z(11);
                 ZSYDwg6 zSYDwg6 = ZSYDwg6.K9OlLG;
-                SOH0xex.whjgU(upperCase, new LayoutWeightElement(1.0f, true), ThemeColorManager.getFixedKeyflowGreenComposeColor(), jKYyJL6z, null, zSYDwg6, lCFmWy0v.ETXmI, swMCD5Wa.kYyJL6z(2), null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 102261120, 0, 261672);
+                SOH0xex.whjgU(upperCase, new LayoutWeightElement(1.0f, true), ThemeColorManager.getFixedTsukiGreenComposeColor(), jKYyJL6z, null, zSYDwg6, lCFmWy0v.ETXmI, swMCD5Wa.kYyJL6z(2), null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 102261120, 0, 261672);
                 l844Z(((Boolean) bcoboemnlWZgCypW.getValue()).booleanValue(), oeH2scV0n2, a9wpCYS, i2 & Token.DOT);
                 RG1xsfDXV.l844Z(a9wpCYS, K1RHrz.rj2oTU(ag92vGOx1, 8.0f));
                 xxxBs8 xxxbs8WZgCypW = K1RHrz.wZgCypW(ag92vGOx1, 38.0f);
@@ -556,7 +556,7 @@ public abstract class vOY1MgJ {
             upperCase2.getClass();
             long jKYyJL6z2 = swMCD5Wa.kYyJL6z(11);
             ZSYDwg6 zSYDwg7 = ZSYDwg6.K9OlLG;
-            SOH0xex.whjgU(upperCase2, new LayoutWeightElement(1.0f, true), ThemeColorManager.getFixedKeyflowGreenComposeColor(), jKYyJL6z2, null, zSYDwg7, lCFmWy0v.ETXmI, swMCD5Wa.kYyJL6z(2), null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 102261120, 0, 261672);
+            SOH0xex.whjgU(upperCase2, new LayoutWeightElement(1.0f, true), ThemeColorManager.getFixedTsukiGreenComposeColor(), jKYyJL6z2, null, zSYDwg7, lCFmWy0v.ETXmI, swMCD5Wa.kYyJL6z(2), null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 102261120, 0, 261672);
             l844Z(((Boolean) bcoboemnlWZgCypW.getValue()).booleanValue(), oeH2scV0n2, a9wpCYS, i2 & Token.DOT);
             RG1xsfDXV.l844Z(a9wpCYS, K1RHrz.rj2oTU(ag92vGOx1, 8.0f));
             xxxBs8 xxxbs8WZgCypW2 = K1RHrz.wZgCypW(ag92vGOx1, 38.0f);
@@ -4600,3 +4600,4 @@ public abstract class vOY1MgJ {
             return comparable.compareTo(comparable2);
         }
     }
+

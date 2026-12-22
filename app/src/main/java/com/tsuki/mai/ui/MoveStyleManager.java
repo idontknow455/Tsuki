@@ -1,4 +1,4 @@
-package com.tsuki.mai.ui;
+﻿package com.tsuki.mai.ui;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -34,7 +34,7 @@ public final class MoveStyleManager {
             GNJJJSAf = true;
             try {
                 Context contextGF9zmS4 = gF9zmS4(context);
-                if (contextGF9zmS4 != null && (sharedPreferences = contextGF9zmS4.getSharedPreferences("keyflow_settings", 0)) != null && (editorEdit = sharedPreferences.edit()) != null && (editorPutString = editorEdit.putString("Tsuki_move_style", str2)) != null) {
+                if (contextGF9zmS4 != null && (sharedPreferences = contextGF9zmS4.getSharedPreferences("tsuki_settings", 0)) != null && (editorEdit = sharedPreferences.edit()) != null && (editorPutString = editorEdit.putString("Tsuki_move_style", str2)) != null) {
                     editorPutString.apply();
                 }
             } catch (Throwable unused) {
@@ -92,7 +92,7 @@ public final class MoveStyleManager {
             String str = "Tsukix";
             if (contextGF9zmS4 != null) {
                 try {
-                    SharedPreferences sharedPreferences = contextGF9zmS4.getSharedPreferences("keyflow_settings", 0);
+                    SharedPreferences sharedPreferences = contextGF9zmS4.getSharedPreferences("tsuki_settings", 0);
                     if (SpeIa36AK.GNJJJSAf(sharedPreferences != null ? sharedPreferences.getString("Tsuki_move_style", "Tsukix") : null, "transform")) {
                         str = "transform";
                     }
@@ -104,3 +104,4 @@ public final class MoveStyleManager {
         }
     }
 }
+

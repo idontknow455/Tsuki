@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class ziotpZh extends igZqu implements OeH2scV0n {
     public final /* synthetic */ AQxJ86p36 O6GpiiET;
@@ -9,7 +9,7 @@ public final /* synthetic */ class ziotpZh extends igZqu implements OeH2scV0n {
     public final /* synthetic */ bcOBOeMNL v1apS;
 
     public ziotpZh(ljNPIuUHy ljnpiuuhy, clnTCv2M clntcv2m, bcOBOeMNL bcoboemnl, AQxJ86p36 aQxJ86p36, bcOBOeMNL bcoboemnl2, int i) {
-        super(0, VVuLd.class, "autoDetect", "Edit3DPhysicsPane$autoDetect(Lcom/angkin/keyflow/ui/screens/editor/edit3d/Edit3DPhysicsUi;Lcom/angkin/keyflow/i18n/Strings;Landroidx/compose/runtime/MutableState;Lcom/angkin/keyflow/model3d/ModelRig;Landroidx/compose/runtime/State;)V", 0);
+        super(0, VVuLd.class, "autoDetect", "Edit3DPhysicsPane$autoDetect(Lcom/tsuki/tsuki/ui/screens/editor/edit3d/Edit3DPhysicsUi;Lcom/tsuki/tsuki/i18n/Strings;Landroidx/compose/runtime/MutableState;Lcom/tsuki/tsuki/model3d/ModelRig;Landroidx/compose/runtime/State;)V", 0);
         this.VqSO4Lt = i;
         switch (i) {
             case 1:
@@ -18,7 +18,7 @@ public final /* synthetic */ class ziotpZh extends igZqu implements OeH2scV0n {
                 this.rGxYDgGQl = bcoboemnl;
                 this.O6GpiiET = aQxJ86p36;
                 this.v1apS = bcoboemnl2;
-                super(0, VVuLd.class, "autoColliders", "Edit3DPhysicsPane$autoColliders(Lcom/angkin/keyflow/ui/screens/editor/edit3d/Edit3DPhysicsUi;Lcom/angkin/keyflow/i18n/Strings;Landroidx/compose/runtime/MutableState;Lcom/angkin/keyflow/model3d/ModelRig;Landroidx/compose/runtime/State;)V", 0);
+                super(0, VVuLd.class, "autoColliders", "Edit3DPhysicsPane$autoColliders(Lcom/tsuki/tsuki/ui/screens/editor/edit3d/Edit3DPhysicsUi;Lcom/tsuki/tsuki/i18n/Strings;Landroidx/compose/runtime/MutableState;Lcom/tsuki/tsuki/model3d/ModelRig;Landroidx/compose/runtime/State;)V", 0);
                 break;
             default:
                 this.qLct9R1Ik = ljnpiuuhy;
@@ -52,3 +52,4 @@ public final /* synthetic */ class ziotpZh extends igZqu implements OeH2scV0n {
         return rHta768t;
     }
 }
+

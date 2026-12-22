@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class BrK80pk extends igZqu implements HZG6iE9 {
     public final /* synthetic */ bcOBOeMNL LjzdkTaiR;
@@ -11,7 +11,7 @@ public final /* synthetic */ class BrK80pk extends igZqu implements HZG6iE9 {
     public final /* synthetic */ long v1apS;
 
     public BrK80pk(ku1nCC8J ku1ncc8j, BiWD0 biWD0, NVU1I76T nvu1i76t, HZG6iE9 hZG6iE9, de0C1i de0c1i, long j, bcOBOeMNL bcoboemnl, de0C1i de0c1i2) {
-        super(2, VVuLd.class, "applyPathEdit", "EditorScreenContent$applyPathEdit(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/engine/KeyframeStore;Lcom/angkin/keyflow/viewmodel/EditorViewModel;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/State;JLandroidx/compose/runtime/MutableState;Landroidx/compose/runtime/State;Ljava/lang/String;Lcom/angkin/keyflow/model/LayerContent$VectorPath;)V", 0);
+        super(2, VVuLd.class, "applyPathEdit", "EditorScreenContent$applyPathEdit(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/engine/KeyframeStore;Lcom/tsuki/tsuki/viewmodel/EditorViewModel;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/State;JLandroidx/compose/runtime/MutableState;Landroidx/compose/runtime/State;Ljava/lang/String;Lcom/tsuki/tsuki/model/LayerContent$VectorPath;)V", 0);
         this.VqSO4Lt = ku1ncc8j;
         this.qLct9R1Ik = biWD0;
         this.rj2oTU = nvu1i76t;
@@ -32,3 +32,4 @@ public final /* synthetic */ class BrK80pk extends igZqu implements HZG6iE9 {
         return RHta768t.f6rOkeW;
     }
 }
+

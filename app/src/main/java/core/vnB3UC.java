@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class vnB3UC extends igZqu implements HZG6iE9 {
     public final /* synthetic */ int VqSO4Lt;
@@ -6,23 +6,23 @@ public final /* synthetic */ class vnB3UC extends igZqu implements HZG6iE9 {
     public final /* synthetic */ EevsR rj2oTU;
 
     public vnB3UC(ku1nCC8J ku1ncc8j, IBowIUW iBowIUW, int i) {
-        super(2, VVuLd.class, "modelSourceContent", "EditorScreenContent$modelSourceContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lkotlin/jvm/functions/Function2;Lcom/angkin/keyflow/model/Layer;J)Lcom/angkin/keyflow/model/LayerContent;", 0);
+        super(2, VVuLd.class, "modelSourceContent", "EditorScreenContent$modelSourceContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lkotlin/jvm/functions/Function2;Lcom/tsuki/tsuki/model/Layer;J)Lcom/tsuki/tsuki/model/LayerContent;", 0);
         this.VqSO4Lt = i;
         switch (i) {
             case 1:
                 this.qLct9R1Ik = ku1ncc8j;
                 this.rj2oTU = iBowIUW;
-                super(2, VVuLd.class, "modelSourceContent", "EditorScreenContent$modelSourceContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lkotlin/jvm/functions/Function2;Lcom/angkin/keyflow/model/Layer;J)Lcom/angkin/keyflow/model/LayerContent;", 0);
+                super(2, VVuLd.class, "modelSourceContent", "EditorScreenContent$modelSourceContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lkotlin/jvm/functions/Function2;Lcom/tsuki/tsuki/model/Layer;J)Lcom/tsuki/tsuki/model/LayerContent;", 0);
                 break;
             case 2:
                 this.qLct9R1Ik = ku1ncc8j;
                 this.rj2oTU = iBowIUW;
-                super(2, VVuLd.class, "modelSourceContent", "EditorScreenContent$modelSourceContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lkotlin/jvm/functions/Function2;Lcom/angkin/keyflow/model/Layer;J)Lcom/angkin/keyflow/model/LayerContent;", 0);
+                super(2, VVuLd.class, "modelSourceContent", "EditorScreenContent$modelSourceContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lkotlin/jvm/functions/Function2;Lcom/tsuki/tsuki/model/Layer;J)Lcom/tsuki/tsuki/model/LayerContent;", 0);
                 break;
             case 3:
                 this.qLct9R1Ik = ku1ncc8j;
                 this.rj2oTU = iBowIUW;
-                super(2, VVuLd.class, "modelSourceContent", "EditorScreenContent$modelSourceContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lkotlin/jvm/functions/Function2;Lcom/angkin/keyflow/model/Layer;J)Lcom/angkin/keyflow/model/LayerContent;", 0);
+                super(2, VVuLd.class, "modelSourceContent", "EditorScreenContent$modelSourceContent(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lkotlin/jvm/functions/Function2;Lcom/tsuki/tsuki/model/Layer;J)Lcom/tsuki/tsuki/model/LayerContent;", 0);
                 break;
             default:
                 this.qLct9R1Ik = ku1ncc8j;
@@ -73,3 +73,4 @@ public final /* synthetic */ class vnB3UC extends igZqu implements HZG6iE9 {
         this.rj2oTU = dlg4i;
     }
 }
+

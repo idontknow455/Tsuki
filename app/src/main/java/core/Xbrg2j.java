@@ -1,11 +1,11 @@
-package core;
+﻿package core;
 
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 
 public final /* synthetic */ class Xbrg2j extends igZqu implements dLG4I {
-    public static final Xbrg2j VqSO4Lt = new Xbrg2j(1, VVuLd.class, "weighUndoState", "EditorScreenContent$weighUndoState(Lcom/angkin/keyflow/ui/screens/editor/EditorUndoState;)J", 0);
+    public static final Xbrg2j VqSO4Lt = new Xbrg2j(1, VVuLd.class, "weighUndoState", "EditorScreenContent$weighUndoState(Lcom/tsuki/tsuki/ui/screens/editor/EditorUndoState;)J", 0);
 
     @Override // core.dLG4I
     public final Object invoke(Object obj) {
@@ -135,3 +135,4 @@ public final /* synthetic */ class Xbrg2j extends igZqu implements dLG4I {
         return Long.valueOf((((long) list4.size()) * 960) + (size9 * 256) + j22);
     }
 }
+

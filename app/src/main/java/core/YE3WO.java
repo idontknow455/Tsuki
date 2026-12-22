@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.app.Activity;
 import android.content.Context;
@@ -39,9 +39,9 @@ public final /* synthetic */ class YE3WO implements dLG4I {
             case 4:
                 BHyKwVlF6 bHyKwVlF6 = (BHyKwVlF6) obj;
                 if (bHyKwVlF6 == null) {
-                    ((SharedPreferences) merbN6e.udFZ2CUi(baseContext, "keyflow_settings").AAWjF6fH).edit().remove("language").apply();
+                    ((SharedPreferences) merbN6e.udFZ2CUi(baseContext, "tsuki_settings").AAWjF6fH).edit().remove("language").apply();
                 } else {
-                    merbN6e.udFZ2CUi(baseContext, "keyflow_settings").wZgCypW("language", bHyKwVlF6.ADIKda);
+                    merbN6e.udFZ2CUi(baseContext, "tsuki_settings").wZgCypW("language", bHyKwVlF6.ADIKda);
                 }
                 return rHta768t;
             case 5:
@@ -65,3 +65,4 @@ public final /* synthetic */ class YE3WO implements dLG4I {
         }
     }
 }
+

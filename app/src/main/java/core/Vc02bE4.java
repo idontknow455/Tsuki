@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.graphics.Rect;
 import android.os.Build;
@@ -2013,7 +2013,7 @@ public abstract /* synthetic */ class Vc02bE4 {
 
     public static String qLct9R1Ik(long j, String str, ArrayList arrayList) {
         Gs0LuPN gs0LuPN = new Gs0LuPN();
-        gs0LuPN.v1apS("keyflow.presets", "format");
+        gs0LuPN.v1apS("tsuki.presets", "format");
         LinkedHashMap linkedHashMap = gs0LuPN.f6rOkeW;
         linkedHashMap.put("formatVersion", 1);
         linkedHashMap.put("minReaderVersion", 1);
@@ -2549,7 +2549,7 @@ public abstract /* synthetic */ class Vc02bE4 {
         if (gs0LuPN == null) {
             return new NuFyTHO(hr5Q6MWKd3);
         }
-        if (!gs0LuPN.rj2oTU("format", "").equals("keyflow.presets")) {
+        if (!gs0LuPN.rj2oTU("format", "").equals("tsuki.presets")) {
             return new NuFyTHO(hr5Q6MWKd2);
         }
         if (gs0LuPN.yzolvGg(1, "minReaderVersion") > 1) {
@@ -2672,3 +2672,4 @@ public abstract /* synthetic */ class Vc02bE4 {
 
     public abstract xDn4fNikm u7AVZt5();
 }
+

@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 
@@ -12,7 +12,7 @@ public final /* synthetic */ class khYdtsDmD extends igZqu implements HZG6iE9 {
     public final /* synthetic */ bcOBOeMNL v1apS;
 
     public khYdtsDmD(Context context, clnTCv2M clntcv2m, bcOBOeMNL bcoboemnl, BiWD0 biWD0, bcOBOeMNL bcoboemnl2, bcOBOeMNL bcoboemnl3, bcOBOeMNL bcoboemnl4) {
-        super(2, VVuLd.class, "openEasingEditor", "EditorScreenContent$openEasingEditor(Landroid/content/Context;Lcom/angkin/keyflow/i18n/Strings;Landroidx/compose/runtime/MutableState;Lcom/angkin/keyflow/engine/KeyframeStore;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Ljava/lang/String;Ljava/lang/String;)V", 0);
+        super(2, VVuLd.class, "openEasingEditor", "EditorScreenContent$openEasingEditor(Landroid/content/Context;Lcom/tsuki/tsuki/i18n/Strings;Landroidx/compose/runtime/MutableState;Lcom/tsuki/tsuki/engine/KeyframeStore;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/MutableState;Ljava/lang/String;Ljava/lang/String;)V", 0);
         this.VqSO4Lt = context;
         this.qLct9R1Ik = clntcv2m;
         this.rj2oTU = bcoboemnl;
@@ -32,3 +32,4 @@ public final /* synthetic */ class khYdtsDmD extends igZqu implements HZG6iE9 {
         return RHta768t.f6rOkeW;
     }
 }
+

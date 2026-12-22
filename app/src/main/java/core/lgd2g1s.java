@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 
@@ -19,7 +19,7 @@ public final /* synthetic */ class lgd2g1s extends igZqu implements HZG6iE9 {
     public final /* synthetic */ de0C1i wG8XtF;
 
     public lgd2g1s(ku1nCC8J ku1ncc8j, BiWD0 biWD0, bcOBOeMNL bcoboemnl, NVU1I76T nvu1i76t, HZG6iE9 hZG6iE9, de0C1i de0c1i, long j, de0C1i de0c1i2, Context context, r6tv99dhV r6tv99dhv, DK9QFO dk9qfo, de0C1i de0c1i3, N1fObMQ n1fObMQ, t5tKsKVF0 t5tkskvf0) {
-        super(2, VVuLd.class, "commitPathEdit", "EditorScreenContent$commitPathEdit(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/engine/KeyframeStore;Landroidx/compose/runtime/MutableState;Lcom/angkin/keyflow/viewmodel/EditorViewModel;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/State;JLandroidx/compose/runtime/State;Landroid/content/Context;Lcom/angkin/keyflow/engine/StorePropertySource;Lcom/angkin/keyflow/engine/expression/ExpressionRuntime;Landroidx/compose/runtime/State;Lcom/angkin/keyflow/engine/ExpressionStore;Lcom/angkin/keyflow/engine/TransformValueStore;Ljava/lang/String;Lcom/angkin/keyflow/model/LayerContent$VectorPath;)V", 0);
+        super(2, VVuLd.class, "commitPathEdit", "EditorScreenContent$commitPathEdit(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/engine/KeyframeStore;Landroidx/compose/runtime/MutableState;Lcom/tsuki/tsuki/viewmodel/EditorViewModel;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/State;JLandroidx/compose/runtime/State;Landroid/content/Context;Lcom/tsuki/tsuki/engine/StorePropertySource;Lcom/tsuki/tsuki/engine/expression/ExpressionRuntime;Landroidx/compose/runtime/State;Lcom/tsuki/tsuki/engine/ExpressionStore;Lcom/tsuki/tsuki/engine/TransformValueStore;Ljava/lang/String;Lcom/tsuki/tsuki/model/LayerContent$VectorPath;)V", 0);
         this.VqSO4Lt = ku1ncc8j;
         this.qLct9R1Ik = biWD0;
         this.rj2oTU = bcoboemnl;
@@ -46,3 +46,4 @@ public final /* synthetic */ class lgd2g1s extends igZqu implements HZG6iE9 {
         return RHta768t.f6rOkeW;
     }
 }
+

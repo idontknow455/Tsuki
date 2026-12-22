@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.List;
 
@@ -13,7 +13,7 @@ public final /* synthetic */ class Ze5dqIg extends igZqu implements OeH2scV0n {
     public final /* synthetic */ bcOBOeMNL v1apS;
 
     public Ze5dqIg(Ary37 ary37, boolean z, AQxJ86p36 aQxJ86p36, clnTCv2M clntcv2m, ljNPIuUHy ljnpiuuhy, bcOBOeMNL bcoboemnl, bcOBOeMNL bcoboemnl2, bcOBOeMNL bcoboemnl3) {
-        super(0, VVuLd.class, "addFromBone", "Edit3DPhysicsPane$addFromBone(Lcom/angkin/keyflow/model3d/ModelBone;ZLcom/angkin/keyflow/model3d/ModelRig;Lcom/angkin/keyflow/i18n/Strings;Lcom/angkin/keyflow/ui/screens/editor/edit3d/Edit3DPhysicsUi;Landroidx/compose/runtime/State;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/State;)V", 0);
+        super(0, VVuLd.class, "addFromBone", "Edit3DPhysicsPane$addFromBone(Lcom/tsuki/tsuki/model3d/ModelBone;ZLcom/tsuki/tsuki/model3d/ModelRig;Lcom/tsuki/tsuki/i18n/Strings;Lcom/tsuki/tsuki/ui/screens/editor/edit3d/Edit3DPhysicsUi;Landroidx/compose/runtime/State;Landroidx/compose/runtime/MutableState;Landroidx/compose/runtime/State;)V", 0);
         this.VqSO4Lt = ary37;
         this.qLct9R1Ik = z;
         this.rj2oTU = aQxJ86p36;
@@ -53,3 +53,4 @@ public final /* synthetic */ class Ze5dqIg extends igZqu implements OeH2scV0n {
         return RHta768t.f6rOkeW;
     }
 }
+

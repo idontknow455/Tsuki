@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -640,7 +640,7 @@ public abstract class sTjtLM2WD {
         ?? qTFpCLH;
         context.getClass();
         List list = s1O9w6Ua.K9OlLG;
-        String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "keyflow_text_styles").AAWjF6fH).getString("presets", null);
+        String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "tsuki_text_styles").AAWjF6fH).getString("presets", null);
         iSrlW8ZYG isrlw8zyg = iSrlW8ZYG.ADIKda;
         if (string == null || FrFCZD.M2b6zB(string)) {
             return isrlw8zyg;
@@ -1270,7 +1270,7 @@ public abstract class sTjtLM2WD {
             yzolvGg(strJTq6z, z6, (dLG4I) objNypfFTf2, a9wpCYS2, 0);
             if (xkk1a.f6rOkeW) {
                 a9wpCYS2.rinpGNjq6(839090455);
-                String strETXmI = v9PYFr2V.ETXmI(clntcv2m2.jTq6z(), " · ", clntcv2m2.getColor());
+                String strETXmI = v9PYFr2V.ETXmI(clntcv2m2.jTq6z(), " ﾂｷ ", clntcv2m2.getColor());
                 int i8 = xkk1a.ul9uLJUM;
                 boolean z8 = (i5 & 458752) == 131072;
                 Object objNypfFTf3 = a9wpCYS2.NypfFTf();
@@ -1386,7 +1386,7 @@ public abstract class sTjtLM2WD {
             yzolvGg(strCOscr, z11, (dLG4I) objNypfFTf5, a9wpCYS2, 0);
             if (yhinQsE.f6rOkeW) {
                 a9wpCYS2.rinpGNjq6(839559113);
-                String strETXmI2 = v9PYFr2V.ETXmI(clntcv2m2.cOscr(), " · ", clntcv2m2.getColor());
+                String strETXmI2 = v9PYFr2V.ETXmI(clntcv2m2.cOscr(), " ﾂｷ ", clntcv2m2.getColor());
                 int i11 = yhinQsE.whjgU;
                 boolean z13 = (i5 & 458752) == 131072;
                 Object objNypfFTf6 = a9wpCYS2.NypfFTf();
@@ -2808,7 +2808,7 @@ public abstract class sTjtLM2WD {
     }
 
     public static void nccOKIk2y(Context context, List list) throws GWv0u {
-        ODfsaj oDfsajUdFZ2CUi = merbN6e.udFZ2CUi(context, "keyflow_text_styles");
+        ODfsaj oDfsajUdFZ2CUi = merbN6e.udFZ2CUi(context, "tsuki_text_styles");
         List list2 = s1O9w6Ua.K9OlLG;
         ArrayList arrayList = new ArrayList();
         ArrayList arrayList2 = new ArrayList();
@@ -3366,3 +3366,4 @@ public abstract class sTjtLM2WD {
 
     public abstract void wG8XtF(boolean z);
 }
+

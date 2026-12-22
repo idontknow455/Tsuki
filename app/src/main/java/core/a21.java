@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -3826,7 +3826,7 @@ public abstract class a21 {
                             }
                         });
                         final int i8 = 3;
-                        NEY1uf nEY1uf4 = new NEY1uf(v9PYFr2V.AAWjF6fH(clntcv2m2.V48VRQ(), "…"), z2, new OeH2scV0n() { // from class: pRSgxFif
+                        NEY1uf nEY1uf4 = new NEY1uf(v9PYFr2V.AAWjF6fH(clntcv2m2.V48VRQ(), "窶ｦ"), z2, new OeH2scV0n() { // from class: pRSgxFif
                             @Override // core.OeH2scV0n
                             public final Object f6rOkeW() {
                                 int i9 = i8;
@@ -3863,7 +3863,7 @@ public abstract class a21 {
                                 return rHta768t;
                             }
                         });
-                        String strAAWjF6fH = v9PYFr2V.AAWjF6fH(clntcv2m2.tThc63z(), "…");
+                        String strAAWjF6fH = v9PYFr2V.AAWjF6fH(clntcv2m2.tThc63z(), "窶ｦ");
                         final int i9 = 4;
                         NEY1uf nEY1uf5 = new NEY1uf(strAAWjF6fH, z2, new OeH2scV0n() { // from class: pRSgxFif
                             @Override // core.OeH2scV0n
@@ -4083,7 +4083,7 @@ public abstract class a21 {
                                 strYv9I8 = clntcv2m2.yv9I8(HQZUzW.efpUr(Math.min(f2, f)), HQZUzW.efpUr(Math.max(f2, f)));
                             }
                         }
-                        String strRB9Whqf = BVWVeKmIb.RB9Whqf(vgE25n5N.krCyMP(new String[]{strBzHJ2, strYv9I8}), " · ", null, null, null, 62);
+                        String strRB9Whqf = BVWVeKmIb.RB9Whqf(vgE25n5N.krCyMP(new String[]{strBzHJ2, strYv9I8}), " ﾂｷ ", null, null, null, 62);
                         arrayList3.add(new ZBJonTSW(adiWBdA2, wcEWMG, wrzndvw4, fgwhn, t4HKSl2w.AAWjF6fH(clntcv2m2, fgwhn.whjgU), listW1oFEcp8, strRB9Whqf.length() == 0 ? null : strRB9Whqf));
                         wcEWMG2 = wcEWMG;
                         adiWBdA = adiWBdA2;
@@ -4974,7 +4974,7 @@ public abstract class a21 {
                     if (zL844Z || objNypfFTf == ss1Var) {
                         if (z2) {
                             context.getClass();
-                            if (kpF3wsvz.efpUr(((SharedPreferences) merbN6e.udFZ2CUi(context, "keyflow_settings").AAWjF6fH).getString("pro_usage_notice_off", null), "1")) {
+                            if (kpF3wsvz.efpUr(((SharedPreferences) merbN6e.udFZ2CUi(context, "tsuki_settings").AAWjF6fH).getString("pro_usage_notice_off", null), "1")) {
                                 z = true;
                             } else {
                                 z = false;
@@ -5497,3 +5497,4 @@ public abstract class a21 {
 
             public abstract void rinpGNjq6(Throwable th);
         }
+

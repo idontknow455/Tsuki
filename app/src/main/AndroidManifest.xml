@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     android:versionCode="46"
     android:versionName="1.7.2"
@@ -62,7 +62,7 @@
         android:protectionLevel="signature"/>
     <uses-permission android:name="com.tsuki.mai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <application
-        android:theme="@style/Theme.Keyflow"
+        android:theme="@style/Theme.Tsuki"
         android:label="@string/app_name"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="true"
@@ -84,7 +84,7 @@
             android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING"
             android:value="true"/>
         <activity
-            android:theme="@style/Theme.Keyflow"
+            android:theme="@style/Theme.Tsuki"
             android:name="com.tsuki.mai.MainActivity"
             android:exported="true"
             android:launchMode="singleTask"
@@ -478,4 +478,5 @@
             android:stateNotNeeded="true"/>
     </application>
 </manifest>
+
 

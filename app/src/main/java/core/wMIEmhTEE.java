@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -428,7 +428,7 @@ public abstract class wMIEmhTEE {
                 context3.getClass();
                 oV6mVb ov6mvb2 = oV6mVb.ezDzCv6;
                 bcoboemnl = bcoboemnl19;
-                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context3, "keyflow_settings").AAWjF6fH).getString("export_bitrate", null);
+                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context3, "tsuki_settings").AAWjF6fH).getString("export_bitrate", null);
                 if (string == null || FrFCZD.M2b6zB(string)) {
                     skjdi = null;
                     ov6mvb = oV6mVb.ezDzCv6;
@@ -1743,7 +1743,7 @@ public abstract class wMIEmhTEE {
                                 RG1xsfDXV.l844Z(a9wpCYS2, K1RHrz.pCMOplmOO(ag92vGOx2, 3.0f));
                                 SOH0xex.whjgU(str, null, XcKdE5p6S.udFZ2CUi, swMCD5Wa.kYyJL6z(13), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS2, 24960, 0, 262122);
                                 wMIEmhTEE.EdgpIq(18.0f, 4.0f, a9wpCYS2, 54);
-                                wMIEmhTEE.jFnKp(clntcv2m2.chGev(), xiow1c4.f6rOkeW + " × " + xiow1c4.whjgU, a9wpCYS2, 0);
+                                wMIEmhTEE.jFnKp(clntcv2m2.chGev(), xiow1c4.f6rOkeW + " ﾃ・" + xiow1c4.whjgU, a9wpCYS2, 0);
                                 String strVIhQS3 = clntcv2m2.VIhQS3();
                                 String str5 = strNccOKIk2y;
                                 wMIEmhTEE.jFnKp(strVIhQS3, str5, a9wpCYS2, 0);
@@ -3172,3 +3172,4 @@ public abstract class wMIEmhTEE {
                     return ((Number) bcoboemnl.getValue()).floatValue();
                 }
             }
+

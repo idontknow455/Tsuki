@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -1617,7 +1617,7 @@ public abstract class BglaSBzKQ {
                 context.getClass();
                 QU1NFV qu1nfv = yVa0xUh.QVd7WzeM;
                 Object obj = null;
-                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "keyflow_settings").AAWjF6fH).getString("ui_scale", null);
+                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "tsuki_settings").AAWjF6fH).getString("ui_scale", null);
                 qu1nfv.getClass();
                 for (Object obj2 : yVa0xUh.LyrUgTu) {
                     if (((yVa0xUh) obj2).ADIKda.equals(string)) {
@@ -3143,3 +3143,4 @@ public abstract class BglaSBzKQ {
         }
     }
 }
+

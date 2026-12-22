@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.List;
 import java.util.Locale;
@@ -7,1287 +7,1287 @@ import org.mozilla.javascript.Token;
 public final class FOLpGrtA implements clnTCv2M {
     public final /* synthetic */ XuN3CnSN f6rOkeW = XuN3CnSN.f6rOkeW;
     public static final FOLpGrtA whjgU = new FOLpGrtA();
-    public static final String ezDzCv6 = "3D দৃশ্য";
-    public static final String ul9uLJUM = "দৃশ্য";
-    public static final String l844Z = "3D দৃশ্যে যোগ করুন";
-    public static final String UgSSdblux = "দৃশ্য থেকে বের করুন";
-    public static final String HFMOOd6dn = "অবজেক্ট";
-    public static final String pCMOplmOO = "পরিবেশ";
-    public static final String ADIKda = "গতি";
-    public static final String AAWjF6fH = "এই দৃশ্যটি খালি। নিচে থেকে 3D অবজেক্ট, আলো বা নাল যোগ করুন।";
-    public static final String QVd7WzeM = "দৃশ্যে যোগ করুন";
-    public static final String ETXmI = "দৃশ্যে ঢুকুন";
-    public static final String yzolvGg = "ঢুকুন";
-    public static final String LyrUgTu = "সম্পন্ন";
-    public static final String wZgCypW = "সরান";
-    public static final String K9OlLG = "ঘোরান";
-    public static final String VqSO4Lt = "ক্যামেরা";
-    public static final String qLct9R1Ik = "ভিউ রিসেট";
-    public static final String rj2oTU = "দৃশ্য ল্যাব";
-    public static final String rGxYDgGQl = "মুক্ত ভিউ";
-    public static final String O6GpiiET = "বাছতে অবজেক্টে ট্যাপ করুন · ঘোরাতে স্ক্রিন টানুন · সরাতে ও জুম করতে দুই আঙুল";
-    public static final String v1apS = "3D দৃশ্য তৈরি হয়েছে";
-    public static final String LjzdkTaiR = "দৃশ্যে শুধু 3D অবজেক্ট, আলো ও নাল রাখা যায়।";
-    public static final String kYyJL6z = "আগে 3D অবজেক্ট, আলো বা নাল বেছে নিন।";
-    public static final String u7AVZt5 = "দৃশ্যে গ্রুপ রাখা যায় না। দৃশ্যের বাইরে গ্রুপ তৈরি করুন।";
-    public static final String nccOKIk2y = "যৌথ ছায়া";
-    public static final String efpUr = "মেঝে";
-    public static final String wG8XtF = "কুয়াশা";
-    public static final String YjE2wtb2 = "আভা";
-    public static final String wDcZsq = "লেন্স ফ্লেয়ার";
-    public static final String JDp16 = "ছায়া দেখান";
-    public static final String rDKpR1 = "মেঝে, কুয়াশা, আভা ও লেন্স ফ্লেয়ার পুরো দৃশ্যে প্রযোজ্য। হীরা চিহ্নের সারিতে কীফ্রেম দেওয়া যায়।";
-    public static final String lfEweIeJ = "3D দৃশ্যের ভেতরে 2D ইফেক্ট, মাস্ক, ব্লেন্ডিং ও মোশন ব্লার আলাদা অবজেক্টে কাজ করে না। এগুলো দৃশ্য লেয়ারে দিন।";
-    public static final String j8bBm6Bc = "আগে দৃশ্যে একটি অবজেক্ট যোগ করুন।";
-    public static final String Nz1TwXGk = "অন্য অবজেক্ট অ্যানিমেট করতে অবজেক্ট ট্যাবে সেটিতে ট্যাপ করুন। কীফ্রেম টাইমলাইনে বদলানো যায়।";
-    public static final String IexGxNR = "3D করুন";
-    public static final String BeCsUfuE = "শেপ";
-    public static final String jFnKp = "এই শেপে এক্সট্রুড করার মতো কোনো বন্ধ ফিল বা দৃশ্যমান স্ট্রোক নেই।";
-    public static final String HyZdy = "আউটলাইনে 50,000-এর বেশি পয়েন্ট আছে। আগে শেপটি সরল করুন।";
-    public static final String DeqBrqJkz = "2D সোর্সের একটি স্থির স্ন্যাপশট। পরে সোর্স এডিট করলে এই অবজেক্ট বদলাবে না।";
-    public static final String nxY6Wnl = "2D সোর্স অনুসরণ করুন";
-    public static final String vnhhF08tq = "লুকানো 2D লেয়ারের অ্যানিমেশন অনুযায়ী 3D শেপ বদলায়। এই শেপ স্থির রাখতে বন্ধ করুন।";
-    public static final String udFZ2CUi = "2D সোর্স মুছে ফেলা হয়েছে। শেষ শেপটি রাখা হয়েছে।";
-    public static final String NypfFTf = "2D শেপ এডিট";
-    public static final String w1oFEcp8 = "3D-তে ফিরুন";
-    public static final String UhKhm3qDn = "ফটো";
-    public static final String EdgpIq = "এজ থ্রেশহোল্ড";
-    public static final String ABtCvv = "স্বচ্ছতা অনুসরণ ফটোর স্বচ্ছ অংশ (লোগো, স্টিকার, কাট-আউট) বরাবর 3D অবজেক্ট কেটে নেয়। মোটা কার্ড পুরো ছবিটিকে একটি স্ল্যাবের মতো রাখে। রিলিফ উজ্জ্বল অংশ উঁচু করে, এমবস করা মুদ্রার মতো।";
-    public static final String A05T2PMh = "এই থ্রেশহোল্ডে ফটোর কোনো অংশই যথেষ্ট অস্বচ্ছ নয়।";
-    public static final String VIhQS3 = "এই ফটোটি 3D করা যায়নি।";
-    public static final String Je7HgT = "ফটো 3D করা হচ্ছে…";
-    public static final String nRQYckxJL = "রিলিফের তীব্রতা";
-    public static final String vm8bbaTX = "মসৃণতা";
-    public static final String QsFrG = "গাঢ় অংশ উঁচু করুন";
-    public static final String CaRhJh1 = "রিলিফ ফটোতে বোন ও ওয়েট ব্যবহার করা যায় না।";
-    public static final String rinpGNjq6 = "পোজ";
-    public static final String oi1me3gJ = "অটো-কী";
-    public static final String tGbU5au = "ঘোরাতে একটি বোন বেছে নিন।";
-    public static final String M2b6zB = "আগের কী";
-    public static final String WfEYtijf = "পরের কী";
-    public static final String nATouEU = "শুরু";
-    public static final String OR3ZV9Ue = "মাঝ";
-    public static final String JYycKj = "একটি লেয়ার বেছে নিন। এর অপশন এখানে, টুলগুলো ডান দিকে দেখা যাবে।";
-    public static final String RJNeFuOXC = "শেষ";
-    public static final String krCyMP = "বোন লোড হচ্ছে…";
-    public static final String IlzY9q = "বোন লোড করা যায়নি। আবার চেষ্টা করতে 3D এডিট আবার খুলুন।";
-    public static final String bZnQgG = "এই মডেলে পোজ করার মতো কোনো বোন নেই।";
-    public static final String ICM9sxe = "প্রধান";
-    public static final String tbvUv = "সব";
-    public static final String y5Wb1RRUB = "বোন খুঁজুন";
-    public static final String vMWSEP5G = "মেলে এমন কোনো বোন নেই।";
-    public static final String K54fJgGL = "তালিকা থেকে একটি বোন সিলেক্ট করুন বা ভিউপোর্টে একটি জয়েন্টে ট্যাপ করুন।";
-    public static final String fOimT = "বোন খুলুন";
-    public static final String Jtx7w0m = "বোন গুটান";
-    public static final String rhcemTaC = "বোন রিসেট";
-    public static final String qKXwb9 = "সব রিসেট";
-    public static final String hnbcH = "মিরর →";
-    public static final String RB9Whqf = "মিরর হচ্ছে…";
-    public static final String Kw4VCW3 = "জোড়া বেছে নিন";
-    public static final String NrZbcH = "এই পোজ মিরর করা যায়নি।";
-    public static final String DVehOvVpO = "পোজ করা বোনের সীমা পৌঁছে গেছে।";
-    public static final String KGq6Kc274 = "রিগ তৈরি";
-    public static final String hRCPsn = "রিগ এডিট";
-    public static final String ZcicS = "রিগ সরান";
-    public static final String vw9q9qHLp = "রিগ শেষ";
-    public static final String OOSfM96gc = "নতুন রুট";
-    public static final String ofb4fG = "সিমেট্রি";
-    public static final String Wfzx5PyIL = "মডেলের ভেতরে জয়েন্ট বসাতে মডেলে ট্যাপ করুন। জয়েন্ট সিলেক্ট করতে তাতে ট্যাপ করুন; সরাতে ড্র্যাগ করুন। গভীরতার জন্য সামনে / বামে / উপরে ব্যবহার করুন। অরবিট করতে ফাঁকা জায়গায় ড্র্যাগ করুন; জুম করতে পিঞ্চ করুন। সম্পন্ন চাপার আগে এই রিগ শেষ বা বাতিল করুন।";
-    public static final String jaf6vzc1U = "এই রিগ তৈরি করা যায়নি। আবার চেষ্টা করুন।";
-    public static final String s58UT5AXy = "মুছে ফেলা বোনের পোজ, কীফ্রেম ও এক্সপ্রেশন সরিয়ে দেওয়া হবে। চালিয়ে যাবেন?";
-    public static final String f8UnRI8 = "সিমেট্রি জোড়াসহ সর্বোচ্চ 128টি বোন।";
-    public static final String UwABhz = "ম্যানুয়াল রিগ অ্যানিমেট করতে রিগ ট্যাবের বোন কীফ্রেম ব্যবহার করুন।";
-    public static final String Iae6nVod2 = "লাইট";
-    public static final String jdqpC = "লাইট";
-    public static final String xBmcM = "ধরন";
-    public static final String WAs82OgJ = "ইনটেনসিটি (%)";
-    public static final String mGCpGuKJ = "কালার";
-    public static final String kpJ6UDC = "কোন অ্যাঙ্গেল";
-    public static final String pKfbhz1 = "কোন ফেদার (%)";
-    public static final String SVzd8 = "ফল-অফ";
-    public static final String tDwmhV29 = "ব্যাসার্ধ (px)";
-    public static final String MknLd6D = "ছায়া ফেলে";
-    public static final String GzHHoVv = "ছায়ার গাঢ়তা (%)";
-    public static final String VyNX2 = "ছায়ার কোমলতা (%)";
-    public static final String eqTAAq9U7 = "শুধু 3D মডেল, 3D টেক্সট ও 3D শেপে আলো দেয়। ফটো, ভিডিও ও 2D লেয়ার আলোকিত হয় না।";
-    public static final String yAWRFT8N = "পরিবেশ আলোর কোনো অবস্থান বা দিক নেই: এটি যে 3D অবজেক্টে পৌঁছায় তার সবটুকু সমানভাবে উজ্জ্বল করে।";
-    public static final String i7GiwZz = "লাইট শুধু 3D মডেল, 3D টেক্সট ও 3D শেপে কাজ করে।";
-    public static final String VlVBNV4cW = "লাইট সরান";
-    public static final String ChGta = "লাইট ঘোরান";
-    public static final String eV98xC0 = "সিন লাইট ব্যবহার করুন";
-    public static final String Dvw0y = "অ্যাম্বিয়েন্ট অক্লুশন";
-    public static final String mEMVIKn1G = "অক্লুশনের তীব্রতা";
-    public static final String f14kZkD = "অক্লুশনের ব্যাসার্ধ (px)";
-    public static final String veVFw0SX = "ভাঁজ, ভেতরের কোণ ও যেখানে অংশগুলো একে অপরকে স্পর্শ করে সেখানে গাঢ় করে। শুধু অ্যাম্বিয়েন্ট ও প্রতিফলিত আলো গাঢ় হয়।";
-    public static final String PnSrZ3uQZ = "এই অবজেক্ট নিচের নিজস্ব লাইট ব্যবহার করছে, সিনের লাইট নয়।";
-    public static final String x54gS = "কোনো লাইট লেয়ার এই অবজেক্টে পৌঁছায় না, তাই এটি নিচের নিজস্ব লাইট ব্যবহার করছে।";
-    public static final String soZGydHlB = "বোন";
-    public static final String JN3AEsbZ = "ওয়েট এডিট";
-    public static final String Rp8Yo = "রিচ";
-    public static final String NUNRJ = "কোমলতা";
-    public static final String xiLTFQbO = "স্মুথ";
-    public static final String R1vdR7EM7 = "রিচ ঠিক করে এই বোন কত দূর পর্যন্ত টানবে, কোমলতা ঠিক করে প্রভাব কত নরমভাবে কমবে। লাল = বেশি, নীল = একদম নেই। অন্য বোন বেছে নিতে একটি জয়েন্টে ট্যাপ করুন।";
-    public static final String iOwM6EM = "মডেলের কোনো অংশে ট্যাপ করলে সেটি পুরোপুরি এই বোনকে অনুসরণ করবে।";
-    public static final String uvZhFkX = "ব্রাশের সাইজ";
-    public static final String gXH4ys8L = "তীব্রতা";
-    public static final String ubMtR = "এক আঙুলে রং করুন: রিংটি আঙুলের উপরে দেখা যায়। দুই আঙুলে ভিউ সরান।";
-    public static final String pyd8GKq = "ওয়েট আপডেট করা যায়নি। আবার চেষ্টা করুন।";
-    public static final String OJjKHmD = "মর্ফ";
-    public static final String UJwlhs = "ব্যবহৃত";
-    public static final String oths3 = "মর্ফ খুঁজুন";
-    public static final String ElQwYHj = "মেলে এমন কোনো মর্ফ নেই।";
-    public static final String YOD5Gbn6z = "তালিকা থেকে একটি মর্ফ সিলেক্ট করুন।";
-    public static final String HumColm = "ওয়েট";
-    public static final String LFT4GofUr = "ক্লিপে যোগ করুন";
-    public static final String sUIDbO = "ক্লিপ দিয়ে চলছে";
-    public static final String XONlhL95 = "মর্ফ রিসেট";
-    public static final String jtb1B = "সব মর্ফ রিসেট";
-    public static final String ArC5gVS = "এডিট করা মর্ফের সীমা পৌঁছে গেছে।";
-    public static final String cjTGaAf = "একসাথে সর্বোচ্চ 8টি মর্ফ নড়ে। সবচেয়ে শক্তিশালীগুলো ব্যবহার করা হয়।";
-    public static final String vgWUZteRi = "মর্ফ হলো মডেলের ভেতরে রাখা আকৃতির পরিবর্তন, যেমন হাসি বা চোখের পলক। কী প্লেহেডের জায়গায় এডিটর টাইমলাইনে বসে।";
-    public static final String oJkJtN = "3D মডেলের জন্য মিডিয়া রিপ্লেস সমর্থিত নয়।";
-    public static final String LJVHr = "3D টেক্সট";
-    public static final String fZaKR2H = "3D টেক্সট অ্যানিমেশন";
-    public static final String czBZ9f = "অ্যানিমেটর রিনেম";
-    public static final String YaynioL8 = "একটি ফটো, যা বিল্ট-ইন স্টুডিওর বদলে রিয়ালিস্টিক সারফেসে প্রতিফলিত হয়। মেটালে এটি সবচেয়ে বেশি দেখা যায়।";
-    public static final String jiev3 = "ছবি বাছুন";
-    public static final String v0e67C = "ছবি বদলান";
-    public static final String xTazqb = "সরান";
-    public static final String VDagiOUD = "লোড হচ্ছে…";
-    public static final String Q4CvWU = "এই ছবিটি ব্যবহার করা যায়নি।";
-    public static final String ojng3 = "360° প্যানোরামা হিসেবে ব্যবহৃত (2:1 ছবি)।";
-    public static final String pEOZpdvmo = "ফটো হিসেবে ব্যবহৃত, মডেলের চারপাশে মিরর করা।";
-    public static final String owLafKR = "পুরো মডেলকে মেটাল করুন";
+    public static final String ezDzCv6 = "3D 爬ｦ爰・ｦｶ爰財ｦｯ";
+    public static final String ul9uLJUM = "爬ｦ爰・ｦｶ爰財ｦｯ";
+    public static final String l844Z = "3D 爬ｦ爰・ｦｶ爰財ｦｯ爰・爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String UgSSdblux = "爬ｦ爰・ｦｶ爰財ｦｯ 爬･爰・ｦ歩ｧ・爬ｬ爰・ｦｰ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String HFMOOd6dn = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・;
+    public static final String pCMOplmOO = "爬ｪ爬ｰ爬ｿ爬ｬ爰・ｦｶ";
+    public static final String ADIKda = "爬伶ｦ､爬ｿ";
+    public static final String AAWjF6fH = "爬鐘ｦ・爬ｦ爰・ｦｶ爰財ｦｯ爬游ｦｿ 爬籾ｦｾ爬ｲ爬ｿ爭､ 爬ｨ爬ｿ爬壟ｧ・爬･爰・ｦ歩ｧ・3D 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・ 爬・ｦｲ爰・爬ｬ爬ｾ 爬ｨ爬ｾ爬ｲ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String QVd7WzeM = "爬ｦ爰・ｦｶ爰財ｦｯ爰・爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String ETXmI = "爬ｦ爰・ｦｶ爰財ｦｯ爰・爬｢爰≒ｦ歩ｧ≒ｦｨ";
+    public static final String yzolvGg = "爬｢爰≒ｦ歩ｧ≒ｦｨ";
+    public static final String LyrUgTu = "爬ｸ爬ｮ爰財ｦｪ爬ｨ爰財ｦｨ";
+    public static final String wZgCypW = "爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String K9OlLG = "爬倨ｧ金ｦｰ爬ｾ爬ｨ";
+    public static final String VqSO4Lt = "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ";
+    public static final String qLct9R1Ik = "爬ｭ爬ｿ爬・爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String rj2oTU = "爬ｦ爰・ｦｶ爰財ｦｯ 爬ｲ爰財ｦｯ爬ｾ爬ｬ";
+    public static final String rGxYDgGQl = "爬ｮ爰≒ｦ歩ｧ財ｦ､ 爬ｭ爬ｿ爬・;
+    public static final String O6GpiiET = "爬ｬ爬ｾ爬巵ｦ､爰・爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ ﾂｷ 爬倨ｧ金ｦｰ爬ｾ爬､爰・爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｿ爬ｨ 爬游ｦｾ爬ｨ爰≒ｦｨ ﾂｷ 爬ｸ爬ｰ爬ｾ爬､爰・爬・爬憫ｧ≒ｦｮ 爬歩ｦｰ爬､爰・爬ｦ爰≒ｦ・爬・ｦ吭ｧ≒ｦｲ";
+    public static final String v1apS = "3D 爬ｦ爰・ｦｶ爰財ｦｯ 爬､爰謂ｦｰ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String LjzdkTaiR = "爬ｦ爰・ｦｶ爰財ｦｯ爰・爬ｶ爰≒ｦｧ爰・3D 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・ 爬・ｦｲ爰・爬・爬ｨ爬ｾ爬ｲ 爬ｰ爬ｾ爬籾ｦｾ 爬ｯ爬ｾ爬ｯ爬ｼ爭､";
+    public static final String kYyJL6z = "爬・ｦ伶ｧ・3D 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・ 爬・ｦｲ爰・爬ｬ爬ｾ 爬ｨ爬ｾ爬ｲ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ爭､";
+    public static final String u7AVZt5 = "爬ｦ爰・ｦｶ爰財ｦｯ爰・爬伶ｧ財ｦｰ爰≒ｦｪ 爬ｰ爬ｾ爬籾ｦｾ 爬ｯ爬ｾ爬ｯ爬ｼ 爬ｨ爬ｾ爭､ 爬ｦ爰・ｦｶ爰財ｦｯ爰・ｦｰ 爬ｬ爬ｾ爬・ｦｰ爰・爬伶ｧ財ｦｰ爰≒ｦｪ 爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String nccOKIk2y = "爬ｯ爰呉ｦ･ 爬巵ｦｾ爬ｯ爬ｼ爬ｾ";
+    public static final String efpUr = "爬ｮ爰・ｦ杳ｧ・;
+    public static final String wG8XtF = "爬歩ｧ≒ｦｯ爬ｼ爬ｾ爬ｶ爬ｾ";
+    public static final String YjE2wtb2 = "爬・ｦｭ爬ｾ";
+    public static final String wDcZsq = "爬ｲ爰・ｦｨ爰財ｦｸ 爬ｫ爰財ｦｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String JDp16 = "爬巵ｦｾ爬ｯ爬ｼ爬ｾ 爬ｦ爰・ｦ籾ｦｾ爬ｨ";
+    public static final String rDKpR1 = "爬ｮ爰・ｦ杳ｧ・ 爬歩ｧ≒ｦｯ爬ｼ爬ｾ爬ｶ爬ｾ, 爬・ｦｭ爬ｾ 爬・爬ｲ爰・ｦｨ爰財ｦｸ 爬ｫ爰財ｦｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｪ爰≒ｦｰ爰・爬ｦ爰・ｦｶ爰財ｦｯ爰・爬ｪ爰財ｦｰ爬ｯ爰金ｦ憫ｧ財ｦｯ爭､ 爬ｹ爰爬ｰ爬ｾ 爬壟ｦｿ爬ｹ爰財ｦｨ爰・ｦｰ 爬ｸ爬ｾ爬ｰ爬ｿ爬､爰・爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爭､";
+    public static final String lfEweIeJ = "3D 爬ｦ爰・ｦｶ爰財ｦｯ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ爰・2D 爬・ｦｫ爰・ｦ歩ｧ財ｦ・ 爬ｮ爬ｾ爬ｸ爰財ｦ・ 爬ｬ爰財ｦｲ爰・ｦｨ爰財ｦ｡爬ｿ爬・爬・爬ｮ爰金ｦｶ爬ｨ 爬ｬ爰財ｦｲ爬ｾ爬ｰ 爬・ｦｲ爬ｾ爬ｦ爬ｾ 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬歩ｦｾ爬・爬歩ｦｰ爰・爬ｨ爬ｾ爭､ 爬鐘ｦ伶ｧ≒ｦｲ爰・爬ｦ爰・ｦｶ爰財ｦｯ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬ｦ爬ｿ爬ｨ爭､";
+    public static final String j8bBm6Bc = "爬・ｦ伶ｧ・爬ｦ爰・ｦｶ爰財ｦｯ爰・爬鐘ｦ歩ｦ游ｦｿ 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String Nz1TwXGk = "爬・ｦｨ爰財ｦｯ 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ・爬歩ｦｰ爬､爰・爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬游ｧ財ｦｯ爬ｾ爬ｬ爰・爬ｸ爰・ｦ游ｦｿ爬､爰・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ爭､ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬游ｦｾ爬・ｦｮ爬ｲ爬ｾ爬・ｦｨ爰・爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ爰・爬ｯ爬ｾ爬ｯ爬ｼ爭､";
+    public static final String IexGxNR = "3D 爬歩ｦｰ爰≒ｦｨ";
+    public static final String BeCsUfuE = "爬ｶ爰・ｦｪ";
+    public static final String jFnKp = "爬鐘ｦ・爬ｶ爰・ｦｪ爰・爬鐘ｦ歩ｧ財ｦｸ爬游ｧ財ｦｰ爰≒ｦ｡ 爬歩ｦｰ爬ｾ爬ｰ 爬ｮ爬､爰・爬歩ｧ金ｦｨ爰・爬ｬ爬ｨ爰財ｦｧ 爬ｫ爬ｿ爬ｲ 爬ｬ爬ｾ 爬ｦ爰・ｦｶ爰財ｦｯ爬ｮ爬ｾ爬ｨ 爬ｸ爰財ｦ游ｧ財ｦｰ爰金ｦ・爬ｨ爰・ｦ・･､";
+    public static final String HyZdy = "爬・ｦ霞ｦ游ｦｲ爬ｾ爬・ｦｨ爰・50,000-爬鐘ｦｰ 爬ｬ爰・ｦｶ爬ｿ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬・ｦ巵ｧ・･､ 爬・ｦ伶ｧ・爬ｶ爰・ｦｪ爬游ｦｿ 爬ｸ爬ｰ爬ｲ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String DeqBrqJkz = "2D 爬ｸ爰金ｦｰ爰財ｦｸ爰・ｦｰ 爬鐘ｦ歩ｦ游ｦｿ 爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｸ爰財ｦｨ爰財ｦｯ爬ｾ爬ｪ爬ｶ爬游･､ 爬ｪ爬ｰ爰・爬ｸ爰金ｦｰ爰財ｦｸ 爬鐘ｦ｡爬ｿ爬・爬歩ｦｰ爬ｲ爰・爬鐘ｦ・爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｬ爬ｦ爬ｲ爬ｾ爬ｬ爰・爬ｨ爬ｾ爭､";
+    public static final String nxY6Wnl = "2D 爬ｸ爰金ｦｰ爰財ｦｸ 爬・ｦｨ爰≒ｦｸ爬ｰ爬｣ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String vnhhF08tq = "爬ｲ爰≒ｦ歩ｦｾ爬ｨ爰・2D 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬・ｦｨ爰≒ｦｯ爬ｾ爬ｯ爬ｼ爰 3D 爬ｶ爰・ｦｪ 爬ｬ爬ｦ爬ｲ爬ｾ爬ｯ爬ｼ爭､ 爬鐘ｦ・爬ｶ爰・ｦｪ 爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｰ爬ｾ爬籾ｦ､爰・爬ｬ爬ｨ爰財ｦｧ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String udFZ2CUi = "2D 爬ｸ爰金ｦｰ爰財ｦｸ 爬ｮ爰≒ｦ巵ｧ・爬ｫ爰・ｦｲ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､ 爬ｶ爰・ｦｷ 爬ｶ爰・ｦｪ爬游ｦｿ 爬ｰ爬ｾ爬籾ｦｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
+    public static final String NypfFTf = "2D 爬ｶ爰・ｦｪ 爬鐘ｦ｡爬ｿ爬・;
+    public static final String w1oFEcp8 = "3D-爬､爰・爬ｫ爬ｿ爬ｰ爰≒ｦｨ";
+    public static final String UhKhm3qDn = "爬ｫ爬游ｧ・;
+    public static final String EdgpIq = "爬鐘ｦ・爬･爰財ｦｰ爰・ｦｶ爬ｹ爰金ｦｲ爰財ｦ｡";
+    public static final String ABtCvv = "爬ｸ爰財ｦｬ爬壟ｧ財ｦ巵ｦ､爬ｾ 爬・ｦｨ爰≒ｦｸ爬ｰ爬｣ 爬ｫ爬游ｧ金ｦｰ 爬ｸ爰財ｦｬ爬壟ｧ財ｦ・爬・ｦもｦｶ (爬ｲ爰金ｦ伶ｧ・ 爬ｸ爰財ｦ游ｦｿ爬歩ｦｾ爬ｰ, 爬歩ｦｾ爬・爬・ｦ霞ｦ・ 爬ｬ爬ｰ爬ｾ爬ｬ爬ｰ 3D 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬歩ｧ・ｦ游ｧ・爬ｨ爰・ｦｯ爬ｼ爭､ 爬ｮ爰金ｦ游ｦｾ 爬歩ｦｾ爬ｰ爰財ｦ｡ 爬ｪ爰≒ｦｰ爰・爬巵ｦｬ爬ｿ爬游ｦｿ爬歩ｧ・爬鐘ｦ歩ｦ游ｦｿ 爬ｸ爰財ｦｲ爰財ｦｯ爬ｾ爬ｬ爰・ｦｰ 爬ｮ爬､爰・爬ｰ爬ｾ爬籾ｧ・･､ 爬ｰ爬ｿ爬ｲ爬ｿ爬ｫ 爬霞ｦ憫ｧ財ｦ憫ｧ財ｦｬ爬ｲ 爬・ｦもｦｶ 爬霞ｦ≒ｦ壟ｧ・爬歩ｦｰ爰・ 爬鐘ｦｮ爬ｬ爬ｸ 爬歩ｦｰ爬ｾ 爬ｮ爰≒ｦｦ爰財ｦｰ爬ｾ爬ｰ 爬ｮ爬､爰金･､";
+    public static final String A05T2PMh = "爬鐘ｦ・爬･爰財ｦｰ爰・ｦｶ爬ｹ爰金ｦｲ爰財ｦ｡爰・爬ｫ爬游ｧ金ｦｰ 爬歩ｧ金ｦｨ爰・爬・ｦもｦｶ爬・爬ｯ爬･爰・ｦｷ爰財ｦ・爬・ｦｸ爰財ｦｬ爬壟ｧ財ｦ・爬ｨ爬ｯ爬ｼ爭､";
+    public static final String VIhQS3 = "爬鐘ｦ・爬ｫ爬游ｧ金ｦ游ｦｿ 3D 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String Je7HgT = "爬ｫ爬游ｧ・3D 爬歩ｦｰ爬ｾ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String nRQYckxJL = "爬ｰ爬ｿ爬ｲ爬ｿ爬ｫ爰・ｦｰ 爬､爰爬ｬ爰財ｦｰ爬､爬ｾ";
+    public static final String vm8bbaTX = "爬ｮ爬ｸ爰・ｦ｣爬､爬ｾ";
+    public static final String QsFrG = "爬伶ｦｾ爬｢爬ｼ 爬・ｦもｦｶ 爬霞ｦ≒ｦ壟ｧ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String CaRhJh1 = "爬ｰ爬ｿ爬ｲ爬ｿ爬ｫ 爬ｫ爬游ｧ金ｦ､爰・爬ｬ爰金ｦｨ 爬・爬内ｦｯ爬ｼ爰・ｦ・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ 爬ｨ爬ｾ爭､";
+    public static final String rinpGNjq6 = "爬ｪ爰金ｦ・;
+    public static final String oi1me3gJ = "爬・ｦ游ｧ・爬歩ｧ";
+    public static final String tGbU5au = "爬倨ｧ金ｦｰ爬ｾ爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬ｬ爰金ｦｨ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ爭､";
+    public static final String M2b6zB = "爬・ｦ伶ｧ・ｦｰ 爬歩ｧ";
+    public static final String WfEYtijf = "爬ｪ爬ｰ爰・ｦｰ 爬歩ｧ";
+    public static final String nATouEU = "爬ｶ爰≒ｦｰ爰・;
+    public static final String OR3ZV9Ue = "爬ｮ爬ｾ爬・;
+    public static final String JYycKj = "爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ爭､ 爬鐘ｦｰ 爬・ｦｪ爬ｶ爬ｨ 爬鐘ｦ籾ｦｾ爬ｨ爰・ 爬游ｧ≒ｦｲ爬伶ｧ≒ｦｲ爰・爬｡爬ｾ爬ｨ 爬ｦ爬ｿ爬歩ｧ・爬ｦ爰・ｦ籾ｦｾ 爬ｯ爬ｾ爬ｬ爰・･､";
+    public static final String RJNeFuOXC = "爬ｶ爰・ｦｷ";
+    public static final String krCyMP = "爬ｬ爰金ｦｨ 爬ｲ爰金ｦ｡ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String IlzY9q = "爬ｬ爰金ｦｨ 爬ｲ爰金ｦ｡ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爬､爰・3D 爬鐘ｦ｡爬ｿ爬・爬・ｦｬ爬ｾ爬ｰ 爬籾ｧ≒ｦｲ爰≒ｦｨ爭､";
+    public static final String bZnQgG = "爬鐘ｦ・爬ｮ爬｡爰・ｦｲ爰・爬ｪ爰金ｦ・爬歩ｦｰ爬ｾ爬ｰ 爬ｮ爬､爰・爬歩ｧ金ｦｨ爰・爬ｬ爰金ｦｨ 爬ｨ爰・ｦ・･､";
+    public static final String ICM9sxe = "爬ｪ爰財ｦｰ爬ｧ爬ｾ爬ｨ";
+    public static final String tbvUv = "爬ｸ爬ｬ";
+    public static final String y5Wb1RRUB = "爬ｬ爰金ｦｨ 爬籾ｧ≒ｦ≒ｦ憫ｧ≒ｦｨ";
+    public static final String vMWSEP5G = "爬ｮ爰・ｦｲ爰・爬鐘ｦｮ爬ｨ 爬歩ｧ金ｦｨ爰・爬ｬ爰金ｦｨ 爬ｨ爰・ｦ・･､";
+    public static final String K54fJgGL = "爬､爬ｾ爬ｲ爬ｿ爬歩ｦｾ 爬･爰・ｦ歩ｧ・爬鐘ｦ歩ｦ游ｦｿ 爬ｬ爰金ｦｨ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爰≒ｦｨ 爬ｬ爬ｾ 爬ｭ爬ｿ爬霞ｦｪ爰金ｦｰ爰財ｦ游ｧ・爬鐘ｦ歩ｦ游ｦｿ 爬憫ｦｯ爬ｼ爰・ｦｨ爰財ｦ游ｧ・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String fOimT = "爬ｬ爰金ｦｨ 爬籾ｧ≒ｦｲ爰≒ｦｨ";
+    public static final String Jtx7w0m = "爬ｬ爰金ｦｨ 爬伶ｧ≒ｦ游ｦｾ爬ｨ";
+    public static final String rhcemTaC = "爬ｬ爰金ｦｨ 爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String qKXwb9 = "爬ｸ爬ｬ 爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String hnbcH = "爬ｮ爬ｿ爬ｰ爬ｰ 竊・;
+    public static final String RB9Whqf = "爬ｮ爬ｿ爬ｰ爬ｰ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String Kw4VCW3 = "爬憫ｧ金ｦ｡爬ｼ爬ｾ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ";
+    public static final String NrZbcH = "爬鐘ｦ・爬ｪ爰金ｦ・爬ｮ爬ｿ爬ｰ爬ｰ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String DVehOvVpO = "爬ｪ爰金ｦ・爬歩ｦｰ爬ｾ 爬ｬ爰金ｦｨ爰・ｦｰ 爬ｸ爰爬ｮ爬ｾ 爬ｪ爰呉ｦ≒ｦ巵ｧ・爬伶ｧ・ｦ巵ｧ・･､";
+    public static final String KGq6Kc274 = "爬ｰ爬ｿ爬・爬､爰謂ｦｰ爬ｿ";
+    public static final String hRCPsn = "爬ｰ爬ｿ爬・爬鐘ｦ｡爬ｿ爬・;
+    public static final String ZcicS = "爬ｰ爬ｿ爬・爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String vw9q9qHLp = "爬ｰ爬ｿ爬・爬ｶ爰・ｦｷ";
+    public static final String OOSfM96gc = "爬ｨ爬､爰≒ｦｨ 爬ｰ爰≒ｦ・;
+    public static final String ofb4fG = "爬ｸ爬ｿ爬ｮ爰・ｦ游ｧ財ｦｰ爬ｿ";
+    public static final String Wfzx5PyIL = "爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ爰・爬憫ｦｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｬ爬ｸ爬ｾ爬､爰・爬ｮ爬｡爰・ｦｲ爰・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ爭､ 爬憫ｦｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爬､爰・爬､爬ｾ爬､爰・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ; 爬ｸ爬ｰ爬ｾ爬､爰・爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・爬歩ｦｰ爰≒ｦｨ爭､ 爬伶ｦｭ爰爬ｰ爬､爬ｾ爬ｰ 爬憫ｦｨ爰財ｦｯ 爬ｸ爬ｾ爬ｮ爬ｨ爰・/ 爬ｬ爬ｾ爬ｮ爰・/ 爬霞ｦｪ爬ｰ爰・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ爭､ 爬・ｦｰ爬ｬ爬ｿ爬・爬歩ｦｰ爬､爰・爬ｫ爬ｾ爬≒ｦ歩ｦｾ 爬憫ｦｾ爬ｯ爬ｼ爬伶ｦｾ爬ｯ爬ｼ 爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・爬歩ｦｰ爰≒ｦｨ; 爬憫ｧ≒ｦｮ 爬歩ｦｰ爬､爰・爬ｪ爬ｿ爬樅ｧ財ｦ・爬歩ｦｰ爰≒ｦｨ爭､ 爬ｸ爬ｮ爰財ｦｪ爬ｨ爰財ｦｨ 爬壟ｦｾ爬ｪ爬ｾ爬ｰ 爬・ｦ伶ｧ・爬鐘ｦ・爬ｰ爬ｿ爬・爬ｶ爰・ｦｷ 爬ｬ爬ｾ 爬ｬ爬ｾ爬､爬ｿ爬ｲ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String jaf6vzc1U = "爬鐘ｦ・爬ｰ爬ｿ爬・爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String s58UT5AXy = "爬ｮ爰≒ｦ巵ｧ・爬ｫ爰・ｦｲ爬ｾ 爬ｬ爰金ｦｨ爰・ｦｰ 爬ｪ爰金ｦ・ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ 爬ｸ爬ｰ爬ｿ爬ｯ爬ｼ爰・爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｬ爰・･､ 爬壟ｦｾ爬ｲ爬ｿ爬ｯ爬ｼ爰・爬ｯ爬ｾ爬ｬ爰・ｦｨ?";
+    public static final String f8UnRI8 = "爬ｸ爬ｿ爬ｮ爰・ｦ游ｧ財ｦｰ爬ｿ 爬憫ｧ金ｦ｡爬ｼ爬ｾ爬ｸ爬ｹ 爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・128爬游ｦｿ 爬ｬ爰金ｦｨ爭､";
+    public static final String UwABhz = "爬ｮ爰財ｦｯ爬ｾ爬ｨ爰≒ｦｯ爬ｼ爬ｾ爬ｲ 爬ｰ爬ｿ爬・爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ・爬歩ｦｰ爬､爰・爬ｰ爬ｿ爬・爬游ｧ財ｦｯ爬ｾ爬ｬ爰・ｦｰ 爬ｬ爰金ｦｨ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String Iae6nVod2 = "爬ｲ爬ｾ爬・ｦ・;
+    public static final String jdqpC = "爬ｲ爬ｾ爬・ｦ・;
+    public static final String xBmcM = "爬ｧ爬ｰ爬ｨ";
+    public static final String WAs82OgJ = "爬・ｦｨ爬游ｧ・ｦｨ爬ｸ爬ｿ爬游ｦｿ (%)";
+    public static final String mGCpGuKJ = "爬歩ｦｾ爬ｲ爬ｾ爬ｰ";
+    public static final String kpJ6UDC = "爬歩ｧ金ｦｨ 爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ伶ｧ・ｦｲ";
+    public static final String pKfbhz1 = "爬歩ｧ金ｦｨ 爬ｫ爰・ｦｦ爬ｾ爬ｰ (%)";
+    public static final String SVzd8 = "爬ｫ爬ｲ-爬・ｦｫ";
+    public static final String tDwmhV29 = "爬ｬ爰財ｦｯ爬ｾ爬ｸ爬ｾ爬ｰ爰財ｦｧ (px)";
+    public static final String MknLd6D = "爬巵ｦｾ爬ｯ爬ｼ爬ｾ 爬ｫ爰・ｦｲ爰・;
+    public static final String GzHHoVv = "爬巵ｦｾ爬ｯ爬ｼ爬ｾ爬ｰ 爬伶ｦｾ爬｢爬ｼ爬､爬ｾ (%)";
+    public static final String VyNX2 = "爬巵ｦｾ爬ｯ爬ｼ爬ｾ爬ｰ 爬歩ｧ金ｦｮ爬ｲ爬､爬ｾ (%)";
+    public static final String eqTAAq9U7 = "爬ｶ爰≒ｦｧ爰・3D 爬ｮ爬｡爰・ｦｲ, 3D 爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬・3D 爬ｶ爰・ｦｪ爰・爬・ｦｲ爰・爬ｦ爰・ｦｯ爬ｼ爭､ 爬ｫ爬游ｧ・ 爬ｭ爬ｿ爬｡爬ｿ爬・爬・2D 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬・ｦｲ爰金ｦ歩ｦｿ爬､ 爬ｹ爬ｯ爬ｼ 爬ｨ爬ｾ爭､";
+    public static final String yAWRFT8N = "爬ｪ爬ｰ爬ｿ爬ｬ爰・ｦｶ 爬・ｦｲ爰金ｦｰ 爬歩ｧ金ｦｨ爰・爬・ｦｬ爬ｸ爰財ｦ･爬ｾ爬ｨ 爬ｬ爬ｾ 爬ｦ爬ｿ爬・爬ｨ爰・ｦ・ 爬鐘ｦ游ｦｿ 爬ｯ爰・3D 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬ｪ爰呉ｦ≒ｦ巵ｦｾ爬ｯ爬ｼ 爬､爬ｾ爬ｰ 爬ｸ爬ｬ爬游ｧ≒ｦ歩ｧ・爬ｸ爬ｮ爬ｾ爬ｨ爬ｭ爬ｾ爬ｬ爰・爬霞ｦ憫ｧ財ｦ憫ｧ財ｦｬ爬ｲ 爬歩ｦｰ爰・･､";
+    public static final String i7GiwZz = "爬ｲ爬ｾ爬・ｦ・爬ｶ爰≒ｦｧ爰・3D 爬ｮ爬｡爰・ｦｲ, 3D 爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬・3D 爬ｶ爰・ｦｪ爰・爬歩ｦｾ爬・爬歩ｦｰ爰・･､";
+    public static final String VlVBNV4cW = "爬ｲ爬ｾ爬・ｦ・爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String ChGta = "爬ｲ爬ｾ爬・ｦ・爬倨ｧ金ｦｰ爬ｾ爬ｨ";
+    public static final String eV98xC0 = "爬ｸ爬ｿ爬ｨ 爬ｲ爬ｾ爬・ｦ・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String Dvw0y = "爬・ｧ財ｦｯ爬ｾ爬ｮ爰財ｦｬ爬ｿ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬・ｦ歩ｧ財ｦｲ爰≒ｦｶ爬ｨ";
+    public static final String mEMVIKn1G = "爬・ｦ歩ｧ財ｦｲ爰≒ｦｶ爬ｨ爰・ｦｰ 爬､爰爬ｬ爰財ｦｰ爬､爬ｾ";
+    public static final String f14kZkD = "爬・ｦ歩ｧ財ｦｲ爰≒ｦｶ爬ｨ爰・ｦｰ 爬ｬ爰財ｦｯ爬ｾ爬ｸ爬ｾ爬ｰ爰財ｦｧ (px)";
+    public static final String veVFw0SX = "爬ｭ爬ｾ爬≒ｦ・ 爬ｭ爰・ｦ､爬ｰ爰・ｦｰ 爬歩ｧ金ｦ｣ 爬・爬ｯ爰・ｦ籾ｦｾ爬ｨ爰・爬・ｦもｦｶ爬伶ｧ≒ｦｲ爰・爬鐘ｦ歩ｧ・爬・ｦｪ爬ｰ爬歩ｧ・爬ｸ爰財ｦｪ爬ｰ爰財ｦｶ 爬歩ｦｰ爰・爬ｸ爰・ｦ籾ｦｾ爬ｨ爰・爬伶ｦｾ爬｢爬ｼ 爬歩ｦｰ爰・･､ 爬ｶ爰≒ｦｧ爰・爬・ｧ財ｦｯ爬ｾ爬ｮ爰財ｦｬ爬ｿ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬・爬ｪ爰財ｦｰ爬､爬ｿ爬ｫ爬ｲ爬ｿ爬､ 爬・ｦｲ爰・爬伶ｦｾ爬｢爬ｼ 爬ｹ爬ｯ爬ｼ爭､";
+    public static final String PnSrZ3uQZ = "爬鐘ｦ・爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｨ爬ｿ爬壟ｧ・ｦｰ 爬ｨ爬ｿ爬憫ｦｸ爰財ｦｬ 爬ｲ爬ｾ爬・ｦ・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬巵ｧ・ 爬ｸ爬ｿ爬ｨ爰・ｦｰ 爬ｲ爬ｾ爬・ｦ・爬ｨ爬ｯ爬ｼ爭､";
+    public static final String x54gS = "爬歩ｧ金ｦｨ爰・爬ｲ爬ｾ爬・ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬鐘ｦ・爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬ｪ爰呉ｦ≒ｦ巵ｦｾ爬ｯ爬ｼ 爬ｨ爬ｾ, 爬､爬ｾ爬・爬鐘ｦ游ｦｿ 爬ｨ爬ｿ爬壟ｧ・ｦｰ 爬ｨ爬ｿ爬憫ｦｸ爰財ｦｬ 爬ｲ爬ｾ爬・ｦ・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬巵ｧ・･､";
+    public static final String soZGydHlB = "爬ｬ爰金ｦｨ";
+    public static final String JN3AEsbZ = "爬内ｦｯ爬ｼ爰・ｦ・爬鐘ｦ｡爬ｿ爬・;
+    public static final String Rp8Yo = "爬ｰ爬ｿ爬・;
+    public static final String NUNRJ = "爬歩ｧ金ｦｮ爬ｲ爬､爬ｾ";
+    public static final String xiLTFQbO = "爬ｸ爰財ｦｮ爰≒ｦ･";
+    public static final String R1vdR7EM7 = "爬ｰ爬ｿ爬・爬爬ｿ爬・爬歩ｦｰ爰・爬鐘ｦ・爬ｬ爰金ｦｨ 爬歩ｦ､ 爬ｦ爰もｦｰ 爬ｪ爬ｰ爰財ｦｯ爬ｨ爰財ｦ､ 爬游ｦｾ爬ｨ爬ｬ爰・ 爬歩ｧ金ｦｮ爬ｲ爬､爬ｾ 爬爬ｿ爬・爬歩ｦｰ爰・爬ｪ爰財ｦｰ爬ｭ爬ｾ爬ｬ 爬歩ｦ､ 爬ｨ爬ｰ爬ｮ爬ｭ爬ｾ爬ｬ爰・爬歩ｦｮ爬ｬ爰・･､ 爬ｲ爬ｾ爬ｲ = 爬ｬ爰・ｦｶ爬ｿ, 爬ｨ爰爬ｲ = 爬鐘ｦ歩ｦｦ爬ｮ 爬ｨ爰・ｦ・･､ 爬・ｦｨ爰財ｦｯ 爬ｬ爰金ｦｨ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬憫ｦｯ爬ｼ爰・ｦｨ爰財ｦ游ｧ・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String iOwM6EM = "爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬歩ｧ金ｦｨ爰・爬・ｦもｦｶ爰・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爬ｲ爰・爬ｸ爰・ｦ游ｦｿ 爬ｪ爰≒ｦｰ爰金ｦｪ爰≒ｦｰ爬ｿ 爬鐘ｦ・爬ｬ爰金ｦｨ爬歩ｧ・爬・ｦｨ爰≒ｦｸ爬ｰ爬｣ 爬歩ｦｰ爬ｬ爰・･､";
+    public static final String uvZhFkX = "爬ｬ爰財ｦｰ爬ｾ爬ｶ爰・ｦｰ 爬ｸ爬ｾ爬・ｦ・;
+    public static final String gXH4ys8L = "爬､爰爬ｬ爰財ｦｰ爬､爬ｾ";
+    public static final String ubMtR = "爬鐘ｦ・爬・ｦ吭ｧ≒ｦｲ爰・爬ｰ爬・爬歩ｦｰ爰≒ｦｨ: 爬ｰ爬ｿ爬もｦ游ｦｿ 爬・ｦ吭ｧ≒ｦｲ爰・ｦｰ 爬霞ｦｪ爬ｰ爰・爬ｦ爰・ｦ籾ｦｾ 爬ｯ爬ｾ爬ｯ爬ｼ爭､ 爬ｦ爰≒ｦ・爬・ｦ吭ｧ≒ｦｲ爰・爬ｭ爬ｿ爬・爬ｸ爬ｰ爬ｾ爬ｨ爭､";
+    public static final String pyd8GKq = "爬内ｦｯ爬ｼ爰・ｦ・爬・ｦｪ爬｡爰・ｦ・爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String OJjKHmD = "爬ｮ爬ｰ爰財ｦｫ";
+    public static final String UJwlhs = "爬ｬ爰財ｦｯ爬ｬ爬ｹ爰・ｦ､";
+    public static final String oths3 = "爬ｮ爬ｰ爰財ｦｫ 爬籾ｧ≒ｦ≒ｦ憫ｧ≒ｦｨ";
+    public static final String ElQwYHj = "爬ｮ爰・ｦｲ爰・爬鐘ｦｮ爬ｨ 爬歩ｧ金ｦｨ爰・爬ｮ爬ｰ爰財ｦｫ 爬ｨ爰・ｦ・･､";
+    public static final String YOD5Gbn6z = "爬､爬ｾ爬ｲ爬ｿ爬歩ｦｾ 爬･爰・ｦ歩ｧ・爬鐘ｦ歩ｦ游ｦｿ 爬ｮ爬ｰ爰財ｦｫ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String HumColm = "爬内ｦｯ爬ｼ爰・ｦ・;
+    public static final String LFT4GofUr = "爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String sUIDbO = "爬歩ｧ財ｦｲ爬ｿ爬ｪ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬壟ｦｲ爬巵ｧ・;
+    public static final String XONlhL95 = "爬ｮ爬ｰ爰財ｦｫ 爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String jtb1B = "爬ｸ爬ｬ 爬ｮ爬ｰ爰財ｦｫ 爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String ArC5gVS = "爬鐘ｦ｡爬ｿ爬・爬歩ｦｰ爬ｾ 爬ｮ爬ｰ爰財ｦｫ爰・ｦｰ 爬ｸ爰爬ｮ爬ｾ 爬ｪ爰呉ｦ≒ｦ巵ｧ・爬伶ｧ・ｦ巵ｧ・･､";
+    public static final String cjTGaAf = "爬鐘ｦ歩ｦｸ爬ｾ爬･爰・爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・8爬游ｦｿ 爬ｮ爬ｰ爰財ｦｫ 爬ｨ爬｡爬ｼ爰・･､ 爬ｸ爬ｬ爬壟ｧ・ｦｯ爬ｼ爰・爬ｶ爬歩ｧ財ｦ､爬ｿ爬ｶ爬ｾ爬ｲ爰爬伶ｧ≒ｦｲ爰・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爭､";
+    public static final String vgWUZteRi = "爬ｮ爬ｰ爰財ｦｫ 爬ｹ爬ｲ爰・爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ爰・爬ｰ爬ｾ爬籾ｦｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬ｰ 爬ｪ爬ｰ爬ｿ爬ｬ爬ｰ爰財ｦ､爬ｨ, 爬ｯ爰・ｦｮ爬ｨ 爬ｹ爬ｾ爬ｸ爬ｿ 爬ｬ爬ｾ 爬壟ｧ金ｦ籾ｧ・ｦｰ 爬ｪ爬ｲ爬歩･､ 爬歩ｧ 爬ｪ爰財ｦｲ爰・ｦｹ爰・ｦ｡爰・ｦｰ 爬憫ｦｾ爬ｯ爬ｼ爬伶ｦｾ爬ｯ爬ｼ 爬鐘ｦ｡爬ｿ爬游ｦｰ 爬游ｦｾ爬・ｦｮ爬ｲ爬ｾ爬・ｦｨ爰・爬ｬ爬ｸ爰・･､";
+    public static final String oJkJtN = "3D 爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬ｰ爬ｿ爬ｪ爰財ｦｲ爰・ｦｸ 爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､ 爬ｨ爬ｯ爬ｼ爭､";
+    public static final String LJVHr = "3D 爬游ｧ・ｦ歩ｧ財ｦｸ爬・;
+    public static final String fZaKR2H = "3D 爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ";
+    public static final String czBZ9f = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ游ｦｰ 爬ｰ爬ｿ爬ｨ爰・ｦｮ";
+    public static final String YaynioL8 = "爬鐘ｦ歩ｦ游ｦｿ 爬ｫ爬游ｧ・ 爬ｯ爬ｾ 爬ｬ爬ｿ爬ｲ爰財ｦ・爬・ｦｨ 爬ｸ爰財ｦ游ｧ≒ｦ｡爬ｿ爬内ｦｰ 爬ｬ爬ｦ爬ｲ爰・爬ｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ爬ｿ爬ｸ爰財ｦ游ｦｿ爬・爬ｸ爬ｾ爬ｰ爬ｫ爰・ｦｸ爰・爬ｪ爰財ｦｰ爬､爬ｿ爬ｫ爬ｲ爬ｿ爬､ 爬ｹ爬ｯ爬ｼ爭､ 爬ｮ爰・ｦ游ｦｾ爬ｲ爰・爬鐘ｦ游ｦｿ 爬ｸ爬ｬ爬壟ｧ・ｦｯ爬ｼ爰・爬ｬ爰・ｦｶ爬ｿ 爬ｦ爰・ｦ籾ｦｾ 爬ｯ爬ｾ爬ｯ爬ｼ爭､";
+    public static final String jiev3 = "爬巵ｦｬ爬ｿ 爬ｬ爬ｾ爬巵ｧ≒ｦｨ";
+    public static final String v0e67C = "爬巵ｦｬ爬ｿ 爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ";
+    public static final String xTazqb = "爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String VDagiOUD = "爬ｲ爰金ｦ｡ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String Q4CvWU = "爬鐘ｦ・爬巵ｦｬ爬ｿ爬游ｦｿ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String ojng3 = "360ﾂｰ 爬ｪ爰財ｦｯ爬ｾ爬ｨ爰金ｦｰ爬ｾ爬ｮ爬ｾ 爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬ｬ爰財ｦｯ爬ｬ爬ｹ爰・ｦ､ (2:1 爬巵ｦｬ爬ｿ)爭､";
+    public static final String pEOZpdvmo = "爬ｫ爬游ｧ・爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬ｬ爰財ｦｯ爬ｬ爬ｹ爰・ｦ､, 爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬壟ｦｾ爬ｰ爬ｪ爬ｾ爬ｶ爰・爬ｮ爬ｿ爬ｰ爬ｰ 爬歩ｦｰ爬ｾ爭､";
+    public static final String owLafKR = "爬ｪ爰≒ｦｰ爰・爬ｮ爬｡爰・ｦｲ爬歩ｧ・爬ｮ爰・ｦ游ｦｾ爬ｲ 爬歩ｦｰ爰≒ｦｨ";
     public static final String vzmVbI = "3D";
-    public static final String EaMcrDf = "মডেল ইম্পোর্ট";
-    public static final String jjkMY231E = "3D টেক্সট";
-    public static final String rryIyb = "টেক্সট";
-    public static final String Zy8sLeM = "ডিফল্ট";
-    public static final String KZQH4xdDe = "বোল্ড";
-    public static final String zPZt4ZDH = "ইটালিক";
-    public static final String A18VK = "অ্যালাইন";
-    public static final String E9Jdjt = "বেভেল";
-    public static final String ISKYepzJ = "এই টেক্সটের কোনো আউটলাইন নেই। আউটলাইনসহ অক্ষর না লেখা পর্যন্ত শেষ দৃশ্যমান টেক্সটটি থাকবে।";
-    public static final String ZvcCxQJ = "ম্যাটেরিয়াল ট্যাবে সামনের, পাশের ও পেছনের রঙ ঠিক করুন।";
-    public static final String JYMJURE = "ছবি";
-    public static final String qoO48dx = "এই ছবিটি ইম্পোর্ট করা যায়নি।";
-    public static final String cj4w5rcop = "ছবি বাছার আগে রঙের এক্সপ্রেশন বন্ধ করুন।";
-    public static final String rHZZw = "অক্ষর";
-    public static final String H1QG77gck = "GPU 3D মডেলের রেন্ডারিং শেষ করতে পারেনি। আবার চেষ্টা করুন, অথবা কম রেজোলিউশন বেছে নিন।";
-    public static final String ywkS2 = "GPU প্রিভিউ বন্ধ হয়ে গেছে, তাই 3D লেয়ার লুকানো আছে। আবার চেষ্টা করতে প্রজেক্টটি আবার খুলুন।";
-    public static final String b8aw51l = "এর নিচের সবকিছু";
-    public static final String OgsYTs = "3D মডেলটি নষ্ট অথবা এতে ভুল জ্যামিতি আছে।";
-    public static final String Q6NpCu = "এই মডেল এই ডিভাইসের ইম্পোর্ট নিরাপত্তা সীমা ছাড়িয়ে গেছে।";
-    public static final String bIrYQZnc = "এই মডেলের জন্য যথেষ্ট ওয়ার্কিং মেমরি নেই। ছোট মডেল ব্যবহার করুন বা অন্য প্রজেক্ট বন্ধ করুন।";
-    public static final String QEqajtNvz = "এই মডেলটি একটি অসমর্থিত ফিচার ব্যবহার করে। পলিগন ফেস এবং PNG, JPEG, WebP, BMP বা TGA টেক্সচারসহ GLB, glTF (ZIP), VRM, OBJ (MTL সহ ZIP), STL বা PLY ইমপোর্ট করুন।";
-    public static final String aAVitH = "Draco-কম্প্রেসড মডেল সমর্থিত নয়। আনকম্প্রেসড GLB এক্সপোর্ট করুন।";
-    public static final String nEZWLFa = "মডেলের প্রয়োজনীয় একটি ফাইল (ম্যাটেরিয়াল, টেক্সচার বা বাফার) পাওয়া যায়নি। মডেল ও তার সব ফাইল একটি ZIP-এ একসাথে রাখুন।";
-    public static final String v3ytl = "এই ZIP-এ অনিরাপদ পাথ আছে অথবা এক্সট্রাকশনের সীমা ছাড়িয়ে গেছে।";
-    public static final String TgaWQ = "ZIP-এ ঠিক একটি মডেল ফাইল (OBJ, glTF, GLB, VRM, STL বা PLY) থাকতে হবে।";
-    public static final String g3Qmkc9 = "মডেলের টেক্সচার ডিকোড করা যায়নি (PNG, JPEG, WebP, BMP বা TGA)।";
-    public static final String WEXH8 = "3D মডেলটি পড়া বা সেভ করা যায়নি।";
-    public static final String OpqCGLpaz = "3D মডেল ইম্পোর্ট এই প্ল্যাটফর্মে এখনও পাওয়া যায় না।";
-    public static final String WNWt17i = "এই মডেলে রিগ, অ্যানিমেশন বা মর্ফ টার্গেট আছে। এটি স্থির পোজে শুরু হয়: ক্লিপ চালান বা 3D এডিটে পোজ করুন।";
-    public static final String hI1BdXh = "আলাদা OBJ শুধু জ্যামিতি ইম্পোর্ট করে। ম্যাটেরিয়াল ও টেক্সচার সহ ইম্পোর্ট করতে ZIP ব্যবহার করুন।";
-    public static final String mTwSo6MX3 = "OBJ ম্যাটেরিয়াল আনুমানিকভাবে মেটালিক-রাফনেস ম্যাটেরিয়ালে রূপান্তরিত হয়।";
-    public static final String IBQujCqNK = "কিছু MTL ম্যাপ বা অপশন অসমর্থিত, তাই বাদ দেওয়া হয়েছে।";
-    public static final String LukGpD = "এই PLY-তে উল্লেখ করা টেক্সচার পাওয়া যায়নি, তাই বাদ দেওয়া হয়েছে। সেটি সহ একটি ZIP ইমপোর্ট করুন।";
-    public static final String Cv9s9ayQ = "ডেড ফ্রেম শনাক্ত করুন";
-    public static final String Qaj6kQjxm = "পুরো সোর্স ভিডিও স্ক্যান করে পুনরাবৃত্ত/ফ্রিজ ফ্রেম খুঁজে বের করে। সোর্সের সময় নিচে দেখানো হয়। ইচ্ছাকৃত স্থির ছবিও চিহ্নিত হতে পারে; টাইমিং বদলায় না।";
-    public static final String cuyukJgsw = "কড়া";
-    public static final String wq7KCH8 = "সাধারণ";
-    public static final String KjEUYn = "সংবেদনশীল";
-    public static final String ZgcfN = "সোর্স ফ্রেম স্ক্যান করা যায়নি। ফাইল বা ডিকোডার পাওয়া নাও যেতে পারে।";
-    public static final String N2oP35c = "Keyflow";
-    public static final String oBrRiE0vj = "বাতিল";
-    public static final String Oniv55y = "মুছুন";
-    public static final String IeSHm = "বন্ধ করুন";
-    public static final String IiCqZky = "পেছনে";
-    public static final String hRkZy9y4 = "সেভ";
-    public static final String Gtg6c = "রিনেম";
-    public static final String IuQVpu28a = "ডুপ্লিকেট";
-    public static final String iWnsRg = "কপি";
-    public static final String l8D8scy7d = "পেস্ট";
-    public static final String P4R6v = "সরান";
-    public static final String q1hLB4 = "ইম্পোর্ট";
-    public static final String oqUbWdr = "নেই";
-    public static final String mkerS = "সেটিংস";
-    public static final String Ah6rduia = "অপশন";
-    public static final String u1FG3qB = "আবার চেষ্টা";
-    public static final String tPiw8 = "নতুন প্রজেক্ট";
-    public static final String TDDkpbJnh = "প্রজেক্টের নাম";
-    public static final String SdXBdlhcv = "প্রজেক্ট রিনেম";
-    public static final String U1vIYi = "প্রজেক্ট মুছুন";
-    public static final String p18l1 = "প্রজেক্ট ও এর সব কিছু এই ফোন থেকে মুছে যাবে। এটি আর ফেরানো যাবে না।";
-    public static final String LUtSgM = "এই নামে আরেকটি প্রজেক্ট আছে";
-    public static final String kcpmEQ = "প্রজেক্ট তৈরি করুন";
-    public static final String m4bYvCvjS = "অ্যাসপেক্ট রেশিও";
-    public static final String fhnNz6 = "কাস্টম";
-    public static final String bvXUS = "ফ্রেম রেট (FPS)";
-    public static final String HB8Lld = "ক্যানভাস";
-    public static final String WTB4YtcMm = "মান ও FPS";
-    public static final String pkDLI9 = "আপনার ওয়ার্কবেঞ্চ";
-    public static final String cOscr = "কোনো প্রজেক্ট নেই";
-    public static final String EqMcJppq = "প্রজেক্ট ফাইল এক্সপোর্ট";
-    public static final String ntIBe = "প্রজেক্ট ফাইল ইম্পোর্ট";
-    public static final String hlInMcT9v = "Discord-এ আপলোডের জন্য বেশি বড়। এটি সেভ করে Google Drive দিয়ে পাঠান।";
-    public static final String FDUUqOx = "মিডিয়াসহ";
-    public static final String njk9p = "লেয়ারগুলোর অ্যানিমেশন থাকবে, কিন্তু ভিডিও, ছবি ও অডিও থাকবে না।";
-    public static final String ybHySMqe = "প্যাকেজ হচ্ছে…";
-    public static final String yNIvh7A = "শেয়ার";
-    public static final String aiTr9M = "এক্সপোর্ট ব্যর্থ";
-    public static final String wlyTGo = "প্রজেক্ট পড়া হচ্ছে…";
-    public static final String TPBS1O = "এক্সপোর্টের উৎস";
-    public static final String y3OWt = "ওটি Keyflow প্রজেক্ট নয়।";
-    public static final String a38pU = "Keyflow-এর নতুন ভার্সনে তৈরি। আগে অ্যাপ আপডেট করুন।";
-    public static final String XhH81k9D = "ভেতরের প্রজেক্টটি পড়া যায়নি।";
-    public static final String BzgPQ = "ওই ফাইল পড়া যায়নি।";
-    public static final String JiFoXN1 = "ওই প্রজেক্টের জন্য এই ফোনে যথেষ্ট খালি জায়গা নেই।";
-    public static final String jLEBeR = "প্রজেক্ট সেটিংস";
-    public static final String d15MIt = "এক্সপোর্ট";
-    public static final String LhNpRwR = "মোশন ব্লার";
-    public static final String X9AvorPge = "প্যারেন্ট";
-    public static final String wb4yn3 = "আরও";
-    public static final String hpecdqBCZ = "মিডিয়া ইম্পোর্ট";
-    public static final String KFVXOEM = "টেক্সট লেয়ার";
-    public static final String KWsiwx2xp = "সলিড লেয়ার";
-    public static final String QcPIEQ = "অ্যাডজাস্টমেন্ট লেয়ার";
-    public static final String txjLFkfK = "শেপ লেয়ার";
-    public static final String Ia2SOCR = "ক্যামেরা";
-    public static final String kwUGX = "মিডিয়া";
-    public static final String RWmEqU2p = "টেক্সট";
-    public static final String hO8gI = "সলিড";
-    public static final String HEa3aGKs = "অ্যাডজাস্টমেন্ট";
-    public static final String kcz1d = "নাল";
-    public static final String OK3eyrL = "শেপ";
-    public static final String ufnX8BM = "ক্যামেরা";
-    public static final String mtpd5pOCx = "জুম (%)";
-    public static final String xzdBJO2 = "ক্যামেরার মধ্য দিয়ে দেখতে কোনো লেয়ারের 3D সুইচ চালু করুন";
-    public static final String rCIjswu = "স্পেকট্রাম শোনার জন্য একটি অডিও বা ভিডিও লেয়ার যোগ করুন";
-    public static final String F0d4p = "এই লেয়ারের ইফেক্ট 3D-তে আঁকা হয় — 3D সুইচ চালু থাকে";
-    public static final String lkzyql3 = "প্রিসেট";
-    public static final String E9aJG = "পয়েন্ট যোগ করতে কার্ভে ট্যাপ করুন · সরাতে পয়েন্টটি গ্রিডের বাইরে ড্র্যাগ করুন";
-    public static final String HlWaGV = "এই চ্যানেলে কোনো ফাঁকা পয়েন্ট নেই — আরেকটি যোগ করতে একটি সরান";
-    public static final String gmLuOJAJ = "সরান";
-    public static final String ChZSH = "রিসেট";
-    public static final String iNPZF = "লেন্স";
-    public static final String cVbEQKrjg = "ভিউ অ্যাঙ্গেল (°)";
-    public static final String gbG8eZdA = "ফোকাস";
-    public static final String yz5Liz = "ডেপথ অফ ফিল্ড";
-    public static final String kPbAR = "লেয়ারে ফোকাস";
-    public static final String TsMot6ozX = "ফোকাস দূরত্ব (px)";
-    public static final String NAGe8g = "অ্যাপারচার (px)";
-    public static final String SvUUO = "আইরিসের আকার";
-    public static final String Cbmg8HJ = "বৃত্ত";
-    public static final String RnXvTp = "আইরিস ঘূর্ণন (°)";
-    public static final String x1kkxOVU = "হাইলাইট বুস্ট (%)";
-    public static final String OmKzJapbx = "হাইলাইট সীমা (%)";
-    public static final String yotYfLty = "ডেপথ অফ ফিল্ড শুধু 3D লেয়ার ঝাপসা করে";
-    public static final String tfOBee = "3D ভিউ";
-    public static final String mQ8Xg = "অ্যাক্টিভ ক্যামেরা";
-    public static final String PuxKoQsCl = "কাস্টম ভিউ";
-    public static final String thMT7gh = "উপরে";
-    public static final String eipP52h = "বামে";
-    public static final String E5qKyGe2 = "রেন্ডার নয়";
-    public static final String MlWa5Jurj = "কাস্টম ভিউ ঠিক করুন";
-    public static final String g190Ew0u = "অনুভূমিক ঘোরান";
-    public static final String gXJUsmP = "উল্লম্ব ঘোরান";
-    public static final String VE9pta3 = "দূরত্ব";
-    public static final String wPRFmy = "সিলেক্ট বাতিল";
-    public static final String IxeTUGf = "এডিট";
-    public static final String KYBRJK = "টেক্সট এডিট";
-    public static final String aRYAXi1y = "অ্যানিমেট";
-    public static final String WSW6ryj = "টেক্সট অ্যানিমেশন";
-    public static final String q6aZsXqMf = "মুভ";
-    public static final String OB3W7R = "ইফেক্ট";
-    public static final String nwFVZElZ = "ইফেক্ট যোগ করুন";
-    public static final String I0qEEqxL = "ব্লেন্ডিং";
-    public static final String XgjyEkhlX = "স্পিড";
-    public static final String jTq6z = "ভলিউম";
-    public static final String yOE6tqvL = "ব্লেন্ডের তীব্রতা";
-    public static final String b7DySOi1y = "মাস্কিং";
-    public static final String CYkWFktKI = "ক্লিপিং মাস্ক";
-    public static final String fL5ZEZ8 = "শুধু নিচের লেয়ারের পিক্সেল যেখানে আছে সেখানে দেখায়";
-    public static final String N9K9Osmg = "সব লেয়ার সিলেক্ট";
-    public static final String a1ONs04vw = "একাধিক লেয়ার সিলেক্ট";
-    public static final String Y9dQek = "সিলেক্ট শেষ";
-    public static final String YpQWV0i = "লেয়ার গ্রুপ করুন";
-    public static final String gUDwEioZs = "আনগ্রুপ";
-    public static final String bGaas = "কলাপ্স ট্রান্সফরমেশন";
-    public static final String vMqUwkAlT = "কলাপ্স করা: ক্যামেরা ভেতরের লেয়ারগুলোতে পৌঁছায়। সেগুলো 3D-তে ঘোরাতে 3D চালু করুন";
-    public static final String irKhjQ = "কলাপ্স করা: গ্রুপের 3D ট্রান্সফর্ম ভেতরের প্রতিটি লেয়ার সরায়";
-    public static final String WikIoIJI = "কলাপ্স বন্ধ: গ্রুপটি একটি সমতল লেয়ার হিসেবে রেন্ডার হয়";
-    public static final String BFKse7ayi = "গ্রুপে যোগ করুন";
-    public static final String MgROj4h = "গ্রুপ থেকে সরান";
-    public static final String jjXrY = "ক্যানভাস ভরান";
-    public static final String XIhlB = "ক্যানভাসে ফিট";
-    public static final String jg6lviN6h = "অনুভূমিক ফ্লিপ";
-    public static final String XA3eRX = "উল্লম্ব ফ্লিপ";
-    public static final String fmQ84 = "লেবেলের রং";
-    public static final String y3LUwV2 = "স্বয়ংক্রিয়";
-    public static final String Ogv7kGi = "মিডিয়া তথ্য";
-    public static final String V6BxoNN8m = "পাথে রূপান্তর করুন";
-    public static final String x1EPk = "রূপান্তর করার কিছু নেই: এই লেয়ারে কোনো আউটলাইন নেই।";
-    public static final String kiikVHx = "প্রভাবিত লেয়ার";
-    public static final String Ny6pvGCir = "নিচের সব লেয়ার";
-    public static final String HdAmwxkXH = "এর নিচে কোনো লেয়ার নেই";
-    public static final String Qk1PpbYtY = "সব কীফ্রেম দেখান";
-    public static final String X1e9Mo2D = "সব কীফ্রেম লুকান";
-    public static final String q5U0l = "ক্লিপবোর্ড খালি";
-    public static final String DPdYBU = "প্রপার্টি";
-    public static final String ni3GddxR9 = "প্রপার্টি পেস্ট";
-    public static final String ShIIXdx = "আগে ডুপ্লিকেট করার জন্য একটি লেয়ার সিলেক্ট করুন";
-    public static final String M5jUNF = "আগে একটি লেয়ার কপি করুন। তার প্রপার্টিগুলোই পেস্ট হবে";
-    public static final String aTUyazfxp = "প্রপার্টি পেস্ট করতে শুধু একটি লেয়ার কপি করুন";
-    public static final String kNDuw = "যে লেয়ারে পেস্ট করবেন সেটি সিলেক্ট করুন। কপি করা লেয়ারটি বাদ যাবে";
-    public static final String Xd8uE = "সিলেক্ট করা লেয়ারগুলো এর কোনো প্রপার্টি নিতে পারে না";
-    public static final String m1spDNHM = "পজিশন";
-    public static final String QfEaUg = "স্কেল";
-    public static final String FOGymu = "রোটেশন";
-    public static final String bMaz69 = "অ্যাঙ্কর";
-    public static final String xfPz6xtJ = "ওপাসিটি";
-    public static final String ROry8QFPC = "ইফেক্ট";
-    public static final String dPEvpmp = "ব্লেন্ডিং";
-    public static final String Zka3SmW15 = "মাস্ক";
-    public static final String TLRZkAio = "টেক্সট স্টাইল";
-    public static final String iU0xvO = "কীফ্রেম";
-    public static final String U9SVu6t = "আগে টাইমলাইন লেন থেকে কীফ্রেম কপি করুন";
-    public static final String nxVUxUxp = "সব";
-    public static final String vvxzTABe = "কিছু না";
-    public static final String XKq2fHm9 = "যোগ";
-    public static final String Px2ttb7 = "বদলান";
-    public static final String tZDwJ = "অ্যানিমেটেড";
-    public static final String LgTHzF = "স্থির";
-    public static final String JqvipCe = "মার্ক";
-    public static final String OmUWP = "লেয়ার";
-    public static final String AU4QBGuS = "আনডু";
-    public static final String e4BUi9G = "রিডু";
-    public static final String fl3mh3 = "গ্রিড ও গাইড";
-    public static final String vBlBvCZc = "প্রিভিউর আকার বদলান (রিসেট করতে দুবার ট্যাপ করুন)";
-    public static final String nGnEu0xuK = "গ্রিড";
-    public static final String i4eUlKhCh = "ঘর";
-    public static final String DljGSvp = "কম ঘর";
-    public static final String Ndtjd = "বেশি ঘর";
-    public static final String HADI4L1NK = "হেয়ারলাইন";
-    public static final String oZtkEm1 = "থার্ডস রুল";
-    public static final String RWopa = "সেফ এরিয়া";
-    public static final String VEUll6t1 = "টাইটেল / অ্যাকশন সেফ";
-    public static final String E042B2bOx = "মোশন পাথ";
-    public static final String jGzKz = "ক্যানভাসে পজিশন কিফ্রেম";
-    public static final String wphlm = "পজিশন কিফ্রেম";
-    public static final String hWrXkf = "ইন কার্ভ হ্যান্ডেল";
-    public static final String jEfKC = "আউট কার্ভ হ্যান্ডেল";
-    public static final String JobcrRZ = "জুম ইন";
-    public static final String nt2w5kYj = "জুম আউট";
-    public static final String BIbGIy7Wf = "ফিট";
-    public static final String cW5EbA = "পিঞ্চ করে জুম";
-    public static final String EAapf = "দুই আঙুলে জুম ও প্যান করুন";
-    public static final String HCDT5u = "রেজোলিউশন";
-    public static final String Dbcgj4OE = "ফ্রেম রেট";
-    public static final String ruh9Zkc = "অ্যাসপেক্ট";
-    public static final String xcKpPL = "শাটার অ্যাঙ্গেল";
-    public static final String VcK4pvpo = "মোশন ব্লারের দৈর্ঘ্য (ব্লার টগল চালু থাকা লেয়ারের জন্য)";
-    public static final String U9bDTX = "ব্যাকগ্রাউন্ড";
-    public static final String Ttgigzj = "ফাইলের নাম";
-    public static final String bKvTFnzU5 = "ফাইলের সাইজ";
-    public static final String pFgXR = "ফরম্যাট";
-    public static final String HFHAhMtLz = "সোর্সের সময়কাল";
-    public static final String qGXFYSSO = "ক্লিপের দৈর্ঘ্য";
-    public static final String z8Yj7 = "ভিডিও কোডেক";
-    public static final String Whm4qt = "অডিও কোডেক";
-    public static final String YHu5PTB = "বিটরেট";
-    public static final String JBn5p = "স্যাম্পল রেট";
-    public static final String of1LO = "চ্যানেল";
-    public static final String RuFVU = "মনো";
-    public static final String ZguRX = "স্টেরিও";
-    public static final String doIlQFS7Q = "পড়া হচ্ছে…";
-    public static final String LyM2S = "সোর্স ফাইল পড়া যায়নি";
-    public static final String rpGjxz = "পজিশন X";
-    public static final String HIkfds = "পজিশন Y";
-    public static final String sclU4jWW = "পজিশন Z";
-    public static final String ozb27H = "স্কেল (%)";
-    public static final String y2SOaP60t = "স্কেল X (%)";
-    public static final String ChjB7ipXE = "স্কেল Y (%)";
-    public static final String J0aYs = "স্কেল X";
-    public static final String rz12Ox7 = "স্কেল Y";
-    public static final String uq5grBj = "স্কেল X/Y আলাদা করুন";
-    public static final String BpCXa3 = "স্কেল X/Y লিংক করুন";
-    public static final String o0BzguZfK = "পজিশন";
-    public static final String UeIa1tnGh = "মাত্রা আলাদা করুন";
-    public static final String YRoQQi1NB = "মাত্রা একত্র করুন";
-    public static final String RTT4ocz = "মুভ মোড";
-    public static final String YDJXxHx = "লেয়ার সরাতে এখানে সোয়াইপ করুন";
-    public static final String ulhttGfCu = "সূক্ষ্ম";
-    public static final String goRyDhFb = "সোজা";
-    public static final String qbqfZ = "ডিফল্টে রিসেট";
-    public static final String nCVPlxav = "এক্সপ্রেশন…";
-    public static final String E7l16 = "রোটেশন";
-    public static final String QvjT5ll = "রোটেশন X";
-    public static final String ILBREiD = "রোটেশন Y";
-    public static final String zPZfl = "রোটেশন Z";
-    public static final String PykKwCrNJ = "ওপাসিটি";
-    public static final String ySbnrOhB = "ওপাসিটি (%)";
-    public static final String OysJFfwE9 = "অ্যাঙ্কর X";
-    public static final String Dcf7y = "অ্যাঙ্কর Y";
-    public static final String YclJE = "প্রিসেট অ্যাঙ্কর";
-    public static final String fYUvDJ = "ক্যানভাসে অ্যালাইন";
-    public static final String qlVoZui = "অ্যাট্রিবিউট";
-    public static final String nCCX3NG = "অ্যাঙ্কর ও অ্যালাইন";
-    public static final String ZEs6HvYC = "গ্রাফ এডিটর";
-    public static final String uheUhko = "কীফ্রেম যোগ করুন";
-    public static final String bzfNCpUGK = "প্লেব্যাক স্পিড";
-    public static final String FfkMsfiq = "ভলিউম লেভেল";
-    public static final String zp1rN197 = "মিউট";
-    public static final String rg4iXDir = "100%-এর বেশি শুধু এক্সপোর্টে কাজ করে — প্রিভিউ সোর্সের চেয়ে জোরে বাজাতে পারে না।";
-    public static final String bdA7A = "টাইম রিম্যাপ";
-    public static final String aHWSCITjA = "স্পিড র\u200d্যাম্প ভিডিও ও অডিও ক্লিপে কাজ করে।";
-    public static final String eAB0G = "ক্লিপের দুই প্রান্তের কীফ্রেম ড্র্যাগ করুন: দূরে গেলে ধীর, কাছে এলে দ্রুত।";
-    public static final String gmbw3u = "রিসেট";
-    public static final String uJiQw = "ফ্রেম ইন্টারপোলেশন";
-    public static final String ttsFboFV4 = "বন্ধ";
-    public static final String utkEm = "ফ্রেম ব্লেন্ড";
-    public static final String bJeSc = "অপটিক্যাল ফ্লো";
-    public static final String JkxGXwEG = "ধীর করা ক্লিপের যে ফ্রেমগুলো নেই সেগুলো ভরে দেয়। অপটিক্যাল ফ্লো বেশি শার্প কিন্তু ভারী, এবং দ্রুত নড়া অবজেক্টের কিনারা বাঁকিয়ে দিতে পারে।";
-    public static final String G2tUMZUkZ = "টেক্সট";
-    public static final String kVycTzp = "অ্যানিমেটর";
-    public static final String igkqwSB = "পাথ অপশন";
-    public static final String rFqu1 = "পাথ";
-    public static final String fInga0ew = "নেই";
-    public static final String p2h5R = "মাস্ক → ড্র-তে একটি পাথ আঁকুন।";
-    public static final String LyH4UOJdZ = "পাথ উল্টান";
-    public static final String SDm45RNKd = "পাথের লম্ব";
-    public static final String fSrzx9T = "ফোর্স অ্যালাইনমেন্ট";
-    public static final String DaKZR = "প্রথম মার্জিন";
-    public static final String YrdZsm2N = "শেষ মার্জিন";
-    public static final String ZsjSaqg = "এখানে টেক্সট লিখুন...";
-    public static final String eR8kdLLD = "সাইজ";
-    public static final String hLp5n = "স্পেসিং";
-    public static final String bWgUnjt = "লাইন";
-    public static final String sMrqKdx7 = "ফন্ট";
-    public static final String GBntYJi = "স্টাইল";
-    public static final String XUKoRHI = "লেআউট";
-    public static final String eD3O29 = "অক্ষর";
-    public static final String RGOVY85 = "মূল";
-    public static final String btOOX = "সব বড় হাতের";
-    public static final String zgUf2R6D3 = "সব ছোট হাতের";
-    public static final String B7MRo = "প্রথম অক্ষর বড়";
-    public static final String lzpv3 = "প্রতি লাইনে";
-    public static final String KJhseckpq = "ব্লক";
-    public static final String mPw7q = "প্যাডিং";
-    public static final String ezTY0 = "কোণ";
-    public static final String X3skV1y = "বাইরে";
-    public static final String XjrT0j = "মাঝে";
-    public static final String eLrjA = "ভিতরে";
-    public static final String Br5F9bqv = "সূচালো";
-    public static final String wAMCTqx = "অনুচ্ছেদ বক্স";
-    public static final String Nn31NjBs = "বক্সের কিনারায় লাইন ভাঙে";
-    public static final String wglSLK = "উল্লম্ব";
-    public static final String w0C8eZN = "দুই পাশে সমান";
-    public static final String T8vEwV = "উপরে";
-    public static final String qYNPmCh = "মাঝে";
-    public static final String RkoK7W2Xg = "নিচে";
-    public static final String IgLI0pL = "স্টাইল সেভ করুন";
-    public static final String lRtpNGHU = "স্টাইল সেভ হয়েছে";
-    public static final String Qt5omzVZV = "এই স্টাইল মুছবেন?";
-    public static final String fl0gBm = "এটি সব প্রজেক্ট থেকে মুছে যাবে। যে লেখায় আগে থেকেই আছে, সেটি একই থাকবে।";
-    public static final String iYUn58yo = "পরিচ্ছন্ন";
-    public static final String kQxWNR = "আউটলাইন";
-    public static final String Nm2t6 = "ক্যাপশন";
-    public static final String k8rCoeWM = "রুচিশীল";
-    public static final String xfi3Z = "নিয়ন";
-    public static final String NKNRY = "ডিফল্ট";
-    public static final String qXx8A = "ফন্ট খুঁজুন";
-    public static final String PDyqTgjB = "সব";
-    public static final String e3HaO4Wz = "ইমপোর্ট করা";
-    public static final String bqTDh76uC = "সিস্টেম";
-    public static final String MRrS92BS = "মিলে যাওয়া কোনো ফন্ট নেই";
-    public static final String UmM6x = "এই ফন্ট ব্যবহার করা টেক্সট, এই প্রজেক্টে বা অন্য কোথাও, ডিফল্ট ফন্টে চলে যাবে। এটি আর ফেরানো যাবে না।";
-    public static final String azblyrFC = "সারিবদ্ধ";
-    public static final String QQyhf6dn = "আরও রং";
-    public static final String FVqNx = "ইটালিক";
-    public static final String A4AtsLm = "কোনো অ্যানিমেটর নেই।";
-    public static final String hATUL = "অ্যানিমেটর যোগ";
-    public static final String bYC1S3WX = "অ্যানিমেশন কপি";
-    public static final String lpcPh4q = "অ্যানিমেশন ডুপ্লিকেট";
-    public static final String y0xDAxG = "সব অ্যানিমেশন কপি";
-    public static final String aaN98VJ = "এই লেয়ারের আরেকটি অ্যানিমেটরের এই নাম আছে";
-    public static final String bUTzCtRc = "অ্যানিমেশন পেস্ট";
-    public static final String jum9Kn = "অ্যানিমেশন কপি হয়েছে";
-    public static final String PHYknYa = "অ্যানিমেশন কপি করা নেই";
-    public static final String r7hRH7 = "ইউনিট";
-    public static final String xqZO4 = "সব";
-    public static final String jHOMB = "প্রতি অক্ষর";
-    public static final String Bd21E = "প্রতি শব্দ";
-    public static final String BzKHLS36z = "প্রতি লাইন";
-    public static final String xSiwlC = "ফ্লো";
-    public static final String G5CK4 = "এক ঝটকায় এন্ট্রান্স: তীব্রতা, ডিলে, FROM মান";
-    public static final String yv9I8 = "রেঞ্জ";
-    public static final String jdDUde7s = "রেঞ্জ ও উইগলি সিলেক্টর দিয়ে চালিত প্রপার্টি";
-    public static final String ZnK0p = "যোগ";
-    public static final String UyMHhyIR3 = "এই অ্যানিমেটর খালি। শুরু করতে একটি প্রপার্টি যোগ করুন।";
-    public static final String DrZmwry = "প্রপার্টি";
-    public static final String G1r4vC = "সিলেক্টর";
-    public static final String i7IS6EX = "উপরে নিন";
-    public static final String eG3dD = "নিচে নিন";
-    public static final String iNOuY1r4 = "প্রিসেট";
-    public static final String UbQhIB = "ইন";
-    public static final String kAIBts8Y = "আউট";
-    public static final String pJTAbfkQ2 = "লুপ";
-    public static final String ILEyUqd = "শিগগিরই আসছে";
-    public static final String RfzKPzFB = "ইফেক্ট খুঁজুন";
-    public static final String BmrIJMWdv = "সার্চ মুছুন";
-    public static final String F4epI96U = "সাম্প্রতিক";
-    public static final String FmY8vzddI = "সব";
-    public static final String oqY9M = "জনপ্রিয়";
-    public static final String nAaSEL = "ডিস্টর্ট";
-    public static final String krPVmAa = "সিমুলেশন";
-    public static final String jH8C1Y2 = "জেনারেট";
-    public static final String aXfJve = "মোশন";
-    public static final String xRu4xy = "স্টাইলাইজ";
-    public static final String EEWyZ1C = "কিয়িং";
-    public static final String zicgL77 = "ট্রানজিশন";
-    public static final String Quy33 = "কন্ট্রোল";
-    public static final String tuSvBfW = "রিপিটার";
-    public static final String NtUTusc = "এক ট্যাপের রেসিপি";
-    public static final String zXwLF1 = "Repeater-এর জন্য নিজস্ব ছবি থাকা লেয়ার দরকার";
-    public static final String aB2c1 = "উপরে একটি Repeater দরকার";
-    public static final String It3EpOWBz = "Repeater-এর নিচে সরান";
-    public static final String rKI0i = "উপরে কোনো Proximity নেই — লেআউটের কেন্দ্র ব্যবহার হবে";
-    public static final String GQxcT6qw = "Trail-এর জন্য উপলব্ধ নয়";
-    public static final String W4v6GKmLV = "মডিফায়ার যোগ করুন";
-    public static final String diPhZ = "ইফেক্ট";
-    public static final String tGzhJS = "কোনো ইফেক্ট নেই।\nযোগ করতে + চাপুন।";
-    public static final String pou64uGr = "সেটিংস";
-    public static final String ksLEU = "ইফেক্ট কপি";
-    public static final String QXwVLq = "ইফেক্ট ডুপ্লিকেট";
-    public static final String wjegx6Q = "সব ইফেক্ট কপি";
-    public static final String oX71EPP1j = "ইফেক্ট পেস্ট";
-    public static final String oLK0r = "ইফেক্ট কপি হয়েছে";
-    public static final String CfP6GR1 = "ইফেক্ট রিনেম";
-    public static final String hhnaPsco = "ইফেক্টের নাম";
-    public static final String nZGTs = "এই লেয়ারের আরেকটি ইফেক্টের এই নাম আছে";
-    public static final String A13FfAlK = "পুরনো নাম ব্যবহার করা এক্সপ্রেশনগুলো নতুন নামে আপডেট করতে হবে।";
-    public static final String wL8I2CKnm = "এক্সপ্রেশন রেফারেন্স কপি";
-    public static final String Rxqdg4xNH = "এক্সপ্রেশন রেফারেন্স কপি হয়েছে";
-    public static final String nP45DG = "ইফেক্ট কপি করা নেই";
-    public static final String VEr7f = "কীফ্রেম সিলেক্ট করতে ট্যাপ করুন";
-    public static final String ESM3nLVWx = "এখনও কিছু কপি করা হয়নি";
-    public static final String HHd6iUr = "সেভ করা প্যালেট";
-    public static final String JxbFETX8 = "মুছতে দীর্ঘক্ষণ চাপুন";
-    public static final String tDduBOG7 = "প্রিভিউ থেকে বাছুন";
-    public static final String RULIFB5Z = "কালার সেভ";
-    public static final String TtszB3WS = "ড্র্যাগ করে বাছুন";
-    public static final String IFeBVD = "কালার";
-    public static final String OcMvl8qfV = "নেই";
-    public static final String f0yNULz = "শেপ লেয়ার যোগ করুন";
-    public static final String EXVA7hdZ = "লেয়ার মুছুন";
-    public static final String qRyk3wvH = "অডিও আলাদা করুন";
-    public static final String GrwSxj = "অডিও নতুন ট্র্যাকে আলাদা করা হয়েছে (ভিডিও মিউট)";
-    public static final String rRSBiCem = "ফিল";
-    public static final String VnaAqpU = "স্ট্রোক";
-    public static final String Yr17B4 = "শেপ";
-    public static final String WQnR5 = "অ্যাডজাস্ট";
-    public static final String EV8w3vB = "প্রস্থ";
-    public static final String h8reh2LOS = "উচ্চতা";
-    public static final String UPqvNMx = "গভীরতা";
-    public static final String gLyF1RBgU = "কোণ";
-    public static final String UAf6bt = "পুরুত্ব";
-    public static final String VrcxIKu7L = "সুইপ";
-    public static final String tTXWGp4 = "অ্যাঙ্গেল";
-    public static final String ETDAQXR = "মাথা";
-    public static final String bb8rji = "দণ্ড";
-    public static final String T7yOJhhY = "অ্যাম্প্লিচিউড";
-    public static final String l5YgV1 = "হাব";
-    public static final String WEwnLV8 = "সাইজ";
-    public static final String FtMQq = "শেপ";
-    public static final String wrzFm = "স্ট্রোক সাইজ";
-    public static final String OeOmJ = "অ্যাসপেক্ট রেশিও লক";
-    public static final String Kh5JpCl = "গ্রেডিয়েন্ট";
-    public static final String wcazPKFoT = "লিনিয়ার";
-    public static final String fj6lJKQ = "রেডিয়াল";
-    public static final String nldcZ = "অ্যাঙ্গেল";
-    public static final String SEijLnmp = "সেন্টার X";
-    public static final String eWAvqcxt8 = "সেন্টার Y";
-    public static final String Gq03adhQz = "শুরু";
-    public static final String oeUUG = "শেষ";
-    public static final String l4kDbf2Yf = "গ্রেডিয়েন্ট শুরু";
-    public static final String ykdJZaf9L = "গ্রেডিয়েন্ট শেষ";
-    public static final String BAutgQ1 = "কালার অদলবদল";
-    public static final String s9nJrm = "গ্রেডিয়েন্ট চালু আছে (অ্যাডজাস্ট) — বন্ধ থাকলে এই রঙ দেখা যায়";
-    public static final String igWi8J = "কম্পের সাইজ করুন";
-    public static final String qLCGT = "কম্পোজিশনের সমান সাইজ";
-    public static final String rNdqki = "ভেক্টর";
-    public static final String p6neFw = "ভেক্টর লেয়ার";
-    public static final String MJccBRGxk = "পাথ";
-    public static final String IFTc1ZGJ = "ড্র";
-    public static final String xi6mp = "পাথ";
-    public static final String hGdTRFb = "পয়েন্ট প্যারেন্ট";
-    public static final String AsuoQS5 = "এখানে নাল তৈরি করুন";
-    public static final String tThc63z = "সব পয়েন্টের জন্য নাল তৈরি করুন";
-    public static final String Oy4LmH = "প্যারেন্ট করুন";
-    public static final String gtauzr = "আনপ্যারেন্ট";
-    public static final String l4Hvmml8 = "এই কন্টেইনারে কোনো নাল নেই";
-    public static final String bgTuWPUhH = "আরও";
-    public static final String YUYLup = "প্রিভিউ";
-    public static final String wcOHhm = "প্রিভিউ চালু · সম্পাদনা বন্ধ আছে";
-    public static final String xnEwz9hVh = "টেপার";
-    public static final String HgK5Vl6 = "টেপার শুরু";
-    public static final String qb1PpZK = "টেপার শেষ";
-    public static final String TxycDRdE = "টেপার ইজ";
-    public static final String gMsaley1b = "সরাতে সোয়াইপ করুন";
-    public static final String yTQFys = "পেন";
-    public static final String tn9In = "সিলেক্ট";
-    public static final String hjjDEj = "স্মুথ";
-    public static final String iAExh = "কর্নার";
-    public static final String FUVvZxWGi = "ফ্রি";
-    public static final String EyEjhLpAO = "মুছুন";
-    public static final String b1UBBNLYI = "আগের পয়েন্ট";
-    public static final String lV2pJ5 = "পরের পয়েন্ট";
-    public static final String wbZUL = "নতুন পাথ";
-    public static final String EwlRESHx = "বন্ধ পাথ";
-    public static final String VFUyC7YF = "স্ন্যাপ";
-    public static final String gW0ZUbm = "সম্পন্ন";
-    public static final String c2PS2zw = "ইভেন-অড হোল";
-    public static final String Kl9Om7Ysr = "আঙুল: ট্যাপ = কোণ · ড্র্যাগ = বক্ররেখা · রেখায় ট্যাপ = পয়েন্ট যোগ";
-    public static final String Yr06rg = "আঙুল: পয়েন্ট ও হ্যান্ডেল ড্র্যাগ · রেখায় ট্যাপ = পয়েন্ট যোগ";
-    public static final String Q8vCfWq2 = "ট্যাপ";
-    public static final String TFGZk = "ধরে রাখুন";
-    public static final String PXcH4bbo = "সোয়াইপ";
-    public static final String b043z = "ছাড়তে আঙুল তুলুন";
-    public static final String aAWX8Fpzo = "ধরে রাখুন…";
-    public static final String NSe0qPs3 = "ড্র্যাগ হচ্ছে";
-    public static final String z0RjZJX = "কোণ যোগ";
-    public static final String HWwJL = "কার্ভ যোগ";
-    public static final String h3AhcO61 = "সিলেক্ট";
-    public static final String Li6kv4 = "ডিসিলেক্ট";
-    public static final String fUZep = "পাথ বন্ধ করুন";
-    public static final String QIEm9345 = "পয়েন্ট সরান";
-    public static final String AUtMIa = "হ্যান্ডেল সরান";
-    public static final String f83ILs3 = "রেখায় পয়েন্ট যোগ";
-    public static final String M3c5f = "মাঝখানে পয়েন্ট যোগ";
-    public static final String qVUD4pxU = "যোগ করে ড্র্যাগ";
-    public static final String UVOsn2il = "প্রথম পয়েন্ট";
-    public static final String oBEEshgjQ = "ইন হ্যান্ডেল";
-    public static final String UZU7M0Kz = "আউট হ্যান্ডেল";
-    public static final String jcTOC = "রেখায়";
-    public static final String ju4Uf6de = "রেখার মাঝে";
-    public static final String knc4Xfd = "স্ট্রোক";
-    public static final String e2Vg6c = "ট্রিম পাথ";
-    public static final String VpEmFpT = "ক্যাপ";
-    public static final String TB40kuC = "জয়েন";
-    public static final String d5ICYTRg = "ড্যাশ";
-    public static final String fA64O3 = "গ্যাপ";
-    public static final String Txec8rBhB = "ড্যাশ অফসেট";
-    public static final String I5TTIx = "শুরু";
-    public static final String kNzuZTi = "শেষ";
-    public static final String EScMMx8 = "অফসেট";
-    public static final String O8bTd5m = "বাট";
-    public static final String ze6Fba = "রাউন্ড";
-    public static final String xJvHhvtyl = "স্কয়ার";
-    public static final String siPoiO5Oc = "মাইটার";
-    public static final String QhCrI = "রাউন্ড";
-    public static final String G8oeKjbx = "বেভেল";
-    public static final String mYDcoeFTo = "মাস্ক";
-    public static final String PYxtPZ = "মাস্ক";
-    public static final String k3arClo = "ফেদার";
-    public static final String p8uHFfBP = "আয়তক্ষেত্র";
-    public static final String BEo3CeU = "উপবৃত্ত";
-    public static final String HsstD2K = "পেন";
-    public static final String IhgDfIcZE = "এখনও কোনো মাস্ক নেই। লেয়ারটি কোনো শেপে কাটতে একটি যোগ করুন।";
-    public static final String VV7AWSP = "আগে একটি মাস্ক যোগ করুন বা বাছুন।";
-    public static final String v6y7L = "মোড";
-    public static final String Z4ztLr = "উল্টানো";
-    public static final String pL8Qp2 = "মাস্ক মুছুন";
-    public static final String HtqhYjc = "মাস্ক ডুপ্লিকেট";
-    public static final String RwOQt7 = "ফেদার";
-    public static final String ZBeCWe1ka = "মাস্ক ওপাসিটি";
-    public static final String eoApm = "এক্সপ্যানশন";
-    public static final String nW0wwj = "রোটো";
-    public static final String H46R4CHOz = "রোটো ব্রাশ";
-    public static final String CCFXPF0 = "রোটো ব্রাশ শুরু";
-    public static final String K0MjLsSnP = "অবজেক্টের উপর সবুজ রঙে আঁকুন। কোনো অংশ বাদ দিতে ব্যাকগ্রাউন্ডে বদলে লাল রঙে আঁকুন।";
-    public static final String eBzj9N = "অবজেক্ট";
-    public static final String ijnPjP = "ব্যাকগ্রাউন্ড";
-    public static final String ckTbiE = "ব্রাশ";
-    public static final String WYmajH = "পুরো ক্লিপ ট্র্যাক";
-    public static final String V7phbl = "অন্য ফ্রেম আপডেট";
-    public static final String qJTKy = "বাতিল";
-    public static final String dXMxY = "স্ট্রোক আনডু";
-    public static final String OAI0V4 = "অবজেক্ট মডেল লোড হচ্ছে…";
-    public static final String QVEUB = "অবজেক্ট খোঁজা হচ্ছে…";
-    public static final String IALHzKX = "সেভ হচ্ছে…";
-    public static final String ShT7yzZT5 = "রোটো ব্রাশ ভিডিও লেয়ারে কাজ করে।";
-    public static final String ZlL054B = "এই ক্লিপে রোটো ব্রাশ ব্যবহার করতে স্টেবিলাইজার বন্ধ করুন।";
-    public static final String nK3JlSVix = "রোটো ব্রাশের জন্য এই ক্লিপ ডিকোড করা যায় না।";
-    public static final String BIjaL = "রোটো ব্রাশ ব্যর্থ হয়েছে। আবার চেষ্টা করুন।";
-    public static final String hulq3 = "ট্র্যাকিংয়ের পর স্ট্রোক বদলেছে — অন্য ফ্রেম আপডেট করুন।";
-    public static final String poCzwR = "প্রতিটি ফ্রেম আপ টু ডেট।";
-    public static final String mu5TVBP6 = "এজ";
-    public static final String H0meak = "স্মুথ";
-    public static final String uSL9nwcI = "অবজেক্ট মডেল পাওয়া যাচ্ছে না — শুধু রঙ ও এজ ব্যবহার হচ্ছে।";
-    public static final String LdM7Xpp7w = "এটি একটি রোটো ব্রাশ মাস্ক — রোটো ট্যাবে এটি রং করুন।";
-    public static final String ZLvIgRiFz = "রোটো ট্র্যাকিং রেঞ্জ";
-    public static final String vc6Poe = "বেস ফ্রেম";
-    public static final String btfjPLm = "সংশোধন";
-    public static final String y4idVZE = "আগের ফ্রেম";
-    public static final String yqUWcfZwO = "পরের ফ্রেম";
-    public static final String FpDsn = "ফলাফল দেখান";
-    public static final String fEbMuq = "প্রজেক্ট এক্সপোর্ট";
-    public static final String Thgr2pem = "ভিডিও আউটপুট ফরম্যাট";
-    public static final String HJSUd = "অ্যাসেট প্রস্তুত হচ্ছে...";
-    public static final String SehmFRzp = "ভিডিও কম্প্রেস হচ্ছে...";
-    public static final String C2nVV = "এক্সপোর্টের সময় একটি ত্রুটি হয়েছে।";
-    public static final String miCrDdKTD = "এক্সপোর্ট সম্পন্ন!";
-    public static final String BoG8w = "এডিটরে ফিরুন";
-    public static final String APK7DYvtE = "এক্সপোর্ট প্রিভিউ";
-    public static final String B5Ls0 = "সেভ করার আগে ফলাফল দেখে নিন। এখনও গ্যালারিতে সেভ হয়নি।";
-    public static final String aTnTW = "গ্যালারিতে সেভ";
-    public static final String Dmbos = "বাদ দিন";
-    public static final String S6TGft = "সেভ হচ্ছে...";
-    public static final String V05dejO = "এক্সপোর্ট ব্যর্থ";
-    public static final String oMuHQPV4C = "ডিভাইসের সক্ষমতার সাথে মেলাতে রেজোলিউশন স্বয়ংক্রিয়ভাবে কমানো হয়েছে।";
-    public static final String CIozqj9 = "ভিডিওটি শব্দ ছাড়া সেভ হয়েছে: এই ডিভাইসে অডিও মিক্স করা ব্যর্থ হয়েছে।";
-    public static final String t1JJUv4nR = "এই রেজোলিউশনে পরস্পরের ভেতর দিয়ে যাওয়া কিছু 3D মডেল পুরোনো ক্রমে আঁকা হয়েছে (মেমরি যথেষ্ট নয়)। সেগুলো একে অপরের ভেতর দিয়ে দেখাতে কম রেজোলিউশন বেছে নিন।";
-    public static final String wJeV5k = "একটি অজানা ত্রুটি হয়েছে।";
-    public static final String Xp7Kvkm = "আনুমানিক ফাইল সাইজ";
-    public static final String djPnsU3 = "এই ফোনে মেমরি কম — 720p-এর বেশি এক্সপোর্ট ব্যর্থ হতে পারে। তবু চেষ্টা করতে পারেন।";
-    public static final String y8D34pUs = "আনুমানিক এক্সপোর্ট সময়";
-    public static final String zx489t = "এই ফোনে এই প্রজেক্টের শেষ এক্সপোর্টের ভিত্তিতে।";
-    public static final String EKl9N = "স্বয়ংক্রিয়";
-    public static final String j2qnGGAf = "কম";
-    public static final String RAhG6CWS4 = "মাঝারি";
-    public static final String RZJhYR7 = "উচ্চ";
-    public static final String Qu9x6R = "সর্বোচ্চ";
-    public static final String D07Uk = "কাস্টম";
-    public static final String AYxwr = "ফ্রেম ক্যাপচার (PNG)";
-    public static final String aT7aq4 = "ফ্রেম ক্যাপচার হচ্ছে...";
-    public static final String WoybGk9p = "ক্যাপচার প্রিভিউ";
-    public static final String NhfFKqPFY = "মিডিয়া যোগ";
-    public static final String MaUFXo = "প্রজেক্টে যোগ করুন";
-    public static final String zNSx0E = "ফটো";
-    public static final String xsHoDzb = "ভিডিও";
-    public static final String mmPzE = "অডিও";
-    public static final String vHLkArS = "অডিও বা শিল্পী খুঁজুন";
-    public static final String cV2DUrIoi = "মেলে এমন কোনো অডিও নেই।";
-    public static final String wk4qPw = "মিডিয়া অ্যাক্সেস চাওয়া হচ্ছে…";
-    public static final String gpEBf = "লোড হচ্ছে…";
-    public static final String w2Xonsy = "অ্যাপের ভেতরে আপনার গ্যালারি দেখাতে মিডিয়া অ্যাক্সেস দরকার।";
-    public static final String j1K5669 = "সেটিংস খুলুন";
-    public static final String U0nEpVm = "ফাইল ম্যানেজার খুলুন";
-    public static final String Oibdn4l = "ডিভাইস থেকে বাছুন";
-    public static final String TRGYnCml = "ফটো ও ভিডিও Android-এর নিজস্ব পিকার দিয়ে বাছা হয়, তাই Keyflow কখনও আপনার পুরো গ্যালারির অ্যাক্সেস চায় না। প্রিভিউ দেখতে সেখানে কোনো আইটেম দীর্ঘক্ষণ চেপে ধরুন। অ্যালবামে ফোল্ডারটি নেই? তার বদলে সব ফোল্ডার ব্রাউজ করুন।";
-    public static final String DemLY = "সব ফোল্ডার ব্রাউজ করুন";
-    public static final String hz9TjZ7k = "সব";
-    public static final String Loe3uKY8R = "প্লে";
-    public static final String t7h0Lw72g = "পজ";
-    public static final String o0ZUlGl = "ফন্ট সমর্থিত নয় (.ttf / .otf)";
-    public static final String AvJzZCRf = "মিডিয়া ফরম্যাট সমর্থিত নয়";
-    public static final String uAs0Syy = "আগে কপি করার জন্য একটি লেয়ার সিলেক্ট করুন";
-    public static final String TNCMbByD = "আগে একটি লেয়ার কপি করুন";
-    public static final String rI6N8J7d = "আগে গ্রুপ করার জন্য একটি লেয়ার সিলেক্ট করুন";
-    public static final String bvnWFGXfW = "ইজিং এডিট করতে অন্তত 2টি কীফ্রেম লাগবে";
-    public static final String iRWUz = "মিডিয়া ইম্পোর্ট ব্যর্থ হয়েছে";
-    public static final String OdyvU546S = "PSD ইম্পোর্ট হয়েছে";
-    public static final String rhEsU5 = "PSD ফাইল: সব ফোল্ডার ব্রাউজ করুন-এ ট্যাপ করুন";
-    public static final String wiWiPZB = "PSB (বড় ডকুমেন্ট) ফাইল সমর্থিত নয়। এটি PSD হিসেবে সেভ করুন।";
-    public static final String mepfe = "শুধু 8-বিট PSD সমর্থিত। এটি প্রতি চ্যানেলে 8 বিটে রূপান্তর করুন।";
-    public static final String DecJq8XA = "শুধু RGB PSD সমর্থিত। কালার মোড RGB-তে বদলান।";
-    public static final String kStmBj4F = "এই PSD ZIP কম্প্রেশন ব্যবহার করে, যা এখনও সমর্থিত নয়।";
-    public static final String u4ojcAg = "এই PSD এই ফোনে ইম্পোর্ট করার জন্য খুব বড়।";
-    public static final String KXtU40e = "এই PSD ফাইলটি নষ্ট অথবা পড়া যায়নি।";
-    public static final String op5Ry = "এই লেয়ার বদলাতে একটি ফটো বা ভিডিও বাছুন";
-    public static final String UU8WC0B = "মিডিয়া রিপ্লেস";
-    public static final String roKxPZAdt = "নতুন মিডিয়া কীভাবে বসবে";
-    public static final String TvTeYHft = "শুধু পজিশন";
-    public static final String NmW8EW = "ফিট";
-    public static final String gz82Bwwv = "স্ট্রেচ";
-    public static final String qHdqMrr = "একই জায়গায়, নতুন মিডিয়ার নিজস্ব সাইজে।";
-    public static final String zp1t5 = "পুরনো মিডিয়ার ফ্রেমের ভেতরে ফিট হয়, অ্যাসপেক্ট রেশিও ঠিক থাকে।";
-    public static final String bIZI8uXQb = "পুরনো মিডিয়ার ফ্রেম ঠিক ভরে দেয়। চ্যাপ্টা দেখাতে পারে।";
-    public static final String eO26j = "একাধিক ফাইল যোগ করার সময়";
-    public static final String zDGiPpt7 = "একটির পর একটি";
-    public static final String xx8Cl = "সব একসাথে";
-    public static final String J3JFmSR7 = "প্রতিটি ফাইল আগেরটি যেখানে শেষ হয় সেখান থেকে শুরু হয়।";
-    public static final String q0e8Yff = "প্রতিটি ফাইল প্লেহেড থেকে শুরু হয়, লেয়ার আকারে স্ট্যাক হয়ে।";
-    public static final String UpcHuSs = "স্প্লিট করতে প্লেহেড লেয়ারের ভেতরে রাখুন";
-    public static final String z2zRmbNAd = "স্ক্রিন থেকে রঙ বাছা যায়নি";
-    public static final String v8Q242F = "অ্যাপটি হঠাৎ বন্ধ হয়ে গেছে";
-    public static final String EvVuT9FBt = "কী ভুল হয়েছিল তার একটি রিপোর্ট এই ডিভাইসে সেভ করা হয়েছে। এটি পাঠানোই এই বাগ ঠিক করার একমাত্র উপায় — এতে শুধু ত্রুটি ও আপনার ডিভাইসের মডেল আছে, আপনার প্রজেক্টের কিছুই নেই।";
-    public static final String pOZQrrMu5 = "রিপোর্ট পাঠান";
-    public static final String p0xGmRFX9 = "এখন নয়";
-    public static final String q6xC4q = "Keyflow ক্র্যাশ রিপোর্ট";
-    public static final String BzHJ2 = "এই প্রজেক্টে এখনও এক্সপোর্ট করার মতো কোনো লেয়ার নেই।";
-    public static final String QENyu4 = "এই প্রজেক্টে রেন্ডার করার মতো সময়কাল নেই — আগে কোনো লেয়ারকে কিছুটা দৈর্ঘ্য দিন।";
-    public static final String iC97vg = "প্রজেক্টটি পড়া যায়নি। একবার এডিটরে খুলুন, তারপর আবার এক্সপোর্ট করুন।";
-    public static final String dmwLG9iQp = "ভিডিও রেন্ডার করার সময় মেমরি শেষ হয়ে গেছে। কম রেজোলিউশন চেষ্টা করুন, অথবা প্রজেক্টের ছোট একটি অংশ এক্সপোর্ট করুন।";
-    public static final String zXAtVx4u = "এই ভিডিও রেন্ডার করার জন্য যথেষ্ট খালি স্টোরেজ নেই। কিছু জায়গা খালি করে আবার চেষ্টা করুন।";
-    public static final String n5IxHaO = "এই ডিভাইসের ভিডিও এনকোডার এক্সপোর্টটি গ্রহণ করেনি। কম রেজোলিউশন বা ফ্রেম রেট চেষ্টা করুন।";
-    public static final String r9phQ = "রেন্ডার করা ভিডিওটি আর পাওয়া যাচ্ছে না। অনুগ্রহ করে আবার এক্সপোর্ট করুন।";
-    public static final String bAEcY = "গ্যালারিতে সেভ করা যায়নি। আপনার রেন্ডার করা ফাইলটি আবার চেষ্টার জন্য রাখা আছে। খালি স্টোরেজ দেখুন এবং চাইলে স্টোরেজ অ্যাক্সেস দিন, তারপর আবার সেভ করুন।";
-    public static final String Wdbqe = "এই ডিভাইসে GPU প্রিভিউ পাওয়া যাচ্ছে না — তার বদলে বেসিক প্রিভিউ দেখানো হচ্ছে।";
-    public static final String JPg2Z1L = "মার্কারের নাম";
-    public static final String mCGmCRW = "মার্কারের নাম";
-    public static final String IS9v1DpN = "এক্সপ্রেশন নাম দিয়ে এই মার্কার ধরতে পারে: marker.key(\"name\")";
-    public static final String gkW2pCA = "অ্যাপ";
-    public static final String DlTIRa = "এই ডিভাইস";
-    public static final String I3k2M3 = "সাহায্য";
-    public static final String h7yR2 = "ভাষা";
-    public static final String v2bbm = "ফোনের ভাষা ব্যবহার করুন";
-    public static final String eK9rF7 = "তৈরি";
-    public static final String f96LEpA = "মডেল";
+    public static final String EaMcrDf = "爬ｮ爬｡爰・ｦｲ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・;
+    public static final String jjkMY231E = "3D 爬游ｧ・ｦ歩ｧ財ｦｸ爬・;
+    public static final String rryIyb = "爬游ｧ・ｦ歩ｧ財ｦｸ爬・;
+    public static final String Zy8sLeM = "爬｡爬ｿ爬ｫ爬ｲ爰財ｦ・;
+    public static final String KZQH4xdDe = "爬ｬ爰金ｦｲ爰財ｦ｡";
+    public static final String zPZt4ZDH = "爬・ｦ游ｦｾ爬ｲ爬ｿ爬・;
+    public static final String A18VK = "爬・ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬・ｦｨ";
+    public static final String E9Jdjt = "爬ｬ爰・ｦｭ爰・ｦｲ";
+    public static final String ISKYepzJ = "爬鐘ｦ・爬游ｧ・ｦ歩ｧ財ｦｸ爬游ｧ・ｦｰ 爬歩ｧ金ｦｨ爰・爬・ｦ霞ｦ游ｦｲ爬ｾ爬・ｦｨ 爬ｨ爰・ｦ・･､ 爬・ｦ霞ｦ游ｦｲ爬ｾ爬・ｦｨ爬ｸ爬ｹ 爬・ｦ歩ｧ財ｦｷ爬ｰ 爬ｨ爬ｾ 爬ｲ爰・ｦ籾ｦｾ 爬ｪ爬ｰ爰財ｦｯ爬ｨ爰財ｦ､ 爬ｶ爰・ｦｷ 爬ｦ爰・ｦｶ爰財ｦｯ爬ｮ爬ｾ爬ｨ 爬游ｧ・ｦ歩ｧ財ｦｸ爬游ｦ游ｦｿ 爬･爬ｾ爬歩ｦｬ爰・･､";
+    public static final String ZvcCxQJ = "爬ｮ爰財ｦｯ爬ｾ爬游ｧ・ｦｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ 爬游ｧ財ｦｯ爬ｾ爬ｬ爰・爬ｸ爬ｾ爬ｮ爬ｨ爰・ｦｰ, 爬ｪ爬ｾ爬ｶ爰・ｦｰ 爬・爬ｪ爰・ｦ巵ｦｨ爰・ｦｰ 爬ｰ爬・爬爬ｿ爬・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String JYMJURE = "爬巵ｦｬ爬ｿ";
+    public static final String qoO48dx = "爬鐘ｦ・爬巵ｦｬ爬ｿ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String cj4w5rcop = "爬巵ｦｬ爬ｿ 爬ｬ爬ｾ爬巵ｦｾ爬ｰ 爬・ｦ伶ｧ・爬ｰ爬吭ｧ・ｦｰ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ 爬ｬ爬ｨ爰財ｦｧ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String rHZZw = "爬・ｦ歩ｧ財ｦｷ爬ｰ";
+    public static final String H1QG77gck = "GPU 3D 爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ爬ｿ爬・爬ｶ爰・ｦｷ 爬歩ｦｰ爬､爰・爬ｪ爬ｾ爬ｰ爰・ｦｨ爬ｿ爭､ 爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ, 爬・ｦ･爬ｬ爬ｾ 爬歩ｦｮ 爬ｰ爰・ｦ憫ｧ金ｦｲ爬ｿ爬霞ｦｶ爬ｨ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ爭､";
+    public static final String ywkS2 = "GPU 爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・爬ｬ爬ｨ爰財ｦｧ 爬ｹ爬ｯ爬ｼ爰・爬伶ｧ・ｦ巵ｧ・ 爬､爬ｾ爬・3D 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｲ爰≒ｦ歩ｦｾ爬ｨ爰・爬・ｦ巵ｧ・･､ 爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爬､爰・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｦ游ｦｿ 爬・ｦｬ爬ｾ爬ｰ 爬籾ｧ≒ｦｲ爰≒ｦｨ爭､";
+    public static final String b8aw51l = "爬鐘ｦｰ 爬ｨ爬ｿ爬壟ｧ・ｦｰ 爬ｸ爬ｬ爬歩ｦｿ爬巵ｧ・;
+    public static final String OgsYTs = "3D 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬ｨ爬ｷ爰財ｦ・爬・ｦ･爬ｬ爬ｾ 爬鐘ｦ､爰・爬ｭ爰≒ｦｲ 爬憫ｧ財ｦｯ爬ｾ爬ｮ爬ｿ爬､爬ｿ 爬・ｦ巵ｧ・･､";
+    public static final String Q6NpCu = "爬鐘ｦ・爬ｮ爬｡爰・ｦｲ 爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・ｦｰ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬ｨ爬ｿ爬ｰ爬ｾ爬ｪ爬､爰財ｦ､爬ｾ 爬ｸ爰爬ｮ爬ｾ 爬巵ｦｾ爬｡爬ｼ爬ｿ爬ｯ爬ｼ爰・爬伶ｧ・ｦ巵ｧ・･､";
+    public static final String bIrYQZnc = "爬鐘ｦ・爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｯ爬･爰・ｦｷ爰財ｦ・爬内ｦｯ爬ｼ爬ｾ爬ｰ爰財ｦ歩ｦｿ爬・爬ｮ爰・ｦｮ爬ｰ爬ｿ 爬ｨ爰・ｦ・･､ 爬巵ｧ金ｦ・爬ｮ爬｡爰・ｦｲ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ 爬ｬ爬ｾ 爬・ｦｨ爰財ｦｯ 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｬ爬ｨ爰財ｦｧ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String QEqajtNvz = "爬鐘ｦ・爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬鐘ｦ歩ｦ游ｦｿ 爬・ｦｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､ 爬ｫ爬ｿ爬壟ｦｾ爬ｰ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰・･､ 爬ｪ爬ｲ爬ｿ爬伶ｦｨ 爬ｫ爰・ｦｸ 爬鐘ｦｬ爬・PNG, JPEG, WebP, BMP 爬ｬ爬ｾ TGA 爬游ｧ・ｦ歩ｧ財ｦｸ爬壟ｦｾ爬ｰ爬ｸ爬ｹ GLB, glTF (ZIP), VRM, OBJ (MTL 爬ｸ爬ｹ ZIP), STL 爬ｬ爬ｾ PLY 爬・ｦｮ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String aAVitH = "Draco-爬歩ｦｮ爰財ｦｪ爰財ｦｰ爰・ｦｸ爬｡ 爬ｮ爬｡爰・ｦｲ 爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､ 爬ｨ爬ｯ爬ｼ爭､ 爬・ｦｨ爬歩ｦｮ爰財ｦｪ爰財ｦｰ爰・ｦｸ爬｡ GLB 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String nEZWLFa = "爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬ｪ爰財ｦｰ爬ｯ爬ｼ爰金ｦ憫ｦｨ爰爬ｯ爬ｼ 爬鐘ｦ歩ｦ游ｦｿ 爬ｫ爬ｾ爬・ｦｲ (爬ｮ爰財ｦｯ爬ｾ爬游ｧ・ｦｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ, 爬游ｧ・ｦ歩ｧ財ｦｸ爬壟ｦｾ爬ｰ 爬ｬ爬ｾ 爬ｬ爬ｾ爬ｫ爬ｾ爬ｰ) 爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬ｮ爬｡爰・ｦｲ 爬・爬､爬ｾ爬ｰ 爬ｸ爬ｬ 爬ｫ爬ｾ爬・ｦｲ 爬鐘ｦ歩ｦ游ｦｿ ZIP-爬・爬鐘ｦ歩ｦｸ爬ｾ爬･爰・爬ｰ爬ｾ爬籾ｧ≒ｦｨ爭､";
+    public static final String v3ytl = "爬鐘ｦ・ZIP-爬・爬・ｦｨ爬ｿ爬ｰ爬ｾ爬ｪ爬ｦ 爬ｪ爬ｾ爬･ 爬・ｦ巵ｧ・爬・ｦ･爬ｬ爬ｾ 爬鐘ｦ歩ｧ財ｦｸ爬游ｧ財ｦｰ爬ｾ爬歩ｦｶ爬ｨ爰・ｦｰ 爬ｸ爰爬ｮ爬ｾ 爬巵ｦｾ爬｡爬ｼ爬ｿ爬ｯ爬ｼ爰・爬伶ｧ・ｦ巵ｧ・･､";
+    public static final String TgaWQ = "ZIP-爬・爬爬ｿ爬・爬鐘ｦ歩ｦ游ｦｿ 爬ｮ爬｡爰・ｦｲ 爬ｫ爬ｾ爬・ｦｲ (OBJ, glTF, GLB, VRM, STL 爬ｬ爬ｾ PLY) 爬･爬ｾ爬歩ｦ､爰・爬ｹ爬ｬ爰・･､";
+    public static final String g3Qmkc9 = "爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬游ｧ・ｦ歩ｧ財ｦｸ爬壟ｦｾ爬ｰ 爬｡爬ｿ爬歩ｧ金ｦ｡ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ (PNG, JPEG, WebP, BMP 爬ｬ爬ｾ TGA)爭､";
+    public static final String WEXH8 = "3D 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬ｪ爬｡爬ｼ爬ｾ 爬ｬ爬ｾ 爬ｸ爰・ｦｭ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String OpqCGLpaz = "3D 爬ｮ爬｡爰・ｦｲ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬鐘ｦ・爬ｪ爰財ｦｲ爰財ｦｯ爬ｾ爬游ｦｫ爬ｰ爰財ｦｮ爰・爬鐘ｦ籾ｦｨ爬・爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ 爬ｨ爬ｾ爭､";
+    public static final String WNWt17i = "爬鐘ｦ・爬ｮ爬｡爰・ｦｲ爰・爬ｰ爬ｿ爬・ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬ｬ爬ｾ 爬ｮ爬ｰ爰財ｦｫ 爬游ｦｾ爬ｰ爰財ｦ伶ｧ・ｦ・爬・ｦ巵ｧ・･､ 爬鐘ｦ游ｦｿ 爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｪ爰金ｦ憫ｧ・爬ｶ爰≒ｦｰ爰・爬ｹ爬ｯ爬ｼ: 爬歩ｧ財ｦｲ爬ｿ爬ｪ 爬壟ｦｾ爬ｲ爬ｾ爬ｨ 爬ｬ爬ｾ 3D 爬鐘ｦ｡爬ｿ爬游ｧ・爬ｪ爰金ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String hI1BdXh = "爬・ｦｲ爬ｾ爬ｦ爬ｾ OBJ 爬ｶ爰≒ｦｧ爰・爬憫ｧ財ｦｯ爬ｾ爬ｮ爬ｿ爬､爬ｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爰・･､ 爬ｮ爰財ｦｯ爬ｾ爬游ｧ・ｦｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ 爬・爬游ｧ・ｦ歩ｧ財ｦｸ爬壟ｦｾ爬ｰ 爬ｸ爬ｹ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬､爰・ZIP 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String mTwSo6MX3 = "OBJ 爬ｮ爰財ｦｯ爬ｾ爬游ｧ・ｦｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ 爬・ｦｨ爰≒ｦｮ爬ｾ爬ｨ爬ｿ爬歩ｦｭ爬ｾ爬ｬ爰・爬ｮ爰・ｦ游ｦｾ爬ｲ爬ｿ爬・爬ｰ爬ｾ爬ｫ爬ｨ爰・ｦｸ 爬ｮ爰財ｦｯ爬ｾ爬游ｧ・ｦｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ爰・爬ｰ爰もｦｪ爬ｾ爬ｨ爰財ｦ､爬ｰ爬ｿ爬､ 爬ｹ爬ｯ爬ｼ爭､";
+    public static final String IBQujCqNK = "爬歩ｦｿ爬巵ｧ・MTL 爬ｮ爰財ｦｯ爬ｾ爬ｪ 爬ｬ爬ｾ 爬・ｦｪ爬ｶ爬ｨ 爬・ｦｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､, 爬､爬ｾ爬・爬ｬ爬ｾ爬ｦ 爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
+    public static final String LukGpD = "爬鐘ｦ・PLY-爬､爰・爬霞ｦｲ爰財ｦｲ爰・ｦ・爬歩ｦｰ爬ｾ 爬游ｧ・ｦ歩ｧ財ｦｸ爬壟ｦｾ爬ｰ 爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ, 爬､爬ｾ爬・爬ｬ爬ｾ爬ｦ 爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､ 爬ｸ爰・ｦ游ｦｿ 爬ｸ爬ｹ 爬鐘ｦ歩ｦ游ｦｿ ZIP 爬・ｦｮ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String Cv9s9ayQ = "爬｡爰・ｦ｡ 爬ｫ爰財ｦｰ爰・ｦｮ 爬ｶ爬ｨ爬ｾ爬歩ｧ財ｦ､ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String Qaj6kQjxm = "爬ｪ爰≒ｦｰ爰・爬ｸ爰金ｦｰ爰財ｦｸ 爬ｭ爬ｿ爬｡爬ｿ爬・爬ｸ爰財ｦ歩ｧ財ｦｯ爬ｾ爬ｨ 爬歩ｦｰ爰・爬ｪ爰≒ｦｨ爬ｰ爬ｾ爬ｬ爰・ｦ､爰財ｦ､/爬ｫ爰財ｦｰ爬ｿ爬・爬ｫ爰財ｦｰ爰・ｦｮ 爬籾ｧ≒ｦ≒ｦ憫ｧ・爬ｬ爰・ｦｰ 爬歩ｦｰ爰・･､ 爬ｸ爰金ｦｰ爰財ｦｸ爰・ｦｰ 爬ｸ爬ｮ爬ｯ爬ｼ 爬ｨ爬ｿ爬壟ｧ・爬ｦ爰・ｦ籾ｦｾ爬ｨ爰・爬ｹ爬ｯ爬ｼ爭､ 爬・ｦ壟ｧ財ｦ巵ｦｾ爬歩ｧ・ｦ､ 爬ｸ爰財ｦ･爬ｿ爬ｰ 爬巵ｦｬ爬ｿ爬・爬壟ｦｿ爬ｹ爰財ｦｨ爬ｿ爬､ 爬ｹ爬､爰・爬ｪ爬ｾ爬ｰ爰・ 爬游ｦｾ爬・ｦｮ爬ｿ爬・爬ｬ爬ｦ爬ｲ爬ｾ爬ｯ爬ｼ 爬ｨ爬ｾ爭､";
+    public static final String cuyukJgsw = "爬歩ｦ｡爬ｼ爬ｾ";
+    public static final String wq7KCH8 = "爬ｸ爬ｾ爬ｧ爬ｾ爬ｰ爬｣";
+    public static final String KjEUYn = "爬ｸ爬もｦｬ爰・ｦｦ爬ｨ爬ｶ爰爬ｲ";
+    public static final String ZgcfN = "爬ｸ爰金ｦｰ爰財ｦｸ 爬ｫ爰財ｦｰ爰・ｦｮ 爬ｸ爰財ｦ歩ｧ財ｦｯ爬ｾ爬ｨ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬ｫ爬ｾ爬・ｦｲ 爬ｬ爬ｾ 爬｡爬ｿ爬歩ｧ金ｦ｡爬ｾ爬ｰ 爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｨ爬ｾ爬・爬ｯ爰・ｦ､爰・爬ｪ爬ｾ爬ｰ爰・･､";
+    public static final String N2oP35c = "Tsuki";
+    public static final String oBrRiE0vj = "爬ｬ爬ｾ爬､爬ｿ爬ｲ";
+    public static final String Oniv55y = "爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String IeSHm = "爬ｬ爬ｨ爰財ｦｧ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String IiCqZky = "爬ｪ爰・ｦ巵ｦｨ爰・;
+    public static final String hRkZy9y4 = "爬ｸ爰・ｦｭ";
+    public static final String Gtg6c = "爬ｰ爬ｿ爬ｨ爰・ｦｮ";
+    public static final String IuQVpu28a = "爬｡爰≒ｦｪ爰財ｦｲ爬ｿ爬歩ｧ・ｦ・;
+    public static final String iWnsRg = "爬歩ｦｪ爬ｿ";
+    public static final String l8D8scy7d = "爬ｪ爰・ｦｸ爰財ｦ・;
+    public static final String P4R6v = "爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String q1hLB4 = "爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・;
+    public static final String oqUbWdr = "爬ｨ爰・ｦ・;
+    public static final String mkerS = "爬ｸ爰・ｦ游ｦｿ爬もｦｸ";
+    public static final String Ah6rduia = "爬・ｦｪ爬ｶ爬ｨ";
+    public static final String u1FG3qB = "爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ";
+    public static final String tPiw8 = "爬ｨ爬､爰≒ｦｨ 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・;
+    public static final String TDDkpbJnh = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬ｨ爬ｾ爬ｮ";
+    public static final String SdXBdlhcv = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｰ爬ｿ爬ｨ爰・ｦｮ";
+    public static final String U1vIYi = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String p18l1 = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬・爬鐘ｦｰ 爬ｸ爬ｬ 爬歩ｦｿ爬巵ｧ・爬鐘ｦ・爬ｫ爰金ｦｨ 爬･爰・ｦ歩ｧ・爬ｮ爰≒ｦ巵ｧ・爬ｯ爬ｾ爬ｬ爰・･､ 爬鐘ｦ游ｦｿ 爬・ｦｰ 爬ｫ爰・ｦｰ爬ｾ爬ｨ爰・爬ｯ爬ｾ爬ｬ爰・爬ｨ爬ｾ爭､";
+    public static final String LUtSgM = "爬鐘ｦ・爬ｨ爬ｾ爬ｮ爰・爬・ｦｰ爰・ｦ歩ｦ游ｦｿ 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬・ｦ巵ｧ・;
+    public static final String kcpmEQ = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String m4bYvCvjS = "爬・ｧ財ｦｯ爬ｾ爬ｸ爬ｪ爰・ｦ歩ｧ財ｦ・爬ｰ爰・ｦｶ爬ｿ爬・;
+    public static final String fhnNz6 = "爬歩ｦｾ爬ｸ爰財ｦ游ｦｮ";
+    public static final String bvXUS = "爬ｫ爰財ｦｰ爰・ｦｮ 爬ｰ爰・ｦ・(FPS)";
+    public static final String HB8Lld = "爬歩ｧ財ｦｯ爬ｾ爬ｨ爬ｭ爬ｾ爬ｸ";
+    public static final String WTB4YtcMm = "爬ｮ爬ｾ爬ｨ 爬・FPS";
+    public static final String pkDLI9 = "爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬内ｦｯ爬ｼ爬ｾ爬ｰ爰財ｦ歩ｦｬ爰・ｦ樅ｧ財ｦ・;
+    public static final String cOscr = "爬歩ｧ金ｦｨ爰・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｨ爰・ｦ・;
+    public static final String EqMcJppq = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｫ爬ｾ爬・ｦｲ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・;
+    public static final String ntIBe = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｫ爬ｾ爬・ｦｲ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・;
+    public static final String hlInMcT9v = "Discord-爬・爬・ｦｪ爬ｲ爰金ｦ｡爰・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｬ爰・ｦｶ爬ｿ 爬ｬ爬｡爬ｼ爭､ 爬鐘ｦ游ｦｿ 爬ｸ爰・ｦｭ 爬歩ｦｰ爰・Google Drive 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬ｪ爬ｾ爬爬ｾ爬ｨ爭､";
+    public static final String FDUUqOx = "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ爬ｸ爬ｹ";
+    public static final String njk9p = "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬伶ｧ≒ｦｲ爰金ｦｰ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬･爬ｾ爬歩ｦｬ爰・ 爬歩ｦｿ爬ｨ爰財ｦ､爰・爬ｭ爬ｿ爬｡爬ｿ爬・ 爬巵ｦｬ爬ｿ 爬・爬・ｦ｡爬ｿ爬・爬･爬ｾ爬歩ｦｬ爰・爬ｨ爬ｾ爭､";
+    public static final String ybHySMqe = "爬ｪ爰財ｦｯ爬ｾ爬歩ｧ・ｦ・爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String yNIvh7A = "爬ｶ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String aiTr9M = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｬ爰財ｦｯ爬ｰ爰財ｦ･";
+    public static final String wlyTGo = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｪ爬｡爬ｼ爬ｾ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String TPBS1O = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・ｦｰ 爬霞ｧ錫ｦｸ";
+    public static final String y3OWt = "爬内ｦ游ｦｿ Tsuki 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｨ爬ｯ爬ｼ爭､";
+    public static final String a38pU = "Tsuki-爬鐘ｦｰ 爬ｨ爬､爰≒ｦｨ 爬ｭ爬ｾ爬ｰ爰財ｦｸ爬ｨ爰・爬､爰謂ｦｰ爬ｿ爭､ 爬・ｦ伶ｧ・爬・ｧ財ｦｯ爬ｾ爬ｪ 爬・ｦｪ爬｡爰・ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String XhH81k9D = "爬ｭ爰・ｦ､爬ｰ爰・ｦｰ 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｦ游ｦｿ 爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String BzgPQ = "爬内ｦ・爬ｫ爬ｾ爬・ｦｲ 爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String JiFoXN1 = "爬内ｦ・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬鐘ｦ・爬ｫ爰金ｦｨ爰・爬ｯ爬･爰・ｦｷ爰財ｦ・爬籾ｦｾ爬ｲ爬ｿ 爬憫ｦｾ爬ｯ爬ｼ爬伶ｦｾ 爬ｨ爰・ｦ・･､";
+    public static final String jLEBeR = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｸ爰・ｦ游ｦｿ爬もｦｸ";
+    public static final String d15MIt = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・;
+    public static final String LhNpRwR = "爬ｮ爰金ｦｶ爬ｨ 爬ｬ爰財ｦｲ爬ｾ爬ｰ";
+    public static final String X9AvorPge = "爬ｪ爰財ｦｯ爬ｾ爬ｰ爰・ｦｨ爰財ｦ・;
+    public static final String wb4yn3 = "爬・ｦｰ爬・;
+    public static final String hpecdqBCZ = "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・;
+    public static final String KFVXOEM = "爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String KWsiwx2xp = "爬ｸ爬ｲ爬ｿ爬｡ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String QcPIEQ = "爬・ｧ財ｦｯ爬ｾ爬｡爬憫ｦｾ爬ｸ爰財ｦ游ｦｮ爰・ｦｨ爰財ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String txjLFkfK = "爬ｶ爰・ｦｪ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String Ia2SOCR = "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ";
+    public static final String kwUGX = "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ";
+    public static final String RWmEqU2p = "爬游ｧ・ｦ歩ｧ財ｦｸ爬・;
+    public static final String hO8gI = "爬ｸ爬ｲ爬ｿ爬｡";
+    public static final String HEa3aGKs = "爬・ｧ財ｦｯ爬ｾ爬｡爬憫ｦｾ爬ｸ爰財ｦ游ｦｮ爰・ｦｨ爰財ｦ・;
+    public static final String kcz1d = "爬ｨ爬ｾ爬ｲ";
+    public static final String OK3eyrL = "爬ｶ爰・ｦｪ";
+    public static final String ufnX8BM = "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ";
+    public static final String mtpd5pOCx = "爬憫ｧ≒ｦｮ (%)";
+    public static final String xzdBJO2 = "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ爬ｰ 爬ｮ爬ｧ爰財ｦｯ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬ｦ爰・ｦ籾ｦ､爰・爬歩ｧ金ｦｨ爰・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 3D 爬ｸ爰≒ｦ・ｦ・爬壟ｦｾ爬ｲ爰・爬歩ｦｰ爰≒ｦｨ";
+    public static final String rCIjswu = "爬ｸ爰財ｦｪ爰・ｦ歩ｦ游ｧ財ｦｰ爬ｾ爬ｮ 爬ｶ爰金ｦｨ爬ｾ爬ｰ 爬憫ｦｨ爰財ｦｯ 爬鐘ｦ歩ｦ游ｦｿ 爬・ｦ｡爬ｿ爬・爬ｬ爬ｾ 爬ｭ爬ｿ爬｡爬ｿ爬・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String F0d4p = "爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬・ｦｫ爰・ｦ歩ｧ財ｦ・3D-爬､爰・爬・ｦ≒ｦ歩ｦｾ 爬ｹ爬ｯ爬ｼ 窶・3D 爬ｸ爰≒ｦ・ｦ・爬壟ｦｾ爬ｲ爰・爬･爬ｾ爬歩ｧ・;
+    public static final String lkzyql3 = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String E9aJG = "爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｯ爰金ｦ・爬歩ｦｰ爬､爰・爬歩ｦｾ爬ｰ爰財ｦｭ爰・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ ﾂｷ 爬ｸ爬ｰ爬ｾ爬､爰・爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ游ｦ游ｦｿ 爬伶ｧ財ｦｰ爬ｿ爬｡爰・ｦｰ 爬ｬ爬ｾ爬・ｦｰ爰・爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・爬歩ｦｰ爰≒ｦｨ";
+    public static final String HlWaGV = "爬鐘ｦ・爬壟ｧ財ｦｯ爬ｾ爬ｨ爰・ｦｲ爰・爬歩ｧ金ｦｨ爰・爬ｫ爬ｾ爬≒ｦ歩ｦｾ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｨ爰・ｦ・窶・爬・ｦｰ爰・ｦ歩ｦ游ｦｿ 爬ｯ爰金ｦ・爬歩ｦｰ爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String gmLuOJAJ = "爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String ChZSH = "爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String iNPZF = "爬ｲ爰・ｦｨ爰財ｦｸ";
+    public static final String cVbEQKrjg = "爬ｭ爬ｿ爬・爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ伶ｧ・ｦｲ (ﾂｰ)";
+    public static final String gbG8eZdA = "爬ｫ爰金ｦ歩ｦｾ爬ｸ";
+    public static final String yz5Liz = "爬｡爰・ｦｪ爬･ 爬・ｦｫ 爬ｫ爬ｿ爬ｲ爰財ｦ｡";
+    public static final String kPbAR = "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬ｫ爰金ｦ歩ｦｾ爬ｸ";
+    public static final String TsMot6ozX = "爬ｫ爰金ｦ歩ｦｾ爬ｸ 爬ｦ爰もｦｰ爬､爰財ｦｬ (px)";
+    public static final String NAGe8g = "爬・ｧ財ｦｯ爬ｾ爬ｪ爬ｾ爬ｰ爬壟ｦｾ爬ｰ (px)";
+    public static final String SvUUO = "爬・ｦ・ｦｰ爬ｿ爬ｸ爰・ｦｰ 爬・ｦ歩ｦｾ爬ｰ";
+    public static final String Cbmg8HJ = "爬ｬ爰・ｦ､爰財ｦ､";
+    public static final String RnXvTp = "爬・ｦ・ｦｰ爬ｿ爬ｸ 爬倨ｧもｦｰ爰財ｦ｣爬ｨ (ﾂｰ)";
+    public static final String x1kkxOVU = "爬ｹ爬ｾ爬・ｦｲ爬ｾ爬・ｦ・爬ｬ爰≒ｦｸ爰財ｦ・(%)";
+    public static final String OmKzJapbx = "爬ｹ爬ｾ爬・ｦｲ爬ｾ爬・ｦ・爬ｸ爰爬ｮ爬ｾ (%)";
+    public static final String yotYfLty = "爬｡爰・ｦｪ爬･ 爬・ｦｫ 爬ｫ爬ｿ爬ｲ爰財ｦ｡ 爬ｶ爰≒ｦｧ爰・3D 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬杳ｦｾ爬ｪ爬ｸ爬ｾ 爬歩ｦｰ爰・;
+    public static final String tfOBee = "3D 爬ｭ爬ｿ爬・;
+    public static final String mQ8Xg = "爬・ｧ財ｦｯ爬ｾ爬歩ｧ財ｦ游ｦｿ爬ｭ 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ";
+    public static final String PuxKoQsCl = "爬歩ｦｾ爬ｸ爰財ｦ游ｦｮ 爬ｭ爬ｿ爬・;
+    public static final String thMT7gh = "爬霞ｦｪ爬ｰ爰・;
+    public static final String eipP52h = "爬ｬ爬ｾ爬ｮ爰・;
+    public static final String E5qKyGe2 = "爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬ｨ爬ｯ爬ｼ";
+    public static final String MlWa5Jurj = "爬歩ｦｾ爬ｸ爰財ｦ游ｦｮ 爬ｭ爬ｿ爬・爬爬ｿ爬・爬歩ｦｰ爰≒ｦｨ";
+    public static final String g190Ew0u = "爬・ｦｨ爰≒ｦｭ爰もｦｮ爬ｿ爬・爬倨ｧ金ｦｰ爬ｾ爬ｨ";
+    public static final String gXJUsmP = "爬霞ｦｲ爰財ｦｲ爬ｮ爰財ｦｬ 爬倨ｧ金ｦｰ爬ｾ爬ｨ";
+    public static final String VE9pta3 = "爬ｦ爰もｦｰ爬､爰財ｦｬ";
+    public static final String wPRFmy = "爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬ｬ爬ｾ爬､爬ｿ爬ｲ";
+    public static final String IxeTUGf = "爬鐘ｦ｡爬ｿ爬・;
+    public static final String KYBRJK = "爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬鐘ｦ｡爬ｿ爬・;
+    public static final String aRYAXi1y = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ・;
+    public static final String WSW6ryj = "爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ";
+    public static final String q6aZsXqMf = "爬ｮ爰≒ｦｭ";
+    public static final String OB3W7R = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・;
+    public static final String nwFVZElZ = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String I0qEEqxL = "爬ｬ爰財ｦｲ爰・ｦｨ爰財ｦ｡爬ｿ爬・;
+    public static final String XgjyEkhlX = "爬ｸ爰財ｦｪ爬ｿ爬｡";
+    public static final String jTq6z = "爬ｭ爬ｲ爬ｿ爬霞ｦｮ";
+    public static final String yOE6tqvL = "爬ｬ爰財ｦｲ爰・ｦｨ爰財ｦ｡爰・ｦｰ 爬､爰爬ｬ爰財ｦｰ爬､爬ｾ";
+    public static final String b7DySOi1y = "爬ｮ爬ｾ爬ｸ爰財ｦ歩ｦｿ爬・;
+    public static final String CYkWFktKI = "爬歩ｧ財ｦｲ爬ｿ爬ｪ爬ｿ爬・爬ｮ爬ｾ爬ｸ爰財ｦ・;
+    public static final String fL5ZEZ8 = "爬ｶ爰≒ｦｧ爰・爬ｨ爬ｿ爬壟ｧ・ｦｰ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬ｪ爬ｿ爬歩ｧ財ｦｸ爰・ｦｲ 爬ｯ爰・ｦ籾ｦｾ爬ｨ爰・爬・ｦ巵ｧ・爬ｸ爰・ｦ籾ｦｾ爬ｨ爰・爬ｦ爰・ｦ籾ｦｾ爬ｯ爬ｼ";
+    public static final String N9K9Osmg = "爬ｸ爬ｬ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・;
+    public static final String a1ONs04vw = "爬鐘ｦ歩ｦｾ爬ｧ爬ｿ爬・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・;
+    public static final String Y9dQek = "爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬ｶ爰・ｦｷ";
+    public static final String YpQWV0i = "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬伶ｧ財ｦｰ爰≒ｦｪ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String gUDwEioZs = "爬・ｦｨ爬伶ｧ財ｦｰ爰≒ｦｪ";
+    public static final String bGaas = "爬歩ｦｲ爬ｾ爬ｪ爰財ｦｸ 爬游ｧ財ｦｰ爬ｾ爬ｨ爰財ｦｸ爬ｫ爬ｰ爬ｮ爰・ｦｶ爬ｨ";
+    public static final String vMqUwkAlT = "爬歩ｦｲ爬ｾ爬ｪ爰財ｦｸ 爬歩ｦｰ爬ｾ: 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬ｭ爰・ｦ､爬ｰ爰・ｦｰ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬伶ｧ≒ｦｲ爰金ｦ､爰・爬ｪ爰呉ｦ≒ｦ巵ｦｾ爬ｯ爬ｼ爭､ 爬ｸ爰・ｦ伶ｧ≒ｦｲ爰・3D-爬､爰・爬倨ｧ金ｦｰ爬ｾ爬､爰・3D 爬壟ｦｾ爬ｲ爰・爬歩ｦｰ爰≒ｦｨ";
+    public static final String irKhjQ = "爬歩ｦｲ爬ｾ爬ｪ爰財ｦｸ 爬歩ｦｰ爬ｾ: 爬伶ｧ財ｦｰ爰≒ｦｪ爰・ｦｰ 3D 爬游ｧ財ｦｰ爬ｾ爬ｨ爰財ｦｸ爬ｫ爬ｰ爰財ｦｮ 爬ｭ爰・ｦ､爬ｰ爰・ｦｰ 爬ｪ爰財ｦｰ爬､爬ｿ爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爬ｰ爬ｾ爬ｯ爬ｼ";
+    public static final String WikIoIJI = "爬歩ｦｲ爬ｾ爬ｪ爰財ｦｸ 爬ｬ爬ｨ爰財ｦｧ: 爬伶ｧ財ｦｰ爰≒ｦｪ爬游ｦｿ 爬鐘ｦ歩ｦ游ｦｿ 爬ｸ爬ｮ爬､爬ｲ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬ｹ爬ｯ爬ｼ";
+    public static final String BFKse7ayi = "爬伶ｧ財ｦｰ爰≒ｦｪ爰・爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String MgROj4h = "爬伶ｧ財ｦｰ爰≒ｦｪ 爬･爰・ｦ歩ｧ・爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String jjXrY = "爬歩ｧ財ｦｯ爬ｾ爬ｨ爬ｭ爬ｾ爬ｸ 爬ｭ爬ｰ爬ｾ爬ｨ";
+    public static final String XIhlB = "爬歩ｧ財ｦｯ爬ｾ爬ｨ爬ｭ爬ｾ爬ｸ爰・爬ｫ爬ｿ爬・;
+    public static final String jg6lviN6h = "爬・ｦｨ爰≒ｦｭ爰もｦｮ爬ｿ爬・爬ｫ爰財ｦｲ爬ｿ爬ｪ";
+    public static final String XA3eRX = "爬霞ｦｲ爰財ｦｲ爬ｮ爰財ｦｬ 爬ｫ爰財ｦｲ爬ｿ爬ｪ";
+    public static final String fmQ84 = "爬ｲ爰・ｦｬ爰・ｦｲ爰・ｦｰ 爬ｰ爬・;
+    public static final String y3LUwV2 = "爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ";
+    public static final String Ogv7kGi = "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬､爬･爰財ｦｯ";
+    public static final String V6BxoNN8m = "爬ｪ爬ｾ爬･爰・爬ｰ爰もｦｪ爬ｾ爬ｨ爰財ｦ､爬ｰ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String x1EPk = "爬ｰ爰もｦｪ爬ｾ爬ｨ爰財ｦ､爬ｰ 爬歩ｦｰ爬ｾ爬ｰ 爬歩ｦｿ爬巵ｧ・爬ｨ爰・ｦ・ 爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬歩ｧ金ｦｨ爰・爬・ｦ霞ｦ游ｦｲ爬ｾ爬・ｦｨ 爬ｨ爰・ｦ・･､";
+    public static final String kiikVHx = "爬ｪ爰財ｦｰ爬ｭ爬ｾ爬ｬ爬ｿ爬､ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String Ny6pvGCir = "爬ｨ爬ｿ爬壟ｧ・ｦｰ 爬ｸ爬ｬ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String HdAmwxkXH = "爬鐘ｦｰ 爬ｨ爬ｿ爬壟ｧ・爬歩ｧ金ｦｨ爰・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｨ爰・ｦ・;
+    public static final String Qk1PpbYtY = "爬ｸ爬ｬ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｦ爰・ｦ籾ｦｾ爬ｨ";
+    public static final String X1e9Mo2D = "爬ｸ爬ｬ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｲ爰≒ｦ歩ｦｾ爬ｨ";
+    public static final String q5U0l = "爬歩ｧ財ｦｲ爬ｿ爬ｪ爬ｬ爰金ｦｰ爰財ｦ｡ 爬籾ｦｾ爬ｲ爬ｿ";
+    public static final String DPdYBU = "爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ";
+    public static final String ni3GddxR9 = "爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ 爬ｪ爰・ｦｸ爰財ｦ・;
+    public static final String ShIIXdx = "爬・ｦ伶ｧ・爬｡爰≒ｦｪ爰財ｦｲ爬ｿ爬歩ｧ・ｦ・爬歩ｦｰ爬ｾ爬ｰ 爬憫ｦｨ爰財ｦｯ 爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String M5jUNF = "爬・ｦ伶ｧ・爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬歩ｦｪ爬ｿ 爬歩ｦｰ爰≒ｦｨ爭､ 爬､爬ｾ爬ｰ 爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ爬伶ｧ≒ｦｲ爰金ｦ・爬ｪ爰・ｦｸ爰財ｦ・爬ｹ爬ｬ爰・;
+    public static final String aTUyazfxp = "爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ 爬ｪ爰・ｦｸ爰財ｦ・爬歩ｦｰ爬､爰・爬ｶ爰≒ｦｧ爰・爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬歩ｦｪ爬ｿ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String kNDuw = "爬ｯ爰・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬ｪ爰・ｦｸ爰財ｦ・爬歩ｦｰ爬ｬ爰・ｦｨ 爬ｸ爰・ｦ游ｦｿ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爰≒ｦｨ爭､ 爬歩ｦｪ爬ｿ 爬歩ｦｰ爬ｾ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬游ｦｿ 爬ｬ爬ｾ爬ｦ 爬ｯ爬ｾ爬ｬ爰・;
+    public static final String Xd8uE = "爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爬ｾ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬伶ｧ≒ｦｲ爰・爬鐘ｦｰ 爬歩ｧ金ｦｨ爰・爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ 爬ｨ爬ｿ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ";
+    public static final String m1spDNHM = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ";
+    public static final String QfEaUg = "爬ｸ爰財ｦ歩ｧ・ｦｲ";
+    public static final String FOGymu = "爬ｰ爰金ｦ游ｧ・ｦｶ爬ｨ";
+    public static final String bMaz69 = "爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ歩ｦｰ";
+    public static final String xfPz6xtJ = "爬内ｦｪ爬ｾ爬ｸ爬ｿ爬游ｦｿ";
+    public static final String ROry8QFPC = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・;
+    public static final String dPEvpmp = "爬ｬ爰財ｦｲ爰・ｦｨ爰財ｦ｡爬ｿ爬・;
+    public static final String Zka3SmW15 = "爬ｮ爬ｾ爬ｸ爰財ｦ・;
+    public static final String TLRZkAio = "爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬ｸ爰財ｦ游ｦｾ爬・ｦｲ";
+    public static final String iU0xvO = "爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ";
+    public static final String U9SVu6t = "爬・ｦ伶ｧ・爬游ｦｾ爬・ｦｮ爬ｲ爬ｾ爬・ｦｨ 爬ｲ爰・ｦｨ 爬･爰・ｦ歩ｧ・爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬歩ｦｪ爬ｿ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String nxVUxUxp = "爬ｸ爬ｬ";
+    public static final String vvxzTABe = "爬歩ｦｿ爬巵ｧ・爬ｨ爬ｾ";
+    public static final String XKq2fHm9 = "爬ｯ爰金ｦ・;
+    public static final String Px2ttb7 = "爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ";
+    public static final String tZDwJ = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ游ｧ・ｦ｡";
+    public static final String LgTHzF = "爬ｸ爰財ｦ･爬ｿ爬ｰ";
+    public static final String JqvipCe = "爬ｮ爬ｾ爬ｰ爰財ｦ・;
+    public static final String OmUWP = "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String AU4QBGuS = "爬・ｦｨ爬｡爰・;
+    public static final String e4BUi9G = "爬ｰ爬ｿ爬｡爰・;
+    public static final String fl3mh3 = "爬伶ｧ財ｦｰ爬ｿ爬｡ 爬・爬伶ｦｾ爬・ｦ｡";
+    public static final String vBlBvCZc = "爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬霞ｦｰ 爬・ｦ歩ｦｾ爬ｰ 爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ (爬ｰ爬ｿ爬ｸ爰・ｦ・爬歩ｦｰ爬､爰・爬ｦ爰≒ｦｬ爬ｾ爬ｰ 爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ)";
+    public static final String nGnEu0xuK = "爬伶ｧ財ｦｰ爬ｿ爬｡";
+    public static final String i4eUlKhCh = "爬倨ｦｰ";
+    public static final String DljGSvp = "爬歩ｦｮ 爬倨ｦｰ";
+    public static final String Ndtjd = "爬ｬ爰・ｦｶ爬ｿ 爬倨ｦｰ";
+    public static final String HADI4L1NK = "爬ｹ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬ｲ爬ｾ爬・ｦｨ";
+    public static final String oZtkEm1 = "爬･爬ｾ爬ｰ爰財ｦ｡爬ｸ 爬ｰ爰≒ｦｲ";
+    public static final String RWopa = "爬ｸ爰・ｦｫ 爬鐘ｦｰ爬ｿ爬ｯ爬ｼ爬ｾ";
+    public static final String VEUll6t1 = "爬游ｦｾ爬・ｦ游ｧ・ｦｲ / 爬・ｧ財ｦｯ爬ｾ爬歩ｦｶ爬ｨ 爬ｸ爰・ｦｫ";
+    public static final String E042B2bOx = "爬ｮ爰金ｦｶ爬ｨ 爬ｪ爬ｾ爬･";
+    public static final String jGzKz = "爬歩ｧ財ｦｯ爬ｾ爬ｨ爬ｭ爬ｾ爬ｸ爰・爬ｪ爬憫ｦｿ爬ｶ爬ｨ 爬歩ｦｿ爬ｫ爰財ｦｰ爰・ｦｮ";
+    public static final String wphlm = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ 爬歩ｦｿ爬ｫ爰財ｦｰ爰・ｦｮ";
+    public static final String hWrXkf = "爬・ｦｨ 爬歩ｦｾ爬ｰ爰財ｦｭ 爬ｹ爰財ｦｯ爬ｾ爬ｨ爰財ｦ｡爰・ｦｲ";
+    public static final String jEfKC = "爬・ｦ霞ｦ・爬歩ｦｾ爬ｰ爰財ｦｭ 爬ｹ爰財ｦｯ爬ｾ爬ｨ爰財ｦ｡爰・ｦｲ";
+    public static final String JobcrRZ = "爬憫ｧ≒ｦｮ 爬・ｦｨ";
+    public static final String nt2w5kYj = "爬憫ｧ≒ｦｮ 爬・ｦ霞ｦ・;
+    public static final String BIbGIy7Wf = "爬ｫ爬ｿ爬・;
+    public static final String cW5EbA = "爬ｪ爬ｿ爬樅ｧ財ｦ・爬歩ｦｰ爰・爬憫ｧ≒ｦｮ";
+    public static final String EAapf = "爬ｦ爰≒ｦ・爬・ｦ吭ｧ≒ｦｲ爰・爬憫ｧ≒ｦｮ 爬・爬ｪ爰財ｦｯ爬ｾ爬ｨ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String HCDT5u = "爬ｰ爰・ｦ憫ｧ金ｦｲ爬ｿ爬霞ｦｶ爬ｨ";
+    public static final String Dbcgj4OE = "爬ｫ爰財ｦｰ爰・ｦｮ 爬ｰ爰・ｦ・;
+    public static final String ruh9Zkc = "爬・ｧ財ｦｯ爬ｾ爬ｸ爬ｪ爰・ｦ歩ｧ財ｦ・;
+    public static final String xcKpPL = "爬ｶ爬ｾ爬游ｦｾ爬ｰ 爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ伶ｧ・ｦｲ";
+    public static final String VcK4pvpo = "爬ｮ爰金ｦｶ爬ｨ 爬ｬ爰財ｦｲ爬ｾ爬ｰ爰・ｦｰ 爬ｦ爰謂ｦｰ爰財ｦ倨ｧ財ｦｯ (爬ｬ爰財ｦｲ爬ｾ爬ｰ 爬游ｦ伶ｦｲ 爬壟ｦｾ爬ｲ爰・爬･爬ｾ爬歩ｦｾ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬憫ｦｨ爰財ｦｯ)";
+    public static final String U9bDTX = "爬ｬ爰財ｦｯ爬ｾ爬歩ｦ伶ｧ財ｦｰ爬ｾ爬霞ｦｨ爰財ｦ｡";
+    public static final String Ttgigzj = "爬ｫ爬ｾ爬・ｦｲ爰・ｦｰ 爬ｨ爬ｾ爬ｮ";
+    public static final String bKvTFnzU5 = "爬ｫ爬ｾ爬・ｦｲ爰・ｦｰ 爬ｸ爬ｾ爬・ｦ・;
+    public static final String pFgXR = "爬ｫ爬ｰ爬ｮ爰財ｦｯ爬ｾ爬・;
+    public static final String HFHAhMtLz = "爬ｸ爰金ｦｰ爰財ｦｸ爰・ｦｰ 爬ｸ爬ｮ爬ｯ爬ｼ爬歩ｦｾ爬ｲ";
+    public static final String qGXFYSSO = "爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・ｦｰ 爬ｦ爰謂ｦｰ爰財ｦ倨ｧ財ｦｯ";
+    public static final String z8Yj7 = "爬ｭ爬ｿ爬｡爬ｿ爬・爬歩ｧ金ｦ｡爰・ｦ・;
+    public static final String Whm4qt = "爬・ｦ｡爬ｿ爬・爬歩ｧ金ｦ｡爰・ｦ・;
+    public static final String YHu5PTB = "爬ｬ爬ｿ爬游ｦｰ爰・ｦ・;
+    public static final String JBn5p = "爬ｸ爰財ｦｯ爬ｾ爬ｮ爰財ｦｪ爬ｲ 爬ｰ爰・ｦ・;
+    public static final String of1LO = "爬壟ｧ財ｦｯ爬ｾ爬ｨ爰・ｦｲ";
+    public static final String RuFVU = "爬ｮ爬ｨ爰・;
+    public static final String ZguRX = "爬ｸ爰財ｦ游ｧ・ｦｰ爬ｿ爬・;
+    public static final String doIlQFS7Q = "爬ｪ爬｡爬ｼ爬ｾ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String LyM2S = "爬ｸ爰金ｦｰ爰財ｦｸ 爬ｫ爬ｾ爬・ｦｲ 爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String rpGjxz = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ X";
+    public static final String HIkfds = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ Y";
+    public static final String sclU4jWW = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ Z";
+    public static final String ozb27H = "爬ｸ爰財ｦ歩ｧ・ｦｲ (%)";
+    public static final String y2SOaP60t = "爬ｸ爰財ｦ歩ｧ・ｦｲ X (%)";
+    public static final String ChjB7ipXE = "爬ｸ爰財ｦ歩ｧ・ｦｲ Y (%)";
+    public static final String J0aYs = "爬ｸ爰財ｦ歩ｧ・ｦｲ X";
+    public static final String rz12Ox7 = "爬ｸ爰財ｦ歩ｧ・ｦｲ Y";
+    public static final String uq5grBj = "爬ｸ爰財ｦ歩ｧ・ｦｲ X/Y 爬・ｦｲ爬ｾ爬ｦ爬ｾ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String BpCXa3 = "爬ｸ爰財ｦ歩ｧ・ｦｲ X/Y 爬ｲ爬ｿ爬もｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String o0BzguZfK = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ";
+    public static final String UeIa1tnGh = "爬ｮ爬ｾ爬､爰財ｦｰ爬ｾ 爬・ｦｲ爬ｾ爬ｦ爬ｾ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String YRoQQi1NB = "爬ｮ爬ｾ爬､爰財ｦｰ爬ｾ 爬鐘ｦ歩ｦ､爰財ｦｰ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String RTT4ocz = "爬ｮ爰≒ｦｭ 爬ｮ爰金ｦ｡";
+    public static final String YDJXxHx = "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爬ｰ爬ｾ爬､爰・爬鐘ｦ籾ｦｾ爬ｨ爰・爬ｸ爰金ｦｯ爬ｼ爬ｾ爬・ｦｪ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String ulhttGfCu = "爬ｸ爰もｦ歩ｧ財ｦｷ爰財ｦｮ";
+    public static final String goRyDhFb = "爬ｸ爰金ｦ憫ｦｾ";
+    public static final String qbqfZ = "爬｡爬ｿ爬ｫ爬ｲ爰財ｦ游ｧ・爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String nCVPlxav = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ窶ｦ";
+    public static final String E7l16 = "爬ｰ爰金ｦ游ｧ・ｦｶ爬ｨ";
+    public static final String QvjT5ll = "爬ｰ爰金ｦ游ｧ・ｦｶ爬ｨ X";
+    public static final String ILBREiD = "爬ｰ爰金ｦ游ｧ・ｦｶ爬ｨ Y";
+    public static final String zPZfl = "爬ｰ爰金ｦ游ｧ・ｦｶ爬ｨ Z";
+    public static final String PykKwCrNJ = "爬内ｦｪ爬ｾ爬ｸ爬ｿ爬游ｦｿ";
+    public static final String ySbnrOhB = "爬内ｦｪ爬ｾ爬ｸ爬ｿ爬游ｦｿ (%)";
+    public static final String OysJFfwE9 = "爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ歩ｦｰ X";
+    public static final String Dcf7y = "爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ歩ｦｰ Y";
+    public static final String YclJE = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ歩ｦｰ";
+    public static final String fYUvDJ = "爬歩ｧ財ｦｯ爬ｾ爬ｨ爬ｭ爬ｾ爬ｸ爰・爬・ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬・ｦｨ";
+    public static final String qlVoZui = "爬・ｧ財ｦｯ爬ｾ爬游ｧ財ｦｰ爬ｿ爬ｬ爬ｿ爬霞ｦ・;
+    public static final String nCCX3NG = "爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ歩ｦｰ 爬・爬・ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬・ｦｨ";
+    public static final String ZEs6HvYC = "爬伶ｧ財ｦｰ爬ｾ爬ｫ 爬鐘ｦ｡爬ｿ爬游ｦｰ";
+    public static final String uheUhko = "爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String bzfNCpUGK = "爬ｪ爰財ｦｲ爰・ｦｬ爰財ｦｯ爬ｾ爬・爬ｸ爰財ｦｪ爬ｿ爬｡";
+    public static final String FfkMsfiq = "爬ｭ爬ｲ爬ｿ爬霞ｦｮ 爬ｲ爰・ｦｭ爰・ｦｲ";
+    public static final String zp1rN197 = "爬ｮ爬ｿ爬霞ｦ・;
+    public static final String rg4iXDir = "100%-爬鐘ｦｰ 爬ｬ爰・ｦｶ爬ｿ 爬ｶ爰≒ｦｧ爰・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・爬歩ｦｾ爬・爬歩ｦｰ爰・窶・爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・爬ｸ爰金ｦｰ爰財ｦｸ爰・ｦｰ 爬壟ｧ・ｦｯ爬ｼ爰・爬憫ｧ金ｦｰ爰・爬ｬ爬ｾ爬憫ｦｾ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､";
+    public static final String bdA7A = "爬游ｦｾ爬・ｦｮ 爬ｰ爬ｿ爬ｮ爰財ｦｯ爬ｾ爬ｪ";
+    public static final String aHWSCITjA = "爬ｸ爰財ｦｪ爬ｿ爬｡ 爬ｰ\u200d爰財ｦｯ爬ｾ爬ｮ爰財ｦｪ 爬ｭ爬ｿ爬｡爬ｿ爬・爬・爬・ｦ｡爬ｿ爬・爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・爬歩ｦｾ爬・爬歩ｦｰ爰・･､";
+    public static final String eAB0G = "爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・ｦｰ 爬ｦ爰≒ｦ・爬ｪ爰財ｦｰ爬ｾ爬ｨ爰財ｦ､爰・ｦｰ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・爬歩ｦｰ爰≒ｦｨ: 爬ｦ爰もｦｰ爰・爬伶ｧ・ｦｲ爰・爬ｧ爰爬ｰ, 爬歩ｦｾ爬巵ｧ・爬鐘ｦｲ爰・爬ｦ爰財ｦｰ爰≒ｦ､爭､";
+    public static final String gmbw3u = "爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String uJiQw = "爬ｫ爰財ｦｰ爰・ｦｮ 爬・ｦｨ爰財ｦ游ｦｾ爬ｰ爬ｪ爰金ｦｲ爰・ｦｶ爬ｨ";
+    public static final String ttsFboFV4 = "爬ｬ爬ｨ爰財ｦｧ";
+    public static final String utkEm = "爬ｫ爰財ｦｰ爰・ｦｮ 爬ｬ爰財ｦｲ爰・ｦｨ爰財ｦ｡";
+    public static final String bJeSc = "爬・ｦｪ爬游ｦｿ爬歩ｧ財ｦｯ爬ｾ爬ｲ 爬ｫ爰財ｦｲ爰・;
+    public static final String JkxGXwEG = "爬ｧ爰爬ｰ 爬歩ｦｰ爬ｾ 爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・ｦｰ 爬ｯ爰・爬ｫ爰財ｦｰ爰・ｦｮ爬伶ｧ≒ｦｲ爰・爬ｨ爰・ｦ・爬ｸ爰・ｦ伶ｧ≒ｦｲ爰・爬ｭ爬ｰ爰・爬ｦ爰・ｦｯ爬ｼ爭､ 爬・ｦｪ爬游ｦｿ爬歩ｧ財ｦｯ爬ｾ爬ｲ 爬ｫ爰財ｦｲ爰・爬ｬ爰・ｦｶ爬ｿ 爬ｶ爬ｾ爬ｰ爰財ｦｪ 爬歩ｦｿ爬ｨ爰財ｦ､爰・爬ｭ爬ｾ爬ｰ爰, 爬鐘ｦｬ爬・爬ｦ爰財ｦｰ爰≒ｦ､ 爬ｨ爬｡爬ｼ爬ｾ 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬歩ｦｿ爬ｨ爬ｾ爬ｰ爬ｾ 爬ｬ爬ｾ爬≒ｦ歩ｦｿ爬ｯ爬ｼ爰・爬ｦ爬ｿ爬､爰・爬ｪ爬ｾ爬ｰ爰・･､";
+    public static final String G2tUMZUkZ = "爬游ｧ・ｦ歩ｧ財ｦｸ爬・;
+    public static final String kVycTzp = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ游ｦｰ";
+    public static final String igkqwSB = "爬ｪ爬ｾ爬･ 爬・ｦｪ爬ｶ爬ｨ";
+    public static final String rFqu1 = "爬ｪ爬ｾ爬･";
+    public static final String fInga0ew = "爬ｨ爰・ｦ・;
+    public static final String p2h5R = "爬ｮ爬ｾ爬ｸ爰財ｦ・竊・爬｡爰財ｦｰ-爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬ｪ爬ｾ爬･ 爬・ｦ≒ｦ歩ｧ≒ｦｨ爭､";
+    public static final String LyH4UOJdZ = "爬ｪ爬ｾ爬･ 爬霞ｦｲ爰財ｦ游ｦｾ爬ｨ";
+    public static final String SDm45RNKd = "爬ｪ爬ｾ爬･爰・ｦｰ 爬ｲ爬ｮ爰財ｦｬ";
+    public static final String fSrzx9T = "爬ｫ爰金ｦｰ爰財ｦｸ 爬・ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬・ｦｨ爬ｮ爰・ｦｨ爰財ｦ・;
+    public static final String DaKZR = "爬ｪ爰財ｦｰ爬･爬ｮ 爬ｮ爬ｾ爬ｰ爰財ｦ憫ｦｿ爬ｨ";
+    public static final String YrdZsm2N = "爬ｶ爰・ｦｷ 爬ｮ爬ｾ爬ｰ爰財ｦ憫ｦｿ爬ｨ";
+    public static final String ZsjSaqg = "爬鐘ｦ籾ｦｾ爬ｨ爰・爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬ｲ爬ｿ爬籾ｧ≒ｦｨ...";
+    public static final String eR8kdLLD = "爬ｸ爬ｾ爬・ｦ・;
+    public static final String hLp5n = "爬ｸ爰財ｦｪ爰・ｦｸ爬ｿ爬・;
+    public static final String bWgUnjt = "爬ｲ爬ｾ爬・ｦｨ";
+    public static final String sMrqKdx7 = "爬ｫ爬ｨ爰財ｦ・;
+    public static final String GBntYJi = "爬ｸ爰財ｦ游ｦｾ爬・ｦｲ";
+    public static final String XUKoRHI = "爬ｲ爰・ｦ・ｦ霞ｦ・;
+    public static final String eD3O29 = "爬・ｦ歩ｧ財ｦｷ爬ｰ";
+    public static final String RGOVY85 = "爬ｮ爰もｦｲ";
+    public static final String btOOX = "爬ｸ爬ｬ 爬ｬ爬｡爬ｼ 爬ｹ爬ｾ爬､爰・ｦｰ";
+    public static final String zgUf2R6D3 = "爬ｸ爬ｬ 爬巵ｧ金ｦ・爬ｹ爬ｾ爬､爰・ｦｰ";
+    public static final String B7MRo = "爬ｪ爰財ｦｰ爬･爬ｮ 爬・ｦ歩ｧ財ｦｷ爬ｰ 爬ｬ爬｡爬ｼ";
+    public static final String lzpv3 = "爬ｪ爰財ｦｰ爬､爬ｿ 爬ｲ爬ｾ爬・ｦｨ爰・;
+    public static final String KJhseckpq = "爬ｬ爰財ｦｲ爬・;
+    public static final String mPw7q = "爬ｪ爰財ｦｯ爬ｾ爬｡爬ｿ爬・;
+    public static final String ezTY0 = "爬歩ｧ金ｦ｣";
+    public static final String X3skV1y = "爬ｬ爬ｾ爬・ｦｰ爰・;
+    public static final String XjrT0j = "爬ｮ爬ｾ爬杳ｧ・;
+    public static final String eLrjA = "爬ｭ爬ｿ爬､爬ｰ爰・;
+    public static final String Br5F9bqv = "爬ｸ爰もｦ壟ｦｾ爬ｲ爰・;
+    public static final String wAMCTqx = "爬・ｦｨ爰≒ｦ壟ｧ財ｦ巵ｧ・ｦｦ 爬ｬ爬歩ｧ財ｦｸ";
+    public static final String Nn31NjBs = "爬ｬ爬歩ｧ財ｦｸ爰・ｦｰ 爬歩ｦｿ爬ｨ爬ｾ爬ｰ爬ｾ爬ｯ爬ｼ 爬ｲ爬ｾ爬・ｦｨ 爬ｭ爬ｾ爬吭ｧ・;
+    public static final String wglSLK = "爬霞ｦｲ爰財ｦｲ爬ｮ爰財ｦｬ";
+    public static final String w0C8eZN = "爬ｦ爰≒ｦ・爬ｪ爬ｾ爬ｶ爰・爬ｸ爬ｮ爬ｾ爬ｨ";
+    public static final String T8vEwV = "爬霞ｦｪ爬ｰ爰・;
+    public static final String qYNPmCh = "爬ｮ爬ｾ爬杳ｧ・;
+    public static final String RkoK7W2Xg = "爬ｨ爬ｿ爬壟ｧ・;
+    public static final String IgLI0pL = "爬ｸ爰財ｦ游ｦｾ爬・ｦｲ 爬ｸ爰・ｦｭ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String lRtpNGHU = "爬ｸ爰財ｦ游ｦｾ爬・ｦｲ 爬ｸ爰・ｦｭ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String Qt5omzVZV = "爬鐘ｦ・爬ｸ爰財ｦ游ｦｾ爬・ｦｲ 爬ｮ爰≒ｦ巵ｦｬ爰・ｦｨ?";
+    public static final String fl0gBm = "爬鐘ｦ游ｦｿ 爬ｸ爬ｬ 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬･爰・ｦ歩ｧ・爬ｮ爰≒ｦ巵ｧ・爬ｯ爬ｾ爬ｬ爰・･､ 爬ｯ爰・爬ｲ爰・ｦ籾ｦｾ爬ｯ爬ｼ 爬・ｦ伶ｧ・爬･爰・ｦ歩ｧ・ｦ・爬・ｦ巵ｧ・ 爬ｸ爰・ｦ游ｦｿ 爬鐘ｦ歩ｦ・爬･爬ｾ爬歩ｦｬ爰・･､";
+    public static final String iYUn58yo = "爬ｪ爬ｰ爬ｿ爬壟ｧ財ｦ巵ｦｨ爰財ｦｨ";
+    public static final String kQxWNR = "爬・ｦ霞ｦ游ｦｲ爬ｾ爬・ｦｨ";
+    public static final String Nm2t6 = "爬歩ｧ財ｦｯ爬ｾ爬ｪ爬ｶ爬ｨ";
+    public static final String k8rCoeWM = "爬ｰ爰≒ｦ壟ｦｿ爬ｶ爰爬ｲ";
+    public static final String xfi3Z = "爬ｨ爬ｿ爬ｯ爬ｼ爬ｨ";
+    public static final String NKNRY = "爬｡爬ｿ爬ｫ爬ｲ爰財ｦ・;
+    public static final String qXx8A = "爬ｫ爬ｨ爰財ｦ・爬籾ｧ≒ｦ≒ｦ憫ｧ≒ｦｨ";
+    public static final String PDyqTgjB = "爬ｸ爬ｬ";
+    public static final String e3HaO4Wz = "爬・ｦｮ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ";
+    public static final String bqTDh76uC = "爬ｸ爬ｿ爬ｸ爰財ｦ游ｧ・ｦｮ";
+    public static final String MRrS92BS = "爬ｮ爬ｿ爬ｲ爰・爬ｯ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬歩ｧ金ｦｨ爰・爬ｫ爬ｨ爰財ｦ・爬ｨ爰・ｦ・;
+    public static final String UmM6x = "爬鐘ｦ・爬ｫ爬ｨ爰財ｦ・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬ｾ 爬游ｧ・ｦ歩ｧ財ｦｸ爬・ 爬鐘ｦ・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬ｬ爬ｾ 爬・ｦｨ爰財ｦｯ 爬歩ｧ金ｦ･爬ｾ爬・ 爬｡爬ｿ爬ｫ爬ｲ爰財ｦ・爬ｫ爬ｨ爰財ｦ游ｧ・爬壟ｦｲ爰・爬ｯ爬ｾ爬ｬ爰・･､ 爬鐘ｦ游ｦｿ 爬・ｦｰ 爬ｫ爰・ｦｰ爬ｾ爬ｨ爰・爬ｯ爬ｾ爬ｬ爰・爬ｨ爬ｾ爭､";
+    public static final String azblyrFC = "爬ｸ爬ｾ爬ｰ爬ｿ爬ｬ爬ｦ爰財ｦｧ";
+    public static final String QQyhf6dn = "爬・ｦｰ爬・爬ｰ爬・;
+    public static final String FVqNx = "爬・ｦ游ｦｾ爬ｲ爬ｿ爬・;
+    public static final String A4AtsLm = "爬歩ｧ金ｦｨ爰・爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ游ｦｰ 爬ｨ爰・ｦ・･､";
+    public static final String hATUL = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ游ｦｰ 爬ｯ爰金ｦ・;
+    public static final String bYC1S3WX = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬歩ｦｪ爬ｿ";
+    public static final String lpcPh4q = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬｡爰≒ｦｪ爰財ｦｲ爬ｿ爬歩ｧ・ｦ・;
+    public static final String y0xDAxG = "爬ｸ爬ｬ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬歩ｦｪ爬ｿ";
+    public static final String aaN98VJ = "爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬・ｦｰ爰・ｦ歩ｦ游ｦｿ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ游ｦｰ爰・ｦｰ 爬鐘ｦ・爬ｨ爬ｾ爬ｮ 爬・ｦ巵ｧ・;
+    public static final String bUTzCtRc = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬ｪ爰・ｦｸ爰財ｦ・;
+    public static final String jum9Kn = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬歩ｦｪ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String PHYknYa = "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬歩ｦｪ爬ｿ 爬歩ｦｰ爬ｾ 爬ｨ爰・ｦ・;
+    public static final String r7hRH7 = "爬・ｦ霞ｦｨ爬ｿ爬・;
+    public static final String xqZO4 = "爬ｸ爬ｬ";
+    public static final String jHOMB = "爬ｪ爰財ｦｰ爬､爬ｿ 爬・ｦ歩ｧ財ｦｷ爬ｰ";
+    public static final String Bd21E = "爬ｪ爰財ｦｰ爬､爬ｿ 爬ｶ爬ｬ爰財ｦｦ";
+    public static final String BzKHLS36z = "爬ｪ爰財ｦｰ爬､爬ｿ 爬ｲ爬ｾ爬・ｦｨ";
+    public static final String xSiwlC = "爬ｫ爰財ｦｲ爰・;
+    public static final String G5CK4 = "爬鐘ｦ・爬杳ｦ游ｦ歩ｦｾ爬ｯ爬ｼ 爬鐘ｦｨ爰財ｦ游ｧ財ｦｰ爬ｾ爬ｨ爰財ｦｸ: 爬､爰爬ｬ爰財ｦｰ爬､爬ｾ, 爬｡爬ｿ爬ｲ爰・ FROM 爬ｮ爬ｾ爬ｨ";
+    public static final String yv9I8 = "爬ｰ爰・ｦ樅ｧ財ｦ・;
+    public static final String jdDUde7s = "爬ｰ爰・ｦ樅ｧ財ｦ・爬・爬霞ｦ・ｦ伶ｦｲ爬ｿ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ游ｦｰ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬壟ｦｾ爬ｲ爬ｿ爬､ 爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ";
+    public static final String ZnK0p = "爬ｯ爰金ｦ・;
+    public static final String UyMHhyIR3 = "爬鐘ｦ・爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ游ｦｰ 爬籾ｦｾ爬ｲ爬ｿ爭､ 爬ｶ爰≒ｦｰ爰・爬歩ｦｰ爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String DrZmwry = "爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ";
+    public static final String G1r4vC = "爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ游ｦｰ";
+    public static final String i7IS6EX = "爬霞ｦｪ爬ｰ爰・爬ｨ爬ｿ爬ｨ";
+    public static final String eG3dD = "爬ｨ爬ｿ爬壟ｧ・爬ｨ爬ｿ爬ｨ";
+    public static final String iNOuY1r4 = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String UbQhIB = "爬・ｦｨ";
+    public static final String kAIBts8Y = "爬・ｦ霞ｦ・;
+    public static final String pJTAbfkQ2 = "爬ｲ爰≒ｦｪ";
+    public static final String ILEyUqd = "爬ｶ爬ｿ爬伶ｦ伶ｦｿ爬ｰ爬・爬・ｦｸ爬巵ｧ・;
+    public static final String RfzKPzFB = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬籾ｧ≒ｦ≒ｦ憫ｧ≒ｦｨ";
+    public static final String BmrIJMWdv = "爬ｸ爬ｾ爬ｰ爰財ｦ・爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String F4epI96U = "爬ｸ爬ｾ爬ｮ爰財ｦｪ爰財ｦｰ爬､爬ｿ爬・;
+    public static final String FmY8vzddI = "爬ｸ爬ｬ";
+    public static final String oqY9M = "爬憫ｦｨ爬ｪ爰財ｦｰ爬ｿ爬ｯ爬ｼ";
+    public static final String nAaSEL = "爬｡爬ｿ爬ｸ爰財ｦ游ｦｰ爰財ｦ・;
+    public static final String krPVmAa = "爬ｸ爬ｿ爬ｮ爰≒ｦｲ爰・ｦｶ爬ｨ";
+    public static final String jH8C1Y2 = "爬憫ｧ・ｦｨ爬ｾ爬ｰ爰・ｦ・;
+    public static final String aXfJve = "爬ｮ爰金ｦｶ爬ｨ";
+    public static final String xRu4xy = "爬ｸ爰財ｦ游ｦｾ爬・ｦｲ爬ｾ爬・ｦ・;
+    public static final String EEWyZ1C = "爬歩ｦｿ爬ｯ爬ｼ爬ｿ爬・;
+    public static final String zicgL77 = "爬游ｧ財ｦｰ爬ｾ爬ｨ爬憫ｦｿ爬ｶ爬ｨ";
+    public static final String Quy33 = "爬歩ｦｨ爰財ｦ游ｧ財ｦｰ爰金ｦｲ";
+    public static final String tuSvBfW = "爬ｰ爬ｿ爬ｪ爬ｿ爬游ｦｾ爬ｰ";
+    public static final String NtUTusc = "爬鐘ｦ・爬游ｧ財ｦｯ爬ｾ爬ｪ爰・ｦｰ 爬ｰ爰・ｦｸ爬ｿ爬ｪ爬ｿ";
+    public static final String zXwLF1 = "Repeater-爬鐘ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｨ爬ｿ爬憫ｦｸ爰財ｦｬ 爬巵ｦｬ爬ｿ 爬･爬ｾ爬歩ｦｾ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｦ爬ｰ爬歩ｦｾ爬ｰ";
+    public static final String aB2c1 = "爬霞ｦｪ爬ｰ爰・爬鐘ｦ歩ｦ游ｦｿ Repeater 爬ｦ爬ｰ爬歩ｦｾ爬ｰ";
+    public static final String It3EpOWBz = "Repeater-爬鐘ｦｰ 爬ｨ爬ｿ爬壟ｧ・爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String rKI0i = "爬霞ｦｪ爬ｰ爰・爬歩ｧ金ｦｨ爰・Proximity 爬ｨ爰・ｦ・窶・爬ｲ爰・ｦ・ｦ霞ｦ游ｧ・ｦｰ 爬歩ｧ・ｦｨ爰財ｦｦ爰財ｦｰ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬ｹ爬ｬ爰・;
+    public static final String GQxcT6qw = "Trail-爬鐘ｦｰ 爬憫ｦｨ爰財ｦｯ 爬霞ｦｪ爬ｲ爬ｬ爰財ｦｧ 爬ｨ爬ｯ爬ｼ";
+    public static final String W4v6GKmLV = "爬ｮ爬｡爬ｿ爬ｫ爬ｾ爬ｯ爬ｼ爬ｾ爬ｰ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String diPhZ = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・;
+    public static final String tGzhJS = "爬歩ｧ金ｦｨ爰・爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬ｨ爰・ｦ・･､\n爬ｯ爰金ｦ・爬歩ｦｰ爬､爰・+ 爬壟ｦｾ爬ｪ爰≒ｦｨ爭､";
+    public static final String pou64uGr = "爬ｸ爰・ｦ游ｦｿ爬もｦｸ";
+    public static final String ksLEU = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬歩ｦｪ爬ｿ";
+    public static final String QXwVLq = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬｡爰≒ｦｪ爰財ｦｲ爬ｿ爬歩ｧ・ｦ・;
+    public static final String wjegx6Q = "爬ｸ爬ｬ 爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬歩ｦｪ爬ｿ";
+    public static final String oX71EPP1j = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬ｪ爰・ｦｸ爰財ｦ・;
+    public static final String oLK0r = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬歩ｦｪ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String CfP6GR1 = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬ｰ爬ｿ爬ｨ爰・ｦｮ";
+    public static final String hhnaPsco = "爬・ｦｫ爰・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬ｨ爬ｾ爬ｮ";
+    public static final String nZGTs = "爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬・ｦｰ爰・ｦ歩ｦ游ｦｿ 爬・ｦｫ爰・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬鐘ｦ・爬ｨ爬ｾ爬ｮ 爬・ｦ巵ｧ・;
+    public static final String A13FfAlK = "爬ｪ爰≒ｦｰ爬ｨ爰・爬ｨ爬ｾ爬ｮ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬ｾ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ爬伶ｧ≒ｦｲ爰・爬ｨ爬､爰≒ｦｨ 爬ｨ爬ｾ爬ｮ爰・爬・ｦｪ爬｡爰・ｦ・爬歩ｦｰ爬､爰・爬ｹ爬ｬ爰・･､";
+    public static final String wL8I2CKnm = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ 爬ｰ爰・ｦｫ爬ｾ爬ｰ爰・ｦｨ爰財ｦｸ 爬歩ｦｪ爬ｿ";
+    public static final String Rxqdg4xNH = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ 爬ｰ爰・ｦｫ爬ｾ爬ｰ爰・ｦｨ爰財ｦｸ 爬歩ｦｪ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String nP45DG = "爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬歩ｦｪ爬ｿ 爬歩ｦｰ爬ｾ 爬ｨ爰・ｦ・;
+    public static final String VEr7f = "爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爬､爰・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String ESM3nLVWx = "爬鐘ｦ籾ｦｨ爬・爬歩ｦｿ爬巵ｧ・爬歩ｦｪ爬ｿ 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String HHd6iUr = "爬ｸ爰・ｦｭ 爬歩ｦｰ爬ｾ 爬ｪ爰財ｦｯ爬ｾ爬ｲ爰・ｦ・;
+    public static final String JxbFETX8 = "爬ｮ爰≒ｦ巵ｦ､爰・爬ｦ爰爬ｰ爰財ｦ倨ｦ歩ｧ財ｦｷ爬｣ 爬壟ｦｾ爬ｪ爰≒ｦｨ";
+    public static final String tDduBOG7 = "爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・爬･爰・ｦ歩ｧ・爬ｬ爬ｾ爬巵ｧ≒ｦｨ";
+    public static final String RULIFB5Z = "爬歩ｦｾ爬ｲ爬ｾ爬ｰ 爬ｸ爰・ｦｭ";
+    public static final String TtszB3WS = "爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・爬歩ｦｰ爰・爬ｬ爬ｾ爬巵ｧ≒ｦｨ";
+    public static final String IFeBVD = "爬歩ｦｾ爬ｲ爬ｾ爬ｰ";
+    public static final String OcMvl8qfV = "爬ｨ爰・ｦ・;
+    public static final String f0yNULz = "爬ｶ爰・ｦｪ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String EXVA7hdZ = "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String qRyk3wvH = "爬・ｦ｡爬ｿ爬・爬・ｦｲ爬ｾ爬ｦ爬ｾ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String GrwSxj = "爬・ｦ｡爬ｿ爬・爬ｨ爬､爰≒ｦｨ 爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｧ・爬・ｦｲ爬ｾ爬ｦ爬ｾ 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・(爬ｭ爬ｿ爬｡爬ｿ爬・爬ｮ爬ｿ爬霞ｦ・";
+    public static final String rRSBiCem = "爬ｫ爬ｿ爬ｲ";
+    public static final String VnaAqpU = "爬ｸ爰財ｦ游ｧ財ｦｰ爰金ｦ・;
+    public static final String Yr17B4 = "爬ｶ爰・ｦｪ";
+    public static final String WQnR5 = "爬・ｧ財ｦｯ爬ｾ爬｡爬憫ｦｾ爬ｸ爰財ｦ・;
+    public static final String EV8w3vB = "爬ｪ爰財ｦｰ爬ｸ爰財ｦ･";
+    public static final String h8reh2LOS = "爬霞ｦ壟ｧ財ｦ壟ｦ､爬ｾ";
+    public static final String UPqvNMx = "爬伶ｦｭ爰爬ｰ爬､爬ｾ";
+    public static final String gLyF1RBgU = "爬歩ｧ金ｦ｣";
+    public static final String UAf6bt = "爬ｪ爰≒ｦｰ爰≒ｦ､爰財ｦｬ";
+    public static final String VrcxIKu7L = "爬ｸ爰≒ｦ・ｦｪ";
+    public static final String tTXWGp4 = "爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ伶ｧ・ｦｲ";
+    public static final String ETDAQXR = "爬ｮ爬ｾ爬･爬ｾ";
+    public static final String bb8rji = "爬ｦ爬｣爰財ｦ｡";
+    public static final String T7yOJhhY = "爬・ｧ財ｦｯ爬ｾ爬ｮ爰財ｦｪ爰財ｦｲ爬ｿ爬壟ｦｿ爬霞ｦ｡";
+    public static final String l5YgV1 = "爬ｹ爬ｾ爬ｬ";
+    public static final String WEwnLV8 = "爬ｸ爬ｾ爬・ｦ・;
+    public static final String FtMQq = "爬ｶ爰・ｦｪ";
+    public static final String wrzFm = "爬ｸ爰財ｦ游ｧ財ｦｰ爰金ｦ・爬ｸ爬ｾ爬・ｦ・;
+    public static final String OeOmJ = "爬・ｧ財ｦｯ爬ｾ爬ｸ爬ｪ爰・ｦ歩ｧ財ｦ・爬ｰ爰・ｦｶ爬ｿ爬・爬ｲ爬・;
+    public static final String Kh5JpCl = "爬伶ｧ財ｦｰ爰・ｦ｡爬ｿ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・;
+    public static final String wcazPKFoT = "爬ｲ爬ｿ爬ｨ爬ｿ爬ｯ爬ｼ爬ｾ爬ｰ";
+    public static final String fj6lJKQ = "爬ｰ爰・ｦ｡爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ";
+    public static final String nldcZ = "爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ伶ｧ・ｦｲ";
+    public static final String SEijLnmp = "爬ｸ爰・ｦｨ爰財ｦ游ｦｾ爬ｰ X";
+    public static final String eWAvqcxt8 = "爬ｸ爰・ｦｨ爰財ｦ游ｦｾ爬ｰ Y";
+    public static final String Gq03adhQz = "爬ｶ爰≒ｦｰ爰・;
+    public static final String oeUUG = "爬ｶ爰・ｦｷ";
+    public static final String l4kDbf2Yf = "爬伶ｧ財ｦｰ爰・ｦ｡爬ｿ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｶ爰≒ｦｰ爰・;
+    public static final String ykdJZaf9L = "爬伶ｧ財ｦｰ爰・ｦ｡爬ｿ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｶ爰・ｦｷ";
+    public static final String BAutgQ1 = "爬歩ｦｾ爬ｲ爬ｾ爬ｰ 爬・ｦｦ爬ｲ爬ｬ爬ｦ爬ｲ";
+    public static final String s9nJrm = "爬伶ｧ財ｦｰ爰・ｦ｡爬ｿ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬壟ｦｾ爬ｲ爰・爬・ｦ巵ｧ・(爬・ｧ財ｦｯ爬ｾ爬｡爬憫ｦｾ爬ｸ爰財ｦ・ 窶・爬ｬ爬ｨ爰財ｦｧ 爬･爬ｾ爬歩ｦｲ爰・爬鐘ｦ・爬ｰ爬・爬ｦ爰・ｦ籾ｦｾ 爬ｯ爬ｾ爬ｯ爬ｼ";
+    public static final String igWi8J = "爬歩ｦｮ爰財ｦｪ爰・ｦｰ 爬ｸ爬ｾ爬・ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String qLCGT = "爬歩ｦｮ爰財ｦｪ爰金ｦ憫ｦｿ爬ｶ爬ｨ爰・ｦｰ 爬ｸ爬ｮ爬ｾ爬ｨ 爬ｸ爬ｾ爬・ｦ・;
+    public static final String rNdqki = "爬ｭ爰・ｦ歩ｧ財ｦ游ｦｰ";
+    public static final String p6neFw = "爬ｭ爰・ｦ歩ｧ財ｦ游ｦｰ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String MJccBRGxk = "爬ｪ爬ｾ爬･";
+    public static final String IFTc1ZGJ = "爬｡爰財ｦｰ";
+    public static final String xi6mp = "爬ｪ爬ｾ爬･";
+    public static final String hGdTRFb = "爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｪ爰財ｦｯ爬ｾ爬ｰ爰・ｦｨ爰財ｦ・;
+    public static final String AsuoQS5 = "爬鐘ｦ籾ｦｾ爬ｨ爰・爬ｨ爬ｾ爬ｲ 爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String tThc63z = "爬ｸ爬ｬ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ游ｧ・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｨ爬ｾ爬ｲ 爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String Oy4LmH = "爬ｪ爰財ｦｯ爬ｾ爬ｰ爰・ｦｨ爰財ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String gtauzr = "爬・ｦｨ爬ｪ爰財ｦｯ爬ｾ爬ｰ爰・ｦｨ爰財ｦ・;
+    public static final String l4Hvmml8 = "爬鐘ｦ・爬歩ｦｨ爰財ｦ游ｧ・ｦ・ｦｨ爬ｾ爬ｰ爰・爬歩ｧ金ｦｨ爰・爬ｨ爬ｾ爬ｲ 爬ｨ爰・ｦ・;
+    public static final String bgTuWPUhH = "爬・ｦｰ爬・;
+    public static final String YUYLup = "爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・;
+    public static final String wcOHhm = "爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・爬壟ｦｾ爬ｲ爰・ﾂｷ 爬ｸ爬ｮ爰財ｦｪ爬ｾ爬ｦ爬ｨ爬ｾ 爬ｬ爬ｨ爰財ｦｧ 爬・ｦ巵ｧ・;
+    public static final String xnEwz9hVh = "爬游ｧ・ｦｪ爬ｾ爬ｰ";
+    public static final String HgK5Vl6 = "爬游ｧ・ｦｪ爬ｾ爬ｰ 爬ｶ爰≒ｦｰ爰・;
+    public static final String qb1PpZK = "爬游ｧ・ｦｪ爬ｾ爬ｰ 爬ｶ爰・ｦｷ";
+    public static final String TxycDRdE = "爬游ｧ・ｦｪ爬ｾ爬ｰ 爬・ｦ・;
+    public static final String gMsaley1b = "爬ｸ爬ｰ爬ｾ爬､爰・爬ｸ爰金ｦｯ爬ｼ爬ｾ爬・ｦｪ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String yTQFys = "爬ｪ爰・ｦｨ";
+    public static final String tn9In = "爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・;
+    public static final String hjjDEj = "爬ｸ爰財ｦｮ爰≒ｦ･";
+    public static final String iAExh = "爬歩ｦｰ爰財ｦｨ爬ｾ爬ｰ";
+    public static final String FUVvZxWGi = "爬ｫ爰財ｦｰ爬ｿ";
+    public static final String EyEjhLpAO = "爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String b1UBBNLYI = "爬・ｦ伶ｧ・ｦｰ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・;
+    public static final String lV2pJ5 = "爬ｪ爬ｰ爰・ｦｰ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・;
+    public static final String wbZUL = "爬ｨ爬､爰≒ｦｨ 爬ｪ爬ｾ爬･";
+    public static final String EwlRESHx = "爬ｬ爬ｨ爰財ｦｧ 爬ｪ爬ｾ爬･";
+    public static final String VFUyC7YF = "爬ｸ爰財ｦｨ爰財ｦｯ爬ｾ爬ｪ";
+    public static final String gW0ZUbm = "爬ｸ爬ｮ爰財ｦｪ爬ｨ爰財ｦｨ";
+    public static final String c2PS2zw = "爬・ｦｭ爰・ｦｨ-爬・ｦ｡ 爬ｹ爰金ｦｲ";
+    public static final String Kl9Om7Ysr = "爬・ｦ吭ｧ≒ｦｲ: 爬游ｧ財ｦｯ爬ｾ爬ｪ = 爬歩ｧ金ｦ｣ ﾂｷ 爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・= 爬ｬ爬歩ｧ財ｦｰ爬ｰ爰・ｦ籾ｦｾ ﾂｷ 爬ｰ爰・ｦ籾ｦｾ爬ｯ爬ｼ 爬游ｧ財ｦｯ爬ｾ爬ｪ = 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｯ爰金ｦ・;
+    public static final String Yr06rg = "爬・ｦ吭ｧ≒ｦｲ: 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬・爬ｹ爰財ｦｯ爬ｾ爬ｨ爰財ｦ｡爰・ｦｲ 爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・ﾂｷ 爬ｰ爰・ｦ籾ｦｾ爬ｯ爬ｼ 爬游ｧ財ｦｯ爬ｾ爬ｪ = 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｯ爰金ｦ・;
+    public static final String Q8vCfWq2 = "爬游ｧ財ｦｯ爬ｾ爬ｪ";
+    public static final String TFGZk = "爬ｧ爬ｰ爰・爬ｰ爬ｾ爬籾ｧ≒ｦｨ";
+    public static final String PXcH4bbo = "爬ｸ爰金ｦｯ爬ｼ爬ｾ爬・ｦｪ";
+    public static final String b043z = "爬巵ｦｾ爬｡爬ｼ爬､爰・爬・ｦ吭ｧ≒ｦｲ 爬､爰≒ｦｲ爰≒ｦｨ";
+    public static final String aAWX8Fpzo = "爬ｧ爬ｰ爰・爬ｰ爬ｾ爬籾ｧ≒ｦｨ窶ｦ";
+    public static final String NSe0qPs3 = "爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・爬ｹ爬壟ｧ財ｦ巵ｧ・;
+    public static final String z0RjZJX = "爬歩ｧ金ｦ｣ 爬ｯ爰金ｦ・;
+    public static final String HWwJL = "爬歩ｦｾ爬ｰ爰財ｦｭ 爬ｯ爰金ｦ・;
+    public static final String h3AhcO61 = "爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・;
+    public static final String Li6kv4 = "爬｡爬ｿ爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・;
+    public static final String fUZep = "爬ｪ爬ｾ爬･ 爬ｬ爬ｨ爰財ｦｧ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String QIEm9345 = "爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String AUtMIa = "爬ｹ爰財ｦｯ爬ｾ爬ｨ爰財ｦ｡爰・ｦｲ 爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String f83ILs3 = "爬ｰ爰・ｦ籾ｦｾ爬ｯ爬ｼ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｯ爰金ｦ・;
+    public static final String M3c5f = "爬ｮ爬ｾ爬杳ｦ籾ｦｾ爬ｨ爰・爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｯ爰金ｦ・;
+    public static final String qVUD4pxU = "爬ｯ爰金ｦ・爬歩ｦｰ爰・爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・;
+    public static final String UVOsn2il = "爬ｪ爰財ｦｰ爬･爬ｮ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・;
+    public static final String oBEEshgjQ = "爬・ｦｨ 爬ｹ爰財ｦｯ爬ｾ爬ｨ爰財ｦ｡爰・ｦｲ";
+    public static final String UZU7M0Kz = "爬・ｦ霞ｦ・爬ｹ爰財ｦｯ爬ｾ爬ｨ爰財ｦ｡爰・ｦｲ";
+    public static final String jcTOC = "爬ｰ爰・ｦ籾ｦｾ爬ｯ爬ｼ";
+    public static final String ju4Uf6de = "爬ｰ爰・ｦ籾ｦｾ爬ｰ 爬ｮ爬ｾ爬杳ｧ・;
+    public static final String knc4Xfd = "爬ｸ爰財ｦ游ｧ財ｦｰ爰金ｦ・;
+    public static final String e2Vg6c = "爬游ｧ財ｦｰ爬ｿ爬ｮ 爬ｪ爬ｾ爬･";
+    public static final String VpEmFpT = "爬歩ｧ財ｦｯ爬ｾ爬ｪ";
+    public static final String TB40kuC = "爬憫ｦｯ爬ｼ爰・ｦｨ";
+    public static final String d5ICYTRg = "爬｡爰財ｦｯ爬ｾ爬ｶ";
+    public static final String fA64O3 = "爬伶ｧ財ｦｯ爬ｾ爬ｪ";
+    public static final String Txec8rBhB = "爬｡爰財ｦｯ爬ｾ爬ｶ 爬・ｦｫ爬ｸ爰・ｦ・;
+    public static final String I5TTIx = "爬ｶ爰≒ｦｰ爰・;
+    public static final String kNzuZTi = "爬ｶ爰・ｦｷ";
+    public static final String EScMMx8 = "爬・ｦｫ爬ｸ爰・ｦ・;
+    public static final String O8bTd5m = "爬ｬ爬ｾ爬・;
+    public static final String ze6Fba = "爬ｰ爬ｾ爬霞ｦｨ爰財ｦ｡";
+    public static final String xJvHhvtyl = "爬ｸ爰財ｦ歩ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String siPoiO5Oc = "爬ｮ爬ｾ爬・ｦ游ｦｾ爬ｰ";
+    public static final String QhCrI = "爬ｰ爬ｾ爬霞ｦｨ爰財ｦ｡";
+    public static final String G8oeKjbx = "爬ｬ爰・ｦｭ爰・ｦｲ";
+    public static final String mYDcoeFTo = "爬ｮ爬ｾ爬ｸ爰財ｦ・;
+    public static final String PYxtPZ = "爬ｮ爬ｾ爬ｸ爰財ｦ・;
+    public static final String k3arClo = "爬ｫ爰・ｦｦ爬ｾ爬ｰ";
+    public static final String p8uHFfBP = "爬・ｦｯ爬ｼ爬､爬歩ｧ財ｦｷ爰・ｦ､爰財ｦｰ";
+    public static final String BEo3CeU = "爬霞ｦｪ爬ｬ爰・ｦ､爰財ｦ､";
+    public static final String HsstD2K = "爬ｪ爰・ｦｨ";
+    public static final String IhgDfIcZE = "爬鐘ｦ籾ｦｨ爬・爬歩ｧ金ｦｨ爰・爬ｮ爬ｾ爬ｸ爰財ｦ・爬ｨ爰・ｦ・･､ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬游ｦｿ 爬歩ｧ金ｦｨ爰・爬ｶ爰・ｦｪ爰・爬歩ｦｾ爬游ｦ､爰・爬鐘ｦ歩ｦ游ｦｿ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String VV7AWSP = "爬・ｦ伶ｧ・爬鐘ｦ歩ｦ游ｦｿ 爬ｮ爬ｾ爬ｸ爰財ｦ・爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ 爬ｬ爬ｾ 爬ｬ爬ｾ爬巵ｧ≒ｦｨ爭､";
+    public static final String v6y7L = "爬ｮ爰金ｦ｡";
+    public static final String Z4ztLr = "爬霞ｦｲ爰財ｦ游ｦｾ爬ｨ爰・;
+    public static final String pL8Qp2 = "爬ｮ爬ｾ爬ｸ爰財ｦ・爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String HtqhYjc = "爬ｮ爬ｾ爬ｸ爰財ｦ・爬｡爰≒ｦｪ爰財ｦｲ爬ｿ爬歩ｧ・ｦ・;
+    public static final String RwOQt7 = "爬ｫ爰・ｦｦ爬ｾ爬ｰ";
+    public static final String ZBeCWe1ka = "爬ｮ爬ｾ爬ｸ爰財ｦ・爬内ｦｪ爬ｾ爬ｸ爬ｿ爬游ｦｿ";
+    public static final String eoApm = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｯ爬ｾ爬ｨ爬ｶ爬ｨ";
+    public static final String nW0wwj = "爬ｰ爰金ｦ游ｧ・;
+    public static final String H46R4CHOz = "爬ｰ爰金ｦ游ｧ・爬ｬ爰財ｦｰ爬ｾ爬ｶ";
+    public static final String CCFXPF0 = "爬ｰ爰金ｦ游ｧ・爬ｬ爰財ｦｰ爬ｾ爬ｶ 爬ｶ爰≒ｦｰ爰・;
+    public static final String K0MjLsSnP = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬霞ｦｪ爬ｰ 爬ｸ爬ｬ爰≒ｦ・爬ｰ爬吭ｧ・爬・ｦ≒ｦ歩ｧ≒ｦｨ爭､ 爬歩ｧ金ｦｨ爰・爬・ｦもｦｶ 爬ｬ爬ｾ爬ｦ 爬ｦ爬ｿ爬､爰・爬ｬ爰財ｦｯ爬ｾ爬歩ｦ伶ｧ財ｦｰ爬ｾ爬霞ｦｨ爰財ｦ｡爰・爬ｬ爬ｦ爬ｲ爰・爬ｲ爬ｾ爬ｲ 爬ｰ爬吭ｧ・爬・ｦ≒ｦ歩ｧ≒ｦｨ爭､";
+    public static final String eBzj9N = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・;
+    public static final String ijnPjP = "爬ｬ爰財ｦｯ爬ｾ爬歩ｦ伶ｧ財ｦｰ爬ｾ爬霞ｦｨ爰財ｦ｡";
+    public static final String ckTbiE = "爬ｬ爰財ｦｰ爬ｾ爬ｶ";
+    public static final String WYmajH = "爬ｪ爰≒ｦｰ爰・爬歩ｧ財ｦｲ爬ｿ爬ｪ 爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬・;
+    public static final String V7phbl = "爬・ｦｨ爰財ｦｯ 爬ｫ爰財ｦｰ爰・ｦｮ 爬・ｦｪ爬｡爰・ｦ・;
+    public static final String qJTKy = "爬ｬ爬ｾ爬､爬ｿ爬ｲ";
+    public static final String dXMxY = "爬ｸ爰財ｦ游ｧ財ｦｰ爰金ｦ・爬・ｦｨ爬｡爰・;
+    public static final String OAI0V4 = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｮ爬｡爰・ｦｲ 爬ｲ爰金ｦ｡ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String QVEUB = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬籾ｧ金ｦ≒ｦ憫ｦｾ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String IALHzKX = "爬ｸ爰・ｦｭ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String ShT7yzZT5 = "爬ｰ爰金ｦ游ｧ・爬ｬ爰財ｦｰ爬ｾ爬ｶ 爬ｭ爬ｿ爬｡爬ｿ爬・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬歩ｦｾ爬・爬歩ｦｰ爰・･､";
+    public static final String ZlL054B = "爬鐘ｦ・爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・爬ｰ爰金ｦ游ｧ・爬ｬ爰財ｦｰ爬ｾ爬ｶ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬､爰・爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦｾ爬ｰ 爬ｬ爬ｨ爰財ｦｧ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String nK3JlSVix = "爬ｰ爰金ｦ游ｧ・爬ｬ爰財ｦｰ爬ｾ爬ｶ爰・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬鐘ｦ・爬歩ｧ財ｦｲ爬ｿ爬ｪ 爬｡爬ｿ爬歩ｧ金ｦ｡ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ 爬ｨ爬ｾ爭､";
+    public static final String BIjaL = "爬ｰ爰金ｦ游ｧ・爬ｬ爰財ｦｰ爬ｾ爬ｶ 爬ｬ爰財ｦｯ爬ｰ爰財ｦ･ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､ 爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String hulq3 = "爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬もｦｯ爬ｼ爰・ｦｰ 爬ｪ爬ｰ 爬ｸ爰財ｦ游ｧ財ｦｰ爰金ｦ・爬ｬ爬ｦ爬ｲ爰・ｦ巵ｧ・窶・爬・ｦｨ爰財ｦｯ 爬ｫ爰財ｦｰ爰・ｦｮ 爬・ｦｪ爬｡爰・ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String poCzwR = "爬ｪ爰財ｦｰ爬､爬ｿ爬游ｦｿ 爬ｫ爰財ｦｰ爰・ｦｮ 爬・ｦｪ 爬游ｧ・爬｡爰・ｦ游･､";
+    public static final String mu5TVBP6 = "爬鐘ｦ・;
+    public static final String H0meak = "爬ｸ爰財ｦｮ爰≒ｦ･";
+    public static final String uSL9nwcI = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｮ爬｡爰・ｦｲ 爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬壟ｧ財ｦ巵ｧ・爬ｨ爬ｾ 窶・爬ｶ爰≒ｦｧ爰・爬ｰ爬・爬・爬鐘ｦ・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬ｹ爬壟ｧ財ｦ巵ｧ・･､";
+    public static final String LdM7Xpp7w = "爬鐘ｦ游ｦｿ 爬鐘ｦ歩ｦ游ｦｿ 爬ｰ爰金ｦ游ｧ・爬ｬ爰財ｦｰ爬ｾ爬ｶ 爬ｮ爬ｾ爬ｸ爰財ｦ・窶・爬ｰ爰金ｦ游ｧ・爬游ｧ財ｦｯ爬ｾ爬ｬ爰・爬鐘ｦ游ｦｿ 爬ｰ爬・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String ZLvIgRiFz = "爬ｰ爰金ｦ游ｧ・爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬・爬ｰ爰・ｦ樅ｧ財ｦ・;
+    public static final String vc6Poe = "爬ｬ爰・ｦｸ 爬ｫ爰財ｦｰ爰・ｦｮ";
+    public static final String btfjPLm = "爬ｸ爬もｦｶ爰金ｦｧ爬ｨ";
+    public static final String y4idVZE = "爬・ｦ伶ｧ・ｦｰ 爬ｫ爰財ｦｰ爰・ｦｮ";
+    public static final String yqUWcfZwO = "爬ｪ爬ｰ爰・ｦｰ 爬ｫ爰財ｦｰ爰・ｦｮ";
+    public static final String FpDsn = "爬ｫ爬ｲ爬ｾ爬ｫ爬ｲ 爬ｦ爰・ｦ籾ｦｾ爬ｨ";
+    public static final String fEbMuq = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・;
+    public static final String Thgr2pem = "爬ｭ爬ｿ爬｡爬ｿ爬・爬・ｦ霞ｦ游ｦｪ爰≒ｦ・爬ｫ爬ｰ爬ｮ爰財ｦｯ爬ｾ爬・;
+    public static final String HJSUd = "爬・ｧ財ｦｯ爬ｾ爬ｸ爰・ｦ・爬ｪ爰財ｦｰ爬ｸ爰財ｦ､爰≒ｦ､ 爬ｹ爬壟ｧ財ｦ巵ｧ・..";
+    public static final String SehmFRzp = "爬ｭ爬ｿ爬｡爬ｿ爬・爬歩ｦｮ爰財ｦｪ爰財ｦｰ爰・ｦｸ 爬ｹ爬壟ｧ財ｦ巵ｧ・..";
+    public static final String C2nVV = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・ｦｰ 爬ｸ爬ｮ爬ｯ爬ｼ 爬鐘ｦ歩ｦ游ｦｿ 爬､爰財ｦｰ爰≒ｦ游ｦｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
+    public static final String miCrDdKTD = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｸ爬ｮ爰財ｦｪ爬ｨ爰財ｦｨ!";
+    public static final String BoG8w = "爬鐘ｦ｡爬ｿ爬游ｦｰ爰・爬ｫ爬ｿ爬ｰ爰≒ｦｨ";
+    public static final String APK7DYvtE = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・;
+    public static final String B5Ls0 = "爬ｸ爰・ｦｭ 爬歩ｦｰ爬ｾ爬ｰ 爬・ｦ伶ｧ・爬ｫ爬ｲ爬ｾ爬ｫ爬ｲ 爬ｦ爰・ｦ籾ｧ・爬ｨ爬ｿ爬ｨ爭､ 爬鐘ｦ籾ｦｨ爬・爬伶ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬ｰ爬ｿ爬､爰・爬ｸ爰・ｦｭ 爬ｹ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String aTnTW = "爬伶ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬ｰ爬ｿ爬､爰・爬ｸ爰・ｦｭ";
+    public static final String Dmbos = "爬ｬ爬ｾ爬ｦ 爬ｦ爬ｿ爬ｨ";
+    public static final String S6TGft = "爬ｸ爰・ｦｭ 爬ｹ爬壟ｧ財ｦ巵ｧ・..";
+    public static final String V05dejO = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｬ爰財ｦｯ爬ｰ爰財ｦ･";
+    public static final String oMuHQPV4C = "爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・ｦｰ 爬ｸ爬歩ｧ財ｦｷ爬ｮ爬､爬ｾ爬ｰ 爬ｸ爬ｾ爬･爰・爬ｮ爰・ｦｲ爬ｾ爬､爰・爬ｰ爰・ｦ憫ｧ金ｦｲ爬ｿ爬霞ｦｶ爬ｨ 爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ爬ｭ爬ｾ爬ｬ爰・爬歩ｦｮ爬ｾ爬ｨ爰・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
+    public static final String CIozqj9 = "爬ｭ爬ｿ爬｡爬ｿ爬内ｦ游ｦｿ 爬ｶ爬ｬ爰財ｦｦ 爬巵ｦｾ爬｡爬ｼ爬ｾ 爬ｸ爰・ｦｭ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・ 爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・爬・ｦ｡爬ｿ爬・爬ｮ爬ｿ爬歩ｧ財ｦｸ 爬歩ｦｰ爬ｾ 爬ｬ爰財ｦｯ爬ｰ爰財ｦ･ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
+    public static final String t1JJUv4nR = "爬鐘ｦ・爬ｰ爰・ｦ憫ｧ金ｦｲ爬ｿ爬霞ｦｶ爬ｨ爰・爬ｪ爬ｰ爬ｸ爰財ｦｪ爬ｰ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬ｯ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬歩ｦｿ爬巵ｧ・3D 爬ｮ爬｡爰・ｦｲ 爬ｪ爰≒ｦｰ爰金ｦｨ爰・爬歩ｧ財ｦｰ爬ｮ爰・爬・ｦ≒ｦ歩ｦｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・(爬ｮ爰・ｦｮ爬ｰ爬ｿ 爬ｯ爬･爰・ｦｷ爰財ｦ・爬ｨ爬ｯ爬ｼ)爭､ 爬ｸ爰・ｦ伶ｧ≒ｦｲ爰・爬鐘ｦ歩ｧ・爬・ｦｪ爬ｰ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬ｦ爰・ｦ籾ｦｾ爬､爰・爬歩ｦｮ 爬ｰ爰・ｦ憫ｧ金ｦｲ爬ｿ爬霞ｦｶ爬ｨ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ爭､";
+    public static final String wJeV5k = "爬鐘ｦ歩ｦ游ｦｿ 爬・ｦ憫ｦｾ爬ｨ爬ｾ 爬､爰財ｦｰ爰≒ｦ游ｦｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
+    public static final String Xp7Kvkm = "爬・ｦｨ爰≒ｦｮ爬ｾ爬ｨ爬ｿ爬・爬ｫ爬ｾ爬・ｦｲ 爬ｸ爬ｾ爬・ｦ・;
+    public static final String djPnsU3 = "爬鐘ｦ・爬ｫ爰金ｦｨ爰・爬ｮ爰・ｦｮ爬ｰ爬ｿ 爬歩ｦｮ 窶・720p-爬鐘ｦｰ 爬ｬ爰・ｦｶ爬ｿ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｬ爰財ｦｯ爬ｰ爰財ｦ･ 爬ｹ爬､爰・爬ｪ爬ｾ爬ｰ爰・･､ 爬､爬ｬ爰・爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爬､爰・爬ｪ爬ｾ爬ｰ爰・ｦｨ爭､";
+    public static final String y8D34pUs = "爬・ｦｨ爰≒ｦｮ爬ｾ爬ｨ爬ｿ爬・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｸ爬ｮ爬ｯ爬ｼ";
+    public static final String zx489t = "爬鐘ｦ・爬ｫ爰金ｦｨ爰・爬鐘ｦ・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬ｶ爰・ｦｷ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・ｦｰ 爬ｭ爬ｿ爬､爰財ｦ､爬ｿ爬､爰・･､";
+    public static final String EKl9N = "爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ";
+    public static final String j2qnGGAf = "爬歩ｦｮ";
+    public static final String RAhG6CWS4 = "爬ｮ爬ｾ爬杳ｦｾ爬ｰ爬ｿ";
+    public static final String RZJhYR7 = "爬霞ｦ壟ｧ財ｦ・;
+    public static final String Qu9x6R = "爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・;
+    public static final String D07Uk = "爬歩ｦｾ爬ｸ爰財ｦ游ｦｮ";
+    public static final String AYxwr = "爬ｫ爰財ｦｰ爰・ｦｮ 爬歩ｧ財ｦｯ爬ｾ爬ｪ爬壟ｦｾ爬ｰ (PNG)";
+    public static final String aT7aq4 = "爬ｫ爰財ｦｰ爰・ｦｮ 爬歩ｧ財ｦｯ爬ｾ爬ｪ爬壟ｦｾ爬ｰ 爬ｹ爬壟ｧ財ｦ巵ｧ・..";
+    public static final String WoybGk9p = "爬歩ｧ財ｦｯ爬ｾ爬ｪ爬壟ｦｾ爬ｰ 爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・;
+    public static final String NhfFKqPFY = "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬ｯ爰金ｦ・;
+    public static final String MaUFXo = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String zNSx0E = "爬ｫ爬游ｧ・;
+    public static final String xsHoDzb = "爬ｭ爬ｿ爬｡爬ｿ爬・;
+    public static final String mmPzE = "爬・ｦ｡爬ｿ爬・;
+    public static final String vHLkArS = "爬・ｦ｡爬ｿ爬・爬ｬ爬ｾ 爬ｶ爬ｿ爬ｲ爰財ｦｪ爰 爬籾ｧ≒ｦ≒ｦ憫ｧ≒ｦｨ";
+    public static final String cV2DUrIoi = "爬ｮ爰・ｦｲ爰・爬鐘ｦｮ爬ｨ 爬歩ｧ金ｦｨ爰・爬・ｦ｡爬ｿ爬・爬ｨ爰・ｦ・･､";
+    public static final String wk4qPw = "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬・ｧ財ｦｯ爬ｾ爬歩ｧ財ｦｸ爰・ｦｸ 爬壟ｦｾ爬内ｦｯ爬ｼ爬ｾ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String gpEBf = "爬ｲ爰金ｦ｡ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String w2Xonsy = "爬・ｧ財ｦｯ爬ｾ爬ｪ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ爰・爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬伶ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬ｰ爬ｿ 爬ｦ爰・ｦ籾ｦｾ爬､爰・爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬・ｧ財ｦｯ爬ｾ爬歩ｧ財ｦｸ爰・ｦｸ 爬ｦ爬ｰ爬歩ｦｾ爬ｰ爭､";
+    public static final String j1K5669 = "爬ｸ爰・ｦ游ｦｿ爬もｦｸ 爬籾ｧ≒ｦｲ爰≒ｦｨ";
+    public static final String U0nEpVm = "爬ｫ爬ｾ爬・ｦｲ 爬ｮ爰財ｦｯ爬ｾ爬ｨ爰・ｦ憫ｦｾ爬ｰ 爬籾ｧ≒ｦｲ爰≒ｦｨ";
+    public static final String Oibdn4l = "爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ 爬･爰・ｦ歩ｧ・爬ｬ爬ｾ爬巵ｧ≒ｦｨ";
+    public static final String TRGYnCml = "爬ｫ爬游ｧ・爬・爬ｭ爬ｿ爬｡爬ｿ爬・Android-爬鐘ｦｰ 爬ｨ爬ｿ爬憫ｦｸ爰財ｦｬ 爬ｪ爬ｿ爬歩ｦｾ爬ｰ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬ｬ爬ｾ爬巵ｦｾ 爬ｹ爬ｯ爬ｼ, 爬､爬ｾ爬・Tsuki 爬歩ｦ籾ｦｨ爬・爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬ｪ爰≒ｦｰ爰・爬伶ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬ｰ爬ｿ爬ｰ 爬・ｧ財ｦｯ爬ｾ爬歩ｧ財ｦｸ爰・ｦｸ 爬壟ｦｾ爬ｯ爬ｼ 爬ｨ爬ｾ爭､ 爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・爬ｦ爰・ｦ籾ｦ､爰・爬ｸ爰・ｦ籾ｦｾ爬ｨ爰・爬歩ｧ金ｦｨ爰・爬・ｦ・ｦ游ｧ・ｦｮ 爬ｦ爰爬ｰ爰財ｦ倨ｦ歩ｧ財ｦｷ爬｣ 爬壟ｧ・ｦｪ爰・爬ｧ爬ｰ爰≒ｦｨ爭､ 爬・ｧ財ｦｯ爬ｾ爬ｲ爬ｬ爬ｾ爬ｮ爰・爬ｫ爰金ｦｲ爰財ｦ｡爬ｾ爬ｰ爬游ｦｿ 爬ｨ爰・ｦ・ 爬､爬ｾ爬ｰ 爬ｬ爬ｦ爬ｲ爰・爬ｸ爬ｬ 爬ｫ爰金ｦｲ爰財ｦ｡爬ｾ爬ｰ 爬ｬ爰財ｦｰ爬ｾ爬霞ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String DemLY = "爬ｸ爬ｬ 爬ｫ爰金ｦｲ爰財ｦ｡爬ｾ爬ｰ 爬ｬ爰財ｦｰ爬ｾ爬霞ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String hz9TjZ7k = "爬ｸ爬ｬ";
+    public static final String Loe3uKY8R = "爬ｪ爰財ｦｲ爰・;
+    public static final String t7h0Lw72g = "爬ｪ爬・;
+    public static final String o0ZUlGl = "爬ｫ爬ｨ爰財ｦ・爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､ 爬ｨ爬ｯ爬ｼ (.ttf / .otf)";
+    public static final String AvJzZCRf = "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬ｫ爬ｰ爬ｮ爰財ｦｯ爬ｾ爬・爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､ 爬ｨ爬ｯ爬ｼ";
+    public static final String uAs0Syy = "爬・ｦ伶ｧ・爬歩ｦｪ爬ｿ 爬歩ｦｰ爬ｾ爬ｰ 爬憫ｦｨ爰財ｦｯ 爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String TNCMbByD = "爬・ｦ伶ｧ・爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬歩ｦｪ爬ｿ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String rI6N8J7d = "爬・ｦ伶ｧ・爬伶ｧ財ｦｰ爰≒ｦｪ 爬歩ｦｰ爬ｾ爬ｰ 爬憫ｦｨ爰財ｦｯ 爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String bvnWFGXfW = "爬・ｦ憫ｦｿ爬・爬鐘ｦ｡爬ｿ爬・爬歩ｦｰ爬､爰・爬・ｦｨ爰財ｦ､爬､ 2爬游ｦｿ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｲ爬ｾ爬伶ｦｬ爰・;
+    public static final String iRWUz = "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬ｬ爰財ｦｯ爬ｰ爰財ｦ･ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String OdyvU546S = "PSD 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String rhEsU5 = "PSD 爬ｫ爬ｾ爬・ｦｲ: 爬ｸ爬ｬ 爬ｫ爰金ｦｲ爰財ｦ｡爬ｾ爬ｰ 爬ｬ爰財ｦｰ爬ｾ爬霞ｦ・爬歩ｦｰ爰≒ｦｨ-爬・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String wiWiPZB = "PSB (爬ｬ爬｡爬ｼ 爬｡爬歩ｧ≒ｦｮ爰・ｦｨ爰財ｦ・ 爬ｫ爬ｾ爬・ｦｲ 爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､ 爬ｨ爬ｯ爬ｼ爭､ 爬鐘ｦ游ｦｿ PSD 爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬ｸ爰・ｦｭ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String mepfe = "爬ｶ爰≒ｦｧ爰・8-爬ｬ爬ｿ爬・PSD 爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､爭､ 爬鐘ｦ游ｦｿ 爬ｪ爰財ｦｰ爬､爬ｿ 爬壟ｧ財ｦｯ爬ｾ爬ｨ爰・ｦｲ爰・8 爬ｬ爬ｿ爬游ｧ・爬ｰ爰もｦｪ爬ｾ爬ｨ爰財ｦ､爬ｰ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String DecJq8XA = "爬ｶ爰≒ｦｧ爰・RGB PSD 爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､爭､ 爬歩ｦｾ爬ｲ爬ｾ爬ｰ 爬ｮ爰金ｦ｡ RGB-爬､爰・爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ爭､";
+    public static final String kStmBj4F = "爬鐘ｦ・PSD ZIP 爬歩ｦｮ爰財ｦｪ爰財ｦｰ爰・ｦｶ爬ｨ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰・ 爬ｯ爬ｾ 爬鐘ｦ籾ｦｨ爬・爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､ 爬ｨ爬ｯ爬ｼ爭､";
+    public static final String u4ojcAg = "爬鐘ｦ・PSD 爬鐘ｦ・爬ｫ爰金ｦｨ爰・爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ爬ｰ 爬憫ｦｨ爰財ｦｯ 爬籾ｧ≒ｦｬ 爬ｬ爬｡爬ｼ爭､";
+    public static final String KXtU40e = "爬鐘ｦ・PSD 爬ｫ爬ｾ爬・ｦｲ爬游ｦｿ 爬ｨ爬ｷ爰財ｦ・爬・ｦ･爬ｬ爬ｾ 爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String op5Ry = "爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｬ爬ｦ爬ｲ爬ｾ爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬ｫ爬游ｧ・爬ｬ爬ｾ 爬ｭ爬ｿ爬｡爬ｿ爬・爬ｬ爬ｾ爬巵ｧ≒ｦｨ";
+    public static final String UU8WC0B = "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬ｰ爬ｿ爬ｪ爰財ｦｲ爰・ｦｸ";
+    public static final String roKxPZAdt = "爬ｨ爬､爰≒ｦｨ 爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬歩ｧ爬ｭ爬ｾ爬ｬ爰・爬ｬ爬ｸ爬ｬ爰・;
+    public static final String TvTeYHft = "爬ｶ爰≒ｦｧ爰・爬ｪ爬憫ｦｿ爬ｶ爬ｨ";
+    public static final String NmW8EW = "爬ｫ爬ｿ爬・;
+    public static final String gz82Bwwv = "爬ｸ爰財ｦ游ｧ財ｦｰ爰・ｦ・;
+    public static final String qHdqMrr = "爬鐘ｦ歩ｦ・爬憫ｦｾ爬ｯ爬ｼ爬伶ｦｾ爬ｯ爬ｼ, 爬ｨ爬､爰≒ｦｨ 爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ爬ｰ 爬ｨ爬ｿ爬憫ｦｸ爰財ｦｬ 爬ｸ爬ｾ爬・ｦ憫ｧ・･､";
+    public static final String zp1t5 = "爬ｪ爰≒ｦｰ爬ｨ爰・爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ爬ｰ 爬ｫ爰財ｦｰ爰・ｦｮ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ爰・爬ｫ爬ｿ爬・爬ｹ爬ｯ爬ｼ, 爬・ｧ財ｦｯ爬ｾ爬ｸ爬ｪ爰・ｦ歩ｧ財ｦ・爬ｰ爰・ｦｶ爬ｿ爬・爬爬ｿ爬・爬･爬ｾ爬歩ｧ・･､";
+    public static final String bIZI8uXQb = "爬ｪ爰≒ｦｰ爬ｨ爰・爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ爬ｰ 爬ｫ爰財ｦｰ爰・ｦｮ 爬爬ｿ爬・爬ｭ爬ｰ爰・爬ｦ爰・ｦｯ爬ｼ爭､ 爬壟ｧ財ｦｯ爬ｾ爬ｪ爰財ｦ游ｦｾ 爬ｦ爰・ｦ籾ｦｾ爬､爰・爬ｪ爬ｾ爬ｰ爰・･､";
+    public static final String eO26j = "爬鐘ｦ歩ｦｾ爬ｧ爬ｿ爬・爬ｫ爬ｾ爬・ｦｲ 爬ｯ爰金ｦ・爬歩ｦｰ爬ｾ爬ｰ 爬ｸ爬ｮ爬ｯ爬ｼ";
+    public static final String zDGiPpt7 = "爬鐘ｦ歩ｦ游ｦｿ爬ｰ 爬ｪ爬ｰ 爬鐘ｦ歩ｦ游ｦｿ";
+    public static final String xx8Cl = "爬ｸ爬ｬ 爬鐘ｦ歩ｦｸ爬ｾ爬･爰・;
+    public static final String J3JFmSR7 = "爬ｪ爰財ｦｰ爬､爬ｿ爬游ｦｿ 爬ｫ爬ｾ爬・ｦｲ 爬・ｦ伶ｧ・ｦｰ爬游ｦｿ 爬ｯ爰・ｦ籾ｦｾ爬ｨ爰・爬ｶ爰・ｦｷ 爬ｹ爬ｯ爬ｼ 爬ｸ爰・ｦ籾ｦｾ爬ｨ 爬･爰・ｦ歩ｧ・爬ｶ爰≒ｦｰ爰・爬ｹ爬ｯ爬ｼ爭､";
+    public static final String q0e8Yff = "爬ｪ爰財ｦｰ爬､爬ｿ爬游ｦｿ 爬ｫ爬ｾ爬・ｦｲ 爬ｪ爰財ｦｲ爰・ｦｹ爰・ｦ｡ 爬･爰・ｦ歩ｧ・爬ｶ爰≒ｦｰ爰・爬ｹ爬ｯ爬ｼ, 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬・ｦ歩ｦｾ爬ｰ爰・爬ｸ爰財ｦ游ｧ財ｦｯ爬ｾ爬・爬ｹ爬ｯ爬ｼ爰・･､";
+    public static final String UpcHuSs = "爬ｸ爰財ｦｪ爰財ｦｲ爬ｿ爬・爬歩ｦｰ爬､爰・爬ｪ爰財ｦｲ爰・ｦｹ爰・ｦ｡ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ爰・爬ｰ爬ｾ爬籾ｧ≒ｦｨ";
+    public static final String z2zRmbNAd = "爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｿ爬ｨ 爬･爰・ｦ歩ｧ・爬ｰ爬・爬ｬ爬ｾ爬巵ｦｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String v8Q242F = "爬・ｧ財ｦｯ爬ｾ爬ｪ爬游ｦｿ 爬ｹ爬爬ｾ爰・爬ｬ爬ｨ爰財ｦｧ 爬ｹ爬ｯ爬ｼ爰・爬伶ｧ・ｦ巵ｧ・;
+    public static final String EvVuT9FBt = "爬歩ｧ 爬ｭ爰≒ｦｲ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｦｿ爬ｲ 爬､爬ｾ爬ｰ 爬鐘ｦ歩ｦ游ｦｿ 爬ｰ爬ｿ爬ｪ爰金ｦｰ爰財ｦ・爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・爬ｸ爰・ｦｭ 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､ 爬鐘ｦ游ｦｿ 爬ｪ爬ｾ爬爬ｾ爬ｨ爰金ｦ・爬鐘ｦ・爬ｬ爬ｾ爬・爬爬ｿ爬・爬歩ｦｰ爬ｾ爬ｰ 爬鐘ｦ歩ｦｮ爬ｾ爬､爰財ｦｰ 爬霞ｦｪ爬ｾ爬ｯ爬ｼ 窶・爬鐘ｦ､爰・爬ｶ爰≒ｦｧ爰・爬､爰財ｦｰ爰≒ｦ游ｦｿ 爬・爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・ｦｰ 爬ｮ爬｡爰・ｦｲ 爬・ｦ巵ｧ・ 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬歩ｦｿ爬巵ｧ≒ｦ・爬ｨ爰・ｦ・･､";
+    public static final String pOZQrrMu5 = "爬ｰ爬ｿ爬ｪ爰金ｦｰ爰財ｦ・爬ｪ爬ｾ爬爬ｾ爬ｨ";
+    public static final String p0xGmRFX9 = "爬鐘ｦ籾ｦｨ 爬ｨ爬ｯ爬ｼ";
+    public static final String q6xC4q = "Tsuki 爬歩ｧ財ｦｰ爰財ｦｯ爬ｾ爬ｶ 爬ｰ爬ｿ爬ｪ爰金ｦｰ爰財ｦ・;
+    public static final String BzHJ2 = "爬鐘ｦ・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬鐘ｦ籾ｦｨ爬・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ爬ｰ 爬ｮ爬､爰・爬歩ｧ金ｦｨ爰・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｨ爰・ｦ・･､";
+    public static final String QENyu4 = "爬鐘ｦ・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬歩ｦｰ爬ｾ爬ｰ 爬ｮ爬､爰・爬ｸ爬ｮ爬ｯ爬ｼ爬歩ｦｾ爬ｲ 爬ｨ爰・ｦ・窶・爬・ｦ伶ｧ・爬歩ｧ金ｦｨ爰・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬歩ｧ・爬歩ｦｿ爬巵ｧ≒ｦ游ｦｾ 爬ｦ爰謂ｦｰ爰財ｦ倨ｧ財ｦｯ 爬ｦ爬ｿ爬ｨ爭､";
+    public static final String iC97vg = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｦ游ｦｿ 爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬鐘ｦ歩ｦｬ爬ｾ爬ｰ 爬鐘ｦ｡爬ｿ爬游ｦｰ爰・爬籾ｧ≒ｦｲ爰≒ｦｨ, 爬､爬ｾ爬ｰ爬ｪ爬ｰ 爬・ｦｬ爬ｾ爬ｰ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String dmwLG9iQp = "爬ｭ爬ｿ爬｡爬ｿ爬・爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬歩ｦｰ爬ｾ爬ｰ 爬ｸ爬ｮ爬ｯ爬ｼ 爬ｮ爰・ｦｮ爬ｰ爬ｿ 爬ｶ爰・ｦｷ 爬ｹ爬ｯ爬ｼ爰・爬伶ｧ・ｦ巵ｧ・･､ 爬歩ｦｮ 爬ｰ爰・ｦ憫ｧ金ｦｲ爬ｿ爬霞ｦｶ爬ｨ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ, 爬・ｦ･爬ｬ爬ｾ 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬巵ｧ金ｦ・爬鐘ｦ歩ｦ游ｦｿ 爬・ｦもｦｶ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String zXAtVx4u = "爬鐘ｦ・爬ｭ爬ｿ爬｡爬ｿ爬・爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬歩ｦｰ爬ｾ爬ｰ 爬憫ｦｨ爰財ｦｯ 爬ｯ爬･爰・ｦｷ爰財ｦ・爬籾ｦｾ爬ｲ爬ｿ 爬ｸ爰財ｦ游ｧ金ｦｰ爰・ｦ・爬ｨ爰・ｦ・･､ 爬歩ｦｿ爬巵ｧ・爬憫ｦｾ爬ｯ爬ｼ爬伶ｦｾ 爬籾ｦｾ爬ｲ爬ｿ 爬歩ｦｰ爰・爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String n5IxHaO = "爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・ｦｰ 爬ｭ爬ｿ爬｡爬ｿ爬・爬鐘ｦｨ爬歩ｧ金ｦ｡爬ｾ爬ｰ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｦ游ｦｿ 爬伶ｧ財ｦｰ爬ｹ爬｣ 爬歩ｦｰ爰・ｦｨ爬ｿ爭､ 爬歩ｦｮ 爬ｰ爰・ｦ憫ｧ金ｦｲ爬ｿ爬霞ｦｶ爬ｨ 爬ｬ爬ｾ 爬ｫ爰財ｦｰ爰・ｦｮ 爬ｰ爰・ｦ・爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String r9phQ = "爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬歩ｦｰ爬ｾ 爬ｭ爬ｿ爬｡爬ｿ爬内ｦ游ｦｿ 爬・ｦｰ 爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬壟ｧ財ｦ巵ｧ・爬ｨ爬ｾ爭､ 爬・ｦｨ爰≒ｦ伶ｧ財ｦｰ爬ｹ 爬歩ｦｰ爰・爬・ｦｬ爬ｾ爬ｰ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String bAEcY = "爬伶ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬ｰ爬ｿ爬､爰・爬ｸ爰・ｦｭ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬歩ｦｰ爬ｾ 爬ｫ爬ｾ爬・ｦｲ爬游ｦｿ 爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ爬ｰ 爬憫ｦｨ爰財ｦｯ 爬ｰ爬ｾ爬籾ｦｾ 爬・ｦ巵ｧ・･､ 爬籾ｦｾ爬ｲ爬ｿ 爬ｸ爰財ｦ游ｧ金ｦｰ爰・ｦ・爬ｦ爰・ｦ籾ｧ≒ｦｨ 爬鐘ｦｬ爬・爬壟ｦｾ爬・ｦｲ爰・爬ｸ爰財ｦ游ｧ金ｦｰ爰・ｦ・爬・ｧ財ｦｯ爬ｾ爬歩ｧ財ｦｸ爰・ｦｸ 爬ｦ爬ｿ爬ｨ, 爬､爬ｾ爬ｰ爬ｪ爬ｰ 爬・ｦｬ爬ｾ爬ｰ 爬ｸ爰・ｦｭ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String Wdbqe = "爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・GPU 爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬壟ｧ財ｦ巵ｧ・爬ｨ爬ｾ 窶・爬､爬ｾ爬ｰ 爬ｬ爬ｦ爬ｲ爰・爬ｬ爰・ｦｸ爬ｿ爬・爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・爬ｦ爰・ｦ籾ｦｾ爬ｨ爰・爬ｹ爬壟ｧ財ｦ巵ｧ・･､";
+    public static final String JPg2Z1L = "爬ｮ爬ｾ爬ｰ爰財ｦ歩ｦｾ爬ｰ爰・ｦｰ 爬ｨ爬ｾ爬ｮ";
+    public static final String mCGmCRW = "爬ｮ爬ｾ爬ｰ爰財ｦ歩ｦｾ爬ｰ爰・ｦｰ 爬ｨ爬ｾ爬ｮ";
+    public static final String IS9v1DpN = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ 爬ｨ爬ｾ爬ｮ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬鐘ｦ・爬ｮ爬ｾ爬ｰ爰財ｦ歩ｦｾ爬ｰ 爬ｧ爬ｰ爬､爰・爬ｪ爬ｾ爬ｰ爰・ marker.key(\"name\")";
+    public static final String gkW2pCA = "爬・ｧ財ｦｯ爬ｾ爬ｪ";
+    public static final String DlTIRa = "爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ";
+    public static final String I3k2M3 = "爬ｸ爬ｾ爬ｹ爬ｾ爬ｯ爰財ｦｯ";
+    public static final String h7yR2 = "爬ｭ爬ｾ爬ｷ爬ｾ";
+    public static final String v2bbm = "爬ｫ爰金ｦｨ爰・ｦｰ 爬ｭ爬ｾ爬ｷ爬ｾ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String eK9rF7 = "爬､爰謂ｦｰ爬ｿ";
+    public static final String f96LEpA = "爬ｮ爬｡爰・ｦｲ";
     public static final String fTkY3b8 = "Android";
     public static final String mdb6d = "GPU";
-    public static final String jQ5FNQp = "একবার প্রজেক্ট খুললে জানা যাবে";
-    public static final String mJ0Y7QkZ = "ডিভাইস তথ্য কপি";
-    public static final String qpa2lv = "কপি হয়েছে";
-    public static final String CXeYg = "শেষ ক্র্যাশ রিপোর্ট পাঠান";
-    public static final String rwjeq = "Keyflow কোনো এক সময় হঠাৎ বন্ধ হয়ে গিয়েছিল এবং রিপোর্টটি এখনও এই ফোনে আছে। এটি পাঠানোই সেই ক্র্যাশ ঠিক করার একমাত্র উপায়।";
-    public static final String ZzGvp9z = "Keyflow Discord-এ যোগ দিন";
-    public static final String P6ghhKX = "প্রশ্ন করুন, আপনার এডিট শেয়ার করুন এবং আপডেটের খবর সবার আগে পান";
-    public static final String dHE3mJna = "ইন্টারফেসের সাইজ";
-    public static final String CYlxBT = "স্বয়ংক্রিয়";
-    public static final String Z2qTR3J = "Smallest width (ডেভেলপার অপশন) বা ডিসপ্লে সাইজ সবকিছু ছোট করে দিলেও বাটন ও প্যানেল এই ফোনের স্বাভাবিক সাইজে রাখে";
-    public static final String aAKFOgtZF = "বড় (115%)";
-    public static final String OJBakbOE = "আরও বড় (130%)";
-    public static final String V0lNCJI = "Android অনুসরণ";
-    public static final String lwpHdgN8 = "Android-এর ডিসপ্লে সেটিংসের সাইজ যেমন আছে তেমন ব্যবহার করুন";
-    public static final String VXtlSxY1 = "ব্যবহৃত সাইজ (Android-এর তুলনায়)";
-    public static final String KZnCc = "সমস্যা জানান";
-    public static final String oQpyb = "কী ভুল হয়েছে লিখুন। আপনার বিল্ড ও ডিভাইসের তথ্য স্বয়ংক্রিয়ভাবে যুক্ত হয় — বাগ খুঁজে পাওয়া যাবে কি না তা প্রায়ই এগুলোই ঠিক করে দেয়। আপনার প্রজেক্টের কিছুই এতে থাকে না।";
-    public static final String CQOy3m = "এক লাইনে সারাংশ";
-    public static final String rUC2C = "যেমন: গ্লো যোগ করার পর টেক্সট অদৃশ্য হয়ে যায়";
-    public static final String AfvYCn = "কী ভুল হয়েছে";
-    public static final String abfa99w = "আপনি কী আশা করেছিলেন, আর কী হয়েছে";
-    public static final String xqv9LS = "ঠিক আগে কী করেছিলেন (ঐচ্ছিক)";
-    public static final String nntB6 = "যে ধাপগুলো এতে নিয়ে যায়, যদি আবার ঘটাতে পারেন";
-    public static final String aVT8UTdKa = "স্বয়ংক্রিয়ভাবে যুক্ত";
-    public static final String qXVWGl = "পাঠান";
-    public static final String DbGQX10CH = "Keyflow সমস্যার রিপোর্ট";
+    public static final String jQ5FNQp = "爬鐘ｦ歩ｦｬ爬ｾ爬ｰ 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬籾ｧ≒ｦｲ爬ｲ爰・爬憫ｦｾ爬ｨ爬ｾ 爬ｯ爬ｾ爬ｬ爰・;
+    public static final String mJ0Y7QkZ = "爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ 爬､爬･爰財ｦｯ 爬歩ｦｪ爬ｿ";
+    public static final String qpa2lv = "爬歩ｦｪ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String CXeYg = "爬ｶ爰・ｦｷ 爬歩ｧ財ｦｰ爰財ｦｯ爬ｾ爬ｶ 爬ｰ爬ｿ爬ｪ爰金ｦｰ爰財ｦ・爬ｪ爬ｾ爬爬ｾ爬ｨ";
+    public static final String rwjeq = "Tsuki 爬歩ｧ金ｦｨ爰・爬鐘ｦ・爬ｸ爬ｮ爬ｯ爬ｼ 爬ｹ爬爬ｾ爰・爬ｬ爬ｨ爰財ｦｧ 爬ｹ爬ｯ爬ｼ爰・爬伶ｦｿ爬ｯ爬ｼ爰・ｦ巵ｦｿ爬ｲ 爬鐘ｦｬ爬・爬ｰ爬ｿ爬ｪ爰金ｦｰ爰財ｦ游ｦ游ｦｿ 爬鐘ｦ籾ｦｨ爬・爬鐘ｦ・爬ｫ爰金ｦｨ爰・爬・ｦ巵ｧ・･､ 爬鐘ｦ游ｦｿ 爬ｪ爬ｾ爬爬ｾ爬ｨ爰金ｦ・爬ｸ爰・ｦ・爬歩ｧ財ｦｰ爰財ｦｯ爬ｾ爬ｶ 爬爬ｿ爬・爬歩ｦｰ爬ｾ爬ｰ 爬鐘ｦ歩ｦｮ爬ｾ爬､爰財ｦｰ 爬霞ｦｪ爬ｾ爬ｯ爬ｼ爭､";
+    public static final String ZzGvp9z = "Tsuki Discord-爬・爬ｯ爰金ｦ・爬ｦ爬ｿ爬ｨ";
+    public static final String P6ghhKX = "爬ｪ爰財ｦｰ爬ｶ爰財ｦｨ 爬歩ｦｰ爰≒ｦｨ, 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬鐘ｦ｡爬ｿ爬・爬ｶ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ 爬鐘ｦｬ爬・爬・ｦｪ爬｡爰・ｦ游ｧ・ｦｰ 爬籾ｦｬ爬ｰ 爬ｸ爬ｬ爬ｾ爬ｰ 爬・ｦ伶ｧ・爬ｪ爬ｾ爬ｨ";
+    public static final String dHE3mJna = "爬・ｦｨ爰財ｦ游ｦｾ爬ｰ爬ｫ爰・ｦｸ爰・ｦｰ 爬ｸ爬ｾ爬・ｦ・;
+    public static final String CYlxBT = "爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ";
+    public static final String Z2qTR3J = "Smallest width (爬｡爰・ｦｭ爰・ｦｲ爬ｪ爬ｾ爬ｰ 爬・ｦｪ爬ｶ爬ｨ) 爬ｬ爬ｾ 爬｡爬ｿ爬ｸ爬ｪ爰財ｦｲ爰・爬ｸ爬ｾ爬・ｦ・爬ｸ爬ｬ爬歩ｦｿ爬巵ｧ・爬巵ｧ金ｦ・爬歩ｦｰ爰・爬ｦ爬ｿ爬ｲ爰・ｦ・爬ｬ爬ｾ爬游ｦｨ 爬・爬ｪ爰財ｦｯ爬ｾ爬ｨ爰・ｦｲ 爬鐘ｦ・爬ｫ爰金ｦｨ爰・ｦｰ 爬ｸ爰財ｦｬ爬ｾ爬ｭ爬ｾ爬ｬ爬ｿ爬・爬ｸ爬ｾ爬・ｦ憫ｧ・爬ｰ爬ｾ爬籾ｧ・;
+    public static final String aAKFOgtZF = "爬ｬ爬｡爬ｼ (115%)";
+    public static final String OJBakbOE = "爬・ｦｰ爬・爬ｬ爬｡爬ｼ (130%)";
+    public static final String V0lNCJI = "Android 爬・ｦｨ爰≒ｦｸ爬ｰ爬｣";
+    public static final String lwpHdgN8 = "Android-爬鐘ｦｰ 爬｡爬ｿ爬ｸ爬ｪ爰財ｦｲ爰・爬ｸ爰・ｦ游ｦｿ爬もｦｸ爰・ｦｰ 爬ｸ爬ｾ爬・ｦ・爬ｯ爰・ｦｮ爬ｨ 爬・ｦ巵ｧ・爬､爰・ｦｮ爬ｨ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String VXtlSxY1 = "爬ｬ爰財ｦｯ爬ｬ爬ｹ爰・ｦ､ 爬ｸ爬ｾ爬・ｦ・(Android-爬鐘ｦｰ 爬､爰≒ｦｲ爬ｨ爬ｾ爬ｯ爬ｼ)";
+    public static final String KZnCc = "爬ｸ爬ｮ爬ｸ爰財ｦｯ爬ｾ 爬憫ｦｾ爬ｨ爬ｾ爬ｨ";
+    public static final String oQpyb = "爬歩ｧ 爬ｭ爰≒ｦｲ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・爬ｲ爬ｿ爬籾ｧ≒ｦｨ爭､ 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬ｬ爬ｿ爬ｲ爰財ｦ｡ 爬・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・ｦｰ 爬､爬･爰財ｦｯ 爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ爬ｭ爬ｾ爬ｬ爰・爬ｯ爰≒ｦ歩ｧ財ｦ､ 爬ｹ爬ｯ爬ｼ 窶・爬ｬ爬ｾ爬・爬籾ｧ≒ｦ≒ｦ憫ｧ・爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬ｬ爰・爬歩ｦｿ 爬ｨ爬ｾ 爬､爬ｾ 爬ｪ爰財ｦｰ爬ｾ爬ｯ爬ｼ爬・爬鐘ｦ伶ｧ≒ｦｲ爰金ｦ・爬爬ｿ爬・爬歩ｦｰ爰・爬ｦ爰・ｦｯ爬ｼ爭､ 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬歩ｦｿ爬巵ｧ≒ｦ・爬鐘ｦ､爰・爬･爬ｾ爬歩ｧ・爬ｨ爬ｾ爭､";
+    public static final String CQOy3m = "爬鐘ｦ・爬ｲ爬ｾ爬・ｦｨ爰・爬ｸ爬ｾ爬ｰ爬ｾ爬もｦｶ";
+    public static final String rUC2C = "爬ｯ爰・ｦｮ爬ｨ: 爬伶ｧ財ｦｲ爰・爬ｯ爰金ｦ・爬歩ｦｰ爬ｾ爬ｰ 爬ｪ爬ｰ 爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬・ｦｦ爰・ｦｶ爰財ｦｯ 爬ｹ爬ｯ爬ｼ爰・爬ｯ爬ｾ爬ｯ爬ｼ";
+    public static final String AfvYCn = "爬歩ｧ 爬ｭ爰≒ｦｲ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String abfa99w = "爬・ｦｪ爬ｨ爬ｿ 爬歩ｧ 爬・ｦｶ爬ｾ 爬歩ｦｰ爰・ｦ巵ｦｿ爬ｲ爰・ｦｨ, 爬・ｦｰ 爬歩ｧ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String xqv9LS = "爬爬ｿ爬・爬・ｦ伶ｧ・爬歩ｧ 爬歩ｦｰ爰・ｦ巵ｦｿ爬ｲ爰・ｦｨ (爬説ｦ壟ｧ財ｦ巵ｦｿ爬・";
+    public static final String nntB6 = "爬ｯ爰・爬ｧ爬ｾ爬ｪ爬伶ｧ≒ｦｲ爰・爬鐘ｦ､爰・爬ｨ爬ｿ爬ｯ爬ｼ爰・爬ｯ爬ｾ爬ｯ爬ｼ, 爬ｯ爬ｦ爬ｿ 爬・ｦｬ爬ｾ爬ｰ 爬倨ｦ游ｦｾ爬､爰・爬ｪ爬ｾ爬ｰ爰・ｦｨ";
+    public static final String aVT8UTdKa = "爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ爬ｭ爬ｾ爬ｬ爰・爬ｯ爰≒ｦ歩ｧ財ｦ､";
+    public static final String qXVWGl = "爬ｪ爬ｾ爬爬ｾ爬ｨ";
+    public static final String DbGQX10CH = "Tsuki 爬ｸ爬ｮ爬ｸ爰財ｦｯ爬ｾ爬ｰ 爬ｰ爬ｿ爬ｪ爰金ｦｰ爰財ｦ・;
     public static final String Y2tFac8KB = "PRO";
-    public static final String OnwhP = "Keyflow Pro";
-    public static final String D8X9FKl = "সব ইফেক্ট ও টুল আনলক করুন";
-    public static final String CzTLs = "সব Pro ইফেক্ট: গ্লো, পার্টিকেল, ক্রোমা কী ও আরও";
-    public static final String yRmmncVe = "3D ক্যামেরা লেয়ার";
-    public static final String SWovo0uRZ = "স্পিড র\u200d্যাম্প";
-    public static final String iUuhCJp = "ভিডিও স্টেবিলাইজার";
-    public static final String xSHCvGQ = "স্বাধীন ডেভেলপমেন্টে সহায়তা করুন";
-    public static final String u7QQRBvi = "Pro চালু আছে";
-    public static final String MITR2QJIt = "Keyflow-কে সমর্থন করার জন্য ধন্যবাদ। সব Pro ইফেক্ট ও ফিচার আনলক হয়েছে।";
-    public static final String Eubmlj9pJ = "সাবস্ক্রিপশন ম্যানেজ করুন";
-    public static final String B9GrEyG = "ক্রয় রিস্টোর করুন";
-    public static final String brRiCPTB = "Pro রিস্টোর হলো";
-    public static final String PkewBYc = "এই Google অ্যাকাউন্টে কোনো সক্রিয় Keyflow Pro সাবস্ক্রিপশন নেই";
-    public static final String UQmw74 = "Google Play-তে সংযোগ করা যায়নি। আপনার কানেকশন দেখে আবার চেষ্টা করুন।";
-    public static final String d0dAe4g27 = "সাপ্তাহিক";
-    public static final String zvF04kB3 = "মাসিক";
-    public static final String kppSbArm = "বার্ষিক";
-    public static final String VYA65X = "সপ্তাহ";
-    public static final String xOB9v = "মাস";
-    public static final String pmP4T3 = "বছর";
-    public static final String OfgwsMjT = "সেরা মূল্য";
-    public static final String JHrN3W = "সাবস্ক্রাইব";
-    public static final String F0MdPqD = "পেমেন্ট মুলতুবি আছে। পেমেন্ট সম্পন্ন হলেই Pro আনলক হবে।";
-    public static final String dJwVW = "ক্রয়টি সম্পন্ন হয়নি। অনুগ্রহ করে আবার চেষ্টা করুন।";
-    public static final String kKMXOGsie = "Keyflow Pro-তে স্বাগতম!";
-    public static final String vTfV1sc9 = "এই ডিভাইসে Google Play বিলিং পাওয়া যাচ্ছে না। Play Store ইনস্টল করা আছে এবং আপনি সাইন ইন করেছেন কি না দেখে নিন।";
-    public static final String mabtIzrE = "এখন সাবস্ক্রিপশন লোড করা যাচ্ছে না। আপনার কানেকশন দেখে আবার চেষ্টা করুন।";
-    public static final String r8XD9sx = "আবার চেষ্টা";
+    public static final String OnwhP = "Tsuki Pro";
+    public static final String D8X9FKl = "爬ｸ爬ｬ 爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬・爬游ｧ≒ｦｲ 爬・ｦｨ爬ｲ爬・爬歩ｦｰ爰≒ｦｨ";
+    public static final String CzTLs = "爬ｸ爬ｬ Pro 爬・ｦｫ爰・ｦ歩ｧ財ｦ・ 爬伶ｧ財ｦｲ爰・ 爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ爬歩ｧ・ｦｲ, 爬歩ｧ財ｦｰ爰金ｦｮ爬ｾ 爬歩ｧ 爬・爬・ｦｰ爬・;
+    public static final String yRmmncVe = "3D 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ";
+    public static final String SWovo0uRZ = "爬ｸ爰財ｦｪ爬ｿ爬｡ 爬ｰ\u200d爰財ｦｯ爬ｾ爬ｮ爰財ｦｪ";
+    public static final String iUuhCJp = "爬ｭ爬ｿ爬｡爬ｿ爬・爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦｾ爬ｰ";
+    public static final String xSHCvGQ = "爬ｸ爰財ｦｬ爬ｾ爬ｧ爰爬ｨ 爬｡爰・ｦｭ爰・ｦｲ爬ｪ爬ｮ爰・ｦｨ爰財ｦ游ｧ・爬ｸ爬ｹ爬ｾ爬ｯ爬ｼ爬､爬ｾ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String u7QQRBvi = "Pro 爬壟ｦｾ爬ｲ爰・爬・ｦ巵ｧ・;
+    public static final String MITR2QJIt = "Tsuki-爬歩ｧ・爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｨ 爬歩ｦｰ爬ｾ爬ｰ 爬憫ｦｨ爰財ｦｯ 爬ｧ爬ｨ爰財ｦｯ爬ｬ爬ｾ爬ｦ爭､ 爬ｸ爬ｬ Pro 爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬・爬ｫ爬ｿ爬壟ｦｾ爬ｰ 爬・ｦｨ爬ｲ爬・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
+    public static final String Eubmlj9pJ = "爬ｸ爬ｾ爬ｬ爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｿ爬ｪ爬ｶ爬ｨ 爬ｮ爰財ｦｯ爬ｾ爬ｨ爰・ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String B9GrEyG = "爬歩ｧ財ｦｰ爬ｯ爬ｼ 爬ｰ爬ｿ爬ｸ爰財ｦ游ｧ金ｦｰ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String brRiCPTB = "Pro 爬ｰ爬ｿ爬ｸ爰財ｦ游ｧ金ｦｰ 爬ｹ爬ｲ爰・;
+    public static final String PkewBYc = "爬鐘ｦ・Google 爬・ｧ財ｦｯ爬ｾ爬歩ｦｾ爬霞ｦｨ爰財ｦ游ｧ・爬歩ｧ金ｦｨ爰・爬ｸ爬歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ Tsuki Pro 爬ｸ爬ｾ爬ｬ爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｿ爬ｪ爬ｶ爬ｨ 爬ｨ爰・ｦ・;
+    public static final String UQmw74 = "Google Play-爬､爰・爬ｸ爬もｦｯ爰金ｦ・爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬歩ｦｾ爬ｨ爰・ｦ歩ｦｶ爬ｨ 爬ｦ爰・ｦ籾ｧ・爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String d0dAe4g27 = "爬ｸ爬ｾ爬ｪ爰財ｦ､爬ｾ爬ｹ爬ｿ爬・;
+    public static final String zvF04kB3 = "爬ｮ爬ｾ爬ｸ爬ｿ爬・;
+    public static final String kppSbArm = "爬ｬ爬ｾ爬ｰ爰財ｦｷ爬ｿ爬・;
+    public static final String VYA65X = "爬ｸ爬ｪ爰財ｦ､爬ｾ爬ｹ";
+    public static final String xOB9v = "爬ｮ爬ｾ爬ｸ";
+    public static final String pmP4T3 = "爬ｬ爬巵ｦｰ";
+    public static final String OfgwsMjT = "爬ｸ爰・ｦｰ爬ｾ 爬ｮ爰もｦｲ爰財ｦｯ";
+    public static final String JHrN3W = "爬ｸ爬ｾ爬ｬ爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｾ爬・ｦｬ";
+    public static final String F0MdPqD = "爬ｪ爰・ｦｮ爰・ｦｨ爰財ｦ・爬ｮ爰≒ｦｲ爬､爰≒ｦｬ爬ｿ 爬・ｦ巵ｧ・･､ 爬ｪ爰・ｦｮ爰・ｦｨ爰財ｦ・爬ｸ爬ｮ爰財ｦｪ爬ｨ爰財ｦｨ 爬ｹ爬ｲ爰・ｦ・Pro 爬・ｦｨ爬ｲ爬・爬ｹ爬ｬ爰・･､";
+    public static final String dJwVW = "爬歩ｧ財ｦｰ爬ｯ爬ｼ爬游ｦｿ 爬ｸ爬ｮ爰財ｦｪ爬ｨ爰財ｦｨ 爬ｹ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬・ｦｨ爰≒ｦ伶ｧ財ｦｰ爬ｹ 爬歩ｦｰ爰・爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String kKMXOGsie = "Tsuki Pro-爬､爰・爬ｸ爰財ｦｬ爬ｾ爬伶ｦ､爬ｮ!";
+    public static final String vTfV1sc9 = "爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・Google Play 爬ｬ爬ｿ爬ｲ爬ｿ爬・爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬壟ｧ財ｦ巵ｧ・爬ｨ爬ｾ爭､ Play Store 爬・ｦｨ爬ｸ爰財ｦ游ｦｲ 爬歩ｦｰ爬ｾ 爬・ｦ巵ｧ・爬鐘ｦｬ爬・爬・ｦｪ爬ｨ爬ｿ 爬ｸ爬ｾ爬・ｦｨ 爬・ｦｨ 爬歩ｦｰ爰・ｦ巵ｧ・ｦｨ 爬歩ｦｿ 爬ｨ爬ｾ 爬ｦ爰・ｦ籾ｧ・爬ｨ爬ｿ爬ｨ爭､";
+    public static final String mabtIzrE = "爬鐘ｦ籾ｦｨ 爬ｸ爬ｾ爬ｬ爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｿ爬ｪ爬ｶ爬ｨ 爬ｲ爰金ｦ｡ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬壟ｧ財ｦ巵ｧ・爬ｨ爬ｾ爭､ 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬歩ｦｾ爬ｨ爰・ｦ歩ｦｶ爬ｨ 爬ｦ爰・ｦ籾ｧ・爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String r8XD9sx = "爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ";
     public static final String GNxzq85x = Y4rQFLLv(new int[]{17, 63, 35, 60, 54, 53, 45, Token.CASE, 2517, 2538, Token.f144DO, 2517, 2525, Token.f144DO, 2511, 2544, 2533, 2501, 2533, Token.f144DO, 2544, 2538, 2533, 2550, 2538, 2455, 2558, 2546, Token.f144DO, 2511, 2538, 2532, Token.f144DO, 2531, 2549, 2534, 2461, 2497, 2461, Token.SWITCH, Token.f144DO, 2558, 2532, 2525, Token.f144DO, 2517, 2558, 2461, Token.f144DO, 10, 40, 53, Token.f144DO, 2524, 2546, 2536, 2511, Token.f144DO, 2511, 2538, 2532, Token.f144DO, 2549, 2532, 2550, 2461, Token.f144DO, 2546, 2532, 2366, Token.f144DO, 10, 40, 53, Token.f144DO, 2540, 2459, 2557, 2459, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.CASE, 2538, Token.f144DO, 2527, 2545, 2533, 2530, 2533, 2549, 2534, 2532, 2536, Token.f144DO, 2527, 2455, 2549, 2532, 2544, 2461, Token.f144DO, 2544, 2532, 2505, 2549, 2534, 2532, Token.f144DO, 2549, 2532, 2549, 2534, 2366});
-    public static final String fxCD7W = "Google Play খুলুন";
-    public static final String DKrJny = "Pro ইফেক্টের জন্য অফিসিয়াল Keyflow দরকার";
+    public static final String fxCD7W = "Google Play 爬籾ｧ≒ｦｲ爰≒ｦｨ";
+    public static final String DKrJny = "Pro 爬・ｦｫ爰・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬・ｦｫ爬ｿ爬ｸ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ Tsuki 爬ｦ爬ｰ爬歩ｦｾ爬ｰ";
     public static final String ilR1z1Z = Y4rQFLLv(new int[]{17, 63, 35, 60, 54, 53, 45, Token.CASE, 2517, 2538, Token.f144DO, 2517, 2525, Token.f144DO, 2511, 2544, 2533, 2501, 2533, Token.f144DO, 2544, 2538, 2533, 2550, 2538, 2455, 2558, 2546, Token.f144DO, 2511, 2538, 2532, Token.f144DO, 2531, 2549, 2534, 2461, 2497, 2461, Token.f144DO, 2517, 2550, 2520, Token.f144DO, 2517, 2501, 2533, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.f144DO, 2559, 2461, 2511, 2461, Token.f144DO, 2546, 2461, 2505, 2549, 2534, 2532, Token.f144DO, 2546, 2549, 2534, Token.SWITCH, Token.f144DO, 2558, 2532, 2525, Token.f144DO, 2517, 2558, 2461, Token.f144DO, 10, 40, 53, Token.f144DO, 2525, 2545, 2461, 2511, 2455, 2501, Token.f144DO, 2556, 2461, 2508, 2532, Token.f144DO, 2549, 2532, 2549, 2534, Token.f144DO, 2546, 2532, 2366, Token.f144DO, 2527, 2545, 2533, 2530, 2533, 2549, 2534, 2532, 2536, Token.f144DO, 2527, 2455, 2549, 2532, 2544, 2501, 2533, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.CASE, 2558, 2461, Token.f144DO, 2550, 2533, 2546, 2532, 2548, 2456, 2536, 2455, 2549, 2461, Token.f144DO, 2544, 2532, 2505, 2549, 2534, 2532, Token.f144DO, 2549, 2532, 2549, 2534, Token.SWITCH, Token.f144DO, 2524, 2538, Token.f144DO, 2530, 2461, 2508, 2532, 2546, 2461, Token.f144DO, 2524, 2544, 2546, 2533, Token.f144DO, 2544, 2455, 2538, 2558, 2533, 2501, 2533, Token.f144DO, 10, 40, 53, Token.f144DO, 2525, 2545, 2461, 2511, 2455, 2501, Token.f144DO, 2501, 2455, 2538, 2532, 2525, Token.f144DO, 2511, 2538, 2558, 2461, Token.f144DO, 2544, 2532, 2538, 2550, 2461, 2546, 2366, 80, 80, 2517, 2501, 2533, Token.f144DO, 2525, 2546, 2530, 2455, 2501, 2536, Token.f144DO, 2511, 2538, 2558, 2461, Token.f144DO, 2524, 2509, 2461, Token.f144DO, 2517, 2525, Token.f144DO, 2511, 2544, 2533, 2501, 2533, Token.f144DO, 2530, 2538, 2532, 2558, 2461, Token.f144DO, 2531, 2550, 2461, Token.SWITCH, Token.f144DO, 2558, 2532, 2558, 2461, Token.f144DO, 2517, 2538, Token.f144DO, 2544, 2455, 2538, 2502, 2461, 2511, 2455, 2501, 2509, 2459, 2536, 2449, Token.f144DO, 2548, 2459, 2497, 2461, Token.f144DO, 2549, 2532, 2550, 2461, 2366, Token.f144DO, 2558, 2532, 2538, Token.f144DO, 2524, 2509, 2461, Token.f144DO, 2544, 2455, 2538, 2558, 2533, 2501, 2533, Token.f144DO, 2544, 2455, 2538, 2502, 2461, 2511, 2455, 2501, Token.f144DO, 8262, 2544, 2455, 2538, 2502, 2461, 2511, 2455, 2501, Token.f144DO, 2545, 2532, 2525, 2536, Token.f144DO, 2517, 2511, 2455, 2530, 2544, 2449, 2538, 2455, 2501, 8263, Token.f144DO, 2556, 2533, 2549, 2534, 2461, Token.f144DO, 2530, 2461, 2551, Token.f144DO, 2511, 2538, 2461, Token.f144DO, 2546, 2533, 2546, 2366});
-    public static final String zs92pkwM = "এখন নয়";
-    public static final String WKGzlHT = "চালু";
-    public static final String xHNU6P = "সব Pro ইফেক্ট, ক্যামেরা ও স্পিড র\u200d্যাম্প আনলক করুন";
-    public static final String nwJRr = "এই প্রজেক্টে Pro ফিচার আছে";
-    public static final String k9rivCfb = "এডিটরে সবকিছু কাজ করে। এক্সপোর্ট করতে Keyflow Pro লাগবে।";
-    public static final String iDnL9k = "আপনার Pro নিশ্চিত করা যায়নি";
-    public static final String dY7ONH = "Keyflow Google Play-র সাথে আপনার সাবস্ক্রিপশন নিশ্চিত করতে পারেনি। কানেকশন দেখে আবার চেষ্টা করুন।";
-    public static final String UmR2BZ = "এক্সপোর্টের জন্য Pro আনলক";
-    public static final String qrcXwAQp = "ক্যামেরা";
-    public static final String cs0u1pGu1 = "স্পিড র\u200d্যাম্প";
-    public static final String VYE07zCf = "স্টেবিলাইজার";
-    public static final String hmT0cRsn = "রোটো ব্রাশ";
-    public static final String KnBfO = "সময়ের সাথে বদলানো স্পিড (র\u200d্যাম্প) এক্সপোর্ট করতে Pro লাগে। স্থির স্পিড বিনামূল্যে।";
-    public static final String UsdDl = "অথবা সেগুলো সরিয়ে বিনামূল্যে এক্সপোর্ট করুন। এক্সপোর্ট স্ক্রিনে একটি ছোট বিজ্ঞাপন দেখেও একবার এক্সপোর্ট করতে পারেন।";
-    public static final String knBULd74 = "বুঝেছি";
-    public static final String bQsic6 = "আর দেখাবেন না";
-    public static final String YaCQAHPC = "বিজ্ঞাপন লোড…";
-    public static final String Au3hwFUl8 = "আজকের জন্য আর বিজ্ঞাপন-এক্সপোর্ট নেই। কাল আবার চেষ্টা করুন, অথবা Pro নিন।";
-    public static final String Ud7FOmK = "এখন কোনো বিজ্ঞাপন নেই — কিছু সময়ের জন্য বিজ্ঞাপন সীমিত। আবার ট্যাপ করুন; তখনও বিজ্ঞাপন না এলে বিজ্ঞাপন ছাড়াই এক্সপোর্ট খুলে যাবে।";
-    public static final String EzB2z = "বিজ্ঞাপন শেষ হওয়ার আগেই বন্ধ করা হয়েছে, তাই এক্সপোর্ট আনলক হয়নি।";
-    public static final String zlU84Yv = "বিজ্ঞাপনের গোপনীয়তা অপশন";
-    public static final String ndwugv5d = "এক্সপোর্ট বিজ্ঞাপন আপনার ডেটা কীভাবে ব্যবহার করতে পারবে তা বদলান";
-    public static final String vUcOKr = "প্রোফাইল";
-    public static final String qwtWiNX = "ফ্রি";
-    public static final String xaGF33ZL = "ফ্রি প্ল্যান";
-    public static final String jJYkNcD = "Pro ইফেক্ট, ক্যামেরা ও স্পিড র\u200d্যাম্প সবই এডিটরে কাজ করে। এক্সপোর্ট করতে Keyflow Pro লাগে।";
-    public static final String i0xLLSmeV = "সাবস্ক্রিপশন";
-    public static final String hAKD4YNtH = "স্ট্যাটাস";
-    public static final String O95VA2YRY = "সাবস্ক্রাইব করা নেই";
-    public static final String YhnlD = "পেমেন্ট মুলতুবি";
-    public static final String xggp5 = "নবায়ন";
-    public static final String HxfeV = "স্বয়ংক্রিয়ভাবে নবায়ন হয়";
-    public static final String Vx3tbBBaR = "বাতিল করা হয়েছে · মেয়াদ শেষ পর্যন্ত Pro";
-    public static final String wle3RIFd = "শুরু";
-    public static final String GWHEhs8x = "অর্ডার আইডি";
-    public static final String zIrTe = "Google Play-তে যাচাই করা হয়েছে";
-    public static final String de7EoyJjq = "এখনও না";
-    public static final String ibFvTM = "Pro-তে আপগ্রেড করুন";
-    public static final String p0AC7 = "স্ট্যাটাস রিফ্রেশ";
-    public static final String hLzUM = "Pro কী আনলক করে";
-    public static final String SREosBPU3 = "আনলকড";
-    public static final String DsV1b = "এক্সপোর্টে Pro লাগে";
-    public static final String qn7s9G = "ট্র্যাকিং";
-    public static final String Q5K9j2MhL = "ফুটেজ বিশ্লেষণ করে আসল ক্যামেরার মতো নড়ে এমন একটি 3D ক্যামেরা তৈরি করে। ক্যামেরা স্থির দৃশ্যের ভেতর দিয়ে পাশে সরলে সবচেয়ে ভালো কাজ করে।";
-    public static final String cgqG9 = "ক্যামেরা ট্র্যাক";
-    public static final String ilanp = "আবার ট্র্যাক";
-    public static final String LS2lZonX = "বাতিল";
-    public static final String KDTYvFGP = " · ট্রাইপড প্যান";
-    public static final String yKzICv9tX = "নতুন লেয়ার যেখানে বসবে সেই ট্র্যাক পয়েন্টে ট্যাপ করুন";
-    public static final String Uh8mXh3Y = "টার্গেটে একটি 3D লেয়ার তৈরি করুন:";
-    public static final String VOJbUaEdM = "টেক্সট";
-    public static final String xHxmWv2R = "সলিড";
-    public static final String zLI4fV = "নাল";
-    public static final String eNaADAB = "টার্গেটের সাইজ";
-    public static final String wGv8e = "3D ট্র্যাকার ক্যামেরা";
-    public static final String bFhmAs4TF = "3D ক্যামেরা তৈরি হয়েছে — লেয়ার যোগ করতে ট্র্যাক পয়েন্টে ট্যাপ করুন";
-    public static final String mN2S8r5E8 = "ট্র্যাকিংয়ের পরে ক্লিপের টাইমিং বদলেছে (গতি, টাইম রিম্যাপ বা ট্রিম) — ক্যামেরা আর মিলছে না।";
-    public static final String i2jku9G = "ক্যামেরা আবার ফিট করুন";
-    public static final String mfpnsH1J = "ক্যামেরা নতুন টাইমিংয়ে ফিট করা হয়েছে";
-    public static final String Baz7OvVG = "ট্র্যাক করার মতো যথেষ্ট ডিটেইল নেই। আরও টেক্সচার ও কম ঝাপসা ফুটেজ ব্যবহার করুন।";
-    public static final String cwCQ3M = "ক্যামেরা সল্ভ করা যায়নি। স্থির দৃশ্যের ভেতর দিয়ে এটিকে নড়তে হবে (শুধু জুম নয়)।";
-    public static final String BU6QCgHd = "ট্র্যাকিংয়ের আগে ভিডিওটি ফ্রেমের মাঝখানে আনুন (অ্যালাইন → সেন্টার)।";
-    public static final String DI7PshGiJ = "ভিডিওটি টানা অবস্থায় আছে — ট্র্যাকিংয়ের আগে X ও Y স্কেল সমান করুন।";
-    public static final String QeEe75E3 = "ভিডিও লেয়ারটি নড়ছে। ট্র্যাকিংয়ের আগে এর পজিশন, স্কেল ও রোটেশন অ্যানিমেশন সরিয়ে দিন।";
-    public static final String Yr1fmu = "ভিডিওর 3D সুইচ বন্ধ করুন — ক্যামেরা ফুটেজ থেকেই সল্ভ হয়।";
-    public static final String f9ngf = "এই ডিভাইসে 3D ট্র্যাকিং এই ভিডিও পড়তে পারে না।";
-    public static final String iQ4f0Yv = "ট্র্যাকিং ব্যর্থ।";
-    public static final String rwRjel = "পয়েন্ট মুছুন";
-    public static final String YdqlSklH5 = "যে পয়েন্টগুলো স্থির দৃশ্যের অংশ নয় — মানুষ, গাড়ি, প্রতিফলন — সেগুলোর উপর ব্রাশ করুন। টগল করতে একটিতে ট্যাপ করুন।";
-    public static final String vG0TgZt = "গ্রাউন্ড সেট করুন";
-    public static final String Ddy3Owkg = "গ্রাউন্ড সেট হয়েছে — X বা Z সরালে এখন মেঝে বরাবর সরবে";
-    public static final String Cby0QUZ = " · গ্রাউন্ড সেট";
-    public static final String SlUSlF5 = "স্টেবিলাইজার";
-    public static final String rh5wJ = "3D ক্যামেরা";
-    public static final String zEzLgXWXs = "হাতে ধরা ক্যামেরার কাঁপুনি মসৃণ করে। ফুটেজ একবারই বিশ্লেষণ হয় — এরপর নিচের প্রতিটি সেটিং প্রিভিউ তাৎক্ষণিক আপডেট করে।";
-    public static final String tsNjAW75 = "স্টেবিলাইজ";
-    public static final String ATeIoEz = "স্টেবিলাইজড · কিনারা দেখা যাচ্ছে";
-    public static final String bcFS3sd = "স্টেবিলাইজার বন্ধ";
-    public static final String sLftYO = "এই ক্লিপে একটি 3D ক্যামেরা ট্র্যাকও আছে — এর ক্যামেরাও স্থির হয়, তাই এতে বসানো লেয়ার ফুটেজে লেগে থাকে।";
-    public static final String tq1BRfOLJ = "ফলাফল";
-    public static final String SeEEn4uU = "মসৃণ মোশন";
-    public static final String KrR7VsEwm = "মোশন নেই";
-    public static final String B8CclnT5 = "মসৃণতা";
-    public static final String WBG7H = "মেথড";
-    public static final String Ik2cBn = "পজিশন";
-    public static final String hwtiy2jFx = "পজিশন · স্কেল · রোটেট";
-    public static final String NslaacaoU = "ফ্রেমিং";
-    public static final String R6EdoVk = "ক্রপ ও অটো-স্কেল";
-    public static final String J92e0 = "কিনারা দেখান";
-    public static final String qzAK4 = "ভিডিও সরান";
-    public static final String MAEOR1cP = "কাঁপুনি বাতিল করতে পুরো ভিডিও সরে, কিছু কাটা বা জুম হয় না। চারপাশে ক্যানভাস দেখা যেতে পারে।";
-    public static final String yDcn75H1 = "স্টেবিলাইজড · ভিডিও সরে";
-    public static final String sqfTN7h = "ট্র্যাকিং পয়েন্ট দেখান";
-    public static final String VRAtBMqJ = "সবুজ: অনুসরণ করা পয়েন্ট · ধূসর: উপেক্ষিত (নিজে সরে)";
-    public static final String SrCp1ZDS = "সর্বোচ্চ স্কেল";
-    public static final String CBKM0r = "আবার বিশ্লেষণ";
-    public static final String BD3Vg = "সরান";
-    public static final String ol2rVLL = "লক্ষ্য";
-    public static final String DQzGl = "পুরো ফ্রেম";
-    public static final String RgbJj = "অবজেক্ট";
-    public static final String La7z4 = "যে অবজেক্টটি স্থির রাখতে চান তার উপর বক্সটি টেনে আনুন; আকার বদলাতে কোণ টানুন। অবজেক্টটি এই ফ্রেমের জায়গাতেই থাকবে।";
-    public static final String P8d6JZ = "অবজেক্ট লক করুন";
-    public static final String h4xgEb = "আবার অবজেক্ট বাছুন";
-    public static final String Is71g = "বক্স বসাতে প্লেহেড ক্লিপের ভেতরে আনুন।";
-    public static final String QQiOq43Tg = "অবজেক্ট বাছুন";
-    public static final String adWAG = "লক করতে অবজেক্টের ওপর বক্স বসান। লক না করা পর্যন্ত বর্তমান স্থিরকরণ থাকবে।";
-    public static final String E3McfIvY5 = "অবজেক্টের বদলে পুরো ফ্রেম আবার বিশ্লেষণ করুন।";
-    public static final String QNnVU8 = "কীফ্রেমে রূপান্তর";
-    public static final String HniPpUVAw = "কীফ্রেমে রূপান্তরিত";
-    public static final String PQh0UtMVR = "স্টেবিলাইজারের গতি এখন পজিশন, স্কেল ও রোটেশন কীফ্রেমে। সেটিং আবার বদলাতে ফিরিয়ে আনুন।";
-    public static final String Pm93M = "স্টেবিলাইজার ফিরিয়ে আনুন";
-    public static final String ZGHxGw = "স্টেবিলাইজার কীফ্রেমে রূপান্তরিত";
-    public static final String c1RDac = "স্টেবিলাইজার ফিরিয়ে আনা হয়েছে";
-    public static final String MlITu3Std = "এই ডিভাইসে এই ভিডিও পড়া যায় না।";
-    public static final String xNkxVAt = "ইজ";
-    public static final String TBLtd = "ভ্যালু";
-    public static final String px7MTZ = "স্পিড";
-    public static final String PjvLP5zd = "বেজিয়ার";
-    public static final String BBEOTEU = "ইলাস্টিক";
-    public static final String gCTHDpC = "বাউন্স";
-    public static final String KXzxTojGs = "ওয়েভ";
-    public static final String vmERt = "স্টেপ";
-    public static final String i8tsV = "কার্ভের ধরন";
-    public static final String C1U6j0z = "দোলন";
-    public static final String thpXMJrvj = "বাউন্স";
-    public static final String bEtTS7u5R = "ওয়েভ";
-    public static final String iC5jDL = "স্টেপ";
-    public static final String JixDtWZg8 = "বন্ধ";
-    public static final String wpy6DFd = "উল্টান";
-    public static final String wmZ4U = "কার্ভ কপি";
-    public static final String oo0TDXyig = "কার্ভ পেস্ট";
-    public static final String mvyHz1wj = "কার্ভ লিনিয়ারে রিসেট";
-    public static final String ax73ys6 = "প্রিসেট হিসেবে সেভ";
-    public static final String QE3ZRjl7 = "প্রিসেট সেভ হলো";
-    public static final String aL3qecnNs = "সাম্প্রতিক";
-    public static final String Bz2LOT = "সব সেগমেন্টে প্রয়োগ";
-    public static final String CEZkj = "উপরে পিন";
-    public static final String EcTE43QjJ = "আনপিন";
-    public static final String BgB5JR2b = "প্রিসেট মুছুন";
-    public static final String xpLKS = "বিল্ট-ইন প্রিসেট";
-    public static final String mGvT2NJD = "দুই কী-তে একই মান — শুধু টাইমিং";
-    public static final String skrR3dy5 = "এই কার্ভ ইজ ট্যাবে ঠিক করুন";
-    public static final String wIIV3aQIC = "4x+ · ভারী প্রিভিউ";
-    public static final String XwahAdC0s = "ভিউতে ফিট";
-    public static final String Pn6a3 = "3D এডিট";
-    public static final String sKmvvSY = "এক আঙুলে অরবিট · দুই আঙুলে প্যান ও পিঞ্চ · সেখানে ফোকাস করতে মডেলে ডাবল-ট্যাপ করুন";
-    public static final String gc1LjEOa = "মডেল লোড হচ্ছে…";
-    public static final String G2jUC = "পুরো মডেল";
-    public static final String Lf26X = "শুধু একটি অংশ বদলাতে মডেলের সেই অংশে ট্যাপ করুন";
-    public static final String MJwbab = "অন্য অংশে ট্যাপ করুন, অথবা পুরো মডেলের জন্য ফাঁকা জায়গায়";
-    public static final String I0LX3UEG = "লুক";
-    public static final String XWfOImR2 = "শাইন";
-    public static final String qiFQK2 = "রঙ ও গ্লো বদলাতে একটি অংশ বাছুন";
-    public static final String bBYynVQU0 = "পরিবর্তন আনডু";
-    public static final String NsycAc6 = "সব পরিবর্তন আনডু";
-    public static final String iKXk9O = "এখানে মডেলটি লোড করা যায়নি। এর ফাইল হারিয়ে যেতে পারে, অথবা ফোনের মেমরি কম পড়েছে।";
-    public static final String lrvR59urb = "এগুলো শুধু এখানে মডেলটি আপনি কীভাবে দেখছেন তা বদলায়; প্রজেক্ট বদলায় না। পজিশন হলো সেই বিন্দু যাকে ঘিরে ভিউ ঘোরে, আর জুম তার দিকে এগোয়।";
-    public static final String FVaFT = "ঘোরান";
-    public static final String Tl0IEzVd = "টিল্ট";
-    public static final String f2he3NDMX = "জুম";
-    public static final String CVrfXF = "লেন্স";
-    public static final String XIdXy = "পজিশন X";
-    public static final String J0dJW11v = "পজিশন Y";
-    public static final String T1dbH1PhV = "পজিশন Z";
-    public static final String AvxT7 = "প্যানেল লুকান";
-    public static final String MlwePZr = "হাড় লুকান";
-    public static final String fEP3A = "হাড় দেখান";
-    public static final String U9NDJ = "গ্রিড";
-    public static final String yKqBu = "এক্স-রে";
-    public static final String QtK94 = "প্যানেল দেখান";
-    public static final String V48VRQ = "ভিউ রিসেট";
-    public static final String F8QnQ = "অ্যাডভান্সড";
-    public static final String oxMdjwE = "নিরপেক্ষ প্রিভিউ · আপনার টেক্সচার, রঙ ও অ্যানিমেশন থেকে যায়";
-    public static final String BbCaqb = "এক্সপ্রেশন দিয়ে হিসাব করা · টাইমলাইন থেকে এডিট করুন";
-    public static final String PbssQT = "এই ইম্পোর্টে রেকর্ড করা নেই";
-    public static final String mKkdeh1n = "স্থির মডেল";
-    public static final String hSbmOOYpS = "পোজ করা";
-    public static final String skHLVV3N = "সোর্স";
-    public static final String PoYmn8 = "ত্রিভুজ";
-    public static final String o46sS24v = "টেক্সচার";
-    public static final String yQ9WjVhx = "পোজ";
-    public static final String l5elqu = "শেডার";
-    public static final String EK0fh = "কালার";
-    public static final String Nx6I69Okh = "গ্লো";
-    public static final String puctOas = "প্রজেক্টে, মডেল ঘুরলে লাইট…";
-    public static final String v6O74 = "শ্যাডো";
-    public static final String yAUw8y4 = "শ্যাডো ফ্লোর";
-    public static final String twUyv = "শ্যাডোর তীব্রতা";
-    public static final String mIcXH = "শ্যাডোর কোমলতা";
-    public static final String WcJQ8TJs = "ফ্লোর অফসেট";
-    public static final String SgbvQYz = "কালার";
-    public static final String GyIhdqP = "দিক";
-    public static final String ZgRwyff = "অ্যাজিমুথ";
-    public static final String eIQ1zDi = "এলিভেশন";
-    public static final String ktvBo0L = "লাইটিং রিয়ালিস্টিক ও টুন লুকে প্রভাব ফেলে";
-    public static final String TxtvkB = "সেই লাইট সরাতে একটি ডট ড্র্যাগ করুন। বলের উজ্জ্বল বিন্দুটি তার হাইলাইট।";
-    public static final String Ionr5 = "সামনে";
-    public static final String SMMcYUt = "পেছনে";
-    public static final String Q2clnpx = "এই মডেল সম্পর্কে";
-    public static final String K802TLKgl = "এই মডেলের নিজস্ব কোনো অ্যানিমেশন নেই।";
-    public static final String AJsUy = "স্থির পোজ";
-    public static final String Hn9f5 = "মডেলের নিজস্ব অ্যানিমেশন চালাতে একটি ক্লিপ বাছুন।";
-    public static final String XrnXK = "প্লে";
-    public static final String gtp81z = "পজ";
-    public static final String K7J2i7 = "লুপ";
-    public static final String Lr9cY = "স্পিড";
-    public static final String BpOIqxlg = "এখান থেকে শুরু";
-    public static final String A8piLJ = "ক্লিপ লেয়ারের নিজস্ব সময়ে চলে — এডিটর, প্রি-রেন্ডার ও এক্সপোর্টে।";
-    public static final String nDfyRj = "3D মডেলটি লোড করা যায়নি। আবার লোড করুন বা এর ফাইল দেখে নিন।";
-    public static final String M3FHZtEgl = "টেবিল সম্পাদনা";
-    public static final String ubASm = "CSV আমদানি";
-    public static final String qeHVffBS = "ক্লিপবোর্ডে পেস্ট করার মতো কোনো টেবিল নেই";
-    public static final String V1Nyfy8 = "ওই ফাইল থেকে টেবিল পড়া গেল না";
-    public static final String xLGVs = "টেবিলটি খুব বড় — 256 KB-এর মধ্যে রাখুন";
-    public static final String sWTgFpF = "প্রথম সারি = কলামের নাম";
-    public static final String cuxJalo = "কলাম";
-    public static final String q1Kn5 = "কলাম যোগ করুন";
-    public static final String nk5V1 = "কলাম মুছুন";
-    public static final String Vmx5y = "সারি যোগ করুন";
-    public static final String AolgDABUP = "সারি মুছুন";
-    public static final String aAzyXjY = "বন্ধ";
-    public static final String mR9lCDKMT = "লিঙ্ক ও আচরণ…";
-    public static final String TI6MlN7X = "লিঙ্ক";
-    public static final String Ovbds = "নয়েজ";
-    public static final String Vua6fIbB0 = "দোলন";
-    public static final String gppYSf8ze = "কীফ্রেম লুপ";
-    public static final String zGimHmR = "ধাপ";
-    public static final String r8HydocZN = "নিচে কার্ড যোগ করুন: লিঙ্ক এই প্রপার্টিকে অন্য লেয়ার থেকে চালায়, বাকিগুলো গতি দেয়। কার্ড ওপর থেকে নিচে চলে।";
-    public static final String tYwiBV = "এই প্রপার্টিতে আগে থেকেই হাতে লেখা কোড আছে। কার্ড যোগ করলে সেটি বদলে যাবে।";
-    public static final String QdcaHa69 = "কোড দেখান";
-    public static final String jPKe5h = "কোড লুকান";
-    public static final String wReBNmU = "কোড এডিটর";
-    public static final String MBoqIHG = "এক্সপ্রেশনে রূপান্তর";
-    public static final String BLW58Hib = "সম্পন্ন";
-    public static final String YhNIBo = "কোন লেয়ারের সাথে লিঙ্ক?";
-    public static final String tWCCspag = "কোন প্রপার্টি?";
-    public static final String k82znm5Q = "(এই লেয়ার)";
-    public static final String lCm5r = "লেয়ার পাওয়া যায়নি";
-    public static final String UFqkv = "প্রতিস্থাপন";
-    public static final String IpnRs = "যোগ";
-    public static final String R3HqM = "অক্ষ";
-    public static final String B2Xz6HPY = "সব";
-    public static final String OdnpPXyg = "রেঞ্জ ম্যাপ";
-    public static final String x83PT3c = "সীমাবদ্ধ";
-    public static final String mDBDhw = "ইনপুট থেকে";
-    public static final String ruTIIP = "ইনপুট পর্যন্ত";
-    public static final String Wr9bod = "আউটপুট থেকে";
-    public static final String b3DvlD2IU = "আউটপুট পর্যন্ত";
-    public static final String ntTgPntK = "গুণ";
-    public static final String n9O0k = "অফসেট";
-    public static final String ezIpL = "বিলম্ব (সে.)";
-    public static final String FZAHrWL = "পরিমাণ";
-    public static final String qO6lvfHF = "গতি (Hz)";
-    public static final String xyWye = "সিড";
-    public static final String ViD5PPkmk = "ফেজ (°)";
-    public static final String I52ap = "চক্র";
-    public static final String lRjxkm = "আসা-যাওয়া";
-    public static final String dK8NK = "জমতে থাকা";
-    public static final String rr9b1UDe = "চলতে থাকা";
-    public static final String YRIYBg9M7 = "ধাপ / সেকেন্ড";
-    public static final String DLvq4 = "পজিশন (সব)";
-    public static final String DnaEf = "স্কেল (দুটোই)";
-    public static final String gewAgjjDL = "ওপরে সরান";
-    public static final String ahiS5aTd = "কার্ড সরান";
-    public static final String lILWD = "কার্ড চালু বা বন্ধ";
-    public static final String yH1Tibe = "কার্ড যোগ করুন";
-    public static final String PPBph5 = "মোড";
-    public static final String jI7E8j0kt = "উৎস";
-    public static final String u8iKB1q = "অন্য প্রপার্টি বা স্লাইডার দিয়ে চালান";
-    public static final String rUsYl = "এলোমেলো কাঁপুনি";
-    public static final String gHgwQX4 = "সামনে-পেছনে দোলা";
-    public static final String UX4QT = "কীফ্রেম পুনরাবৃত্তি";
-    public static final String mnhdeYF = "ধাপে ধাপে নড়াচড়া";
-    public static final String FKbd3xY = "বাছুন";
-    public static final String p08muzCW = "কোন লেয়ার থেকে নেবেন?";
-    public static final String QyROnT = "ট্রান্সফর্ম";
-    public static final String YYlOdBqV = "স্কেল";
-    public static final String DqirW = "অ্যাঙ্কর পয়েন্ট";
-    public static final String iXuPi = "কন্ট্রোল";
-    public static final String aX95f = "কোন কন্ট্রোল যোগ করবেন?";
-    public static final String ioKTpZ = "প্রিসেট";
-    public static final String AnNgxL = "প্রিসেট হিসেবে সেভ করতে একটি লেয়ার বেছে নিন";
-    public static final String NMgNnpiEw = "অডিও লেয়ারে প্রিসেট হিসেবে সেভ করার মতো কিছু নেই";
-    public static final String VeU8L = "প্রিসেট সেভ করুন";
-    public static final String Nr4zlJD4 = "প্রিসেটের নাম";
-    public static final String tEOHHpp = "প্রিসেট সেভ করুন";
-    public static final String W9lws = "প্রিসেট সেভ করা যায়নি";
-    public static final String h2fRkSbJ = "আপনার প্রিসেটগুলো পড়া যায়নি, তাই কিছুই বদলানো হয়নি। Keyflow আবার চালু করে চেষ্টা করুন।";
-    public static final String BoLccl = "প্রিসেট";
-    public static final String xGB1Pgx = "ইমপোর্ট";
-    public static final String p4n5oRHB = "এখনো কোনো প্রিসেট নেই। একটি লেয়ার বেছে নিন, তারপর Layers › প্রিসেট থেকে সেভ করুন।";
-    public static final String uAph957O = "স্থির";
-    public static final String j1o6b = "এক্সপ্রেশন";
-    public static final String IA2DUy = "আরও";
-    public static final String SIymU = "লেয়ার থেকে আপডেট";
-    public static final String tY7m5zs = "শেয়ার…";
-    public static final String hPGHGLCb = "প্রিসেটের নাম বদলান";
-    public static final String kkmNj4q = "আগে একটি লেয়ার বেছে নিন";
-    public static final String m3vXUA3D = "প্রিসেট শেয়ার করুন";
-    public static final String Cib9uFq = "এক বা একাধিক বেছে নিন। সবগুলো একটি ছোট ফাইলে যায়।";
-    public static final String zhic5 = "প্যাকের নাম";
-    public static final String C43Scbnp = "ডিভাইসে সেভ করুন";
-    public static final String rYUmK0mzt = "ফাইলটি শেয়ার করা যায়নি";
-    public static final String EW2ye2cOl = "এই ফাইলে যা আছে";
-    public static final String Occ3s = "Pro ইফেক্ট এডিটরে চলে। এক্সপোর্টের জন্য Pro লাগবে।";
-    public static final String QbdNPN = "এটি Keyflow প্রিসেট ফাইল নয়";
-    public static final String vaAlQLFWD = "এই প্রিসেট ফাইলটি Keyflow-এর নতুন ভার্সনে তৈরি। খুলতে অ্যাপ আপডেট করুন।";
-    public static final String w0hAi = "প্রিসেট ফাইল হিসেবে এই ফাইলটি অনেক বড়";
-    public static final String ajxYnc8 = "এই প্রিসেট ফাইলটি নষ্ট, পড়া যায়নি";
-    public static final String u6dVVfDh7 = "সামনে";
-    public static final String g8qYjP = "পরিসর";
-    public static final String JcKZFJQve = "যেখানে ছবি নিজের ওপর চেপে যায়, সেখানে Front পিনের চারপাশের অংশ ওপরে আঁকা হয়। 0-এর কম মান সেটিকে পিছনে পাঠায়। পরিসর ছবি বরাবর মাপা হয়।";
-    public static final String E6RLb2C = "রেকর্ড";
-    public static final String y3HHov = "গতি";
-    public static final String PBLX9 = "মসৃণতা";
-    public static final String tghk91g58 = "পিন ধরে টানুন: প্লেহেড চলবে আর আপনার নড়াচড়া কীফ্রেম হবে। দুই আঙুলে বাতিল করুন।";
-    public static final String i0XyEa = "পিনে Null";
-    public static final String UvmACzv = "Null-এ যুক্ত করুন";
-    public static final String PltOS = "কোনো প্যারেন্ট নয়";
-    public static final String dh902MtP9 = "এখনো কোনো Null লেয়ার নেই";
-    public static final String M0vJUkky = "প্যারামিটার";
-    public static final String Mcml6r = "প্যারামিটার";
-    public static final String YHKDZ = "আকার সেট করুন";
+    public static final String zs92pkwM = "爬鐘ｦ籾ｦｨ 爬ｨ爬ｯ爬ｼ";
+    public static final String WKGzlHT = "爬壟ｦｾ爬ｲ爰・;
+    public static final String xHNU6P = "爬ｸ爬ｬ Pro 爬・ｦｫ爰・ｦ歩ｧ財ｦ・ 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬・爬ｸ爰財ｦｪ爬ｿ爬｡ 爬ｰ\u200d爰財ｦｯ爬ｾ爬ｮ爰財ｦｪ 爬・ｦｨ爬ｲ爬・爬歩ｦｰ爰≒ｦｨ";
+    public static final String nwJRr = "爬鐘ｦ・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・Pro 爬ｫ爬ｿ爬壟ｦｾ爬ｰ 爬・ｦ巵ｧ・;
+    public static final String k9rivCfb = "爬鐘ｦ｡爬ｿ爬游ｦｰ爰・爬ｸ爬ｬ爬歩ｦｿ爬巵ｧ・爬歩ｦｾ爬・爬歩ｦｰ爰・･､ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬､爰・Tsuki Pro 爬ｲ爬ｾ爬伶ｦｬ爰・･､";
+    public static final String iDnL9k = "爬・ｦｪ爬ｨ爬ｾ爬ｰ Pro 爬ｨ爬ｿ爬ｶ爰財ｦ壟ｦｿ爬､ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String dY7ONH = "Tsuki Google Play-爬ｰ 爬ｸ爬ｾ爬･爰・爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬ｸ爬ｾ爬ｬ爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｿ爬ｪ爬ｶ爬ｨ 爬ｨ爬ｿ爬ｶ爰財ｦ壟ｦｿ爬､ 爬歩ｦｰ爬､爰・爬ｪ爬ｾ爬ｰ爰・ｦｨ爬ｿ爭､ 爬歩ｦｾ爬ｨ爰・ｦ歩ｦｶ爬ｨ 爬ｦ爰・ｦ籾ｧ・爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String UmR2BZ = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・ｦｰ 爬憫ｦｨ爰財ｦｯ Pro 爬・ｦｨ爬ｲ爬・;
+    public static final String qrcXwAQp = "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ";
+    public static final String cs0u1pGu1 = "爬ｸ爰財ｦｪ爬ｿ爬｡ 爬ｰ\u200d爰財ｦｯ爬ｾ爬ｮ爰財ｦｪ";
+    public static final String VYE07zCf = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦｾ爬ｰ";
+    public static final String hmT0cRsn = "爬ｰ爰金ｦ游ｧ・爬ｬ爰財ｦｰ爬ｾ爬ｶ";
+    public static final String KnBfO = "爬ｸ爬ｮ爬ｯ爬ｼ爰・ｦｰ 爬ｸ爬ｾ爬･爰・爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ爰・爬ｸ爰財ｦｪ爬ｿ爬｡ (爬ｰ\u200d爰財ｦｯ爬ｾ爬ｮ爰財ｦｪ) 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬､爰・Pro 爬ｲ爬ｾ爬伶ｧ・･､ 爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｸ爰財ｦｪ爬ｿ爬｡ 爬ｬ爬ｿ爬ｨ爬ｾ爬ｮ爰もｦｲ爰財ｦｯ爰・･､";
+    public static final String UsdDl = "爬・ｦ･爬ｬ爬ｾ 爬ｸ爰・ｦ伶ｧ≒ｦｲ爰・爬ｸ爬ｰ爬ｿ爬ｯ爬ｼ爰・爬ｬ爬ｿ爬ｨ爬ｾ爬ｮ爰もｦｲ爰財ｦｯ爰・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爰≒ｦｨ爭､ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｿ爬ｨ爰・爬鐘ｦ歩ｦ游ｦｿ 爬巵ｧ金ｦ・爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬ｦ爰・ｦ籾ｧ・ｦ・爬鐘ｦ歩ｦｬ爬ｾ爬ｰ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬､爰・爬ｪ爬ｾ爬ｰ爰・ｦｨ爭､";
+    public static final String knBULd74 = "爬ｬ爰≒ｦ杳ｧ・ｦ巵ｦｿ";
+    public static final String bQsic6 = "爬・ｦｰ 爬ｦ爰・ｦ籾ｦｾ爬ｬ爰・ｦｨ 爬ｨ爬ｾ";
+    public static final String YaCQAHPC = "爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬ｲ爰金ｦ｡窶ｦ";
+    public static final String Au3hwFUl8 = "爬・ｦ憫ｦ歩ｧ・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬・ｦｰ 爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ-爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｨ爰・ｦ・･､ 爬歩ｦｾ爬ｲ 爬・ｦｬ爬ｾ爬ｰ 爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ, 爬・ｦ･爬ｬ爬ｾ Pro 爬ｨ爬ｿ爬ｨ爭､";
+    public static final String Ud7FOmK = "爬鐘ｦ籾ｦｨ 爬歩ｧ金ｦｨ爰・爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬ｨ爰・ｦ・窶・爬歩ｦｿ爬巵ｧ・爬ｸ爬ｮ爬ｯ爬ｼ爰・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬ｸ爰爬ｮ爬ｿ爬､爭､ 爬・ｦｬ爬ｾ爬ｰ 爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ; 爬､爬籾ｦｨ爬・爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬ｨ爬ｾ 爬鐘ｦｲ爰・爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬巵ｦｾ爬｡爬ｼ爬ｾ爬・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬籾ｧ≒ｦｲ爰・爬ｯ爬ｾ爬ｬ爰・･､";
+    public static final String EzB2z = "爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬ｶ爰・ｦｷ 爬ｹ爬内ｦｯ爬ｼ爬ｾ爬ｰ 爬・ｦ伶ｧ・ｦ・爬ｬ爬ｨ爰財ｦｧ 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・ 爬､爬ｾ爬・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬・ｦｨ爬ｲ爬・爬ｹ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
+    public static final String zlU84Yv = "爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ爰・ｦｰ 爬伶ｧ金ｦｪ爬ｨ爰爬ｯ爬ｼ爬､爬ｾ 爬・ｦｪ爬ｶ爬ｨ";
+    public static final String ndwugv5d = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬｡爰・ｦ游ｦｾ 爬歩ｧ爬ｭ爬ｾ爬ｬ爰・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬､爰・爬ｪ爬ｾ爬ｰ爬ｬ爰・爬､爬ｾ 爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ";
+    public static final String vUcOKr = "爬ｪ爰財ｦｰ爰金ｦｫ爬ｾ爬・ｦｲ";
+    public static final String qwtWiNX = "爬ｫ爰財ｦｰ爬ｿ";
+    public static final String xaGF33ZL = "爬ｫ爰財ｦｰ爬ｿ 爬ｪ爰財ｦｲ爰財ｦｯ爬ｾ爬ｨ";
+    public static final String jJYkNcD = "Pro 爬・ｦｫ爰・ｦ歩ｧ財ｦ・ 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬・爬ｸ爰財ｦｪ爬ｿ爬｡ 爬ｰ\u200d爰財ｦｯ爬ｾ爬ｮ爰財ｦｪ 爬ｸ爬ｬ爬・爬鐘ｦ｡爬ｿ爬游ｦｰ爰・爬歩ｦｾ爬・爬歩ｦｰ爰・･､ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬､爰・Tsuki Pro 爬ｲ爬ｾ爬伶ｧ・･､";
+    public static final String i0xLLSmeV = "爬ｸ爬ｾ爬ｬ爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｿ爬ｪ爬ｶ爬ｨ";
+    public static final String hAKD4YNtH = "爬ｸ爰財ｦ游ｧ財ｦｯ爬ｾ爬游ｦｾ爬ｸ";
+    public static final String O95VA2YRY = "爬ｸ爬ｾ爬ｬ爬ｸ爰財ｦ歩ｧ財ｦｰ爬ｾ爬・ｦｬ 爬歩ｦｰ爬ｾ 爬ｨ爰・ｦ・;
+    public static final String YhnlD = "爬ｪ爰・ｦｮ爰・ｦｨ爰財ｦ・爬ｮ爰≒ｦｲ爬､爰≒ｦｬ爬ｿ";
+    public static final String xggp5 = "爬ｨ爬ｬ爬ｾ爬ｯ爬ｼ爬ｨ";
+    public static final String HxfeV = "爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ爬ｭ爬ｾ爬ｬ爰・爬ｨ爬ｬ爬ｾ爬ｯ爬ｼ爬ｨ 爬ｹ爬ｯ爬ｼ";
+    public static final String Vx3tbBBaR = "爬ｬ爬ｾ爬､爬ｿ爬ｲ 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・ﾂｷ 爬ｮ爰・ｦｯ爬ｼ爬ｾ爬ｦ 爬ｶ爰・ｦｷ 爬ｪ爬ｰ爰財ｦｯ爬ｨ爰財ｦ､ Pro";
+    public static final String wle3RIFd = "爬ｶ爰≒ｦｰ爰・;
+    public static final String GWHEhs8x = "爬・ｦｰ爰財ｦ｡爬ｾ爬ｰ 爬・ｦ・ｦ｡爬ｿ";
+    public static final String zIrTe = "Google Play-爬､爰・爬ｯ爬ｾ爬壟ｦｾ爬・爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String de7EoyJjq = "爬鐘ｦ籾ｦｨ爬・爬ｨ爬ｾ";
+    public static final String ibFvTM = "Pro-爬､爰・爬・ｦｪ爬伶ｧ財ｦｰ爰・ｦ｡ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String p0AC7 = "爬ｸ爰財ｦ游ｧ財ｦｯ爬ｾ爬游ｦｾ爬ｸ 爬ｰ爬ｿ爬ｫ爰財ｦｰ爰・ｦｶ";
+    public static final String hLzUM = "Pro 爬歩ｧ 爬・ｦｨ爬ｲ爬・爬歩ｦｰ爰・;
+    public static final String SREosBPU3 = "爬・ｦｨ爬ｲ爬歩ｦ｡";
+    public static final String DsV1b = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・Pro 爬ｲ爬ｾ爬伶ｧ・;
+    public static final String qn7s9G = "爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬・;
+    public static final String Q5K9j2MhL = "爬ｫ爰≒ｦ游ｧ・ｦ・爬ｬ爬ｿ爬ｶ爰財ｦｲ爰・ｦｷ爬｣ 爬歩ｦｰ爰・爬・ｦｸ爬ｲ 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ爬ｰ 爬ｮ爬､爰・爬ｨ爬｡爬ｼ爰・爬鐘ｦｮ爬ｨ 爬鐘ｦ歩ｦ游ｦｿ 3D 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爰・･､ 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｦ爰・ｦｶ爰財ｦｯ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬ｪ爬ｾ爬ｶ爰・爬ｸ爬ｰ爬ｲ爰・爬ｸ爬ｬ爬壟ｧ・ｦｯ爬ｼ爰・爬ｭ爬ｾ爬ｲ爰・爬歩ｦｾ爬・爬歩ｦｰ爰・･､";
+    public static final String cgqG9 = "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬・;
+    public static final String ilanp = "爬・ｦｬ爬ｾ爬ｰ 爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬・;
+    public static final String LS2lZonX = "爬ｬ爬ｾ爬､爬ｿ爬ｲ";
+    public static final String KDTYvFGP = " ﾂｷ 爬游ｧ財ｦｰ爬ｾ爬・ｦｪ爬｡ 爬ｪ爰財ｦｯ爬ｾ爬ｨ";
+    public static final String yKzICv9tX = "爬ｨ爬､爰≒ｦｨ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｯ爰・ｦ籾ｦｾ爬ｨ爰・爬ｬ爬ｸ爬ｬ爰・爬ｸ爰・ｦ・爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬・爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ游ｧ・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String Uh8mXh3Y = "爬游ｦｾ爬ｰ爰財ｦ伶ｧ・ｦ游ｧ・爬鐘ｦ歩ｦ游ｦｿ 3D 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爰≒ｦｨ:";
+    public static final String VOJbUaEdM = "爬游ｧ・ｦ歩ｧ財ｦｸ爬・;
+    public static final String xHxmWv2R = "爬ｸ爬ｲ爬ｿ爬｡";
+    public static final String zLI4fV = "爬ｨ爬ｾ爬ｲ";
+    public static final String eNaADAB = "爬游ｦｾ爬ｰ爰財ｦ伶ｧ・ｦ游ｧ・ｦｰ 爬ｸ爬ｾ爬・ｦ・;
+    public static final String wGv8e = "3D 爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｾ爬ｰ 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ";
+    public static final String bFhmAs4TF = "3D 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬､爰謂ｦｰ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・窶・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｯ爰金ｦ・爬歩ｦｰ爬､爰・爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬・爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ游ｧ・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String mN2S8r5E8 = "爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬もｦｯ爬ｼ爰・ｦｰ 爬ｪ爬ｰ爰・爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・ｦｰ 爬游ｦｾ爬・ｦｮ爬ｿ爬・爬ｬ爬ｦ爬ｲ爰・ｦ巵ｧ・(爬伶ｦ､爬ｿ, 爬游ｦｾ爬・ｦｮ 爬ｰ爬ｿ爬ｮ爰財ｦｯ爬ｾ爬ｪ 爬ｬ爬ｾ 爬游ｧ財ｦｰ爬ｿ爬ｮ) 窶・爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬・ｦｰ 爬ｮ爬ｿ爬ｲ爬巵ｧ・爬ｨ爬ｾ爭､";
+    public static final String i2jku9G = "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬・ｦｬ爬ｾ爬ｰ 爬ｫ爬ｿ爬・爬歩ｦｰ爰≒ｦｨ";
+    public static final String mfpnsH1J = "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬ｨ爬､爰≒ｦｨ 爬游ｦｾ爬・ｦｮ爬ｿ爬もｦｯ爬ｼ爰・爬ｫ爬ｿ爬・爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String Baz7OvVG = "爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬・爬歩ｦｰ爬ｾ爬ｰ 爬ｮ爬､爰・爬ｯ爬･爰・ｦｷ爰財ｦ・爬｡爬ｿ爬游ｧ・ｦ・ｦｲ 爬ｨ爰・ｦ・･､ 爬・ｦｰ爬・爬游ｧ・ｦ歩ｧ財ｦｸ爬壟ｦｾ爬ｰ 爬・爬歩ｦｮ 爬杳ｦｾ爬ｪ爬ｸ爬ｾ 爬ｫ爰≒ｦ游ｧ・ｦ・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String cwCQ3M = "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬ｸ爬ｲ爰財ｦｭ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｦ爰・ｦｶ爰財ｦｯ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬鐘ｦ游ｦｿ爬歩ｧ・爬ｨ爬｡爬ｼ爬､爰・爬ｹ爬ｬ爰・(爬ｶ爰≒ｦｧ爰・爬憫ｧ≒ｦｮ 爬ｨ爬ｯ爬ｼ)爭､";
+    public static final String BU6QCgHd = "爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬もｦｯ爬ｼ爰・ｦｰ 爬・ｦ伶ｧ・爬ｭ爬ｿ爬｡爬ｿ爬内ｦ游ｦｿ 爬ｫ爰財ｦｰ爰・ｦｮ爰・ｦｰ 爬ｮ爬ｾ爬杳ｦ籾ｦｾ爬ｨ爰・爬・ｦｨ爰≒ｦｨ (爬・ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬・ｦｨ 竊・爬ｸ爰・ｦｨ爰財ｦ游ｦｾ爬ｰ)爭､";
+    public static final String DI7PshGiJ = "爬ｭ爬ｿ爬｡爬ｿ爬内ｦ游ｦｿ 爬游ｦｾ爬ｨ爬ｾ 爬・ｦｬ爬ｸ爰財ｦ･爬ｾ爬ｯ爬ｼ 爬・ｦ巵ｧ・窶・爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬もｦｯ爬ｼ爰・ｦｰ 爬・ｦ伶ｧ・X 爬・Y 爬ｸ爰財ｦ歩ｧ・ｦｲ 爬ｸ爬ｮ爬ｾ爬ｨ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String QeEe75E3 = "爬ｭ爬ｿ爬｡爬ｿ爬・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬游ｦｿ 爬ｨ爬｡爬ｼ爬巵ｧ・･､ 爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬もｦｯ爬ｼ爰・ｦｰ 爬・ｦ伶ｧ・爬鐘ｦｰ 爬ｪ爬憫ｦｿ爬ｶ爬ｨ, 爬ｸ爰財ｦ歩ｧ・ｦｲ 爬・爬ｰ爰金ｦ游ｧ・ｦｶ爬ｨ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬ｸ爬ｰ爬ｿ爬ｯ爬ｼ爰・爬ｦ爬ｿ爬ｨ爭､";
+    public static final String Yr1fmu = "爬ｭ爬ｿ爬｡爬ｿ爬内ｦｰ 3D 爬ｸ爰≒ｦ・ｦ・爬ｬ爬ｨ爰財ｦｧ 爬歩ｦｰ爰≒ｦｨ 窶・爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬ｫ爰≒ｦ游ｧ・ｦ・爬･爰・ｦ歩ｧ・ｦ・爬ｸ爬ｲ爰財ｦｭ 爬ｹ爬ｯ爬ｼ爭､";
+    public static final String f9ngf = "爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・3D 爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬・爬鐘ｦ・爬ｭ爬ｿ爬｡爬ｿ爬・爬ｪ爬｡爬ｼ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､";
+    public static final String iQ4f0Yv = "爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬・爬ｬ爰財ｦｯ爬ｰ爰財ｦ･爭､";
+    public static final String rwRjel = "爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String YdqlSklH5 = "爬ｯ爰・爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ游ｦ伶ｧ≒ｦｲ爰・爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｦ爰・ｦｶ爰財ｦｯ爰・ｦｰ 爬・ｦもｦｶ 爬ｨ爬ｯ爬ｼ 窶・爬ｮ爬ｾ爬ｨ爰≒ｦｷ, 爬伶ｦｾ爬｡爬ｼ爬ｿ, 爬ｪ爰財ｦｰ爬､爬ｿ爬ｫ爬ｲ爬ｨ 窶・爬ｸ爰・ｦ伶ｧ≒ｦｲ爰金ｦｰ 爬霞ｦｪ爬ｰ 爬ｬ爰財ｦｰ爬ｾ爬ｶ 爬歩ｦｰ爰≒ｦｨ爭､ 爬游ｦ伶ｦｲ 爬歩ｦｰ爬､爰・爬鐘ｦ歩ｦ游ｦｿ爬､爰・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String vG0TgZt = "爬伶ｧ財ｦｰ爬ｾ爬霞ｦｨ爰財ｦ｡ 爬ｸ爰・ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String Ddy3Owkg = "爬伶ｧ財ｦｰ爬ｾ爬霞ｦｨ爰財ｦ｡ 爬ｸ爰・ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・窶・X 爬ｬ爬ｾ Z 爬ｸ爬ｰ爬ｾ爬ｲ爰・爬鐘ｦ籾ｦｨ 爬ｮ爰・ｦ杳ｧ・爬ｬ爬ｰ爬ｾ爬ｬ爬ｰ 爬ｸ爬ｰ爬ｬ爰・;
+    public static final String Cby0QUZ = " ﾂｷ 爬伶ｧ財ｦｰ爬ｾ爬霞ｦｨ爰財ｦ｡ 爬ｸ爰・ｦ・;
+    public static final String SlUSlF5 = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦｾ爬ｰ";
+    public static final String rh5wJ = "3D 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ";
+    public static final String zEzLgXWXs = "爬ｹ爬ｾ爬､爰・爬ｧ爬ｰ爬ｾ 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ爬ｰ 爬歩ｦｾ爬≒ｦｪ爰≒ｦｨ爬ｿ 爬ｮ爬ｸ爰・ｦ｣ 爬歩ｦｰ爰・･､ 爬ｫ爰≒ｦ游ｧ・ｦ・爬鐘ｦ歩ｦｬ爬ｾ爬ｰ爬・爬ｬ爬ｿ爬ｶ爰財ｦｲ爰・ｦｷ爬｣ 爬ｹ爬ｯ爬ｼ 窶・爬鐘ｦｰ爬ｪ爬ｰ 爬ｨ爬ｿ爬壟ｧ・ｦｰ 爬ｪ爰財ｦｰ爬､爬ｿ爬游ｦｿ 爬ｸ爰・ｦ游ｦｿ爬・爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・爬､爬ｾ爰錫ｦ歩ｧ財ｦｷ爬｣爬ｿ爬・爬・ｦｪ爬｡爰・ｦ・爬歩ｦｰ爰・･､";
+    public static final String tsNjAW75 = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ・;
+    public static final String ATeIoEz = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦ｡ ﾂｷ 爬歩ｦｿ爬ｨ爬ｾ爬ｰ爬ｾ 爬ｦ爰・ｦ籾ｦｾ 爬ｯ爬ｾ爬壟ｧ財ｦ巵ｧ・;
+    public static final String bcFS3sd = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦｾ爬ｰ 爬ｬ爬ｨ爰財ｦｧ";
+    public static final String sLftYO = "爬鐘ｦ・爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・爬鐘ｦ歩ｦ游ｦｿ 3D 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦ・爬・ｦ巵ｧ・窶・爬鐘ｦｰ 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ爬・爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｹ爬ｯ爬ｼ, 爬､爬ｾ爬・爬鐘ｦ､爰・爬ｬ爬ｸ爬ｾ爬ｨ爰・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｫ爰≒ｦ游ｧ・ｦ憫ｧ・爬ｲ爰・ｦ伶ｧ・爬･爬ｾ爬歩ｧ・･､";
+    public static final String tq1BRfOLJ = "爬ｫ爬ｲ爬ｾ爬ｫ爬ｲ";
+    public static final String SeEEn4uU = "爬ｮ爬ｸ爰・ｦ｣ 爬ｮ爰金ｦｶ爬ｨ";
+    public static final String KrR7VsEwm = "爬ｮ爰金ｦｶ爬ｨ 爬ｨ爰・ｦ・;
+    public static final String B8CclnT5 = "爬ｮ爬ｸ爰・ｦ｣爬､爬ｾ";
+    public static final String WBG7H = "爬ｮ爰・ｦ･爬｡";
+    public static final String Ik2cBn = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ";
+    public static final String hwtiy2jFx = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ ﾂｷ 爬ｸ爰財ｦ歩ｧ・ｦｲ ﾂｷ 爬ｰ爰金ｦ游ｧ・ｦ・;
+    public static final String NslaacaoU = "爬ｫ爰財ｦｰ爰・ｦｮ爬ｿ爬・;
+    public static final String R6EdoVk = "爬歩ｧ財ｦｰ爬ｪ 爬・爬・ｦ游ｧ・爬ｸ爰財ｦ歩ｧ・ｦｲ";
+    public static final String J92e0 = "爬歩ｦｿ爬ｨ爬ｾ爬ｰ爬ｾ 爬ｦ爰・ｦ籾ｦｾ爬ｨ";
+    public static final String qzAK4 = "爬ｭ爬ｿ爬｡爬ｿ爬・爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String MAEOR1cP = "爬歩ｦｾ爬≒ｦｪ爰≒ｦｨ爬ｿ 爬ｬ爬ｾ爬､爬ｿ爬ｲ 爬歩ｦｰ爬､爰・爬ｪ爰≒ｦｰ爰・爬ｭ爬ｿ爬｡爬ｿ爬・爬ｸ爬ｰ爰・ 爬歩ｦｿ爬巵ｧ・爬歩ｦｾ爬游ｦｾ 爬ｬ爬ｾ 爬憫ｧ≒ｦｮ 爬ｹ爬ｯ爬ｼ 爬ｨ爬ｾ爭､ 爬壟ｦｾ爬ｰ爬ｪ爬ｾ爬ｶ爰・爬歩ｧ財ｦｯ爬ｾ爬ｨ爬ｭ爬ｾ爬ｸ 爬ｦ爰・ｦ籾ｦｾ 爬ｯ爰・ｦ､爰・爬ｪ爬ｾ爬ｰ爰・･､";
+    public static final String yDcn75H1 = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦ｡ ﾂｷ 爬ｭ爬ｿ爬｡爬ｿ爬・爬ｸ爬ｰ爰・;
+    public static final String sqfTN7h = "爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬歩ｦｿ爬・爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬ｦ爰・ｦ籾ｦｾ爬ｨ";
+    public static final String VRAtBMqJ = "爬ｸ爬ｬ爰≒ｦ・ 爬・ｦｨ爰≒ｦｸ爬ｰ爬｣ 爬歩ｦｰ爬ｾ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・ﾂｷ 爬ｧ爰もｦｸ爬ｰ: 爬霞ｦｪ爰・ｦ歩ｧ財ｦｷ爬ｿ爬､ (爬ｨ爬ｿ爬憫ｧ・爬ｸ爬ｰ爰・";
+    public static final String SrCp1ZDS = "爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・爬ｸ爰財ｦ歩ｧ・ｦｲ";
+    public static final String CBKM0r = "爬・ｦｬ爬ｾ爬ｰ 爬ｬ爬ｿ爬ｶ爰財ｦｲ爰・ｦｷ爬｣";
+    public static final String BD3Vg = "爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String ol2rVLL = "爬ｲ爬歩ｧ財ｦｷ爰財ｦｯ";
+    public static final String DQzGl = "爬ｪ爰≒ｦｰ爰・爬ｫ爰財ｦｰ爰・ｦｮ";
+    public static final String RgbJj = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・;
+    public static final String La7z4 = "爬ｯ爰・爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｦ游ｦｿ 爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｰ爬ｾ爬籾ｦ､爰・爬壟ｦｾ爬ｨ 爬､爬ｾ爬ｰ 爬霞ｦｪ爬ｰ 爬ｬ爬歩ｧ財ｦｸ爬游ｦｿ 爬游ｧ・ｦｨ爰・爬・ｦｨ爰≒ｦｨ; 爬・ｦ歩ｦｾ爬ｰ 爬ｬ爬ｦ爬ｲ爬ｾ爬､爰・爬歩ｧ金ｦ｣ 爬游ｦｾ爬ｨ爰≒ｦｨ爭､ 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｦ游ｦｿ 爬鐘ｦ・爬ｫ爰財ｦｰ爰・ｦｮ爰・ｦｰ 爬憫ｦｾ爬ｯ爬ｼ爬伶ｦｾ爬､爰・ｦ・爬･爬ｾ爬歩ｦｬ爰・･､";
+    public static final String P8d6JZ = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｲ爬・爬歩ｦｰ爰≒ｦｨ";
+    public static final String h4xgEb = "爬・ｦｬ爬ｾ爬ｰ 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｬ爬ｾ爬巵ｧ≒ｦｨ";
+    public static final String Is71g = "爬ｬ爬歩ｧ財ｦｸ 爬ｬ爬ｸ爬ｾ爬､爰・爬ｪ爰財ｦｲ爰・ｦｹ爰・ｦ｡ 爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・ｦｰ 爬ｭ爰・ｦ､爬ｰ爰・爬・ｦｨ爰≒ｦｨ爭､";
+    public static final String QQiOq43Tg = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｬ爬ｾ爬巵ｧ≒ｦｨ";
+    public static final String adWAG = "爬ｲ爬・爬歩ｦｰ爬､爰・爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬内ｦｪ爬ｰ 爬ｬ爬歩ｧ財ｦｸ 爬ｬ爬ｸ爬ｾ爬ｨ爭､ 爬ｲ爬・爬ｨ爬ｾ 爬歩ｦｰ爬ｾ 爬ｪ爬ｰ爰財ｦｯ爬ｨ爰財ｦ､ 爬ｬ爬ｰ爰財ｦ､爬ｮ爬ｾ爬ｨ 爬ｸ爰財ｦ･爬ｿ爬ｰ爬歩ｦｰ爬｣ 爬･爬ｾ爬歩ｦｬ爰・･､";
+    public static final String E3McfIvY5 = "爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ｦｰ 爬ｬ爬ｦ爬ｲ爰・爬ｪ爰≒ｦｰ爰・爬ｫ爰財ｦｰ爰・ｦｮ 爬・ｦｬ爬ｾ爬ｰ 爬ｬ爬ｿ爬ｶ爰財ｦｲ爰・ｦｷ爬｣ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String QNnVU8 = "爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ爰・爬ｰ爰もｦｪ爬ｾ爬ｨ爰財ｦ､爬ｰ";
+    public static final String HniPpUVAw = "爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ爰・爬ｰ爰もｦｪ爬ｾ爬ｨ爰財ｦ､爬ｰ爬ｿ爬､";
+    public static final String PQh0UtMVR = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦｾ爬ｰ爰・ｦｰ 爬伶ｦ､爬ｿ 爬鐘ｦ籾ｦｨ 爬ｪ爬憫ｦｿ爬ｶ爬ｨ, 爬ｸ爰財ｦ歩ｧ・ｦｲ 爬・爬ｰ爰金ｦ游ｧ・ｦｶ爬ｨ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ爰・･､ 爬ｸ爰・ｦ游ｦｿ爬・爬・ｦｬ爬ｾ爬ｰ 爬ｬ爬ｦ爬ｲ爬ｾ爬､爰・爬ｫ爬ｿ爬ｰ爬ｿ爬ｯ爬ｼ爰・爬・ｦｨ爰≒ｦｨ爭､";
+    public static final String Pm93M = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦｾ爬ｰ 爬ｫ爬ｿ爬ｰ爬ｿ爬ｯ爬ｼ爰・爬・ｦｨ爰≒ｦｨ";
+    public static final String ZGHxGw = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦｾ爬ｰ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ爰・爬ｰ爰もｦｪ爬ｾ爬ｨ爰財ｦ､爬ｰ爬ｿ爬､";
+    public static final String c1RDac = "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦｾ爬ｰ 爬ｫ爬ｿ爬ｰ爬ｿ爬ｯ爬ｼ爰・爬・ｦｨ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String MlITu3Std = "爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・爬鐘ｦ・爬ｭ爬ｿ爬｡爬ｿ爬・爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ 爬ｨ爬ｾ爭､";
+    public static final String xNkxVAt = "爬・ｦ・;
+    public static final String TBLtd = "爬ｭ爰財ｦｯ爬ｾ爬ｲ爰・;
+    public static final String px7MTZ = "爬ｸ爰財ｦｪ爬ｿ爬｡";
+    public static final String PjvLP5zd = "爬ｬ爰・ｦ憫ｦｿ爬ｯ爬ｼ爬ｾ爬ｰ";
+    public static final String BBEOTEU = "爬・ｦｲ爬ｾ爬ｸ爰財ｦ游ｦｿ爬・;
+    public static final String gCTHDpC = "爬ｬ爬ｾ爬霞ｦｨ爰財ｦｸ";
+    public static final String KXzxTojGs = "爬内ｦｯ爬ｼ爰・ｦｭ";
+    public static final String vmERt = "爬ｸ爰財ｦ游ｧ・ｦｪ";
+    public static final String i8tsV = "爬歩ｦｾ爬ｰ爰財ｦｭ爰・ｦｰ 爬ｧ爬ｰ爬ｨ";
+    public static final String C1U6j0z = "爬ｦ爰金ｦｲ爬ｨ";
+    public static final String thpXMJrvj = "爬ｬ爬ｾ爬霞ｦｨ爰財ｦｸ";
+    public static final String bEtTS7u5R = "爬内ｦｯ爬ｼ爰・ｦｭ";
+    public static final String iC5jDL = "爬ｸ爰財ｦ游ｧ・ｦｪ";
+    public static final String JixDtWZg8 = "爬ｬ爬ｨ爰財ｦｧ";
+    public static final String wpy6DFd = "爬霞ｦｲ爰財ｦ游ｦｾ爬ｨ";
+    public static final String wmZ4U = "爬歩ｦｾ爬ｰ爰財ｦｭ 爬歩ｦｪ爬ｿ";
+    public static final String oo0TDXyig = "爬歩ｦｾ爬ｰ爰財ｦｭ 爬ｪ爰・ｦｸ爰財ｦ・;
+    public static final String mvyHz1wj = "爬歩ｦｾ爬ｰ爰財ｦｭ 爬ｲ爬ｿ爬ｨ爬ｿ爬ｯ爬ｼ爬ｾ爬ｰ爰・爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String ax73ys6 = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬ｸ爰・ｦｭ";
+    public static final String QE3ZRjl7 = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｸ爰・ｦｭ 爬ｹ爬ｲ爰・;
+    public static final String aL3qecnNs = "爬ｸ爬ｾ爬ｮ爰財ｦｪ爰財ｦｰ爬､爬ｿ爬・;
+    public static final String Bz2LOT = "爬ｸ爬ｬ 爬ｸ爰・ｦ伶ｦｮ爰・ｦｨ爰財ｦ游ｧ・爬ｪ爰財ｦｰ爬ｯ爬ｼ爰金ｦ・;
+    public static final String CEZkj = "爬霞ｦｪ爬ｰ爰・爬ｪ爬ｿ爬ｨ";
+    public static final String EcTE43QjJ = "爬・ｦｨ爬ｪ爬ｿ爬ｨ";
+    public static final String BgB5JR2b = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String xpLKS = "爬ｬ爬ｿ爬ｲ爰財ｦ・爬・ｦｨ 爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String mGvT2NJD = "爬ｦ爰≒ｦ・爬歩ｧ-爬､爰・爬鐘ｦ歩ｦ・爬ｮ爬ｾ爬ｨ 窶・爬ｶ爰≒ｦｧ爰・爬游ｦｾ爬・ｦｮ爬ｿ爬・;
+    public static final String skrR3dy5 = "爬鐘ｦ・爬歩ｦｾ爬ｰ爰財ｦｭ 爬・ｦ・爬游ｧ財ｦｯ爬ｾ爬ｬ爰・爬爬ｿ爬・爬歩ｦｰ爰≒ｦｨ";
+    public static final String wIIV3aQIC = "4x+ ﾂｷ 爬ｭ爬ｾ爬ｰ爰 爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・;
+    public static final String XwahAdC0s = "爬ｭ爬ｿ爬霞ｦ､爰・爬ｫ爬ｿ爬・;
+    public static final String Pn6a3 = "3D 爬鐘ｦ｡爬ｿ爬・;
+    public static final String sKmvvSY = "爬鐘ｦ・爬・ｦ吭ｧ≒ｦｲ爰・爬・ｦｰ爬ｬ爬ｿ爬・ﾂｷ 爬ｦ爰≒ｦ・爬・ｦ吭ｧ≒ｦｲ爰・爬ｪ爰財ｦｯ爬ｾ爬ｨ 爬・爬ｪ爬ｿ爬樅ｧ財ｦ・ﾂｷ 爬ｸ爰・ｦ籾ｦｾ爬ｨ爰・爬ｫ爰金ｦ歩ｦｾ爬ｸ 爬歩ｦｰ爬､爰・爬ｮ爬｡爰・ｦｲ爰・爬｡爬ｾ爬ｬ爬ｲ-爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String gc1LjEOa = "爬ｮ爬｡爰・ｦｲ 爬ｲ爰金ｦ｡ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String G2jUC = "爬ｪ爰≒ｦｰ爰・爬ｮ爬｡爰・ｦｲ";
+    public static final String Lf26X = "爬ｶ爰≒ｦｧ爰・爬鐘ｦ歩ｦ游ｦｿ 爬・ｦもｦｶ 爬ｬ爬ｦ爬ｲ爬ｾ爬､爰・爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬ｸ爰・ｦ・爬・ｦもｦｶ爰・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String MJwbab = "爬・ｦｨ爰財ｦｯ 爬・ｦもｦｶ爰・爬游ｧ財ｦｯ爬ｾ爬ｪ 爬歩ｦｰ爰≒ｦｨ, 爬・ｦ･爬ｬ爬ｾ 爬ｪ爰≒ｦｰ爰・爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｫ爬ｾ爬≒ｦ歩ｦｾ 爬憫ｦｾ爬ｯ爬ｼ爬伶ｦｾ爬ｯ爬ｼ";
+    public static final String I0LX3UEG = "爬ｲ爰≒ｦ・;
+    public static final String XWfOImR2 = "爬ｶ爬ｾ爬・ｦｨ";
+    public static final String qiFQK2 = "爬ｰ爬・爬・爬伶ｧ財ｦｲ爰・爬ｬ爬ｦ爬ｲ爬ｾ爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬・ｦもｦｶ 爬ｬ爬ｾ爬巵ｧ≒ｦｨ";
+    public static final String bBYynVQU0 = "爬ｪ爬ｰ爬ｿ爬ｬ爬ｰ爰財ｦ､爬ｨ 爬・ｦｨ爬｡爰・;
+    public static final String NsycAc6 = "爬ｸ爬ｬ 爬ｪ爬ｰ爬ｿ爬ｬ爬ｰ爰財ｦ､爬ｨ 爬・ｦｨ爬｡爰・;
+    public static final String iKXk9O = "爬鐘ｦ籾ｦｾ爬ｨ爰・爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬ｲ爰金ｦ｡ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬鐘ｦｰ 爬ｫ爬ｾ爬・ｦｲ 爬ｹ爬ｾ爬ｰ爬ｿ爬ｯ爬ｼ爰・爬ｯ爰・ｦ､爰・爬ｪ爬ｾ爬ｰ爰・ 爬・ｦ･爬ｬ爬ｾ 爬ｫ爰金ｦｨ爰・ｦｰ 爬ｮ爰・ｦｮ爬ｰ爬ｿ 爬歩ｦｮ 爬ｪ爬｡爬ｼ爰・ｦ巵ｧ・･､";
+    public static final String lrvR59urb = "爬鐘ｦ伶ｧ≒ｦｲ爰・爬ｶ爰≒ｦｧ爰・爬鐘ｦ籾ｦｾ爬ｨ爰・爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｪ爬ｨ爬ｿ 爬歩ｧ爬ｭ爬ｾ爬ｬ爰・爬ｦ爰・ｦ籾ｦ巵ｧ・ｦｨ 爬､爬ｾ 爬ｬ爬ｦ爬ｲ爬ｾ爬ｯ爬ｼ; 爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｬ爬ｦ爬ｲ爬ｾ爬ｯ爬ｼ 爬ｨ爬ｾ爭､ 爬ｪ爬憫ｦｿ爬ｶ爬ｨ 爬ｹ爬ｲ爰・爬ｸ爰・ｦ・爬ｬ爬ｿ爬ｨ爰財ｦｦ爰・爬ｯ爬ｾ爬歩ｧ・爬倨ｦｿ爬ｰ爰・爬ｭ爬ｿ爬・爬倨ｧ金ｦｰ爰・ 爬・ｦｰ 爬憫ｧ≒ｦｮ 爬､爬ｾ爬ｰ 爬ｦ爬ｿ爬歩ｧ・爬鐘ｦ伶ｧ金ｦｯ爬ｼ爭､";
+    public static final String FVaFT = "爬倨ｧ金ｦｰ爬ｾ爬ｨ";
+    public static final String Tl0IEzVd = "爬游ｦｿ爬ｲ爰財ｦ・;
+    public static final String f2he3NDMX = "爬憫ｧ≒ｦｮ";
+    public static final String CVrfXF = "爬ｲ爰・ｦｨ爰財ｦｸ";
+    public static final String XIdXy = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ X";
+    public static final String J0dJW11v = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ Y";
+    public static final String T1dbH1PhV = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ Z";
+    public static final String AvxT7 = "爬ｪ爰財ｦｯ爬ｾ爬ｨ爰・ｦｲ 爬ｲ爰≒ｦ歩ｦｾ爬ｨ";
+    public static final String MlwePZr = "爬ｹ爬ｾ爬｡爬ｼ 爬ｲ爰≒ｦ歩ｦｾ爬ｨ";
+    public static final String fEP3A = "爬ｹ爬ｾ爬｡爬ｼ 爬ｦ爰・ｦ籾ｦｾ爬ｨ";
+    public static final String U9NDJ = "爬伶ｧ財ｦｰ爬ｿ爬｡";
+    public static final String yKqBu = "爬鐘ｦ歩ｧ財ｦｸ-爬ｰ爰・;
+    public static final String QtK94 = "爬ｪ爰財ｦｯ爬ｾ爬ｨ爰・ｦｲ 爬ｦ爰・ｦ籾ｦｾ爬ｨ";
+    public static final String V48VRQ = "爬ｭ爬ｿ爬・爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String F8QnQ = "爬・ｧ財ｦｯ爬ｾ爬｡爬ｭ爬ｾ爬ｨ爰財ｦｸ爬｡";
+    public static final String oxMdjwE = "爬ｨ爬ｿ爬ｰ爬ｪ爰・ｦ歩ｧ財ｦｷ 爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・ﾂｷ 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬游ｧ・ｦ歩ｧ財ｦｸ爬壟ｦｾ爬ｰ, 爬ｰ爬・爬・爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬･爰・ｦ歩ｧ・爬ｯ爬ｾ爬ｯ爬ｼ";
+    public static final String BbCaqb = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬ｹ爬ｿ爬ｸ爬ｾ爬ｬ 爬歩ｦｰ爬ｾ ﾂｷ 爬游ｦｾ爬・ｦｮ爬ｲ爬ｾ爬・ｦｨ 爬･爰・ｦ歩ｧ・爬鐘ｦ｡爬ｿ爬・爬歩ｦｰ爰≒ｦｨ";
+    public static final String PbssQT = "爬鐘ｦ・爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ游ｧ・爬ｰ爰・ｦ歩ｦｰ爰財ｦ｡ 爬歩ｦｰ爬ｾ 爬ｨ爰・ｦ・;
+    public static final String mKkdeh1n = "爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｮ爬｡爰・ｦｲ";
+    public static final String hSbmOOYpS = "爬ｪ爰金ｦ・爬歩ｦｰ爬ｾ";
+    public static final String skHLVV3N = "爬ｸ爰金ｦｰ爰財ｦｸ";
+    public static final String PoYmn8 = "爬､爰財ｦｰ爬ｿ爬ｭ爰≒ｦ・;
+    public static final String o46sS24v = "爬游ｧ・ｦ歩ｧ財ｦｸ爬壟ｦｾ爬ｰ";
+    public static final String yQ9WjVhx = "爬ｪ爰金ｦ・;
+    public static final String l5elqu = "爬ｶ爰・ｦ｡爬ｾ爬ｰ";
+    public static final String EK0fh = "爬歩ｦｾ爬ｲ爬ｾ爬ｰ";
+    public static final String Nx6I69Okh = "爬伶ｧ財ｦｲ爰・;
+    public static final String puctOas = "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・ 爬ｮ爬｡爰・ｦｲ 爬倨ｧ≒ｦｰ爬ｲ爰・爬ｲ爬ｾ爬・ｦ溪ｦ";
+    public static final String v6O74 = "爬ｶ爰財ｦｯ爬ｾ爬｡爰・;
+    public static final String yAUw8y4 = "爬ｶ爰財ｦｯ爬ｾ爬｡爰・爬ｫ爰財ｦｲ爰金ｦｰ";
+    public static final String twUyv = "爬ｶ爰財ｦｯ爬ｾ爬｡爰金ｦｰ 爬､爰爬ｬ爰財ｦｰ爬､爬ｾ";
+    public static final String mIcXH = "爬ｶ爰財ｦｯ爬ｾ爬｡爰金ｦｰ 爬歩ｧ金ｦｮ爬ｲ爬､爬ｾ";
+    public static final String WcJQ8TJs = "爬ｫ爰財ｦｲ爰金ｦｰ 爬・ｦｫ爬ｸ爰・ｦ・;
+    public static final String SgbvQYz = "爬歩ｦｾ爬ｲ爬ｾ爬ｰ";
+    public static final String GyIhdqP = "爬ｦ爬ｿ爬・;
+    public static final String ZgRwyff = "爬・ｧ財ｦｯ爬ｾ爬憫ｦｿ爬ｮ爰≒ｦ･";
+    public static final String eIQ1zDi = "爬鐘ｦｲ爬ｿ爬ｭ爰・ｦｶ爬ｨ";
+    public static final String ktvBo0L = "爬ｲ爬ｾ爬・ｦ游ｦｿ爬・爬ｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ爬ｿ爬ｸ爰財ｦ游ｦｿ爬・爬・爬游ｧ≒ｦｨ 爬ｲ爰≒ｦ歩ｧ・爬ｪ爰財ｦｰ爬ｭ爬ｾ爬ｬ 爬ｫ爰・ｦｲ爰・;
+    public static final String TxtvkB = "爬ｸ爰・ｦ・爬ｲ爬ｾ爬・ｦ・爬ｸ爬ｰ爬ｾ爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬｡爬・爬｡爰財ｦｰ爰財ｦｯ爬ｾ爬・爬歩ｦｰ爰≒ｦｨ爭､ 爬ｬ爬ｲ爰・ｦｰ 爬霞ｦ憫ｧ財ｦ憫ｧ財ｦｬ爬ｲ 爬ｬ爬ｿ爬ｨ爰財ｦｦ爰≒ｦ游ｦｿ 爬､爬ｾ爬ｰ 爬ｹ爬ｾ爬・ｦｲ爬ｾ爬・ｦ游･､";
+    public static final String Ionr5 = "爬ｸ爬ｾ爬ｮ爬ｨ爰・;
+    public static final String SMMcYUt = "爬ｪ爰・ｦ巵ｦｨ爰・;
+    public static final String Q2clnpx = "爬鐘ｦ・爬ｮ爬｡爰・ｦｲ 爬ｸ爬ｮ爰財ｦｪ爬ｰ爰財ｦ歩ｧ・;
+    public static final String K802TLKgl = "爬鐘ｦ・爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬ｨ爬ｿ爬憫ｦｸ爰財ｦｬ 爬歩ｧ金ｦｨ爰・爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬ｨ爰・ｦ・･､";
+    public static final String AJsUy = "爬ｸ爰財ｦ･爬ｿ爬ｰ 爬ｪ爰金ｦ・;
+    public static final String Hn9f5 = "爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬ｨ爬ｿ爬憫ｦｸ爰財ｦｬ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬壟ｦｾ爬ｲ爬ｾ爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬歩ｧ財ｦｲ爬ｿ爬ｪ 爬ｬ爬ｾ爬巵ｧ≒ｦｨ爭､";
+    public static final String XrnXK = "爬ｪ爰財ｦｲ爰・;
+    public static final String gtp81z = "爬ｪ爬・;
+    public static final String K7J2i7 = "爬ｲ爰≒ｦｪ";
+    public static final String Lr9cY = "爬ｸ爰財ｦｪ爬ｿ爬｡";
+    public static final String BpOIqxlg = "爬鐘ｦ籾ｦｾ爬ｨ 爬･爰・ｦ歩ｧ・爬ｶ爰≒ｦｰ爰・;
+    public static final String A8piLJ = "爬歩ｧ財ｦｲ爬ｿ爬ｪ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬ｨ爬ｿ爬憫ｦｸ爰財ｦｬ 爬ｸ爬ｮ爬ｯ爬ｼ爰・爬壟ｦｲ爰・窶・爬鐘ｦ｡爬ｿ爬游ｦｰ, 爬ｪ爰財ｦｰ爬ｿ-爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・･､";
+    public static final String nDfyRj = "3D 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬ｲ爰金ｦ｡ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､ 爬・ｦｬ爬ｾ爬ｰ 爬ｲ爰金ｦ｡ 爬歩ｦｰ爰≒ｦｨ 爬ｬ爬ｾ 爬鐘ｦｰ 爬ｫ爬ｾ爬・ｦｲ 爬ｦ爰・ｦ籾ｧ・爬ｨ爬ｿ爬ｨ爭､";
+    public static final String M3FHZtEgl = "爬游ｧ・ｦｬ爬ｿ爬ｲ 爬ｸ爬ｮ爰財ｦｪ爬ｾ爬ｦ爬ｨ爬ｾ";
+    public static final String ubASm = "CSV 爬・ｦｮ爬ｦ爬ｾ爬ｨ爬ｿ";
+    public static final String qeHVffBS = "爬歩ｧ財ｦｲ爬ｿ爬ｪ爬ｬ爰金ｦｰ爰財ｦ｡爰・爬ｪ爰・ｦｸ爰財ｦ・爬歩ｦｰ爬ｾ爬ｰ 爬ｮ爬､爰・爬歩ｧ金ｦｨ爰・爬游ｧ・ｦｬ爬ｿ爬ｲ 爬ｨ爰・ｦ・;
+    public static final String V1Nyfy8 = "爬内ｦ・爬ｫ爬ｾ爬・ｦｲ 爬･爰・ｦ歩ｧ・爬游ｧ・ｦｬ爬ｿ爬ｲ 爬ｪ爬｡爬ｼ爬ｾ 爬伶ｧ・ｦｲ 爬ｨ爬ｾ";
+    public static final String xLGVs = "爬游ｧ・ｦｬ爬ｿ爬ｲ爬游ｦｿ 爬籾ｧ≒ｦｬ 爬ｬ爬｡爬ｼ 窶・256 KB-爬鐘ｦｰ 爬ｮ爬ｧ爰財ｦｯ爰・爬ｰ爬ｾ爬籾ｧ≒ｦｨ";
+    public static final String sWTgFpF = "爬ｪ爰財ｦｰ爬･爬ｮ 爬ｸ爬ｾ爬ｰ爬ｿ = 爬歩ｦｲ爬ｾ爬ｮ爰・ｦｰ 爬ｨ爬ｾ爬ｮ";
+    public static final String cuxJalo = "爬歩ｦｲ爬ｾ爬ｮ";
+    public static final String q1Kn5 = "爬歩ｦｲ爬ｾ爬ｮ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String nk5V1 = "爬歩ｦｲ爬ｾ爬ｮ 爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String Vmx5y = "爬ｸ爬ｾ爬ｰ爬ｿ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String AolgDABUP = "爬ｸ爬ｾ爬ｰ爬ｿ 爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String aAzyXjY = "爬ｬ爬ｨ爰財ｦｧ";
+    public static final String mR9lCDKMT = "爬ｲ爬ｿ爬吭ｧ財ｦ・爬・爬・ｦ壟ｦｰ爬｣窶ｦ";
+    public static final String TI6MlN7X = "爬ｲ爬ｿ爬吭ｧ財ｦ・;
+    public static final String Ovbds = "爬ｨ爬ｯ爬ｼ爰・ｦ・;
+    public static final String Vua6fIbB0 = "爬ｦ爰金ｦｲ爬ｨ";
+    public static final String gppYSf8ze = "爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｲ爰≒ｦｪ";
+    public static final String zGimHmR = "爬ｧ爬ｾ爬ｪ";
+    public static final String r8HydocZN = "爬ｨ爬ｿ爬壟ｧ・爬歩ｦｾ爬ｰ爰財ｦ｡ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ: 爬ｲ爬ｿ爬吭ｧ財ｦ・爬鐘ｦ・爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ爬歩ｧ・爬・ｦｨ爰財ｦｯ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬･爰・ｦ歩ｧ・爬壟ｦｾ爬ｲ爬ｾ爬ｯ爬ｼ, 爬ｬ爬ｾ爬歩ｦｿ爬伶ｧ≒ｦｲ爰・爬伶ｦ､爬ｿ 爬ｦ爰・ｦｯ爬ｼ爭､ 爬歩ｦｾ爬ｰ爰財ｦ｡ 爬内ｦｪ爬ｰ 爬･爰・ｦ歩ｧ・爬ｨ爬ｿ爬壟ｧ・爬壟ｦｲ爰・･､";
+    public static final String tYwiBV = "爬鐘ｦ・爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ爬､爰・爬・ｦ伶ｧ・爬･爰・ｦ歩ｧ・ｦ・爬ｹ爬ｾ爬､爰・爬ｲ爰・ｦ籾ｦｾ 爬歩ｧ金ｦ｡ 爬・ｦ巵ｧ・･､ 爬歩ｦｾ爬ｰ爰財ｦ｡ 爬ｯ爰金ｦ・爬歩ｦｰ爬ｲ爰・爬ｸ爰・ｦ游ｦｿ 爬ｬ爬ｦ爬ｲ爰・爬ｯ爬ｾ爬ｬ爰・･､";
+    public static final String QdcaHa69 = "爬歩ｧ金ｦ｡ 爬ｦ爰・ｦ籾ｦｾ爬ｨ";
+    public static final String jPKe5h = "爬歩ｧ金ｦ｡ 爬ｲ爰≒ｦ歩ｦｾ爬ｨ";
+    public static final String wReBNmU = "爬歩ｧ金ｦ｡ 爬鐘ｦ｡爬ｿ爬游ｦｰ";
+    public static final String MBoqIHG = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ爰・爬ｰ爰もｦｪ爬ｾ爬ｨ爰財ｦ､爬ｰ";
+    public static final String BLW58Hib = "爬ｸ爬ｮ爰財ｦｪ爬ｨ爰財ｦｨ";
+    public static final String YhNIBo = "爬歩ｧ金ｦｨ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬ｸ爬ｾ爬･爰・爬ｲ爬ｿ爬吭ｧ財ｦ・";
+    public static final String tWCCspag = "爬歩ｧ金ｦｨ 爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ?";
+    public static final String k82znm5Q = "(爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ)";
+    public static final String lCm5r = "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String UFqkv = "爬ｪ爰財ｦｰ爬､爬ｿ爬ｸ爰財ｦ･爬ｾ爬ｪ爬ｨ";
+    public static final String IpnRs = "爬ｯ爰金ｦ・;
+    public static final String R3HqM = "爬・ｦ歩ｧ財ｦｷ";
+    public static final String B2Xz6HPY = "爬ｸ爬ｬ";
+    public static final String OdnpPXyg = "爬ｰ爰・ｦ樅ｧ財ｦ・爬ｮ爰財ｦｯ爬ｾ爬ｪ";
+    public static final String x83PT3c = "爬ｸ爰爬ｮ爬ｾ爬ｬ爬ｦ爰財ｦｧ";
+    public static final String mDBDhw = "爬・ｦｨ爬ｪ爰≒ｦ・爬･爰・ｦ歩ｧ・;
+    public static final String ruTIIP = "爬・ｦｨ爬ｪ爰≒ｦ・爬ｪ爬ｰ爰財ｦｯ爬ｨ爰財ｦ､";
+    public static final String Wr9bod = "爬・ｦ霞ｦ游ｦｪ爰≒ｦ・爬･爰・ｦ歩ｧ・;
+    public static final String b3DvlD2IU = "爬・ｦ霞ｦ游ｦｪ爰≒ｦ・爬ｪ爬ｰ爰財ｦｯ爬ｨ爰財ｦ､";
+    public static final String ntTgPntK = "爬伶ｧ≒ｦ｣";
+    public static final String n9O0k = "爬・ｦｫ爬ｸ爰・ｦ・;
+    public static final String ezIpL = "爬ｬ爬ｿ爬ｲ爬ｮ爰財ｦｬ (爬ｸ爰・)";
+    public static final String FZAHrWL = "爬ｪ爬ｰ爬ｿ爬ｮ爬ｾ爬｣";
+    public static final String qO6lvfHF = "爬伶ｦ､爬ｿ (Hz)";
+    public static final String xyWye = "爬ｸ爬ｿ爬｡";
+    public static final String ViD5PPkmk = "爬ｫ爰・ｦ・(ﾂｰ)";
+    public static final String I52ap = "爬壟ｦ歩ｧ財ｦｰ";
+    public static final String lRjxkm = "爬・ｦｸ爬ｾ-爬ｯ爬ｾ爬内ｦｯ爬ｼ爬ｾ";
+    public static final String dK8NK = "爬憫ｦｮ爬､爰・爬･爬ｾ爬歩ｦｾ";
+    public static final String rr9b1UDe = "爬壟ｦｲ爬､爰・爬･爬ｾ爬歩ｦｾ";
+    public static final String YRIYBg9M7 = "爬ｧ爬ｾ爬ｪ / 爬ｸ爰・ｦ歩ｧ・ｦｨ爰財ｦ｡";
+    public static final String DLvq4 = "爬ｪ爬憫ｦｿ爬ｶ爬ｨ (爬ｸ爬ｬ)";
+    public static final String DnaEf = "爬ｸ爰財ｦ歩ｧ・ｦｲ (爬ｦ爰≒ｦ游ｧ金ｦ・";
+    public static final String gewAgjjDL = "爬内ｦｪ爬ｰ爰・爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String ahiS5aTd = "爬歩ｦｾ爬ｰ爰財ｦ｡ 爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String lILWD = "爬歩ｦｾ爬ｰ爰財ｦ｡ 爬壟ｦｾ爬ｲ爰・爬ｬ爬ｾ 爬ｬ爬ｨ爰財ｦｧ";
+    public static final String yH1Tibe = "爬歩ｦｾ爬ｰ爰財ｦ｡ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String PPBph5 = "爬ｮ爰金ｦ｡";
+    public static final String jI7E8j0kt = "爬霞ｧ錫ｦｸ";
+    public static final String u8iKB1q = "爬・ｦｨ爰財ｦｯ 爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ 爬ｬ爬ｾ 爬ｸ爰財ｦｲ爬ｾ爬・ｦ｡爬ｾ爬ｰ 爬ｦ爬ｿ爬ｯ爬ｼ爰・爬壟ｦｾ爬ｲ爬ｾ爬ｨ";
+    public static final String rUsYl = "爬鐘ｦｲ爰金ｦｮ爰・ｦｲ爰・爬歩ｦｾ爬≒ｦｪ爰≒ｦｨ爬ｿ";
+    public static final String gHgwQX4 = "爬ｸ爬ｾ爬ｮ爬ｨ爰・爬ｪ爰・ｦ巵ｦｨ爰・爬ｦ爰金ｦｲ爬ｾ";
+    public static final String UX4QT = "爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｪ爰≒ｦｨ爬ｰ爬ｾ爬ｬ爰・ｦ､爰財ｦ､爬ｿ";
+    public static final String mnhdeYF = "爬ｧ爬ｾ爬ｪ爰・爬ｧ爬ｾ爬ｪ爰・爬ｨ爬｡爬ｼ爬ｾ爬壟ｦ｡爬ｼ爬ｾ";
+    public static final String FKbd3xY = "爬ｬ爬ｾ爬巵ｧ≒ｦｨ";
+    public static final String p08muzCW = "爬歩ｧ金ｦｨ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬･爰・ｦ歩ｧ・爬ｨ爰・ｦｬ爰・ｦｨ?";
+    public static final String QyROnT = "爬游ｧ財ｦｰ爬ｾ爬ｨ爰財ｦｸ爬ｫ爬ｰ爰財ｦｮ";
+    public static final String YYlOdBqV = "爬ｸ爰財ｦ歩ｧ・ｦｲ";
+    public static final String DqirW = "爬・ｧ財ｦｯ爬ｾ爬吭ｧ財ｦ歩ｦｰ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・;
+    public static final String iXuPi = "爬歩ｦｨ爰財ｦ游ｧ財ｦｰ爰金ｦｲ";
+    public static final String aX95f = "爬歩ｧ金ｦｨ 爬歩ｦｨ爰財ｦ游ｧ財ｦｰ爰金ｦｲ 爬ｯ爰金ｦ・爬歩ｦｰ爬ｬ爰・ｦｨ?";
+    public static final String ioKTpZ = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String AnNgxL = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬ｸ爰・ｦｭ 爬歩ｦｰ爬､爰・爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ";
+    public static final String NMgNnpiEw = "爬・ｦ｡爬ｿ爬・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬ｸ爰・ｦｭ 爬歩ｦｰ爬ｾ爬ｰ 爬ｮ爬､爰・爬歩ｦｿ爬巵ｧ・爬ｨ爰・ｦ・;
+    public static final String VeU8L = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｸ爰・ｦｭ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String Nr4zlJD4 = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ游ｧ・ｦｰ 爬ｨ爬ｾ爬ｮ";
+    public static final String tEOHHpp = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｸ爰・ｦｭ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String W9lws = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｸ爰・ｦｭ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String h2fRkSbJ = "爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ游ｦ伶ｧ≒ｦｲ爰・爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ, 爬､爬ｾ爬・爬歩ｦｿ爬巵ｧ≒ｦ・爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ爰・爬ｹ爬ｯ爬ｼ爬ｨ爬ｿ爭､ Tsuki 爬・ｦｬ爬ｾ爬ｰ 爬壟ｦｾ爬ｲ爰・爬歩ｦｰ爰・爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String BoLccl = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String xGB1Pgx = "爬・ｦｮ爬ｪ爰金ｦｰ爰財ｦ・;
+    public static final String p4n5oRHB = "爬鐘ｦ籾ｦｨ爰・爬歩ｧ金ｦｨ爰・爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｨ爰・ｦ・･､ 爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ, 爬､爬ｾ爬ｰ爬ｪ爬ｰ Layers 窶ｺ 爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬･爰・ｦ歩ｧ・爬ｸ爰・ｦｭ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String uAph957O = "爬ｸ爰財ｦ･爬ｿ爬ｰ";
+    public static final String j1o6b = "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰財ｦｰ爰・ｦｶ爬ｨ";
+    public static final String IA2DUy = "爬・ｦｰ爬・;
+    public static final String SIymU = "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬･爰・ｦ歩ｧ・爬・ｦｪ爬｡爰・ｦ・;
+    public static final String tY7m5zs = "爬ｶ爰・ｦｯ爬ｼ爬ｾ爬ｰ窶ｦ";
+    public static final String hPGHGLCb = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ游ｧ・ｦｰ 爬ｨ爬ｾ爬ｮ 爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ";
+    public static final String kkmNj4q = "爬・ｦ伶ｧ・爬鐘ｦ歩ｦ游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ";
+    public static final String m3vXUA3D = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｶ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String Cib9uFq = "爬鐘ｦ・爬ｬ爬ｾ 爬鐘ｦ歩ｦｾ爬ｧ爬ｿ爬・爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ爭､ 爬ｸ爬ｬ爬伶ｧ≒ｦｲ爰・爬鐘ｦ歩ｦ游ｦｿ 爬巵ｧ金ｦ・爬ｫ爬ｾ爬・ｦｲ爰・爬ｯ爬ｾ爬ｯ爬ｼ爭､";
+    public static final String zhic5 = "爬ｪ爰財ｦｯ爬ｾ爬歩ｧ・ｦｰ 爬ｨ爬ｾ爬ｮ";
+    public static final String C43Scbnp = "爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・爬ｸ爰・ｦｭ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String rYUmK0mzt = "爬ｫ爬ｾ爬・ｦｲ爬游ｦｿ 爬ｶ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String EW2ye2cOl = "爬鐘ｦ・爬ｫ爬ｾ爬・ｦｲ爰・爬ｯ爬ｾ 爬・ｦ巵ｧ・;
+    public static final String Occ3s = "Pro 爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬鐘ｦ｡爬ｿ爬游ｦｰ爰・爬壟ｦｲ爰・･､ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・ｦｰ 爬憫ｦｨ爰財ｦｯ Pro 爬ｲ爬ｾ爬伶ｦｬ爰・･､";
+    public static final String QbdNPN = "爬鐘ｦ游ｦｿ Tsuki 爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｫ爬ｾ爬・ｦｲ 爬ｨ爬ｯ爬ｼ";
+    public static final String vaAlQLFWD = "爬鐘ｦ・爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｫ爬ｾ爬・ｦｲ爬游ｦｿ Tsuki-爬鐘ｦｰ 爬ｨ爬､爰≒ｦｨ 爬ｭ爬ｾ爬ｰ爰財ｦｸ爬ｨ爰・爬､爰謂ｦｰ爬ｿ爭､ 爬籾ｧ≒ｦｲ爬､爰・爬・ｧ財ｦｯ爬ｾ爬ｪ 爬・ｦｪ爬｡爰・ｦ・爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String w0hAi = "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｫ爬ｾ爬・ｦｲ 爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬鐘ｦ・爬ｫ爬ｾ爬・ｦｲ爬游ｦｿ 爬・ｦｨ爰・ｦ・爬ｬ爬｡爬ｼ";
+    public static final String ajxYnc8 = "爬鐘ｦ・爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｫ爬ｾ爬・ｦｲ爬游ｦｿ 爬ｨ爬ｷ爰財ｦ・ 爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String u6dVVfDh7 = "爬ｸ爬ｾ爬ｮ爬ｨ爰・;
+    public static final String g8qYjP = "爬ｪ爬ｰ爬ｿ爬ｸ爬ｰ";
+    public static final String JcKZFJQve = "爬ｯ爰・ｦ籾ｦｾ爬ｨ爰・爬巵ｦｬ爬ｿ 爬ｨ爬ｿ爬憫ｧ・ｦｰ 爬内ｦｪ爬ｰ 爬壟ｧ・ｦｪ爰・爬ｯ爬ｾ爬ｯ爬ｼ, 爬ｸ爰・ｦ籾ｦｾ爬ｨ爰・Front 爬ｪ爬ｿ爬ｨ爰・ｦｰ 爬壟ｦｾ爬ｰ爬ｪ爬ｾ爬ｶ爰・ｦｰ 爬・ｦもｦｶ 爬内ｦｪ爬ｰ爰・爬・ｦ≒ｦ歩ｦｾ 爬ｹ爬ｯ爬ｼ爭､ 0-爬鐘ｦｰ 爬歩ｦｮ 爬ｮ爬ｾ爬ｨ 爬ｸ爰・ｦ游ｦｿ爬歩ｧ・爬ｪ爬ｿ爬巵ｦｨ爰・爬ｪ爬ｾ爬爬ｾ爬ｯ爬ｼ爭､ 爬ｪ爬ｰ爬ｿ爬ｸ爬ｰ 爬巵ｦｬ爬ｿ 爬ｬ爬ｰ爬ｾ爬ｬ爬ｰ 爬ｮ爬ｾ爬ｪ爬ｾ 爬ｹ爬ｯ爬ｼ爭､";
+    public static final String E6RLb2C = "爬ｰ爰・ｦ歩ｦｰ爰財ｦ｡";
+    public static final String y3HHov = "爬伶ｦ､爬ｿ";
+    public static final String PBLX9 = "爬ｮ爬ｸ爰・ｦ｣爬､爬ｾ";
+    public static final String tghk91g58 = "爬ｪ爬ｿ爬ｨ 爬ｧ爬ｰ爰・爬游ｦｾ爬ｨ爰≒ｦｨ: 爬ｪ爰財ｦｲ爰・ｦｹ爰・ｦ｡ 爬壟ｦｲ爬ｬ爰・爬・ｦｰ 爬・ｦｪ爬ｨ爬ｾ爬ｰ 爬ｨ爬｡爬ｼ爬ｾ爬壟ｦ｡爬ｼ爬ｾ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｹ爬ｬ爰・･､ 爬ｦ爰≒ｦ・爬・ｦ吭ｧ≒ｦｲ爰・爬ｬ爬ｾ爬､爬ｿ爬ｲ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String i0XyEa = "爬ｪ爬ｿ爬ｨ爰・Null";
+    public static final String UvmACzv = "Null-爬・爬ｯ爰≒ｦ歩ｧ財ｦ､ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String PltOS = "爬歩ｧ金ｦｨ爰・爬ｪ爰財ｦｯ爬ｾ爬ｰ爰・ｦｨ爰財ｦ・爬ｨ爬ｯ爬ｼ";
+    public static final String dh902MtP9 = "爬鐘ｦ籾ｦｨ爰・爬歩ｧ金ｦｨ爰・Null 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｨ爰・ｦ・;
+    public static final String M0vJUkky = "爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ";
+    public static final String Mcml6r = "爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ";
+    public static final String YHKDZ = "爬・ｦ歩ｦｾ爬ｰ 爬ｸ爰・ｦ・爬歩ｦｰ爰≒ｦｨ";
     public static final String m7Td3MS0 = "Warp";
-    public static final String KRcImUyU = "স্বয়ংক্রিয় পলক";
-    public static final String RrZNvaJgJ = "ঠোঁট নড়া (অডিও)";
-    public static final String xTirdsCZF = "দ্রুত মুখ রিগ";
-    public static final String IzZIzfA = "প্যারামিটার হলো স্লাইডার, যা এই লেয়ার ও এর ভেতরের লেয়ারগুলোর সংরক্ষিত আকার চালায়।";
-    public static final String ViHNOGjvD = "প্যারামিটার যোগ করুন";
-    public static final String DZiAEa8a = "মাথা ঘোরানো";
-    public static final String noDzM1cI9 = "মাথা নাড়া";
-    public static final String oipjGSO = "কাত";
-    public static final String jwhq4Tl = "বাম চোখ খোলা";
-    public static final String YaRCkX = "ডান চোখ খোলা";
-    public static final String KXDKy6VS = "মুখ খোলা";
-    public static final String x89T44 = "শরীর";
-    public static final String AyRzAj = "পরিসর";
-    public static final String cYDAC = "সর্বনিম্ন";
-    public static final String MkA1Ef = "সর্বোচ্চ";
-    public static final String VDY5eRwen = "বিশ্রাম মান";
-    public static final String BiACEwx = "এই মানে আকার মুছুন";
-    public static final String CdOtRs = "প্যারামিটার মুছুন";
-    public static final String cfYo74I = "এই মানে কোনো আকার সংরক্ষিত নেই";
-    public static final String xA9snrtB = "আকার মুছে ফেলা হয়েছে";
-    public static final String BIAphC = "এর সাথে মেলান…";
-    public static final String wQq6P = "আকার রেকর্ড হচ্ছে: লেয়ারগুলো সম্পাদনা করুন, তারপর ক্যানভাসে সংরক্ষণ চাপুন।";
-    public static final String kKNQMheG = "আগে স্লাইডারটিকে বিশ্রাম মান থেকে সরান";
-    public static final String Cj5dcbNqg = "কিছুই বদলায়নি, তাই আকার সংরক্ষিত হয়নি";
-    public static final String Exbo7p = "সক্রিয় expression থাকা প্রপার্টিগুলো বাদ দেওয়া হয়েছে";
-    public static final String GRG5ciOJY = "এই লেয়ারে ইতিমধ্যে সর্বোচ্চ সংখ্যক প্যারামিটার আছে";
-    public static final String osynhCxY = "মেলানোর মতো অন্য কোনো প্যারামিটার নেই";
-    public static final String DM851jHaj = "Warp চালু";
-    public static final String yee1uIs = "কলাম";
-    public static final String pw8t1d = "সারি";
-    public static final String OYcW4 = "মসৃণ";
-    public static final String SPBvN2 = "সোজা";
-    public static final String guuj97 = "বিন্দু";
-    public static final String zvVt8V1ny = "বাক্স";
-    public static final String ZMUExkYtf = "রিসেট";
-    public static final String myPf3U3b = "Warp সরান";
-    public static final String C70TrQ = "এডিটরে Warp বিনামূল্যে; এক্সপোর্ট করতে Pro লাগবে।";
-    public static final String fTW8PVxf = "ছবি বাঁকাতে ক্যানভাসে বিন্দুগুলো টানুন। এটি অ্যানিমেট করতে কোনো প্যারামিটারে আকার সেট করুন ব্যবহার করুন।";
-    public static final String z5X76 = "রেকর্ডিংয়ের পরে গ্রিডের আকার বদলান";
-    public static final String RaEV3q = "Warp গ্রিড";
-    public static final String K1ZYs = "গড় বিরতি";
-    public static final String xud3bMvuI = "এলোমেলোভাব";
-    public static final String cf6jIWG = "বন্ধ হওয়া";
-    public static final String nV4sM42 = "বন্ধ";
-    public static final String gmwDG8 = "খোলা হওয়া";
-    public static final String i1xHil7q = "দ্বৈত পলক";
+    public static final String KRcImUyU = "爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ 爬ｪ爬ｲ爬・;
+    public static final String RrZNvaJgJ = "爬爰金ｦ≒ｦ・爬ｨ爬｡爬ｼ爬ｾ (爬・ｦ｡爬ｿ爬・";
+    public static final String xTirdsCZF = "爬ｦ爰財ｦｰ爰≒ｦ､ 爬ｮ爰≒ｦ・爬ｰ爬ｿ爬・;
+    public static final String IzZIzfA = "爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ 爬ｹ爬ｲ爰・爬ｸ爰財ｦｲ爬ｾ爬・ｦ｡爬ｾ爬ｰ, 爬ｯ爬ｾ 爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬・爬鐘ｦｰ 爬ｭ爰・ｦ､爬ｰ爰・ｦｰ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬伶ｧ≒ｦｲ爰金ｦｰ 爬ｸ爬もｦｰ爬歩ｧ財ｦｷ爬ｿ爬､ 爬・ｦ歩ｦｾ爬ｰ 爬壟ｦｾ爬ｲ爬ｾ爬ｯ爬ｼ爭､";
+    public static final String ViHNOGjvD = "爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String DZiAEa8a = "爬ｮ爬ｾ爬･爬ｾ 爬倨ｧ金ｦｰ爬ｾ爬ｨ爰・;
+    public static final String noDzM1cI9 = "爬ｮ爬ｾ爬･爬ｾ 爬ｨ爬ｾ爬｡爬ｼ爬ｾ";
+    public static final String oipjGSO = "爬歩ｦｾ爬､";
+    public static final String jwhq4Tl = "爬ｬ爬ｾ爬ｮ 爬壟ｧ金ｦ・爬籾ｧ金ｦｲ爬ｾ";
+    public static final String YaRCkX = "爬｡爬ｾ爬ｨ 爬壟ｧ金ｦ・爬籾ｧ金ｦｲ爬ｾ";
+    public static final String KXDKy6VS = "爬ｮ爰≒ｦ・爬籾ｧ金ｦｲ爬ｾ";
+    public static final String x89T44 = "爬ｶ爬ｰ爰爬ｰ";
+    public static final String AyRzAj = "爬ｪ爬ｰ爬ｿ爬ｸ爬ｰ";
+    public static final String cYDAC = "爬ｸ爬ｰ爰財ｦｬ爬ｨ爬ｿ爬ｮ爰財ｦｨ";
+    public static final String MkA1Ef = "爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・;
+    public static final String VDY5eRwen = "爬ｬ爬ｿ爬ｶ爰財ｦｰ爬ｾ爬ｮ 爬ｮ爬ｾ爬ｨ";
+    public static final String BiACEwx = "爬鐘ｦ・爬ｮ爬ｾ爬ｨ爰・爬・ｦ歩ｦｾ爬ｰ 爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String CdOtRs = "爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ 爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
+    public static final String cfYo74I = "爬鐘ｦ・爬ｮ爬ｾ爬ｨ爰・爬歩ｧ金ｦｨ爰・爬・ｦ歩ｦｾ爬ｰ 爬ｸ爬もｦｰ爬歩ｧ財ｦｷ爬ｿ爬､ 爬ｨ爰・ｦ・;
+    public static final String xA9snrtB = "爬・ｦ歩ｦｾ爬ｰ 爬ｮ爰≒ｦ巵ｧ・爬ｫ爰・ｦｲ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String BIAphC = "爬鐘ｦｰ 爬ｸ爬ｾ爬･爰・爬ｮ爰・ｦｲ爬ｾ爬ｨ窶ｦ";
+    public static final String wQq6P = "爬・ｦ歩ｦｾ爬ｰ 爬ｰ爰・ｦ歩ｦｰ爰財ｦ｡ 爬ｹ爬壟ｧ財ｦ巵ｧ・ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬伶ｧ≒ｦｲ爰・爬ｸ爬ｮ爰財ｦｪ爬ｾ爬ｦ爬ｨ爬ｾ 爬歩ｦｰ爰≒ｦｨ, 爬､爬ｾ爬ｰ爬ｪ爬ｰ 爬歩ｧ財ｦｯ爬ｾ爬ｨ爬ｭ爬ｾ爬ｸ爰・爬ｸ爬もｦｰ爬歩ｧ財ｦｷ爬｣ 爬壟ｦｾ爬ｪ爰≒ｦｨ爭､";
+    public static final String kKNQMheG = "爬・ｦ伶ｧ・爬ｸ爰財ｦｲ爬ｾ爬・ｦ｡爬ｾ爬ｰ爬游ｦｿ爬歩ｧ・爬ｬ爬ｿ爬ｶ爰財ｦｰ爬ｾ爬ｮ 爬ｮ爬ｾ爬ｨ 爬･爰・ｦ歩ｧ・爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String Cj5dcbNqg = "爬歩ｦｿ爬巵ｧ≒ｦ・爬ｬ爬ｦ爬ｲ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ, 爬､爬ｾ爬・爬・ｦ歩ｦｾ爬ｰ 爬ｸ爬もｦｰ爬歩ｧ財ｦｷ爬ｿ爬､ 爬ｹ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String Exbo7p = "爬ｸ爬歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ expression 爬･爬ｾ爬歩ｦｾ 爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ爬伶ｧ≒ｦｲ爰・爬ｬ爬ｾ爬ｦ 爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
+    public static final String GRG5ciOJY = "爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬・ｦ､爬ｿ爬ｮ爬ｧ爰財ｦｯ爰・爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・爬ｸ爬もｦ籾ｧ財ｦｯ爬・爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ 爬・ｦ巵ｧ・;
+    public static final String osynhCxY = "爬ｮ爰・ｦｲ爬ｾ爬ｨ爰金ｦｰ 爬ｮ爬､爰・爬・ｦｨ爰財ｦｯ 爬歩ｧ金ｦｨ爰・爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ 爬ｨ爰・ｦ・;
+    public static final String DM851jHaj = "Warp 爬壟ｦｾ爬ｲ爰・;
+    public static final String yee1uIs = "爬歩ｦｲ爬ｾ爬ｮ";
+    public static final String pw8t1d = "爬ｸ爬ｾ爬ｰ爬ｿ";
+    public static final String OYcW4 = "爬ｮ爬ｸ爰・ｦ｣";
+    public static final String SPBvN2 = "爬ｸ爰金ｦ憫ｦｾ";
+    public static final String guuj97 = "爬ｬ爬ｿ爬ｨ爰財ｦｦ爰・;
+    public static final String zvVt8V1ny = "爬ｬ爬ｾ爬歩ｧ財ｦｸ";
+    public static final String ZMUExkYtf = "爬ｰ爬ｿ爬ｸ爰・ｦ・;
+    public static final String myPf3U3b = "Warp 爬ｸ爬ｰ爬ｾ爬ｨ";
+    public static final String C70TrQ = "爬鐘ｦ｡爬ｿ爬游ｦｰ爰・Warp 爬ｬ爬ｿ爬ｨ爬ｾ爬ｮ爰もｦｲ爰財ｦｯ爰・ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬､爰・Pro 爬ｲ爬ｾ爬伶ｦｬ爰・･､";
+    public static final String fTW8PVxf = "爬巵ｦｬ爬ｿ 爬ｬ爬ｾ爬≒ｦ歩ｦｾ爬､爰・爬歩ｧ財ｦｯ爬ｾ爬ｨ爬ｭ爬ｾ爬ｸ爰・爬ｬ爬ｿ爬ｨ爰財ｦｦ爰≒ｦ伶ｧ≒ｦｲ爰・爬游ｦｾ爬ｨ爰≒ｦｨ爭､ 爬鐘ｦ游ｦｿ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦ・爬歩ｦｰ爬､爰・爬歩ｧ金ｦｨ爰・爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ爰・爬・ｦ歩ｦｾ爬ｰ 爬ｸ爰・ｦ・爬歩ｦｰ爰≒ｦｨ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ爭､";
+    public static final String z5X76 = "爬ｰ爰・ｦ歩ｦｰ爰財ｦ｡爬ｿ爬もｦｯ爬ｼ爰・ｦｰ 爬ｪ爬ｰ爰・爬伶ｧ財ｦｰ爬ｿ爬｡爰・ｦｰ 爬・ｦ歩ｦｾ爬ｰ 爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ";
+    public static final String RaEV3q = "Warp 爬伶ｧ財ｦｰ爬ｿ爬｡";
+    public static final String K1ZYs = "爬伶ｦ｡爬ｼ 爬ｬ爬ｿ爬ｰ爬､爬ｿ";
+    public static final String xud3bMvuI = "爬鐘ｦｲ爰金ｦｮ爰・ｦｲ爰金ｦｭ爬ｾ爬ｬ";
+    public static final String cf6jIWG = "爬ｬ爬ｨ爰財ｦｧ 爬ｹ爬内ｦｯ爬ｼ爬ｾ";
+    public static final String nV4sM42 = "爬ｬ爬ｨ爰財ｦｧ";
+    public static final String gmwDG8 = "爬籾ｧ金ｦｲ爬ｾ 爬ｹ爬内ｦｯ爬ｼ爬ｾ";
+    public static final String i1xHil7q = "爬ｦ爰財ｦｬ爰謂ｦ､ 爬ｪ爬ｲ爬・;
     public static final String W2cV2SiD = "Seed";
-    public static final String WOvcIp = "বন্ধ মান";
-    public static final String ETJKZ = "খোলা মান";
-    public static final String gV37I = "শব্দের উৎস";
-    public static final String uY5ba5R = "আগে একটি অডিও বা ভিডিও লেয়ার যোগ করুন";
-    public static final String A2yDED = "গেইন";
-    public static final String vhatE = "নীরবতার সীমা";
-    public static final String MIsga1 = "ওঠা";
-    public static final String mmKyTe = "নামা";
-    public static final String v4nM7k = "বিস্তারিত";
-    public static final String lOM56Qgp = "অডিও পড়া হচ্ছে…";
-    public static final String DihUC = "এই শব্দটি পড়া যায়নি";
-    public static final String E2gbl0 = "কীফ্রেম তৈরি করুন";
-    public static final String ODTyEQI = "বদলান";
+    public static final String WOvcIp = "爬ｬ爬ｨ爰財ｦｧ 爬ｮ爬ｾ爬ｨ";
+    public static final String ETJKZ = "爬籾ｧ金ｦｲ爬ｾ 爬ｮ爬ｾ爬ｨ";
+    public static final String gV37I = "爬ｶ爬ｬ爰財ｦｦ爰・ｦｰ 爬霞ｧ錫ｦｸ";
+    public static final String uY5ba5R = "爬・ｦ伶ｧ・爬鐘ｦ歩ｦ游ｦｿ 爬・ｦ｡爬ｿ爬・爬ｬ爬ｾ 爬ｭ爬ｿ爬｡爬ｿ爬・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ";
+    public static final String A2yDED = "爬伶ｧ・ｦ・ｦｨ";
+    public static final String vhatE = "爬ｨ爰爬ｰ爬ｬ爬､爬ｾ爬ｰ 爬ｸ爰爬ｮ爬ｾ";
+    public static final String MIsga1 = "爬内ｦ爬ｾ";
+    public static final String mmKyTe = "爬ｨ爬ｾ爬ｮ爬ｾ";
+    public static final String v4nM7k = "爬ｬ爬ｿ爬ｸ爰財ｦ､爬ｾ爬ｰ爬ｿ爬､";
+    public static final String lOM56Qgp = "爬・ｦ｡爬ｿ爬・爬ｪ爬｡爬ｼ爬ｾ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
+    public static final String DihUC = "爬鐘ｦ・爬ｶ爬ｬ爰財ｦｦ爬游ｦｿ 爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ";
+    public static final String E2gbl0 = "爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爰≒ｦｨ";
+    public static final String ODTyEQI = "爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ";
     public static final String rtKoZu = "Warp";
-    public static final String Bz57Kiw = "লেয়ার ও গ্রুপের জন্য Warp গ্রিড";
-    public static final String NlGnwG = "স্কেল";
-    public static final String zNW1K = "এই বিন্দুর চারপাশে ছবি ঘোরায় ও স্কেল করে; অন্য পিনগুলো জায়গায় থাকে। এই পিন যেখানে বসানো হয়েছে সেখানেই থাকে।";
-    public static final String CF1qAa = "এই বিন্দুর চারপাশে ছবি সরায়, ঘোরায় ও স্কেল করে। প্রায় 100°-এর বেশি হলে পিনের পাশে এক-দুটি ত্রিভুজ ভাঁজ হতে পারে, আর 360° দেখতে 0°-এর মতোই।";
+    public static final String Bz57Kiw = "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬・爬伶ｧ財ｦｰ爰≒ｦｪ爰・ｦｰ 爬憫ｦｨ爰財ｦｯ Warp 爬伶ｧ財ｦｰ爬ｿ爬｡";
+    public static final String NlGnwG = "爬ｸ爰財ｦ歩ｧ・ｦｲ";
+    public static final String zNW1K = "爬鐘ｦ・爬ｬ爬ｿ爬ｨ爰財ｦｦ爰≒ｦｰ 爬壟ｦｾ爬ｰ爬ｪ爬ｾ爬ｶ爰・爬巵ｦｬ爬ｿ 爬倨ｧ金ｦｰ爬ｾ爬ｯ爬ｼ 爬・爬ｸ爰財ｦ歩ｧ・ｦｲ 爬歩ｦｰ爰・ 爬・ｦｨ爰財ｦｯ 爬ｪ爬ｿ爬ｨ爬伶ｧ≒ｦｲ爰・爬憫ｦｾ爬ｯ爬ｼ爬伶ｦｾ爬ｯ爬ｼ 爬･爬ｾ爬歩ｧ・･､ 爬鐘ｦ・爬ｪ爬ｿ爬ｨ 爬ｯ爰・ｦ籾ｦｾ爬ｨ爰・爬ｬ爬ｸ爬ｾ爬ｨ爰・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・爬ｸ爰・ｦ籾ｦｾ爬ｨ爰・ｦ・爬･爬ｾ爬歩ｧ・･､";
+    public static final String CF1qAa = "爬鐘ｦ・爬ｬ爬ｿ爬ｨ爰財ｦｦ爰≒ｦｰ 爬壟ｦｾ爬ｰ爬ｪ爬ｾ爬ｶ爰・爬巵ｦｬ爬ｿ 爬ｸ爬ｰ爬ｾ爬ｯ爬ｼ, 爬倨ｧ金ｦｰ爬ｾ爬ｯ爬ｼ 爬・爬ｸ爰財ｦ歩ｧ・ｦｲ 爬歩ｦｰ爰・･､ 爬ｪ爰財ｦｰ爬ｾ爬ｯ爬ｼ 100ﾂｰ-爬鐘ｦｰ 爬ｬ爰・ｦｶ爬ｿ 爬ｹ爬ｲ爰・爬ｪ爬ｿ爬ｨ爰・ｦｰ 爬ｪ爬ｾ爬ｶ爰・爬鐘ｦ・爬ｦ爰≒ｦ游ｦｿ 爬､爰財ｦｰ爬ｿ爬ｭ爰≒ｦ・爬ｭ爬ｾ爬≒ｦ・爬ｹ爬､爰・爬ｪ爬ｾ爬ｰ爰・ 爬・ｦｰ 360ﾂｰ 爬ｦ爰・ｦ籾ｦ､爰・0ﾂｰ-爬鐘ｦｰ 爬ｮ爬､爰金ｦ・･､";
 
     public static String W2CfFaub(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি কীফ্রেম");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ");
     }
 
     public static String Y4rQFLLv(int[] iArr) {
@@ -1336,7 +1336,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AAWjF6fH(String str) {
-        return "এখানে ".concat(str);
+        return "爬鐘ｦ籾ｦｾ爬ｨ爰・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1367,9 +1367,9 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String APK7DYvtE(float f) {
         if (f < 0.8f) {
-            return "ওয়াইড";
+            return "爬内ｦｯ爬ｼ爬ｾ爬・ｦ｡";
         }
-        return f > 1.25f ? "লং" : "নরমাল";
+        return f > 1.25f ? "爬ｲ爬・ : "爬ｨ爬ｰ爬ｮ爬ｾ爬ｲ";
     }
 
     @Override // core.clnTCv2M
@@ -1390,7 +1390,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AYxwr(String str) {
-        return FrFCZD.M2b6zB(str) ? "ওয়েট" : "ওয়েট · ".concat(str);
+        return FrFCZD.M2b6zB(str) ? "爬内ｦｯ爬ｼ爰・ｦ・ : "爬内ｦｯ爬ｼ爰・ｦ・ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1446,7 +1446,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Au3hwFUl8(int i) {
-        return i > 0 ? H6OWkXZ5h.VqSO4Lt("সিলেক্ট করা ", W2CfFaub(i), " মুছুন") : "সিলেক্ট করা কীফ্রেম মুছুন";
+        return i > 0 ? H6OWkXZ5h.VqSO4Lt("爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爬ｾ ", W2CfFaub(i), " 爬ｮ爰≒ｦ巵ｧ≒ｦｨ") : "爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爬ｾ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｮ爰≒ｦ巵ｧ≒ｦｨ";
     }
 
     @Override // core.clnTCv2M
@@ -1476,7 +1476,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String B7IKWc(String str) {
-        return H6OWkXZ5h.VqSO4Lt("কোনো ", str, " নেই।");
+        return H6OWkXZ5h.VqSO4Lt("爬歩ｧ金ｦｨ爰・", str, " 爬ｨ爰・ｦ・･､");
     }
 
     @Override // core.clnTCv2M
@@ -1513,7 +1513,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String BEo3CeU(String str) {
         str.getClass();
-        return str.concat("-এ সেভ হয়েছে");
+        return str.concat("-爬・爬ｸ爰・ｦｭ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -1578,7 +1578,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String BbCaqb(int i, boolean z) {
-        return z ? lwH0w.ADIKda(i, "ভিডিও অপ্টিমাইজ হচ্ছে · ", "% · চালানোর সময় থেমে আছে") : lwH0w.ADIKda(i, "প্রিভিউয়ের জন্য ভিডিও অপ্টিমাইজ হচ্ছে · ", "%");
+        return z ? lwH0w.ADIKda(i, "爬ｭ爬ｿ爬｡爬ｿ爬・爬・ｦｪ爰財ｦ游ｦｿ爬ｮ爬ｾ爬・ｦ・爬ｹ爬壟ｧ財ｦ巵ｧ・ﾂｷ ", "% ﾂｷ 爬壟ｦｾ爬ｲ爬ｾ爬ｨ爰金ｦｰ 爬ｸ爬ｮ爬ｯ爬ｼ 爬･爰・ｦｮ爰・爬・ｦ巵ｧ・) : lwH0w.ADIKda(i, "爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬霞ｦｯ爬ｼ爰・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｭ爬ｿ爬｡爬ｿ爬・爬・ｦｪ爰財ｦ游ｦｿ爬ｮ爬ｾ爬・ｦ・爬ｹ爬壟ｧ財ｦ巵ｧ・ﾂｷ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -1604,7 +1604,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String BmrIJMWdv(String str) {
         str.getClass();
-        return "ফলাফল ".concat(str);
+        return "爬ｫ爬ｲ爬ｾ爬ｫ爬ｲ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1701,12 +1701,12 @@ public final class FOLpGrtA implements clnTCv2M {
     public final String C2nVV(String str, String str2) {
         str.getClass();
         str2.getClass();
-        return str + " কারণ: " + str2 + "।";
+        return str + " 爬歩ｦｾ爬ｰ爬｣: " + str2 + "爭､";
     }
 
     @Override // core.clnTCv2M
     public final String C43Scbnp(int i) {
-        return lwH0w.ADIKda(i, "টাইম অফসেট: প্রতি ফ্রেমে সর্বোচ্চ ", "টি অতিরিক্ত রেন্ডার");
+        return lwH0w.ADIKda(i, "爬游ｦｾ爬・ｦｮ 爬・ｦｫ爬ｸ爰・ｦ・ 爬ｪ爰財ｦｰ爬､爬ｿ 爬ｫ爰財ｦｰ爰・ｦｮ爰・爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・", "爬游ｦｿ 爬・ｦ､爬ｿ爬ｰ爬ｿ爬歩ｧ財ｦ､ 爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ");
     }
 
     @Override // core.clnTCv2M
@@ -1737,7 +1737,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String CCFXPF0(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি অবজেক্ট দৃশ্যে রাখা হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・爬ｦ爰・ｦｶ爰財ｦｯ爰・爬ｰ爬ｾ爬籾ｦｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -1788,7 +1788,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String CYlxBT(int i) {
-        return lwH0w.pCMOplmOO(i, "পয়েন্ট ");
+        return lwH0w.pCMOplmOO(i, "爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・");
     }
 
     @Override // core.clnTCv2M
@@ -1841,7 +1841,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String ChZSH(String str, boolean z) {
         str.getClass();
-        return str.concat(z ? " চলছে · পোজ করা" : " চলছে");
+        return str.concat(z ? " 爬壟ｦｲ爬巵ｧ・ﾂｷ 爬ｪ爰金ｦ・爬歩ｦｰ爬ｾ" : " 爬壟ｦｲ爬巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -1851,7 +1851,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Cib9uFq(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("ম্যাটেরিয়াল", "লাইট", "ভিউ", "টেক্সট").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爬ｮ爰財ｦｯ爬ｾ爬游ｧ・ｦｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ", "爬ｲ爬ｾ爬・ｦ・, "爬ｭ爬ｿ爬・, "爬游ｧ・ｦ歩ｧ財ｦｸ爬・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -1901,7 +1901,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DI7PshGiJ(int i, int i2) {
-        return i == 0 ? "কোনো পুনরাবৃত্ত ফ্রেম পাওয়া যায়নি।" : v9PYFr2V.ADIKda("টি সম্ভাব্য রেঞ্জ · ", i, "টি পুনরাবৃত্ত ফ্রেম", i2);
+        return i == 0 ? "爬歩ｧ金ｦｨ爰・爬ｪ爰≒ｦｨ爬ｰ爬ｾ爬ｬ爰・ｦ､爰財ｦ､ 爬ｫ爰財ｦｰ爰・ｦｮ 爬ｪ爬ｾ爬内ｦｯ爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､" : v9PYFr2V.ADIKda("爬游ｦｿ 爬ｸ爬ｮ爰財ｦｭ爬ｾ爬ｬ爰財ｦｯ 爬ｰ爰・ｦ樅ｧ財ｦ・ﾂｷ ", i, "爬游ｦｿ 爬ｪ爰≒ｦｨ爬ｰ爬ｾ爬ｬ爰・ｦ､爰財ｦ､ 爬ｫ爰財ｦｰ爰・ｦｮ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -1931,7 +1931,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DPdYBU(int i) {
-        return lwH0w.pCMOplmOO(i, "প্যারামিটার ");
+        return lwH0w.pCMOplmOO(i, "爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ ");
     }
 
     @Override // core.clnTCv2M
@@ -1946,7 +1946,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DVehOvVpO(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Pro ইফেক্ট ব্যবহার করে: ", str, "। এডিট করা ফ্রি; এটি সহ এক্সপোর্টে Pro লাগবে।");
+        return H6OWkXZ5h.VqSO4Lt("Pro 爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰・ ", str, "爭､ 爬鐘ｦ｡爬ｿ爬・爬歩ｦｰ爬ｾ 爬ｫ爰財ｦｰ爬ｿ; 爬鐘ｦ游ｦｿ 爬ｸ爬ｹ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・Pro 爬ｲ爬ｾ爬伶ｦｬ爰・･､");
     }
 
     @Override // core.clnTCv2M
@@ -1957,7 +1957,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DaKZR(int i, int i2) {
-        return i + "টি খুব বড় বলে বাদ দেওয়া হয়েছে (" + i2 + " × " + i2 + " px-এর বেশি)";
+        return i + "爬游ｦｿ 爬籾ｧ≒ｦｬ 爬ｬ爬｡爬ｼ 爬ｬ爬ｲ爰・爬ｬ爬ｾ爬ｦ 爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・(" + i2 + " ﾃ・" + i2 + " px-爬鐘ｦｰ 爬ｬ爰・ｦｶ爬ｿ)";
     }
 
     @Override // core.clnTCv2M
@@ -2096,7 +2096,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E7vkrM5kx(int i, boolean z) {
-        return H6OWkXZ5h.qLct9R1Ik("ট্র্যাক হচ্ছে ", z ? "সামনে" : "পেছনে", ": ", i, "%");
+        return H6OWkXZ5h.qLct9R1Ik("爬游ｧ財ｦｰ爰財ｦｯ爬ｾ爬・爬ｹ爬壟ｧ財ｦ巵ｧ・", z ? "爬ｸ爬ｾ爬ｮ爬ｨ爰・ : "爬ｪ爰・ｦ巵ｦｨ爰・, ": ", i, "%");
     }
 
     @Override // core.clnTCv2M
@@ -2111,7 +2111,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E9aJG(int i, int i2) {
-        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, "টি পয়েন্ট") : v9PYFr2V.ADIKda("টি পয়েন্ট · ", i, "টি পাথ", i2);
+        return i2 <= 1 ? v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・) : v9PYFr2V.ADIKda("爬游ｦｿ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・ﾂｷ ", i, "爬游ｦｿ 爬ｪ爬ｾ爬･", i2);
     }
 
     @Override // core.clnTCv2M
@@ -2136,7 +2136,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String EKl9N(String str) {
-        return x81uH1X.ETXmI(str, "এই ফোনের এনকোডার এটিকে ", str, " Mbps-এ সীমাবদ্ধ করে।");
+        return x81uH1X.ETXmI(str, "爬鐘ｦ・爬ｫ爰金ｦｨ爰・ｦｰ 爬鐘ｦｨ爬歩ｧ金ｦ｡爬ｾ爬ｰ 爬鐘ｦ游ｦｿ爬歩ｧ・", str, " Mbps-爬・爬ｸ爰爬ｮ爬ｾ爬ｬ爬ｦ爰財ｦｧ 爬歩ｦｰ爰・･､");
     }
 
     @Override // core.clnTCv2M
@@ -2270,7 +2270,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String EzB2z(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার সিলেক্ট করা হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -2431,7 +2431,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String G8oeKjbx(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("আকার রেকর্ড হচ্ছে · ", str, " = ", str2);
+        return H6OWkXZ5h.rj2oTU("爬・ｦ歩ｦｾ爬ｰ 爬ｰ爰・ｦ歩ｦｰ爰財ｦ｡ 爬ｹ爬壟ｧ財ｦ巵ｧ・ﾂｷ ", str, " = ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -2459,7 +2459,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GRG5ciOJY(int i) {
-        return lwH0w.ADIKda(i, "স্কিন ওয়েট হিসাব করা হচ্ছে… ", "%");
+        return lwH0w.ADIKda(i, "爬ｸ爰財ｦ歩ｦｿ爬ｨ 爬内ｦｯ爬ｼ爰・ｦ・爬ｹ爬ｿ爬ｸ爬ｾ爬ｬ 爬歩ｦｰ爬ｾ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -2497,7 +2497,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GsgECIv15(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি ক্লিপ করা লেয়ার ক্লিপিং ছাড়া ইম্পোর্ট হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬歩ｧ財ｦｲ爬ｿ爬ｪ 爬歩ｦｰ爬ｾ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬歩ｧ財ｦｲ爬ｿ爬ｪ爬ｿ爬・爬巵ｦｾ爬｡爬ｼ爬ｾ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -2608,7 +2608,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Hn9f5(int i, int i2) {
-        return lwH0w.AAWjF6fH("◆", i, " → ◆", i2);
+        return lwH0w.AAWjF6fH("笳・, i, " 竊・笳・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -2669,7 +2669,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String I98Im(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি সারি");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｸ爬ｾ爬ｰ爬ｿ");
     }
 
     @Override // core.clnTCv2M
@@ -2735,7 +2735,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ISKYepzJ(int i, int i2, String str) {
-        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, "টি প্রিসেট"), " · ", str, i2 > 0 ? lwH0w.ADIKda(i2, " · ", "টি Pro আইটেম আছে") : "");
+        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・), " ﾂｷ ", str, i2 > 0 ? lwH0w.ADIKda(i2, " ﾂｷ ", "爬游ｦｿ Pro 爬・ｦ・ｦ游ｧ・ｦｮ 爬・ｦ巵ｧ・) : "");
     }
 
     @Override // core.clnTCv2M
@@ -2757,7 +2757,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String IeSHm(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি সিন লাইট আলো দিচ্ছে। নিচের নিজস্ব লাইটগুলো বন্ধ।");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｸ爬ｿ爬ｨ 爬ｲ爬ｾ爬・ｦ・爬・ｦｲ爰・爬ｦ爬ｿ爬壟ｧ財ｦ巵ｧ・･､ 爬ｨ爬ｿ爬壟ｧ・ｦｰ 爬ｨ爬ｿ爬憫ｦｸ爰財ｦｬ 爬ｲ爬ｾ爬・ｦ游ｦ伶ｧ≒ｦｲ爰・爬ｬ爬ｨ爰財ｦｧ爭､");
     }
 
     @Override // core.clnTCv2M
@@ -2809,7 +2809,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Is71g(String str, String str2) {
-        return cJndfciT.qLct9R1Ik("এই ডিভাইসে নেই: ", str, "। ", str2, "-এর বাকিটা তবুও কাজ করে।");
+        return cJndfciT.qLct9R1Ik("爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・爬ｨ爰・ｦ・ ", str, "爭､ ", str2, "-爬鐘ｦｰ 爬ｬ爬ｾ爬歩ｦｿ爬游ｦｾ 爬､爬ｬ爰≒ｦ・爬歩ｦｾ爬・爬歩ｦｰ爰・･､");
     }
 
     @Override // core.clnTCv2M
@@ -2895,7 +2895,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String JKtwh() {
         this.f6rOkeW.getClass();
-        return "No handles yet. Make them in Edit 3D → Rig → Handles.";
+        return "No handles yet. Make them in Edit 3D 竊・Rig 竊・Handles.";
     }
 
     @Override // core.clnTCv2M
@@ -2907,13 +2907,13 @@ public final class FOLpGrtA implements clnTCv2M {
     public final String JPg2Z1L(String str) {
         switch (str) {
             case "ambient":
-                return "সব ছায়া সমানভাবে হালকা করে। বেশি কনট্রাস্ট চাইলে কমান।";
+                return "爬ｸ爬ｬ 爬巵ｦｾ爬ｯ爬ｼ爬ｾ 爬ｸ爬ｮ爬ｾ爬ｨ爬ｭ爬ｾ爬ｬ爰・爬ｹ爬ｾ爬ｲ爬歩ｦｾ 爬歩ｦｰ爰・･､ 爬ｬ爰・ｦｶ爬ｿ 爬歩ｦｨ爬游ｧ財ｦｰ爬ｾ爬ｸ爰財ｦ・爬壟ｦｾ爬・ｦｲ爰・爬歩ｦｮ爬ｾ爬ｨ爭､";
             case "key":
-                return "সবচেয়ে জোরালো আলো। এটি উজ্জ্বল হাইলাইট ও প্রধান ছায়া তৈরি করে।";
+                return "爬ｸ爬ｬ爬壟ｧ・ｦｯ爬ｼ爰・爬憫ｧ金ｦｰ爬ｾ爬ｲ爰・爬・ｦｲ爰金･､ 爬鐘ｦ游ｦｿ 爬霞ｦ憫ｧ財ｦ憫ｧ財ｦｬ爬ｲ 爬ｹ爬ｾ爬・ｦｲ爬ｾ爬・ｦ・爬・爬ｪ爰財ｦｰ爬ｧ爬ｾ爬ｨ 爬巵ｦｾ爬ｯ爬ｼ爬ｾ 爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爰・･､";
             case "rim":
-                return "পেছন থেকে আলো ফেলে মডেলের কিনারা ফুটিয়ে তোলে।";
+                return "爬ｪ爰・ｦ巵ｦｨ 爬･爰・ｦ歩ｧ・爬・ｦｲ爰・爬ｫ爰・ｦｲ爰・爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬歩ｦｿ爬ｨ爬ｾ爬ｰ爬ｾ 爬ｫ爰≒ｦ游ｦｿ爬ｯ爬ｼ爰・爬､爰金ｦｲ爰・･､";
             case "fill":
-                return "উল্টো দিক থেকে আসা নরম আলো, যাতে ছায়া কালো না হয়।";
+                return "爬霞ｦｲ爰財ｦ游ｧ・爬ｦ爬ｿ爬・爬･爰・ｦ歩ｧ・爬・ｦｸ爬ｾ 爬ｨ爬ｰ爬ｮ 爬・ｦｲ爰・ 爬ｯ爬ｾ爬､爰・爬巵ｦｾ爬ｯ爬ｼ爬ｾ 爬歩ｦｾ爬ｲ爰・爬ｨ爬ｾ 爬ｹ爬ｯ爬ｼ爭､";
             default:
                 return str;
         }
@@ -3101,12 +3101,12 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String KYBRJK(int i) {
-        return lwH0w.ADIKda(i, "এই ফাইলের ", "টি আইটেম এই ভার্সনে ব্যবহার করা যায় না");
+        return lwH0w.ADIKda(i, "爬鐘ｦ・爬ｫ爬ｾ爬・ｦｲ爰・ｦｰ ", "爬游ｦｿ 爬・ｦ・ｦ游ｧ・ｦｮ 爬鐘ｦ・爬ｭ爬ｾ爬ｰ爰財ｦｸ爬ｨ爰・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ 爬ｨ爬ｾ");
     }
 
     @Override // core.clnTCv2M
     public final String KYmEY(String str) {
-        return H6OWkXZ5h.VqSO4Lt("“", str, "” মুছবেন?");
+        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・爬ｮ爰≒ｦ巵ｦｬ爰・ｦｨ?");
     }
 
     @Override // core.clnTCv2M
@@ -3139,7 +3139,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String KjEUYn(String str) {
         str.getClass();
-        return "যার জন্য: ".concat(str);
+        return "爬ｯ爬ｾ爬ｰ 爬憫ｦｨ爰財ｦｯ: ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3229,7 +3229,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String LZj9Mk(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি Pro ইফেক্ট");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ Pro 爬・ｦｫ爰・ｦ歩ｧ財ｦ・);
     }
 
     @Override // core.clnTCv2M
@@ -3269,7 +3269,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String LjzdkTaiR(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ারের জন্য গ্রুপ তৈরি হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬伶ｧ財ｦｰ爰≒ｦｪ 爬､爰謂ｦｰ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -3307,19 +3307,19 @@ public final class FOLpGrtA implements clnTCv2M {
         jkjpnh.getClass();
         switch (ZkFwST.f6rOkeW[jkjpnh.ordinal()]) {
             case 1:
-                return "নেই";
+                return "爬ｨ爰・ｦ・;
             case 2:
-                return "যোগ";
+                return "爬ｯ爰金ｦ・;
             case 3:
-                return "বিয়োগ";
+                return "爬ｬ爬ｿ爬ｯ爬ｼ爰金ｦ・;
             case 4:
-                return "ইন্টারসেক্ট";
+                return "爬・ｦｨ爰財ｦ游ｦｾ爬ｰ爬ｸ爰・ｦ歩ｧ財ｦ・;
             case 5:
-                return "লাইটেন";
+                return "爬ｲ爬ｾ爬・ｦ游ｧ・ｦｨ";
             case 6:
-                return "ডার্কেন";
+                return "爬｡爬ｾ爬ｰ爰財ｦ歩ｧ・ｦｨ";
             case 7:
-                return "ডিফারেন্স";
+                return "爬｡爬ｿ爬ｫ爬ｾ爬ｰ爰・ｦｨ爰財ｦｸ";
             default:
                 hLre3N.ADIKda();
                 return null;
@@ -3424,7 +3424,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MPSftFi5(String str) {
-        return str.concat(" টেক্সট লেয়ার নয়");
+        return str.concat(" 爬游ｧ・ｦ歩ｧ財ｦｸ爬・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｨ爬ｯ爬ｼ");
     }
 
     @Override // core.clnTCv2M
@@ -3434,7 +3434,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MaUFXo(int i) {
-        return lwH0w.ADIKda(i, "ক্লিপের ", "% সল্ভ হয়েছে — এর বাইরে ক্যামেরা স্থির থাকে");
+        return lwH0w.ADIKda(i, "爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・ｦｰ ", "% 爬ｸ爬ｲ爰財ｦｭ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・窶・爬鐘ｦｰ 爬ｬ爬ｾ爬・ｦｰ爰・爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬ｸ爰財ｦ･爬ｿ爬ｰ 爬･爬ｾ爬歩ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -3475,7 +3475,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MlwePZr(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি ফোল্ডার গ্রুপ হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｫ爰金ｦｲ爰財ｦ｡爬ｾ爬ｰ 爬伶ｧ財ｦｰ爰≒ｦｪ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -3496,7 +3496,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String N9K9Osmg(String str) {
-        return "এখনও সমর্থিত নয়: ".concat(str);
+        return "爬鐘ｦ籾ｦｨ爬・爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｿ爬､ 爬ｨ爬ｯ爬ｼ: ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3582,7 +3582,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String NmW8EW(String str) {
         str.getClass();
-        return str.equals("camera") ? "ভিউয়ের সাথে থাকে" : "মডেলের সাথে ঘোরে";
+        return str.equals("camera") ? "爬ｭ爬ｿ爬霞ｦｯ爬ｼ爰・ｦｰ 爬ｸ爬ｾ爬･爰・爬･爬ｾ爬歩ｧ・ : "爬ｮ爬｡爰・ｦｲ爰・ｦｰ 爬ｸ爬ｾ爬･爰・爬倨ｧ金ｦｰ爰・;
     }
 
     @Override // core.clnTCv2M
@@ -3656,8 +3656,8 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String O2mmy7(int i) {
-        Object obj = "যোগ";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("যোগ", "বিয়োগ", "স্মুথ");
+        Object obj = "爬ｯ爰金ｦ・;
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("爬ｯ爰金ｦ・, "爬ｬ爬ｿ爬ｯ爬ｼ爰金ｦ・, "爬ｸ爰財ｦｮ爰≒ｦ･");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -3706,15 +3706,15 @@ public final class FOLpGrtA implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "EXIT":
-                return "প্রস্থান";
+                return "爬ｪ爰財ｦｰ爬ｸ爰財ｦ･爬ｾ爬ｨ";
             case "SPIN":
-                return "ঘোরানো";
+                return "爬倨ｧ金ｦｰ爬ｾ爬ｨ爰・;
             case "ENTER":
-                return "প্রবেশ";
+                return "爬ｪ爰財ｦｰ爬ｬ爰・ｦｶ";
             case "FLOAT":
-                return "ভাসা";
+                return "爬ｭ爬ｾ爬ｸ爬ｾ";
             case "ORBIT":
-                return "কক্ষপথ";
+                return "爬歩ｦ歩ｧ財ｦｷ爬ｪ爬･";
             default:
                 return str;
         }
@@ -3753,7 +3753,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String OPkSpYt(int i) {
-        return lwH0w.pCMOplmOO(i + 1, "ম্যাটেরিয়াল ");
+        return lwH0w.pCMOplmOO(i + 1, "爬ｮ爰財ｦｯ爬ｾ爬游ｧ・ｦｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ ");
     }
 
     @Override // core.clnTCv2M
@@ -3773,7 +3773,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Occ3s(int i) {
-        return v9PYFr2V.QVd7WzeM("টি ", "ফাইল", i, " এই ফোনে আর নেই, তাই যুক্ত করা যায়নি");
+        return v9PYFr2V.QVd7WzeM("爬游ｦｿ ", "爬ｫ爬ｾ爬・ｦｲ", i, " 爬鐘ｦ・爬ｫ爰金ｦｨ爰・爬・ｦｰ 爬ｨ爰・ｦ・ 爬､爬ｾ爬・爬ｯ爰≒ｦ歩ｧ財ｦ､ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ");
     }
 
     @Override // core.clnTCv2M
@@ -3862,7 +3862,7 @@ public final class FOLpGrtA implements clnTCv2M {
     public final String Ovbds(String str) {
         str.getClass();
         this.f6rOkeW.getClass();
-        return "Physics · ".concat(str);
+        return "Physics ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3888,7 +3888,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String P7xmDpJpu(int i) {
-        return lwH0w.pCMOplmOO(i + 1, "ক্লিপ ");
+        return lwH0w.pCMOplmOO(i + 1, "爬歩ｧ財ｦｲ爬ｿ爬ｪ ");
     }
 
     @Override // core.clnTCv2M
@@ -3939,7 +3939,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String PbssQT(int i) {
-        return lwH0w.ADIKda(i, "এক্সপোর্টের জন্য বিজ্ঞাপন দেখুন · আজ ", "টি বাকি");
+        return lwH0w.ADIKda(i, "爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ游ｧ・ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬ｦ爰・ｦ籾ｧ≒ｦｨ ﾂｷ 爬・ｦ・", "爬游ｦｿ 爬ｬ爬ｾ爬歩ｦｿ");
     }
 
     @Override // core.clnTCv2M
@@ -3980,12 +3980,12 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Pndr9Bgd(int i) {
-        return lwH0w.ADIKda(i, "পেস্ট (", ")");
+        return lwH0w.ADIKda(i, "爬ｪ爰・ｦｸ爰財ｦ・(", ")");
     }
 
     @Override // core.clnTCv2M
     public final String PoYmn8(int i) {
-        return lwH0w.ADIKda(i, "স্টেবিলাইজড · অটো-স্কেল ", "%");
+        return lwH0w.ADIKda(i, "爬ｸ爰財ｦ游ｧ・ｦｬ爬ｿ爬ｲ爬ｾ爬・ｦ憫ｦ｡ ﾂｷ 爬・ｦ游ｧ・爬ｸ爰財ｦ歩ｧ・ｦｲ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4024,27 +4024,27 @@ public final class FOLpGrtA implements clnTCv2M {
                 return str;
             case -892145000:
                 if (str.equals("ambient")) {
-                    return "সামগ্রিক আলো";
+                    return "爬ｸ爬ｾ爬ｮ爬伶ｧ財ｦｰ爬ｿ爬・爬・ｦｲ爰・;
                 }
                 return str;
             case -85904877:
                 if (str.equals("environment")) {
-                    return "প্রতিফলনের ছবি";
+                    return "爬ｪ爰財ｦｰ爬､爬ｿ爬ｫ爬ｲ爬ｨ爰・ｦｰ 爬巵ｦｬ爬ｿ";
                 }
                 return str;
             case 106079:
                 if (str.equals("key")) {
-                    return "প্রধান আলো";
+                    return "爬ｪ爰財ｦｰ爬ｧ爬ｾ爬ｨ 爬・ｦｲ爰・;
                 }
                 return str;
             case 112918:
                 if (str.equals("rim")) {
-                    return "ব্যাক লাইট";
+                    return "爬ｬ爰財ｦｯ爬ｾ爬・爬ｲ爬ｾ爬・ｦ・;
                 }
                 return str;
             case 3143043:
                 if (str.equals("fill")) {
-                    return "ফিল লাইট";
+                    return "爬ｫ爬ｿ爬ｲ 爬ｲ爬ｾ爬・ｦ・;
                 }
                 return str;
             default:
@@ -4083,17 +4083,17 @@ public final class FOLpGrtA implements clnTCv2M {
         str.getClass();
         switch (str.hashCode()) {
             case -2024427263:
-                return !str.equals("MEMORY") ? "এই মর্ফগুলো নড়তে পারে না। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।" : "মর্ফ নড়ানোর জন্য যথেষ্ট গ্রাফিক্স মেমরি নেই। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।";
+                return !str.equals("MEMORY") ? "爬鐘ｦ・爬ｮ爬ｰ爰財ｦｫ爬伶ｧ≒ｦｲ爰・爬ｨ爬｡爬ｼ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､" : "爬ｮ爬ｰ爰財ｦｫ 爬ｨ爬｡爬ｼ爬ｾ爬ｨ爰金ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｯ爬･爰・ｦｷ爰財ｦ・爬伶ｧ財ｦｰ爬ｾ爬ｫ爬ｿ爬歩ｧ財ｦｸ 爬ｮ爰・ｦｮ爬ｰ爬ｿ 爬ｨ爰・ｦ・･､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､";
             case -1368935344:
-                return !str.equals("TOO_LARGE") ? "এই মর্ফগুলো নড়তে পারে না। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।" : "এই মর্ফগুলো এই ডিভাইসে নড়ানোর জন্য খুব বড়। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।";
+                return !str.equals("TOO_LARGE") ? "爬鐘ｦ・爬ｮ爬ｰ爰財ｦｫ爬伶ｧ≒ｦｲ爰・爬ｨ爬｡爬ｼ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､" : "爬鐘ｦ・爬ｮ爬ｰ爰財ｦｫ爬伶ｧ≒ｦｲ爰・爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・爬ｨ爬｡爬ｼ爬ｾ爬ｨ爰金ｦｰ 爬憫ｦｨ爰財ｦｯ 爬籾ｧ≒ｦｬ 爬ｬ爬｡爬ｼ爭､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､";
             case -909445897:
-                return !str.equals("MANUAL_RIG") ? "এই মর্ফগুলো নড়তে পারে না। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।" : "এই ম্যানুয়াল রিগের সাথে মর্ফ একসাথে নড়তে পারে না। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।";
+                return !str.equals("MANUAL_RIG") ? "爬鐘ｦ・爬ｮ爬ｰ爰財ｦｫ爬伶ｧ≒ｦｲ爰・爬ｨ爬｡爬ｼ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､" : "爬鐘ｦ・爬ｮ爰財ｦｯ爬ｾ爬ｨ爰≒ｦｯ爬ｼ爬ｾ爬ｲ 爬ｰ爬ｿ爬伶ｧ・ｦｰ 爬ｸ爬ｾ爬･爰・爬ｮ爬ｰ爰財ｦｫ 爬鐘ｦ歩ｦｸ爬ｾ爬･爰・爬ｨ爬｡爬ｼ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､";
             case 68932:
-                return !str.equals("ES2") ? "এই মর্ফগুলো নড়তে পারে না। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।" : "এই ফোনের গ্রাফিক্স মর্ফ নড়াতে পারে না। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।";
+                return !str.equals("ES2") ? "爬鐘ｦ・爬ｮ爬ｰ爰財ｦｫ爬伶ｧ≒ｦｲ爰・爬ｨ爬｡爬ｼ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､" : "爬鐘ｦ・爬ｫ爰金ｦｨ爰・ｦｰ 爬伶ｧ財ｦｰ爬ｾ爬ｫ爬ｿ爬歩ｧ財ｦｸ 爬ｮ爬ｰ爰財ｦｫ 爬ｨ爬｡爬ｼ爬ｾ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､";
             case 70796:
-                return !str.equals("GPU") ? "এই মর্ফগুলো নড়তে পারে না। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।" : "মর্ফ নড়ানোর জন্য যথেষ্ট গ্রাফিক্স মেমরি নেই। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।";
+                return !str.equals("GPU") ? "爬鐘ｦ・爬ｮ爬ｰ爰財ｦｫ爬伶ｧ≒ｦｲ爰・爬ｨ爬｡爬ｼ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､" : "爬ｮ爬ｰ爰財ｦｫ 爬ｨ爬｡爬ｼ爬ｾ爬ｨ爰金ｦｰ 爬憫ｦｨ爰財ｦｯ 爬ｯ爬･爰・ｦｷ爰財ｦ・爬伶ｧ財ｦｰ爬ｾ爬ｫ爬ｿ爬歩ｧ財ｦｸ 爬ｮ爰・ｦｮ爬ｰ爬ｿ 爬ｨ爰・ｦ・･､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､";
             default:
-                return "এই মর্ফগুলো নড়তে পারে না। মডেলটি ইম্পোর্ট করা আকৃতিতেই থাকে।";
+                return "爬鐘ｦ・爬ｮ爬ｰ爰財ｦｫ爬伶ｧ≒ｦｲ爰・爬ｨ爬｡爬ｼ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ爭､ 爬ｮ爬｡爰・ｦｲ爬游ｦｿ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬・ｦ歩ｧ・ｦ､爬ｿ爬､爰・ｦ・爬･爬ｾ爬歩ｧ・･､";
         }
     }
 
@@ -4104,7 +4104,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QEqajtNvz(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " লেয়ারে আকার সংরক্ষিত হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, " 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬・ｦ歩ｦｾ爬ｰ 爬ｸ爬もｦｰ爬歩ｧ財ｦｷ爬ｿ爬､ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -4147,7 +4147,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String QVEUB(float f) {
         int i = (int) f;
-        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "×");
+        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "ﾃ・);
     }
 
     @Override // core.clnTCv2M
@@ -4197,7 +4197,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QhCrI(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি মুছে আবার সল্ভ");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｮ爰≒ｦ巵ｧ・爬・ｦｬ爬ｾ爬ｰ 爬ｸ爬ｲ爰財ｦｭ");
     }
 
     @Override // core.clnTCv2M
@@ -4217,11 +4217,11 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qt5omzVZV(int i, int i2) {
-        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("এই ফোনের ভিডিও এনকোডার সর্বোচ্চ ", "×", i, " পর্যন্ত সমর্থন করে — ফাইলটি ", i2);
+        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("爬鐘ｦ・爬ｫ爰金ｦｨ爰・ｦｰ 爬ｭ爬ｿ爬｡爬ｿ爬・爬鐘ｦｨ爬歩ｧ金ｦ｡爬ｾ爬ｰ 爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・", "ﾃ・, i, " 爬ｪ爬ｰ爰財ｦｯ爬ｨ爰財ｦ､ 爬ｸ爬ｮ爬ｰ爰財ｦ･爬ｨ 爬歩ｦｰ爰・窶・爬ｫ爬ｾ爬・ｦｲ爬游ｦｿ ", i2);
         sbQLct9R1Ik.append(i);
-        sbQLct9R1Ik.append("×");
+        sbQLct9R1Ik.append("ﾃ・);
         sbQLct9R1Ik.append(i2);
-        sbQLct9R1Ik.append(" হবে।");
+        sbQLct9R1Ik.append(" 爬ｹ爬ｬ爰・･､");
         return sbQLct9R1Ik.toString();
     }
 
@@ -4232,7 +4232,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qu9x6R(int i) {
-        return lwH0w.ADIKda(i, "প্রিসেট সেভ করুন (", ")");
+        return lwH0w.ADIKda(i, "爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｸ爰・ｦｭ 爬歩ｦｰ爰≒ｦｨ (", ")");
     }
 
     @Override // core.clnTCv2M
@@ -4361,13 +4361,13 @@ public final class FOLpGrtA implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "matcap":
-                return "ম্যাটক্যাপ";
+                return "爬ｮ爰財ｦｯ爬ｾ爬游ｦ歩ｧ財ｦｯ爬ｾ爬ｪ";
             case "toon":
-                return "টুন";
+                return "爬游ｧ≒ｦｨ";
             case "unlit":
-                return "ফ্ল্যাট";
+                return "爬ｫ爰財ｦｲ爰財ｦｯ爬ｾ爬・;
             case "standard":
-                return "রিয়ালিস্টিক";
+                return "爬ｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ爬ｿ爬ｸ爰財ｦ游ｦｿ爬・;
             default:
                 return str;
         }
@@ -4410,7 +4410,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String RrZNvaJgJ(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ");
     }
 
     @Override // core.clnTCv2M
@@ -4430,7 +4430,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String RuFVU(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("পারস্পেক্টিভ", "সামনে", "পেছনে", "বামে", "ডানে", "উপরে", "নিচে").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爬ｪ爬ｾ爬ｰ爬ｸ爰財ｦｪ爰・ｦ歩ｧ財ｦ游ｦｿ爬ｭ", "爬ｸ爬ｾ爬ｮ爬ｨ爰・, "爬ｪ爰・ｦ巵ｦｨ爰・, "爬ｬ爬ｾ爬ｮ爰・, "爬｡爬ｾ爬ｨ爰・, "爬霞ｦｪ爬ｰ爰・, "爬ｨ爬ｿ爬壟ｧ・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -4476,7 +4476,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String SELLX(String str) {
-        return str.concat("-এ চেষ্টা করুন");
+        return str.concat("-爬・爬壟ｧ・ｦｷ爰財ｦ游ｦｾ 爬歩ｦｰ爰≒ｦｨ");
     }
 
     @Override // core.clnTCv2M
@@ -4488,13 +4488,13 @@ public final class FOLpGrtA implements clnTCv2M {
     public final String SIXNFp(String str) {
         switch (str) {
             case "toon":
-                return "টুন";
+                return "爬游ｧ≒ｦｨ";
             case "matte":
-                return "ম্যাট";
+                return "爬ｮ爰財ｦｯ爬ｾ爬・;
             case "metal":
-                return "মেটাল";
+                return "爬ｮ爰・ｦ游ｦｾ爬ｲ";
             case "unlit":
-                return "ফ্ল্যাট";
+                return "爬ｫ爰財ｦｲ爰財ｦｯ爬ｾ爬・;
             default:
                 return str;
         }
@@ -4512,7 +4512,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String SPBvN2(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি ক্লিপিং মাস্ক মেশানো হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬歩ｧ財ｦｲ爬ｿ爬ｪ爬ｿ爬・爬ｮ爬ｾ爬ｸ爰財ｦ・爬ｮ爰・ｦｶ爬ｾ爬ｨ爰・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -4651,7 +4651,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String T7yOJhhY(String str) {
-        return x81uH1X.ETXmI(str, "ফন্ট “", str, "” ইনস্টল করা নেই। ডিফল্ট ফন্ট ব্যবহার হবে।");
+        return x81uH1X.ETXmI(str, "爬ｫ爬ｨ爰財ｦ・窶・, str, "窶・爬・ｦｨ爬ｸ爰財ｦ游ｦｲ 爬歩ｦｰ爬ｾ 爬ｨ爰・ｦ・･､ 爬｡爬ｿ爬ｫ爬ｲ爰財ｦ・爬ｫ爬ｨ爰財ｦ・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬ｹ爬ｬ爰・･､");
     }
 
     @Override // core.clnTCv2M
@@ -4677,7 +4677,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String TFGZk(String str, float f) {
         str.getClass();
-        return v9PYFr2V.ETXmI(str, " · ", YjBKwjV(f));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", YjBKwjV(f));
     }
 
     @Override // core.clnTCv2M
@@ -4728,7 +4728,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String TsMot6ozX(String str) {
-        return x81uH1X.ETXmI(str, "মিডিয়া বদলে ", str, " করা হয়েছে");
+        return x81uH1X.ETXmI(str, "爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬ｬ爬ｦ爬ｲ爰・", str, " 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -4817,7 +4817,7 @@ public final class FOLpGrtA implements clnTCv2M {
     public final String UNR1D(String str, String str2) {
         str.getClass();
         str2.getClass();
-        return str2 + "-এ " + str + " যোগ হয়েছে";
+        return str2 + "-爬・" + str + " 爬ｯ爰金ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
     }
 
     @Override // core.clnTCv2M
@@ -4847,7 +4847,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UX4QT(boolean z) {
-        return z ? "চালু" : "বন্ধ";
+        return z ? "爬壟ｦｾ爬ｲ爰・ : "爬ｬ爬ｨ爰財ｦｧ";
     }
 
     @Override // core.clnTCv2M
@@ -4868,7 +4868,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ud7FOmK(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " দিনের ফ্রি ট্রায়াল শুরু করুন");
+        return v9PYFr2V.HFMOOd6dn(i, " 爬ｦ爬ｿ爬ｨ爰・ｦｰ 爬ｫ爰財ｦｰ爬ｿ 爬游ｧ財ｦｰ爬ｾ爬ｯ爬ｼ爬ｾ爬ｲ 爬ｶ爰≒ｦｰ爰・爬歩ｦｰ爰≒ｦｨ");
     }
 
     @Override // core.clnTCv2M
@@ -4893,7 +4893,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UkA3C7b(int i) {
-        return lwH0w.ADIKda(i, "ফুটেজ বিশ্লেষণ হচ্ছে… ", "%");
+        return lwH0w.ADIKda(i, "爬ｫ爰≒ｦ游ｧ・ｦ・爬ｬ爬ｿ爬ｶ爰財ｦｲ爰・ｦｷ爬｣ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4903,13 +4903,13 @@ public final class FOLpGrtA implements clnTCv2M {
         if (iHashCode != -1957365727) {
             if (iHashCode != 2359020) {
                 if (iHashCode == 63285297 && str.equals("BLEND")) {
-                    return "স্বচ্ছ";
+                    return "爬ｸ爰財ｦｬ爬壟ｧ財ｦ・;
                 }
             } else if (str.equals("MASK")) {
-                return "কাটআউট";
+                return "爬歩ｦｾ爬游ｦ・ｦ霞ｦ・;
             }
         } else if (str.equals("OPAQUE")) {
-            return "অস্বচ্ছ";
+            return "爬・ｦｸ爰財ｦｬ爬壟ｧ財ｦ・;
         }
         return str;
     }
@@ -4932,12 +4932,12 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UsdDl(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার পেস্ট হলো");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｪ爰・ｦｸ爰財ｦ・爬ｹ爬ｲ爰・);
     }
 
     @Override // core.clnTCv2M
     public final String Uu0YF(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি প্রিসেট যোগ হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・爬ｯ爰金ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -4998,7 +4998,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String V6BxoNN8m(String str) {
         str.getClass();
-        return str.concat(" থেকে বের করা হলো");
+        return str.concat(" 爬･爰・ｦ歩ｧ・爬ｬ爰・ｦｰ 爬歩ｦｰ爬ｾ 爬ｹ爬ｲ爰・);
     }
 
     @Override // core.clnTCv2M
@@ -5025,7 +5025,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String VEUll6t1(String str, String str2) {
         str2.getClass();
-        return str2 + "-এ " + str + " বাদ দেওয়া হয়েছে";
+        return str2 + "-爬・" + str + " 爬ｬ爬ｾ爬ｦ 爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
     }
 
     @Override // core.clnTCv2M
@@ -5139,12 +5139,12 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String VnaAqpU(int i) {
-        return lwH0w.pCMOplmOO(i, "মাস্ক ");
+        return lwH0w.pCMOplmOO(i, "爬ｮ爬ｾ爬ｸ爰財ｦ・");
     }
 
     @Override // core.clnTCv2M
     public final String VpEmFpT(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " দিন ফ্রি");
+        return v9PYFr2V.HFMOOd6dn(i, " 爬ｦ爬ｿ爬ｨ 爬ｫ爰財ｦｰ爬ｿ");
     }
 
     @Override // core.clnTCv2M
@@ -5226,7 +5226,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WGSxmQ(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার ইম্পোর্ট হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -5251,7 +5251,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WNnHyU(int i, int i2) {
-        return lwH0w.yzolvGg("PSD ক্যানভাস (", " × ", i, ") কম্পোজিশনের চেয়ে বড়, তাই ফ্রেমের বাইরে চলে গেছে।", i2);
+        return lwH0w.yzolvGg("PSD 爬歩ｧ財ｦｯ爬ｾ爬ｨ爬ｭ爬ｾ爬ｸ (", " ﾃ・", i, ") 爬歩ｦｮ爰財ｦｪ爰金ｦ憫ｦｿ爬ｶ爬ｨ爰・ｦｰ 爬壟ｧ・ｦｯ爬ｼ爰・爬ｬ爬｡爬ｼ, 爬､爬ｾ爬・爬ｫ爰財ｦｰ爰・ｦｮ爰・ｦｰ 爬ｬ爬ｾ爬・ｦｰ爰・爬壟ｦｲ爰・爬伶ｧ・ｦ巵ｧ・･､", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5288,7 +5288,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String WcJQ8TJs(String str, String str2) {
         str2.getClass();
-        return str + " প্রতি " + str2 + "। বাতিল না করা পর্যন্ত স্বয়ংক্রিয়ভাবে নবায়ন হয়। যেকোনো সময় Google Play-তে বাতিল করুন।";
+        return str + " 爬ｪ爰財ｦｰ爬､爬ｿ " + str2 + "爭､ 爬ｬ爬ｾ爬､爬ｿ爬ｲ 爬ｨ爬ｾ 爬歩ｦｰ爬ｾ 爬ｪ爬ｰ爰財ｦｯ爬ｨ爰財ｦ､ 爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ爬ｭ爬ｾ爬ｬ爰・爬ｨ爬ｬ爬ｾ爬ｯ爬ｼ爬ｨ 爬ｹ爬ｯ爬ｼ爭､ 爬ｯ爰・ｦ歩ｧ金ｦｨ爰・爬ｸ爬ｮ爬ｯ爬ｼ Google Play-爬､爰・爬ｬ爬ｾ爬､爬ｿ爬ｲ 爬歩ｦｰ爰≒ｦｨ爭､";
     }
 
     @Override // core.clnTCv2M
@@ -5309,7 +5309,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Whm4qt(int i) {
-        return lwH0w.ADIKda(i, "ক্যামেরা সল্ভ হচ্ছে… ", "%");
+        return lwH0w.ADIKda(i, "爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ 爬ｸ爬ｲ爰財ｦｭ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -5390,7 +5390,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String XUKoRHI(int i, int i2) {
-        return lwH0w.yzolvGg("কম্পোজিশন ", " × ", i, " px", i2);
+        return lwH0w.yzolvGg("爬歩ｦｮ爰財ｦｪ爰金ｦ憫ｦｿ爬ｶ爬ｨ ", " ﾃ・", i, " px", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5471,7 +5471,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Y9dQek(int i) {
-        return lwH0w.pCMOplmOO(i, "সারি ");
+        return lwH0w.pCMOplmOO(i, "爬ｸ爬ｾ爬ｰ爬ｿ ");
     }
 
     @Override // core.clnTCv2M
@@ -5482,13 +5482,13 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String YGS7NA(String str) {
         str.getClass();
-        return str.concat(" থেকে");
+        return str.concat(" 爬･爰・ｦ歩ｧ・);
     }
 
     @Override // core.clnTCv2M
     public final String YHKDZ(String str) {
         str.getClass();
-        return str.concat("-এ খুলুন");
+        return str.concat("-爬・爬籾ｧ≒ｦｲ爰≒ｦｨ");
     }
 
     @Override // core.clnTCv2M
@@ -5574,7 +5574,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String YjBKwjV(float f) {
         int iRint = (int) Math.rint(f * 100.0f);
-        return v9PYFr2V.QVd7WzeM(".", FrFCZD.RJNeFuOXC(2, String.valueOf(iRint % 100)), iRint / 100, " সে.");
+        return v9PYFr2V.QVd7WzeM(".", FrFCZD.RJNeFuOXC(2, String.valueOf(iRint % 100)), iRint / 100, " 爬ｸ爰・");
     }
 
     @Override // core.clnTCv2M
@@ -5698,7 +5698,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ze6oUn(String str) {
-        return H6OWkXZ5h.VqSO4Lt("“", str, "” আপডেট হয়েছে");
+        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・爬・ｦｪ爬｡爰・ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -5708,7 +5708,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ZgcfN(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি অ্যানিমেশন কপি হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬歩ｦｪ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -5794,7 +5794,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String aAVitH(String str) {
-        return str.concat(" সে.");
+        return str.concat(" 爬ｸ爰・");
     }
 
     @Override // core.clnTCv2M
@@ -5880,23 +5880,23 @@ public final class FOLpGrtA implements clnTCv2M {
             if (iHashCode != 98) {
                 if (iHashCode != 103) {
                     if (iHashCode == 114 && str.equals("r")) {
-                        return "লাল";
+                        return "爬ｲ爬ｾ爬ｲ";
                     }
                 } else if (str.equals("g")) {
-                    return "সবুজ";
+                    return "爬ｸ爬ｬ爰≒ｦ・;
                 }
             } else if (str.equals("b")) {
-                return "নীল";
+                return "爬ｨ爰爬ｲ";
             }
         } else if (str.equals("a")) {
-            return "আলফা";
+            return "爬・ｦｲ爬ｫ爬ｾ";
         }
         return str;
     }
 
     @Override // core.clnTCv2M
     public final String aaN98VJ(int i) {
-        return i > 0 ? W2CfFaub(i).concat(" পেস্ট") : "কীফ্রেম পেস্ট";
+        return i > 0 ? W2CfFaub(i).concat(" 爬ｪ爰・ｦｸ爰財ｦ・) : "爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｪ爰・ｦｸ爰財ｦ・;
     }
 
     @Override // core.clnTCv2M
@@ -5912,7 +5912,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String adWAG(String str, String str2) {
         str.getClass();
-        return str2 + "-এ " + str + " নেই";
+        return str2 + "-爬・" + str + " 爬ｨ爰・ｦ・;
     }
 
     @Override // core.clnTCv2M
@@ -5955,9 +5955,9 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String b13inq7n(int i, Integer num) {
         if (num == null) {
-            return lwH0w.ADIKda(i, "সর্বোচ্চ স্কেল ", "% পৌঁছেছে — কিছু কাঁপুনি থেকে যাবে। সর্বোচ্চ স্কেল বাড়ান, বা মসৃণ মোশন বা কিনারা দেখান বেছে নিন।");
+            return lwH0w.ADIKda(i, "爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・爬ｸ爰財ｦ歩ｧ・ｦｲ ", "% 爬ｪ爰呉ｦ≒ｦ巵ｧ・ｦ巵ｧ・窶・爬歩ｦｿ爬巵ｧ・爬歩ｦｾ爬≒ｦｪ爰≒ｦｨ爬ｿ 爬･爰・ｦ歩ｧ・爬ｯ爬ｾ爬ｬ爰・･､ 爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・爬ｸ爰財ｦ歩ｧ・ｦｲ 爬ｬ爬ｾ爬｡爬ｼ爬ｾ爬ｨ, 爬ｬ爬ｾ 爬ｮ爬ｸ爰・ｦ｣ 爬ｮ爰金ｦｶ爬ｨ 爬ｬ爬ｾ 爬歩ｦｿ爬ｨ爬ｾ爬ｰ爬ｾ 爬ｦ爰・ｦ籾ｦｾ爬ｨ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ爭､");
         }
-        return "সর্বোচ্চ স্কেল " + i + "% পৌঁছেছে — পুরো স্থির করতে " + num + "% লাগবে। কিছু কাঁপুনি থেকে যাবে; সর্বোচ্চ স্কেল বাড়ান, বা মসৃণ মোশন বা কিনারা দেখান বেছে নিন।";
+        return "爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・爬ｸ爰財ｦ歩ｧ・ｦｲ " + i + "% 爬ｪ爰呉ｦ≒ｦ巵ｧ・ｦ巵ｧ・窶・爬ｪ爰≒ｦｰ爰・爬ｸ爰財ｦ･爬ｿ爬ｰ 爬歩ｦｰ爬､爰・" + num + "% 爬ｲ爬ｾ爬伶ｦｬ爰・･､ 爬歩ｦｿ爬巵ｧ・爬歩ｦｾ爬≒ｦｪ爰≒ｦｨ爬ｿ 爬･爰・ｦ歩ｧ・爬ｯ爬ｾ爬ｬ爰・ 爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・爬ｸ爰財ｦ歩ｧ・ｦｲ 爬ｬ爬ｾ爬｡爬ｼ爬ｾ爬ｨ, 爬ｬ爬ｾ 爬ｮ爬ｸ爰・ｦ｣ 爬ｮ爰金ｦｶ爬ｨ 爬ｬ爬ｾ 爬歩ｦｿ爬ｨ爬ｾ爬ｰ爬ｾ 爬ｦ爰・ｦ籾ｦｾ爬ｨ 爬ｬ爰・ｦ巵ｧ・爬ｨ爬ｿ爬ｨ爭､";
     }
 
     @Override // core.clnTCv2M
@@ -5981,13 +5981,13 @@ public final class FOLpGrtA implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "chrome":
-                return "ক্রোম";
+                return "爬歩ｧ財ｦｰ爰金ｦｮ";
             case "clay":
-                return "ক্লে";
+                return "爬歩ｧ財ｦｲ爰・;
             case "jade":
-                return "জেড";
+                return "爬憫ｧ・ｦ｡";
             case "toon":
-                return "টুন";
+                return "爬游ｧ≒ｦｨ";
             default:
                 return str;
         }
@@ -5998,13 +5998,13 @@ public final class FOLpGrtA implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "UNSUPPORTED":
-                return "এই শেপ এখানে তার সোর্স অনুসরণ করতে পারে না, তাই শেষ শেপটি রাখা হয়েছে।";
+                return "爬鐘ｦ・爬ｶ爰・ｦｪ 爬鐘ｦ籾ｦｾ爬ｨ爰・爬､爬ｾ爬ｰ 爬ｸ爰金ｦｰ爰財ｦｸ 爬・ｦｨ爰≒ｦｸ爬ｰ爬｣ 爬歩ｦｰ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ, 爬､爬ｾ爬・爬ｶ爰・ｦｷ 爬ｶ爰・ｦｪ爬游ｦｿ 爬ｰ爬ｾ爬籾ｦｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
             case "PREVIEW_MAY_LAG":
-                return "এই আউটলাইনটি বিস্তারিত: বদলানোর সময় প্রিভিউ ল্যাগ করতে পারে। প্রি-রেন্ডার ও এক্সপোর্ট নিখুঁতই থাকে।";
+                return "爬鐘ｦ・爬・ｦ霞ｦ游ｦｲ爬ｾ爬・ｦｨ爬游ｦｿ 爬ｬ爬ｿ爬ｸ爰財ｦ､爬ｾ爬ｰ爬ｿ爬､: 爬ｬ爬ｦ爬ｲ爬ｾ爬ｨ爰金ｦｰ 爬ｸ爬ｮ爬ｯ爬ｼ 爬ｪ爰財ｦｰ爬ｿ爬ｭ爬ｿ爬・爬ｲ爰財ｦｯ爬ｾ爬・爬歩ｦｰ爬､爰・爬ｪ爬ｾ爬ｰ爰・･､ 爬ｪ爰財ｦｰ爬ｿ-爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬・爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・爬ｨ爬ｿ爬籾ｧ≒ｦ≒ｦ､爬・爬･爬ｾ爬歩ｧ・･､";
             case "INVALID_SOURCE":
-                return "এখানে 2D সোর্সে কোনো বন্ধ ফিল বা দৃশ্যমান স্ট্রোক নেই, তাই শেষ শেপটি রাখা হয়েছে।";
+                return "爬鐘ｦ籾ｦｾ爬ｨ爰・2D 爬ｸ爰金ｦｰ爰財ｦｸ爰・爬歩ｧ金ｦｨ爰・爬ｬ爬ｨ爰財ｦｧ 爬ｫ爬ｿ爬ｲ 爬ｬ爬ｾ 爬ｦ爰・ｦｶ爰財ｦｯ爬ｮ爬ｾ爬ｨ 爬ｸ爰財ｦ游ｧ財ｦｰ爰金ｦ・爬ｨ爰・ｦ・ 爬､爬ｾ爬・爬ｶ爰・ｦｷ 爬ｶ爰・ｦｪ爬游ｦｿ 爬ｰ爬ｾ爬籾ｦｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
             case "RIG_LOCKED":
-                return "এই শেপে ম্যানুয়াল রিগ থাকলে অনুসরণ থেমে থাকে।";
+                return "爬鐘ｦ・爬ｶ爰・ｦｪ爰・爬ｮ爰財ｦｯ爬ｾ爬ｨ爰≒ｦｯ爬ｼ爬ｾ爬ｲ 爬ｰ爬ｿ爬・爬･爬ｾ爬歩ｦｲ爰・爬・ｦｨ爰≒ｦｸ爬ｰ爬｣ 爬･爰・ｦｮ爰・爬･爬ｾ爬歩ｧ・･､";
             default:
                 return null;
         }
@@ -6017,7 +6017,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bBYynVQU0(int i, String str, String str2) {
-        return str + "–" + str2 + " সে. · " + i + "টি পুনরাবৃত্ত";
+        return str + "窶・ + str2 + " 爬ｸ爰・ ﾂｷ " + i + "爬游ｦｿ 爬ｪ爰≒ｦｨ爬ｰ爬ｾ爬ｬ爰・ｦ､爰財ｦ､";
     }
 
     @Override // core.clnTCv2M
@@ -6064,7 +6064,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String bJs3AND(String str) {
         str.getClass();
-        return "পয়েন্ট থেকে: ".concat(str);
+        return "爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬･爰・ｦ歩ｧ・ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -6110,12 +6110,12 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bb8rji(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার স্টাইল ইফেক্ট হিসেবে যোগ হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爰財ｦ游ｦｾ爬・ｦｲ 爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬ｯ爰金ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
     public final String bbpV7(int i) {
-        return W2CfFaub(i).concat(" মুছে ফেলা হয়েছে");
+        return W2CfFaub(i).concat(" 爬ｮ爰≒ｦ巵ｧ・爬ｫ爰・ｦｲ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -6145,7 +6145,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String brRiCPTB(String str) {
-        return x81uH1X.ETXmI(str, "\"", str, "\" মুছবেন? প্রতিটি লেয়ারে এর আকার ও এর কীফ্রেমও মুছে যাবে।");
+        return x81uH1X.ETXmI(str, "\"", str, "\" 爬ｮ爰≒ｦ巵ｦｬ爰・ｦｨ? 爬ｪ爰財ｦｰ爬､爬ｿ爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬鐘ｦｰ 爬・ｦ歩ｦｾ爬ｰ 爬・爬鐘ｦｰ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ爬・爬ｮ爰≒ｦ巵ｧ・爬ｯ爬ｾ爬ｬ爰・･､");
     }
 
     @Override // core.clnTCv2M
@@ -6175,7 +6175,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bzfNCpUGK(int i) {
-        return lwH0w.ADIKda(i, "কলাম ", "-এর নাম");
+        return lwH0w.ADIKda(i, "爬歩ｦｲ爬ｾ爬ｮ ", "-爬鐘ｦｰ 爬ｨ爬ｾ爬ｮ");
     }
 
     @Override // core.clnTCv2M
@@ -6317,20 +6317,20 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String d15MIt(long j, String str) {
         str.getClass();
-        StringBuilder sb = new StringBuilder("সোর্স: ");
+        StringBuilder sb = new StringBuilder("爬ｸ爰金ｦｰ爰財ｦｸ: ");
         sb.append(str);
-        sb.append(" · ");
+        sb.append(" ﾂｷ ");
         return x81uH1X.ADIKda(j, " ms", sb);
     }
 
     @Override // core.clnTCv2M
     public final String d5ICYTRg(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি ইফেক্ট কপি হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬歩ｦｪ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
     public final String d9Pwyl1I1(String str) {
-        return str.concat("-এ এডিট হচ্ছে · প্লেহেড থেমে আছে");
+        return str.concat("-爬・爬鐘ｦ｡爬ｿ爬・爬ｹ爬壟ｧ財ｦ巵ｧ・ﾂｷ 爬ｪ爰財ｦｲ爰・ｦｹ爰・ｦ｡ 爬･爰・ｦｮ爰・爬・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -6366,7 +6366,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String dY7ONH(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " কীফ্রেম তৈরি হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, " 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬､爰謂ｦｰ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -6413,12 +6413,12 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String doIlQFS7Q(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি ব্লেন্ড মোড নেই, Normal করা হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｬ爰財ｦｲ爰・ｦｨ爰財ｦ｡ 爬ｮ爰金ｦ｡ 爬ｨ爰・ｦ・ Normal 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
     public final String dplFgy(int i, String str) {
-        return cJndfciT.VqSO4Lt(str, "-এ ", W2CfFaub(i), " পেস্ট হয়েছে");
+        return cJndfciT.VqSO4Lt(str, "-爬・", W2CfFaub(i), " 爬ｪ爰・ｦｸ爰財ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -6481,7 +6481,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String eK9rF7(String str, String str2) {
-        return v9PYFr2V.ETXmI(str, "-এর ফ্রেম · ", str2);
+        return v9PYFr2V.ETXmI(str, "-爬鐘ｦｰ 爬ｫ爰財ｦｰ爰・ｦｮ ﾂｷ ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -6491,7 +6491,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String eNaADAB(String str) {
-        return x81uH1X.ETXmI(str, "এই লেয়ারে ", str, " নেই");
+        return x81uH1X.ETXmI(str, "爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・", str, " 爬ｨ爰・ｦ・);
     }
 
     @Override // core.clnTCv2M
@@ -6626,12 +6626,12 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String f9ngf(int i) {
-        return lwH0w.ADIKda(i, "বিজ্ঞাপন ছাড়া এক্সপোর্ট · আজ ", "টি বাকি");
+        return lwH0w.ADIKda(i, "爬ｬ爬ｿ爬憫ｧ財ｦ樅ｦｾ爬ｪ爬ｨ 爬巵ｦｾ爬｡爬ｼ爬ｾ 爬鐘ｦ歩ｧ財ｦｸ爬ｪ爰金ｦｰ爰財ｦ・ﾂｷ 爬・ｦ・", "爬游ｦｿ 爬ｬ爬ｾ爬歩ｦｿ");
     }
 
     @Override // core.clnTCv2M
     public final String fA64O3(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার আনগ্রুপ হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬・ｦｨ爬伶ｧ財ｦｰ爰≒ｦｪ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -6697,7 +6697,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String fTkY3b8(int i, String str) {
-        return x81uH1X.QVd7WzeM(str, " (বিল্ড ", i, ")");
+        return x81uH1X.QVd7WzeM(str, " (爬ｬ爬ｿ爬ｲ爰財ｦ｡ ", i, ")");
     }
 
     @Override // core.clnTCv2M
@@ -6765,14 +6765,14 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String fxCD7W(String str) {
         if (str.equals("Gelapkan")) {
-            return "ডার্কেন";
+            return "爬｡爬ｾ爬ｰ爰財ｦ歩ｧ・ｦｨ";
         }
-        return str.equals("Terangkan") ? "লাইটেন" : str;
+        return str.equals("Terangkan") ? "爬ｲ爬ｾ爬・ｦ游ｧ・ｦｨ" : str;
     }
 
     @Override // core.clnTCv2M
     public final String g190Ew0u(String str) {
-        return x81uH1X.ETXmI(str, "আরও প্রায় ", str, " বাকি");
+        return x81uH1X.ETXmI(str, "爬・ｦｰ爬・爬ｪ爰財ｦｰ爬ｾ爬ｯ爬ｼ ", str, " 爬ｬ爬ｾ爬歩ｦｿ");
     }
 
     @Override // core.clnTCv2M
@@ -6803,7 +6803,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gELwJXF(int i) {
-        return i > 0 ? H6OWkXZ5h.VqSO4Lt("সিলেক্ট করা ", W2CfFaub(i), " কপি") : "সিলেক্ট করা কীফ্রেম কপি";
+        return i > 0 ? H6OWkXZ5h.VqSO4Lt("爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爬ｾ ", W2CfFaub(i), " 爬歩ｦｪ爬ｿ") : "爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爬ｾ 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬歩ｦｪ爬ｿ";
     }
 
     @Override // core.clnTCv2M
@@ -6858,15 +6858,15 @@ public final class FOLpGrtA implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "Perbedaan":
-                return "ডিফারেন্স";
+                return "爬｡爬ｿ爬ｫ爬ｾ爬ｰ爰・ｦｨ爰財ｦｸ";
             case "Terangkan":
-                return "লাইটেন";
+                return "爬ｲ爬ｾ爬・ｦ游ｧ・ｦｨ";
             case "Warna":
-                return "কালার";
+                return "爬歩ｦｾ爬ｲ爬ｾ爬ｰ";
             case "Kontras":
-                return "কনট্রাস্ট";
+                return "爬歩ｦｨ爬游ｧ財ｦｰ爬ｾ爬ｸ爰財ｦ・;
             case "Gelapkan":
-                return "ডার্কেন";
+                return "爬｡爬ｾ爬ｰ爰財ｦ歩ｧ・ｦｨ";
             default:
                 return str;
         }
@@ -6946,7 +6946,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gkW2pCA(int i) {
-        return lwH0w.ADIKda(i, "ক্লিপের ", "% বিশ্লেষণ হয়েছে — সংশোধন এর বাইরেও থাকে। ট্রিমের পর আবার বিশ্লেষণ করুন।");
+        return lwH0w.ADIKda(i, "爬歩ｧ財ｦｲ爬ｿ爬ｪ爰・ｦｰ ", "% 爬ｬ爬ｿ爬ｶ爰財ｦｲ爰・ｦｷ爬｣ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・窶・爬ｸ爬もｦｶ爰金ｦｧ爬ｨ 爬鐘ｦｰ 爬ｬ爬ｾ爬・ｦｰ爰・ｦ・爬･爬ｾ爬歩ｧ・･､ 爬游ｧ財ｦｰ爬ｿ爬ｮ爰・ｦｰ 爬ｪ爬ｰ 爬・ｦｬ爬ｾ爬ｰ 爬ｬ爬ｿ爬ｶ爰財ｦｲ爰・ｦｷ爬｣ 爬歩ｦｰ爰≒ｦｨ爭､");
     }
 
     @Override // core.clnTCv2M
@@ -6956,7 +6956,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gmbw3u(int i, String str) {
-        return v9PYFr2V.ETXmI(str, " · ", v9PYFr2V.HFMOOd6dn(i, "টি প্রিসেট"));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ・));
     }
 
     @Override // core.clnTCv2M
@@ -7055,7 +7055,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String h8reh2LOS(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার ডুপ্লিকেট হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬｡爰≒ｦｪ爰財ｦｲ爬ｿ爬歩ｧ・ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -7136,13 +7136,13 @@ public final class FOLpGrtA implements clnTCv2M {
         if (iHashCode != -891901482) {
             if (iHashCode != -835725113) {
                 if (iHashCode == 3535914 && str.equals("soft")) {
-                    return "সফট";
+                    return "爬ｸ爬ｫ爬・;
                 }
             } else if (str.equals("dramatic")) {
-                return "ড্রামাটিক";
+                return "爬｡爰財ｦｰ爬ｾ爬ｮ爬ｾ爬游ｦｿ爬・;
             }
         } else if (str.equals("studio")) {
-            return "স্টুডিও";
+            return "爬ｸ爰財ｦ游ｧ≒ｦ｡爬ｿ爬・;
         }
         return str;
     }
@@ -7159,7 +7159,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String hjm9lkSA(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি অ্যানিমেশন পেস্ট");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ 爬ｪ爰・ｦｸ爰財ｦ・);
     }
 
     @Override // core.clnTCv2M
@@ -7270,7 +7270,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String i8tsV(String str) {
         str.getClass();
-        return str.concat("-এর 2D শেপ এডিট হচ্ছে");
+        return str.concat("-爬鐘ｦｰ 2D 爬ｶ爰・ｦｪ 爬鐘ｦ｡爬ｿ爬・爬ｹ爬壟ｧ財ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -7316,7 +7316,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String iNOuY1r4(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার মাস্ক স্বচ্ছতায় মেশানো হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｮ爬ｾ爬ｸ爰財ｦ・爬ｸ爰財ｦｬ爬壟ｧ財ｦ巵ｦ､爬ｾ爬ｯ爬ｼ 爬ｮ爰・ｦｶ爬ｾ爬ｨ爰・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -7346,7 +7346,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String iTWZIFq(long j, long j2) {
-        return j + " ঘণ্টা " + j2 + " মিনিট";
+        return j + " 爬倨ｦ｣爰財ｦ游ｦｾ " + j2 + " 爬ｮ爬ｿ爬ｨ爬ｿ爬・;
     }
 
     @Override // core.clnTCv2M
@@ -7387,12 +7387,12 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String igWi8J(String str) {
         str.getClass();
-        return "মর্ফ ".concat(str);
+        return "爬ｮ爬ｰ爰財ｦｫ ".concat(str);
     }
 
     @Override // core.clnTCv2M
     public final String igkqwSB(String str) {
-        return x81uH1X.ETXmI(str, "\"", str, "\" মুছবেন?");
+        return x81uH1X.ETXmI(str, "\"", str, "\" 爬ｮ爰≒ｦ巵ｦｬ爰・ｦｨ?");
     }
 
     @Override // core.clnTCv2M
@@ -7452,13 +7452,13 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String j5KFw(String str) {
-        return x81uH1X.ETXmI(str, "সিলেক্ট করা লেয়ারগুলো ", str, " নিতে পারে না");
+        return x81uH1X.ETXmI(str, "爬ｸ爬ｿ爬ｲ爰・ｦ歩ｧ財ｦ・爬歩ｦｰ爬ｾ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬伶ｧ≒ｦｲ爰・", str, " 爬ｨ爬ｿ爬､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ");
     }
 
     @Override // core.clnTCv2M
     public final String j8bBm6Bc(String str) {
         str.getClass();
-        return str.concat("-এ নেওয়া হলো");
+        return str.concat("-爬・爬ｨ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｲ爰・);
     }
 
     @Override // core.clnTCv2M
@@ -7499,7 +7499,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String jLEBeR(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি বাদ গেছে (এই লেয়ারে নেই)");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｬ爬ｾ爬ｦ 爬伶ｧ・ｦ巵ｧ・(爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・爬ｨ爰・ｦ・");
     }
 
     @Override // core.clnTCv2M
@@ -7515,7 +7515,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String jSvze(int i) {
-        return lwH0w.ADIKda(i, "এই প্রজেক্টে ", "টি Pro ফিচার");
+        return lwH0w.ADIKda(i, "爬鐘ｦ・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・", "爬游ｦｿ Pro 爬ｫ爬ｿ爬壟ｦｾ爬ｰ");
     }
 
     @Override // core.clnTCv2M
@@ -7554,7 +7554,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String jenUdAn(int i, String str) {
         str.getClass();
-        return str + " · পয়েন্ট " + i;
+        return str + " ﾂｷ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・" + i;
     }
 
     @Override // core.clnTCv2M
@@ -7614,8 +7614,8 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String k3arClo(int i) {
-        Object obj = "মোটা কার্ড";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("স্বচ্ছতা অনুসরণ", "মোটা কার্ড", "রিলিফ");
+        Object obj = "爬ｮ爰金ｦ游ｦｾ 爬歩ｦｾ爬ｰ爰財ｦ｡";
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("爬ｸ爰財ｦｬ爬壟ｧ財ｦ巵ｦ､爬ｾ 爬・ｦｨ爰≒ｦｸ爬ｰ爬｣", "爬ｮ爰金ｦ游ｦｾ 爬歩ｦｾ爬ｰ爰財ｦ｡", "爬ｰ爬ｿ爬ｲ爬ｿ爬ｫ");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -7634,12 +7634,12 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String k82znm5Q(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "% সাশ্রয়");
+        return v9PYFr2V.HFMOOd6dn(i, "% 爬ｸ爬ｾ爬ｶ爰財ｦｰ爬ｯ爬ｼ");
     }
 
     @Override // core.clnTCv2M
     public final String k8Nyrg(int i, int i2) {
-        return v9PYFr2V.ADIKda("টি ফন্ট ইমপোর্ট হয়েছে, ", i, "টি বাদ পড়েছে", i2);
+        return v9PYFr2V.ADIKda("爬游ｦｿ 爬ｫ爬ｨ爰財ｦ・爬・ｦｮ爬ｪ爰金ｦｰ爰財ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・ ", i, "爬游ｦｿ 爬ｬ爬ｾ爬ｦ 爬ｪ爬｡爬ｼ爰・ｦ巵ｧ・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -7671,7 +7671,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kKNQMheG(String str) {
         str.getClass();
-        return "বোন ".concat(str);
+        return "爬ｬ爰金ｦｨ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7731,7 +7731,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String kZeqQfM(int i) {
-        return lwH0w.ADIKda(i, "ফোকাস দূরত্ব: ", " px");
+        return lwH0w.ADIKda(i, "爬ｫ爰金ｦ歩ｦｾ爬ｸ 爬ｦ爰もｦｰ爬､爰財ｦｬ: ", " px");
     }
 
     @Override // core.clnTCv2M
@@ -7750,18 +7750,18 @@ public final class FOLpGrtA implements clnTCv2M {
         int iHashCode = str.hashCode();
         if (iHashCode == 1081693479) {
             if (str.equals("MATERIAL")) {
-                return "অ্যাম্বিয়েন্ট অক্লুশন শুধু রিয়ালিস্টিক ও টুন সারফেসে দেখা যায়।";
+                return "爬・ｧ財ｦｯ爬ｾ爬ｮ爰財ｦｬ爬ｿ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬・ｦ歩ｧ財ｦｲ爰≒ｦｶ爬ｨ 爬ｶ爰≒ｦｧ爰・爬ｰ爬ｿ爬ｯ爬ｼ爬ｾ爬ｲ爬ｿ爬ｸ爰財ｦ游ｦｿ爬・爬・爬游ｧ≒ｦｨ 爬ｸ爬ｾ爬ｰ爬ｫ爰・ｦｸ爰・爬ｦ爰・ｦ籾ｦｾ 爬ｯ爬ｾ爬ｯ爬ｼ爭､";
             }
             return null;
         }
         if (iHashCode == 1970119493) {
             if (str.equals("BUDGET")) {
-                return "অ্যাম্বিয়েন্ট অক্লুশন বাদ দেওয়া হয়েছে: এই মডেল ইতিমধ্যে গ্রাফিক্স মেমরি পুরোটা ব্যবহার করছে।";
+                return "爬・ｧ財ｦｯ爬ｾ爬ｮ爰財ｦｬ爬ｿ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬・ｦ歩ｧ財ｦｲ爰≒ｦｶ爬ｨ 爬ｬ爬ｾ爬ｦ 爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・ 爬鐘ｦ・爬ｮ爬｡爰・ｦｲ 爬・ｦ､爬ｿ爬ｮ爬ｧ爰財ｦｯ爰・爬伶ｧ財ｦｰ爬ｾ爬ｫ爬ｿ爬歩ｧ財ｦｸ 爬ｮ爰・ｦｮ爬ｰ爬ｿ 爬ｪ爰≒ｦｰ爰金ｦ游ｦｾ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬巵ｧ・･､";
             }
             return null;
         }
         if (iHashCode == 2013139542 && str.equals("DEVICE")) {
-            return "এই ফোনের গ্রাফিক্স এখানে অ্যাম্বিয়েন্ট অক্লুশন আঁকতে পারে না, তাই এটি বাদ দেওয়া হয়েছে।";
+            return "爬鐘ｦ・爬ｫ爰金ｦｨ爰・ｦｰ 爬伶ｧ財ｦｰ爬ｾ爬ｫ爬ｿ爬歩ｧ財ｦｸ 爬鐘ｦ籾ｦｾ爬ｨ爰・爬・ｧ財ｦｯ爬ｾ爬ｮ爰財ｦｬ爬ｿ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・爬・ｦ歩ｧ財ｦｲ爰≒ｦｶ爬ｨ 爬・ｦ≒ｦ歩ｦ､爰・爬ｪ爬ｾ爬ｰ爰・爬ｨ爬ｾ, 爬､爬ｾ爬・爬鐘ｦ游ｦｿ 爬ｬ爬ｾ爬ｦ 爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､";
         }
         return null;
     }
@@ -7775,7 +7775,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kkmNj4q(String str) {
         str.getClass();
-        return "ক্লিপবোর্ড · ".concat(str);
+        return "爬歩ｧ財ｦｲ爬ｿ爬ｪ爬ｬ爰金ｦｰ爰財ｦ｡ ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7815,7 +7815,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ksLEU(String str) {
-        return H6OWkXZ5h.VqSO4Lt("ভিডিও গ্যালারিতে (Movies/Keyflow) ", str, "-এ সেভ হয়েছে।");
+        return H6OWkXZ5h.VqSO4Lt("爬ｭ爬ｿ爬｡爬ｿ爬・爬伶ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬ｰ爬ｿ爬､爰・(Movies/Tsuki) ", str, "-爬・爬ｸ爰・ｦｭ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､");
     }
 
     @Override // core.clnTCv2M
@@ -7885,13 +7885,13 @@ public final class FOLpGrtA implements clnTCv2M {
         if (iHashCode != 106079) {
             if (iHashCode != 112918) {
                 if (iHashCode == 3143043 && str.equals("fill")) {
-                    return "ফিল";
+                    return "爬ｫ爬ｿ爬ｲ";
                 }
             } else if (str.equals("rim")) {
-                return "ব্যাক";
+                return "爬ｬ爰財ｦｯ爬ｾ爬・;
             }
         } else if (str.equals("key")) {
-            return "প্রধান";
+            return "爬ｪ爰財ｦｰ爬ｧ爬ｾ爬ｨ";
         }
         return str;
     }
@@ -8025,37 +8025,37 @@ public final class FOLpGrtA implements clnTCv2M {
         switch (str.hashCode()) {
             case -1631835703:
                 if (str.equals("direction.x")) {
-                    return "দিক X";
+                    return "爬ｦ爬ｿ爬・X";
                 }
                 return str;
             case -1631835702:
                 if (str.equals("direction.y")) {
-                    return "দিক Y";
+                    return "爬ｦ爬ｿ爬・Y";
                 }
                 return str;
             case -1631835701:
                 if (str.equals("direction.z")) {
-                    return "দিক Z";
+                    return "爬ｦ爬ｿ爬・Z";
                 }
                 return str;
             case -1629152100:
                 if (str.equals("doubleSided")) {
-                    return "পেছনের পিঠ দেখান";
+                    return "爬ｪ爰・ｦ巵ｦｨ爰・ｦｰ 爬ｪ爬ｿ爬 爬ｦ爰・ｦ籾ｦｾ爬ｨ";
                 }
                 return str;
             case -1444508724:
                 if (str.equals("toonShininess")) {
-                    return "স্পেকুলার ধার";
+                    return "爬ｸ爰財ｦｪ爰・ｦ歩ｧ≒ｦｲ爬ｾ爬ｰ 爬ｧ爬ｾ爬ｰ";
                 }
                 return str;
             case -1081254286:
                 if (str.equals("matcap")) {
-                    return "ম্যাটক্যাপ স্টাইল";
+                    return "爬ｮ爰財ｦｯ爬ｾ爬游ｦ歩ｧ財ｦｯ爬ｾ爬ｪ 爬ｸ爰財ｦ游ｦｾ爬・ｦｲ";
                 }
                 return str;
             case -1058128892:
                 if (str.equals("glowAsColor")) {
-                    return "গ্লো টেক্সচারকে রঙ হিসেবে ব্যবহার করুন";
+                    return "爬伶ｧ財ｦｲ爰・爬游ｧ・ｦ歩ｧ財ｦｸ爬壟ｦｾ爬ｰ爬歩ｧ・爬ｰ爬・爬ｹ爬ｿ爬ｸ爰・ｦｬ爰・爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ";
                 }
                 return str;
             case -903579675:
@@ -8065,57 +8065,57 @@ public final class FOLpGrtA implements clnTCv2M {
                 return str;
             case -593854431:
                 if (str.equals("alphaMode")) {
-                    return "স্বচ্ছতা";
+                    return "爬ｸ爰財ｦｬ爬壟ｧ財ｦ巵ｦ､爬ｾ";
                 }
                 return str;
             case -386050204:
                 if (str.equals("toonBands")) {
-                    return "কালার ব্যান্ড";
+                    return "爬歩ｦｾ爬ｲ爬ｾ爬ｰ 爬ｬ爰財ｦｯ爬ｾ爬ｨ爰財ｦ｡";
                 }
                 return str;
             case -348196865:
                 if (str.equals("roughnessFactor")) {
-                    return "রাফনেস";
+                    return "爬ｰ爬ｾ爬ｫ爬ｨ爰・ｦｸ";
                 }
                 return str;
             case -40300674:
                 if (str.equals("rotation")) {
-                    return "রোটেশন";
+                    return "爬ｰ爰金ｦ游ｧ・ｦｶ爬ｨ";
                 }
                 return str;
             case 109250890:
                 if (str.equals("scale")) {
-                    return "সারফেস ডিটেইল (নরমাল ম্যাপ)";
+                    return "爬ｸ爬ｾ爬ｰ爬ｫ爰・ｦｸ 爬｡爬ｿ爬游ｧ・ｦ・ｦｲ (爬ｨ爬ｰ爬ｮ爬ｾ爬ｲ 爬ｮ爰財ｦｯ爬ｾ爬ｪ)";
                 }
                 return str;
             case 256281323:
                 if (str.equals("alphaCutoff")) {
-                    return "কাটআউট থ্রেশহোল্ড";
+                    return "爬歩ｦｾ爬游ｦ・ｦ霞ｦ・爬･爰財ｦｰ爰・ｦｶ爬ｹ爰金ｦｲ爰財ｦ｡";
                 }
                 return str;
             case 400597944:
                 if (str.equals("emissiveStrength")) {
-                    return "গ্লো তীব্রতা";
+                    return "爬伶ｧ財ｦｲ爰・爬､爰爬ｬ爰財ｦｰ爬､爬ｾ";
                 }
                 return str;
             case 499324979:
                 if (str.equals("intensity")) {
-                    return "উজ্জ্বলতা";
+                    return "爬霞ｦ憫ｧ財ｦ憫ｧ財ｦｬ爬ｲ爬､爬ｾ";
                 }
                 return str;
             case 833029885:
                 if (str.equals("toonSpecular")) {
-                    return "স্পেকুলার তীব্রতা";
+                    return "爬ｸ爰財ｦｪ爰・ｦ歩ｧ≒ｦｲ爬ｾ爬ｰ 爬､爰爬ｬ爰財ｦｰ爬､爬ｾ";
                 }
                 return str;
             case 1434376270:
                 if (str.equals("metallicFactor")) {
-                    return "মেটালিক";
+                    return "爬ｮ爰・ｦ游ｦｾ爬ｲ爬ｿ爬・;
                 }
                 return str;
             case 1791316033:
                 if (str.equals("strength")) {
-                    return "ভাঁজের ছায়া (অক্লুশন)";
+                    return "爬ｭ爬ｾ爬≒ｦ憫ｧ・ｦｰ 爬巵ｦｾ爬ｯ爬ｼ爬ｾ (爬・ｦ歩ｧ財ｦｲ爰≒ｦｶ爬ｨ)";
                 }
                 return str;
             default:
@@ -8141,7 +8141,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mIcXH(int i, int i2) {
-        return lwH0w.AAWjF6fH("ইন ", i, " · আউট ", i2);
+        return lwH0w.AAWjF6fH("爬・ｦｨ ", i, " ﾂｷ 爬・ｦ霞ｦ・", i2);
     }
 
     @Override // core.clnTCv2M
@@ -8161,7 +8161,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mN2S8r5E8(String str) {
-        return H6OWkXZ5h.VqSO4Lt("“", str, "” প্রিসেটে সেভ হয়েছে");
+        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・爬ｪ爰財ｦｰ爬ｿ爬ｸ爰・ｦ游ｧ・爬ｸ爰・ｦｭ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -8176,7 +8176,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mQcgmB(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("ফ্ল্যাট", "রাউন্ড").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爬ｫ爰財ｦｲ爰財ｦｯ爬ｾ爬・, "爬ｰ爬ｾ爬霞ｦｨ爰財ｦ｡").get(i);
     }
 
     @Override // core.clnTCv2M
@@ -8224,7 +8224,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mdb6d(String str) {
-        return x81uH1X.ETXmI(str, "“", str, "” নামে কোনো ইফেক্ট নেই");
+        return x81uH1X.ETXmI(str, "窶・, str, "窶・爬ｨ爬ｾ爬ｮ爰・爬歩ｧ金ｦｨ爰・爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬ｨ爰・ｦ・);
     }
 
     @Override // core.clnTCv2M
@@ -8244,7 +8244,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mkerS(long j) {
-        return v9PYFr2V.pCMOplmOO(j, "টি কপি চাওয়া হয়েছে — শুধু প্রথম 1024টি আঁকা হয়");
+        return v9PYFr2V.pCMOplmOO(j, "爬游ｦｿ 爬歩ｦｪ爬ｿ 爬壟ｦｾ爬内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・窶・爬ｶ爰≒ｦｧ爰・爬ｪ爰財ｦｰ爬･爬ｮ 1024爬游ｦｿ 爬・ｦ≒ｦ歩ｦｾ 爬ｹ爬ｯ爬ｼ");
     }
 
     @Override // core.clnTCv2M
@@ -8276,7 +8276,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mtpd5pOCx(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি ভেক্টর মাস্ক উপেক্ষা করা হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｭ爰・ｦ歩ｧ財ｦ游ｦｰ 爬ｮ爬ｾ爬ｸ爰財ｦ・爬霞ｦｪ爰・ｦ歩ｧ財ｦｷ爬ｾ 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -8305,18 +8305,18 @@ public final class FOLpGrtA implements clnTCv2M {
         int iHashCode = str.hashCode();
         if (iHashCode == 894099834) {
             if (str.equals("LIMITED")) {
-                return lwH0w.ADIKda(i, "এই ডিভাইসে রিলিফের ডিটেইল কমানো হয়েছে (", " px)।");
+                return lwH0w.ADIKda(i, "爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・爬ｰ爬ｿ爬ｲ爬ｿ爬ｫ爰・ｦｰ 爬｡爬ｿ爬游ｧ・ｦ・ｦｲ 爬歩ｦｮ爬ｾ爬ｨ爰・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・(", " px)爭､");
             }
             return null;
         }
         if (iHashCode == 1054633244) {
             if (str.equals("LOADING")) {
-                return "রিলিফ তৈরি হচ্ছে…";
+                return "爬ｰ爬ｿ爬ｲ爬ｿ爬ｫ 爬､爰謂ｦｰ爬ｿ 爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ";
             }
             return null;
         }
         if (iHashCode == 2066319421 && str.equals("FAILED")) {
-            return "এই ফটো থেকে রিলিফ তৈরি করা যায়নি।";
+            return "爬鐘ｦ・爬ｫ爬游ｧ・爬･爰・ｦ歩ｧ・爬ｰ爬ｿ爬ｲ爬ｿ爬ｫ 爬､爰謂ｦｰ爬ｿ 爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ爭､";
         }
         return null;
     }
@@ -8348,7 +8348,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nCVPlxav(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার বাদ পড়েছে: দৃশ্যে শুধু 3D অবজেক্ট, আলো ও নাল রাখা যায়");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｬ爬ｾ爬ｦ 爬ｪ爬｡爬ｼ爰・ｦ巵ｧ・ 爬ｦ爰・ｦｶ爰財ｦｯ爰・爬ｶ爰≒ｦｧ爰・3D 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ・ 爬・ｦｲ爰・爬・爬ｨ爬ｾ爬ｲ 爬ｰ爬ｾ爬籾ｦｾ 爬ｯ爬ｾ爬ｯ爬ｼ");
     }
 
     @Override // core.clnTCv2M
@@ -8399,7 +8399,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nZGTs(String str) {
-        return x81uH1X.ETXmI(str, "লেয়ারটি ক্লিপ শুরু করে ", str, " থেকে");
+        return x81uH1X.ETXmI(str, "爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬游ｦｿ 爬歩ｧ財ｦｲ爬ｿ爬ｪ 爬ｶ爰≒ｦｰ爰・爬歩ｦｰ爰・", str, " 爬･爰・ｦ歩ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -8441,7 +8441,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nlqKlak(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("শেডিং", "রিগ", "অ্যানিমেশন").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爬ｶ爰・ｦ｡爬ｿ爬・, "爬ｰ爬ｿ爬・, "爬・ｧ財ｦｯ爬ｾ爬ｨ爬ｿ爬ｮ爰・ｦｶ爬ｨ").get(i);
     }
 
     @Override // core.clnTCv2M
@@ -8478,7 +8478,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ntTgPntK(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " মিনিট");
+        return v9PYFr2V.pCMOplmOO(j, " 爬ｮ爬ｿ爬ｨ爬ｿ爬・);
     }
 
     @Override // core.clnTCv2M
@@ -8488,7 +8488,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nwJRr(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার বাদ পড়েছে: সেগুলো আগে থেকেই একটি দৃশ্যে আছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｬ爬ｾ爬ｦ 爬ｪ爬｡爬ｼ爰・ｦ巵ｧ・ 爬ｸ爰・ｦ伶ｧ≒ｦｲ爰・爬・ｦ伶ｧ・爬･爰・ｦ歩ｧ・ｦ・爬鐘ｦ歩ｦ游ｦｿ 爬ｦ爰・ｦｶ爰財ｦｯ爰・爬・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -8515,7 +8515,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String o0VMb(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি রং করা ফ্রেম");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｰ爬・爬歩ｦｰ爬ｾ 爬ｫ爰財ｦｰ爰・ｦｮ");
     }
 
     @Override // core.clnTCv2M
@@ -8553,7 +8553,7 @@ public final class FOLpGrtA implements clnTCv2M {
     public final String oBrRiE0vj(String str) {
         str.getClass();
         this.f6rOkeW.getClass();
-        return "Mirror shapes · ".concat(str);
+        return "Mirror shapes ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -8571,7 +8571,7 @@ public final class FOLpGrtA implements clnTCv2M {
     public final String oLK0r(String str, String str2) {
         str.getClass();
         str2.getClass();
-        return str + " থেকে " + str2 + "-এর মধ্যে একটি মান দিন";
+        return str + " 爬･爰・ｦ歩ｧ・" + str2 + "-爬鐘ｦｰ 爬ｮ爬ｧ爰財ｦｯ爰・爬鐘ｦ歩ｦ游ｦｿ 爬ｮ爬ｾ爬ｨ 爬ｦ爬ｿ爬ｨ";
     }
 
     @Override // core.clnTCv2M
@@ -8617,8 +8617,8 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String oeUUG(int i) {
-        Object obj = "রিচ";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("রিচ", "পার্ট বাইন্ড", "ব্রাশ");
+        Object obj = "爬ｰ爬ｿ爬・;
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("爬ｰ爬ｿ爬・, "爬ｪ爬ｾ爬ｰ爰財ｦ・爬ｬ爬ｾ爬・ｦｨ爰財ｦ｡", "爬ｬ爰財ｦｰ爬ｾ爬ｶ");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -8627,7 +8627,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String of1LO(String str) {
-        return str.concat("-এ এমন কিছু নেই যা এই লেয়ারগুলো নিতে পারে");
+        return str.concat("-爬・爬鐘ｦｮ爬ｨ 爬歩ｦｿ爬巵ｧ・爬ｨ爰・ｦ・爬ｯ爬ｾ 爬鐘ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬伶ｧ≒ｦｲ爰・爬ｨ爬ｿ爬､爰・爬ｪ爬ｾ爬ｰ爰・);
     }
 
     @Override // core.clnTCv2M
@@ -8678,7 +8678,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String op5Ry(int i, String str) {
-        return i == 0 ? "এই প্রজেক্টে কোনো মিডিয়া নেই · ".concat(str) : H6OWkXZ5h.LyrUgTu(i, "টি মিডিয়া ফাইল · ", str);
+        return i == 0 ? "爬鐘ｦ・爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬歩ｧ金ｦｨ爰・爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬ｨ爰・ｦ・ﾂｷ ".concat(str) : H6OWkXZ5h.LyrUgTu(i, "爬游ｦｿ 爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬ｫ爬ｾ爬・ｦｲ ﾂｷ ", str);
     }
 
     @Override // core.clnTCv2M
@@ -8702,10 +8702,10 @@ public final class FOLpGrtA implements clnTCv2M {
         str.getClass();
         str2.getClass();
         str3.getClass();
-        StringBuilder sb = new StringBuilder("ফ্লেয়ার আসে পর্দায় দেখা যাওয়া ");
+        StringBuilder sb = new StringBuilder("爬ｫ爰財ｦｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬・ｦｸ爰・爬ｪ爬ｰ爰財ｦｦ爬ｾ爬ｯ爬ｼ 爬ｦ爰・ｦ籾ｦｾ 爬ｯ爬ｾ爬内ｦｯ爬ｼ爬ｾ ");
         sb.append(str);
-        x81uH1X.O6GpiiET(sb, " ও ", str2, " লাইট থেকে (", str3);
-        sb.append(" লাইট থেকে কেবল যখন সেটি ক্যামেরার দিকে আলো ফেলে)। লাইটের সামনে থাকা বস্তু ফ্লেয়ার ম্লান করে।");
+        x81uH1X.O6GpiiET(sb, " 爬・", str2, " 爬ｲ爬ｾ爬・ｦ・爬･爰・ｦ歩ｧ・(", str3);
+        sb.append(" 爬ｲ爬ｾ爬・ｦ・爬･爰・ｦ歩ｧ・爬歩ｧ・ｦｬ爬ｲ 爬ｯ爬籾ｦｨ 爬ｸ爰・ｦ游ｦｿ 爬歩ｧ財ｦｯ爬ｾ爬ｮ爰・ｦｰ爬ｾ爬ｰ 爬ｦ爬ｿ爬歩ｧ・爬・ｦｲ爰・爬ｫ爰・ｦｲ爰・爭､ 爬ｲ爬ｾ爬・ｦ游ｧ・ｦｰ 爬ｸ爬ｾ爬ｮ爬ｨ爰・爬･爬ｾ爬歩ｦｾ 爬ｬ爬ｸ爰財ｦ､爰・爬ｫ爰財ｦｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｮ爰財ｦｲ爬ｾ爬ｨ 爬歩ｦｰ爰・･､");
         return sb.toString();
     }
 
@@ -8741,7 +8741,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ozb27H(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " সে.");
+        return v9PYFr2V.pCMOplmOO(j, " 爬ｸ爰・");
     }
 
     @Override // core.clnTCv2M
@@ -8801,7 +8801,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pEOZpdvmo(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ার কপি হয়েছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬歩ｦｪ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -8896,7 +8896,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pyd8GKq(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি ফাইল ইম্পোর্ট হচ্ছে…");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｫ爬ｾ爬・ｦｲ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬ｹ爬壟ｧ財ｦ巵ｧ・ｦ");
     }
 
     @Override // core.clnTCv2M
@@ -8968,7 +8968,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qKXwb9(int i) {
-        return lwH0w.ADIKda(i, "লাইব্রেরিতে যোগ করুন (", ")");
+        return lwH0w.ADIKda(i, "爬ｲ爬ｾ爬・ｦｬ爰財ｦｰ爰・ｦｰ爬ｿ爬､爰・爬ｯ爰金ｦ・爬歩ｦｰ爰≒ｦｨ (", ")");
     }
 
     @Override // core.clnTCv2M
@@ -8978,7 +8978,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qLct9R1Ik(int i) {
-        return lwH0w.ADIKda(i, "এই প্যারামিটারের ", " কীফ্রেম বদলাবেন?");
+        return lwH0w.ADIKda(i, "爬鐘ｦ・爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｮ爬ｿ爬游ｦｾ爬ｰ爰・ｦｰ ", " 爬歩ｧ爬ｫ爰財ｦｰ爰・ｦｮ 爬ｬ爬ｦ爬ｲ爬ｾ爬ｬ爰・ｦｨ?");
     }
 
     @Override // core.clnTCv2M
@@ -9004,7 +9004,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qXVWGl(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি ইফেক্ট পেস্ট");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬・ｦｫ爰・ｦ歩ｧ財ｦ・爬ｪ爰・ｦｸ爰財ｦ・);
     }
 
     @Override // core.clnTCv2M
@@ -9025,13 +9025,13 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qb1PpZK(int i) {
-        return lwH0w.ADIKda(i, "এই ফোনে বেশি সময় লাগবে — ফাইল ", " FPS-এই থাকবে।");
+        return lwH0w.ADIKda(i, "爬鐘ｦ・爬ｫ爰金ｦｨ爰・爬ｬ爰・ｦｶ爬ｿ 爬ｸ爬ｮ爬ｯ爬ｼ 爬ｲ爬ｾ爬伶ｦｬ爰・窶・爬ｫ爬ｾ爬・ｦｲ ", " FPS-爬鐘ｦ・爬･爬ｾ爬歩ｦｬ爰・･､");
     }
 
     @Override // core.clnTCv2M
     public final String qbqfZ(String str) {
         str.getClass();
-        return str.concat(" থেকে বের করা হয়েছে");
+        return str.concat(" 爬･爰・ｦ歩ｧ・爬ｬ爰・ｦｰ 爬歩ｦｰ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -9190,7 +9190,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String rV82kHB3(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " বাহু");
+        return v9PYFr2V.HFMOOd6dn(i, " 爬ｬ爬ｾ爬ｹ爰・);
     }
 
     @Override // core.clnTCv2M
@@ -9221,7 +9221,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String rhcemTaC(int i) {
-        return lwH0w.ADIKda(i, "একটি অবজেক্টে সর্বোচ্চ 3টি লাইট পৌঁছায়; আরও ", "টি উপেক্ষা করা হচ্ছে (টাইমলাইনে সবচেয়ে নিচেরগুলো)।");
+        return lwH0w.ADIKda(i, "爬鐘ｦ歩ｦ游ｦｿ 爬・ｦｬ爬憫ｧ・ｦ歩ｧ財ｦ游ｧ・爬ｸ爬ｰ爰財ｦｬ爰金ｦ壟ｧ財ｦ・3爬游ｦｿ 爬ｲ爬ｾ爬・ｦ・爬ｪ爰呉ｦ≒ｦ巵ｦｾ爬ｯ爬ｼ; 爬・ｦｰ爬・", "爬游ｦｿ 爬霞ｦｪ爰・ｦ歩ｧ財ｦｷ爬ｾ 爬歩ｦｰ爬ｾ 爬ｹ爬壟ｧ財ｦ巵ｧ・(爬游ｦｾ爬・ｦｮ爬ｲ爬ｾ爬・ｦｨ爰・爬ｸ爬ｬ爬壟ｧ・ｦｯ爬ｼ爰・爬ｨ爬ｿ爬壟ｧ・ｦｰ爬伶ｧ≒ｦｲ爰・爭､");
     }
 
     @Override // core.clnTCv2M
@@ -9248,7 +9248,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String rpGjxz(String str) {
         str.getClass();
-        return str.concat(" বাদ গেছে");
+        return str.concat(" 爬ｬ爬ｾ爬ｦ 爬伶ｧ・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -9266,15 +9266,15 @@ public final class FOLpGrtA implements clnTCv2M {
         str.getClass();
         switch (str.hashCode()) {
             case 2142494:
-                return !str.equals("EXIT") ? "" : "প্লেহেড থেকে ছোট হয়ে যায়";
+                return !str.equals("EXIT") ? "" : "爬ｪ爰財ｦｲ爰・ｦｹ爰・ｦ｡ 爬･爰・ｦ歩ｧ・爬巵ｧ金ｦ・爬ｹ爬ｯ爬ｼ爰・爬ｯ爬ｾ爬ｯ爬ｼ";
             case 2551874:
-                return !str.equals("SPIN") ? "" : "প্রতি 3 সেকেন্ডে এক পাক";
+                return !str.equals("SPIN") ? "" : "爬ｪ爰財ｦｰ爬､爬ｿ 3 爬ｸ爰・ｦ歩ｧ・ｦｨ爰財ｦ｡爰・爬鐘ｦ・爬ｪ爬ｾ爬・;
             case 66129592:
-                return !str.equals("ENTER") ? "" : "প্লেহেড থেকে বড় হয়ে আসে";
+                return !str.equals("ENTER") ? "" : "爬ｪ爰財ｦｲ爰・ｦｹ爰・ｦ｡ 爬･爰・ｦ歩ｧ・爬ｬ爬｡爬ｼ 爬ｹ爬ｯ爬ｼ爰・爬・ｦｸ爰・;
             case 66988604:
-                return !str.equals("FLOAT") ? "" : "প্রতি 2 সেকেন্ডে ওঠানামা";
+                return !str.equals("FLOAT") ? "" : "爬ｪ爰財ｦｰ爬､爬ｿ 2 爬ｸ爰・ｦ歩ｧ・ｦｨ爰財ｦ｡爰・爬内ｦ爬ｾ爬ｨ爬ｾ爬ｮ爬ｾ";
             case 75466794:
-                return !str.equals("ORBIT") ? "" : "প্রতি 4 সেকেন্ডে 300 px ঘোরা";
+                return !str.equals("ORBIT") ? "" : "爬ｪ爰財ｦｰ爬､爬ｿ 4 爬ｸ爰・ｦ歩ｧ・ｦｨ爰財ｦ｡爰・300 px 爬倨ｧ金ｦｰ爬ｾ";
             default:
                 return "";
         }
@@ -9292,12 +9292,12 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ruTIIP(int i, String str) {
-        return H6OWkXZ5h.qLct9R1Ik("সল্ভ হয়েছে · ", str, " px ত্রুটি · ", i, "টি পয়েন্ট");
+        return H6OWkXZ5h.qLct9R1Ik("爬ｸ爬ｲ爰財ｦｭ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・ﾂｷ ", str, " px 爬､爰財ｦｰ爰≒ｦ游ｦｿ ﾂｷ ", i, "爬游ｦｿ 爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・);
     }
 
     @Override // core.clnTCv2M
     public final String ruh9Zkc(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি বাদ দেওয়া হয়েছে (অ্যাডজাস্টমেন্ট, ফিল বা খালি লেয়ার)");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｬ爬ｾ爬ｦ 爬ｦ爰・ｦ内ｦｯ爬ｼ爬ｾ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・(爬・ｧ財ｦｯ爬ｾ爬｡爬憫ｦｾ爬ｸ爰財ｦ游ｦｮ爰・ｦｨ爰財ｦ・ 爬ｫ爬ｿ爬ｲ 爬ｬ爬ｾ 爬籾ｦｾ爬ｲ爬ｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ)");
     }
 
     @Override // core.clnTCv2M
@@ -9363,11 +9363,11 @@ public final class FOLpGrtA implements clnTCv2M {
     public final String sMTcF(String str) {
         str.getClass();
         if (str.length() == 0) {
-            return "রোটেশন";
+            return "爬ｰ爰金ｦ游ｧ・ｦｶ爬ｨ";
         }
         String upperCase = str.toUpperCase(Locale.ROOT);
         upperCase.getClass();
-        return "রোটেট ".concat(upperCase);
+        return "爬ｰ爰金ｦ游ｧ・ｦ・".concat(upperCase);
     }
 
     @Override // core.clnTCv2M
@@ -9383,7 +9383,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String sUIDbO(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("বামে", "মাঝে", "ডানে").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("爬ｬ爬ｾ爬ｮ爰・, "爬ｮ爬ｾ爬杳ｧ・, "爬｡爬ｾ爬ｨ爰・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -9671,11 +9671,11 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String uSL9nwcI(long j, long j2, String str) {
         str.getClass();
-        StringBuilder sb = new StringBuilder("মডেল ");
+        StringBuilder sb = new StringBuilder("爬ｮ爬｡爰・ｦｲ ");
         sb.append(str);
         sb.append(": ");
         sb.append(j);
-        return v9PYFr2V.wZgCypW(sb, "; এই ডিভাইসের সীমা: ", j2, "।");
+        return v9PYFr2V.wZgCypW(sb, "; 爬鐘ｦ・爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・ｦｰ 爬ｸ爰爬ｮ爬ｾ: ", j2, "爭､");
     }
 
     @Override // core.clnTCv2M
@@ -9695,7 +9695,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ubMtR(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি লেয়ারের লেয়ার স্টাইল পড়া যায়নি");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爰・ｦｰ 爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ 爬ｸ爰財ｦ游ｦｾ爬・ｦｲ 爬ｪ爬｡爬ｼ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ");
     }
 
     @Override // core.clnTCv2M
@@ -9710,7 +9710,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String uheUhko(int i) {
-        return v9PYFr2V.QVd7WzeM("টি মিডিয়া ", "ফাইল", i, " যুক্ত নেই। ওই লেয়ারগুলোতে মিডিয়া রিপ্লেস ব্যবহার করুন।");
+        return v9PYFr2V.QVd7WzeM("爬游ｦｿ 爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ ", "爬ｫ爬ｾ爬・ｦｲ", i, " 爬ｯ爰≒ｦ歩ｧ財ｦ､ 爬ｨ爰・ｦ・･､ 爬内ｦ・爬ｲ爰・ｦｯ爬ｼ爬ｾ爬ｰ爬伶ｧ≒ｦｲ爰金ｦ､爰・爬ｮ爬ｿ爬｡爬ｿ爬ｯ爬ｼ爬ｾ 爬ｰ爬ｿ爬ｪ爰財ｦｲ爰・ｦｸ 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爰≒ｦｨ爭､");
     }
 
     @Override // core.clnTCv2M
@@ -9741,7 +9741,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String uwu3zPk3(int i, String str) {
         str.getClass();
-        return cJndfciT.VqSO4Lt(str, " থেকে ", W2CfFaub(i), " কপি হয়েছে");
+        return cJndfciT.VqSO4Lt(str, " 爬･爰・ｦ歩ｧ・", W2CfFaub(i), " 爬歩ｦｪ爬ｿ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -9763,37 +9763,37 @@ public final class FOLpGrtA implements clnTCv2M {
     public final String v2bbm(String str) {
         switch (str) {
             case "floor.blur":
-                return "প্রতিফলন ব্লার";
+                return "爬ｪ爰財ｦｰ爬､爬ｿ爬ｫ爬ｲ爬ｨ 爬ｬ爰財ｦｲ爬ｾ爬ｰ";
             case "floor.fade":
-                return "প্রতিফলন ফেড";
+                return "爬ｪ爰財ｦｰ爬､爬ｿ爬ｫ爬ｲ爬ｨ 爬ｫ爰・ｦ｡";
             case "floor.size":
-                return "আকার";
+                return "爬・ｦ歩ｦｾ爬ｰ";
             case "flare.intensity":
-                return "তীব্রতা";
+                return "爬､爰爬ｬ爰財ｦｰ爬､爬ｾ";
             case "fog.start":
-                return "শুরু";
+                return "爬ｶ爰≒ｦｰ爰・;
             case "floor.y":
-                return "উচ্চতা";
+                return "爬霞ｦ壟ｧ財ｦ壟ｦ､爬ｾ";
             case "fog.end":
-                return "শেষ";
+                return "爬ｶ爰・ｦｷ";
             case "bloom.intensity":
-                return "তীব্রতা";
+                return "爬､爰爬ｬ爰財ｦｰ爬､爬ｾ";
             case "floor.reflectivity":
-                return "প্রতিফলন";
+                return "爬ｪ爰財ｦｰ爬､爬ｿ爬ｫ爬ｲ爬ｨ";
             case "fog.density":
-                return "ঘনত্ব";
+                return "爬倨ｦｨ爬､爰財ｦｬ";
             case "floor.opacity":
-                return "অস্বচ্ছতা";
+                return "爬・ｦｸ爰財ｦｬ爬壟ｧ財ｦ巵ｦ､爬ｾ";
             case "flare.streaks":
-                return "তারার রেখা";
+                return "爬､爬ｾ爬ｰ爬ｾ爬ｰ 爬ｰ爰・ｦ籾ｦｾ";
             case "bloom.threshold":
-                return "সীমা";
+                return "爬ｸ爰爬ｮ爬ｾ";
             case "flare.haze":
-                return "আলোর আবরণ";
+                return "爬・ｦｲ爰金ｦｰ 爬・ｦｬ爬ｰ爬｣";
             case "flare.size":
-                return "আকার";
+                return "爬・ｦ歩ｦｾ爬ｰ";
             case "bloom.radius":
-                return "ব্যাসার্ধ";
+                return "爬ｬ爰財ｦｯ爬ｾ爬ｸ爬ｾ爬ｰ爰財ｦｧ";
             default:
                 return str;
         }
@@ -9801,7 +9801,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String v3ytl(String str) {
-        return str.concat(" সরান");
+        return str.concat(" 爬ｸ爬ｰ爬ｾ爬ｨ");
     }
 
     @Override // core.clnTCv2M
@@ -9851,7 +9851,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vQQJd5K(int i) {
-        return lwH0w.ADIKda(i, "কাজ চলছে… ", "%");
+        return lwH0w.ADIKda(i, "爬歩ｦｾ爬・爬壟ｦｲ爬巵ｧ・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -9862,7 +9862,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vUB1r(String str) {
-        return x81uH1X.ETXmI(str, "এনকোডার ", str, " Mbps ব্যবহার করবে।");
+        return x81uH1X.ETXmI(str, "爬鐘ｦｨ爬歩ｧ金ｦ｡爬ｾ爬ｰ ", str, " Mbps 爬ｬ爰財ｦｯ爬ｬ爬ｹ爬ｾ爬ｰ 爬歩ｦｰ爬ｬ爰・･､");
     }
 
     @Override // core.clnTCv2M
@@ -9899,7 +9899,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String vhatE(String str, String str2) {
         str.getClass();
-        return str + "-এ " + str2 + " সময়ে";
+        return str + "-爬・" + str2 + " 爬ｸ爬ｮ爬ｯ爬ｼ爰・;
     }
 
     @Override // core.clnTCv2M
@@ -9953,8 +9953,8 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String w1oFEcp8(int i, String str) {
-        String strLyrUgTu = H6OWkXZ5h.LyrUgTu(i, "টি ", "প্রজেক্ট");
-        return str == null ? strLyrUgTu : v9PYFr2V.ETXmI(strLyrUgTu, " · ডিভাইসে ", str);
+        String strLyrUgTu = H6OWkXZ5h.LyrUgTu(i, "爬游ｦｿ ", "爬ｪ爰財ｦｰ爬憫ｧ・ｦ歩ｧ財ｦ・);
+        return str == null ? strLyrUgTu : v9PYFr2V.ETXmI(strLyrUgTu, " ﾂｷ 爬｡爬ｿ爬ｭ爬ｾ爬・ｦｸ爰・", str);
     }
 
     @Override // core.clnTCv2M
@@ -9974,7 +9974,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wDcZsq(int i, int i2) {
-        return v9PYFr2V.ADIKda("টির মধ্যে ", i2, "টি ফাইল ইম্পোর্ট করা যায়নি", i);
+        return v9PYFr2V.ADIKda("爬游ｦｿ爬ｰ 爬ｮ爬ｧ爰財ｦｯ爰・", i2, "爬游ｦｿ 爬ｫ爬ｾ爬・ｦｲ 爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬歩ｦｰ爬ｾ 爬ｯ爬ｾ爬ｯ爬ｼ爬ｨ爬ｿ", i);
     }
 
     @Override // core.clnTCv2M
@@ -10019,7 +10019,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wReBNmU(int i) {
-        return lwH0w.pCMOplmOO(i, "আমার স্টাইল ");
+        return lwH0w.pCMOplmOO(i, "爬・ｦｮ爬ｾ爬ｰ 爬ｸ爰財ｦ游ｦｾ爬・ｦｲ ");
     }
 
     @Override // core.clnTCv2M
@@ -10034,7 +10034,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wbZUL(int i) {
-        return lwH0w.ADIKda(i, "শেয়ার (", ")");
+        return lwH0w.ADIKda(i, "爬ｶ爰・ｦｯ爬ｼ爬ｾ爬ｰ (", ")");
     }
 
     @Override // core.clnTCv2M
@@ -10049,7 +10049,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wcf87(String str) {
-        return H6OWkXZ5h.VqSO4Lt("ছবি গ্যালারিতে (Pictures/Keyflow) ", str, "-এ সেভ হয়েছে।");
+        return H6OWkXZ5h.VqSO4Lt("爬巵ｦｬ爬ｿ 爬伶ｧ財ｦｯ爬ｾ爬ｲ爬ｾ爬ｰ爬ｿ爬､爰・(Pictures/Tsuki) ", str, "-爬・爬ｸ爰・ｦｭ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・･､");
     }
 
     @Override // core.clnTCv2M
@@ -10128,7 +10128,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String x1kkxOVU(String str) {
-        return H6OWkXZ5h.VqSO4Lt("\"", str, "\" মুছবেন?");
+        return H6OWkXZ5h.VqSO4Lt("\"", str, "\" 爬ｮ爰≒ｦ巵ｦｬ爰・ｦｨ?");
     }
 
     @Override // core.clnTCv2M
@@ -10211,7 +10211,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String xNkxVAt(int i) {
-        return lwH0w.ADIKda(i, "ভিডিও ফ্রেম রেন্ডার হচ্ছে (", "%)...");
+        return lwH0w.ADIKda(i, "爬ｭ爬ｿ爬｡爬ｿ爬・爬ｫ爰財ｦｰ爰・ｦｮ 爬ｰ爰・ｦｨ爰財ｦ｡爬ｾ爬ｰ 爬ｹ爬壟ｧ財ｦ巵ｧ・(", "%)...");
     }
 
     @Override // core.clnTCv2M
@@ -10318,7 +10318,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String xsHoDzb(String str) {
-        return x81uH1X.ETXmI(str, "\"", str, "\" নামে ইম্পোর্ট হয়েছে");
+        return x81uH1X.ETXmI(str, "\"", str, "\" 爬ｨ爬ｾ爬ｮ爰・爬・ｦｮ爰財ｦｪ爰金ｦｰ爰財ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -10439,7 +10439,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String yQ9WjVhx(int i, String str) {
         str.getClass();
-        return "সব " + str + " কপি (" + i + ")";
+        return "爬ｸ爬ｬ " + str + " 爬歩ｦｪ爬ｿ (" + i + ")";
     }
 
     @Override // core.clnTCv2M
@@ -10455,7 +10455,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String ySrvX(int i, String str) {
         str.getClass();
-        return i == 1 ? str.concat("-এ 1টি প্রপার্টি পেস্ট হয়েছে") : x81uH1X.QVd7WzeM(str, "-এ ", i, "টি প্রপার্টি পেস্ট হয়েছে");
+        return i == 1 ? str.concat("-爬・1爬游ｦｿ 爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ 爬ｪ爰・ｦｸ爰財ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・) : x81uH1X.QVd7WzeM(str, "-爬・", i, "爬游ｦｿ 爬ｪ爰財ｦｰ爬ｪ爬ｾ爬ｰ爰財ｦ游ｦｿ 爬ｪ爰・ｦｸ爰財ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -10596,10 +10596,10 @@ public final class FOLpGrtA implements clnTCv2M {
         str2.getClass();
         StringBuilder sb = new StringBuilder();
         sb.append(i);
-        sb.append(" দিন ফ্রি, তারপর ");
+        sb.append(" 爬ｦ爬ｿ爬ｨ 爬ｫ爰財ｦｰ爬ｿ, 爬､爬ｾ爬ｰ爬ｪ爬ｰ ");
         sb.append(str);
-        sb.append(" প্রতি ");
-        return H6OWkXZ5h.rGxYDgGQl(str2, "। বাতিল না করা পর্যন্ত স্বয়ংক্রিয়ভাবে নবায়ন হয়। যেকোনো সময় Google Play-তে বাতিল করুন।", sb);
+        sb.append(" 爬ｪ爰財ｦｰ爬､爬ｿ ");
+        return H6OWkXZ5h.rGxYDgGQl(str2, "爭､ 爬ｬ爬ｾ爬､爬ｿ爬ｲ 爬ｨ爬ｾ 爬歩ｦｰ爬ｾ 爬ｪ爬ｰ爰財ｦｯ爬ｨ爰財ｦ､ 爬ｸ爰財ｦｬ爬ｯ爬ｼ爬もｦ歩ｧ財ｦｰ爬ｿ爬ｯ爬ｼ爬ｭ爬ｾ爬ｬ爰・爬ｨ爬ｬ爬ｾ爬ｯ爬ｼ爬ｨ 爬ｹ爬ｯ爬ｼ爭､ 爬ｯ爰・ｦ歩ｧ金ｦｨ爰・爬ｸ爬ｮ爬ｯ爬ｼ Google Play-爬､爰・爬ｬ爬ｾ爬､爬ｿ爬ｲ 爬歩ｦｰ爰≒ｦｨ爭､", sb);
     }
 
     @Override // core.clnTCv2M
@@ -10626,12 +10626,12 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String zPZfl(String str, String str2) {
         str2.getClass();
-        return str + " " + str2 + "-এ প্রয়োগ হয়েছে";
+        return str + " " + str2 + "-爬・爬ｪ爰財ｦｰ爬ｯ爬ｼ爰金ｦ・爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・;
     }
 
     @Override // core.clnTCv2M
     public final String zPZt4ZDH(String str) {
-        return str.concat("-এ সেভ হয়েছে");
+        return str.concat("-爬・爬ｸ爰・ｦｭ 爬ｹ爬ｯ爬ｼ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -10667,7 +10667,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String zh5wx(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, "টি বদলেছে");
+        return v9PYFr2V.HFMOOd6dn(i, "爬游ｦｿ 爬ｬ爬ｦ爬ｲ爰・ｦ巵ｧ・);
     }
 
     @Override // core.clnTCv2M
@@ -10687,8 +10687,8 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String znGojyAQ(int i) {
-        Object obj = "প্যারালাল";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("প্যারালাল", "পয়েন্ট", "স্পট", "পরিবেশ");
+        Object obj = "爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｲ爬ｾ爬ｲ";
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("爬ｪ爰財ｦｯ爬ｾ爬ｰ爬ｾ爬ｲ爬ｾ爬ｲ", "爬ｪ爬ｯ爬ｼ爰・ｦｨ爰財ｦ・, "爬ｸ爰財ｦｪ爬・, "爬ｪ爬ｰ爬ｿ爬ｬ爰・ｦｶ");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -10746,3 +10746,4 @@ public final class FOLpGrtA implements clnTCv2M {
         return SrCp1ZDS;
     }
 }
+

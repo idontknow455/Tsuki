@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -16776,7 +16776,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
             }
             try {
                 Context context = r20.wZgCypW;
-                if (context != null && (sharedPreferences = context.getSharedPreferences("keyflow_settings", 0)) != null && (editorEdit = sharedPreferences.edit()) != null && (editorPutString = editorEdit.putString("gpuRenderer", lP68i51.f6rOkeW)) != null && (editorPutString2 = editorPutString.putString("gpuVendor", lP68i51.whjgU)) != null && (editorPutString3 = editorPutString2.putString("gpuVersion", lP68i51.ezDzCv6)) != null) {
+                if (context != null && (sharedPreferences = context.getSharedPreferences("tsuki_settings", 0)) != null && (editorEdit = sharedPreferences.edit()) != null && (editorPutString = editorEdit.putString("gpuRenderer", lP68i51.f6rOkeW)) != null && (editorPutString2 = editorPutString.putString("gpuVendor", lP68i51.whjgU)) != null && (editorPutString3 = editorPutString2.putString("gpuVersion", lP68i51.ezDzCv6)) != null) {
                     editorPutString3.apply();
                 }
             } catch (Throwable unused2) {
@@ -17454,3 +17454,4 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
         this.ABtCvv.add(str + ":" + str2);
     }
 }
+

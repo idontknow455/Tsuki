@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.graphics.Bitmap;
 import android.os.Handler;
@@ -321,7 +321,7 @@ public final /* synthetic */ class EP5YqZ implements dLG4I {
                 String str9 = (String) obj;
                 str9.getClass();
                 if (str9.length() > 1) {
-                    return ((str9.charAt(0) == '/' || new File(str9).isAbsolute()) && ((Boolean) dlg4i.invoke(str9)).booleanValue() && (str2 = (String) hxhjaqov.invoke(str9)) != null) ? "keyflow:/asset/".concat(str2) : str9;
+                    return ((str9.charAt(0) == '/' || new File(str9).isAbsolute()) && ((Boolean) dlg4i.invoke(str9)).booleanValue() && (str2 = (String) hxhjaqov.invoke(str9)) != null) ? "tsuki:/asset/".concat(str2) : str9;
                 }
                 return str9;
             case 27:
@@ -329,10 +329,10 @@ public final /* synthetic */ class EP5YqZ implements dLG4I {
                 LinkedHashSet linkedHashSet = (LinkedHashSet) this.AAWjF6fH;
                 String str10 = (String) obj;
                 str10.getClass();
-                if (!str10.startsWith("keyflow:/asset/")) {
+                if (!str10.startsWith("tsuki:/asset/")) {
                     return str10;
                 }
-                String strIlzY9q = FrFCZD.IlzY9q(str10, "keyflow:/asset/");
+                String strIlzY9q = FrFCZD.IlzY9q(str10, "tsuki:/asset/");
                 String str11 = (String) wd1oe4.invoke(strIlzY9q);
                 if (str11 != null) {
                     return str11;
@@ -362,3 +362,4 @@ public final /* synthetic */ class EP5YqZ implements dLG4I {
         this.AAWjF6fH = obj2;
     }
 }
+

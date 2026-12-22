@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.List;
 import java.util.Locale;
@@ -7,1291 +7,1291 @@ import org.mozilla.javascript.Token;
 public final class iKjF9NS implements clnTCv2M {
     public final /* synthetic */ XuN3CnSN f6rOkeW = XuN3CnSN.f6rOkeW;
     public static final iKjF9NS whjgU = new iKjF9NS();
-    public static final String ezDzCv6 = "مشهد 3D";
-    public static final String ul9uLJUM = "المشهد";
-    public static final String l844Z = "دمج في مشهد 3D";
-    public static final String UgSSdblux = "إخراج من المشهد";
-    public static final String HFMOOd6dn = "الكائنات";
-    public static final String pCMOplmOO = "البيئة";
-    public static final String ADIKda = "الحركة";
-    public static final String AAWjF6fH = "هذا المشهد فارغ. أضف كائنًا 3D أو إضاءة أو كائنًا فارغًا من الأسفل.";
-    public static final String QVd7WzeM = "إضافة إلى المشهد";
-    public static final String ETXmI = "ادخل المشهد";
-    public static final String yzolvGg = "دخول";
-    public static final String LyrUgTu = "تم";
-    public static final String wZgCypW = "تحريك";
-    public static final String K9OlLG = "تدوير";
-    public static final String VqSO4Lt = "الكاميرا";
-    public static final String qLct9R1Ik = "إعادة العرض";
-    public static final String rj2oTU = "مختبر المشهد";
-    public static final String rGxYDgGQl = "عرض حر";
-    public static final String O6GpiiET = "اضغط على كائن لتحديده · اسحب الشاشة للدوران · بإصبعين للتحريك والتكبير";
-    public static final String v1apS = "تم إنشاء مشهد 3D";
-    public static final String LjzdkTaiR = "لا يدخل المشهد إلا كائنات 3D والإضاءات والكائنات الفارغة.";
-    public static final String kYyJL6z = "حدد كائنات 3D أو إضاءات أو كائنات فارغة أولًا.";
-    public static final String u7AVZt5 = "لا يمكن أن يحتوي المشهد على مجموعات. أنشئ المجموعة خارج المشهد.";
-    public static final String nccOKIk2y = "ظلال مشتركة";
-    public static final String efpUr = "الأرضية";
-    public static final String wG8XtF = "الضباب";
-    public static final String YjE2wtb2 = "التوهج";
-    public static final String wDcZsq = "وهج العدسة";
-    public static final String JDp16 = "استقبال الظلال";
-    public static final String rDKpR1 = "تنطبق الأرضية والضباب والتوهج ووهج العدسة على المشهد كله. الصفوف التي بها معيّن تقبل الإطارات المفتاحية.";
-    public static final String lfEweIeJ = "داخل مشهد 3D لا تنطبق التأثيرات 2D والأقنعة والمزج وضبابية الحركة على كل كائن وحده. ضعها على طبقة المشهد.";
-    public static final String j8bBm6Bc = "أضف كائنًا إلى المشهد أولًا.";
-    public static final String Nz1TwXGk = "انقر على كائن في تبويب الكائنات لتحريك كائن آخر. يمكن تعديل الإطارات المفتاحية في الخط الزمني.";
-    public static final String IexGxNR = "تحويل إلى 3D";
-    public static final String BeCsUfuE = "الشكل";
-    public static final String jFnKp = "ليس لهذا الشكل تعبئة مغلقة أو خط محيط مرئي لتحويله إلى مجسم.";
-    public static final String HyZdy = "يتجاوز المحيط 50,000 نقطة. بسّط الشكل أولًا.";
-    public static final String DeqBrqJkz = "لقطة ثابتة من المصدر 2D. لا تغيّر تعديلات المصدر اللاحقة هذا الكائن.";
-    public static final String nxY6Wnl = "تتبّع المصدر 2D";
-    public static final String vnhhF08tq = "يتغيّر الشكل 3D مع حركة الطبقة 2D المخفية. أوقف الخيار لتثبيت هذا الشكل.";
-    public static final String udFZ2CUi = "حُذف المصدر 2D. تم الاحتفاظ بآخر شكل.";
-    public static final String NypfFTf = "تعديل الشكل 2D";
-    public static final String w1oFEcp8 = "العودة إلى 3D";
-    public static final String UhKhm3qDn = "الصورة";
-    public static final String EdgpIq = "حد الحافة";
-    public static final String ABtCvv = "اتباع الشفافية يقصّ الكائن 3D على امتداد المناطق الشفافة في الصورة (الشعارات والملصقات والقصاصات). البطاقة السميكة تُبقي الصورة كاملة كلوح. النقش البارز يرفع الأجزاء الساطعة مثل عملة منقوشة.";
-    public static final String A05T2PMh = "لا يوجد في هذه الصورة ما هو معتم بما يكفي عند هذا الحد.";
-    public static final String VIhQS3 = "تعذّر تحويل هذه الصورة إلى 3D.";
-    public static final String Je7HgT = "جارٍ تحويل الصورة إلى 3D…";
-    public static final String nRQYckxJL = "قوة النقش";
-    public static final String vm8bbaTX = "النعومة";
-    public static final String QsFrG = "رفع الأجزاء الداكنة";
-    public static final String CaRhJh1 = "العظام والأوزان غير متاحة للصورة ذات النقش.";
-    public static final String rinpGNjq6 = "الوضعية";
-    public static final String oi1me3gJ = "إطار تلقائي";
-    public static final String tGbU5au = "اختر عظمة لتدويرها.";
-    public static final String M2b6zB = "الإطار السابق";
-    public static final String WfEYtijf = "الإطار التالي";
-    public static final String nATouEU = "البداية";
-    public static final String OR3ZV9Ue = "الوسط";
-    public static final String JYycKj = "اختر طبقة. تظهر خياراتها هنا وأدواتها على اليمين.";
-    public static final String RJNeFuOXC = "النهاية";
-    public static final String krCyMP = "جارٍ تحميل العظام…";
-    public static final String IlzY9q = "تعذّر تحميل العظام. أعد فتح تعديل 3D للمحاولة مجددًا.";
-    public static final String bZnQgG = "لا توجد عظام في هذا النموذج لتحريكها.";
-    public static final String ICM9sxe = "الرئيسية";
-    public static final String tbvUv = "الكل";
-    public static final String y5Wb1RRUB = "بحث في العظام";
-    public static final String vMWSEP5G = "لا توجد عظام مطابقة.";
-    public static final String K54fJgGL = "اختر عظمة من القائمة أو المس مفصلًا في منفذ العرض.";
-    public static final String fOimT = "توسيع العظمة";
-    public static final String Jtx7w0m = "طي العظمة";
-    public static final String rhcemTaC = "تصفير العظمة";
-    public static final String qKXwb9 = "إعادة ضبط الكل";
-    public static final String hnbcH = "انعكاس ←";
-    public static final String RB9Whqf = "جارٍ الانعكاس…";
-    public static final String Kw4VCW3 = "اختيار النظير";
-    public static final String NrZbcH = "تعذّر عكس هذه الوضعية.";
-    public static final String DVehOvVpO = "تم بلوغ حد العظام المحرّكة.";
-    public static final String KGq6Kc274 = "إنشاء هيكل";
-    public static final String hRCPsn = "تعديل الهيكل";
-    public static final String ZcicS = "إزالة الهيكل";
-    public static final String vw9q9qHLp = "إنهاء الهيكل";
-    public static final String OOSfM96gc = "جذر جديد";
-    public static final String ofb4fG = "التماثل";
-    public static final String Wfzx5PyIL = "المس النموذج لوضع مفصل داخله. المس مفصلًا لتحديده واسحبه لتحريكه. استخدم أمامي / يسار / أعلى لضبط العمق. اسحب المساحة الفارغة للدوران وقرّب بإصبعين للتكبير. أنهِ هذا الهيكل أو ألغِه قبل «تم».";
-    public static final String jaf6vzc1U = "تعذّر إنشاء هذا الهيكل. حاول مجددًا.";
-    public static final String s58UT5AXy = "ستُزال وضعيات العظام المحذوفة وإطاراتها الرئيسية وتعبيراتها. هل تريد المتابعة؟";
-    public static final String f8UnRI8 = "حتى 128 عظمة، بما فيها نظائر التماثل.";
-    public static final String UwABhz = "حرّك الهيكل اليدوي بالإطارات الرئيسية للعظام في قسم الهيكل.";
-    public static final String Iae6nVod2 = "ضوء";
-    public static final String jdqpC = "ضوء";
-    public static final String xBmcM = "النوع";
-    public static final String WAs82OgJ = "الشدة (%)";
-    public static final String mGCpGuKJ = "اللون";
-    public static final String kpJ6UDC = "زاوية المخروط";
-    public static final String pKfbhz1 = "تدرّج المخروط (%)";
-    public static final String SVzd8 = "التلاشي";
-    public static final String tDwmhV29 = "نصف القطر (px)";
-    public static final String MknLd6D = "يلقي ظلالًا";
-    public static final String GzHHoVv = "عتمة الظل (%)";
-    public static final String VyNX2 = "نعومة الظل (%)";
-    public static final String eqTAAq9U7 = "يضيء نماذج 3D والنصوص 3D والأشكال 3D فقط. لا تُضاء الصور ومقاطع الفيديو والطبقات 2D.";
-    public static final String yAWRFT8N = "الضوء المحيطي بلا موضع أو اتجاه: يُنير كل كائن 3D يصل إليه بالتساوي.";
-    public static final String i7GiwZz = "تؤثر الأضواء في نماذج 3D والنصوص 3D والأشكال 3D فقط.";
-    public static final String VlVBNV4cW = "تحريك الضوء";
-    public static final String ChGta = "توجيه الضوء";
-    public static final String eV98xC0 = "استخدام أضواء المشهد";
-    public static final String Dvw0y = "الانسداد المحيطي";
-    public static final String mEMVIKn1G = "قوة الانسداد";
-    public static final String f14kZkD = "نصف قطر الانسداد (px)";
-    public static final String veVFw0SX = "يُعتّم الطيّات والزوايا الداخلية ومواضع التماس بين الأجزاء. لا يُعتّم إلا الضوء المحيطي والمنعكس.";
-    public static final String PnSrZ3uQZ = "يستخدم هذا الكائن أضواءه الخاصة أدناه، لا أضواء المشهد.";
-    public static final String x54gS = "لا توجد طبقة ضوء تصل إلى هذا الكائن، لذا يستخدم أضواءه الخاصة أدناه.";
-    public static final String soZGydHlB = "العظام";
-    public static final String JN3AEsbZ = "تعديل الأوزان";
-    public static final String Rp8Yo = "المدى";
-    public static final String NUNRJ = "الليونة";
-    public static final String xiLTFQbO = "تنعيم";
-    public static final String R1vdR7EM7 = "المدى يحدد مدى سحب هذه العظمة، والليونة مدى نعومة تلاشيها. الأحمر = قوي، الأزرق = لا شيء. المس مفصلًا لاختيار عظمة أخرى.";
-    public static final String iOwM6EM = "المس جزءًا من النموذج ليتبع هذه العظمة بالكامل.";
-    public static final String uvZhFkX = "حجم الفرشاة";
-    public static final String gXH4ys8L = "القوة";
-    public static final String ubMtR = "ارسم بإصبع واحد: تظهر الحلقة فوق إصبعك. إصبعان يحرّكان العرض.";
-    public static final String pyd8GKq = "تعذّر تحديث الأوزان. حاول مجددًا.";
-    public static final String OJjKHmD = "التشكيلات";
-    public static final String UJwlhs = "مستخدمة";
-    public static final String oths3 = "بحث في التشكيلات";
-    public static final String ElQwYHj = "لا توجد تشكيلات مطابقة.";
-    public static final String YOD5Gbn6z = "اختر تشكيلة من القائمة.";
-    public static final String HumColm = "الوزن";
-    public static final String LFT4GofUr = "إضافة إلى المقطع";
-    public static final String sUIDbO = "يحرّكها المقطع";
-    public static final String XONlhL95 = "تصفير التشكيلة";
-    public static final String jtb1B = "إعادة ضبط كل التشكيلات";
-    public static final String ArC5gVS = "تم بلوغ حد التشكيلات المعدّلة.";
-    public static final String cjTGaAf = "تتحرك 8 تشكيلات كحد أقصى في آن واحد، وتُستخدم الأقوى.";
-    public static final String vgWUZteRi = "التشكيلات تغييرات في الشكل مخزّنة في النموذج، مثل ابتسامة أو رمشة. تُضاف الإطارات الرئيسية إلى المخطط الزمني للمحرر عند مؤشر التشغيل.";
-    public static final String oJkJtN = "استبدال الوسائط غير مدعوم لنماذج 3D.";
-    public static final String LJVHr = "نص 3D";
-    public static final String fZaKR2H = "حركة النص 3D";
-    public static final String czBZ9f = "إعادة تسمية المحرّك";
-    public static final String YaynioL8 = "صورة تعكسها الأسطح الواقعية بدل الاستوديو المدمج. يظهر أثرها أكثر على المعدن.";
-    public static final String jiev3 = "اختيار صورة";
-    public static final String v0e67C = "استبدال الصورة";
-    public static final String xTazqb = "إزالة";
-    public static final String VDagiOUD = "جارٍ التحميل…";
-    public static final String Q4CvWU = "تعذّر استخدام هذه الصورة.";
-    public static final String ojng3 = "تُستخدم كصورة بانورامية 360° (صورة 2:1).";
-    public static final String pEOZpdvmo = "تُستخدم كصورة عادية، تنعكس حول النموذج.";
-    public static final String owLafKR = "جعل النموذج كله معدنًا";
+    public static final String ezDzCv6 = "ﾙ・ｴﾙ・ｯ 3D";
+    public static final String ul9uLJUM = "ﾘｧﾙ・・ｴﾙ・ｯ";
+    public static final String l844Z = "ﾘｯﾙ・ｬ ﾙ・・ﾙ・ｴﾙ・ｯ 3D";
+    public static final String UgSSdblux = "ﾘ･ﾘｮﾘｱﾘｧﾘｬ ﾙ・・ﾘｧﾙ・・ｴﾙ・ｯ";
+    public static final String HFMOOd6dn = "ﾘｧﾙ・・ｧﾘｦﾙ・ｧﾘｪ";
+    public static final String pCMOplmOO = "ﾘｧﾙ・ｨﾙ韓ｦﾘｩ";
+    public static final String ADIKda = "ﾘｧﾙ・ｭﾘｱﾙ・ｩ";
+    public static final String AAWjF6fH = "ﾙ・ｰﾘｧ ﾘｧﾙ・・ｴﾙ・ｯ ﾙ・ｧﾘｱﾘｺ. ﾘ｣ﾘｶﾙ・ﾙ・ｧﾘｦﾙ・筋ｧ 3D ﾘ｣ﾙ・ﾘ･ﾘｶﾘｧﾘ｡ﾘｩ ﾘ｣ﾙ・ﾙ・ｧﾘｦﾙ・筋ｧ ﾙ・ｧﾘｱﾘｺﾙ筋ｧ ﾙ・・ﾘｧﾙ・｣ﾘｳﾙ・・";
+    public static final String QVd7WzeM = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘ･ﾙ・・ﾘｧﾙ・・ｴﾙ・ｯ";
+    public static final String ETXmI = "ﾘｧﾘｯﾘｮﾙ・ﾘｧﾙ・・ｴﾙ・ｯ";
+    public static final String yzolvGg = "ﾘｯﾘｮﾙ異・;
+    public static final String LyrUgTu = "ﾘｪﾙ・;
+    public static final String wZgCypW = "ﾘｪﾘｭﾘｱﾙ館・;
+    public static final String K9OlLG = "ﾘｪﾘｯﾙ異韓ｱ";
+    public static final String VqSO4Lt = "ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ";
+    public static final String qLct9R1Ik = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｧﾙ・ｹﾘｱﾘｶ";
+    public static final String rj2oTU = "ﾙ・ｮﾘｪﾘｨﾘｱ ﾘｧﾙ・・ｴﾙ・ｯ";
+    public static final String rGxYDgGQl = "ﾘｹﾘｱﾘｶ ﾘｭﾘｱ";
+    public static final String O6GpiiET = "ﾘｧﾘｶﾘｺﾘｷ ﾘｹﾙ・・ﾙ・ｧﾘｦﾙ・ﾙ・ｪﾘｭﾘｯﾙ韓ｯﾙ・ﾂｷ ﾘｧﾘｳﾘｭﾘｨ ﾘｧﾙ・ｴﾘｧﾘｴﾘｩ ﾙ・・ｯﾙ畏ｱﾘｧﾙ・ﾂｷ ﾘｨﾘ･ﾘｵﾘｨﾘｹﾙ館・ﾙ・・ｪﾘｭﾘｱﾙ館・ﾙ畏ｧﾙ・ｪﾙ・ｨﾙ韓ｱ";
+    public static final String v1apS = "ﾘｪﾙ・ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾙ・ｴﾙ・ｯ 3D";
+    public static final String LjzdkTaiR = "ﾙ・ｧ ﾙ韓ｯﾘｮﾙ・ﾘｧﾙ・・ｴﾙ・ｯ ﾘ･ﾙ・ｧ ﾙ・ｧﾘｦﾙ・ｧﾘｪ 3D ﾙ畏ｧﾙ・･ﾘｶﾘｧﾘ｡ﾘｧﾘｪ ﾙ畏ｧﾙ・・ｧﾘｦﾙ・ｧﾘｪ ﾘｧﾙ・・ｧﾘｱﾘｺﾘｩ.";
+    public static final String kYyJL6z = "ﾘｭﾘｯﾘｯ ﾙ・ｧﾘｦﾙ・ｧﾘｪ 3D ﾘ｣ﾙ・ﾘ･ﾘｶﾘｧﾘ｡ﾘｧﾘｪ ﾘ｣ﾙ・ﾙ・ｧﾘｦﾙ・ｧﾘｪ ﾙ・ｧﾘｱﾘｺﾘｩ ﾘ｣ﾙ異・筋ｧ.";
+    public static final String u7AVZt5 = "ﾙ・ｧ ﾙ館・・・ﾘ｣ﾙ・ﾙ韓ｭﾘｪﾙ異・ﾘｧﾙ・・ｴﾙ・ｯ ﾘｹﾙ・・ﾙ・ｬﾙ・畏ｹﾘｧﾘｪ. ﾘ｣ﾙ・ｴﾘｦ ﾘｧﾙ・・ｬﾙ・畏ｹﾘｩ ﾘｮﾘｧﾘｱﾘｬ ﾘｧﾙ・・ｴﾙ・ｯ.";
+    public static final String nccOKIk2y = "ﾘｸﾙ・ｧﾙ・ﾙ・ｴﾘｪﾘｱﾙ・ｩ";
+    public static final String efpUr = "ﾘｧﾙ・｣ﾘｱﾘｶﾙ韓ｩ";
+    public static final String wG8XtF = "ﾘｧﾙ・ｶﾘｨﾘｧﾘｨ";
+    public static final String YjE2wtb2 = "ﾘｧﾙ・ｪﾙ異・ｬ";
+    public static final String wDcZsq = "ﾙ異・ｬ ﾘｧﾙ・ｹﾘｯﾘｳﾘｩ";
+    public static final String JDp16 = "ﾘｧﾘｳﾘｪﾙぺｨﾘｧﾙ・ﾘｧﾙ・ｸﾙ・ｧﾙ・;
+    public static final String rDKpR1 = "ﾘｪﾙ・ｷﾘｨﾙ・ﾘｧﾙ・｣ﾘｱﾘｶﾙ韓ｩ ﾙ畏ｧﾙ・ｶﾘｨﾘｧﾘｨ ﾙ畏ｧﾙ・ｪﾙ異・ｬ ﾙ異異・ｬ ﾘｧﾙ・ｹﾘｯﾘｳﾘｩ ﾘｹﾙ・・ﾘｧﾙ・・ｴﾙ・ｯ ﾙ・・・ ﾘｧﾙ・ｵﾙ・異・ﾘｧﾙ・ｪﾙ・ﾘｨﾙ・ｧ ﾙ・ｹﾙ館胎・ﾘｪﾙぺｨﾙ・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・・ｪﾘｧﾘｭﾙ韓ｩ.";
+    public static final String lfEweIeJ = "ﾘｯﾘｧﾘｮﾙ・ﾙ・ｴﾙ・ｯ 3D ﾙ・ｧ ﾘｪﾙ・ｷﾘｨﾙ・ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ 2D ﾙ畏ｧﾙ・｣ﾙほ・ｹﾘｩ ﾙ畏ｧﾙ・・ｲﾘｬ ﾙ畏ｶﾘｨﾘｧﾘｨﾙ韓ｩ ﾘｧﾙ・ｭﾘｱﾙ・ｩ ﾘｹﾙ・・ﾙ・・ﾙ・ｧﾘｦﾙ・ﾙ畏ｭﾘｯﾙ・ ﾘｶﾘｹﾙ・ｧ ﾘｹﾙ・・ﾘｷﾘｨﾙぺｩ ﾘｧﾙ・・ｴﾙ・ｯ.";
+    public static final String j8bBm6Bc = "ﾘ｣ﾘｶﾙ・ﾙ・ｧﾘｦﾙ・筋ｧ ﾘ･ﾙ・・ﾘｧﾙ・・ｴﾙ・ｯ ﾘ｣ﾙ異・筋ｧ.";
+    public static final String Nz1TwXGk = "ﾘｧﾙ・ぺｱ ﾘｹﾙ・・ﾙ・ｧﾘｦﾙ・ﾙ・・ﾘｪﾘｨﾙ異韓ｨ ﾘｧﾙ・・ｧﾘｦﾙ・ｧﾘｪ ﾙ・ｪﾘｭﾘｱﾙ館・ﾙ・ｧﾘｦﾙ・ﾘ｢ﾘｮﾘｱ. ﾙ館・・・ﾘｪﾘｹﾘｯﾙ館・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・・ｪﾘｧﾘｭﾙ韓ｩ ﾙ・・ﾘｧﾙ・ｮﾘｷ ﾘｧﾙ・ｲﾙ・・・";
+    public static final String IexGxNR = "ﾘｪﾘｭﾙ異館・ﾘ･ﾙ・・3D";
+    public static final String BeCsUfuE = "ﾘｧﾙ・ｴﾙ・・;
+    public static final String jFnKp = "ﾙ・韓ｳ ﾙ・・ｰﾘｧ ﾘｧﾙ・ｴﾙ・・ﾘｪﾘｹﾘｨﾘｦﾘｩ ﾙ・ｺﾙ・ぺｩ ﾘ｣ﾙ・ﾘｮﾘｷ ﾙ・ｭﾙ韓ｷ ﾙ・ｱﾘｦﾙ・ﾙ・ｪﾘｭﾙ異館・・ﾘ･ﾙ・・ﾙ・ｬﾘｳﾙ・";
+    public static final String HyZdy = "ﾙ韓ｪﾘｬﾘｧﾙ畏ｲ ﾘｧﾙ・・ｭﾙ韓ｷ 50,000 ﾙ・ぺｷﾘｩ. ﾘｨﾘｳﾙ滞ｷ ﾘｧﾙ・ｴﾙ・・ﾘ｣ﾙ異・筋ｧ.";
+    public static final String DeqBrqJkz = "ﾙ・ぺｷﾘｩ ﾘｫﾘｧﾘｨﾘｪﾘｩ ﾙ・・ﾘｧﾙ・・ｵﾘｯﾘｱ 2D. ﾙ・ｧ ﾘｪﾘｺﾙ館滞ｱ ﾘｪﾘｹﾘｯﾙ館・ｧﾘｪ ﾘｧﾙ・・ｵﾘｯﾘｱ ﾘｧﾙ・・ｧﾘｭﾙぺｩ ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｦﾙ・";
+    public static final String nxY6Wnl = "ﾘｪﾘｪﾘｨﾙ滞ｹ ﾘｧﾙ・・ｵﾘｯﾘｱ 2D";
+    public static final String vnhhF08tq = "ﾙ韓ｪﾘｺﾙ館滞ｱ ﾘｧﾙ・ｴﾙ・・3D ﾙ・ｹ ﾘｭﾘｱﾙ・ｩ ﾘｧﾙ・ｷﾘｨﾙぺｩ 2D ﾘｧﾙ・・ｮﾙ・韓ｩ. ﾘ｣ﾙ異ほ・ﾘｧﾙ・ｮﾙ韓ｧﾘｱ ﾙ・ｪﾘｫﾘｨﾙ韓ｪ ﾙ・ｰﾘｧ ﾘｧﾙ・ｴﾙ・・";
+    public static final String udFZ2CUi = "ﾘｭﾙ証ｰﾙ・ﾘｧﾙ・・ｵﾘｯﾘｱ 2D. ﾘｪﾙ・ﾘｧﾙ・ｧﾘｭﾘｪﾙ・ｧﾘｸ ﾘｨﾘ｢ﾘｮﾘｱ ﾘｴﾙ・・";
+    public static final String NypfFTf = "ﾘｪﾘｹﾘｯﾙ館・ﾘｧﾙ・ｴﾙ・・2D";
+    public static final String w1oFEcp8 = "ﾘｧﾙ・ｹﾙ畏ｯﾘｩ ﾘ･ﾙ・・3D";
+    public static final String UhKhm3qDn = "ﾘｧﾙ・ｵﾙ畏ｱﾘｩ";
+    public static final String EdgpIq = "ﾘｭﾘｯ ﾘｧﾙ・ｭﾘｧﾙ・ｩ";
+    public static final String ABtCvv = "ﾘｧﾘｪﾘｨﾘｧﾘｹ ﾘｧﾙ・ｴﾙ・ｧﾙ・韓ｩ ﾙ館ぺｵﾙ・ﾘｧﾙ・・ｧﾘｦﾙ・3D ﾘｹﾙ・・ﾘｧﾙ・ｪﾘｯﾘｧﾘｯ ﾘｧﾙ・・・ｧﾘｷﾙ・ﾘｧﾙ・ｴﾙ・ｧﾙ・ｩ ﾙ・・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ (ﾘｧﾙ・ｴﾘｹﾘｧﾘｱﾘｧﾘｪ ﾙ畏ｧﾙ・・・ｵﾙぺｧﾘｪ ﾙ畏ｧﾙ・ぺｵﾘｧﾘｵﾘｧﾘｪ). ﾘｧﾙ・ｨﾘｷﾘｧﾙぺｩ ﾘｧﾙ・ｳﾙ・館・ｩ ﾘｪﾙ証ｨﾙほ・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ ﾙ・ｧﾙ・・ｩ ﾙ・・畏ｭ. ﾘｧﾙ・・ぺｴ ﾘｧﾙ・ｨﾘｧﾘｱﾘｲ ﾙ韓ｱﾙ・ｹ ﾘｧﾙ・｣ﾘｬﾘｲﾘｧﾘ｡ ﾘｧﾙ・ｳﾘｧﾘｷﾘｹﾘｩ ﾙ・ｫﾙ・ﾘｹﾙ・・ｩ ﾙ・・ほ畏ｴﾘｩ.";
+    public static final String A05T2PMh = "ﾙ・ｧ ﾙ館畏ｬﾘｯ ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ ﾙ・ｧ ﾙ・・ﾙ・ｹﾘｪﾙ・ﾘｨﾙ・ｧ ﾙ館・・・ﾘｹﾙ・ｯ ﾙ・ｰﾘｧ ﾘｧﾙ・ｭﾘｯ.";
+    public static final String VIhQS3 = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｪﾘｭﾙ異館・ﾙ・ｰﾙ・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ ﾘ･ﾙ・・3D.";
+    public static final String Je7HgT = "ﾘｬﾘｧﾘｱﾙ・ﾘｪﾘｭﾙ異館・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ ﾘ･ﾙ・・3D窶ｦ";
+    public static final String nRQYckxJL = "ﾙほ畏ｩ ﾘｧﾙ・・ぺｴ";
+    public static final String vm8bbaTX = "ﾘｧﾙ・・ｹﾙ異・ｩ";
+    public static final String QsFrG = "ﾘｱﾙ・ｹ ﾘｧﾙ・｣ﾘｬﾘｲﾘｧﾘ｡ ﾘｧﾙ・ｯﾘｧﾙ・・ｩ";
+    public static final String CaRhJh1 = "ﾘｧﾙ・ｹﾘｸﾘｧﾙ・ﾙ畏ｧﾙ・｣ﾙ畏ｲﾘｧﾙ・ﾘｺﾙ韓ｱ ﾙ・ｪﾘｧﾘｭﾘｩ ﾙ・・ｵﾙ畏ｱﾘｩ ﾘｰﾘｧﾘｪ ﾘｧﾙ・・ぺｴ.";
+    public static final String rinpGNjq6 = "ﾘｧﾙ・畏ｶﾘｹﾙ韓ｩ";
+    public static final String oi1me3gJ = "ﾘ･ﾘｷﾘｧﾘｱ ﾘｪﾙ・ぺｧﾘｦﾙ・;
+    public static final String tGbU5au = "ﾘｧﾘｮﾘｪﾘｱ ﾘｹﾘｸﾙ・ｩ ﾙ・ｪﾘｯﾙ異韓ｱﾙ・ｧ.";
+    public static final String M2b6zB = "ﾘｧﾙ・･ﾘｷﾘｧﾘｱ ﾘｧﾙ・ｳﾘｧﾘｨﾙ・;
+    public static final String WfEYtijf = "ﾘｧﾙ・･ﾘｷﾘｧﾘｱ ﾘｧﾙ・ｪﾘｧﾙ・・;
+    public static final String nATouEU = "ﾘｧﾙ・ｨﾘｯﾘｧﾙ韓ｩ";
+    public static final String OR3ZV9Ue = "ﾘｧﾙ・畏ｳﾘｷ";
+    public static final String JYycKj = "ﾘｧﾘｮﾘｪﾘｱ ﾘｷﾘｨﾙぺｩ. ﾘｪﾘｸﾙ・ｱ ﾘｮﾙ韓ｧﾘｱﾘｧﾘｪﾙ・ｧ ﾙ・・ｧ ﾙ畏｣ﾘｯﾙ畏ｧﾘｪﾙ・ｧ ﾘｹﾙ・・ﾘｧﾙ・館・館・";
+    public static final String RJNeFuOXC = "ﾘｧﾙ・・・ｧﾙ韓ｩ";
+    public static final String krCyMP = "ﾘｬﾘｧﾘｱﾙ・ﾘｪﾘｭﾙ・館・ﾘｧﾙ・ｹﾘｸﾘｧﾙ・ｦ";
+    public static final String IlzY9q = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｪﾘｭﾙ・館・ﾘｧﾙ・ｹﾘｸﾘｧﾙ・ ﾘ｣ﾘｹﾘｯ ﾙ・ｪﾘｭ ﾘｪﾘｹﾘｯﾙ館・3D ﾙ・・・ｭﾘｧﾙ異・ｩ ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String bZnQgG = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｹﾘｸﾘｧﾙ・ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・ｪﾘｭﾘｱﾙ館・・ｧ.";
+    public static final String ICM9sxe = "ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ";
+    public static final String tbvUv = "ﾘｧﾙ・・・;
+    public static final String y5Wb1RRUB = "ﾘｨﾘｭﾘｫ ﾙ・・ﾘｧﾙ・ｹﾘｸﾘｧﾙ・;
+    public static final String vMWSEP5G = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｹﾘｸﾘｧﾙ・ﾙ・ｷﾘｧﾘｨﾙぺｩ.";
+    public static final String K54fJgGL = "ﾘｧﾘｮﾘｪﾘｱ ﾘｹﾘｸﾙ・ｩ ﾙ・・ﾘｧﾙ・ぺｧﾘｦﾙ・ｩ ﾘ｣ﾙ・ﾘｧﾙ・・ｳ ﾙ・・ｵﾙ・筋ｧ ﾙ・・ﾙ・・・ｰ ﾘｧﾙ・ｹﾘｱﾘｶ.";
+    public static final String fOimT = "ﾘｪﾙ畏ｳﾙ韓ｹ ﾘｧﾙ・ｹﾘｸﾙ・ｩ";
+    public static final String Jtx7w0m = "ﾘｷﾙ・ﾘｧﾙ・ｹﾘｸﾙ・ｩ";
+    public static final String rhcemTaC = "ﾘｪﾘｵﾙ・韓ｱ ﾘｧﾙ・ｹﾘｸﾙ・ｩ";
+    public static final String qKXwb9 = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｶﾘｨﾘｷ ﾘｧﾙ・・・;
+    public static final String hnbcH = "ﾘｧﾙ・ｹﾙ・ｧﾘｳ 竊・;
+    public static final String RB9Whqf = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｧﾙ・ｹﾙ・ｧﾘｳ窶ｦ";
+    public static final String Kw4VCW3 = "ﾘｧﾘｮﾘｪﾙ韓ｧﾘｱ ﾘｧﾙ・・ｸﾙ韓ｱ";
+    public static final String NrZbcH = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｹﾙ・ｳ ﾙ・ｰﾙ・ﾘｧﾙ・畏ｶﾘｹﾙ韓ｩ.";
+    public static final String DVehOvVpO = "ﾘｪﾙ・ﾘｨﾙ・畏ｺ ﾘｭﾘｯ ﾘｧﾙ・ｹﾘｸﾘｧﾙ・ﾘｧﾙ・・ｭﾘｱﾙ胎・ｩ.";
+    public static final String KGq6Kc274 = "ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾙ・館・・;
+    public static final String hRCPsn = "ﾘｪﾘｹﾘｯﾙ館・ﾘｧﾙ・・館・・;
+    public static final String ZcicS = "ﾘ･ﾘｲﾘｧﾙ・ｩ ﾘｧﾙ・・館・・;
+    public static final String vw9q9qHLp = "ﾘ･ﾙ・・ｧﾘ｡ ﾘｧﾙ・・館・・;
+    public static final String OOSfM96gc = "ﾘｬﾘｰﾘｱ ﾘｬﾘｯﾙ韓ｯ";
+    public static final String ofb4fG = "ﾘｧﾙ・ｪﾙ・ｧﾘｫﾙ・;
+    public static final String Wfzx5PyIL = "ﾘｧﾙ・・ｳ ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・畏ｶﾘｹ ﾙ・・ｵﾙ・ﾘｯﾘｧﾘｮﾙ・・ ﾘｧﾙ・・ｳ ﾙ・・ｵﾙ・筋ｧ ﾙ・ｪﾘｭﾘｯﾙ韓ｯﾙ・ﾙ畏ｧﾘｳﾘｭﾘｨﾙ・ﾙ・ｪﾘｭﾘｱﾙ館・・ ﾘｧﾘｳﾘｪﾘｮﾘｯﾙ・ﾘ｣ﾙ・ｧﾙ・・/ ﾙ韓ｳﾘｧﾘｱ / ﾘ｣ﾘｹﾙ・・ﾙ・ｶﾘｨﾘｷ ﾘｧﾙ・ｹﾙ・・ ﾘｧﾘｳﾘｭﾘｨ ﾘｧﾙ・・ｳﾘｧﾘｭﾘｩ ﾘｧﾙ・・ｧﾘｱﾘｺﾘｩ ﾙ・・ｯﾙ畏ｱﾘｧﾙ・ﾙ異ぺｱﾙ滞ｨ ﾘｨﾘ･ﾘｵﾘｨﾘｹﾙ館・ﾙ・・ｪﾙ・ｨﾙ韓ｱ. ﾘ｣ﾙ・・・ﾙ・ｰﾘｧ ﾘｧﾙ・・館・・ﾘ｣ﾙ・ﾘ｣ﾙ・ｺﾙ拙・ﾙぺｨﾙ・ﾂｫﾘｪﾙ・ｻ.";
+    public static final String jaf6vzc1U = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾙ・ｰﾘｧ ﾘｧﾙ・・館・・ ﾘｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String s58UT5AXy = "ﾘｳﾘｪﾙ証ｲﾘｧﾙ・ﾙ畏ｶﾘｹﾙ韓ｧﾘｪ ﾘｧﾙ・ｹﾘｸﾘｧﾙ・ﾘｧﾙ・・ｭﾘｰﾙ異・ｩ ﾙ畏･ﾘｷﾘｧﾘｱﾘｧﾘｪﾙ・ｧ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ ﾙ畏ｪﾘｹﾘｨﾙ韓ｱﾘｧﾘｪﾙ・ｧ. ﾙ・・ﾘｪﾘｱﾙ韓ｯ ﾘｧﾙ・・ｪﾘｧﾘｨﾘｹﾘｩﾘ・;
+    public static final String f8UnRI8 = "ﾘｭﾘｪﾙ・128 ﾘｹﾘｸﾙ・ｩﾘ・ﾘｨﾙ・ｧ ﾙ・館・ｧ ﾙ・ｸﾘｧﾘｦﾘｱ ﾘｧﾙ・ｪﾙ・ｧﾘｫﾙ・";
+    public static final String UwABhz = "ﾘｭﾘｱﾙ胎・ﾘｧﾙ・・館・・ﾘｧﾙ・韓ｯﾙ異・ﾘｨﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ ﾙ・・ｹﾘｸﾘｧﾙ・ﾙ・・ﾙぺｳﾙ・ﾘｧﾙ・・館・・";
+    public static final String Iae6nVod2 = "ﾘｶﾙ畏｡";
+    public static final String jdqpC = "ﾘｶﾙ畏｡";
+    public static final String xBmcM = "ﾘｧﾙ・・畏ｹ";
+    public static final String WAs82OgJ = "ﾘｧﾙ・ｴﾘｯﾘｩ (%)";
+    public static final String mGCpGuKJ = "ﾘｧﾙ・・異・;
+    public static final String kpJ6UDC = "ﾘｲﾘｧﾙ異韓ｩ ﾘｧﾙ・・ｮﾘｱﾙ畏ｷ";
+    public static final String pKfbhz1 = "ﾘｪﾘｯﾘｱﾙ滞ｬ ﾘｧﾙ・・ｮﾘｱﾙ畏ｷ (%)";
+    public static final String SVzd8 = "ﾘｧﾙ・ｪﾙ・ｧﾘｴﾙ・;
+    public static final String tDwmhV29 = "ﾙ・ｵﾙ・ﾘｧﾙ・ぺｷﾘｱ (px)";
+    public static final String MknLd6D = "ﾙ館・ほ・ﾘｸﾙ・ｧﾙ・筋ｧ";
+    public static final String GzHHoVv = "ﾘｹﾘｪﾙ・ｩ ﾘｧﾙ・ｸﾙ・(%)";
+    public static final String VyNX2 = "ﾙ・ｹﾙ異・ｩ ﾘｧﾙ・ｸﾙ・(%)";
+    public static final String eqTAAq9U7 = "ﾙ韓ｶﾙ韓｡ ﾙ・・ｧﾘｰﾘｬ 3D ﾙ畏ｧﾙ・・ｵﾙ畏ｵ 3D ﾙ畏ｧﾙ・｣ﾘｴﾙ・ｧﾙ・3D ﾙ・ぺｷ. ﾙ・ｧ ﾘｪﾙ証ｶﾘｧﾘ｡ ﾘｧﾙ・ｵﾙ畏ｱ ﾙ異・ぺｧﾘｷﾘｹ ﾘｧﾙ・・韓ｯﾙ館・ﾙ畏ｧﾙ・ｷﾘｨﾙぺｧﾘｪ 2D.";
+    public static final String yAWRFT8N = "ﾘｧﾙ・ｶﾙ畏｡ ﾘｧﾙ・・ｭﾙ韓ｷﾙ・ﾘｨﾙ・ｧ ﾙ・畏ｶﾘｹ ﾘ｣ﾙ・ﾘｧﾘｪﾘｬﾘｧﾙ・ ﾙ館詔・韓ｱ ﾙ・・ﾙ・ｧﾘｦﾙ・3D ﾙ韓ｵﾙ・ﾘ･ﾙ・館・ﾘｨﾘｧﾙ・ｪﾘｳﾘｧﾙ異・";
+    public static final String i7GiwZz = "ﾘｪﾘ､ﾘｫﾘｱ ﾘｧﾙ・｣ﾘｶﾙ畏ｧﾘ｡ ﾙ・・ﾙ・・ｧﾘｰﾘｬ 3D ﾙ畏ｧﾙ・・ｵﾙ畏ｵ 3D ﾙ畏ｧﾙ・｣ﾘｴﾙ・ｧﾙ・3D ﾙ・ぺｷ.";
+    public static final String VlVBNV4cW = "ﾘｪﾘｭﾘｱﾙ館・ﾘｧﾙ・ｶﾙ畏｡";
+    public static final String ChGta = "ﾘｪﾙ畏ｬﾙ館・ﾘｧﾙ・ｶﾙ畏｡";
+    public static final String eV98xC0 = "ﾘｧﾘｳﾘｪﾘｮﾘｯﾘｧﾙ・ﾘ｣ﾘｶﾙ畏ｧﾘ｡ ﾘｧﾙ・・ｴﾙ・ｯ";
+    public static final String Dvw0y = "ﾘｧﾙ・ｧﾙ・ｳﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｭﾙ韓ｷﾙ・;
+    public static final String mEMVIKn1G = "ﾙほ畏ｩ ﾘｧﾙ・ｧﾙ・ｳﾘｯﾘｧﾘｯ";
+    public static final String f14kZkD = "ﾙ・ｵﾙ・ﾙぺｷﾘｱ ﾘｧﾙ・ｧﾙ・ｳﾘｯﾘｧﾘｯ (px)";
+    public static final String veVFw0SX = "ﾙ館証ｹﾘｪﾙ胎・ﾘｧﾙ・ｷﾙ館滞ｧﾘｪ ﾙ畏ｧﾙ・ｲﾙ畏ｧﾙ韓ｧ ﾘｧﾙ・ｯﾘｧﾘｮﾙ・韓ｩ ﾙ異・畏ｧﾘｶﾘｹ ﾘｧﾙ・ｪﾙ・ｧﾘｳ ﾘｨﾙ館・ﾘｧﾙ・｣ﾘｬﾘｲﾘｧﾘ｡. ﾙ・ｧ ﾙ館証ｹﾘｪﾙ胎・ﾘ･ﾙ・ｧ ﾘｧﾙ・ｶﾙ畏｡ ﾘｧﾙ・・ｭﾙ韓ｷﾙ・ﾙ畏ｧﾙ・・・ｹﾙ・ｳ.";
+    public static final String PnSrZ3uQZ = "ﾙ韓ｳﾘｪﾘｮﾘｯﾙ・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｦﾙ・ﾘ｣ﾘｶﾙ畏ｧﾘ｡ﾙ・ﾘｧﾙ・ｮﾘｧﾘｵﾘｩ ﾘ｣ﾘｯﾙ・ｧﾙ・・ﾙ・ｧ ﾘ｣ﾘｶﾙ畏ｧﾘ｡ ﾘｧﾙ・・ｴﾙ・ｯ.";
+    public static final String x54gS = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｷﾘｨﾙぺｩ ﾘｶﾙ畏｡ ﾘｪﾘｵﾙ・ﾘ･ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｦﾙ・・ﾙ・ｰﾘｧ ﾙ韓ｳﾘｪﾘｮﾘｯﾙ・ﾘ｣ﾘｶﾙ畏ｧﾘ｡ﾙ・ﾘｧﾙ・ｮﾘｧﾘｵﾘｩ ﾘ｣ﾘｯﾙ・ｧﾙ・";
+    public static final String soZGydHlB = "ﾘｧﾙ・ｹﾘｸﾘｧﾙ・;
+    public static final String JN3AEsbZ = "ﾘｪﾘｹﾘｯﾙ館・ﾘｧﾙ・｣ﾙ畏ｲﾘｧﾙ・;
+    public static final String Rp8Yo = "ﾘｧﾙ・・ｯﾙ・;
+    public static final String NUNRJ = "ﾘｧﾙ・・館異・ｩ";
+    public static final String xiLTFQbO = "ﾘｪﾙ・ｹﾙ館・;
+    public static final String R1vdR7EM7 = "ﾘｧﾙ・・ｯﾙ・ﾙ韓ｭﾘｯﾘｯ ﾙ・ｯﾙ・ﾘｳﾘｭﾘｨ ﾙ・ｰﾙ・ﾘｧﾙ・ｹﾘｸﾙ・ｩﾘ・ﾙ畏ｧﾙ・・館異・ｩ ﾙ・ｯﾙ・ﾙ・ｹﾙ異・ｩ ﾘｪﾙ・ｧﾘｴﾙ館・ｧ. ﾘｧﾙ・｣ﾘｭﾙ・ｱ = ﾙほ異韓・ﾘｧﾙ・｣ﾘｲﾘｱﾙ・= ﾙ・ｧ ﾘｴﾙ韓｡. ﾘｧﾙ・・ｳ ﾙ・・ｵﾙ・筋ｧ ﾙ・ｧﾘｮﾘｪﾙ韓ｧﾘｱ ﾘｹﾘｸﾙ・ｩ ﾘ｣ﾘｮﾘｱﾙ・";
+    public static final String iOwM6EM = "ﾘｧﾙ・・ｳ ﾘｬﾘｲﾘ｡ﾙ筋ｧ ﾙ・・ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・韓ｪﾘｨﾘｹ ﾙ・ｰﾙ・ﾘｧﾙ・ｹﾘｸﾙ・ｩ ﾘｨﾘｧﾙ・・ｧﾙ・・";
+    public static final String uvZhFkX = "ﾘｭﾘｬﾙ・ﾘｧﾙ・・ｱﾘｴﾘｧﾘｩ";
+    public static final String gXH4ys8L = "ﾘｧﾙ・ほ畏ｩ";
+    public static final String ubMtR = "ﾘｧﾘｱﾘｳﾙ・ﾘｨﾘ･ﾘｵﾘｨﾘｹ ﾙ畏ｧﾘｭﾘｯ: ﾘｪﾘｸﾙ・ｱ ﾘｧﾙ・ｭﾙ・ぺｩ ﾙ・異・ﾘ･ﾘｵﾘｨﾘｹﾙ・ ﾘ･ﾘｵﾘｨﾘｹﾘｧﾙ・ﾙ韓ｭﾘｱﾙ胎・ｧﾙ・ﾘｧﾙ・ｹﾘｱﾘｶ.";
+    public static final String pyd8GKq = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｪﾘｭﾘｯﾙ韓ｫ ﾘｧﾙ・｣ﾙ畏ｲﾘｧﾙ・ ﾘｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String OJjKHmD = "ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ";
+    public static final String UJwlhs = "ﾙ・ｳﾘｪﾘｮﾘｯﾙ・ｩ";
+    public static final String oths3 = "ﾘｨﾘｭﾘｫ ﾙ・・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ";
+    public static final String ElQwYHj = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｪﾘｴﾙ・館・ｧﾘｪ ﾙ・ｷﾘｧﾘｨﾙぺｩ.";
+    public static final String YOD5Gbn6z = "ﾘｧﾘｮﾘｪﾘｱ ﾘｪﾘｴﾙ・館・ｩ ﾙ・・ﾘｧﾙ・ぺｧﾘｦﾙ・ｩ.";
+    public static final String HumColm = "ﾘｧﾙ・畏ｲﾙ・;
+    public static final String LFT4GofUr = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘ･ﾙ・・ﾘｧﾙ・・ぺｷﾘｹ";
+    public static final String sUIDbO = "ﾙ韓ｭﾘｱﾙ胎・・ｧ ﾘｧﾙ・・ぺｷﾘｹ";
+    public static final String XONlhL95 = "ﾘｪﾘｵﾙ・韓ｱ ﾘｧﾙ・ｪﾘｴﾙ・館・ｩ";
+    public static final String jtb1B = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｶﾘｨﾘｷ ﾙ・・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ";
+    public static final String ArC5gVS = "ﾘｪﾙ・ﾘｨﾙ・畏ｺ ﾘｭﾘｯ ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ ﾘｧﾙ・・ｹﾘｯﾙ胎・ｩ.";
+    public static final String cjTGaAf = "ﾘｪﾘｪﾘｭﾘｱﾙ・8 ﾘｪﾘｴﾙ・館・ｧﾘｪ ﾙ・ｭﾘｯ ﾘ｣ﾙぺｵﾙ・ﾙ・・ﾘ｢ﾙ・ﾙ畏ｧﾘｭﾘｯﾘ・ﾙ畏ｪﾙ証ｳﾘｪﾘｮﾘｯﾙ・ﾘｧﾙ・｣ﾙほ異・";
+    public static final String vgWUZteRi = "ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ ﾘｪﾘｺﾙ館韓ｱﾘｧﾘｪ ﾙ・・ﾘｧﾙ・ｴﾙ・・ﾙ・ｮﾘｲﾙ胎・ｩ ﾙ・・ﾘｧﾙ・・・畏ｰﾘｬﾘ・ﾙ・ｫﾙ・ﾘｧﾘｨﾘｪﾘｳﾘｧﾙ・ｩ ﾘ｣ﾙ・ﾘｱﾙ・ｴﾘｩ. ﾘｪﾙ証ｶﾘｧﾙ・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ ﾘ･ﾙ・・ﾘｧﾙ・・ｮﾘｷﾘｷ ﾘｧﾙ・ｲﾙ・・・ﾙ・・・ｭﾘｱﾘｱ ﾘｹﾙ・ｯ ﾙ・､ﾘｴﾘｱ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・";
+    public static final String oJkJtN = "ﾘｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ ﾘｺﾙ韓ｱ ﾙ・ｯﾘｹﾙ異・ﾙ・・・ｧﾘｰﾘｬ 3D.";
+    public static final String LJVHr = "ﾙ・ｵ 3D";
+    public static final String fZaKR2H = "ﾘｭﾘｱﾙ・ｩ ﾘｧﾙ・・ｵ 3D";
+    public static final String czBZ9f = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｪﾘｳﾙ・韓ｩ ﾘｧﾙ・・ｭﾘｱﾙ胎・;
+    public static final String YaynioL8 = "ﾘｵﾙ畏ｱﾘｩ ﾘｪﾘｹﾙ・ｳﾙ・ｧ ﾘｧﾙ・｣ﾘｳﾘｷﾘｭ ﾘｧﾙ・畏ｧﾙぺｹﾙ韓ｩ ﾘｨﾘｯﾙ・ﾘｧﾙ・ｧﾘｳﾘｪﾙ畏ｯﾙ館・ﾘｧﾙ・・ｯﾙ・ｬ. ﾙ韓ｸﾙ・ｱ ﾘ｣ﾘｫﾘｱﾙ・ｧ ﾘ｣ﾙ・ｫﾘｱ ﾘｹﾙ・・ﾘｧﾙ・・ｹﾘｯﾙ・";
+    public static final String jiev3 = "ﾘｧﾘｮﾘｪﾙ韓ｧﾘｱ ﾘｵﾙ畏ｱﾘｩ";
+    public static final String v0e67C = "ﾘｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ";
+    public static final String xTazqb = "ﾘ･ﾘｲﾘｧﾙ・ｩ";
+    public static final String VDagiOUD = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｪﾘｭﾙ・館・ｦ";
+    public static final String Q4CvWU = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｧﾘｳﾘｪﾘｮﾘｯﾘｧﾙ・ﾙ・ｰﾙ・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ.";
+    public static final String ojng3 = "ﾘｪﾙ証ｳﾘｪﾘｮﾘｯﾙ・ﾙ・ｵﾙ畏ｱﾘｩ ﾘｨﾘｧﾙ・畏ｱﾘｧﾙ・韓ｩ 360ﾂｰ (ﾘｵﾙ畏ｱﾘｩ 2:1).";
+    public static final String pEOZpdvmo = "ﾘｪﾙ証ｳﾘｪﾘｮﾘｯﾙ・ﾙ・ｵﾙ畏ｱﾘｩ ﾘｹﾘｧﾘｯﾙ韓ｩﾘ・ﾘｪﾙ・ｹﾙ・ｳ ﾘｭﾙ異・ﾘｧﾙ・・・畏ｰﾘｬ.";
+    public static final String owLafKR = "ﾘｬﾘｹﾙ・ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・・・ﾙ・ｹﾘｯﾙ・筋ｧ";
     public static final String vzmVbI = "3D";
-    public static final String EaMcrDf = "استيراد نموذج";
-    public static final String jjkMY231E = "نص 3D";
-    public static final String rryIyb = "نص";
-    public static final String Zy8sLeM = "الافتراضي";
-    public static final String KZQH4xdDe = "عريض";
-    public static final String zPZt4ZDH = "مائل";
-    public static final String A18VK = "المحاذاة";
-    public static final String E9Jdjt = "الحَفر";
-    public static final String ISKYepzJ = "لا يوجد محيط لهذا النص. يبقى آخر نص مرئي إلى أن تدخل حروفًا لها محيط.";
-    public static final String ZvcCxQJ = "اضبط ألوان الأمام والجانب والخلف في تبويب الخامة.";
-    public static final String JYMJURE = "صورة";
-    public static final String qoO48dx = "تعذّر استيراد هذه الصورة.";
-    public static final String cj4w5rcop = "أوقف تعبير اللون قبل اختيار صورة.";
-    public static final String rHZZw = "الأحرف";
-    public static final String H1QG77gck = "تعذّر على وحدة GPU إكمال عرض نموذج 3D. حاول مجددًا أو اختر دقة أقل.";
-    public static final String ywkS2 = "توقفت معاينة GPU، لذا أُخفيت طبقات 3D. أعد فتح المشروع للمحاولة مجددًا.";
-    public static final String b8aw51l = "كل ما تحتها";
-    public static final String OgsYTs = "نموذج 3D تالف أو يحتوي على هندسة غير صالحة.";
-    public static final String Q6NpCu = "يتجاوز هذا النموذج حدًّا أمنيًا للاستيراد على هذا الجهاز.";
-    public static final String bIrYQZnc = "لا توجد ذاكرة عمل كافية لهذا النموذج. جرّب نموذجًا أصغر أو أغلق مشاريع أخرى.";
-    public static final String QEqajtNvz = "يستخدم هذا النموذج ميزة غير مدعومة. استورد GLB أو glTF (ZIP) أو VRM أو OBJ (ZIP مع MTL) أو STL أو PLY بأوجه مضلعة وخامات PNG أو JPEG أو WebP أو BMP أو TGA.";
-    public static final String aAVitH = "النماذج المضغوطة بـ Draco غير مدعومة. صدّر ملف GLB غير مضغوط.";
-    public static final String nEZWLFa = "ملف يحتاجه النموذج (خامة أو نسيج أو مخزن بيانات) مفقود. ضع النموذج وكل ملفاته معًا في ملف ZIP واحد.";
-    public static final String v3ytl = "يحتوي ملف ZIP هذا على مسارات غير آمنة أو يتجاوز حدود الاستخراج.";
-    public static final String TgaWQ = "يجب أن يحتوي ملف ZIP على ملف نموذج واحد فقط (OBJ أو glTF أو GLB أو VRM أو STL أو PLY).";
-    public static final String g3Qmkc9 = "تعذّر فك ترميز نسيج النموذج (PNG أو JPEG أو WebP أو BMP أو TGA).";
-    public static final String WEXH8 = "تعذّرت قراءة نموذج 3D أو حفظه.";
-    public static final String OpqCGLpaz = "استيراد نماذج 3D غير متاح على هذه المنصة بعد.";
-    public static final String WNWt17i = "لهذا النموذج هيكل أو حركة أو أهداف تشكيل. يُستورد كوضعية ثابتة عند بداية أول حركة، أو بوضعيته الافتراضية إن لم توجد حركة.";
-    public static final String hI1BdXh = "ملف OBJ منفرد يستورد الهندسة فقط. استخدم ملف ZIP لتضمين الخامات والنسيج.";
-    public static final String mTwSo6MX3 = "تُحوَّل خامات OBJ تقريبيًا إلى خامات معدنية-خشنة.";
-    public static final String IBQujCqNK = "بعض خرائط أو خيارات MTL غير مدعومة وتم حذفها.";
-    public static final String LukGpD = "لم يتم العثور على النسيج المذكور في ملف PLY هذا، لذا تم تخطيه. استورد ملف ZIP يتضمنه.";
-    public static final String Cv9s9ayQ = "كشف الإطارات الميتة";
-    public static final String Qaj6kQjxm = "افحص فيديو المصدر كاملًا بحثًا عن الإطارات المكررة أو المجمّدة. تظهر أزمنة المصدر أدناه. قد تُحدَّد اللقطات الثابتة المقصودة أيضًا؛ ويبقى التوقيت دون تغيير.";
-    public static final String cuyukJgsw = "صارم";
-    public static final String wq7KCH8 = "عادي";
-    public static final String KjEUYn = "حساس";
-    public static final String ZgcfN = "تعذّر فحص إطارات المصدر. قد يكون الملف أو المفكّك غير متاح.";
-    public static final String N2oP35c = "Keyflow";
-    public static final String oBrRiE0vj = "إلغاء";
-    public static final String Oniv55y = "حذف";
-    public static final String IeSHm = "إغلاق";
-    public static final String IiCqZky = "رجوع";
-    public static final String hRkZy9y4 = "حفظ";
-    public static final String Gtg6c = "إعادة تسمية";
-    public static final String IuQVpu28a = "تكرار";
-    public static final String iWnsRg = "نسخ";
-    public static final String l8D8scy7d = "لصق";
-    public static final String P4R6v = "إزالة";
-    public static final String q1hLB4 = "استيراد";
-    public static final String oqUbWdr = "بلا";
-    public static final String mkerS = "الإعدادات";
-    public static final String Ah6rduia = "خيارات";
-    public static final String u1FG3qB = "أعد المحاولة";
-    public static final String tPiw8 = "مشروع جديد";
-    public static final String TDDkpbJnh = "اسم المشروع";
-    public static final String SdXBdlhcv = "إعادة تسمية المشروع";
-    public static final String U1vIYi = "حذف المشروع";
-    public static final String p18l1 = "سيُحذف المشروع وكل ما فيه من هذا الهاتف. لا يمكن التراجع عن هذا.";
-    public static final String LUtSgM = "يستخدم مشروع آخر هذا الاسم";
-    public static final String kcpmEQ = "إنشاء مشروع";
-    public static final String m4bYvCvjS = "نسبة الأبعاد";
-    public static final String fhnNz6 = "مخصص";
-    public static final String bvXUS = "معدل الإطارات (FPS)";
-    public static final String HB8Lld = "اللوحة";
-    public static final String WTB4YtcMm = "الجودة و FPS";
-    public static final String pkDLI9 = "طاولة عملك";
-    public static final String cOscr = "لا توجد مشاريع بعد";
-    public static final String EqMcJppq = "تصدير ملف المشروع";
-    public static final String ntIBe = "استيراد ملف مشروع";
-    public static final String hlInMcT9v = "كبير جدًا للرفع على Discord. احفظه ثم أرسله عبر Google Drive.";
-    public static final String FDUUqOx = "تضمين الوسائط";
-    public static final String njk9p = "تحتفظ الطبقات بحركتها، لكن الفيديو والصور والصوت ستكون مفقودة.";
-    public static final String ybHySMqe = "جارٍ التجهيز…";
-    public static final String yNIvh7A = "مشاركة";
-    public static final String aiTr9M = "فشل التصدير";
-    public static final String wlyTGo = "جارٍ قراءة المشروع…";
-    public static final String TPBS1O = "صُدّر من";
-    public static final String y3OWt = "هذا الملف ليس مشروع Keyflow.";
-    public static final String a38pU = "أُنشئ بإصدار أحدث من Keyflow. حدّث التطبيق أولًا.";
-    public static final String XhH81k9D = "تعذّرت قراءة المشروع الموجود بداخله.";
-    public static final String BzgPQ = "تعذّرت قراءة هذا الملف.";
-    public static final String JiFoXN1 = "لا توجد مساحة فارغة كافية على هذا الهاتف لهذا المشروع.";
-    public static final String jLEBeR = "إعدادات المشروع";
-    public static final String d15MIt = "تصدير";
-    public static final String LhNpRwR = "تمويه الحركة";
-    public static final String X9AvorPge = "الأب";
-    public static final String wb4yn3 = "المزيد";
-    public static final String hpecdqBCZ = "استيراد وسائط";
-    public static final String KFVXOEM = "طبقة نص";
-    public static final String KWsiwx2xp = "طبقة صلبة";
-    public static final String QcPIEQ = "طبقة ضبط";
-    public static final String txjLFkfK = "طبقة شكل";
-    public static final String Ia2SOCR = "كاميرا";
-    public static final String kwUGX = "وسائط";
-    public static final String RWmEqU2p = "نص";
-    public static final String hO8gI = "صلبة";
-    public static final String HEa3aGKs = "ضبط";
-    public static final String kcz1d = "فارغ";
-    public static final String OK3eyrL = "شكل";
-    public static final String ufnX8BM = "كاميرا";
-    public static final String mtpd5pOCx = "التقريب (%)";
-    public static final String xzdBJO2 = "فعّل مفتاح 3D لطبقة لرؤيتها عبر الكاميرا";
-    public static final String rCIjswu = "أضف طبقة صوت أو فيديو ليستمع إليها الطيف";
-    public static final String F0d4p = "يُرسم تأثير هذه الطبقة في 3D، لذا يبقى مفتاح 3D مفعّلًا";
-    public static final String lkzyql3 = "إعدادات مسبقة";
-    public static final String E9aJG = "المس المنحنى لإضافة نقطة · اسحب النقطة خارج الشبكة لإزالتها";
-    public static final String HlWaGV = "لا توجد نقاط حرة في هذه القناة. أزل نقطة لإضافة أخرى";
-    public static final String gmLuOJAJ = "إزالة";
-    public static final String ChZSH = "إعادة ضبط";
-    public static final String iNPZF = "العدسة";
-    public static final String cVbEQKrjg = "زاوية الرؤية (°)";
-    public static final String gbG8eZdA = "التركيز";
-    public static final String yz5Liz = "عمق الميدان";
-    public static final String kPbAR = "التركيز على طبقة";
-    public static final String TsMot6ozX = "مسافة التركيز (px)";
-    public static final String NAGe8g = "فتحة العدسة (px)";
-    public static final String SvUUO = "شكل الحدقة";
-    public static final String Cbmg8HJ = "دائرة";
-    public static final String RnXvTp = "دوران الحدقة (°)";
-    public static final String x1kkxOVU = "تعزيز الإضاءات (%)";
-    public static final String OmKzJapbx = "عتبة الإضاءات (%)";
-    public static final String yotYfLty = "عمق الميدان يطمس طبقات 3D فقط";
-    public static final String tfOBee = "عرض 3D";
-    public static final String mQ8Xg = "الكاميرا النشطة";
-    public static final String PuxKoQsCl = "عرض مخصص";
-    public static final String thMT7gh = "أعلى";
-    public static final String eipP52h = "يسار";
-    public static final String E5qKyGe2 = "ليس الناتج النهائي";
-    public static final String MlWa5Jurj = "ضبط العرض المخصص";
-    public static final String g190Ew0u = "دوران أفقي";
-    public static final String gXJUsmP = "دوران عمودي";
-    public static final String VE9pta3 = "المسافة";
-    public static final String wPRFmy = "إلغاء التحديد";
-    public static final String IxeTUGf = "تعديل";
-    public static final String KYBRJK = "تعديل النص";
-    public static final String aRYAXi1y = "تحريك";
-    public static final String WSW6ryj = "حركة النص";
-    public static final String q6aZsXqMf = "نقل";
-    public static final String OB3W7R = "التأثيرات";
-    public static final String nwFVZElZ = "إضافة تأثير";
-    public static final String I0qEEqxL = "المزج";
-    public static final String XgjyEkhlX = "السرعة";
-    public static final String jTq6z = "مستوى الصوت";
-    public static final String yOE6tqvL = "قوة المزج";
-    public static final String b7DySOi1y = "الأقنعة";
-    public static final String CYkWFktKI = "قناع القص";
-    public static final String fL5ZEZ8 = "يظهر فقط حيث توجد بكسلات الطبقة التي تحته";
-    public static final String N9K9Osmg = "تحديد كل الطبقات";
-    public static final String a1ONs04vw = "تحديد عدة طبقات";
-    public static final String Y9dQek = "تم التحديد";
-    public static final String YpQWV0i = "تجميع الطبقات";
-    public static final String gUDwEioZs = "فك التجميع";
-    public static final String bGaas = "طي التحويلات";
-    public static final String vMqUwkAlT = "مطوي: تصل الكاميرا إلى الطبقات الداخلية. فعّل 3D لتدويرها في الفضاء";
-    public static final String irKhjQ = "مطوي: يحرّك تحويل 3D للمجموعة كل طبقة بداخلها";
-    public static final String WikIoIJI = "الطي متوقف: تُعرض المجموعة كطبقة مسطحة واحدة";
-    public static final String BFKse7ayi = "إضافة إلى مجموعة";
-    public static final String MgROj4h = "إزالة من المجموعة";
-    public static final String jjXrY = "ملء اللوحة";
-    public static final String XIhlB = "احتواء في اللوحة";
-    public static final String jg6lviN6h = "قلب أفقي";
-    public static final String XA3eRX = "قلب عمودي";
-    public static final String fmQ84 = "لون التسمية";
-    public static final String y3LUwV2 = "تلقائي";
-    public static final String Ogv7kGi = "معلومات الوسائط";
-    public static final String V6BxoNN8m = "تحويل إلى مسار";
-    public static final String x1EPk = "لا يوجد ما يمكن تحويله: هذه الطبقة ليس لها مخطط.";
-    public static final String kiikVHx = "الطبقات المتأثرة";
-    public static final String Ny6pvGCir = "كل الطبقات أدناه";
-    public static final String HdAmwxkXH = "لا توجد طبقة أسفل هذه الطبقة";
-    public static final String Qk1PpbYtY = "إظهار كل الإطارات الرئيسية";
-    public static final String X1e9Mo2D = "إخفاء كل الإطارات الرئيسية";
-    public static final String q5U0l = "الحافظة فارغة";
-    public static final String DPdYBU = "الخصائص";
-    public static final String ni3GddxR9 = "لصق الخصائص";
-    public static final String ShIIXdx = "حدد طبقة لتكرارها أولًا";
-    public static final String M5jUNF = "انسخ طبقة أولًا. خصائصها هي ما سيُلصق";
-    public static final String aTUyazfxp = "انسخ طبقة واحدة فقط للصق خصائصها";
-    public static final String kNDuw = "حدد الطبقة المراد اللصق عليها. تُتخطى الطبقة المنسوخة نفسها";
-    public static final String Xd8uE = "لا تقبل الطبقات المحددة أيًّا من هذه الخصائص";
-    public static final String m1spDNHM = "الموضع";
-    public static final String QfEaUg = "المقياس";
-    public static final String FOGymu = "الدوران";
-    public static final String bMaz69 = "الارتكاز";
-    public static final String xfPz6xtJ = "العتامة";
-    public static final String ROry8QFPC = "التأثيرات";
-    public static final String dPEvpmp = "المزج";
-    public static final String Zka3SmW15 = "الأقنعة";
-    public static final String TLRZkAio = "نمط النص";
-    public static final String iU0xvO = "الإطارات الرئيسية";
-    public static final String U9SVu6t = "انسخ إطارات رئيسية من مسار في المخطط الزمني أولًا";
-    public static final String nxVUxUxp = "الكل";
-    public static final String vvxzTABe = "بلا";
-    public static final String XKq2fHm9 = "إضافة";
-    public static final String Px2ttb7 = "استبدال";
-    public static final String tZDwJ = "متحرك";
-    public static final String LgTHzF = "ثابت";
-    public static final String JqvipCe = "علامة";
-    public static final String OmUWP = "الطبقات";
-    public static final String AU4QBGuS = "تراجع";
-    public static final String e4BUi9G = "إعادة";
-    public static final String fl3mh3 = "الشبكة والموجّهات";
-    public static final String vBlBvCZc = "تغيير حجم المعاينة (انقر مرتين لإعادة الضبط)";
-    public static final String nGnEu0xuK = "الشبكة";
-    public static final String i4eUlKhCh = "الخلايا";
-    public static final String DljGSvp = "خلايا أقل";
-    public static final String Ndtjd = "خلايا أكثر";
-    public static final String HADI4L1NK = "خط رفيع";
-    public static final String oZtkEm1 = "قاعدة الأثلاث";
-    public static final String RWopa = "المناطق الآمنة";
-    public static final String VEUll6t1 = "آمن للعنوان / للحركة";
-    public static final String E042B2bOx = "مسار الحركة";
-    public static final String jGzKz = "إطارات الموضع الرئيسية على اللوحة";
-    public static final String wphlm = "إطار رئيسي للموضع";
-    public static final String hWrXkf = "مقبض المنحنى الداخل";
-    public static final String jEfKC = "مقبض المنحنى الخارج";
-    public static final String JobcrRZ = "تكبير";
-    public static final String nt2w5kYj = "تصغير";
-    public static final String BIbGIy7Wf = "ملاءمة";
-    public static final String cW5EbA = "القرص للتقريب";
-    public static final String EAapf = "قرّب وحرّك العرض بإصبعين";
-    public static final String HCDT5u = "الدقة";
-    public static final String Dbcgj4OE = "معدل الإطارات";
-    public static final String ruh9Zkc = "النسبة";
-    public static final String xcKpPL = "زاوية الغالق";
-    public static final String VcK4pvpo = "طول تمويه الحركة (للطبقات المفعّل فيها التمويه)";
-    public static final String U9bDTX = "الخلفية";
-    public static final String Ttgigzj = "اسم الملف";
-    public static final String bKvTFnzU5 = "حجم الملف";
-    public static final String pFgXR = "الصيغة";
-    public static final String HFHAhMtLz = "مدة المصدر";
-    public static final String qGXFYSSO = "طول المقطع";
-    public static final String z8Yj7 = "ترميز الفيديو";
-    public static final String Whm4qt = "ترميز الصوت";
-    public static final String YHu5PTB = "معدل البت";
-    public static final String JBn5p = "معدل العينة";
-    public static final String of1LO = "القنوات";
-    public static final String RuFVU = "أحادي";
-    public static final String ZguRX = "ستيريو";
-    public static final String doIlQFS7Q = "جارٍ القراءة…";
-    public static final String LyM2S = "تعذّرت قراءة ملف المصدر";
-    public static final String rpGjxz = "الموضع X";
-    public static final String HIkfds = "الموضع Y";
-    public static final String sclU4jWW = "الموضع Z";
-    public static final String ozb27H = "المقياس (%)";
-    public static final String y2SOaP60t = "المقياس X (%)";
-    public static final String ChjB7ipXE = "المقياس Y (%)";
-    public static final String J0aYs = "المقياس X";
-    public static final String rz12Ox7 = "المقياس Y";
-    public static final String uq5grBj = "فصل المقياس X/Y";
-    public static final String BpCXa3 = "ربط المقياس X/Y";
-    public static final String o0BzguZfK = "الموضع";
-    public static final String UeIa1tnGh = "فصل الأبعاد";
-    public static final String YRoQQi1NB = "دمج الأبعاد";
-    public static final String RTT4ocz = "وضع النقل";
-    public static final String YDJXxHx = "اسحب هنا لنقل الطبقة";
-    public static final String ulhttGfCu = "دقيق";
-    public static final String goRyDhFb = "مستقيم";
-    public static final String qbqfZ = "إعادة للافتراضي";
-    public static final String nCVPlxav = "تعبير…";
-    public static final String E7l16 = "الدوران";
-    public static final String QvjT5ll = "الدوران X";
-    public static final String ILBREiD = "الدوران Y";
-    public static final String zPZfl = "الدوران Z";
-    public static final String PykKwCrNJ = "العتامة";
-    public static final String ySbnrOhB = "العتامة (%)";
-    public static final String OysJFfwE9 = "الارتكاز X";
-    public static final String Dcf7y = "الارتكاز Y";
-    public static final String YclJE = "ارتكاز مسبق";
-    public static final String fYUvDJ = "محاذاة إلى اللوحة";
-    public static final String qlVoZui = "السمات";
-    public static final String nCCX3NG = "الارتكاز والمحاذاة";
-    public static final String ZEs6HvYC = "محرر المخططات";
-    public static final String uheUhko = "إضافة إطار رئيسي";
-    public static final String bzfNCpUGK = "سرعة التشغيل";
-    public static final String FfkMsfiq = "مستوى الصوت";
-    public static final String zp1rN197 = "كتم";
-    public static final String rg4iXDir = "ما فوق 100% يُطبَّق عند التصدير فقط، فلا تستطيع المعاينة التشغيل بصوت أعلى من المصدر.";
-    public static final String bdA7A = "ضبط الزمن";
-    public static final String aHWSCITjA = "يعمل تدرّج السرعة على مقاطع الفيديو والصوت.";
-    public static final String eAB0G = "اسحب الإطارات الرئيسية عند طرفي المقطع: كلما ابتعدت قلّت السرعة، وكلما اقتربت زادت.";
-    public static final String gmbw3u = "تحدد الإطارات الرئيسية أي لحظة من حركة الـ 3D تظهر هنا: كلما ابتعدت أبطأ، وكلما اقتربت أسرع، والقيم المتساوية تثبّتها. يبقى طول الطبقة كما هو.";
-    public static final String uJiQw = "اختر مقطع حركة في تعديل 3D › الحركة لتغيير سرعته.";
-    public static final String ttsFboFV4 = "إعادة ضبط";
-    public static final String utkEm = "استيفاء الإطارات";
-    public static final String bJeSc = "إيقاف";
-    public static final String JkxGXwEG = "مزج الإطارات";
-    public static final String G2tUMZUkZ = "التدفق الضوئي";
-    public static final String kVycTzp = "يملأ الإطارات الناقصة في المقطع المبطّأ. التدفق الضوئي أوضح لكنه أثقل، وقد يلوي حواف الأجسام سريعة الحركة.";
-    public static final String igkqwSB = "نص";
-    public static final String rFqu1 = "المحرّك";
-    public static final String fInga0ew = "خيارات المسار";
-    public static final String p2h5R = "المسار";
-    public static final String LyH4UOJdZ = "بلا";
-    public static final String SDm45RNKd = "ارسم مسارًا من القناع ← رسم.";
-    public static final String fSrzx9T = "عكس المسار";
-    public static final String DaKZR = "عمودي على المسار";
-    public static final String YrdZsm2N = "فرض المحاذاة";
-    public static final String ZsjSaqg = "الهامش الأول";
-    public static final String eR8kdLLD = "الهامش الأخير";
-    public static final String hLp5n = "اكتب النص هنا...";
-    public static final String bWgUnjt = "الحجم";
-    public static final String sMrqKdx7 = "التباعد";
-    public static final String GBntYJi = "السطر";
-    public static final String XUKoRHI = "الخط";
-    public static final String eD3O29 = "النمط";
-    public static final String RGOVY85 = "التخطيط";
-    public static final String btOOX = "الأحرف";
-    public static final String zgUf2R6D3 = "الأصل";
-    public static final String B7MRo = "كلها كبيرة";
-    public static final String lzpv3 = "كلها صغيرة";
-    public static final String KJhseckpq = "أول حرف كبير";
-    public static final String mPw7q = "لكل سطر";
-    public static final String ezTY0 = "كتلة";
-    public static final String X3skV1y = "الحشوة";
-    public static final String XjrT0j = "الزاوية";
-    public static final String eLrjA = "خارج";
-    public static final String Br5F9bqv = "وسط";
-    public static final String wAMCTqx = "داخل";
-    public static final String Nn31NjBs = "حاد";
-    public static final String wglSLK = "مربع فقرة";
-    public static final String w0C8eZN = "التفاف الأسطر عند حافة المربع";
-    public static final String T8vEwV = "عمودي";
-    public static final String qYNPmCh = "ضبط";
-    public static final String RkoK7W2Xg = "أعلى";
-    public static final String IgLI0pL = "وسط";
-    public static final String lRtpNGHU = "أسفل";
-    public static final String Qt5omzVZV = "حفظ النمط";
-    public static final String fl0gBm = "تم حفظ النمط";
-    public static final String iYUn58yo = "حذف هذا النمط؟";
-    public static final String kQxWNR = "سيُحذف من كل المشاريع. النص الذي يستخدمه بالفعل يبقى كما هو.";
-    public static final String Nm2t6 = "نظيف";
-    public static final String k8rCoeWM = "حدود";
-    public static final String xfi3Z = "تعليق";
-    public static final String NKNRY = "أنيق";
-    public static final String qXx8A = "نيون";
-    public static final String PDyqTgjB = "الافتراضي";
-    public static final String e3HaO4Wz = "ابحث عن خط";
-    public static final String bqTDh76uC = "الكل";
-    public static final String MRrS92BS = "المستوردة";
-    public static final String UmM6x = "النظام";
-    public static final String azblyrFC = "لا توجد خطوط مطابقة";
-    public static final String QQyhf6dn = "النص الذي يستخدم هذا الخط، في هذا المشروع أو غيره، سيتحول إلى الخط الافتراضي. لا يمكن التراجع عن ذلك.";
-    public static final String FVqNx = "المحاذاة";
-    public static final String A4AtsLm = "ألوان أخرى";
-    public static final String hATUL = "مائل";
-    public static final String bYC1S3WX = "لا محرّكات بعد.";
-    public static final String lpcPh4q = "إضافة محرّك";
-    public static final String y0xDAxG = "نسخ الحركة";
-    public static final String aaN98VJ = "تكرار الحركة";
-    public static final String bUTzCtRc = "نسخ كل الحركات";
-    public static final String jum9Kn = "يوجد محرّك آخر في هذه الطبقة بهذا الاسم";
-    public static final String PHYknYa = "لصق الحركة";
-    public static final String r7hRH7 = "تم نسخ الحركة";
-    public static final String xqZO4 = "لم تُنسخ أي حركة";
-    public static final String jHOMB = "الوحدة";
-    public static final String Bd21E = "الكل";
-    public static final String BzKHLS36z = "لكل حرف";
-    public static final String xSiwlC = "لكل كلمة";
-    public static final String G5CK4 = "لكل سطر";
-    public static final String yv9I8 = "تدفق";
-    public static final String jdDUde7s = "دخول دفعة واحدة: القوة والتأخير وقيم البداية";
-    public static final String ZnK0p = "نطاق";
-    public static final String UyMHhyIR3 = "خصائص يقودها محدِّدا النطاق والتذبذب";
-    public static final String DrZmwry = "إضافة";
-    public static final String G1r4vC = "هذا المحرّك فارغ. أضف خاصية للبدء.";
-    public static final String i7IS6EX = "خاصية";
-    public static final String eG3dD = "محدِّد";
-    public static final String iNOuY1r4 = "نقل لأعلى";
-    public static final String UbQhIB = "نقل لأسفل";
-    public static final String kAIBts8Y = "إعدادات مسبقة";
-    public static final String pJTAbfkQ2 = "دخول";
-    public static final String ILEyUqd = "خروج";
-    public static final String RfzKPzFB = "تكرار";
-    public static final String BmrIJMWdv = "قريبًا";
-    public static final String F4epI96U = "بحث في التأثيرات";
-    public static final String FmY8vzddI = "مسح البحث";
-    public static final String oqY9M = "المستخدمة مؤخرًا";
-    public static final String nAaSEL = "الكل";
-    public static final String krPVmAa = "شائعة";
-    public static final String jH8C1Y2 = "تشويه";
-    public static final String aXfJve = "محاكاة";
-    public static final String xRu4xy = "توليد";
-    public static final String EEWyZ1C = "حركة";
-    public static final String zicgL77 = "تنميق";
-    public static final String Quy33 = "إقصاء لوني";
-    public static final String tuSvBfW = "انتقال";
-    public static final String NtUTusc = "التحكم";
-    public static final String zXwLF1 = "التكرار";
-    public static final String aB2c1 = "وصفات بلمسة واحدة";
-    public static final String It3EpOWBz = "يحتاج Repeater إلى طبقة لها صورتها الخاصة";
-    public static final String rKI0i = "يحتاج إلى Repeater فوقه";
-    public static final String GQxcT6qw = "انقل تحت Repeater";
-    public static final String W4v6GKmLV = "لا يوجد Proximity فوقه — يُستخدم مركز التخطيط";
-    public static final String diPhZ = "غير متاح مع Trail";
-    public static final String tGzhJS = "إضافة مُعدِّل";
-    public static final String pou64uGr = "تأثير";
-    public static final String ksLEU = "لا توجد تأثيرات.\nاضغط + للإضافة.";
-    public static final String QXwVLq = "الإعدادات";
-    public static final String wjegx6Q = "نسخ التأثير";
-    public static final String oX71EPP1j = "تكرار التأثير";
-    public static final String oLK0r = "نسخ كل التأثيرات";
-    public static final String CfP6GR1 = "لصق التأثير";
-    public static final String hhnaPsco = "تم نسخ التأثير";
-    public static final String nZGTs = "إعادة تسمية التأثير";
-    public static final String A13FfAlK = "اسم التأثير";
-    public static final String wL8I2CKnm = "يوجد تأثير آخر في هذه الطبقة بهذا الاسم";
-    public static final String Rxqdg4xNH = "يجب تحديث التعبيرات التي تستخدم الاسم القديم إلى الاسم الجديد.";
-    public static final String nP45DG = "نسخ مرجع التعبير";
-    public static final String VEr7f = "تم نسخ مرجع التعبير";
-    public static final String ESM3nLVWx = "لم يُنسخ أي تأثير";
-    public static final String HHd6iUr = "المس الإطارات الرئيسية لتحديدها";
-    public static final String JxbFETX8 = "لم يُنسخ شيء بعد";
-    public static final String tDduBOG7 = "اللوحة المحفوظة";
-    public static final String RULIFB5Z = "اضغط مطولًا للحذف";
-    public static final String TtszB3WS = "التقاط من المعاينة";
-    public static final String IFeBVD = "حفظ اللون";
-    public static final String OcMvl8qfV = "اسحب للالتقاط";
-    public static final String f0yNULz = "اللون";
-    public static final String EXVA7hdZ = "بلا";
-    public static final String qRyk3wvH = "إضافة طبقة شكل";
-    public static final String GrwSxj = "حذف الطبقة";
-    public static final String rRSBiCem = "استخراج الصوت";
-    public static final String VnaAqpU = "تم استخراج الصوت إلى مسار جديد (الفيديو مكتوم)";
-    public static final String Yr17B4 = "التعبئة";
-    public static final String WQnR5 = "الحد";
-    public static final String EV8w3vB = "الشكل";
-    public static final String h8reh2LOS = "ضبط";
-    public static final String UPqvNMx = "العرض";
-    public static final String gLyF1RBgU = "الارتفاع";
-    public static final String UAf6bt = "العمق";
-    public static final String VrcxIKu7L = "الركن";
-    public static final String tTXWGp4 = "السُّمك";
-    public static final String ETDAQXR = "الامتداد";
-    public static final String bb8rji = "الزاوية";
-    public static final String T7yOJhhY = "الرأس";
-    public static final String l5YgV1 = "الجسم";
-    public static final String WEwnLV8 = "السعة";
-    public static final String FtMQq = "المحور";
-    public static final String wrzFm = "الحجم";
-    public static final String OeOmJ = "الشكل";
-    public static final String Kh5JpCl = "عرض الحد";
-    public static final String wcazPKFoT = "قفل النسبة";
-    public static final String fj6lJKQ = "تدرّج";
-    public static final String nldcZ = "خطي";
-    public static final String SEijLnmp = "شعاعي";
-    public static final String eWAvqcxt8 = "الزاوية";
-    public static final String Gq03adhQz = "المركز X";
-    public static final String oeUUG = "المركز Y";
-    public static final String l4kDbf2Yf = "البداية";
-    public static final String ykdJZaf9L = "النهاية";
-    public static final String BAutgQ1 = "بداية التدرّج";
-    public static final String s9nJrm = "نهاية التدرّج";
-    public static final String igWi8J = "تبديل الألوان";
-    public static final String qLCGT = "التدرّج مفعّل (ضبط). يظهر هذا اللون عند إيقافه";
-    public static final String rNdqki = "بحجم التركيب";
-    public static final String p6neFw = "بنفس حجم التركيب";
-    public static final String MJccBRGxk = "متجه";
-    public static final String IFTc1ZGJ = "طبقة متجه";
-    public static final String xi6mp = "مسار";
-    public static final String hGdTRFb = "رسم";
-    public static final String AsuoQS5 = "المسار";
-    public static final String tThc63z = "أب النقطة";
-    public static final String Oy4LmH = "إنشاء كائن فارغ هنا";
-    public static final String gtauzr = "إنشاء كائنات فارغة لكل النقاط";
-    public static final String l4Hvmml8 = "ربط بـ";
-    public static final String bgTuWPUhH = "فك الربط";
-    public static final String YUYLup = "لا كائنات فارغة في هذه الحاوية";
-    public static final String wcOHhm = "المزيد";
-    public static final String xnEwz9hVh = "معاينة";
-    public static final String HgK5Vl6 = "المعاينة مفعّلة · التعديل متوقف مؤقتًا";
-    public static final String qb1PpZK = "الاستدقاق";
-    public static final String TxycDRdE = "بداية الاستدقاق";
-    public static final String gMsaley1b = "نهاية الاستدقاق";
-    public static final String yTQFys = "تخفيف الاستدقاق";
-    public static final String tn9In = "اسحب للتحريك";
-    public static final String hjjDEj = "قلم";
-    public static final String iAExh = "تحديد";
-    public static final String FUVvZxWGi = "ناعم";
-    public static final String EyEjhLpAO = "ركن";
-    public static final String b1UBBNLYI = "حر";
-    public static final String lV2pJ5 = "حذف";
-    public static final String wbZUL = "النقطة السابقة";
-    public static final String EwlRESHx = "النقطة التالية";
-    public static final String VFUyC7YF = "مسار جديد";
-    public static final String gW0ZUbm = "مسار مغلق";
-    public static final String c2PS2zw = "التقاط";
-    public static final String Kl9Om7Ysr = "تم";
-    public static final String Yr06rg = "ثقوب زوجي-فردي";
-    public static final String Q8vCfWq2 = "الإصبع: نقرة = ركن · سحب = منحنى · نقرة على الخط = إضافة نقطة";
-    public static final String TFGZk = "الإصبع: اسحب النقاط والمقابض · نقرة على الخط = إضافة نقطة";
-    public static final String PXcH4bbo = "نقرة";
-    public static final String b043z = "ضغط مطول";
-    public static final String aAWX8Fpzo = "سحب";
-    public static final String NSe0qPs3 = "ارفع للتحرير";
-    public static final String z0RjZJX = "واصل الضغط…";
-    public static final String HWwJL = "جارٍ السحب";
-    public static final String h3AhcO61 = "إضافة ركن";
-    public static final String Li6kv4 = "إضافة منحنى";
-    public static final String fUZep = "تحديد";
-    public static final String QIEm9345 = "إلغاء التحديد";
-    public static final String AUtMIa = "إغلاق المسار";
-    public static final String f83ILs3 = "نقل النقطة";
-    public static final String M3c5f = "نقل المقبض";
-    public static final String qVUD4pxU = "إضافة نقطة على الخط";
-    public static final String UVOsn2il = "إضافة نقطة في المنتصف";
-    public static final String oBEEshgjQ = "إضافة وسحب";
-    public static final String UZU7M0Kz = "النقطة الأولى";
-    public static final String jcTOC = "مقبض الدخول";
-    public static final String ju4Uf6de = "مقبض الخروج";
-    public static final String knc4Xfd = "على الخط";
-    public static final String e2Vg6c = "منتصف الخط";
-    public static final String VpEmFpT = "الحد";
-    public static final String TB40kuC = "قص المسارات";
-    public static final String d5ICYTRg = "الطرف";
-    public static final String fA64O3 = "الوصلة";
-    public static final String Txec8rBhB = "الشرطة";
-    public static final String I5TTIx = "الفجوة";
-    public static final String kNzuZTi = "إزاحة الشرطة";
-    public static final String EScMMx8 = "البداية";
-    public static final String O8bTd5m = "النهاية";
-    public static final String ze6Fba = "الإزاحة";
-    public static final String xJvHhvtyl = "مسطح";
-    public static final String siPoiO5Oc = "مستدير";
-    public static final String QhCrI = "مربع";
-    public static final String G8oeKjbx = "حاد";
-    public static final String mYDcoeFTo = "مستدير";
-    public static final String PYxtPZ = "مشطوف";
-    public static final String k3arClo = "قناع";
-    public static final String p8uHFfBP = "الأقنعة";
-    public static final String BEo3CeU = "الحافة";
-    public static final String HsstD2K = "مستطيل";
-    public static final String IhgDfIcZE = "إهليلج";
-    public static final String VV7AWSP = "قلم";
-    public static final String v6y7L = "لا أقنعة بعد. أضف قناعًا لقص هذه الطبقة بشكل معين.";
-    public static final String Z4ztLr = "أضف قناعًا أو اختر واحدًا أولًا.";
-    public static final String pL8Qp2 = "الوضع";
-    public static final String HtqhYjc = "معكوس";
-    public static final String RwOQt7 = "حذف القناع";
-    public static final String ZBeCWe1ka = "تكرار القناع";
-    public static final String eoApm = "تنعيم الحافة";
-    public static final String nW0wwj = "عتامة القناع";
-    public static final String H46R4CHOz = "التوسيع";
-    public static final String CCFXPF0 = "روتو";
-    public static final String K0MjLsSnP = "فرشاة روتو";
-    public static final String eBzj9N = "بدء فرشاة روتو";
-    public static final String ijnPjP = "ارسم باللون الأخضر فوق الكائن. بدّل إلى «الخلفية» وارسم بالأحمر لاستبعاد مناطق.";
-    public static final String ckTbiE = "الكائن";
-    public static final String WYmajH = "الخلفية";
-    public static final String V7phbl = "فرشاة";
-    public static final String qJTKy = "تتبّع المقطع كاملًا";
-    public static final String dXMxY = "تحديث الإطارات الأخرى";
-    public static final String OAI0V4 = "إلغاء";
-    public static final String QVEUB = "تراجع عن الضربة";
-    public static final String IALHzKX = "جارٍ تحميل نموذج الكائن…";
-    public static final String ShT7yzZT5 = "جارٍ البحث عن الكائن…";
-    public static final String ZlL054B = "جارٍ الحفظ…";
-    public static final String nK3JlSVix = "تعمل فرشاة روتو على طبقات الفيديو.";
-    public static final String BIjaL = "أوقف المثبّت لاستخدام فرشاة روتو على هذا المقطع.";
-    public static final String hulq3 = "يتعذّر فك ترميز هذا المقطع لفرشاة روتو.";
-    public static final String poCzwR = "فشلت فرشاة روتو. حاول مجددًا.";
-    public static final String mu5TVBP6 = "تغيّرت الضربات منذ التتبّع. حدّث الإطارات الأخرى.";
-    public static final String H0meak = "كل الإطارات محدّثة.";
-    public static final String uSL9nwcI = "الحافة";
-    public static final String LdM7Xpp7w = "تنعيم";
-    public static final String ZLvIgRiFz = "نموذج الكائن غير متاح. يُستخدم اللون والحواف فقط.";
-    public static final String vc6Poe = "هذا قناع فرشاة روتو، ارسمه من تبويب روتو.";
-    public static final String btfjPLm = "نطاق تتبّع روتو";
-    public static final String y4idVZE = "الإطار الأساسي";
-    public static final String yqUWcfZwO = "تصحيح";
-    public static final String FpDsn = "الإطار السابق";
-    public static final String fEbMuq = "الإطار التالي";
-    public static final String Thgr2pem = "إظهار النتيجة";
-    public static final String HJSUd = "تصدير المشروع";
-    public static final String SehmFRzp = "صيغة إخراج الفيديو";
-    public static final String C2nVV = "جارٍ تجهيز الموارد...";
-    public static final String miCrDdKTD = "جارٍ ضغط الفيديو...";
-    public static final String BoG8w = "حدث خطأ أثناء التصدير.";
-    public static final String APK7DYvtE = "اكتمل التصدير!";
-    public static final String B5Ls0 = "العودة إلى المحرر";
-    public static final String aTnTW = "معاينة التصدير";
-    public static final String Dmbos = "افحص النتيجة قبل الحفظ. لم تُحفظ في المعرض بعد.";
-    public static final String S6TGft = "حفظ في المعرض";
-    public static final String V05dejO = "تجاهل";
-    public static final String oMuHQPV4C = "جارٍ الحفظ...";
-    public static final String CIozqj9 = "فشل التصدير";
-    public static final String t1JJUv4nR = "خُفضت الدقة تلقائيًا لتناسب قدرة الجهاز.";
-    public static final String wJeV5k = "حُفظ الفيديو بدون صوته: فشل مزج الصوت على هذا الجهاز.";
-    public static final String Xp7Kvkm = "في هذه الدقة رُسمت بعض نماذج 3D المتداخلة بالترتيب القديم (الذاكرة غير كافية). اختر دقة أقل لتبقى متداخلة.";
-    public static final String djPnsU3 = "حدث خطأ غير معروف.";
-    public static final String y8D34pUs = "الحجم التقديري للملف";
-    public static final String zx489t = "ذاكرة هذا الهاتف قليلة، وقد يفشل التصدير فوق 720p. يمكنك المحاولة مع ذلك.";
-    public static final String EKl9N = "الوقت التقديري للتصدير";
-    public static final String j2qnGGAf = "بناءً على آخر تصدير لهذا المشروع على هذا الهاتف.";
-    public static final String RAhG6CWS4 = "تلقائي";
-    public static final String RZJhYR7 = "منخفض";
-    public static final String Qu9x6R = "متوسط";
-    public static final String D07Uk = "مرتفع";
-    public static final String AYxwr = "الأقصى";
-    public static final String aT7aq4 = "مخصص";
-    public static final String WoybGk9p = "التقاط إطار (PNG)";
-    public static final String NhfFKqPFY = "جارٍ التقاط الإطار...";
-    public static final String MaUFXo = "معاينة اللقطة";
-    public static final String zNSx0E = "إضافة وسائط";
-    public static final String xsHoDzb = "إضافة إلى المشروع";
-    public static final String mmPzE = "الصور";
-    public static final String vHLkArS = "الفيديو";
-    public static final String cV2DUrIoi = "الصوت";
-    public static final String wk4qPw = "ابحث عن صوت أو فنان";
-    public static final String gpEBf = "لا يوجد صوت مطابق.";
-    public static final String w2Xonsy = "جارٍ طلب الوصول إلى الوسائط…";
-    public static final String j1K5669 = "جارٍ التحميل…";
-    public static final String U0nEpVm = "الوصول إلى الوسائط مطلوب لعرض معرضك داخل التطبيق.";
-    public static final String Oibdn4l = "فتح الإعدادات";
-    public static final String TRGYnCml = "استخدام مدير الملفات";
-    public static final String DemLY = "اختيار من الجهاز";
-    public static final String hz9TjZ7k = "تُختار الصور ومقاطع الفيديو بأداة الاختيار الخاصة بـ Android، فلا يطلب Keyflow الوصول إلى معرضك بالكامل. اضغط مطولًا على عنصر هناك لمعاينته. المجلد غير مدرج ضمن «الألبومات»؟ تصفّح كل المجلدات بدلًا من ذلك.";
-    public static final String Loe3uKY8R = "تصفّح كل المجلدات";
-    public static final String t7h0Lw72g = "الكل";
-    public static final String o0ZUlGl = "تشغيل";
-    public static final String AvJzZCRf = "إيقاف مؤقت";
-    public static final String uAs0Syy = "الخط غير مدعوم (.ttf / .otf)";
-    public static final String TNCMbByD = "صيغة الوسائط غير مدعومة";
-    public static final String rI6N8J7d = "حدد طبقة لنسخها أولًا";
-    public static final String bvnWFGXfW = "انسخ طبقة أولًا";
-    public static final String iRWUz = "حدد طبقة لتجميعها أولًا";
-    public static final String OdyvU546S = "يلزم إطاران رئيسيان على الأقل لتعديل تخفيف الحركة";
-    public static final String rhEsU5 = "فشل استيراد الوسائط";
-    public static final String wiWiPZB = "تم استيراد PSD";
-    public static final String mepfe = "ملفات PSD: اضغط تصفح كل المجلدات";
-    public static final String DecJq8XA = "ملفات PSB (المستندات الكبيرة) غير مدعومة. احفظه بصيغة PSD.";
-    public static final String kStmBj4F = "ملفات PSD بعمق 8 بت فقط مدعومة. حوّله إلى 8 بت لكل قناة.";
-    public static final String u4ojcAg = "ملفات PSD بنظام RGB فقط مدعومة. غيّر وضع الألوان إلى RGB.";
-    public static final String KXtU40e = "يستخدم ملف PSD هذا ضغط ZIP، وهو غير مدعوم بعد.";
-    public static final String op5Ry = "ملف PSD هذا كبير جدًا للاستيراد على هذا الهاتف.";
-    public static final String UU8WC0B = "ملف PSD هذا تالف أو تعذّرت قراءته.";
-    public static final String roKxPZAdt = "اختر صورة أو فيديو لاستبدال هذه الطبقة";
-    public static final String TvTeYHft = "استبدال الوسائط";
-    public static final String NmW8EW = "وضع الوسائط الجديدة";
-    public static final String gz82Bwwv = "الموضع فقط";
-    public static final String qHdqMrr = "احتواء";
-    public static final String zp1t5 = "تمديد";
-    public static final String bIZI8uXQb = "نفس المكان، بحجم الوسائط الجديدة نفسه.";
-    public static final String eO26j = "تُحتوى داخل إطار الوسائط القديمة مع الحفاظ على النسبة.";
-    public static final String zDGiPpt7 = "تملأ إطار الوسائط القديمة تمامًا. قد تبدو مضغوطة.";
-    public static final String xx8Cl = "عند إضافة عدة ملفات";
-    public static final String J3JFmSR7 = "واحدًا تلو الآخر";
-    public static final String q0e8Yff = "كلها معًا";
-    public static final String UpcHuSs = "يبدأ كل ملف حيث ينتهي السابق.";
-    public static final String z2zRmbNAd = "يبدأ كل ملف عند مؤشر التشغيل، مرصوفًا كطبقات.";
-    public static final String v8Q242F = "ضع مؤشر التشغيل داخل الطبقة للقص";
-    public static final String EvVuT9FBt = "تعذّر التقاط اللون من الشاشة";
-    public static final String pOZQrrMu5 = "أُغلق التطبيق بشكل غير متوقع";
-    public static final String p0xGmRFX9 = "حُفظ على هذا الجهاز تقرير عمّا حدث. إرساله هو السبيل الوحيد لإصلاح هذا الخطأ؛ فهو يحتوي على الخطأ وطراز جهازك فقط، ولا شيء من مشاريعك.";
-    public static final String q6xC4q = "إرسال التقرير";
-    public static final String BzHJ2 = "ليس الآن";
-    public static final String QENyu4 = "تقرير تعطل Keyflow";
-    public static final String iC97vg = "لا توجد طبقات للتصدير في هذا المشروع بعد.";
-    public static final String dmwLG9iQp = "ليس لهذا المشروع مدة للعرض. امنح طبقة طولًا أولًا.";
-    public static final String zXAtVx4u = "تعذّرت قراءة المشروع. افتحه في المحرر مرة واحدة ثم صدّره مجددًا.";
-    public static final String n5IxHaO = "نفدت الذاكرة أثناء عرض الفيديو. جرّب دقة أقل أو صدّر جزءًا أقصر من المشروع.";
-    public static final String r9phQ = "لا توجد مساحة تخزين كافية لعرض هذا الفيديو. حرّر بعض المساحة وحاول مجددًا.";
-    public static final String bAEcY = "رفض مرمّز الفيديو في هذا الجهاز عملية التصدير. جرّب دقة أو معدل إطارات أقل.";
-    public static final String Wdbqe = "لم يعد الفيديو المعروض متاحًا. صدّر مجددًا من فضلك.";
-    public static final String JPg2Z1L = "تعذّر الحفظ في المعرض. ملفك المعروض محفوظ لإعادة المحاولة. افحص مساحة التخزين واسمح بالوصول إلى التخزين إن طُلب، ثم حاول الحفظ مجددًا.";
-    public static final String mCGmCRW = "معاينة GPU غير متاحة على هذا الجهاز، وتُعرض المعاينة الأساسية بدلًا منها.";
-    public static final String IS9v1DpN = "تسمية العلامة";
-    public static final String gkW2pCA = "اسم العلامة";
-    public static final String DlTIRa = "يمكن للتعبيرات الوصول إلى هذه العلامة بالاسم: marker.key(\"name\")";
-    public static final String I3k2M3 = "التطبيق";
-    public static final String h7yR2 = "هذا الجهاز";
-    public static final String v2bbm = "المساعدة";
-    public static final String eK9rF7 = "اللغة";
-    public static final String f96LEpA = "استخدام لغة الهاتف";
-    public static final String fTkY3b8 = "البناء";
-    public static final String mdb6d = "الطراز";
+    public static final String EaMcrDf = "ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾙ・・畏ｰﾘｬ";
+    public static final String jjkMY231E = "ﾙ・ｵ 3D";
+    public static final String rryIyb = "ﾙ・ｵ";
+    public static final String Zy8sLeM = "ﾘｧﾙ・ｧﾙ・ｪﾘｱﾘｧﾘｶﾙ・;
+    public static final String KZQH4xdDe = "ﾘｹﾘｱﾙ韓ｶ";
+    public static final String zPZt4ZDH = "ﾙ・ｧﾘｦﾙ・;
+    public static final String A18VK = "ﾘｧﾙ・・ｭﾘｧﾘｰﾘｧﾘｩ";
+    public static final String E9Jdjt = "ﾘｧﾙ・ｭﾙ勺・ｱ";
+    public static final String ISKYepzJ = "ﾙ・ｧ ﾙ館畏ｬﾘｯ ﾙ・ｭﾙ韓ｷ ﾙ・・ｰﾘｧ ﾘｧﾙ・・ｵ. ﾙ韓ｨﾙほ・ﾘ｢ﾘｮﾘｱ ﾙ・ｵ ﾙ・ｱﾘｦﾙ・ﾘ･ﾙ・・ﾘ｣ﾙ・ﾘｪﾘｯﾘｮﾙ・ﾘｭﾘｱﾙ異・筋ｧ ﾙ・・ｧ ﾙ・ｭﾙ韓ｷ.";
+    public static final String ZvcCxQJ = "ﾘｧﾘｶﾘｨﾘｷ ﾘ｣ﾙ・畏ｧﾙ・ﾘｧﾙ・｣ﾙ・ｧﾙ・ﾙ畏ｧﾙ・ｬﾘｧﾙ・ｨ ﾙ畏ｧﾙ・ｮﾙ・・ﾙ・・ﾘｪﾘｨﾙ異韓ｨ ﾘｧﾙ・ｮﾘｧﾙ・ｩ.";
+    public static final String JYMJURE = "ﾘｵﾙ畏ｱﾘｩ";
+    public static final String qoO48dx = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾙ・ｰﾙ・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ.";
+    public static final String cj4w5rcop = "ﾘ｣ﾙ異ほ・ﾘｪﾘｹﾘｨﾙ韓ｱ ﾘｧﾙ・・異・ﾙぺｨﾙ・ﾘｧﾘｮﾘｪﾙ韓ｧﾘｱ ﾘｵﾙ畏ｱﾘｩ.";
+    public static final String rHZZw = "ﾘｧﾙ・｣ﾘｭﾘｱﾙ・;
+    public static final String H1QG77gck = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｹﾙ・・ﾙ畏ｭﾘｯﾘｩ GPU ﾘ･ﾙ・・ｧﾙ・ﾘｹﾘｱﾘｶ ﾙ・・畏ｰﾘｬ 3D. ﾘｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ ﾘ｣ﾙ・ﾘｧﾘｮﾘｪﾘｱ ﾘｯﾙぺｩ ﾘ｣ﾙほ・";
+    public static final String ywkS2 = "ﾘｪﾙ異ほ・ｪ ﾙ・ｹﾘｧﾙ館・ｩ GPUﾘ・ﾙ・ｰﾘｧ ﾘ｣ﾙ証ｮﾙ・韓ｪ ﾘｷﾘｨﾙぺｧﾘｪ 3D. ﾘ｣ﾘｹﾘｯ ﾙ・ｪﾘｭ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ ﾙ・・・ｭﾘｧﾙ異・ｩ ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String b8aw51l = "ﾙ・・ﾙ・ｧ ﾘｪﾘｭﾘｪﾙ・ｧ";
+    public static final String OgsYTs = "ﾙ・・畏ｰﾘｬ 3D ﾘｪﾘｧﾙ・・ﾘ｣ﾙ・ﾙ韓ｭﾘｪﾙ異・ﾘｹﾙ・・ﾙ・・ｯﾘｳﾘｩ ﾘｺﾙ韓ｱ ﾘｵﾘｧﾙ・ｭﾘｩ.";
+    public static final String Q6NpCu = "ﾙ韓ｪﾘｬﾘｧﾙ畏ｲ ﾙ・ｰﾘｧ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｭﾘｯﾙ緊滞ｧ ﾘ｣ﾙ・・館筋ｧ ﾙ・・ｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ.";
+    public static final String bIrYQZnc = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｰﾘｧﾙ・ｱﾘｩ ﾘｹﾙ・・ﾙ・ｧﾙ・韓ｩ ﾙ・・ｰﾘｧ ﾘｧﾙ・・・畏ｰﾘｬ. ﾘｬﾘｱﾙ滞ｨ ﾙ・・畏ｰﾘｬﾙ筋ｧ ﾘ｣ﾘｵﾘｺﾘｱ ﾘ｣ﾙ・ﾘ｣ﾘｺﾙ・・ﾙ・ｴﾘｧﾘｱﾙ韓ｹ ﾘ｣ﾘｮﾘｱﾙ・";
+    public static final String QEqajtNvz = "ﾙ韓ｳﾘｪﾘｮﾘｯﾙ・ﾙ・ｰﾘｧ ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・韓ｲﾘｩ ﾘｺﾙ韓ｱ ﾙ・ｯﾘｹﾙ異・ｩ. ﾘｧﾘｳﾘｪﾙ畏ｱﾘｯ GLB ﾘ｣ﾙ・glTF (ZIP) ﾘ｣ﾙ・VRM ﾘ｣ﾙ・OBJ (ZIP ﾙ・ｹ MTL) ﾘ｣ﾙ・STL ﾘ｣ﾙ・PLY ﾘｨﾘ｣ﾙ畏ｬﾙ・ﾙ・ｶﾙ・ｹﾘｩ ﾙ畏ｮﾘｧﾙ・ｧﾘｪ PNG ﾘ｣ﾙ・JPEG ﾘ｣ﾙ・WebP ﾘ｣ﾙ・BMP ﾘ｣ﾙ・TGA.";
+    public static final String aAVitH = "ﾘｧﾙ・・・ｧﾘｰﾘｬ ﾘｧﾙ・・ｶﾘｺﾙ畏ｷﾘｩ ﾘｨﾙ Draco ﾘｺﾙ韓ｱ ﾙ・ｯﾘｹﾙ異・ｩ. ﾘｵﾘｯﾙ滞ｱ ﾙ・・・GLB ﾘｺﾙ韓ｱ ﾙ・ｶﾘｺﾙ畏ｷ.";
+    public static final String nEZWLFa = "ﾙ・・・ﾙ韓ｭﾘｪﾘｧﾘｬﾙ・ﾘｧﾙ・・・畏ｰﾘｬ (ﾘｮﾘｧﾙ・ｩ ﾘ｣ﾙ・ﾙ・ｳﾙ韓ｬ ﾘ｣ﾙ・ﾙ・ｮﾘｲﾙ・ﾘｨﾙ韓ｧﾙ・ｧﾘｪ) ﾙ・・ほ畏ｯ. ﾘｶﾘｹ ﾘｧﾙ・・・畏ｰﾘｬ ﾙ異・・ﾙ・・・ｧﾘｪﾙ・ﾙ・ｹﾙ筋ｧ ﾙ・・ﾙ・・・ZIP ﾙ畏ｧﾘｭﾘｯ.";
+    public static final String v3ytl = "ﾙ韓ｭﾘｪﾙ異・ﾙ・・・ZIP ﾙ・ｰﾘｧ ﾘｹﾙ・・ﾙ・ｳﾘｧﾘｱﾘｧﾘｪ ﾘｺﾙ韓ｱ ﾘ｢ﾙ・・ｩ ﾘ｣ﾙ・ﾙ韓ｪﾘｬﾘｧﾙ畏ｲ ﾘｭﾘｯﾙ畏ｯ ﾘｧﾙ・ｧﾘｳﾘｪﾘｮﾘｱﾘｧﾘｬ.";
+    public static final String TgaWQ = "ﾙ韓ｬﾘｨ ﾘ｣ﾙ・ﾙ韓ｭﾘｪﾙ異・ﾙ・・・ZIP ﾘｹﾙ・・ﾙ・・・ﾙ・・畏ｰﾘｬ ﾙ畏ｧﾘｭﾘｯ ﾙ・ぺｷ (OBJ ﾘ｣ﾙ・glTF ﾘ｣ﾙ・GLB ﾘ｣ﾙ・VRM ﾘ｣ﾙ・STL ﾘ｣ﾙ・PLY).";
+    public static final String g3Qmkc9 = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾙ・・ﾘｪﾘｱﾙ・韓ｲ ﾙ・ｳﾙ韓ｬ ﾘｧﾙ・・・畏ｰﾘｬ (PNG ﾘ｣ﾙ・JPEG ﾘ｣ﾙ・WebP ﾘ｣ﾙ・BMP ﾘ｣ﾙ・TGA).";
+    public static final String WEXH8 = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾙ・・畏ｰﾘｬ 3D ﾘ｣ﾙ・ﾘｭﾙ・ｸﾙ・";
+    public static final String OpqCGLpaz = "ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾙ・・ｧﾘｰﾘｬ 3D ﾘｺﾙ韓ｱ ﾙ・ｪﾘｧﾘｭ ﾘｹﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・・・ｵﾘｩ ﾘｨﾘｹﾘｯ.";
+    public static final String WNWt17i = "ﾙ・・ｰﾘｧ ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・館・・ﾘ｣ﾙ・ﾘｭﾘｱﾙ・ｩ ﾘ｣ﾙ・ﾘ｣ﾙ・ｯﾘｧﾙ・ﾘｪﾘｴﾙ・館・ ﾙ館証ｳﾘｪﾙ畏ｱﾘｯ ﾙ・畏ｶﾘｹﾙ韓ｩ ﾘｫﾘｧﾘｨﾘｪﾘｩ ﾘｹﾙ・ｯ ﾘｨﾘｯﾘｧﾙ韓ｩ ﾘ｣ﾙ異・ﾘｭﾘｱﾙ・ｩﾘ・ﾘ｣ﾙ・ﾘｨﾙ畏ｶﾘｹﾙ韓ｪﾙ・ﾘｧﾙ・ｧﾙ・ｪﾘｱﾘｧﾘｶﾙ韓ｩ ﾘ･ﾙ・ﾙ・・ﾘｪﾙ畏ｬﾘｯ ﾘｭﾘｱﾙ・ｩ.";
+    public static final String hI1BdXh = "ﾙ・・・OBJ ﾙ・・・ｱﾘｯ ﾙ韓ｳﾘｪﾙ畏ｱﾘｯ ﾘｧﾙ・・・ｯﾘｳﾘｩ ﾙ・ぺｷ. ﾘｧﾘｳﾘｪﾘｮﾘｯﾙ・ﾙ・・・ZIP ﾙ・ｪﾘｶﾙ・館・ﾘｧﾙ・ｮﾘｧﾙ・ｧﾘｪ ﾙ畏ｧﾙ・・ｳﾙ韓ｬ.";
+    public static final String mTwSo6MX3 = "ﾘｪﾙ証ｭﾙ異勺胎・ﾘｮﾘｧﾙ・ｧﾘｪ OBJ ﾘｪﾙぺｱﾙ韓ｨﾙ館筋ｧ ﾘ･ﾙ・・ﾘｮﾘｧﾙ・ｧﾘｪ ﾙ・ｹﾘｯﾙ・韓ｩ-ﾘｮﾘｴﾙ・ｩ.";
+    public static final String IBQujCqNK = "ﾘｨﾘｹﾘｶ ﾘｮﾘｱﾘｧﾘｦﾘｷ ﾘ｣ﾙ・ﾘｮﾙ韓ｧﾘｱﾘｧﾘｪ MTL ﾘｺﾙ韓ｱ ﾙ・ｯﾘｹﾙ異・ｩ ﾙ畏ｪﾙ・ﾘｭﾘｰﾙ・・ｧ.";
+    public static final String LukGpD = "ﾙ・・ﾙ韓ｪﾙ・ﾘｧﾙ・ｹﾘｫﾙ畏ｱ ﾘｹﾙ・・ﾘｧﾙ・・ｳﾙ韓ｬ ﾘｧﾙ・・ｰﾙ・畏ｱ ﾙ・・ﾙ・・・PLY ﾙ・ｰﾘｧﾘ・ﾙ・ｰﾘｧ ﾘｪﾙ・ﾘｪﾘｮﾘｷﾙ館・ ﾘｧﾘｳﾘｪﾙ畏ｱﾘｯ ﾙ・・・ZIP ﾙ韓ｪﾘｶﾙ・・・";
+    public static final String Cv9s9ayQ = "ﾙ・ｴﾙ・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・韓ｪﾘｩ";
+    public static final String Qaj6kQjxm = "ﾘｧﾙ・ｭﾘｵ ﾙ・韓ｯﾙ館・ﾘｧﾙ・・ｵﾘｯﾘｱ ﾙ・ｧﾙ・・筋ｧ ﾘｨﾘｭﾘｫﾙ筋ｧ ﾘｹﾙ・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・・ｱﾘｱﾘｩ ﾘ｣ﾙ・ﾘｧﾙ・・ｬﾙ・滞ｯﾘｩ. ﾘｪﾘｸﾙ・ｱ ﾘ｣ﾘｲﾙ・・ｩ ﾘｧﾙ・・ｵﾘｯﾘｱ ﾘ｣ﾘｯﾙ・ｧﾙ・ ﾙぺｯ ﾘｪﾙ証ｭﾘｯﾙ勺滞ｯ ﾘｧﾙ・・ぺｷﾘｧﾘｪ ﾘｧﾙ・ｫﾘｧﾘｨﾘｪﾘｩ ﾘｧﾙ・・ぺｵﾙ畏ｯﾘｩ ﾘ｣ﾙ韓ｶﾙ筋ｧﾘ・ﾙ異韓ｨﾙほ・ﾘｧﾙ・ｪﾙ異ほ韓ｪ ﾘｯﾙ異・ﾘｪﾘｺﾙ館韓ｱ.";
+    public static final String cuyukJgsw = "ﾘｵﾘｧﾘｱﾙ・;
+    public static final String wq7KCH8 = "ﾘｹﾘｧﾘｯﾙ・;
+    public static final String KjEUYn = "ﾘｭﾘｳﾘｧﾘｳ";
+    public static final String ZgcfN = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾙ・ｭﾘｵ ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・ｵﾘｯﾘｱ. ﾙぺｯ ﾙ館・異・ﾘｧﾙ・・・・ﾘ｣ﾙ・ﾘｧﾙ・・・・胎・ﾘｺﾙ韓ｱ ﾙ・ｪﾘｧﾘｭ.";
+    public static final String N2oP35c = "Tsuki";
+    public static final String oBrRiE0vj = "ﾘ･ﾙ・ｺﾘｧﾘ｡";
+    public static final String Oniv55y = "ﾘｭﾘｰﾙ・;
+    public static final String IeSHm = "ﾘ･ﾘｺﾙ・ｧﾙ・;
+    public static final String IiCqZky = "ﾘｱﾘｬﾙ畏ｹ";
+    public static final String hRkZy9y4 = "ﾘｭﾙ・ｸ";
+    public static final String Gtg6c = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｪﾘｳﾙ・韓ｩ";
+    public static final String IuQVpu28a = "ﾘｪﾙ・ｱﾘｧﾘｱ";
+    public static final String iWnsRg = "ﾙ・ｳﾘｮ";
+    public static final String l8D8scy7d = "ﾙ・ｵﾙ・;
+    public static final String P4R6v = "ﾘ･ﾘｲﾘｧﾙ・ｩ";
+    public static final String q1hLB4 = "ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ";
+    public static final String oqUbWdr = "ﾘｨﾙ・ｧ";
+    public static final String mkerS = "ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ";
+    public static final String Ah6rduia = "ﾘｮﾙ韓ｧﾘｱﾘｧﾘｪ";
+    public static final String u1FG3qB = "ﾘ｣ﾘｹﾘｯ ﾘｧﾙ・・ｭﾘｧﾙ異・ｩ";
+    public static final String tPiw8 = "ﾙ・ｴﾘｱﾙ畏ｹ ﾘｬﾘｯﾙ韓ｯ";
+    public static final String TDDkpbJnh = "ﾘｧﾘｳﾙ・ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ";
+    public static final String SdXBdlhcv = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｪﾘｳﾙ・韓ｩ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ";
+    public static final String U1vIYi = "ﾘｭﾘｰﾙ・ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ";
+    public static final String p18l1 = "ﾘｳﾙ館証ｭﾘｰﾙ・ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ ﾙ異・・ﾙ・ｧ ﾙ・館・ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・ ﾙ・ｧ ﾙ館・・・ﾘｧﾙ・ｪﾘｱﾘｧﾘｬﾘｹ ﾘｹﾙ・ﾙ・ｰﾘｧ.";
+    public static final String LUtSgM = "ﾙ韓ｳﾘｪﾘｮﾘｯﾙ・ﾙ・ｴﾘｱﾙ畏ｹ ﾘ｢ﾘｮﾘｱ ﾙ・ｰﾘｧ ﾘｧﾙ・ｧﾘｳﾙ・;
+    public static final String kcpmEQ = "ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾙ・ｴﾘｱﾙ畏ｹ";
+    public static final String m4bYvCvjS = "ﾙ・ｳﾘｨﾘｩ ﾘｧﾙ・｣ﾘｨﾘｹﾘｧﾘｯ";
+    public static final String fhnNz6 = "ﾙ・ｮﾘｵﾘｵ";
+    public static final String bvXUS = "ﾙ・ｹﾘｯﾙ・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ (FPS)";
+    public static final String HB8Lld = "ﾘｧﾙ・・畏ｭﾘｩ";
+    public static final String WTB4YtcMm = "ﾘｧﾙ・ｬﾙ畏ｯﾘｩ ﾙ・FPS";
+    public static final String pkDLI9 = "ﾘｷﾘｧﾙ異・ｩ ﾘｹﾙ・・・;
+    public static final String cOscr = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾙ・ｴﾘｧﾘｱﾙ韓ｹ ﾘｨﾘｹﾘｯ";
+    public static final String EqMcJppq = "ﾘｪﾘｵﾘｯﾙ韓ｱ ﾙ・・・ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ";
+    public static final String ntIBe = "ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾙ・・・ﾙ・ｴﾘｱﾙ畏ｹ";
+    public static final String hlInMcT9v = "ﾙ・ｨﾙ韓ｱ ﾘｬﾘｯﾙ筋ｧ ﾙ・・ｱﾙ・ｹ ﾘｹﾙ・・Discord. ﾘｧﾘｭﾙ・ｸﾙ・ﾘｫﾙ・ﾘ｣ﾘｱﾘｳﾙ・・ﾘｹﾘｨﾘｱ Google Drive.";
+    public static final String FDUUqOx = "ﾘｪﾘｶﾙ・館・ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ";
+    public static final String njk9p = "ﾘｪﾘｭﾘｪﾙ・ｸ ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｨﾘｭﾘｱﾙ・ｪﾙ・ｧﾘ・ﾙ・・・ﾘｧﾙ・・韓ｯﾙ館・ﾙ畏ｧﾙ・ｵﾙ畏ｱ ﾙ畏ｧﾙ・ｵﾙ畏ｪ ﾘｳﾘｪﾙ・異・ﾙ・・ほ畏ｯﾘｩ.";
+    public static final String ybHySMqe = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｪﾘｬﾙ・韓ｲ窶ｦ";
+    public static final String yNIvh7A = "ﾙ・ｴﾘｧﾘｱﾙ・ｩ";
+    public static final String aiTr9M = "ﾙ・ｴﾙ・ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ";
+    public static final String wlyTGo = "ﾘｬﾘｧﾘｱﾙ・ﾙぺｱﾘｧﾘ｡ﾘｩ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ窶ｦ";
+    public static final String TPBS1O = "ﾘｵﾙ証ｯﾙ滞ｱ ﾙ・・;
+    public static final String y3OWt = "ﾙ・ｰﾘｧ ﾘｧﾙ・・・・ﾙ・韓ｳ ﾙ・ｴﾘｱﾙ畏ｹ Tsuki.";
+    public static final String a38pU = "ﾘ｣ﾙ詔・ｴﾘｦ ﾘｨﾘ･ﾘｵﾘｯﾘｧﾘｱ ﾘ｣ﾘｭﾘｯﾘｫ ﾙ・・Tsuki. ﾘｭﾘｯﾙ滞ｫ ﾘｧﾙ・ｪﾘｷﾘｨﾙ館・ﾘ｣ﾙ異・筋ｧ.";
+    public static final String XhH81k9D = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ ﾘｧﾙ・・畏ｬﾙ畏ｯ ﾘｨﾘｯﾘｧﾘｮﾙ・・";
+    public static final String BzgPQ = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾙ・ｰﾘｧ ﾘｧﾙ・・・・";
+    public static final String JiFoXN1 = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾙ・ｳﾘｧﾘｭﾘｩ ﾙ・ｧﾘｱﾘｺﾘｩ ﾙ・ｧﾙ・韓ｩ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・ﾙ・・ｰﾘｧ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ.";
+    public static final String jLEBeR = "ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ";
+    public static final String d15MIt = "ﾘｪﾘｵﾘｯﾙ韓ｱ";
+    public static final String LhNpRwR = "ﾘｪﾙ・異館・ﾘｧﾙ・ｭﾘｱﾙ・ｩ";
+    public static final String X9AvorPge = "ﾘｧﾙ・｣ﾘｨ";
+    public static final String wb4yn3 = "ﾘｧﾙ・・ｲﾙ韓ｯ";
+    public static final String hpecdqBCZ = "ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾙ畏ｳﾘｧﾘｦﾘｷ";
+    public static final String KFVXOEM = "ﾘｷﾘｨﾙぺｩ ﾙ・ｵ";
+    public static final String KWsiwx2xp = "ﾘｷﾘｨﾙぺｩ ﾘｵﾙ・ｨﾘｩ";
+    public static final String QcPIEQ = "ﾘｷﾘｨﾙぺｩ ﾘｶﾘｨﾘｷ";
+    public static final String txjLFkfK = "ﾘｷﾘｨﾙぺｩ ﾘｴﾙ・・;
+    public static final String Ia2SOCR = "ﾙ・ｧﾙ・韓ｱﾘｧ";
+    public static final String kwUGX = "ﾙ畏ｳﾘｧﾘｦﾘｷ";
+    public static final String RWmEqU2p = "ﾙ・ｵ";
+    public static final String hO8gI = "ﾘｵﾙ・ｨﾘｩ";
+    public static final String HEa3aGKs = "ﾘｶﾘｨﾘｷ";
+    public static final String kcz1d = "ﾙ・ｧﾘｱﾘｺ";
+    public static final String OK3eyrL = "ﾘｴﾙ・・;
+    public static final String ufnX8BM = "ﾙ・ｧﾙ・韓ｱﾘｧ";
+    public static final String mtpd5pOCx = "ﾘｧﾙ・ｪﾙぺｱﾙ韓ｨ (%)";
+    public static final String xzdBJO2 = "ﾙ・ｹﾙ胎・ﾙ・・ｪﾘｧﾘｭ 3D ﾙ・ｷﾘｨﾙぺｩ ﾙ・ｱﾘ､ﾙ韓ｪﾙ・ｧ ﾘｹﾘｨﾘｱ ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ";
+    public static final String rCIjswu = "ﾘ｣ﾘｶﾙ・ﾘｷﾘｨﾙぺｩ ﾘｵﾙ畏ｪ ﾘ｣ﾙ・ﾙ・韓ｯﾙ館・ﾙ・韓ｳﾘｪﾙ・ｹ ﾘ･ﾙ・館・ｧ ﾘｧﾙ・ｷﾙ館・;
+    public static final String F0d4p = "ﾙ館証ｱﾘｳﾙ・ﾘｪﾘ｣ﾘｫﾙ韓ｱ ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾙ・・3Dﾘ・ﾙ・ｰﾘｧ ﾙ韓ｨﾙほ・ﾙ・・ｪﾘｧﾘｭ 3D ﾙ・・ｹﾙ胎・筋ｧ";
+    public static final String lkzyql3 = "ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾙ・ｳﾘｨﾙぺｩ";
+    public static final String E9aJG = "ﾘｧﾙ・・ｳ ﾘｧﾙ・・・ｭﾙ・・ﾙ・･ﾘｶﾘｧﾙ・ｩ ﾙ・ぺｷﾘｩ ﾂｷ ﾘｧﾘｳﾘｭﾘｨ ﾘｧﾙ・・ぺｷﾘｩ ﾘｮﾘｧﾘｱﾘｬ ﾘｧﾙ・ｴﾘｨﾙ・ｩ ﾙ・･ﾘｲﾘｧﾙ・ｪﾙ・ｧ";
+    public static final String HlWaGV = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾙ・ぺｧﾘｷ ﾘｭﾘｱﾘｩ ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ほ・ｧﾘｩ. ﾘ｣ﾘｲﾙ・ﾙ・ぺｷﾘｩ ﾙ・･ﾘｶﾘｧﾙ・ｩ ﾘ｣ﾘｮﾘｱﾙ・;
+    public static final String gmLuOJAJ = "ﾘ･ﾘｲﾘｧﾙ・ｩ";
+    public static final String ChZSH = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｶﾘｨﾘｷ";
+    public static final String iNPZF = "ﾘｧﾙ・ｹﾘｯﾘｳﾘｩ";
+    public static final String cVbEQKrjg = "ﾘｲﾘｧﾙ異韓ｩ ﾘｧﾙ・ｱﾘ､ﾙ韓ｩ (ﾂｰ)";
+    public static final String gbG8eZdA = "ﾘｧﾙ・ｪﾘｱﾙ・韓ｲ";
+    public static final String yz5Liz = "ﾘｹﾙ・・ﾘｧﾙ・・韓ｯﾘｧﾙ・;
+    public static final String kPbAR = "ﾘｧﾙ・ｪﾘｱﾙ・韓ｲ ﾘｹﾙ・・ﾘｷﾘｨﾙぺｩ";
+    public static final String TsMot6ozX = "ﾙ・ｳﾘｧﾙ・ｩ ﾘｧﾙ・ｪﾘｱﾙ・韓ｲ (px)";
+    public static final String NAGe8g = "ﾙ・ｪﾘｭﾘｩ ﾘｧﾙ・ｹﾘｯﾘｳﾘｩ (px)";
+    public static final String SvUUO = "ﾘｴﾙ・・ﾘｧﾙ・ｭﾘｯﾙぺｩ";
+    public static final String Cbmg8HJ = "ﾘｯﾘｧﾘｦﾘｱﾘｩ";
+    public static final String RnXvTp = "ﾘｯﾙ畏ｱﾘｧﾙ・ﾘｧﾙ・ｭﾘｯﾙぺｩ (ﾂｰ)";
+    public static final String x1kkxOVU = "ﾘｪﾘｹﾘｲﾙ韓ｲ ﾘｧﾙ・･ﾘｶﾘｧﾘ｡ﾘｧﾘｪ (%)";
+    public static final String OmKzJapbx = "ﾘｹﾘｪﾘｨﾘｩ ﾘｧﾙ・･ﾘｶﾘｧﾘ｡ﾘｧﾘｪ (%)";
+    public static final String yotYfLty = "ﾘｹﾙ・・ﾘｧﾙ・・韓ｯﾘｧﾙ・ﾙ韓ｷﾙ・ｳ ﾘｷﾘｨﾙぺｧﾘｪ 3D ﾙ・ぺｷ";
+    public static final String tfOBee = "ﾘｹﾘｱﾘｶ 3D";
+    public static final String mQ8Xg = "ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ ﾘｧﾙ・・ｴﾘｷﾘｩ";
+    public static final String PuxKoQsCl = "ﾘｹﾘｱﾘｶ ﾙ・ｮﾘｵﾘｵ";
+    public static final String thMT7gh = "ﾘ｣ﾘｹﾙ・・;
+    public static final String eipP52h = "ﾙ韓ｳﾘｧﾘｱ";
+    public static final String E5qKyGe2 = "ﾙ・韓ｳ ﾘｧﾙ・・ｧﾘｪﾘｬ ﾘｧﾙ・・・ｧﾘｦﾙ・;
+    public static final String MlWa5Jurj = "ﾘｶﾘｨﾘｷ ﾘｧﾙ・ｹﾘｱﾘｶ ﾘｧﾙ・・ｮﾘｵﾘｵ";
+    public static final String g190Ew0u = "ﾘｯﾙ畏ｱﾘｧﾙ・ﾘ｣ﾙ・ほ・;
+    public static final String gXJUsmP = "ﾘｯﾙ畏ｱﾘｧﾙ・ﾘｹﾙ・畏ｯﾙ・;
+    public static final String VE9pta3 = "ﾘｧﾙ・・ｳﾘｧﾙ・ｩ";
+    public static final String wPRFmy = "ﾘ･ﾙ・ｺﾘｧﾘ｡ ﾘｧﾙ・ｪﾘｭﾘｯﾙ韓ｯ";
+    public static final String IxeTUGf = "ﾘｪﾘｹﾘｯﾙ館・;
+    public static final String KYBRJK = "ﾘｪﾘｹﾘｯﾙ館・ﾘｧﾙ・・ｵ";
+    public static final String aRYAXi1y = "ﾘｪﾘｭﾘｱﾙ館・;
+    public static final String WSW6ryj = "ﾘｭﾘｱﾙ・ｩ ﾘｧﾙ・・ｵ";
+    public static final String q6aZsXqMf = "ﾙ・ほ・;
+    public static final String OB3W7R = "ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ";
+    public static final String nwFVZElZ = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘｪﾘ｣ﾘｫﾙ韓ｱ";
+    public static final String I0qEEqxL = "ﾘｧﾙ・・ｲﾘｬ";
+    public static final String XgjyEkhlX = "ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ";
+    public static final String jTq6z = "ﾙ・ｳﾘｪﾙ異・ﾘｧﾙ・ｵﾙ畏ｪ";
+    public static final String yOE6tqvL = "ﾙほ畏ｩ ﾘｧﾙ・・ｲﾘｬ";
+    public static final String b7DySOi1y = "ﾘｧﾙ・｣ﾙほ・ｹﾘｩ";
+    public static final String CYkWFktKI = "ﾙほ・ｧﾘｹ ﾘｧﾙ・ぺｵ";
+    public static final String fL5ZEZ8 = "ﾙ韓ｸﾙ・ｱ ﾙ・ぺｷ ﾘｭﾙ韓ｫ ﾘｪﾙ畏ｬﾘｯ ﾘｨﾙ・ｳﾙ・ｧﾘｪ ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｧﾙ・ｪﾙ・ﾘｪﾘｭﾘｪﾙ・;
+    public static final String N9K9Osmg = "ﾘｪﾘｭﾘｯﾙ韓ｯ ﾙ・・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ";
+    public static final String a1ONs04vw = "ﾘｪﾘｭﾘｯﾙ韓ｯ ﾘｹﾘｯﾘｩ ﾘｷﾘｨﾙぺｧﾘｪ";
+    public static final String Y9dQek = "ﾘｪﾙ・ﾘｧﾙ・ｪﾘｭﾘｯﾙ韓ｯ";
+    public static final String YpQWV0i = "ﾘｪﾘｬﾙ・韓ｹ ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ";
+    public static final String gUDwEioZs = "ﾙ・・ﾘｧﾙ・ｪﾘｬﾙ・韓ｹ";
+    public static final String bGaas = "ﾘｷﾙ・ﾘｧﾙ・ｪﾘｭﾙ異館・ｧﾘｪ";
+    public static final String vMqUwkAlT = "ﾙ・ｷﾙ異・ ﾘｪﾘｵﾙ・ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ ﾘ･ﾙ・・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・ｯﾘｧﾘｮﾙ・韓ｩ. ﾙ・ｹﾙ胎・3D ﾙ・ｪﾘｯﾙ異韓ｱﾙ・ｧ ﾙ・・ﾘｧﾙ・・ｶﾘｧﾘ｡";
+    public static final String irKhjQ = "ﾙ・ｷﾙ異・ ﾙ韓ｭﾘｱﾙ胎・ﾘｪﾘｭﾙ異館・3D ﾙ・・・ｬﾙ・畏ｹﾘｩ ﾙ・・ﾘｷﾘｨﾙぺｩ ﾘｨﾘｯﾘｧﾘｮﾙ・・ｧ";
+    public static final String WikIoIJI = "ﾘｧﾙ・ｷﾙ・ﾙ・ｪﾙ異ほ・ ﾘｪﾙ証ｹﾘｱﾘｶ ﾘｧﾙ・・ｬﾙ・畏ｹﾘｩ ﾙ・ｷﾘｨﾙぺｩ ﾙ・ｳﾘｷﾘｭﾘｩ ﾙ畏ｧﾘｭﾘｯﾘｩ";
+    public static final String BFKse7ayi = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘ･ﾙ・・ﾙ・ｬﾙ・畏ｹﾘｩ";
+    public static final String MgROj4h = "ﾘ･ﾘｲﾘｧﾙ・ｩ ﾙ・・ﾘｧﾙ・・ｬﾙ・畏ｹﾘｩ";
+    public static final String jjXrY = "ﾙ・・｡ ﾘｧﾙ・・畏ｭﾘｩ";
+    public static final String XIhlB = "ﾘｧﾘｭﾘｪﾙ畏ｧﾘ｡ ﾙ・・ﾘｧﾙ・・畏ｭﾘｩ";
+    public static final String jg6lviN6h = "ﾙほ・ｨ ﾘ｣ﾙ・ほ・;
+    public static final String XA3eRX = "ﾙほ・ｨ ﾘｹﾙ・畏ｯﾙ・;
+    public static final String fmQ84 = "ﾙ・異・ﾘｧﾙ・ｪﾘｳﾙ・韓ｩ";
+    public static final String y3LUwV2 = "ﾘｪﾙ・ぺｧﾘｦﾙ・;
+    public static final String Ogv7kGi = "ﾙ・ｹﾙ・異・ｧﾘｪ ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ";
+    public static final String V6BxoNN8m = "ﾘｪﾘｭﾙ異館・ﾘ･ﾙ・・ﾙ・ｳﾘｧﾘｱ";
+    public static final String x1EPk = "ﾙ・ｧ ﾙ館畏ｬﾘｯ ﾙ・ｧ ﾙ館・・・ﾘｪﾘｭﾙ異館・・ ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾙ・韓ｳ ﾙ・・ｧ ﾙ・ｮﾘｷﾘｷ.";
+    public static final String kiikVHx = "ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・ｪﾘ｣ﾘｫﾘｱﾘｩ";
+    public static final String Ny6pvGCir = "ﾙ・・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘ｣ﾘｯﾙ・ｧﾙ・;
+    public static final String HdAmwxkXH = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｷﾘｨﾙぺｩ ﾘ｣ﾘｳﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ";
+    public static final String Qk1PpbYtY = "ﾘ･ﾘｸﾙ・ｧﾘｱ ﾙ・・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ";
+    public static final String X1e9Mo2D = "ﾘ･ﾘｮﾙ・ｧﾘ｡ ﾙ・・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ";
+    public static final String q5U0l = "ﾘｧﾙ・ｭﾘｧﾙ・ｸﾘｩ ﾙ・ｧﾘｱﾘｺﾘｩ";
+    public static final String DPdYBU = "ﾘｧﾙ・ｮﾘｵﾘｧﾘｦﾘｵ";
+    public static final String ni3GddxR9 = "ﾙ・ｵﾙ・ﾘｧﾙ・ｮﾘｵﾘｧﾘｦﾘｵ";
+    public static final String ShIIXdx = "ﾘｭﾘｯﾘｯ ﾘｷﾘｨﾙぺｩ ﾙ・ｪﾙ・ｱﾘｧﾘｱﾙ・ｧ ﾘ｣ﾙ異・筋ｧ";
+    public static final String M5jUNF = "ﾘｧﾙ・ｳﾘｮ ﾘｷﾘｨﾙぺｩ ﾘ｣ﾙ異・筋ｧ. ﾘｮﾘｵﾘｧﾘｦﾘｵﾙ・ｧ ﾙ・・ﾙ・ｧ ﾘｳﾙ館詔・ｵﾙ・;
+    public static final String aTUyazfxp = "ﾘｧﾙ・ｳﾘｮ ﾘｷﾘｨﾙぺｩ ﾙ畏ｧﾘｭﾘｯﾘｩ ﾙ・ぺｷ ﾙ・・ｵﾙ・ﾘｮﾘｵﾘｧﾘｦﾘｵﾙ・ｧ";
+    public static final String kNDuw = "ﾘｭﾘｯﾘｯ ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｧﾙ・・ｱﾘｧﾘｯ ﾘｧﾙ・・ｵﾙ・ﾘｹﾙ・館・ｧ. ﾘｪﾙ証ｪﾘｮﾘｷﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｧﾙ・・・ｳﾙ畏ｮﾘｩ ﾙ・・ｳﾙ・ｧ";
+    public static final String Xd8uE = "ﾙ・ｧ ﾘｪﾙぺｨﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・ｭﾘｯﾘｯﾘｩ ﾘ｣ﾙ館緊滞ｧ ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｮﾘｵﾘｧﾘｦﾘｵ";
+    public static final String m1spDNHM = "ﾘｧﾙ・・畏ｶﾘｹ";
+    public static final String QfEaUg = "ﾘｧﾙ・・ほ韓ｧﾘｳ";
+    public static final String FOGymu = "ﾘｧﾙ・ｯﾙ畏ｱﾘｧﾙ・;
+    public static final String bMaz69 = "ﾘｧﾙ・ｧﾘｱﾘｪﾙ・ｧﾘｲ";
+    public static final String xfPz6xtJ = "ﾘｧﾙ・ｹﾘｪﾘｧﾙ・ｩ";
+    public static final String ROry8QFPC = "ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ";
+    public static final String dPEvpmp = "ﾘｧﾙ・・ｲﾘｬ";
+    public static final String Zka3SmW15 = "ﾘｧﾙ・｣ﾙほ・ｹﾘｩ";
+    public static final String TLRZkAio = "ﾙ・・ｷ ﾘｧﾙ・・ｵ";
+    public static final String iU0xvO = "ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ";
+    public static final String U9SVu6t = "ﾘｧﾙ・ｳﾘｮ ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｱﾘｦﾙ韓ｳﾙ韓ｩ ﾙ・・ﾙ・ｳﾘｧﾘｱ ﾙ・・ﾘｧﾙ・・ｮﾘｷﾘｷ ﾘｧﾙ・ｲﾙ・・・ﾘ｣ﾙ異・筋ｧ";
+    public static final String nxVUxUxp = "ﾘｧﾙ・・・;
+    public static final String vvxzTABe = "ﾘｨﾙ・ｧ";
+    public static final String XKq2fHm9 = "ﾘ･ﾘｶﾘｧﾙ・ｩ";
+    public static final String Px2ttb7 = "ﾘｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・;
+    public static final String tZDwJ = "ﾙ・ｪﾘｭﾘｱﾙ・;
+    public static final String LgTHzF = "ﾘｫﾘｧﾘｨﾘｪ";
+    public static final String JqvipCe = "ﾘｹﾙ・ｧﾙ・ｩ";
+    public static final String OmUWP = "ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ";
+    public static final String AU4QBGuS = "ﾘｪﾘｱﾘｧﾘｬﾘｹ";
+    public static final String e4BUi9G = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ";
+    public static final String fl3mh3 = "ﾘｧﾙ・ｴﾘｨﾙ・ｩ ﾙ畏ｧﾙ・・畏ｬﾙ胎・ｧﾘｪ";
+    public static final String vBlBvCZc = "ﾘｪﾘｺﾙ館韓ｱ ﾘｭﾘｬﾙ・ﾘｧﾙ・・ｹﾘｧﾙ館・ｩ (ﾘｧﾙ・ぺｱ ﾙ・ｱﾘｪﾙ館・ﾙ・･ﾘｹﾘｧﾘｯﾘｩ ﾘｧﾙ・ｶﾘｨﾘｷ)";
+    public static final String nGnEu0xuK = "ﾘｧﾙ・ｴﾘｨﾙ・ｩ";
+    public static final String i4eUlKhCh = "ﾘｧﾙ・ｮﾙ・ｧﾙ韓ｧ";
+    public static final String DljGSvp = "ﾘｮﾙ・ｧﾙ韓ｧ ﾘ｣ﾙほ・;
+    public static final String Ndtjd = "ﾘｮﾙ・ｧﾙ韓ｧ ﾘ｣ﾙ・ｫﾘｱ";
+    public static final String HADI4L1NK = "ﾘｮﾘｷ ﾘｱﾙ・韓ｹ";
+    public static final String oZtkEm1 = "ﾙぺｧﾘｹﾘｯﾘｩ ﾘｧﾙ・｣ﾘｫﾙ・ｧﾘｫ";
+    public static final String RWopa = "ﾘｧﾙ・・・ｧﾘｷﾙ・ﾘｧﾙ・｢ﾙ・・ｩ";
+    public static final String VEUll6t1 = "ﾘ｢ﾙ・・ﾙ・・ｹﾙ・畏ｧﾙ・/ ﾙ・・ｭﾘｱﾙ・ｩ";
+    public static final String E042B2bOx = "ﾙ・ｳﾘｧﾘｱ ﾘｧﾙ・ｭﾘｱﾙ・ｩ";
+    public static final String jGzKz = "ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・畏ｶﾘｹ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ ﾘｹﾙ・・ﾘｧﾙ・・畏ｭﾘｩ";
+    public static final String wphlm = "ﾘ･ﾘｷﾘｧﾘｱ ﾘｱﾘｦﾙ韓ｳﾙ・ﾙ・・・畏ｶﾘｹ";
+    public static final String hWrXkf = "ﾙ・ぺｨﾘｶ ﾘｧﾙ・・・ｭﾙ・・ﾘｧﾙ・ｯﾘｧﾘｮﾙ・;
+    public static final String jEfKC = "ﾙ・ぺｨﾘｶ ﾘｧﾙ・・・ｭﾙ・・ﾘｧﾙ・ｮﾘｧﾘｱﾘｬ";
+    public static final String JobcrRZ = "ﾘｪﾙ・ｨﾙ韓ｱ";
+    public static final String nt2w5kYj = "ﾘｪﾘｵﾘｺﾙ韓ｱ";
+    public static final String BIbGIy7Wf = "ﾙ・・ｧﾘ｡ﾙ・ｩ";
+    public static final String cW5EbA = "ﾘｧﾙ・ぺｱﾘｵ ﾙ・・ｪﾙぺｱﾙ韓ｨ";
+    public static final String EAapf = "ﾙぺｱﾙ滞ｨ ﾙ畏ｭﾘｱﾙ胎・ﾘｧﾙ・ｹﾘｱﾘｶ ﾘｨﾘ･ﾘｵﾘｨﾘｹﾙ館・;
+    public static final String HCDT5u = "ﾘｧﾙ・ｯﾙぺｩ";
+    public static final String Dbcgj4OE = "ﾙ・ｹﾘｯﾙ・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ";
+    public static final String ruh9Zkc = "ﾘｧﾙ・・ｳﾘｨﾘｩ";
+    public static final String xcKpPL = "ﾘｲﾘｧﾙ異韓ｩ ﾘｧﾙ・ｺﾘｧﾙ・・;
+    public static final String VcK4pvpo = "ﾘｷﾙ異・ﾘｪﾙ・異館・ﾘｧﾙ・ｭﾘｱﾙ・ｩ (ﾙ・・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・・ｹﾙ胎・ﾙ・館・ｧ ﾘｧﾙ・ｪﾙ・異館・";
+    public static final String U9bDTX = "ﾘｧﾙ・ｮﾙ・・韓ｩ";
+    public static final String Ttgigzj = "ﾘｧﾘｳﾙ・ﾘｧﾙ・・・・;
+    public static final String bKvTFnzU5 = "ﾘｭﾘｬﾙ・ﾘｧﾙ・・・・;
+    public static final String pFgXR = "ﾘｧﾙ・ｵﾙ韓ｺﾘｩ";
+    public static final String HFHAhMtLz = "ﾙ・ｯﾘｩ ﾘｧﾙ・・ｵﾘｯﾘｱ";
+    public static final String qGXFYSSO = "ﾘｷﾙ異・ﾘｧﾙ・・ぺｷﾘｹ";
+    public static final String z8Yj7 = "ﾘｪﾘｱﾙ・韓ｲ ﾘｧﾙ・・韓ｯﾙ館・;
+    public static final String Whm4qt = "ﾘｪﾘｱﾙ・韓ｲ ﾘｧﾙ・ｵﾙ畏ｪ";
+    public static final String YHu5PTB = "ﾙ・ｹﾘｯﾙ・ﾘｧﾙ・ｨﾘｪ";
+    public static final String JBn5p = "ﾙ・ｹﾘｯﾙ・ﾘｧﾙ・ｹﾙ館・ｩ";
+    public static final String of1LO = "ﾘｧﾙ・ほ・畏ｧﾘｪ";
+    public static final String RuFVU = "ﾘ｣ﾘｭﾘｧﾘｯﾙ・;
+    public static final String ZguRX = "ﾘｳﾘｪﾙ韓ｱﾙ館・;
+    public static final String doIlQFS7Q = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ぺｱﾘｧﾘ｡ﾘｩ窶ｦ";
+    public static final String LyM2S = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾙ・・・ﾘｧﾙ・・ｵﾘｯﾘｱ";
+    public static final String rpGjxz = "ﾘｧﾙ・・畏ｶﾘｹ X";
+    public static final String HIkfds = "ﾘｧﾙ・・畏ｶﾘｹ Y";
+    public static final String sclU4jWW = "ﾘｧﾙ・・畏ｶﾘｹ Z";
+    public static final String ozb27H = "ﾘｧﾙ・・ほ韓ｧﾘｳ (%)";
+    public static final String y2SOaP60t = "ﾘｧﾙ・・ほ韓ｧﾘｳ X (%)";
+    public static final String ChjB7ipXE = "ﾘｧﾙ・・ほ韓ｧﾘｳ Y (%)";
+    public static final String J0aYs = "ﾘｧﾙ・・ほ韓ｧﾘｳ X";
+    public static final String rz12Ox7 = "ﾘｧﾙ・・ほ韓ｧﾘｳ Y";
+    public static final String uq5grBj = "ﾙ・ｵﾙ・ﾘｧﾙ・・ほ韓ｧﾘｳ X/Y";
+    public static final String BpCXa3 = "ﾘｱﾘｨﾘｷ ﾘｧﾙ・・ほ韓ｧﾘｳ X/Y";
+    public static final String o0BzguZfK = "ﾘｧﾙ・・畏ｶﾘｹ";
+    public static final String UeIa1tnGh = "ﾙ・ｵﾙ・ﾘｧﾙ・｣ﾘｨﾘｹﾘｧﾘｯ";
+    public static final String YRoQQi1NB = "ﾘｯﾙ・ｬ ﾘｧﾙ・｣ﾘｨﾘｹﾘｧﾘｯ";
+    public static final String RTT4ocz = "ﾙ畏ｶﾘｹ ﾘｧﾙ・・ほ・;
+    public static final String YDJXxHx = "ﾘｧﾘｳﾘｭﾘｨ ﾙ・・ｧ ﾙ・・ほ・ﾘｧﾙ・ｷﾘｨﾙぺｩ";
+    public static final String ulhttGfCu = "ﾘｯﾙほ館・;
+    public static final String goRyDhFb = "ﾙ・ｳﾘｪﾙほ館・;
+    public static final String qbqfZ = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾙ・・ｧﾙ・ｪﾘｱﾘｧﾘｶﾙ・;
+    public static final String nCVPlxav = "ﾘｪﾘｹﾘｨﾙ韓ｱ窶ｦ";
+    public static final String E7l16 = "ﾘｧﾙ・ｯﾙ畏ｱﾘｧﾙ・;
+    public static final String QvjT5ll = "ﾘｧﾙ・ｯﾙ畏ｱﾘｧﾙ・X";
+    public static final String ILBREiD = "ﾘｧﾙ・ｯﾙ畏ｱﾘｧﾙ・Y";
+    public static final String zPZfl = "ﾘｧﾙ・ｯﾙ畏ｱﾘｧﾙ・Z";
+    public static final String PykKwCrNJ = "ﾘｧﾙ・ｹﾘｪﾘｧﾙ・ｩ";
+    public static final String ySbnrOhB = "ﾘｧﾙ・ｹﾘｪﾘｧﾙ・ｩ (%)";
+    public static final String OysJFfwE9 = "ﾘｧﾙ・ｧﾘｱﾘｪﾙ・ｧﾘｲ X";
+    public static final String Dcf7y = "ﾘｧﾙ・ｧﾘｱﾘｪﾙ・ｧﾘｲ Y";
+    public static final String YclJE = "ﾘｧﾘｱﾘｪﾙ・ｧﾘｲ ﾙ・ｳﾘｨﾙ・;
+    public static final String fYUvDJ = "ﾙ・ｭﾘｧﾘｰﾘｧﾘｩ ﾘ･ﾙ・・ﾘｧﾙ・・畏ｭﾘｩ";
+    public static final String qlVoZui = "ﾘｧﾙ・ｳﾙ・ｧﾘｪ";
+    public static final String nCCX3NG = "ﾘｧﾙ・ｧﾘｱﾘｪﾙ・ｧﾘｲ ﾙ畏ｧﾙ・・ｭﾘｧﾘｰﾘｧﾘｩ";
+    public static final String ZEs6HvYC = "ﾙ・ｭﾘｱﾘｱ ﾘｧﾙ・・ｮﾘｷﾘｷﾘｧﾘｪ";
+    public static final String uheUhko = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘ･ﾘｷﾘｧﾘｱ ﾘｱﾘｦﾙ韓ｳﾙ・;
+    public static final String bzfNCpUGK = "ﾘｳﾘｱﾘｹﾘｩ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・;
+    public static final String FfkMsfiq = "ﾙ・ｳﾘｪﾙ異・ﾘｧﾙ・ｵﾙ畏ｪ";
+    public static final String zp1rN197 = "ﾙ・ｪﾙ・;
+    public static final String rg4iXDir = "ﾙ・ｧ ﾙ・異・100% ﾙ館証ｷﾘｨﾙ勺胎・ﾘｹﾙ・ｯ ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ ﾙ・ぺｷﾘ・ﾙ・・ｧ ﾘｪﾘｳﾘｪﾘｷﾙ韓ｹ ﾘｧﾙ・・ｹﾘｧﾙ館・ｩ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・ﾘｨﾘｵﾙ畏ｪ ﾘ｣ﾘｹﾙ・・ﾙ・・ﾘｧﾙ・・ｵﾘｯﾘｱ.";
+    public static final String bdA7A = "ﾘｶﾘｨﾘｷ ﾘｧﾙ・ｲﾙ・・;
+    public static final String aHWSCITjA = "ﾙ韓ｹﾙ・・ﾘｪﾘｯﾘｱﾙ滞ｬ ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ ﾘｹﾙ・・ﾙ・ぺｧﾘｷﾘｹ ﾘｧﾙ・・韓ｯﾙ館・ﾙ畏ｧﾙ・ｵﾙ畏ｪ.";
+    public static final String eAB0G = "ﾘｧﾘｳﾘｭﾘｨ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ ﾘｹﾙ・ｯ ﾘｷﾘｱﾙ・・ﾘｧﾙ・・ぺｷﾘｹ: ﾙ・・・ｧ ﾘｧﾘｨﾘｪﾘｹﾘｯﾘｪ ﾙほ・滞ｪ ﾘｧﾙ・ｳﾘｱﾘｹﾘｩﾘ・ﾙ異・・・ｧ ﾘｧﾙぺｪﾘｱﾘｨﾘｪ ﾘｲﾘｧﾘｯﾘｪ.";
+    public static final String gmbw3u = "ﾘｪﾘｭﾘｯﾘｯ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ ﾘ｣ﾙ・ﾙ・ｭﾘｸﾘｩ ﾙ・・ﾘｭﾘｱﾙ・ｩ ﾘｧﾙ・ 3D ﾘｪﾘｸﾙ・ｱ ﾙ・・ｧ: ﾙ・・・ｧ ﾘｧﾘｨﾘｪﾘｹﾘｯﾘｪ ﾘ｣ﾘｨﾘｷﾘ｣ﾘ・ﾙ異・・・ｧ ﾘｧﾙぺｪﾘｱﾘｨﾘｪ ﾘ｣ﾘｳﾘｱﾘｹﾘ・ﾙ畏ｧﾙ・ほ館・ﾘｧﾙ・・ｪﾘｳﾘｧﾙ異韓ｩ ﾘｪﾘｫﾘｨﾙ滞ｪﾙ・ｧ. ﾙ韓ｨﾙほ・ﾘｷﾙ異・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾙ・・ｧ ﾙ・・";
+    public static final String uJiQw = "ﾘｧﾘｮﾘｪﾘｱ ﾙ・ぺｷﾘｹ ﾘｭﾘｱﾙ・ｩ ﾙ・・ﾘｪﾘｹﾘｯﾙ館・3D 窶ｺ ﾘｧﾙ・ｭﾘｱﾙ・ｩ ﾙ・ｪﾘｺﾙ館韓ｱ ﾘｳﾘｱﾘｹﾘｪﾙ・";
+    public static final String ttsFboFV4 = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｶﾘｨﾘｷ";
+    public static final String utkEm = "ﾘｧﾘｳﾘｪﾙ館・ｧﾘ｡ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ";
+    public static final String bJeSc = "ﾘ･ﾙ館ぺｧﾙ・;
+    public static final String JkxGXwEG = "ﾙ・ｲﾘｬ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ";
+    public static final String G2tUMZUkZ = "ﾘｧﾙ・ｪﾘｯﾙ・・ﾘｧﾙ・ｶﾙ畏ｦﾙ・;
+    public static final String kVycTzp = "ﾙ館・・｣ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・ｧﾙぺｵﾘｩ ﾙ・・ﾘｧﾙ・・ぺｷﾘｹ ﾘｧﾙ・・ｨﾘｷﾙ滞｣. ﾘｧﾙ・ｪﾘｯﾙ・・ﾘｧﾙ・ｶﾙ畏ｦﾙ・ﾘ｣ﾙ畏ｶﾘｭ ﾙ・・・・ﾘ｣ﾘｫﾙほ・・ﾙ異ぺｯ ﾙ館・異・ﾘｭﾙ畏ｧﾙ・ﾘｧﾙ・｣ﾘｬﾘｳﾘｧﾙ・ﾘｳﾘｱﾙ韓ｹﾘｩ ﾘｧﾙ・ｭﾘｱﾙ・ｩ.";
+    public static final String igkqwSB = "ﾙ・ｵ";
+    public static final String rFqu1 = "ﾘｧﾙ・・ｭﾘｱﾙ胎・;
+    public static final String fInga0ew = "ﾘｮﾙ韓ｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・ｳﾘｧﾘｱ";
+    public static final String p2h5R = "ﾘｧﾙ・・ｳﾘｧﾘｱ";
+    public static final String LyH4UOJdZ = "ﾘｨﾙ・ｧ";
+    public static final String SDm45RNKd = "ﾘｧﾘｱﾘｳﾙ・ﾙ・ｳﾘｧﾘｱﾙ筋ｧ ﾙ・・ﾘｧﾙ・ほ・ｧﾘｹ 竊・ﾘｱﾘｳﾙ・";
+    public static final String fSrzx9T = "ﾘｹﾙ・ｳ ﾘｧﾙ・・ｳﾘｧﾘｱ";
+    public static final String DaKZR = "ﾘｹﾙ・畏ｯﾙ・ﾘｹﾙ・・ﾘｧﾙ・・ｳﾘｧﾘｱ";
+    public static final String YrdZsm2N = "ﾙ・ｱﾘｶ ﾘｧﾙ・・ｭﾘｧﾘｰﾘｧﾘｩ";
+    public static final String ZsjSaqg = "ﾘｧﾙ・・ｧﾙ・ｴ ﾘｧﾙ・｣ﾙ異・;
+    public static final String eR8kdLLD = "ﾘｧﾙ・・ｧﾙ・ｴ ﾘｧﾙ・｣ﾘｮﾙ韓ｱ";
+    public static final String hLp5n = "ﾘｧﾙ・ｪﾘｨ ﾘｧﾙ・・ｵ ﾙ・・ｧ...";
+    public static final String bWgUnjt = "ﾘｧﾙ・ｭﾘｬﾙ・;
+    public static final String sMrqKdx7 = "ﾘｧﾙ・ｪﾘｨﾘｧﾘｹﾘｯ";
+    public static final String GBntYJi = "ﾘｧﾙ・ｳﾘｷﾘｱ";
+    public static final String XUKoRHI = "ﾘｧﾙ・ｮﾘｷ";
+    public static final String eD3O29 = "ﾘｧﾙ・・・ｷ";
+    public static final String RGOVY85 = "ﾘｧﾙ・ｪﾘｮﾘｷﾙ韓ｷ";
+    public static final String btOOX = "ﾘｧﾙ・｣ﾘｭﾘｱﾙ・;
+    public static final String zgUf2R6D3 = "ﾘｧﾙ・｣ﾘｵﾙ・;
+    public static final String B7MRo = "ﾙ・・・ｧ ﾙ・ｨﾙ韓ｱﾘｩ";
+    public static final String lzpv3 = "ﾙ・・・ｧ ﾘｵﾘｺﾙ韓ｱﾘｩ";
+    public static final String KJhseckpq = "ﾘ｣ﾙ異・ﾘｭﾘｱﾙ・ﾙ・ｨﾙ韓ｱ";
+    public static final String mPw7q = "ﾙ・・・ﾘｳﾘｷﾘｱ";
+    public static final String ezTY0 = "ﾙ・ｪﾙ・ｩ";
+    public static final String X3skV1y = "ﾘｧﾙ・ｭﾘｴﾙ畏ｩ";
+    public static final String XjrT0j = "ﾘｧﾙ・ｲﾘｧﾙ異韓ｩ";
+    public static final String eLrjA = "ﾘｮﾘｧﾘｱﾘｬ";
+    public static final String Br5F9bqv = "ﾙ畏ｳﾘｷ";
+    public static final String wAMCTqx = "ﾘｯﾘｧﾘｮﾙ・;
+    public static final String Nn31NjBs = "ﾘｭﾘｧﾘｯ";
+    public static final String wglSLK = "ﾙ・ｱﾘｨﾘｹ ﾙ・ぺｱﾘｩ";
+    public static final String w0C8eZN = "ﾘｧﾙ・ｪﾙ・ｧﾙ・ﾘｧﾙ・｣ﾘｳﾘｷﾘｱ ﾘｹﾙ・ｯ ﾘｭﾘｧﾙ・ｩ ﾘｧﾙ・・ｱﾘｨﾘｹ";
+    public static final String T8vEwV = "ﾘｹﾙ・畏ｯﾙ・;
+    public static final String qYNPmCh = "ﾘｶﾘｨﾘｷ";
+    public static final String RkoK7W2Xg = "ﾘ｣ﾘｹﾙ・・;
+    public static final String IgLI0pL = "ﾙ畏ｳﾘｷ";
+    public static final String lRtpNGHU = "ﾘ｣ﾘｳﾙ・・;
+    public static final String Qt5omzVZV = "ﾘｭﾙ・ｸ ﾘｧﾙ・・・ｷ";
+    public static final String fl0gBm = "ﾘｪﾙ・ﾘｭﾙ・ｸ ﾘｧﾙ・・・ｷ";
+    public static final String iYUn58yo = "ﾘｭﾘｰﾙ・ﾙ・ｰﾘｧ ﾘｧﾙ・・・ｷﾘ・;
+    public static final String kQxWNR = "ﾘｳﾙ館証ｭﾘｰﾙ・ﾙ・・ﾙ・・ﾘｧﾙ・・ｴﾘｧﾘｱﾙ韓ｹ. ﾘｧﾙ・・ｵ ﾘｧﾙ・ｰﾙ・ﾙ韓ｳﾘｪﾘｮﾘｯﾙ・・ﾘｨﾘｧﾙ・・ｹﾙ・ﾙ韓ｨﾙほ・ﾙ・・ｧ ﾙ・・";
+    public static final String Nm2t6 = "ﾙ・ｸﾙ館・;
+    public static final String k8rCoeWM = "ﾘｭﾘｯﾙ畏ｯ";
+    public static final String xfi3Z = "ﾘｪﾘｹﾙ・館・;
+    public static final String NKNRY = "ﾘ｣ﾙ・館・;
+    public static final String qXx8A = "ﾙ・館異・;
+    public static final String PDyqTgjB = "ﾘｧﾙ・ｧﾙ・ｪﾘｱﾘｧﾘｶﾙ・;
+    public static final String e3HaO4Wz = "ﾘｧﾘｨﾘｭﾘｫ ﾘｹﾙ・ﾘｮﾘｷ";
+    public static final String bqTDh76uC = "ﾘｧﾙ・・・;
+    public static final String MRrS92BS = "ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯﾘｩ";
+    public static final String UmM6x = "ﾘｧﾙ・・ｸﾘｧﾙ・;
+    public static final String azblyrFC = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｮﾘｷﾙ畏ｷ ﾙ・ｷﾘｧﾘｨﾙぺｩ";
+    public static final String QQyhf6dn = "ﾘｧﾙ・・ｵ ﾘｧﾙ・ｰﾙ・ﾙ韓ｳﾘｪﾘｮﾘｯﾙ・ﾙ・ｰﾘｧ ﾘｧﾙ・ｮﾘｷﾘ・ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ ﾘ｣ﾙ・ﾘｺﾙ韓ｱﾙ・・ﾘｳﾙ韓ｪﾘｭﾙ異・ﾘ･ﾙ・・ﾘｧﾙ・ｮﾘｷ ﾘｧﾙ・ｧﾙ・ｪﾘｱﾘｧﾘｶﾙ・ ﾙ・ｧ ﾙ館・・・ﾘｧﾙ・ｪﾘｱﾘｧﾘｬﾘｹ ﾘｹﾙ・ﾘｰﾙ・・";
+    public static final String FVqNx = "ﾘｧﾙ・・ｭﾘｧﾘｰﾘｧﾘｩ";
+    public static final String A4AtsLm = "ﾘ｣ﾙ・畏ｧﾙ・ﾘ｣ﾘｮﾘｱﾙ・;
+    public static final String hATUL = "ﾙ・ｧﾘｦﾙ・;
+    public static final String bYC1S3WX = "ﾙ・ｧ ﾙ・ｭﾘｱﾙ胎・ｧﾘｪ ﾘｨﾘｹﾘｯ.";
+    public static final String lpcPh4q = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ・ｭﾘｱﾙ胎・;
+    public static final String y0xDAxG = "ﾙ・ｳﾘｮ ﾘｧﾙ・ｭﾘｱﾙ・ｩ";
+    public static final String aaN98VJ = "ﾘｪﾙ・ｱﾘｧﾘｱ ﾘｧﾙ・ｭﾘｱﾙ・ｩ";
+    public static final String bUTzCtRc = "ﾙ・ｳﾘｮ ﾙ・・ﾘｧﾙ・ｭﾘｱﾙ・ｧﾘｪ";
+    public static final String jum9Kn = "ﾙ館畏ｬﾘｯ ﾙ・ｭﾘｱﾙ胎・ﾘ｢ﾘｮﾘｱ ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｨﾙ・ｰﾘｧ ﾘｧﾙ・ｧﾘｳﾙ・;
+    public static final String PHYknYa = "ﾙ・ｵﾙ・ﾘｧﾙ・ｭﾘｱﾙ・ｩ";
+    public static final String r7hRH7 = "ﾘｪﾙ・ﾙ・ｳﾘｮ ﾘｧﾙ・ｭﾘｱﾙ・ｩ";
+    public static final String xqZO4 = "ﾙ・・ﾘｪﾙ詔・ｳﾘｮ ﾘ｣ﾙ・ﾘｭﾘｱﾙ・ｩ";
+    public static final String jHOMB = "ﾘｧﾙ・畏ｭﾘｯﾘｩ";
+    public static final String Bd21E = "ﾘｧﾙ・・・;
+    public static final String BzKHLS36z = "ﾙ・・・ﾘｭﾘｱﾙ・;
+    public static final String xSiwlC = "ﾙ・・・ﾙ・・・ｩ";
+    public static final String G5CK4 = "ﾙ・・・ﾘｳﾘｷﾘｱ";
+    public static final String yv9I8 = "ﾘｪﾘｯﾙ・・;
+    public static final String jdDUde7s = "ﾘｯﾘｮﾙ異・ﾘｯﾙ・ｹﾘｩ ﾙ畏ｧﾘｭﾘｯﾘｩ: ﾘｧﾙ・ほ畏ｩ ﾙ畏ｧﾙ・ｪﾘ｣ﾘｮﾙ韓ｱ ﾙ異ほ館・ﾘｧﾙ・ｨﾘｯﾘｧﾙ韓ｩ";
+    public static final String ZnK0p = "ﾙ・ｷﾘｧﾙ・;
+    public static final String UyMHhyIR3 = "ﾘｮﾘｵﾘｧﾘｦﾘｵ ﾙ館ほ畏ｯﾙ・ｧ ﾙ・ｭﾘｯﾙ拙滞ｯﾘｧ ﾘｧﾙ・・ｷﾘｧﾙ・ﾙ畏ｧﾙ・ｪﾘｰﾘｨﾘｰﾘｨ";
+    public static final String DrZmwry = "ﾘ･ﾘｶﾘｧﾙ・ｩ";
+    public static final String G1r4vC = "ﾙ・ｰﾘｧ ﾘｧﾙ・・ｭﾘｱﾙ胎・ﾙ・ｧﾘｱﾘｺ. ﾘ｣ﾘｶﾙ・ﾘｮﾘｧﾘｵﾙ韓ｩ ﾙ・・ｨﾘｯﾘ｡.";
+    public static final String i7IS6EX = "ﾘｮﾘｧﾘｵﾙ韓ｩ";
+    public static final String eG3dD = "ﾙ・ｭﾘｯﾙ拙滞ｯ";
+    public static final String iNOuY1r4 = "ﾙ・ほ・ﾙ・｣ﾘｹﾙ・・;
+    public static final String UbQhIB = "ﾙ・ほ・ﾙ・｣ﾘｳﾙ・・;
+    public static final String kAIBts8Y = "ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾙ・ｳﾘｨﾙぺｩ";
+    public static final String pJTAbfkQ2 = "ﾘｯﾘｮﾙ異・;
+    public static final String ILEyUqd = "ﾘｮﾘｱﾙ畏ｬ";
+    public static final String RfzKPzFB = "ﾘｪﾙ・ｱﾘｧﾘｱ";
+    public static final String BmrIJMWdv = "ﾙぺｱﾙ韓ｨﾙ筋ｧ";
+    public static final String F4epI96U = "ﾘｨﾘｭﾘｫ ﾙ・・ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ";
+    public static final String FmY8vzddI = "ﾙ・ｳﾘｭ ﾘｧﾙ・ｨﾘｭﾘｫ";
+    public static final String oqY9M = "ﾘｧﾙ・・ｳﾘｪﾘｮﾘｯﾙ・ｩ ﾙ・､ﾘｮﾘｱﾙ筋ｧ";
+    public static final String nAaSEL = "ﾘｧﾙ・・・;
+    public static final String krPVmAa = "ﾘｴﾘｧﾘｦﾘｹﾘｩ";
+    public static final String jH8C1Y2 = "ﾘｪﾘｴﾙ異館・;
+    public static final String aXfJve = "ﾙ・ｭﾘｧﾙ・ｧﾘｩ";
+    public static final String xRu4xy = "ﾘｪﾙ異・韓ｯ";
+    public static final String EEWyZ1C = "ﾘｭﾘｱﾙ・ｩ";
+    public static final String zicgL77 = "ﾘｪﾙ・・館・;
+    public static final String Quy33 = "ﾘ･ﾙぺｵﾘｧﾘ｡ ﾙ・異・・;
+    public static final String tuSvBfW = "ﾘｧﾙ・ｪﾙぺｧﾙ・;
+    public static final String NtUTusc = "ﾘｧﾙ・ｪﾘｭﾙ・・;
+    public static final String zXwLF1 = "ﾘｧﾙ・ｪﾙ・ｱﾘｧﾘｱ";
+    public static final String aB2c1 = "ﾙ畏ｵﾙ・ｧﾘｪ ﾘｨﾙ・・ｳﾘｩ ﾙ畏ｧﾘｭﾘｯﾘｩ";
+    public static final String It3EpOWBz = "ﾙ韓ｭﾘｪﾘｧﾘｬ Repeater ﾘ･ﾙ・・ﾘｷﾘｨﾙぺｩ ﾙ・・ｧ ﾘｵﾙ畏ｱﾘｪﾙ・ｧ ﾘｧﾙ・ｮﾘｧﾘｵﾘｩ";
+    public static final String rKI0i = "ﾙ韓ｭﾘｪﾘｧﾘｬ ﾘ･ﾙ・・Repeater ﾙ・異ほ・;
+    public static final String GQxcT6qw = "ﾘｧﾙ・ほ・ﾘｪﾘｭﾘｪ Repeater";
+    public static final String W4v6GKmLV = "ﾙ・ｧ ﾙ館畏ｬﾘｯ Proximity ﾙ・異ほ・窶・ﾙ館証ｳﾘｪﾘｮﾘｯﾙ・ﾙ・ｱﾙ・ｲ ﾘｧﾙ・ｪﾘｮﾘｷﾙ韓ｷ";
+    public static final String diPhZ = "ﾘｺﾙ韓ｱ ﾙ・ｪﾘｧﾘｭ ﾙ・ｹ Trail";
+    public static final String tGzhJS = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ・証ｹﾘｯﾙ拙胎・;
+    public static final String pou64uGr = "ﾘｪﾘ｣ﾘｫﾙ韓ｱ";
+    public static final String ksLEU = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ.\nﾘｧﾘｶﾘｺﾘｷ + ﾙ・・･ﾘｶﾘｧﾙ・ｩ.";
+    public static final String QXwVLq = "ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ";
+    public static final String wjegx6Q = "ﾙ・ｳﾘｮ ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱ";
+    public static final String oX71EPP1j = "ﾘｪﾙ・ｱﾘｧﾘｱ ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱ";
+    public static final String oLK0r = "ﾙ・ｳﾘｮ ﾙ・・ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ";
+    public static final String CfP6GR1 = "ﾙ・ｵﾙ・ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱ";
+    public static final String hhnaPsco = "ﾘｪﾙ・ﾙ・ｳﾘｮ ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱ";
+    public static final String nZGTs = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｪﾘｳﾙ・韓ｩ ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱ";
+    public static final String A13FfAlK = "ﾘｧﾘｳﾙ・ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱ";
+    public static final String wL8I2CKnm = "ﾙ館畏ｬﾘｯ ﾘｪﾘ｣ﾘｫﾙ韓ｱ ﾘ｢ﾘｮﾘｱ ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｨﾙ・ｰﾘｧ ﾘｧﾙ・ｧﾘｳﾙ・;
+    public static final String Rxqdg4xNH = "ﾙ韓ｬﾘｨ ﾘｪﾘｭﾘｯﾙ韓ｫ ﾘｧﾙ・ｪﾘｹﾘｨﾙ韓ｱﾘｧﾘｪ ﾘｧﾙ・ｪﾙ・ﾘｪﾘｳﾘｪﾘｮﾘｯﾙ・ﾘｧﾙ・ｧﾘｳﾙ・ﾘｧﾙ・ぺｯﾙ館・ﾘ･ﾙ・・ﾘｧﾙ・ｧﾘｳﾙ・ﾘｧﾙ・ｬﾘｯﾙ韓ｯ.";
+    public static final String nP45DG = "ﾙ・ｳﾘｮ ﾙ・ｱﾘｬﾘｹ ﾘｧﾙ・ｪﾘｹﾘｨﾙ韓ｱ";
+    public static final String VEr7f = "ﾘｪﾙ・ﾙ・ｳﾘｮ ﾙ・ｱﾘｬﾘｹ ﾘｧﾙ・ｪﾘｹﾘｨﾙ韓ｱ";
+    public static final String ESM3nLVWx = "ﾙ・・ﾙ館詔・ｳﾘｮ ﾘ｣ﾙ・ﾘｪﾘ｣ﾘｫﾙ韓ｱ";
+    public static final String HHd6iUr = "ﾘｧﾙ・・ｳ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ ﾙ・ｪﾘｭﾘｯﾙ韓ｯﾙ・ｧ";
+    public static final String JxbFETX8 = "ﾙ・・ﾙ館詔・ｳﾘｮ ﾘｴﾙ韓｡ ﾘｨﾘｹﾘｯ";
+    public static final String tDduBOG7 = "ﾘｧﾙ・・畏ｭﾘｩ ﾘｧﾙ・・ｭﾙ・畏ｸﾘｩ";
+    public static final String RULIFB5Z = "ﾘｧﾘｶﾘｺﾘｷ ﾙ・ｷﾙ異・筋ｧ ﾙ・・ｭﾘｰﾙ・;
+    public static final String TtszB3WS = "ﾘｧﾙ・ｪﾙぺｧﾘｷ ﾙ・・ﾘｧﾙ・・ｹﾘｧﾙ館・ｩ";
+    public static final String IFeBVD = "ﾘｭﾙ・ｸ ﾘｧﾙ・・異・;
+    public static final String OcMvl8qfV = "ﾘｧﾘｳﾘｭﾘｨ ﾙ・・ｧﾙ・ｪﾙぺｧﾘｷ";
+    public static final String f0yNULz = "ﾘｧﾙ・・異・;
+    public static final String EXVA7hdZ = "ﾘｨﾙ・ｧ";
+    public static final String qRyk3wvH = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘｷﾘｨﾙぺｩ ﾘｴﾙ・・;
+    public static final String GrwSxj = "ﾘｭﾘｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ";
+    public static final String rRSBiCem = "ﾘｧﾘｳﾘｪﾘｮﾘｱﾘｧﾘｬ ﾘｧﾙ・ｵﾙ畏ｪ";
+    public static final String VnaAqpU = "ﾘｪﾙ・ﾘｧﾘｳﾘｪﾘｮﾘｱﾘｧﾘｬ ﾘｧﾙ・ｵﾙ畏ｪ ﾘ･ﾙ・・ﾙ・ｳﾘｧﾘｱ ﾘｬﾘｯﾙ韓ｯ (ﾘｧﾙ・・韓ｯﾙ館・ﾙ・・ｪﾙ異・";
+    public static final String Yr17B4 = "ﾘｧﾙ・ｪﾘｹﾘｨﾘｦﾘｩ";
+    public static final String WQnR5 = "ﾘｧﾙ・ｭﾘｯ";
+    public static final String EV8w3vB = "ﾘｧﾙ・ｴﾙ・・;
+    public static final String h8reh2LOS = "ﾘｶﾘｨﾘｷ";
+    public static final String UPqvNMx = "ﾘｧﾙ・ｹﾘｱﾘｶ";
+    public static final String gLyF1RBgU = "ﾘｧﾙ・ｧﾘｱﾘｪﾙ・ｧﾘｹ";
+    public static final String UAf6bt = "ﾘｧﾙ・ｹﾙ・・;
+    public static final String VrcxIKu7L = "ﾘｧﾙ・ｱﾙ・・;
+    public static final String tTXWGp4 = "ﾘｧﾙ・ｳﾙ詔胎・・;
+    public static final String ETDAQXR = "ﾘｧﾙ・ｧﾙ・ｪﾘｯﾘｧﾘｯ";
+    public static final String bb8rji = "ﾘｧﾙ・ｲﾘｧﾙ異韓ｩ";
+    public static final String T7yOJhhY = "ﾘｧﾙ・ｱﾘ｣ﾘｳ";
+    public static final String l5YgV1 = "ﾘｧﾙ・ｬﾘｳﾙ・;
+    public static final String WEwnLV8 = "ﾘｧﾙ・ｳﾘｹﾘｩ";
+    public static final String FtMQq = "ﾘｧﾙ・・ｭﾙ畏ｱ";
+    public static final String wrzFm = "ﾘｧﾙ・ｭﾘｬﾙ・;
+    public static final String OeOmJ = "ﾘｧﾙ・ｴﾙ・・;
+    public static final String Kh5JpCl = "ﾘｹﾘｱﾘｶ ﾘｧﾙ・ｭﾘｯ";
+    public static final String wcazPKFoT = "ﾙほ・・ﾘｧﾙ・・ｳﾘｨﾘｩ";
+    public static final String fj6lJKQ = "ﾘｪﾘｯﾘｱﾙ滞ｬ";
+    public static final String nldcZ = "ﾘｮﾘｷﾙ・;
+    public static final String SEijLnmp = "ﾘｴﾘｹﾘｧﾘｹﾙ・;
+    public static final String eWAvqcxt8 = "ﾘｧﾙ・ｲﾘｧﾙ異韓ｩ";
+    public static final String Gq03adhQz = "ﾘｧﾙ・・ｱﾙ・ｲ X";
+    public static final String oeUUG = "ﾘｧﾙ・・ｱﾙ・ｲ Y";
+    public static final String l4kDbf2Yf = "ﾘｧﾙ・ｨﾘｯﾘｧﾙ韓ｩ";
+    public static final String ykdJZaf9L = "ﾘｧﾙ・・・ｧﾙ韓ｩ";
+    public static final String BAutgQ1 = "ﾘｨﾘｯﾘｧﾙ韓ｩ ﾘｧﾙ・ｪﾘｯﾘｱﾙ滞ｬ";
+    public static final String s9nJrm = "ﾙ・・ｧﾙ韓ｩ ﾘｧﾙ・ｪﾘｯﾘｱﾙ滞ｬ";
+    public static final String igWi8J = "ﾘｪﾘｨﾘｯﾙ館・ﾘｧﾙ・｣ﾙ・畏ｧﾙ・;
+    public static final String qLCGT = "ﾘｧﾙ・ｪﾘｯﾘｱﾙ滞ｬ ﾙ・・ｹﾙ胎・(ﾘｶﾘｨﾘｷ). ﾙ韓ｸﾙ・ｱ ﾙ・ｰﾘｧ ﾘｧﾙ・・異・ﾘｹﾙ・ｯ ﾘ･ﾙ館ぺｧﾙ・・;
+    public static final String rNdqki = "ﾘｨﾘｭﾘｬﾙ・ﾘｧﾙ・ｪﾘｱﾙ・韓ｨ";
+    public static final String p6neFw = "ﾘｨﾙ・・ｳ ﾘｭﾘｬﾙ・ﾘｧﾙ・ｪﾘｱﾙ・韓ｨ";
+    public static final String MJccBRGxk = "ﾙ・ｪﾘｬﾙ・;
+    public static final String IFTc1ZGJ = "ﾘｷﾘｨﾙぺｩ ﾙ・ｪﾘｬﾙ・;
+    public static final String xi6mp = "ﾙ・ｳﾘｧﾘｱ";
+    public static final String hGdTRFb = "ﾘｱﾘｳﾙ・;
+    public static final String AsuoQS5 = "ﾘｧﾙ・・ｳﾘｧﾘｱ";
+    public static final String tThc63z = "ﾘ｣ﾘｨ ﾘｧﾙ・・ぺｷﾘｩ";
+    public static final String Oy4LmH = "ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾙ・ｧﾘｦﾙ・ﾙ・ｧﾘｱﾘｺ ﾙ・・ｧ";
+    public static final String gtauzr = "ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾙ・ｧﾘｦﾙ・ｧﾘｪ ﾙ・ｧﾘｱﾘｺﾘｩ ﾙ・・・ﾘｧﾙ・・ぺｧﾘｷ";
+    public static final String l4Hvmml8 = "ﾘｱﾘｨﾘｷ ﾘｨﾙ";
+    public static final String bgTuWPUhH = "ﾙ・・ﾘｧﾙ・ｱﾘｨﾘｷ";
+    public static final String YUYLup = "ﾙ・ｧ ﾙ・ｧﾘｦﾙ・ｧﾘｪ ﾙ・ｧﾘｱﾘｺﾘｩ ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｭﾘｧﾙ異韓ｩ";
+    public static final String wcOHhm = "ﾘｧﾙ・・ｲﾙ韓ｯ";
+    public static final String xnEwz9hVh = "ﾙ・ｹﾘｧﾙ館・ｩ";
+    public static final String HgK5Vl6 = "ﾘｧﾙ・・ｹﾘｧﾙ館・ｩ ﾙ・・ｹﾙ胎・ｩ ﾂｷ ﾘｧﾙ・ｪﾘｹﾘｯﾙ館・ﾙ・ｪﾙ異ほ・ﾙ・､ﾙぺｪﾙ筋ｧ";
+    public static final String qb1PpZK = "ﾘｧﾙ・ｧﾘｳﾘｪﾘｯﾙぺｧﾙ・;
+    public static final String TxycDRdE = "ﾘｨﾘｯﾘｧﾙ韓ｩ ﾘｧﾙ・ｧﾘｳﾘｪﾘｯﾙぺｧﾙ・;
+    public static final String gMsaley1b = "ﾙ・・ｧﾙ韓ｩ ﾘｧﾙ・ｧﾘｳﾘｪﾘｯﾙぺｧﾙ・;
+    public static final String yTQFys = "ﾘｪﾘｮﾙ・館・ﾘｧﾙ・ｧﾘｳﾘｪﾘｯﾙぺｧﾙ・;
+    public static final String tn9In = "ﾘｧﾘｳﾘｭﾘｨ ﾙ・・ｪﾘｭﾘｱﾙ館・;
+    public static final String hjjDEj = "ﾙほ・・;
+    public static final String iAExh = "ﾘｪﾘｭﾘｯﾙ韓ｯ";
+    public static final String FUVvZxWGi = "ﾙ・ｧﾘｹﾙ・;
+    public static final String EyEjhLpAO = "ﾘｱﾙ・・;
+    public static final String b1UBBNLYI = "ﾘｭﾘｱ";
+    public static final String lV2pJ5 = "ﾘｭﾘｰﾙ・;
+    public static final String wbZUL = "ﾘｧﾙ・・ぺｷﾘｩ ﾘｧﾙ・ｳﾘｧﾘｨﾙぺｩ";
+    public static final String EwlRESHx = "ﾘｧﾙ・・ぺｷﾘｩ ﾘｧﾙ・ｪﾘｧﾙ・韓ｩ";
+    public static final String VFUyC7YF = "ﾙ・ｳﾘｧﾘｱ ﾘｬﾘｯﾙ韓ｯ";
+    public static final String gW0ZUbm = "ﾙ・ｳﾘｧﾘｱ ﾙ・ｺﾙ・・;
+    public static final String c2PS2zw = "ﾘｧﾙ・ｪﾙぺｧﾘｷ";
+    public static final String Kl9Om7Ysr = "ﾘｪﾙ・;
+    public static final String Yr06rg = "ﾘｫﾙほ畏ｨ ﾘｲﾙ畏ｬﾙ・ﾙ・ｱﾘｯﾙ・;
+    public static final String Q8vCfWq2 = "ﾘｧﾙ・･ﾘｵﾘｨﾘｹ: ﾙ・ぺｱﾘｩ = ﾘｱﾙ・・ﾂｷ ﾘｳﾘｭﾘｨ = ﾙ・・ｭﾙ・・ﾂｷ ﾙ・ぺｱﾘｩ ﾘｹﾙ・・ﾘｧﾙ・ｮﾘｷ = ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ・ぺｷﾘｩ";
+    public static final String TFGZk = "ﾘｧﾙ・･ﾘｵﾘｨﾘｹ: ﾘｧﾘｳﾘｭﾘｨ ﾘｧﾙ・・ぺｧﾘｷ ﾙ畏ｧﾙ・・ぺｧﾘｨﾘｶ ﾂｷ ﾙ・ぺｱﾘｩ ﾘｹﾙ・・ﾘｧﾙ・ｮﾘｷ = ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ・ぺｷﾘｩ";
+    public static final String PXcH4bbo = "ﾙ・ぺｱﾘｩ";
+    public static final String b043z = "ﾘｶﾘｺﾘｷ ﾙ・ｷﾙ異・;
+    public static final String aAWX8Fpzo = "ﾘｳﾘｭﾘｨ";
+    public static final String NSe0qPs3 = "ﾘｧﾘｱﾙ・ｹ ﾙ・・ｪﾘｭﾘｱﾙ韓ｱ";
+    public static final String z0RjZJX = "ﾙ畏ｧﾘｵﾙ・ﾘｧﾙ・ｶﾘｺﾘｷ窶ｦ";
+    public static final String HWwJL = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｳﾘｭﾘｨ";
+    public static final String h3AhcO61 = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘｱﾙ・・;
+    public static final String Li6kv4 = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ・・ｭﾙ・・;
+    public static final String fUZep = "ﾘｪﾘｭﾘｯﾙ韓ｯ";
+    public static final String QIEm9345 = "ﾘ･ﾙ・ｺﾘｧﾘ｡ ﾘｧﾙ・ｪﾘｭﾘｯﾙ韓ｯ";
+    public static final String AUtMIa = "ﾘ･ﾘｺﾙ・ｧﾙ・ﾘｧﾙ・・ｳﾘｧﾘｱ";
+    public static final String f83ILs3 = "ﾙ・ほ・ﾘｧﾙ・・ぺｷﾘｩ";
+    public static final String M3c5f = "ﾙ・ほ・ﾘｧﾙ・・ぺｨﾘｶ";
+    public static final String qVUD4pxU = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ・ぺｷﾘｩ ﾘｹﾙ・・ﾘｧﾙ・ｮﾘｷ";
+    public static final String UVOsn2il = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ・ぺｷﾘｩ ﾙ・・ﾘｧﾙ・・・ｪﾘｵﾙ・;
+    public static final String oBEEshgjQ = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ畏ｳﾘｭﾘｨ";
+    public static final String UZU7M0Kz = "ﾘｧﾙ・・ぺｷﾘｩ ﾘｧﾙ・｣ﾙ異・・;
+    public static final String jcTOC = "ﾙ・ぺｨﾘｶ ﾘｧﾙ・ｯﾘｮﾙ異・;
+    public static final String ju4Uf6de = "ﾙ・ぺｨﾘｶ ﾘｧﾙ・ｮﾘｱﾙ畏ｬ";
+    public static final String knc4Xfd = "ﾘｹﾙ・・ﾘｧﾙ・ｮﾘｷ";
+    public static final String e2Vg6c = "ﾙ・・ｪﾘｵﾙ・ﾘｧﾙ・ｮﾘｷ";
+    public static final String VpEmFpT = "ﾘｧﾙ・ｭﾘｯ";
+    public static final String TB40kuC = "ﾙぺｵ ﾘｧﾙ・・ｳﾘｧﾘｱﾘｧﾘｪ";
+    public static final String d5ICYTRg = "ﾘｧﾙ・ｷﾘｱﾙ・;
+    public static final String fA64O3 = "ﾘｧﾙ・畏ｵﾙ・ｩ";
+    public static final String Txec8rBhB = "ﾘｧﾙ・ｴﾘｱﾘｷﾘｩ";
+    public static final String I5TTIx = "ﾘｧﾙ・・ｬﾙ畏ｩ";
+    public static final String kNzuZTi = "ﾘ･ﾘｲﾘｧﾘｭﾘｩ ﾘｧﾙ・ｴﾘｱﾘｷﾘｩ";
+    public static final String EScMMx8 = "ﾘｧﾙ・ｨﾘｯﾘｧﾙ韓ｩ";
+    public static final String O8bTd5m = "ﾘｧﾙ・・・ｧﾙ韓ｩ";
+    public static final String ze6Fba = "ﾘｧﾙ・･ﾘｲﾘｧﾘｭﾘｩ";
+    public static final String xJvHhvtyl = "ﾙ・ｳﾘｷﾘｭ";
+    public static final String siPoiO5Oc = "ﾙ・ｳﾘｪﾘｯﾙ韓ｱ";
+    public static final String QhCrI = "ﾙ・ｱﾘｨﾘｹ";
+    public static final String G8oeKjbx = "ﾘｭﾘｧﾘｯ";
+    public static final String mYDcoeFTo = "ﾙ・ｳﾘｪﾘｯﾙ韓ｱ";
+    public static final String PYxtPZ = "ﾙ・ｴﾘｷﾙ異・;
+    public static final String k3arClo = "ﾙほ・ｧﾘｹ";
+    public static final String p8uHFfBP = "ﾘｧﾙ・｣ﾙほ・ｹﾘｩ";
+    public static final String BEo3CeU = "ﾘｧﾙ・ｭﾘｧﾙ・ｩ";
+    public static final String HsstD2K = "ﾙ・ｳﾘｪﾘｷﾙ館・;
+    public static final String IhgDfIcZE = "ﾘ･ﾙ・・館・ｬ";
+    public static final String VV7AWSP = "ﾙほ・・;
+    public static final String v6y7L = "ﾙ・ｧ ﾘ｣ﾙほ・ｹﾘｩ ﾘｨﾘｹﾘｯ. ﾘ｣ﾘｶﾙ・ﾙほ・ｧﾘｹﾙ筋ｧ ﾙ・ぺｵ ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｨﾘｴﾙ・・ﾙ・ｹﾙ館・";
+    public static final String Z4ztLr = "ﾘ｣ﾘｶﾙ・ﾙほ・ｧﾘｹﾙ筋ｧ ﾘ｣ﾙ・ﾘｧﾘｮﾘｪﾘｱ ﾙ畏ｧﾘｭﾘｯﾙ筋ｧ ﾘ｣ﾙ異・筋ｧ.";
+    public static final String pL8Qp2 = "ﾘｧﾙ・畏ｶﾘｹ";
+    public static final String HtqhYjc = "ﾙ・ｹﾙ・畏ｳ";
+    public static final String RwOQt7 = "ﾘｭﾘｰﾙ・ﾘｧﾙ・ほ・ｧﾘｹ";
+    public static final String ZBeCWe1ka = "ﾘｪﾙ・ｱﾘｧﾘｱ ﾘｧﾙ・ほ・ｧﾘｹ";
+    public static final String eoApm = "ﾘｪﾙ・ｹﾙ館・ﾘｧﾙ・ｭﾘｧﾙ・ｩ";
+    public static final String nW0wwj = "ﾘｹﾘｪﾘｧﾙ・ｩ ﾘｧﾙ・ほ・ｧﾘｹ";
+    public static final String H46R4CHOz = "ﾘｧﾙ・ｪﾙ畏ｳﾙ韓ｹ";
+    public static final String CCFXPF0 = "ﾘｱﾙ畏ｪﾙ・;
+    public static final String K0MjLsSnP = "ﾙ・ｱﾘｴﾘｧﾘｩ ﾘｱﾙ畏ｪﾙ・;
+    public static final String eBzj9N = "ﾘｨﾘｯﾘ｡ ﾙ・ｱﾘｴﾘｧﾘｩ ﾘｱﾙ畏ｪﾙ・;
+    public static final String ijnPjP = "ﾘｧﾘｱﾘｳﾙ・ﾘｨﾘｧﾙ・・異・ﾘｧﾙ・｣ﾘｮﾘｶﾘｱ ﾙ・異・ﾘｧﾙ・・ｧﾘｦﾙ・ ﾘｨﾘｯﾙ胎・ﾘ･ﾙ・・ﾂｫﾘｧﾙ・ｮﾙ・・韓ｩﾂｻ ﾙ畏ｧﾘｱﾘｳﾙ・ﾘｨﾘｧﾙ・｣ﾘｭﾙ・ｱ ﾙ・ｧﾘｳﾘｪﾘｨﾘｹﾘｧﾘｯ ﾙ・・ｧﾘｷﾙ・";
+    public static final String ckTbiE = "ﾘｧﾙ・・ｧﾘｦﾙ・;
+    public static final String WYmajH = "ﾘｧﾙ・ｮﾙ・・韓ｩ";
+    public static final String V7phbl = "ﾙ・ｱﾘｴﾘｧﾘｩ";
+    public static final String qJTKy = "ﾘｪﾘｪﾘｨﾙ滞ｹ ﾘｧﾙ・・ぺｷﾘｹ ﾙ・ｧﾙ・・筋ｧ";
+    public static final String dXMxY = "ﾘｪﾘｭﾘｯﾙ韓ｫ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・｣ﾘｮﾘｱﾙ・;
+    public static final String OAI0V4 = "ﾘ･ﾙ・ｺﾘｧﾘ｡";
+    public static final String QVEUB = "ﾘｪﾘｱﾘｧﾘｬﾘｹ ﾘｹﾙ・ﾘｧﾙ・ｶﾘｱﾘｨﾘｩ";
+    public static final String IALHzKX = "ﾘｬﾘｧﾘｱﾙ・ﾘｪﾘｭﾙ・館・ﾙ・・畏ｰﾘｬ ﾘｧﾙ・・ｧﾘｦﾙ・ｦ";
+    public static final String ShT7yzZT5 = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｨﾘｭﾘｫ ﾘｹﾙ・ﾘｧﾙ・・ｧﾘｦﾙ・ｦ";
+    public static final String ZlL054B = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｭﾙ・ｸ窶ｦ";
+    public static final String nK3JlSVix = "ﾘｪﾘｹﾙ・・ﾙ・ｱﾘｴﾘｧﾘｩ ﾘｱﾙ畏ｪﾙ・ﾘｹﾙ・・ﾘｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・韓ｯﾙ館・";
+    public static final String BIjaL = "ﾘ｣ﾙ異ほ・ﾘｧﾙ・・ｫﾘｨﾙ滞ｪ ﾙ・ｧﾘｳﾘｪﾘｮﾘｯﾘｧﾙ・ﾙ・ｱﾘｴﾘｧﾘｩ ﾘｱﾙ畏ｪﾙ・ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ぺｷﾘｹ.";
+    public static final String hulq3 = "ﾙ韓ｪﾘｹﾘｰﾙ滞ｱ ﾙ・・ﾘｪﾘｱﾙ・韓ｲ ﾙ・ｰﾘｧ ﾘｧﾙ・・ぺｷﾘｹ ﾙ・・ｱﾘｴﾘｧﾘｩ ﾘｱﾙ畏ｪﾙ・";
+    public static final String poCzwR = "ﾙ・ｴﾙ・ｪ ﾙ・ｱﾘｴﾘｧﾘｩ ﾘｱﾙ畏ｪﾙ・ ﾘｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String mu5TVBP6 = "ﾘｪﾘｺﾙ館滞ｱﾘｪ ﾘｧﾙ・ｶﾘｱﾘｨﾘｧﾘｪ ﾙ・・ｰ ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ. ﾘｭﾘｯﾙ滞ｫ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・｣ﾘｮﾘｱﾙ・";
+    public static final String H0meak = "ﾙ・・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾙ・ｭﾘｯﾙ滞ｫﾘｩ.";
+    public static final String uSL9nwcI = "ﾘｧﾙ・ｭﾘｧﾙ・ｩ";
+    public static final String LdM7Xpp7w = "ﾘｪﾙ・ｹﾙ館・;
+    public static final String ZLvIgRiFz = "ﾙ・・畏ｰﾘｬ ﾘｧﾙ・・ｧﾘｦﾙ・ﾘｺﾙ韓ｱ ﾙ・ｪﾘｧﾘｭ. ﾙ館証ｳﾘｪﾘｮﾘｯﾙ・ﾘｧﾙ・・異・ﾙ畏ｧﾙ・ｭﾙ畏ｧﾙ・ﾙ・ぺｷ.";
+    public static final String vc6Poe = "ﾙ・ｰﾘｧ ﾙほ・ｧﾘｹ ﾙ・ｱﾘｴﾘｧﾘｩ ﾘｱﾙ畏ｪﾙ畏・ﾘｧﾘｱﾘｳﾙ・・ﾙ・・ﾘｪﾘｨﾙ異韓ｨ ﾘｱﾙ畏ｪﾙ・";
+    public static final String btfjPLm = "ﾙ・ｷﾘｧﾙ・ﾘｪﾘｪﾘｨﾙ滞ｹ ﾘｱﾙ畏ｪﾙ・;
+    public static final String y4idVZE = "ﾘｧﾙ・･ﾘｷﾘｧﾘｱ ﾘｧﾙ・｣ﾘｳﾘｧﾘｳﾙ・;
+    public static final String yqUWcfZwO = "ﾘｪﾘｵﾘｭﾙ韓ｭ";
+    public static final String FpDsn = "ﾘｧﾙ・･ﾘｷﾘｧﾘｱ ﾘｧﾙ・ｳﾘｧﾘｨﾙ・;
+    public static final String fEbMuq = "ﾘｧﾙ・･ﾘｷﾘｧﾘｱ ﾘｧﾙ・ｪﾘｧﾙ・・;
+    public static final String Thgr2pem = "ﾘ･ﾘｸﾙ・ｧﾘｱ ﾘｧﾙ・・ｪﾙ韓ｬﾘｩ";
+    public static final String HJSUd = "ﾘｪﾘｵﾘｯﾙ韓ｱ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ";
+    public static final String SehmFRzp = "ﾘｵﾙ韓ｺﾘｩ ﾘ･ﾘｮﾘｱﾘｧﾘｬ ﾘｧﾙ・・韓ｯﾙ館・;
+    public static final String C2nVV = "ﾘｬﾘｧﾘｱﾙ・ﾘｪﾘｬﾙ・韓ｲ ﾘｧﾙ・・畏ｧﾘｱﾘｯ...";
+    public static final String miCrDdKTD = "ﾘｬﾘｧﾘｱﾙ・ﾘｶﾘｺﾘｷ ﾘｧﾙ・・韓ｯﾙ館・..";
+    public static final String BoG8w = "ﾘｭﾘｯﾘｫ ﾘｮﾘｷﾘ｣ ﾘ｣ﾘｫﾙ・ｧﾘ｡ ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ.";
+    public static final String APK7DYvtE = "ﾘｧﾙ・ｪﾙ・・ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ!";
+    public static final String B5Ls0 = "ﾘｧﾙ・ｹﾙ畏ｯﾘｩ ﾘ･ﾙ・・ﾘｧﾙ・・ｭﾘｱﾘｱ";
+    public static final String aTnTW = "ﾙ・ｹﾘｧﾙ館・ｩ ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ";
+    public static final String Dmbos = "ﾘｧﾙ・ｭﾘｵ ﾘｧﾙ・・ｪﾙ韓ｬﾘｩ ﾙぺｨﾙ・ﾘｧﾙ・ｭﾙ・ｸ. ﾙ・・ﾘｪﾙ証ｭﾙ・ｸ ﾙ・・ﾘｧﾙ・・ｹﾘｱﾘｶ ﾘｨﾘｹﾘｯ.";
+    public static final String S6TGft = "ﾘｭﾙ・ｸ ﾙ・・ﾘｧﾙ・・ｹﾘｱﾘｶ";
+    public static final String V05dejO = "ﾘｪﾘｬﾘｧﾙ・・;
+    public static final String oMuHQPV4C = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｭﾙ・ｸ...";
+    public static final String CIozqj9 = "ﾙ・ｴﾙ・ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ";
+    public static final String t1JJUv4nR = "ﾘｮﾙ詔・ｶﾘｪ ﾘｧﾙ・ｯﾙぺｩ ﾘｪﾙ・ぺｧﾘｦﾙ館筋ｧ ﾙ・ｪﾙ・ｧﾘｳﾘｨ ﾙぺｯﾘｱﾘｩ ﾘｧﾙ・ｬﾙ・ｧﾘｲ.";
+    public static final String wJeV5k = "ﾘｭﾙ詔・ｸ ﾘｧﾙ・・韓ｯﾙ館・ﾘｨﾘｯﾙ異・ﾘｵﾙ畏ｪﾙ・ ﾙ・ｴﾙ・ﾙ・ｲﾘｬ ﾘｧﾙ・ｵﾙ畏ｪ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ.";
+    public static final String Xp7Kvkm = "ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｯﾙぺｩ ﾘｱﾙ証ｳﾙ・ｪ ﾘｨﾘｹﾘｶ ﾙ・・ｧﾘｰﾘｬ 3D ﾘｧﾙ・・ｪﾘｯﾘｧﾘｮﾙ・ｩ ﾘｨﾘｧﾙ・ｪﾘｱﾘｪﾙ韓ｨ ﾘｧﾙ・ぺｯﾙ館・(ﾘｧﾙ・ｰﾘｧﾙ・ｱﾘｩ ﾘｺﾙ韓ｱ ﾙ・ｧﾙ・韓ｩ). ﾘｧﾘｮﾘｪﾘｱ ﾘｯﾙぺｩ ﾘ｣ﾙほ・ﾙ・ｪﾘｨﾙほ・ﾙ・ｪﾘｯﾘｧﾘｮﾙ・ｩ.";
+    public static final String djPnsU3 = "ﾘｭﾘｯﾘｫ ﾘｮﾘｷﾘ｣ ﾘｺﾙ韓ｱ ﾙ・ｹﾘｱﾙ異・";
+    public static final String y8D34pUs = "ﾘｧﾙ・ｭﾘｬﾙ・ﾘｧﾙ・ｪﾙぺｯﾙ韓ｱﾙ・ﾙ・・・・・;
+    public static final String zx489t = "ﾘｰﾘｧﾙ・ｱﾘｩ ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・ﾙほ・館・ｩﾘ・ﾙ異ぺｯ ﾙ館・ｴﾙ・ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ ﾙ・異・720p. ﾙ館・・・・ﾘｧﾙ・・ｭﾘｧﾙ異・ｩ ﾙ・ｹ ﾘｰﾙ・・";
+    public static final String EKl9N = "ﾘｧﾙ・異ぺｪ ﾘｧﾙ・ｪﾙぺｯﾙ韓ｱﾙ・ﾙ・・ｪﾘｵﾘｯﾙ韓ｱ";
+    public static final String j2qnGGAf = "ﾘｨﾙ・ｧﾘ｡ﾙ・ﾘｹﾙ・・ﾘ｢ﾘｮﾘｱ ﾘｪﾘｵﾘｯﾙ韓ｱ ﾙ・・ｰﾘｧ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・";
+    public static final String RAhG6CWS4 = "ﾘｪﾙ・ぺｧﾘｦﾙ・;
+    public static final String RZJhYR7 = "ﾙ・・ｮﾙ・ｶ";
+    public static final String Qu9x6R = "ﾙ・ｪﾙ畏ｳﾘｷ";
+    public static final String D07Uk = "ﾙ・ｱﾘｪﾙ・ｹ";
+    public static final String AYxwr = "ﾘｧﾙ・｣ﾙぺｵﾙ・;
+    public static final String aT7aq4 = "ﾙ・ｮﾘｵﾘｵ";
+    public static final String WoybGk9p = "ﾘｧﾙ・ｪﾙぺｧﾘｷ ﾘ･ﾘｷﾘｧﾘｱ (PNG)";
+    public static final String NhfFKqPFY = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｪﾙぺｧﾘｷ ﾘｧﾙ・･ﾘｷﾘｧﾘｱ...";
+    public static final String MaUFXo = "ﾙ・ｹﾘｧﾙ館・ｩ ﾘｧﾙ・・ぺｷﾘｩ";
+    public static final String zNSx0E = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ畏ｳﾘｧﾘｦﾘｷ";
+    public static final String xsHoDzb = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘ･ﾙ・・ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ";
+    public static final String mmPzE = "ﾘｧﾙ・ｵﾙ畏ｱ";
+    public static final String vHLkArS = "ﾘｧﾙ・・韓ｯﾙ館・;
+    public static final String cV2DUrIoi = "ﾘｧﾙ・ｵﾙ畏ｪ";
+    public static final String wk4qPw = "ﾘｧﾘｨﾘｭﾘｫ ﾘｹﾙ・ﾘｵﾙ畏ｪ ﾘ｣ﾙ・ﾙ・・ｧﾙ・;
+    public static final String gpEBf = "ﾙ・ｧ ﾙ館畏ｬﾘｯ ﾘｵﾙ畏ｪ ﾙ・ｷﾘｧﾘｨﾙ・";
+    public static final String w2Xonsy = "ﾘｬﾘｧﾘｱﾙ・ﾘｷﾙ・ｨ ﾘｧﾙ・畏ｵﾙ異・ﾘ･ﾙ・・ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ窶ｦ";
+    public static final String j1K5669 = "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｪﾘｭﾙ・館・ｦ";
+    public static final String U0nEpVm = "ﾘｧﾙ・畏ｵﾙ異・ﾘ･ﾙ・・ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ ﾙ・ｷﾙ・畏ｨ ﾙ・ｹﾘｱﾘｶ ﾙ・ｹﾘｱﾘｶﾙ・ﾘｯﾘｧﾘｮﾙ・ﾘｧﾙ・ｪﾘｷﾘｨﾙ館・";
+    public static final String Oibdn4l = "ﾙ・ｪﾘｭ ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ";
+    public static final String TRGYnCml = "ﾘｧﾘｳﾘｪﾘｮﾘｯﾘｧﾙ・ﾙ・ｯﾙ韓ｱ ﾘｧﾙ・・・・ｧﾘｪ";
+    public static final String DemLY = "ﾘｧﾘｮﾘｪﾙ韓ｧﾘｱ ﾙ・・ﾘｧﾙ・ｬﾙ・ｧﾘｲ";
+    public static final String hz9TjZ7k = "ﾘｪﾙ証ｮﾘｪﾘｧﾘｱ ﾘｧﾙ・ｵﾙ畏ｱ ﾙ異・ぺｧﾘｷﾘｹ ﾘｧﾙ・・韓ｯﾙ館・ﾘｨﾘ｣ﾘｯﾘｧﾘｩ ﾘｧﾙ・ｧﾘｮﾘｪﾙ韓ｧﾘｱ ﾘｧﾙ・ｮﾘｧﾘｵﾘｩ ﾘｨﾙ Androidﾘ・ﾙ・・ｧ ﾙ韓ｷﾙ・ｨ Tsuki ﾘｧﾙ・畏ｵﾙ異・ﾘ･ﾙ・・ﾙ・ｹﾘｱﾘｶﾙ・ﾘｨﾘｧﾙ・・ｧﾙ・・ ﾘｧﾘｶﾘｺﾘｷ ﾙ・ｷﾙ異・筋ｧ ﾘｹﾙ・・ﾘｹﾙ・ｵﾘｱ ﾙ・・ｧﾙ・ﾙ・・ｹﾘｧﾙ館・ｪﾙ・ ﾘｧﾙ・・ｬﾙ・ｯ ﾘｺﾙ韓ｱ ﾙ・ｯﾘｱﾘｬ ﾘｶﾙ・・ﾂｫﾘｧﾙ・｣ﾙ・ｨﾙ異・ｧﾘｪﾂｻﾘ・ﾘｪﾘｵﾙ・滞ｭ ﾙ・・ﾘｧﾙ・・ｬﾙ・ｯﾘｧﾘｪ ﾘｨﾘｯﾙ・筋ｧ ﾙ・・ﾘｰﾙ・・";
+    public static final String Loe3uKY8R = "ﾘｪﾘｵﾙ・滞ｭ ﾙ・・ﾘｧﾙ・・ｬﾙ・ｯﾘｧﾘｪ";
+    public static final String t7h0Lw72g = "ﾘｧﾙ・・・;
+    public static final String o0ZUlGl = "ﾘｪﾘｴﾘｺﾙ館・;
+    public static final String AvJzZCRf = "ﾘ･ﾙ館ぺｧﾙ・ﾙ・､ﾙぺｪ";
+    public static final String uAs0Syy = "ﾘｧﾙ・ｮﾘｷ ﾘｺﾙ韓ｱ ﾙ・ｯﾘｹﾙ異・(.ttf / .otf)";
+    public static final String TNCMbByD = "ﾘｵﾙ韓ｺﾘｩ ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ ﾘｺﾙ韓ｱ ﾙ・ｯﾘｹﾙ異・ｩ";
+    public static final String rI6N8J7d = "ﾘｭﾘｯﾘｯ ﾘｷﾘｨﾙぺｩ ﾙ・・ｳﾘｮﾙ・ｧ ﾘ｣ﾙ異・筋ｧ";
+    public static final String bvnWFGXfW = "ﾘｧﾙ・ｳﾘｮ ﾘｷﾘｨﾙぺｩ ﾘ｣ﾙ異・筋ｧ";
+    public static final String iRWUz = "ﾘｭﾘｯﾘｯ ﾘｷﾘｨﾙぺｩ ﾙ・ｪﾘｬﾙ・韓ｹﾙ・ｧ ﾘ｣ﾙ異・筋ｧ";
+    public static final String OdyvU546S = "ﾙ館・ｲﾙ・ﾘ･ﾘｷﾘｧﾘｱﾘｧﾙ・ﾘｱﾘｦﾙ韓ｳﾙ韓ｧﾙ・ﾘｹﾙ・・ﾘｧﾙ・｣ﾙほ・ﾙ・ｪﾘｹﾘｯﾙ館・ﾘｪﾘｮﾙ・館・ﾘｧﾙ・ｭﾘｱﾙ・ｩ";
+    public static final String rhEsU5 = "ﾙ・ｴﾙ・ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ";
+    public static final String wiWiPZB = "ﾘｪﾙ・ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ PSD";
+    public static final String mepfe = "ﾙ・・・ｧﾘｪ PSD: ﾘｧﾘｶﾘｺﾘｷ ﾘｪﾘｵﾙ・ｭ ﾙ・・ﾘｧﾙ・・ｬﾙ・ｯﾘｧﾘｪ";
+    public static final String DecJq8XA = "ﾙ・・・ｧﾘｪ PSB (ﾘｧﾙ・・ｳﾘｪﾙ・ｯﾘｧﾘｪ ﾘｧﾙ・・ｨﾙ韓ｱﾘｩ) ﾘｺﾙ韓ｱ ﾙ・ｯﾘｹﾙ異・ｩ. ﾘｧﾘｭﾙ・ｸﾙ・ﾘｨﾘｵﾙ韓ｺﾘｩ PSD.";
+    public static final String kStmBj4F = "ﾙ・・・ｧﾘｪ PSD ﾘｨﾘｹﾙ・・8 ﾘｨﾘｪ ﾙ・ぺｷ ﾙ・ｯﾘｹﾙ異・ｩ. ﾘｭﾙ異胎・・ﾘ･ﾙ・・8 ﾘｨﾘｪ ﾙ・・・ﾙほ・ｧﾘｩ.";
+    public static final String u4ojcAg = "ﾙ・・・ｧﾘｪ PSD ﾘｨﾙ・ｸﾘｧﾙ・RGB ﾙ・ぺｷ ﾙ・ｯﾘｹﾙ異・ｩ. ﾘｺﾙ館滞ｱ ﾙ畏ｶﾘｹ ﾘｧﾙ・｣ﾙ・畏ｧﾙ・ﾘ･ﾙ・・RGB.";
+    public static final String KXtU40e = "ﾙ韓ｳﾘｪﾘｮﾘｯﾙ・ﾙ・・・PSD ﾙ・ｰﾘｧ ﾘｶﾘｺﾘｷ ZIPﾘ・ﾙ異・・ﾘｺﾙ韓ｱ ﾙ・ｯﾘｹﾙ異・ﾘｨﾘｹﾘｯ.";
+    public static final String op5Ry = "ﾙ・・・PSD ﾙ・ｰﾘｧ ﾙ・ｨﾙ韓ｱ ﾘｬﾘｯﾙ筋ｧ ﾙ・・ｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・";
+    public static final String UU8WC0B = "ﾙ・・・PSD ﾙ・ｰﾘｧ ﾘｪﾘｧﾙ・・ﾘ｣ﾙ・ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｪﾙ・";
+    public static final String roKxPZAdt = "ﾘｧﾘｮﾘｪﾘｱ ﾘｵﾙ畏ｱﾘｩ ﾘ｣ﾙ・ﾙ・韓ｯﾙ館・ﾙ・ｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ";
+    public static final String TvTeYHft = "ﾘｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ";
+    public static final String NmW8EW = "ﾙ畏ｶﾘｹ ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ ﾘｧﾙ・ｬﾘｯﾙ韓ｯﾘｩ";
+    public static final String gz82Bwwv = "ﾘｧﾙ・・畏ｶﾘｹ ﾙ・ぺｷ";
+    public static final String qHdqMrr = "ﾘｧﾘｭﾘｪﾙ畏ｧﾘ｡";
+    public static final String zp1t5 = "ﾘｪﾙ・ｯﾙ韓ｯ";
+    public static final String bIZI8uXQb = "ﾙ・・ｳ ﾘｧﾙ・・・ｧﾙ・・ﾘｨﾘｭﾘｬﾙ・ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ ﾘｧﾙ・ｬﾘｯﾙ韓ｯﾘｩ ﾙ・・ｳﾙ・";
+    public static final String eO26j = "ﾘｪﾙ証ｭﾘｪﾙ異・ﾘｯﾘｧﾘｮﾙ・ﾘ･ﾘｷﾘｧﾘｱ ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ ﾘｧﾙ・ぺｯﾙ館・ｩ ﾙ・ｹ ﾘｧﾙ・ｭﾙ・ｧﾘｸ ﾘｹﾙ・・ﾘｧﾙ・・ｳﾘｨﾘｩ.";
+    public static final String zDGiPpt7 = "ﾘｪﾙ・・｣ ﾘ･ﾘｷﾘｧﾘｱ ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ ﾘｧﾙ・ぺｯﾙ館・ｩ ﾘｪﾙ・ｧﾙ・筋ｧ. ﾙぺｯ ﾘｪﾘｨﾘｯﾙ・ﾙ・ｶﾘｺﾙ畏ｷﾘｩ.";
+    public static final String xx8Cl = "ﾘｹﾙ・ｯ ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘｹﾘｯﾘｩ ﾙ・・・ｧﾘｪ";
+    public static final String J3JFmSR7 = "ﾙ畏ｧﾘｭﾘｯﾙ筋ｧ ﾘｪﾙ・・ﾘｧﾙ・｢ﾘｮﾘｱ";
+    public static final String q0e8Yff = "ﾙ・・・ｧ ﾙ・ｹﾙ筋ｧ";
+    public static final String UpcHuSs = "ﾙ韓ｨﾘｯﾘ｣ ﾙ・・ﾙ・・・ﾘｭﾙ韓ｫ ﾙ館・ｪﾙ・・ﾘｧﾙ・ｳﾘｧﾘｨﾙ・";
+    public static final String z2zRmbNAd = "ﾙ韓ｨﾘｯﾘ｣ ﾙ・・ﾙ・・・ﾘｹﾙ・ｯ ﾙ・､ﾘｴﾘｱ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・・ﾙ・ｱﾘｵﾙ異・筋ｧ ﾙ・ｷﾘｨﾙぺｧﾘｪ.";
+    public static final String v8Q242F = "ﾘｶﾘｹ ﾙ・､ﾘｴﾘｱ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・ﾘｯﾘｧﾘｮﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾙ・・ぺｵ";
+    public static final String EvVuT9FBt = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｧﾙ・ｪﾙぺｧﾘｷ ﾘｧﾙ・・異・ﾙ・・ﾘｧﾙ・ｴﾘｧﾘｴﾘｩ";
+    public static final String pOZQrrMu5 = "ﾘ｣ﾙ証ｺﾙ・・ﾘｧﾙ・ｪﾘｷﾘｨﾙ館・ﾘｨﾘｴﾙ・・ﾘｺﾙ韓ｱ ﾙ・ｪﾙ異ぺｹ";
+    public static final String p0xGmRFX9 = "ﾘｭﾙ詔・ｸ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ ﾘｪﾙぺｱﾙ韓ｱ ﾘｹﾙ・滞ｧ ﾘｭﾘｯﾘｫ. ﾘ･ﾘｱﾘｳﾘｧﾙ・・ﾙ・・ﾘｧﾙ・ｳﾘｨﾙ館・ﾘｧﾙ・畏ｭﾙ韓ｯ ﾙ・･ﾘｵﾙ・ｧﾘｭ ﾙ・ｰﾘｧ ﾘｧﾙ・ｮﾘｷﾘ｣ﾘ・ﾙ・・・ﾙ韓ｭﾘｪﾙ異・ﾘｹﾙ・・ﾘｧﾙ・ｮﾘｷﾘ｣ ﾙ畏ｷﾘｱﾘｧﾘｲ ﾘｬﾙ・ｧﾘｲﾙ・ﾙ・ぺｷﾘ・ﾙ異・ｧ ﾘｴﾙ韓｡ ﾙ・・ﾙ・ｴﾘｧﾘｱﾙ韓ｹﾙ・";
+    public static final String q6xC4q = "ﾘ･ﾘｱﾘｳﾘｧﾙ・ﾘｧﾙ・ｪﾙぺｱﾙ韓ｱ";
+    public static final String BzHJ2 = "ﾙ・韓ｳ ﾘｧﾙ・｢ﾙ・;
+    public static final String QENyu4 = "ﾘｪﾙぺｱﾙ韓ｱ ﾘｪﾘｹﾘｷﾙ・Tsuki";
+    public static final String iC97vg = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｷﾘｨﾙぺｧﾘｪ ﾙ・・ｪﾘｵﾘｯﾙ韓ｱ ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ ﾘｨﾘｹﾘｯ.";
+    public static final String dmwLG9iQp = "ﾙ・韓ｳ ﾙ・・ｰﾘｧ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ ﾙ・ｯﾘｩ ﾙ・・ｹﾘｱﾘｶ. ﾘｧﾙ・・ｭ ﾘｷﾘｨﾙぺｩ ﾘｷﾙ異・筋ｧ ﾘ｣ﾙ異・筋ｧ.";
+    public static final String zXAtVx4u = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ. ﾘｧﾙ・ｪﾘｭﾙ・ﾙ・・ﾘｧﾙ・・ｭﾘｱﾘｱ ﾙ・ｱﾘｩ ﾙ畏ｧﾘｭﾘｯﾘｩ ﾘｫﾙ・ﾘｵﾘｯﾙ滞ｱﾙ・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String n5IxHaO = "ﾙ・・ｯﾘｪ ﾘｧﾙ・ｰﾘｧﾙ・ｱﾘｩ ﾘ｣ﾘｫﾙ・ｧﾘ｡ ﾘｹﾘｱﾘｶ ﾘｧﾙ・・韓ｯﾙ館・ ﾘｬﾘｱﾙ滞ｨ ﾘｯﾙぺｩ ﾘ｣ﾙほ・ﾘ｣ﾙ・ﾘｵﾘｯﾙ滞ｱ ﾘｬﾘｲﾘ｡ﾙ筋ｧ ﾘ｣ﾙぺｵﾘｱ ﾙ・・ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ.";
+    public static final String r9phQ = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾙ・ｳﾘｧﾘｭﾘｩ ﾘｪﾘｮﾘｲﾙ館・ﾙ・ｧﾙ・韓ｩ ﾙ・ｹﾘｱﾘｶ ﾙ・ｰﾘｧ ﾘｧﾙ・・韓ｯﾙ館・ ﾘｭﾘｱﾙ滞ｱ ﾘｨﾘｹﾘｶ ﾘｧﾙ・・ｳﾘｧﾘｭﾘｩ ﾙ畏ｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String bAEcY = "ﾘｱﾙ・ｶ ﾙ・ｱﾙ・滞ｲ ﾘｧﾙ・・韓ｯﾙ館・ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ ﾘｹﾙ・・韓ｩ ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ. ﾘｬﾘｱﾙ滞ｨ ﾘｯﾙぺｩ ﾘ｣ﾙ・ﾙ・ｹﾘｯﾙ・ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘ｣ﾙほ・";
+    public static final String Wdbqe = "ﾙ・・ﾙ韓ｹﾘｯ ﾘｧﾙ・・韓ｯﾙ館・ﾘｧﾙ・・ｹﾘｱﾙ畏ｶ ﾙ・ｪﾘｧﾘｭﾙ筋ｧ. ﾘｵﾘｯﾙ滞ｱ ﾙ・ｬﾘｯﾘｯﾙ筋ｧ ﾙ・・ﾙ・ｶﾙ・・";
+    public static final String JPg2Z1L = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｧﾙ・ｭﾙ・ｸ ﾙ・・ﾘｧﾙ・・ｹﾘｱﾘｶ. ﾙ・・・・ﾘｧﾙ・・ｹﾘｱﾙ畏ｶ ﾙ・ｭﾙ・畏ｸ ﾙ・･ﾘｹﾘｧﾘｯﾘｩ ﾘｧﾙ・・ｭﾘｧﾙ異・ｩ. ﾘｧﾙ・ｭﾘｵ ﾙ・ｳﾘｧﾘｭﾘｩ ﾘｧﾙ・ｪﾘｮﾘｲﾙ館・ﾙ畏ｧﾘｳﾙ・ｭ ﾘｨﾘｧﾙ・畏ｵﾙ異・ﾘ･ﾙ・・ﾘｧﾙ・ｪﾘｮﾘｲﾙ館・ﾘ･ﾙ・ﾘｷﾙ詔・ｨﾘ・ﾘｫﾙ・ﾘｭﾘｧﾙ異・ﾘｧﾙ・ｭﾙ・ｸ ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String mCGmCRW = "ﾙ・ｹﾘｧﾙ館・ｩ GPU ﾘｺﾙ韓ｱ ﾙ・ｪﾘｧﾘｭﾘｩ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲﾘ・ﾙ畏ｪﾙ証ｹﾘｱﾘｶ ﾘｧﾙ・・ｹﾘｧﾙ館・ｩ ﾘｧﾙ・｣ﾘｳﾘｧﾘｳﾙ韓ｩ ﾘｨﾘｯﾙ・筋ｧ ﾙ・・・ｧ.";
+    public static final String IS9v1DpN = "ﾘｪﾘｳﾙ・韓ｩ ﾘｧﾙ・ｹﾙ・ｧﾙ・ｩ";
+    public static final String gkW2pCA = "ﾘｧﾘｳﾙ・ﾘｧﾙ・ｹﾙ・ｧﾙ・ｩ";
+    public static final String DlTIRa = "ﾙ館・・・ﾙ・・ｪﾘｹﾘｨﾙ韓ｱﾘｧﾘｪ ﾘｧﾙ・畏ｵﾙ異・ﾘ･ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｹﾙ・ｧﾙ・ｩ ﾘｨﾘｧﾙ・ｧﾘｳﾙ・ marker.key(\"name\")";
+    public static final String I3k2M3 = "ﾘｧﾙ・ｪﾘｷﾘｨﾙ館・;
+    public static final String h7yR2 = "ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ";
+    public static final String v2bbm = "ﾘｧﾙ・・ｳﾘｧﾘｹﾘｯﾘｩ";
+    public static final String eK9rF7 = "ﾘｧﾙ・・ｺﾘｩ";
+    public static final String f96LEpA = "ﾘｧﾘｳﾘｪﾘｮﾘｯﾘｧﾙ・ﾙ・ｺﾘｩ ﾘｧﾙ・・ｧﾘｪﾙ・;
+    public static final String fTkY3b8 = "ﾘｧﾙ・ｨﾙ・ｧﾘ｡";
+    public static final String mdb6d = "ﾘｧﾙ・ｷﾘｱﾘｧﾘｲ";
     public static final String jQ5FNQp = "Android";
     public static final String mJ0Y7QkZ = "GPU";
-    public static final String qpa2lv = "يُعرف بعد فتح مشروع مرة واحدة";
-    public static final String CXeYg = "نسخ معلومات الجهاز";
-    public static final String rwjeq = "تم النسخ";
-    public static final String ZzGvp9z = "إرسال آخر تقرير تعطل";
-    public static final String P6ghhKX = "أُغلق Keyflow بشكل غير متوقع في وقت ما، وما يزال التقرير على هذا الهاتف. إرساله هو السبيل الوحيد لإصلاح ذلك التعطل.";
-    public static final String dHE3mJna = "انضم إلى مجتمع Keyflow على Discord";
-    public static final String CYlxBT = "اطرح أسئلتك وشارك مقاطعك وكن أول من يعلم بالتحديثات";
-    public static final String Z2qTR3J = "حجم الواجهة";
-    public static final String aAKFOgtZF = "تلقائي";
-    public static final String OJBakbOE = "يُبقي الأزرار واللوحات بالحجم المعتاد لهذا الهاتف، حتى عندما يجعل أصغر عرض (خيارات المطور) أو حجم العرض كل شيء أصغر";
-    public static final String V0lNCJI = "أصغر (70%)";
-    public static final String lwpHdgN8 = "صغير (85%)";
-    public static final String VXtlSxY1 = "كبير (115%)";
-    public static final String KZnCc = "أكبر (130%)";
-    public static final String oQpyb = "اتباع Android";
-    public static final String CQOy3m = "استخدم الحجم من إعدادات العرض في Android كما هو";
-    public static final String rUC2C = "الحجم المستخدم (مقابل Android)";
-    public static final String AfvYCn = "الإبلاغ عن مشكلة";
-    public static final String abfa99w = "صف ما حدث من خطأ. تُرفق تفاصيل الإصدار والجهاز تلقائيًا، فهي في الغالب ما يحدد إمكانية العثور على الخطأ أصلًا. لا يُضمَّن أي شيء من مشاريعك.";
-    public static final String xqv9LS = "ملخص في سطر واحد";
-    public static final String nntB6 = "مثال: يصبح النص غير مرئي بعد إضافة Glow";
-    public static final String aVT8UTdKa = "ما الذي حدث";
-    public static final String qXVWGl = "ما كنت تتوقعه وما حدث بدلًا من ذلك";
-    public static final String DbGQX10CH = "ما فعلته قبل ذلك مباشرة (اختياري)";
-    public static final String Y2tFac8KB = "الخطوات المؤدية إليه، إن أمكنك تكراره";
-    public static final String OnwhP = "مرفق تلقائيًا";
-    public static final String D8X9FKl = "إرسال";
-    public static final String CzTLs = "تقرير مشكلة Keyflow";
+    public static final String qpa2lv = "ﾙ館証ｹﾘｱﾙ・ﾘｨﾘｹﾘｯ ﾙ・ｪﾘｭ ﾙ・ｴﾘｱﾙ畏ｹ ﾙ・ｱﾘｩ ﾙ畏ｧﾘｭﾘｯﾘｩ";
+    public static final String CXeYg = "ﾙ・ｳﾘｮ ﾙ・ｹﾙ・異・ｧﾘｪ ﾘｧﾙ・ｬﾙ・ｧﾘｲ";
+    public static final String rwjeq = "ﾘｪﾙ・ﾘｧﾙ・・ｳﾘｮ";
+    public static final String ZzGvp9z = "ﾘ･ﾘｱﾘｳﾘｧﾙ・ﾘ｢ﾘｮﾘｱ ﾘｪﾙぺｱﾙ韓ｱ ﾘｪﾘｹﾘｷﾙ・;
+    public static final String P6ghhKX = "ﾘ｣ﾙ証ｺﾙ・・Tsuki ﾘｨﾘｴﾙ・・ﾘｺﾙ韓ｱ ﾙ・ｪﾙ異ぺｹ ﾙ・・ﾙ異ぺｪ ﾙ・ｧﾘ・ﾙ異・ｧ ﾙ韓ｲﾘｧﾙ・ﾘｧﾙ・ｪﾙぺｱﾙ韓ｱ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・ ﾘ･ﾘｱﾘｳﾘｧﾙ・・ﾙ・・ﾘｧﾙ・ｳﾘｨﾙ館・ﾘｧﾙ・畏ｭﾙ韓ｯ ﾙ・･ﾘｵﾙ・ｧﾘｭ ﾘｰﾙ・・ﾘｧﾙ・ｪﾘｹﾘｷﾙ・";
+    public static final String dHE3mJna = "ﾘｧﾙ・ｶﾙ・ﾘ･ﾙ・・ﾙ・ｬﾘｪﾙ・ｹ Tsuki ﾘｹﾙ・・Discord";
+    public static final String CYlxBT = "ﾘｧﾘｷﾘｱﾘｭ ﾘ｣ﾘｳﾘｦﾙ・ｪﾙ・ﾙ畏ｴﾘｧﾘｱﾙ・ﾙ・ぺｧﾘｷﾘｹﾙ・ﾙ異・・ﾘ｣ﾙ異・ﾙ・・ﾙ韓ｹﾙ・・ﾘｨﾘｧﾙ・ｪﾘｭﾘｯﾙ韓ｫﾘｧﾘｪ";
+    public static final String Z2qTR3J = "ﾘｭﾘｬﾙ・ﾘｧﾙ・畏ｧﾘｬﾙ・ｩ";
+    public static final String aAKFOgtZF = "ﾘｪﾙ・ぺｧﾘｦﾙ・;
+    public static final String OJBakbOE = "ﾙ館証ｨﾙほ・ﾘｧﾙ・｣ﾘｲﾘｱﾘｧﾘｱ ﾙ畏ｧﾙ・・畏ｭﾘｧﾘｪ ﾘｨﾘｧﾙ・ｭﾘｬﾙ・ﾘｧﾙ・・ｹﾘｪﾘｧﾘｯ ﾙ・・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・・ﾘｭﾘｪﾙ・ﾘｹﾙ・ｯﾙ・ｧ ﾙ韓ｬﾘｹﾙ・ﾘ｣ﾘｵﾘｺﾘｱ ﾘｹﾘｱﾘｶ (ﾘｮﾙ韓ｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・ｷﾙ畏ｱ) ﾘ｣ﾙ・ﾘｭﾘｬﾙ・ﾘｧﾙ・ｹﾘｱﾘｶ ﾙ・・ﾘｴﾙ韓｡ ﾘ｣ﾘｵﾘｺﾘｱ";
+    public static final String V0lNCJI = "ﾘ｣ﾘｵﾘｺﾘｱ (70%)";
+    public static final String lwpHdgN8 = "ﾘｵﾘｺﾙ韓ｱ (85%)";
+    public static final String VXtlSxY1 = "ﾙ・ｨﾙ韓ｱ (115%)";
+    public static final String KZnCc = "ﾘ｣ﾙ・ｨﾘｱ (130%)";
+    public static final String oQpyb = "ﾘｧﾘｪﾘｨﾘｧﾘｹ Android";
+    public static final String CQOy3m = "ﾘｧﾘｳﾘｪﾘｮﾘｯﾙ・ﾘｧﾙ・ｭﾘｬﾙ・ﾙ・・ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾘｧﾙ・ｹﾘｱﾘｶ ﾙ・・Android ﾙ・・ｧ ﾙ・・;
+    public static final String rUC2C = "ﾘｧﾙ・ｭﾘｬﾙ・ﾘｧﾙ・・ｳﾘｪﾘｮﾘｯﾙ・(ﾙ・ぺｧﾘｨﾙ・Android)";
+    public static final String AfvYCn = "ﾘｧﾙ・･ﾘｨﾙ・ｧﾘｺ ﾘｹﾙ・ﾙ・ｴﾙ・・ｩ";
+    public static final String abfa99w = "ﾘｵﾙ・ﾙ・ｧ ﾘｭﾘｯﾘｫ ﾙ・・ﾘｮﾘｷﾘ｣. ﾘｪﾙ証ｱﾙ・・ﾘｪﾙ・ｧﾘｵﾙ館・ﾘｧﾙ・･ﾘｵﾘｯﾘｧﾘｱ ﾙ畏ｧﾙ・ｬﾙ・ｧﾘｲ ﾘｪﾙ・ぺｧﾘｦﾙ館筋ｧﾘ・ﾙ・・・ﾙ・・ﾘｧﾙ・ｺﾘｧﾙ・ｨ ﾙ・ｧ ﾙ韓ｭﾘｯﾘｯ ﾘ･ﾙ・・ｧﾙ・韓ｩ ﾘｧﾙ・ｹﾘｫﾙ畏ｱ ﾘｹﾙ・・ﾘｧﾙ・ｮﾘｷﾘ｣ ﾘ｣ﾘｵﾙ・筋ｧ. ﾙ・ｧ ﾙ館証ｶﾙ・勺胎・ﾘ｣ﾙ・ﾘｴﾙ韓｡ ﾙ・・ﾙ・ｴﾘｧﾘｱﾙ韓ｹﾙ・";
+    public static final String xqv9LS = "ﾙ・・ｮﾘｵ ﾙ・・ﾘｳﾘｷﾘｱ ﾙ畏ｧﾘｭﾘｯ";
+    public static final String nntB6 = "ﾙ・ｫﾘｧﾙ・ ﾙ韓ｵﾘｨﾘｭ ﾘｧﾙ・・ｵ ﾘｺﾙ韓ｱ ﾙ・ｱﾘｦﾙ・ﾘｨﾘｹﾘｯ ﾘ･ﾘｶﾘｧﾙ・ｩ Glow";
+    public static final String aVT8UTdKa = "ﾙ・ｧ ﾘｧﾙ・ｰﾙ・ﾘｭﾘｯﾘｫ";
+    public static final String qXVWGl = "ﾙ・ｧ ﾙ・・ｪ ﾘｪﾘｪﾙ異ぺｹﾙ・ﾙ異・ｧ ﾘｭﾘｯﾘｫ ﾘｨﾘｯﾙ・筋ｧ ﾙ・・ﾘｰﾙ・・;
+    public static final String DbGQX10CH = "ﾙ・ｧ ﾙ・ｹﾙ・ｪﾙ・ﾙぺｨﾙ・ﾘｰﾙ・・ﾙ・ｨﾘｧﾘｴﾘｱﾘｩ (ﾘｧﾘｮﾘｪﾙ韓ｧﾘｱﾙ・";
+    public static final String Y2tFac8KB = "ﾘｧﾙ・ｮﾘｷﾙ畏ｧﾘｪ ﾘｧﾙ・・､ﾘｯﾙ韓ｩ ﾘ･ﾙ・館・・ﾘ･ﾙ・ﾘ｣ﾙ・・・・ﾘｪﾙ・ｱﾘｧﾘｱﾙ・;
+    public static final String OnwhP = "ﾙ・ｱﾙ・・ﾘｪﾙ・ぺｧﾘｦﾙ館筋ｧ";
+    public static final String D8X9FKl = "ﾘ･ﾘｱﾘｳﾘｧﾙ・;
+    public static final String CzTLs = "ﾘｪﾙぺｱﾙ韓ｱ ﾙ・ｴﾙ・・ｩ Tsuki";
     public static final String yRmmncVe = "PRO";
-    public static final String SWovo0uRZ = "Keyflow Pro";
-    public static final String iUuhCJp = "افتح كل التأثيرات والأدوات";
-    public static final String xSHCvGQ = "كل تأثيرات Pro: Glow وParticles وChroma Key وغيرها";
-    public static final String u7QQRBvi = "طبقات كاميرا 3D";
-    public static final String MITR2QJIt = "تدرّج السرعة";
-    public static final String Eubmlj9pJ = "مثبّت الفيديو";
-    public static final String B9GrEyG = "ادعم التطوير المستقل";
-    public static final String brRiCPTB = "Pro مفعّل";
-    public static final String PkewBYc = "شكرًا لدعمك Keyflow. جميع تأثيرات Pro وميزاتها مفتوحة.";
-    public static final String UQmw74 = "إدارة الاشتراك";
-    public static final String d0dAe4g27 = "استعادة المشتريات";
-    public static final String zvF04kB3 = "تمت استعادة Pro";
-    public static final String kppSbArm = "لا يوجد اشتراك نشط في Keyflow Pro على حساب Google هذا";
-    public static final String VYA65X = "تعذّر الاتصال بـ Google Play. افحص اتصالك وحاول مجددًا.";
-    public static final String xOB9v = "أسبوعي";
-    public static final String pmP4T3 = "شهري";
-    public static final String OfgwsMjT = "سنوي";
-    public static final String JHrN3W = "أسبوع";
-    public static final String F0MdPqD = "شهر";
-    public static final String dJwVW = "سنة";
-    public static final String kKMXOGsie = "أفضل قيمة";
-    public static final String vTfV1sc9 = "اشتراك";
-    public static final String mabtIzrE = "الدفع قيد الانتظار. يُفتح Pro فور اكتمال الدفع.";
-    public static final String r8XD9sx = "لم تتم عملية الشراء. حاول مجددًا.";
-    public static final String GNxzq85x = "مرحبًا بك في Keyflow Pro!";
-    public static final String fxCD7W = "فوترة Google Play غير متاحة على هذا الجهاز. تأكد من تثبيت متجر Play وتسجيل دخولك.";
-    public static final String DKrJny = "تعذّر تحميل الاشتراكات الآن. افحص اتصالك وحاول مجددًا.";
-    public static final String ilR1z1Z = "أعد المحاولة";
+    public static final String SWovo0uRZ = "Tsuki Pro";
+    public static final String iUuhCJp = "ﾘｧﾙ・ｪﾘｭ ﾙ・・ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ ﾙ畏ｧﾙ・｣ﾘｯﾙ畏ｧﾘｪ";
+    public static final String xSHCvGQ = "ﾙ・・ﾘｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ Pro: Glow ﾙ・articles ﾙ・hroma Key ﾙ畏ｺﾙ韓ｱﾙ・ｧ";
+    public static final String u7QQRBvi = "ﾘｷﾘｨﾙぺｧﾘｪ ﾙ・ｧﾙ・韓ｱﾘｧ 3D";
+    public static final String MITR2QJIt = "ﾘｪﾘｯﾘｱﾙ滞ｬ ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ";
+    public static final String Eubmlj9pJ = "ﾙ・ｫﾘｨﾙ滞ｪ ﾘｧﾙ・・韓ｯﾙ館・;
+    public static final String B9GrEyG = "ﾘｧﾘｯﾘｹﾙ・ﾘｧﾙ・ｪﾘｷﾙ異韓ｱ ﾘｧﾙ・・ｳﾘｪﾙほ・;
+    public static final String brRiCPTB = "Pro ﾙ・・ｹﾙ胎・;
+    public static final String PkewBYc = "ﾘｴﾙ・ｱﾙ筋ｧ ﾙ・ｯﾘｹﾙ・・Tsuki. ﾘｬﾙ・韓ｹ ﾘｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ Pro ﾙ異・韓ｲﾘｧﾘｪﾙ・ｧ ﾙ・・ｪﾙ畏ｭﾘｩ.";
+    public static final String UQmw74 = "ﾘ･ﾘｯﾘｧﾘｱﾘｩ ﾘｧﾙ・ｧﾘｴﾘｪﾘｱﾘｧﾙ・;
+    public static final String d0dAe4g27 = "ﾘｧﾘｳﾘｪﾘｹﾘｧﾘｯﾘｩ ﾘｧﾙ・・ｴﾘｪﾘｱﾙ韓ｧﾘｪ";
+    public static final String zvF04kB3 = "ﾘｪﾙ・ｪ ﾘｧﾘｳﾘｪﾘｹﾘｧﾘｯﾘｩ Pro";
+    public static final String kppSbArm = "ﾙ・ｧ ﾙ館畏ｬﾘｯ ﾘｧﾘｴﾘｪﾘｱﾘｧﾙ・ﾙ・ｴﾘｷ ﾙ・・Tsuki Pro ﾘｹﾙ・・ﾘｭﾘｳﾘｧﾘｨ Google ﾙ・ｰﾘｧ";
+    public static final String VYA65X = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｧﾙ・ｧﾘｪﾘｵﾘｧﾙ・ﾘｨﾙ Google Play. ﾘｧﾙ・ｭﾘｵ ﾘｧﾘｪﾘｵﾘｧﾙ・・ﾙ畏ｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String xOB9v = "ﾘ｣ﾘｳﾘｨﾙ畏ｹﾙ・;
+    public static final String pmP4T3 = "ﾘｴﾙ・ｱﾙ・;
+    public static final String OfgwsMjT = "ﾘｳﾙ・異・;
+    public static final String JHrN3W = "ﾘ｣ﾘｳﾘｨﾙ畏ｹ";
+    public static final String F0MdPqD = "ﾘｴﾙ・ｱ";
+    public static final String dJwVW = "ﾘｳﾙ・ｩ";
+    public static final String kKMXOGsie = "ﾘ｣ﾙ・ｶﾙ・ﾙほ館・ｩ";
+    public static final String vTfV1sc9 = "ﾘｧﾘｴﾘｪﾘｱﾘｧﾙ・;
+    public static final String mabtIzrE = "ﾘｧﾙ・ｯﾙ・ｹ ﾙほ韓ｯ ﾘｧﾙ・ｧﾙ・ｪﾘｸﾘｧﾘｱ. ﾙ館詔・ｪﾘｭ Pro ﾙ・畏ｱ ﾘｧﾙ・ｪﾙ・ｧﾙ・ﾘｧﾙ・ｯﾙ・ｹ.";
+    public static final String r8XD9sx = "ﾙ・・ﾘｪﾘｪﾙ・ﾘｹﾙ・・韓ｩ ﾘｧﾙ・ｴﾘｱﾘｧﾘ｡. ﾘｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String GNxzq85x = "ﾙ・ｱﾘｭﾘｨﾙ筋ｧ ﾘｨﾙ・ﾙ・・Tsuki Pro!";
+    public static final String fxCD7W = "ﾙ・畏ｪﾘｱﾘｩ Google Play ﾘｺﾙ韓ｱ ﾙ・ｪﾘｧﾘｭﾘｩ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ. ﾘｪﾘ｣ﾙ・ｯ ﾙ・・ﾘｪﾘｫﾘｨﾙ韓ｪ ﾙ・ｪﾘｬﾘｱ Play ﾙ畏ｪﾘｳﾘｬﾙ館・ﾘｯﾘｮﾙ異・・";
+    public static final String DKrJny = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｪﾘｭﾙ・館・ﾘｧﾙ・ｧﾘｴﾘｪﾘｱﾘｧﾙ・ｧﾘｪ ﾘｧﾙ・｢ﾙ・ ﾘｧﾙ・ｭﾘｵ ﾘｧﾘｪﾘｵﾘｧﾙ・・ﾙ畏ｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String ilR1z1Z = "ﾘ｣ﾘｹﾘｯ ﾘｧﾙ・・ｭﾘｧﾙ異・ｩ";
     public static final String zs92pkwM = Y4rQFLLv(new int[]{1648, 1567, Token.f144DO, 1648, 1635, 1653, 1552, 1566, Token.f144DO, 1565, 1642, 1565, Token.f144DO, 1661, 1566, 1564, 1641, 1652, 1651, Token.f144DO, 1567, 1564, Token.f144DO, 17, 63, 35, 60, 54, 53, 45, 1622, Token.f144DO, 1566, 1642, 1661, Token.f144DO, 1566, 1661, Token.f144DO, 1552, 1567, 1561, 1564, Token.f144DO, 1563, 1648, 1655, Token.f144DO, 10, 40, 53, Token.f144DO, 1563, 1552, 1565, 1661, Token.f148IF, Token.f144DO, 1552, 1648, 1554, 1563, 1643, Token.f144DO, 10, 40, 53, Token.f144DO, 1563, 1560, 1645, Token.f144DO, 1563, 1552, Token.f144DO, 1661, 1566, 1648, 1645, 1650, 1552, 1560, Token.f144DO, 1661, 1566, 1643, 1641, 1567, 1552, Token.f144DO, 1567, 1564, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, Token.f148IF});
-    public static final String WKGzlHT = "فتح Google Play";
-    public static final String xHNU6P = "تأثيرات Pro تتطلب Keyflow الرسمي";
+    public static final String WKGzlHT = "ﾙ・ｪﾘｭ Google Play";
+    public static final String xHNU6P = "ﾘｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ Pro ﾘｪﾘｪﾘｷﾙ・ｨ Tsuki ﾘｧﾙ・ｱﾘｳﾙ・・;
     public static final String nwJRr = Y4rQFLLv(new int[]{1648, 1567, Token.f144DO, 1648, 1635, 1653, 1552, 1566, Token.f144DO, 1565, 1642, 1565, Token.f144DO, 1661, 1566, 1564, 1641, 1652, 1651, Token.f144DO, 1567, 1564, Token.f144DO, 17, 63, 35, 60, 54, 53, 45, Token.f144DO, 1554, 1566, 1552, 1641, 1648, Token.f144DO, 1661, 1566, 1564, 1641, 1652, 1651, Token.f144DO, 1661, 1566, 1657, 1647, 1566, 1552, 1651, Token.f144DO, 1567, 1564, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, 1622, Token.f144DO, 1566, 1642, 1661, Token.f144DO, 1566, 1661, Token.f144DO, 1648, 1634, 1565, 1643, Token.f144DO, 1648, 1657, 1649, 1552, 1643, 1661, 1648, Token.f144DO, 10, 40, 53, Token.f144DO, 1563, 1552, 1565, 1661, Token.f148IF, Token.f144DO, 1661, 1566, 1648, 1645, 1650, 1552, 1560, Token.f144DO, 1661, 1566, 1643, 1641, 1567, 1552, Token.f144DO, 1567, 1654, 1661, 1564, 1552, Token.f144DO, 1635, 1566, 1555, Token.f144DO, 29, 53, 53, 61, 54, 63, Token.f144DO, 10, 54, 59, 35, 1622, Token.f144DO, 1554, 1552, 1567, 1561, 1564, 1561, Token.f144DO, 1648, 1654, 1643, 1650, 1651, Token.f144DO, 1561, 1566, Token.f144DO, 1648, 1657, 1649, 1552, 1643, 1661, 1648, Token.f144DO, 10, 40, 53, Token.f144DO, 1565, 1564, 1661, 1561, Token.f148IF, 80, 80, 1566, 1648, 1649, 1650, 1552, 1648, 1565, Token.f144DO, 1635, 1566, 1552, 1561, Token.f144DO, 1663, 1640, 1661, 1566, 1651, Token.f144DO, 1565, 1642, 1565, Token.f144DO, 1661, 1566, 1564, 1641, 1652, 1651, Token.f144DO, 1657, 1554, 1566, 1553, 1661, 1622, Token.f144DO, 1567, 1567, 1661, Token.f144DO, 1552, 1655, 1642, 1563, Token.f144DO, 1567, 1646, 1661, 1643, 1552, 1635, 1565, 1661, Token.f148IF, Token.f144DO, 1661, 1655, 1563, 1634, Token.f144DO, 1561, 1566, Token.f144DO, 1567, 1646, 1643, 1554, 1635, Token.f144DO, 1650, 1562, Token.f144DO, 241, 1648, 1647, 1653, 1552, 1643, Token.f144DO, 1567, 1566, 1563, Token.f144DO, 1661, 1566, 1567, 1646, 1643, 1554, 1635, 225, Token.f144DO, 1560, 1650, 1566, Token.f144DO, 1642, 1566, 1561, Token.f148IF});
-    public static final String k9rivCfb = "ليس الآن";
-    public static final String iDnL9k = "مفعّل";
-    public static final String dY7ONH = "افتح كل تأثيرات Pro والكاميرا وتدرّج السرعة";
-    public static final String UmR2BZ = "يستخدم هذا المشروع ميزات Pro";
-    public static final String qrcXwAQp = "كل شيء يعمل في المحرر. أما تصديره فيتطلب Keyflow Pro.";
-    public static final String cs0u1pGu1 = "تعذّر تأكيد Pro لديك";
-    public static final String VYE07zCf = "تعذّر على Keyflow تأكيد اشتراكك مع Google Play. افحص اتصالك ثم حاول مجددًا.";
-    public static final String hmT0cRsn = "افتح Pro للتصدير";
-    public static final String KnBfO = "الكاميرا";
-    public static final String UsdDl = "تدرّج السرعة";
-    public static final String knBULd74 = "المثبّت";
-    public static final String bQsic6 = "فرشاة روتو";
-    public static final String YaCQAHPC = "السرعة المتغيرة مع الزمن (التدرّج) تتطلب Pro للتصدير. السرعة الثابتة مجانية.";
-    public static final String Au3hwFUl8 = "أو أزلها للتصدير مجانًا. يمكنك أيضًا مشاهدة إعلان قصير في شاشة التصدير للتصدير مرة واحدة.";
-    public static final String Ud7FOmK = "فهمت";
-    public static final String EzB2z = "عدم الإظهار مجددًا";
-    public static final String zlU84Yv = "تحميل الإعلان…";
-    public static final String ndwugv5d = "لا مزيد من تصديرات الإعلانات اليوم. حاول غدًا أو احصل على Pro.";
-    public static final String vUcOKr = "لا يتوفر إعلان الآن، فالإعلانات محدودة مؤقتًا. اضغط مرة أخرى؛ وإن لم يظهر إعلان، يُفتح التصدير دون إعلان.";
-    public static final String qwtWiNX = "أُغلق الإعلان قبل نهايته، فلم يُفتح التصدير.";
-    public static final String xaGF33ZL = "خيارات خصوصية الإعلانات";
-    public static final String jJYkNcD = "غيّر كيف قد تستخدم إعلانات التصدير بياناتك";
-    public static final String i0xLLSmeV = "الملف الشخصي";
-    public static final String hAKD4YNtH = "مجاني";
-    public static final String O95VA2YRY = "الخطة المجانية";
-    public static final String YhnlD = "تعمل تأثيرات Pro والكاميرا وتدرّج السرعة كلها في المحرر. أما تصديرها فيتطلب Keyflow Pro.";
-    public static final String xggp5 = "الاشتراك";
-    public static final String HxfeV = "الحالة";
-    public static final String Vx3tbBBaR = "غير مشترك";
-    public static final String wle3RIFd = "الدفع قيد الانتظار";
-    public static final String GWHEhs8x = "التجديد";
-    public static final String zIrTe = "يتجدد تلقائيًا";
-    public static final String de7EoyJjq = "ملغى · Pro حتى نهاية الفترة";
-    public static final String ibFvTM = "منذ";
-    public static final String p0AC7 = "رقم الطلب";
-    public static final String hLzUM = "آخر تحقق من Google Play";
-    public static final String SREosBPU3 = "لم يتم بعد";
-    public static final String DsV1b = "الترقية إلى Pro";
-    public static final String qn7s9G = "تحديث الحالة";
-    public static final String Q5K9j2MhL = "ما يفتحه Pro";
-    public static final String cgqG9 = "مفتوح";
-    public static final String ilanp = "يتطلب Pro للتصدير";
-    public static final String LS2lZonX = "تتبّع";
-    public static final String KDTYvFGP = "يحلل اللقطات وينشئ كاميرا 3D تتحرك مثل الكاميرا الحقيقية. يعمل بأفضل شكل عندما تتحرك الكاميرا جانبيًا عبر مشهد ثابت.";
-    public static final String yKzICv9tX = "تتبّع الكاميرا";
-    public static final String Uh8mXh3Y = "تتبّع مجددًا";
-    public static final String VOJbUaEdM = "إلغاء";
-    public static final String xHxmWv2R = " · تدوير على حامل";
-    public static final String zLI4fV = "المس نقاط التتبّع حيث ستوضع الطبقة الجديدة";
-    public static final String eNaADAB = "أنشئ طبقة 3D على الهدف:";
-    public static final String wGv8e = "نص";
-    public static final String bFhmAs4TF = "صلبة";
-    public static final String mN2S8r5E8 = "فارغ";
-    public static final String i2jku9G = "حجم الهدف";
-    public static final String mfpnsH1J = "كاميرا متتبع 3D";
-    public static final String Baz7OvVG = "تم إنشاء كاميرا 3D. المس نقاط التتبّع لإضافة طبقات";
-    public static final String cwCQ3M = "تغيّر توقيت المقطع بعد التتبّع (السرعة أو إعادة تعيين الوقت أو القص) — الكاميرا لم تعد مطابقة.";
-    public static final String BU6QCgHd = "إعادة ملاءمة الكاميرا";
-    public static final String DI7PshGiJ = "أُعيدت ملاءمة الكاميرا للتوقيت الجديد";
-    public static final String QeEe75E3 = "لا توجد تفاصيل كافية للتتبّع. استخدم لقطات ذات نسيج أكثر وتمويه أقل.";
-    public static final String Yr1fmu = "تعذّر حل الكاميرا. يجب أن تتحرك (لا أن تقرّب فقط) عبر مشهد ثابت.";
-    public static final String f9ngf = "وسّط الفيديو في الإطار قبل التتبّع (محاذاة ← وسط).";
-    public static final String iQ4f0Yv = "الفيديو ممدود. اجعل مقياسه X وY متساويين قبل التتبّع.";
-    public static final String rwRjel = "طبقة الفيديو تتحرك. أزل حركة موضعها ومقياسها ودورانها قبل التتبّع.";
-    public static final String YdqlSklH5 = "أوقف مفتاح 3D للفيديو، فاللقطات هي التي تُحل منها الكاميرا.";
-    public static final String vG0TgZt = "لا يستطيع تتبّع 3D قراءة هذا الفيديو على هذا الجهاز.";
-    public static final String Ddy3Owkg = "فشل التتبّع.";
-    public static final String Cby0QUZ = "حذف النقاط";
-    public static final String SlUSlF5 = "امسح بالفرشاة النقاط التي ليست جزءًا من المشهد الثابت، كالأشخاص والسيارات والانعكاسات. المس نقطة لتبديلها.";
-    public static final String rh5wJ = "تعيين كأرضية";
-    public static final String zEzLgXWXs = "تم تعيين الأرضية. تحريك X أو Z ينزلق الآن على الأرض";
-    public static final String tsNjAW75 = " · الأرضية معيّنة";
-    public static final String ATeIoEz = "المثبّت";
-    public static final String bcFS3sd = "كاميرا 3D";
-    public static final String sLftYO = "يخفف اهتزاز اليد. تُحلَّل اللقطات مرة واحدة، ثم يحدّث كل إعداد أدناه المعاينة فورًا.";
-    public static final String tq1BRfOLJ = "تثبيت";
-    public static final String SeEEn4uU = "مثبّت · الحواف ظاهرة";
-    public static final String KrR7VsEwm = "المثبّت متوقف";
-    public static final String B8CclnT5 = "لهذا المقطع أيضًا تتبّع كاميرا 3D — تتبع كاميرته التثبيت، لذا تبقى الطبقات الموضوعة عليه ملتصقة باللقطات.";
-    public static final String WBG7H = "النتيجة";
-    public static final String Ik2cBn = "حركة سلسة";
-    public static final String hwtiy2jFx = "بلا حركة";
-    public static final String NslaacaoU = "النعومة";
-    public static final String R6EdoVk = "الطريقة";
-    public static final String J92e0 = "الموضع";
-    public static final String qzAK4 = "الموضع · المقياس · الدوران";
-    public static final String MAEOR1cP = "التأطير";
-    public static final String yDcn75H1 = "قص وتحجيم تلقائي";
-    public static final String sqfTN7h = "إظهار الحواف";
-    public static final String VRAtBMqJ = "تحريك الفيديو";
-    public static final String SrCp1ZDS = "يتحرك الفيديو كله لإلغاء الاهتزاز، دون قص أو تكبير. قد تظهر اللوحة حوله.";
-    public static final String CBKM0r = "مثبّت · الفيديو يتحرك";
-    public static final String BD3Vg = "إظهار نقاط التتبع";
-    public static final String ol2rVLL = "الأخضر: نقاط متتبَّعة · الرمادي: مُتجاهلة (تتحرك وحدها)";
-    public static final String DQzGl = "أقصى تحجيم";
-    public static final String RgbJj = "حلّل مجددًا";
-    public static final String La7z4 = "إزالة";
-    public static final String P8d6JZ = "الهدف";
-    public static final String h4xgEb = "الإطار كاملًا";
-    public static final String Is71g = "كائن";
-    public static final String QQiOq43Tg = "اسحب المربع إلى الكائن المراد تثبيته، واسحب زاويته لتغيير حجمه. يبقى الكائن في مكانه في هذا الإطار.";
-    public static final String adWAG = "تثبيت الكائن";
-    public static final String E3McfIvY5 = "اختيار الكائن مجددًا";
-    public static final String QNnVU8 = "حرّك مؤشر التشغيل إلى داخل المقطع لوضع المربع.";
-    public static final String HniPpUVAw = "اختر عنصرًا";
-    public static final String PQh0UtMVR = "ضع مربعًا على العنصر لقفله. يبقى التثبيت الحالي حتى تقفل.";
-    public static final String Pm93M = "حلّل الإطار كله مجددًا بدل العنصر.";
-    public static final String ZGHxGw = "تحويل إلى إطارات مفتاحية";
-    public static final String c1RDac = "تم التحويل إلى إطارات مفتاحية";
-    public static final String MlITu3Std = "حركة المثبّت الآن في الإطارات المفتاحية للموضع والتحجيم والدوران. استعده لتغيير إعداداته مجددًا.";
-    public static final String xNkxVAt = "استعادة المثبّت";
-    public static final String TBLtd = "تم تحويل المثبّت إلى إطارات مفتاحية";
-    public static final String px7MTZ = "تمت استعادة المثبّت";
-    public static final String PjvLP5zd = "تعذّرت قراءة هذا الفيديو على هذا الجهاز.";
-    public static final String BBEOTEU = "تخفيف";
-    public static final String gCTHDpC = "القيمة";
-    public static final String KXzxTojGs = "السرعة";
-    public static final String vmERt = "بيزييه";
-    public static final String i8tsV = "مرن";
-    public static final String C1U6j0z = "ارتداد";
-    public static final String thpXMJrvj = "موجة";
-    public static final String bEtTS7u5R = "درجات";
-    public static final String iC5jDL = "نوع المنحنى";
-    public static final String JixDtWZg8 = "التذبذبات";
-    public static final String wpy6DFd = "الارتدادات";
-    public static final String wmZ4U = "الموجات";
-    public static final String oo0TDXyig = "الدرجات";
-    public static final String mvyHz1wj = "إغلاق";
-    public static final String ax73ys6 = "عكس";
-    public static final String QE3ZRjl7 = "نسخ المنحنى";
-    public static final String aL3qecnNs = "لصق المنحنى";
-    public static final String Bz2LOT = "إعادة المنحنى إلى الخطي";
-    public static final String CEZkj = "حفظ كإعداد مسبق";
-    public static final String EcTE43QjJ = "تم الحفظ";
-    public static final String BgB5JR2b = "الأحدث";
-    public static final String xpLKS = "تطبيق على كل المقاطع";
-    public static final String mGvT2NJD = "تثبيت في الأعلى";
-    public static final String skrR3dy5 = "فك التثبيت";
-    public static final String wIIV3aQIC = "حذف الإعداد المسبق";
-    public static final String XwahAdC0s = "إعداد مسبق مدمج";
-    public static final String Pn6a3 = "القيمة نفسها في الإطارين: التوقيت فقط";
-    public static final String sKmvvSY = "شكّل هذا المنحنى من تبويب التخفيف";
-    public static final String gc1LjEOa = "معاينة ثقيلة · 4x+";
-    public static final String G2jUC = "ملاءمة للعرض";
-    public static final String Lf26X = "تعديل 3D";
-    public static final String MJwbab = "إصبع واحد للدوران · إصبعان للتحريك والقرص · انقر النموذج مرتين للتركيز عليه";
-    public static final String I0LX3UEG = "جارٍ تحميل النموذج…";
-    public static final String XWfOImR2 = "النموذج كله";
-    public static final String qiFQK2 = "المس جزءًا من النموذج لتغيير ذلك الجزء فقط";
-    public static final String bBYynVQU0 = "المس جزءًا آخر، أو مساحة فارغة لتحديد النموذج كله";
-    public static final String NsycAc6 = "المظهر";
-    public static final String iKXk9O = "اللمعان";
-    public static final String lrvR59urb = "اختر جزءًا لتغيير لونه وتوهجه";
-    public static final String FVaFT = "إلغاء التغييرات";
-    public static final String Tl0IEzVd = "إلغاء كل التغييرات";
-    public static final String f2he3NDMX = "تعذّر تحميل هذا النموذج هنا. قد يكون ملفه مفقودًا أو نفدت ذاكرة الهاتف.";
-    public static final String CVrfXF = "هذه الخيارات تغيّر طريقة رؤيتك للنموذج هنا فقط؛ ولا يتغيّر المشروع. الموضع هو النقطة التي يدور العرض حولها، ويتحرك التقريب نحوها.";
-    public static final String XIdXy = "دوران";
-    public static final String J0dJW11v = "إمالة";
-    public static final String T1dbH1PhV = "تقريب";
-    public static final String AvxT7 = "العدسة";
-    public static final String MlwePZr = "الموضع X";
-    public static final String fEP3A = "الموضع Y";
-    public static final String U9NDJ = "الموضع Z";
-    public static final String yKqBu = "إخفاء اللوحة";
-    public static final String QtK94 = "إخفاء العظام";
-    public static final String V48VRQ = "إظهار العظام";
-    public static final String F8QnQ = "الشبكة";
-    public static final String oxMdjwE = "أشعة";
-    public static final String BbCaqb = "إظهار اللوحة";
-    public static final String PbssQT = "إعادة ضبط العرض";
-    public static final String mKkdeh1n = "متقدم";
-    public static final String hSbmOOYpS = "معاينات محايدة · يبقى نسيجك ولونك وحركتك";
-    public static final String skHLVV3N = "محسوب بتعبير · عدّله من المخطط الزمني";
-    public static final String PoYmn8 = "غير مسجل لهذا الاستيراد";
-    public static final String o46sS24v = "نموذج ثابت";
-    public static final String yQ9WjVhx = "المصدر";
-    public static final String l5elqu = "المثلثات";
-    public static final String EK0fh = "النسيج";
-    public static final String Nx6I69Okh = "الوضعية";
-    public static final String puctOas = "المظلّل";
-    public static final String v6O74 = "اللون";
-    public static final String yAUw8y4 = "التوهج";
-    public static final String twUyv = "في المشروع، عند دوران النموذج، الأضواء…";
-    public static final String mIcXH = "الظلال";
-    public static final String WcJQ8TJs = "أرضية الظل";
-    public static final String SgbvQYz = "قوة الظل";
-    public static final String GyIhdqP = "نعومة الظل";
-    public static final String ZgRwyff = "إزاحة الأرضية";
-    public static final String eIQ1zDi = "اللون";
-    public static final String ktvBo0L = "الاتجاه";
-    public static final String TxtvkB = "السمت";
-    public static final String Ionr5 = "الارتفاع";
-    public static final String SMMcYUt = "تؤثر الإضاءة في المظهرين الواقعي والكرتوني";
-    public static final String Q2clnpx = "اسحب نقطة لتحريك ذلك الضوء. البقعة الساطعة على الكرة هي لمعانه.";
-    public static final String K802TLKgl = "أمام";
-    public static final String AJsUy = "خلف";
-    public static final String Hn9f5 = "عن هذا النموذج";
-    public static final String XrnXK = "لا حركة خاصة لهذا النموذج.";
-    public static final String gtp81z = "وضعية ثابتة";
-    public static final String K7J2i7 = "اختر مقطعًا لتشغيل حركة النموذج نفسها.";
-    public static final String Lr9cY = "تشغيل";
-    public static final String BpOIqxlg = "إيقاف مؤقت";
-    public static final String A8piLJ = "تكرار";
-    public static final String nDfyRj = "السرعة";
-    public static final String M3FHZtEgl = "ابدأ هنا";
-    public static final String ubASm = "يعمل المقطع بزمن الطبقة نفسها، في المحرر والعرض المسبق والتصدير.";
-    public static final String qeHVffBS = "أصبحت السرعة ونقطة البدء تتبعان إطارات ضبط الزمن لهذه الطبقة (لوحة السرعة في الخط الزمني الرئيسي). ما زال التكرار يعمل.";
-    public static final String V1Nyfy8 = "تعذّر تحميل نموذج 3D. أعد المحاولة أو افحص ملفاته.";
-    public static final String xLGVs = "تحرير الجدول";
-    public static final String sWTgFpF = "استيراد CSV";
-    public static final String cuxJalo = "لا يوجد جدول في الحافظة للصق";
-    public static final String q1Kn5 = "تعذّرت قراءة جدول من ذلك الملف";
-    public static final String nk5V1 = "الجدول كبير جدًا — أبقِه أقل من 256 KB";
-    public static final String Vmx5y = "الصف الأول = أسماء الأعمدة";
-    public static final String AolgDABUP = "الأعمدة";
-    public static final String aAzyXjY = "إضافة عمود";
-    public static final String mR9lCDKMT = "حذف عمود";
-    public static final String TI6MlN7X = "إضافة صف";
-    public static final String Ovbds = "حذف صف";
-    public static final String Vua6fIbB0 = "إيقاف";
-    public static final String gppYSf8ze = "الربط والسلوكيات…";
-    public static final String zGimHmR = "ربط";
-    public static final String r8HydocZN = "تشويش";
-    public static final String tYwiBV = "تذبذب";
-    public static final String QdcaHa69 = "تكرار الإطارات الرئيسية";
-    public static final String jPKe5h = "خطوات";
-    public static final String wReBNmU = "أضف بطاقة بالأسفل: الربط يحرّك هذه الخاصية من طبقة أخرى، والبطاقات الأخرى تضيف حركة. تعمل البطاقات من الأعلى إلى الأسفل.";
-    public static final String MBoqIHG = "لهذه الخاصية كود مكتوب يدويًا. إضافة بطاقة ستستبدله.";
-    public static final String BLW58Hib = "عرض الكود";
-    public static final String YhNIBo = "إخفاء الكود";
-    public static final String tWCCspag = "محرر الكود";
-    public static final String k82znm5Q = "تحويل إلى تعبير";
-    public static final String lCm5r = "تم";
-    public static final String UFqkv = "الربط بأي طبقة؟";
-    public static final String IpnRs = "أي خاصية؟";
-    public static final String R3HqM = "(هذه الطبقة)";
-    public static final String B2Xz6HPY = "الطبقة غير موجودة";
-    public static final String OdnpPXyg = "استبدال";
-    public static final String x83PT3c = "إضافة";
-    public static final String mDBDhw = "المحور";
-    public static final String ruTIIP = "الكل";
-    public static final String Wr9bod = "تحويل النطاق";
-    public static final String b3DvlD2IU = "تقييد";
-    public static final String ntTgPntK = "الإدخال من";
-    public static final String n9O0k = "الإدخال إلى";
-    public static final String ezIpL = "الإخراج من";
-    public static final String FZAHrWL = "الإخراج إلى";
-    public static final String qO6lvfHF = "ضرب";
-    public static final String xyWye = "إزاحة";
-    public static final String ViD5PPkmk = "تأخير (ث)";
-    public static final String I52ap = "المقدار";
-    public static final String lRjxkm = "السرعة (Hz)";
-    public static final String dK8NK = "البذرة";
-    public static final String rr9b1UDe = "الطور (°)";
-    public static final String YRIYBg9M7 = "دورة";
-    public static final String DLvq4 = "ذهاب وإياب";
-    public static final String DnaEf = "تراكم";
-    public static final String gewAgjjDL = "استمرار";
-    public static final String ahiS5aTd = "خطوات / ث";
-    public static final String lILWD = "الموضع (الكل)";
-    public static final String yH1Tibe = "الحجم (كلاهما)";
-    public static final String PPBph5 = "نقل لأعلى";
-    public static final String jI7E8j0kt = "إزالة البطاقة";
-    public static final String u8iKB1q = "تشغيل البطاقة أو إيقافها";
-    public static final String rUsYl = "إضافة بطاقة";
-    public static final String gHgwQX4 = "الوضع";
-    public static final String UX4QT = "المصدر";
-    public static final String mnhdeYF = "حرّكها من خاصية أخرى أو من شريط تمرير";
-    public static final String FKbd3xY = "اهتزاز عشوائي";
-    public static final String p08muzCW = "تأرجح ذهابًا وإيابًا";
-    public static final String QyROnT = "تكرار الإطارات المفتاحية";
-    public static final String YYlOdBqV = "حركة متقطعة";
-    public static final String DqirW = "اختيار";
-    public static final String iXuPi = "الاختيار من أي طبقة؟";
-    public static final String aX95f = "التحويل";
-    public static final String ioKTpZ = "المقياس";
-    public static final String AnNgxL = "نقطة الارتكاز";
-    public static final String NMgNnpiEw = "تحكم";
-    public static final String VeU8L = "أي عنصر تحكم تريد إضافته؟";
-    public static final String Nr4zlJD4 = "إعداد مسبق";
-    public static final String tEOHHpp = "اختر طبقة واحدة لحفظها كإعداد مسبق";
-    public static final String W9lws = "طبقة الصوت لا تحتوي على شيء يُحفظ كإعداد مسبق";
-    public static final String h2fRkSbJ = "حفظ إعداد مسبق";
-    public static final String BoLccl = "اسم الإعداد المسبق";
-    public static final String xGB1Pgx = "حفظ الإعداد المسبق";
-    public static final String p4n5oRHB = "تعذّر حفظ الإعداد المسبق";
-    public static final String uAph957O = "تعذّرت قراءة إعداداتك المسبقة، لذلك لم يتغير شيء. أعد تشغيل Keyflow وحاول مجددًا.";
-    public static final String j1o6b = "إعدادات مسبقة";
-    public static final String IA2DUy = "استيراد";
-    public static final String SIymU = "لا توجد إعدادات مسبقة بعد. اختر طبقة، ثم Layers › إعداد مسبق للحفظ.";
-    public static final String tY7m5zs = "ثابت";
-    public static final String hPGHGLCb = "تعبير";
-    public static final String kkmNj4q = "المزيد";
-    public static final String m3vXUA3D = "تحديث من الطبقة";
-    public static final String Cib9uFq = "مشاركة…";
-    public static final String zhic5 = "إعادة تسمية الإعداد المسبق";
-    public static final String C43Scbnp = "اختر طبقة أولًا";
-    public static final String rYUmK0mzt = "مشاركة الإعدادات المسبقة";
-    public static final String EW2ye2cOl = "اختر واحدًا أو أكثر. تُرسل كلها في ملف صغير واحد.";
-    public static final String Occ3s = "اسم الحزمة";
-    public static final String QbdNPN = "حفظ على الجهاز";
-    public static final String vaAlQLFWD = "تعذّرت مشاركة الملف";
-    public static final String w0hAi = "داخل هذا الملف";
-    public static final String ajxYnc8 = "تعمل تأثيرات Pro في المحرر. التصدير يتطلب Pro.";
-    public static final String u6dVVfDh7 = "هذا الملف ليس ملف إعدادات مسبقة من Keyflow";
-    public static final String g8qYjP = "أُنشئ ملف الإعدادات المسبقة هذا بإصدار أحدث من Keyflow. حدّث التطبيق لفتحه.";
-    public static final String JcKZFJQve = "هذا الملف أكبر من أن يكون ملف إعدادات مسبقة";
-    public static final String E6RLb2C = "ملف الإعدادات المسبقة هذا تالف وتعذّرت قراءته";
-    public static final String y3HHov = "في الأمام";
-    public static final String PBLX9 = "المدى";
-    public static final String tghk91g58 = "حيث تتداخل الصورة مع نفسها، تُرسم المنطقة حول دبوس Front في الأعلى. القيمة الأقل من 0 ترسلها إلى الخلف. يُقاس المدى على امتداد الصورة.";
-    public static final String i0XyEa = "تسجيل";
-    public static final String UvmACzv = "السرعة";
-    public static final String PltOS = "التنعيم";
-    public static final String dh902MtP9 = "اضغط مطولًا على الدبوس واسحبه: يتحرك مؤشر التشغيل وتتحول حركتك إلى إطارات مفتاحية. إصبعان للإلغاء.";
-    public static final String M0vJUkky = "Null عند الدبوس";
-    public static final String Mcml6r = "ربط بـ Null";
-    public static final String YHKDZ = "بدون ربط";
-    public static final String m7Td3MS0 = "لا توجد طبقات Null بعد";
-    public static final String KRcImUyU = "المعاملات";
-    public static final String RrZNvaJgJ = "معامل";
-    public static final String xTirdsCZF = "ضبط الشكل";
+    public static final String k9rivCfb = "ﾙ・韓ｳ ﾘｧﾙ・｢ﾙ・;
+    public static final String iDnL9k = "ﾙ・・ｹﾙ胎・;
+    public static final String dY7ONH = "ﾘｧﾙ・ｪﾘｭ ﾙ・・ﾘｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ Pro ﾙ畏ｧﾙ・・ｧﾙ・韓ｱﾘｧ ﾙ畏ｪﾘｯﾘｱﾙ滞ｬ ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ";
+    public static final String UmR2BZ = "ﾙ韓ｳﾘｪﾘｮﾘｯﾙ・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ ﾙ・韓ｲﾘｧﾘｪ Pro";
+    public static final String qrcXwAQp = "ﾙ・・ﾘｴﾙ韓｡ ﾙ韓ｹﾙ・・ﾙ・・ﾘｧﾙ・・ｭﾘｱﾘｱ. ﾘ｣ﾙ・ｧ ﾘｪﾘｵﾘｯﾙ韓ｱﾙ・ﾙ・韓ｪﾘｷﾙ・ｨ Tsuki Pro.";
+    public static final String cs0u1pGu1 = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｪﾘ｣ﾙ・韓ｯ Pro ﾙ・ｯﾙ館・;
+    public static final String VYE07zCf = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｹﾙ・・Tsuki ﾘｪﾘ｣ﾙ・韓ｯ ﾘｧﾘｴﾘｪﾘｱﾘｧﾙ・・ﾙ・ｹ Google Play. ﾘｧﾙ・ｭﾘｵ ﾘｧﾘｪﾘｵﾘｧﾙ・・ﾘｫﾙ・ﾘｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String hmT0cRsn = "ﾘｧﾙ・ｪﾘｭ Pro ﾙ・・ｪﾘｵﾘｯﾙ韓ｱ";
+    public static final String KnBfO = "ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ";
+    public static final String UsdDl = "ﾘｪﾘｯﾘｱﾙ滞ｬ ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ";
+    public static final String knBULd74 = "ﾘｧﾙ・・ｫﾘｨﾙ滞ｪ";
+    public static final String bQsic6 = "ﾙ・ｱﾘｴﾘｧﾘｩ ﾘｱﾙ畏ｪﾙ・;
+    public static final String YaCQAHPC = "ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ ﾘｧﾙ・・ｪﾘｺﾙ韓ｱﾘｩ ﾙ・ｹ ﾘｧﾙ・ｲﾙ・・(ﾘｧﾙ・ｪﾘｯﾘｱﾙ滞ｬ) ﾘｪﾘｪﾘｷﾙ・ｨ Pro ﾙ・・ｪﾘｵﾘｯﾙ韓ｱ. ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ ﾘｧﾙ・ｫﾘｧﾘｨﾘｪﾘｩ ﾙ・ｬﾘｧﾙ・韓ｩ.";
+    public static final String Au3hwFUl8 = "ﾘ｣ﾙ・ﾘ｣ﾘｲﾙ・・ｧ ﾙ・・ｪﾘｵﾘｯﾙ韓ｱ ﾙ・ｬﾘｧﾙ・筋ｧ. ﾙ館・・・・ﾘ｣ﾙ韓ｶﾙ筋ｧ ﾙ・ｴﾘｧﾙ・ｯﾘｩ ﾘ･ﾘｹﾙ・ｧﾙ・ﾙぺｵﾙ韓ｱ ﾙ・・ﾘｴﾘｧﾘｴﾘｩ ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ ﾙ・・ｪﾘｵﾘｯﾙ韓ｱ ﾙ・ｱﾘｩ ﾙ畏ｧﾘｭﾘｯﾘｩ.";
+    public static final String Ud7FOmK = "ﾙ・・・ｪ";
+    public static final String EzB2z = "ﾘｹﾘｯﾙ・ﾘｧﾙ・･ﾘｸﾙ・ｧﾘｱ ﾙ・ｬﾘｯﾘｯﾙ筋ｧ";
+    public static final String zlU84Yv = "ﾘｪﾘｭﾙ・館・ﾘｧﾙ・･ﾘｹﾙ・ｧﾙ・ｦ";
+    public static final String ndwugv5d = "ﾙ・ｧ ﾙ・ｲﾙ韓ｯ ﾙ・・ﾘｪﾘｵﾘｯﾙ韓ｱﾘｧﾘｪ ﾘｧﾙ・･ﾘｹﾙ・ｧﾙ・ｧﾘｪ ﾘｧﾙ・館異・ ﾘｭﾘｧﾙ異・ﾘｺﾘｯﾙ筋ｧ ﾘ｣ﾙ・ﾘｧﾘｭﾘｵﾙ・ﾘｹﾙ・・Pro.";
+    public static final String vUcOKr = "ﾙ・ｧ ﾙ韓ｪﾙ異・ｱ ﾘ･ﾘｹﾙ・ｧﾙ・ﾘｧﾙ・｢ﾙ・・ﾙ・ｧﾙ・･ﾘｹﾙ・ｧﾙ・ｧﾘｪ ﾙ・ｭﾘｯﾙ畏ｯﾘｩ ﾙ・､ﾙぺｪﾙ筋ｧ. ﾘｧﾘｶﾘｺﾘｷ ﾙ・ｱﾘｩ ﾘ｣ﾘｮﾘｱﾙ華・ﾙ畏･ﾙ・ﾙ・・ﾙ韓ｸﾙ・ｱ ﾘ･ﾘｹﾙ・ｧﾙ・・ﾙ館詔・ｪﾘｭ ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ ﾘｯﾙ異・ﾘ･ﾘｹﾙ・ｧﾙ・";
+    public static final String qwtWiNX = "ﾘ｣ﾙ証ｺﾙ・・ﾘｧﾙ・･ﾘｹﾙ・ｧﾙ・ﾙぺｨﾙ・ﾙ・・ｧﾙ韓ｪﾙ・・ﾙ・・・ﾙ館詔・ｪﾘｭ ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ.";
+    public static final String xaGF33ZL = "ﾘｮﾙ韓ｧﾘｱﾘｧﾘｪ ﾘｮﾘｵﾙ畏ｵﾙ韓ｩ ﾘｧﾙ・･ﾘｹﾙ・ｧﾙ・ｧﾘｪ";
+    public static final String jJYkNcD = "ﾘｺﾙ館滞ｱ ﾙ・館・ﾙぺｯ ﾘｪﾘｳﾘｪﾘｮﾘｯﾙ・ﾘ･ﾘｹﾙ・ｧﾙ・ｧﾘｪ ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ ﾘｨﾙ韓ｧﾙ・ｧﾘｪﾙ・;
+    public static final String i0xLLSmeV = "ﾘｧﾙ・・・・ﾘｧﾙ・ｴﾘｮﾘｵﾙ・;
+    public static final String hAKD4YNtH = "ﾙ・ｬﾘｧﾙ・・;
+    public static final String O95VA2YRY = "ﾘｧﾙ・ｮﾘｷﾘｩ ﾘｧﾙ・・ｬﾘｧﾙ・韓ｩ";
+    public static final String YhnlD = "ﾘｪﾘｹﾙ・・ﾘｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ Pro ﾙ畏ｧﾙ・・ｧﾙ・韓ｱﾘｧ ﾙ畏ｪﾘｯﾘｱﾙ滞ｬ ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ ﾙ・・・ｧ ﾙ・・ﾘｧﾙ・・ｭﾘｱﾘｱ. ﾘ｣ﾙ・ｧ ﾘｪﾘｵﾘｯﾙ韓ｱﾙ・ｧ ﾙ・韓ｪﾘｷﾙ・ｨ Tsuki Pro.";
+    public static final String xggp5 = "ﾘｧﾙ・ｧﾘｴﾘｪﾘｱﾘｧﾙ・;
+    public static final String HxfeV = "ﾘｧﾙ・ｭﾘｧﾙ・ｩ";
+    public static final String Vx3tbBBaR = "ﾘｺﾙ韓ｱ ﾙ・ｴﾘｪﾘｱﾙ・;
+    public static final String wle3RIFd = "ﾘｧﾙ・ｯﾙ・ｹ ﾙほ韓ｯ ﾘｧﾙ・ｧﾙ・ｪﾘｸﾘｧﾘｱ";
+    public static final String GWHEhs8x = "ﾘｧﾙ・ｪﾘｬﾘｯﾙ韓ｯ";
+    public static final String zIrTe = "ﾙ韓ｪﾘｬﾘｯﾘｯ ﾘｪﾙ・ぺｧﾘｦﾙ館筋ｧ";
+    public static final String de7EoyJjq = "ﾙ・・ｺﾙ・ﾂｷ Pro ﾘｭﾘｪﾙ・ﾙ・・ｧﾙ韓ｩ ﾘｧﾙ・・ｪﾘｱﾘｩ";
+    public static final String ibFvTM = "ﾙ・・ｰ";
+    public static final String p0AC7 = "ﾘｱﾙほ・ﾘｧﾙ・ｷﾙ・ｨ";
+    public static final String hLzUM = "ﾘ｢ﾘｮﾘｱ ﾘｪﾘｭﾙほ・ﾙ・・Google Play";
+    public static final String SREosBPU3 = "ﾙ・・ﾙ韓ｪﾙ・ﾘｨﾘｹﾘｯ";
+    public static final String DsV1b = "ﾘｧﾙ・ｪﾘｱﾙほ韓ｩ ﾘ･ﾙ・・Pro";
+    public static final String qn7s9G = "ﾘｪﾘｭﾘｯﾙ韓ｫ ﾘｧﾙ・ｭﾘｧﾙ・ｩ";
+    public static final String Q5K9j2MhL = "ﾙ・ｧ ﾙ館・ｪﾘｭﾙ・Pro";
+    public static final String cgqG9 = "ﾙ・・ｪﾙ畏ｭ";
+    public static final String ilanp = "ﾙ韓ｪﾘｷﾙ・ｨ Pro ﾙ・・ｪﾘｵﾘｯﾙ韓ｱ";
+    public static final String LS2lZonX = "ﾘｪﾘｪﾘｨﾙ滞ｹ";
+    public static final String KDTYvFGP = "ﾙ韓ｭﾙ・・ﾘｧﾙ・・ぺｷﾘｧﾘｪ ﾙ異館・ｴﾘｦ ﾙ・ｧﾙ・韓ｱﾘｧ 3D ﾘｪﾘｪﾘｭﾘｱﾙ・ﾙ・ｫﾙ・ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ ﾘｧﾙ・ｭﾙほ館ほ韓ｩ. ﾙ韓ｹﾙ・・ﾘｨﾘ｣ﾙ・ｶﾙ・ﾘｴﾙ・・ﾘｹﾙ・ｯﾙ・ｧ ﾘｪﾘｪﾘｭﾘｱﾙ・ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ ﾘｬﾘｧﾙ・ｨﾙ館筋ｧ ﾘｹﾘｨﾘｱ ﾙ・ｴﾙ・ｯ ﾘｫﾘｧﾘｨﾘｪ.";
+    public static final String yKzICv9tX = "ﾘｪﾘｪﾘｨﾙ滞ｹ ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ";
+    public static final String Uh8mXh3Y = "ﾘｪﾘｪﾘｨﾙ滞ｹ ﾙ・ｬﾘｯﾘｯﾙ筋ｧ";
+    public static final String VOJbUaEdM = "ﾘ･ﾙ・ｺﾘｧﾘ｡";
+    public static final String xHxmWv2R = " ﾂｷ ﾘｪﾘｯﾙ異韓ｱ ﾘｹﾙ・・ﾘｭﾘｧﾙ・・;
+    public static final String zLI4fV = "ﾘｧﾙ・・ｳ ﾙ・ぺｧﾘｷ ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ ﾘｭﾙ韓ｫ ﾘｳﾘｪﾙ畏ｶﾘｹ ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｧﾙ・ｬﾘｯﾙ韓ｯﾘｩ";
+    public static final String eNaADAB = "ﾘ｣ﾙ・ｴﾘｦ ﾘｷﾘｨﾙぺｩ 3D ﾘｹﾙ・・ﾘｧﾙ・・ｯﾙ・";
+    public static final String wGv8e = "ﾙ・ｵ";
+    public static final String bFhmAs4TF = "ﾘｵﾙ・ｨﾘｩ";
+    public static final String mN2S8r5E8 = "ﾙ・ｧﾘｱﾘｺ";
+    public static final String i2jku9G = "ﾘｭﾘｬﾙ・ﾘｧﾙ・・ｯﾙ・;
+    public static final String mfpnsH1J = "ﾙ・ｧﾙ・韓ｱﾘｧ ﾙ・ｪﾘｪﾘｨﾘｹ 3D";
+    public static final String Baz7OvVG = "ﾘｪﾙ・ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾙ・ｧﾙ・韓ｱﾘｧ 3D. ﾘｧﾙ・・ｳ ﾙ・ぺｧﾘｷ ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ ﾙ・･ﾘｶﾘｧﾙ・ｩ ﾘｷﾘｨﾙぺｧﾘｪ";
+    public static final String cwCQ3M = "ﾘｪﾘｺﾙ館滞ｱ ﾘｪﾙ異ほ韓ｪ ﾘｧﾙ・・ぺｷﾘｹ ﾘｨﾘｹﾘｯ ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ (ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ ﾘ｣ﾙ・ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｪﾘｹﾙ館館・ﾘｧﾙ・異ぺｪ ﾘ｣ﾙ・ﾘｧﾙ・ぺｵ) 窶・ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ ﾙ・・ﾘｪﾘｹﾘｯ ﾙ・ｷﾘｧﾘｨﾙぺｩ.";
+    public static final String BU6QCgHd = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾙ・・ｧﾘ｡ﾙ・ｩ ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ";
+    public static final String DI7PshGiJ = "ﾘ｣ﾙ証ｹﾙ韓ｯﾘｪ ﾙ・・ｧﾘ｡ﾙ・ｩ ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ ﾙ・・ｪﾙ異ほ韓ｪ ﾘｧﾙ・ｬﾘｯﾙ韓ｯ";
+    public static final String QeEe75E3 = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｪﾙ・ｧﾘｵﾙ館・ﾙ・ｧﾙ・韓ｩ ﾙ・・ｪﾘｪﾘｨﾙ滞ｹ. ﾘｧﾘｳﾘｪﾘｮﾘｯﾙ・ﾙ・ぺｷﾘｧﾘｪ ﾘｰﾘｧﾘｪ ﾙ・ｳﾙ韓ｬ ﾘ｣ﾙ・ｫﾘｱ ﾙ畏ｪﾙ・異館・ﾘ｣ﾙほ・";
+    public static final String Yr1fmu = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｭﾙ・ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ. ﾙ韓ｬﾘｨ ﾘ｣ﾙ・ﾘｪﾘｪﾘｭﾘｱﾙ・(ﾙ・ｧ ﾘ｣ﾙ・ﾘｪﾙぺｱﾙ滞ｨ ﾙ・ぺｷ) ﾘｹﾘｨﾘｱ ﾙ・ｴﾙ・ｯ ﾘｫﾘｧﾘｨﾘｪ.";
+    public static final String f9ngf = "ﾙ畏ｳﾙ滞ｷ ﾘｧﾙ・・韓ｯﾙ館・ﾙ・・ﾘｧﾙ・･ﾘｷﾘｧﾘｱ ﾙぺｨﾙ・ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ (ﾙ・ｭﾘｧﾘｰﾘｧﾘｩ 竊・ﾙ畏ｳﾘｷ).";
+    public static final String iQ4f0Yv = "ﾘｧﾙ・・韓ｯﾙ館・ﾙ・・ｯﾙ畏ｯ. ﾘｧﾘｬﾘｹﾙ・ﾙ・ほ韓ｧﾘｳﾙ・X ﾙ・ ﾙ・ｪﾘｳﾘｧﾙ異館館・ﾙぺｨﾙ・ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ.";
+    public static final String rwRjel = "ﾘｷﾘｨﾙぺｩ ﾘｧﾙ・・韓ｯﾙ館・ﾘｪﾘｪﾘｭﾘｱﾙ・ ﾘ｣ﾘｲﾙ・ﾘｭﾘｱﾙ・ｩ ﾙ・畏ｶﾘｹﾙ・ｧ ﾙ異・ほ韓ｧﾘｳﾙ・ｧ ﾙ畏ｯﾙ畏ｱﾘｧﾙ・・ｧ ﾙぺｨﾙ・ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ.";
+    public static final String YdqlSklH5 = "ﾘ｣ﾙ異ほ・ﾙ・・ｪﾘｧﾘｭ 3D ﾙ・・・韓ｯﾙ館畏・ﾙ・ｧﾙ・・ぺｷﾘｧﾘｪ ﾙ・・ﾘｧﾙ・ｪﾙ・ﾘｪﾙ証ｭﾙ・ﾙ・・・ｧ ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ.";
+    public static final String vG0TgZt = "ﾙ・ｧ ﾙ韓ｳﾘｪﾘｷﾙ韓ｹ ﾘｪﾘｪﾘｨﾙ滞ｹ 3D ﾙぺｱﾘｧﾘ｡ﾘｩ ﾙ・ｰﾘｧ ﾘｧﾙ・・韓ｯﾙ館・ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ.";
+    public static final String Ddy3Owkg = "ﾙ・ｴﾙ・ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ.";
+    public static final String Cby0QUZ = "ﾘｭﾘｰﾙ・ﾘｧﾙ・・ぺｧﾘｷ";
+    public static final String SlUSlF5 = "ﾘｧﾙ・ｳﾘｭ ﾘｨﾘｧﾙ・・ｱﾘｴﾘｧﾘｩ ﾘｧﾙ・・ぺｧﾘｷ ﾘｧﾙ・ｪﾙ・ﾙ・韓ｳﾘｪ ﾘｬﾘｲﾘ｡ﾙ筋ｧ ﾙ・・ﾘｧﾙ・・ｴﾙ・ｯ ﾘｧﾙ・ｫﾘｧﾘｨﾘｪﾘ・ﾙ・ｧﾙ・｣ﾘｴﾘｮﾘｧﾘｵ ﾙ畏ｧﾙ・ｳﾙ韓ｧﾘｱﾘｧﾘｪ ﾙ畏ｧﾙ・ｧﾙ・ｹﾙ・ｧﾘｳﾘｧﾘｪ. ﾘｧﾙ・・ｳ ﾙ・ぺｷﾘｩ ﾙ・ｪﾘｨﾘｯﾙ館・・ｧ.";
+    public static final String rh5wJ = "ﾘｪﾘｹﾙ館館・ﾙ・｣ﾘｱﾘｶﾙ韓ｩ";
+    public static final String zEzLgXWXs = "ﾘｪﾙ・ﾘｪﾘｹﾙ館館・ﾘｧﾙ・｣ﾘｱﾘｶﾙ韓ｩ. ﾘｪﾘｭﾘｱﾙ館・X ﾘ｣ﾙ・Z ﾙ館・ｲﾙ・・ﾘｧﾙ・｢ﾙ・ﾘｹﾙ・・ﾘｧﾙ・｣ﾘｱﾘｶ";
+    public static final String tsNjAW75 = " ﾂｷ ﾘｧﾙ・｣ﾘｱﾘｶﾙ韓ｩ ﾙ・ｹﾙ館胎・ｩ";
+    public static final String ATeIoEz = "ﾘｧﾙ・・ｫﾘｨﾙ滞ｪ";
+    public static final String bcFS3sd = "ﾙ・ｧﾙ・韓ｱﾘｧ 3D";
+    public static final String sLftYO = "ﾙ韓ｮﾙ・・ﾘｧﾙ・ｪﾘｲﾘｧﾘｲ ﾘｧﾙ・韓ｯ. ﾘｪﾙ証ｭﾙ・勺胎・ﾘｧﾙ・・ぺｷﾘｧﾘｪ ﾙ・ｱﾘｩ ﾙ畏ｧﾘｭﾘｯﾘｩﾘ・ﾘｫﾙ・ﾙ韓ｭﾘｯﾙ滞ｫ ﾙ・・ﾘ･ﾘｹﾘｯﾘｧﾘｯ ﾘ｣ﾘｯﾙ・ｧﾙ・ﾘｧﾙ・・ｹﾘｧﾙ館・ｩ ﾙ・畏ｱﾙ筋ｧ.";
+    public static final String tq1BRfOLJ = "ﾘｪﾘｫﾘｨﾙ韓ｪ";
+    public static final String SeEEn4uU = "ﾙ・ｫﾘｨﾙ滞ｪ ﾂｷ ﾘｧﾙ・ｭﾙ畏ｧﾙ・ﾘｸﾘｧﾙ・ｱﾘｩ";
+    public static final String KrR7VsEwm = "ﾘｧﾙ・・ｫﾘｨﾙ滞ｪ ﾙ・ｪﾙ異ほ・;
+    public static final String B8CclnT5 = "ﾙ・・ｰﾘｧ ﾘｧﾙ・・ぺｷﾘｹ ﾘ｣ﾙ韓ｶﾙ筋ｧ ﾘｪﾘｪﾘｨﾙ滞ｹ ﾙ・ｧﾙ・韓ｱﾘｧ 3D 窶・ﾘｪﾘｪﾘｨﾘｹ ﾙ・ｧﾙ・韓ｱﾘｪﾙ・ﾘｧﾙ・ｪﾘｫﾘｨﾙ韓ｪﾘ・ﾙ・ｰﾘｧ ﾘｪﾘｨﾙほ・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・畏ｶﾙ畏ｹﾘｩ ﾘｹﾙ・館・ﾙ・・ｪﾘｵﾙぺｩ ﾘｨﾘｧﾙ・・ぺｷﾘｧﾘｪ.";
+    public static final String WBG7H = "ﾘｧﾙ・・ｪﾙ韓ｬﾘｩ";
+    public static final String Ik2cBn = "ﾘｭﾘｱﾙ・ｩ ﾘｳﾙ・ｳﾘｩ";
+    public static final String hwtiy2jFx = "ﾘｨﾙ・ｧ ﾘｭﾘｱﾙ・ｩ";
+    public static final String NslaacaoU = "ﾘｧﾙ・・ｹﾙ異・ｩ";
+    public static final String R6EdoVk = "ﾘｧﾙ・ｷﾘｱﾙ館ぺｩ";
+    public static final String J92e0 = "ﾘｧﾙ・・畏ｶﾘｹ";
+    public static final String qzAK4 = "ﾘｧﾙ・・畏ｶﾘｹ ﾂｷ ﾘｧﾙ・・ほ韓ｧﾘｳ ﾂｷ ﾘｧﾙ・ｯﾙ畏ｱﾘｧﾙ・;
+    public static final String MAEOR1cP = "ﾘｧﾙ・ｪﾘ｣ﾘｷﾙ韓ｱ";
+    public static final String yDcn75H1 = "ﾙぺｵ ﾙ畏ｪﾘｭﾘｬﾙ館・ﾘｪﾙ・ぺｧﾘｦﾙ・;
+    public static final String sqfTN7h = "ﾘ･ﾘｸﾙ・ｧﾘｱ ﾘｧﾙ・ｭﾙ畏ｧﾙ・;
+    public static final String VRAtBMqJ = "ﾘｪﾘｭﾘｱﾙ館・ﾘｧﾙ・・韓ｯﾙ館・;
+    public static final String SrCp1ZDS = "ﾙ韓ｪﾘｭﾘｱﾙ・ﾘｧﾙ・・韓ｯﾙ館・ﾙ・・・ﾙ・･ﾙ・ｺﾘｧﾘ｡ ﾘｧﾙ・ｧﾙ・ｪﾘｲﾘｧﾘｲﾘ・ﾘｯﾙ異・ﾙぺｵ ﾘ｣ﾙ・ﾘｪﾙ・ｨﾙ韓ｱ. ﾙぺｯ ﾘｪﾘｸﾙ・ｱ ﾘｧﾙ・・畏ｭﾘｩ ﾘｭﾙ異・・";
+    public static final String CBKM0r = "ﾙ・ｫﾘｨﾙ滞ｪ ﾂｷ ﾘｧﾙ・・韓ｯﾙ館・ﾙ韓ｪﾘｭﾘｱﾙ・;
+    public static final String BD3Vg = "ﾘ･ﾘｸﾙ・ｧﾘｱ ﾙ・ぺｧﾘｷ ﾘｧﾙ・ｪﾘｪﾘｨﾘｹ";
+    public static final String ol2rVLL = "ﾘｧﾙ・｣ﾘｮﾘｶﾘｱ: ﾙ・ぺｧﾘｷ ﾙ・ｪﾘｪﾘｨﾙ勺滞ｹﾘｩ ﾂｷ ﾘｧﾙ・ｱﾙ・ｧﾘｯﾙ・ ﾙ・証ｪﾘｬﾘｧﾙ・・ｩ (ﾘｪﾘｪﾘｭﾘｱﾙ・ﾙ畏ｭﾘｯﾙ・ｧ)";
+    public static final String DQzGl = "ﾘ｣ﾙぺｵﾙ・ﾘｪﾘｭﾘｬﾙ館・;
+    public static final String RgbJj = "ﾘｭﾙ・胎・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ";
+    public static final String La7z4 = "ﾘ･ﾘｲﾘｧﾙ・ｩ";
+    public static final String P8d6JZ = "ﾘｧﾙ・・ｯﾙ・;
+    public static final String h4xgEb = "ﾘｧﾙ・･ﾘｷﾘｧﾘｱ ﾙ・ｧﾙ・・筋ｧ";
+    public static final String Is71g = "ﾙ・ｧﾘｦﾙ・;
+    public static final String QQiOq43Tg = "ﾘｧﾘｳﾘｭﾘｨ ﾘｧﾙ・・ｱﾘｨﾘｹ ﾘ･ﾙ・・ﾘｧﾙ・・ｧﾘｦﾙ・ﾘｧﾙ・・ｱﾘｧﾘｯ ﾘｪﾘｫﾘｨﾙ韓ｪﾙ・・ﾙ畏ｧﾘｳﾘｭﾘｨ ﾘｲﾘｧﾙ異韓ｪﾙ・ﾙ・ｪﾘｺﾙ館韓ｱ ﾘｭﾘｬﾙ・・ ﾙ韓ｨﾙほ・ﾘｧﾙ・・ｧﾘｦﾙ・ﾙ・・ﾙ・・ｧﾙ・・ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・･ﾘｷﾘｧﾘｱ.";
+    public static final String adWAG = "ﾘｪﾘｫﾘｨﾙ韓ｪ ﾘｧﾙ・・ｧﾘｦﾙ・;
+    public static final String E3McfIvY5 = "ﾘｧﾘｮﾘｪﾙ韓ｧﾘｱ ﾘｧﾙ・・ｧﾘｦﾙ・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ";
+    public static final String QNnVU8 = "ﾘｭﾘｱﾙ胎・ﾙ・､ﾘｴﾘｱ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・ﾘ･ﾙ・・ﾘｯﾘｧﾘｮﾙ・ﾘｧﾙ・・ぺｷﾘｹ ﾙ・畏ｶﾘｹ ﾘｧﾙ・・ｱﾘｨﾘｹ.";
+    public static final String HniPpUVAw = "ﾘｧﾘｮﾘｪﾘｱ ﾘｹﾙ・ｵﾘｱﾙ筋ｧ";
+    public static final String PQh0UtMVR = "ﾘｶﾘｹ ﾙ・ｱﾘｨﾘｹﾙ筋ｧ ﾘｹﾙ・・ﾘｧﾙ・ｹﾙ・ｵﾘｱ ﾙ・ほ・・・ ﾙ韓ｨﾙほ・ﾘｧﾙ・ｪﾘｫﾘｨﾙ韓ｪ ﾘｧﾙ・ｭﾘｧﾙ・・ﾘｭﾘｪﾙ・ﾘｪﾙほ・・";
+    public static final String Pm93M = "ﾘｭﾙ・胎・ﾘｧﾙ・･ﾘｷﾘｧﾘｱ ﾙ・・・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ ﾘｨﾘｯﾙ・ﾘｧﾙ・ｹﾙ・ｵﾘｱ.";
+    public static final String ZGHxGw = "ﾘｪﾘｭﾙ異館・ﾘ･ﾙ・・ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾙ・・ｪﾘｧﾘｭﾙ韓ｩ";
+    public static final String c1RDac = "ﾘｪﾙ・ﾘｧﾙ・ｪﾘｭﾙ異館・ﾘ･ﾙ・・ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾙ・・ｪﾘｧﾘｭﾙ韓ｩ";
+    public static final String MlITu3Std = "ﾘｭﾘｱﾙ・ｩ ﾘｧﾙ・・ｫﾘｨﾙ滞ｪ ﾘｧﾙ・｢ﾙ・ﾙ・・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・・ｪﾘｧﾘｭﾙ韓ｩ ﾙ・・・畏ｶﾘｹ ﾙ畏ｧﾙ・ｪﾘｭﾘｬﾙ館・ﾙ畏ｧﾙ・ｯﾙ畏ｱﾘｧﾙ・ ﾘｧﾘｳﾘｪﾘｹﾘｯﾙ・ﾙ・ｪﾘｺﾙ館韓ｱ ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪﾙ・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String xNkxVAt = "ﾘｧﾘｳﾘｪﾘｹﾘｧﾘｯﾘｩ ﾘｧﾙ・・ｫﾘｨﾙ滞ｪ";
+    public static final String TBLtd = "ﾘｪﾙ・ﾘｪﾘｭﾙ異館・ﾘｧﾙ・・ｫﾘｨﾙ滞ｪ ﾘ･ﾙ・・ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾙ・・ｪﾘｧﾘｭﾙ韓ｩ";
+    public static final String px7MTZ = "ﾘｪﾙ・ｪ ﾘｧﾘｳﾘｪﾘｹﾘｧﾘｯﾘｩ ﾘｧﾙ・・ｫﾘｨﾙ滞ｪ";
+    public static final String PjvLP5zd = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾙ・ｰﾘｧ ﾘｧﾙ・・韓ｯﾙ館・ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ.";
+    public static final String BBEOTEU = "ﾘｪﾘｮﾙ・館・;
+    public static final String gCTHDpC = "ﾘｧﾙ・ほ館・ｩ";
+    public static final String KXzxTojGs = "ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ";
+    public static final String vmERt = "ﾘｨﾙ韓ｲﾙ館館・;
+    public static final String i8tsV = "ﾙ・ｱﾙ・;
+    public static final String C1U6j0z = "ﾘｧﾘｱﾘｪﾘｯﾘｧﾘｯ";
+    public static final String thpXMJrvj = "ﾙ・畏ｬﾘｩ";
+    public static final String bEtTS7u5R = "ﾘｯﾘｱﾘｬﾘｧﾘｪ";
+    public static final String iC5jDL = "ﾙ・畏ｹ ﾘｧﾙ・・・ｭﾙ・・;
+    public static final String JixDtWZg8 = "ﾘｧﾙ・ｪﾘｰﾘｨﾘｰﾘｨﾘｧﾘｪ";
+    public static final String wpy6DFd = "ﾘｧﾙ・ｧﾘｱﾘｪﾘｯﾘｧﾘｯﾘｧﾘｪ";
+    public static final String wmZ4U = "ﾘｧﾙ・・畏ｬﾘｧﾘｪ";
+    public static final String oo0TDXyig = "ﾘｧﾙ・ｯﾘｱﾘｬﾘｧﾘｪ";
+    public static final String mvyHz1wj = "ﾘ･ﾘｺﾙ・ｧﾙ・;
+    public static final String ax73ys6 = "ﾘｹﾙ・ｳ";
+    public static final String QE3ZRjl7 = "ﾙ・ｳﾘｮ ﾘｧﾙ・・・ｭﾙ・・;
+    public static final String aL3qecnNs = "ﾙ・ｵﾙ・ﾘｧﾙ・・・ｭﾙ・・;
+    public static final String Bz2LOT = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｧﾙ・・・ｭﾙ・・ﾘ･ﾙ・・ﾘｧﾙ・ｮﾘｷﾙ・;
+    public static final String CEZkj = "ﾘｭﾙ・ｸ ﾙ・･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・;
+    public static final String EcTE43QjJ = "ﾘｪﾙ・ﾘｧﾙ・ｭﾙ・ｸ";
+    public static final String BgB5JR2b = "ﾘｧﾙ・｣ﾘｭﾘｯﾘｫ";
+    public static final String xpLKS = "ﾘｪﾘｷﾘｨﾙ館・ﾘｹﾙ・・ﾙ・・ﾘｧﾙ・・ぺｧﾘｷﾘｹ";
+    public static final String mGvT2NJD = "ﾘｪﾘｫﾘｨﾙ韓ｪ ﾙ・・ﾘｧﾙ・｣ﾘｹﾙ・・;
+    public static final String skrR3dy5 = "ﾙ・・ﾘｧﾙ・ｪﾘｫﾘｨﾙ韓ｪ";
+    public static final String wIIV3aQIC = "ﾘｭﾘｰﾙ・ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｳﾘｨﾙ・;
+    public static final String XwahAdC0s = "ﾘ･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・ﾙ・ｯﾙ・ｬ";
+    public static final String Pn6a3 = "ﾘｧﾙ・ほ館・ｩ ﾙ・・ｳﾙ・ｧ ﾙ・・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾙ館・ ﾘｧﾙ・ｪﾙ異ほ韓ｪ ﾙ・ぺｷ";
+    public static final String sKmvvSY = "ﾘｴﾙ・胎・ﾙ・ｰﾘｧ ﾘｧﾙ・・・ｭﾙ・・ﾙ・・ﾘｪﾘｨﾙ異韓ｨ ﾘｧﾙ・ｪﾘｮﾙ・館・;
+    public static final String gc1LjEOa = "ﾙ・ｹﾘｧﾙ館・ｩ ﾘｫﾙほ館・ｩ ﾂｷ 4x+";
+    public static final String G2jUC = "ﾙ・・ｧﾘ｡ﾙ・ｩ ﾙ・・ｹﾘｱﾘｶ";
+    public static final String Lf26X = "ﾘｪﾘｹﾘｯﾙ館・3D";
+    public static final String MJwbab = "ﾘ･ﾘｵﾘｨﾘｹ ﾙ畏ｧﾘｭﾘｯ ﾙ・・ｯﾙ畏ｱﾘｧﾙ・ﾂｷ ﾘ･ﾘｵﾘｨﾘｹﾘｧﾙ・ﾙ・・ｪﾘｭﾘｱﾙ館・ﾙ畏ｧﾙ・ぺｱﾘｵ ﾂｷ ﾘｧﾙ・ぺｱ ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・ｱﾘｪﾙ館・ﾙ・・ｪﾘｱﾙ・韓ｲ ﾘｹﾙ・館・;
+    public static final String I0LX3UEG = "ﾘｬﾘｧﾘｱﾙ・ﾘｪﾘｭﾙ・館・ﾘｧﾙ・・・畏ｰﾘｬ窶ｦ";
+    public static final String XWfOImR2 = "ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・・・;
+    public static final String qiFQK2 = "ﾘｧﾙ・・ｳ ﾘｬﾘｲﾘ｡ﾙ筋ｧ ﾙ・・ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・ｪﾘｺﾙ館韓ｱ ﾘｰﾙ・・ﾘｧﾙ・ｬﾘｲﾘ｡ ﾙ・ぺｷ";
+    public static final String bBYynVQU0 = "ﾘｧﾙ・・ｳ ﾘｬﾘｲﾘ｡ﾙ筋ｧ ﾘ｢ﾘｮﾘｱﾘ・ﾘ｣ﾙ・ﾙ・ｳﾘｧﾘｭﾘｩ ﾙ・ｧﾘｱﾘｺﾘｩ ﾙ・ｪﾘｭﾘｯﾙ韓ｯ ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・・・;
+    public static final String NsycAc6 = "ﾘｧﾙ・・ｸﾙ・ｱ";
+    public static final String iKXk9O = "ﾘｧﾙ・・・ｹﾘｧﾙ・;
+    public static final String lrvR59urb = "ﾘｧﾘｮﾘｪﾘｱ ﾘｬﾘｲﾘ｡ﾙ筋ｧ ﾙ・ｪﾘｺﾙ館韓ｱ ﾙ・異・・ﾙ畏ｪﾙ異・ｬﾙ・;
+    public static final String FVaFT = "ﾘ･ﾙ・ｺﾘｧﾘ｡ ﾘｧﾙ・ｪﾘｺﾙ館韓ｱﾘｧﾘｪ";
+    public static final String Tl0IEzVd = "ﾘ･ﾙ・ｺﾘｧﾘ｡ ﾙ・・ﾘｧﾙ・ｪﾘｺﾙ館韓ｱﾘｧﾘｪ";
+    public static final String f2he3NDMX = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｪﾘｭﾙ・館・ﾙ・ｰﾘｧ ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・・ｧ. ﾙぺｯ ﾙ館・異・ﾙ・・・・ﾙ・・ほ畏ｯﾙ筋ｧ ﾘ｣ﾙ・ﾙ・・ｯﾘｪ ﾘｰﾘｧﾙ・ｱﾘｩ ﾘｧﾙ・・ｧﾘｪﾙ・";
+    public static final String CVrfXF = "ﾙ・ｰﾙ・ﾘｧﾙ・ｮﾙ韓ｧﾘｱﾘｧﾘｪ ﾘｪﾘｺﾙ館滞ｱ ﾘｷﾘｱﾙ館ぺｩ ﾘｱﾘ､ﾙ韓ｪﾙ・ﾙ・・・・畏ｰﾘｬ ﾙ・・ｧ ﾙ・ぺｷﾘ・ﾙ異・ｧ ﾙ韓ｪﾘｺﾙ館滞ｱ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ. ﾘｧﾙ・・畏ｶﾘｹ ﾙ・・ﾘｧﾙ・・ぺｷﾘｩ ﾘｧﾙ・ｪﾙ・ﾙ韓ｯﾙ畏ｱ ﾘｧﾙ・ｹﾘｱﾘｶ ﾘｭﾙ異・・ｧﾘ・ﾙ異韓ｪﾘｭﾘｱﾙ・ﾘｧﾙ・ｪﾙぺｱﾙ韓ｨ ﾙ・ｭﾙ異・ｧ.";
+    public static final String XIdXy = "ﾘｯﾙ畏ｱﾘｧﾙ・;
+    public static final String J0dJW11v = "ﾘ･ﾙ・ｧﾙ・ｩ";
+    public static final String T1dbH1PhV = "ﾘｪﾙぺｱﾙ韓ｨ";
+    public static final String AvxT7 = "ﾘｧﾙ・ｹﾘｯﾘｳﾘｩ";
+    public static final String MlwePZr = "ﾘｧﾙ・・畏ｶﾘｹ X";
+    public static final String fEP3A = "ﾘｧﾙ・・畏ｶﾘｹ Y";
+    public static final String U9NDJ = "ﾘｧﾙ・・畏ｶﾘｹ Z";
+    public static final String yKqBu = "ﾘ･ﾘｮﾙ・ｧﾘ｡ ﾘｧﾙ・・畏ｭﾘｩ";
+    public static final String QtK94 = "ﾘ･ﾘｮﾙ・ｧﾘ｡ ﾘｧﾙ・ｹﾘｸﾘｧﾙ・;
+    public static final String V48VRQ = "ﾘ･ﾘｸﾙ・ｧﾘｱ ﾘｧﾙ・ｹﾘｸﾘｧﾙ・;
+    public static final String F8QnQ = "ﾘｧﾙ・ｴﾘｨﾙ・ｩ";
+    public static final String oxMdjwE = "ﾘ｣ﾘｴﾘｹﾘｩ";
+    public static final String BbCaqb = "ﾘ･ﾘｸﾙ・ｧﾘｱ ﾘｧﾙ・・畏ｭﾘｩ";
+    public static final String PbssQT = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｶﾘｨﾘｷ ﾘｧﾙ・ｹﾘｱﾘｶ";
+    public static final String mKkdeh1n = "ﾙ・ｪﾙぺｯﾙ・;
+    public static final String hSbmOOYpS = "ﾙ・ｹﾘｧﾙ館・ｧﾘｪ ﾙ・ｭﾘｧﾙ韓ｯﾘｩ ﾂｷ ﾙ韓ｨﾙほ・ﾙ・ｳﾙ韓ｬﾙ・ﾙ異・異・・ﾙ畏ｭﾘｱﾙ・ｪﾙ・;
+    public static final String skHLVV3N = "ﾙ・ｭﾘｳﾙ畏ｨ ﾘｨﾘｪﾘｹﾘｨﾙ韓ｱ ﾂｷ ﾘｹﾘｯﾙ胎・・ﾙ・・ﾘｧﾙ・・ｮﾘｷﾘｷ ﾘｧﾙ・ｲﾙ・・・;
+    public static final String PoYmn8 = "ﾘｺﾙ韓ｱ ﾙ・ｳﾘｬﾙ・ﾙ・・ｰﾘｧ ﾘｧﾙ・ｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ";
+    public static final String o46sS24v = "ﾙ・・畏ｰﾘｬ ﾘｫﾘｧﾘｨﾘｪ";
+    public static final String yQ9WjVhx = "ﾘｧﾙ・・ｵﾘｯﾘｱ";
+    public static final String l5elqu = "ﾘｧﾙ・・ｫﾙ・ｫﾘｧﾘｪ";
+    public static final String EK0fh = "ﾘｧﾙ・・ｳﾙ韓ｬ";
+    public static final String Nx6I69Okh = "ﾘｧﾙ・畏ｶﾘｹﾙ韓ｩ";
+    public static final String puctOas = "ﾘｧﾙ・・ｸﾙ・胎・;
+    public static final String v6O74 = "ﾘｧﾙ・・異・;
+    public static final String yAUw8y4 = "ﾘｧﾙ・ｪﾙ異・ｬ";
+    public static final String twUyv = "ﾙ・・ﾘｧﾙ・・ｴﾘｱﾙ畏ｹﾘ・ﾘｹﾙ・ｯ ﾘｯﾙ畏ｱﾘｧﾙ・ﾘｧﾙ・・・畏ｰﾘｬﾘ・ﾘｧﾙ・｣ﾘｶﾙ畏ｧﾘ｡窶ｦ";
+    public static final String mIcXH = "ﾘｧﾙ・ｸﾙ・ｧﾙ・;
+    public static final String WcJQ8TJs = "ﾘ｣ﾘｱﾘｶﾙ韓ｩ ﾘｧﾙ・ｸﾙ・;
+    public static final String SgbvQYz = "ﾙほ畏ｩ ﾘｧﾙ・ｸﾙ・;
+    public static final String GyIhdqP = "ﾙ・ｹﾙ異・ｩ ﾘｧﾙ・ｸﾙ・;
+    public static final String ZgRwyff = "ﾘ･ﾘｲﾘｧﾘｭﾘｩ ﾘｧﾙ・｣ﾘｱﾘｶﾙ韓ｩ";
+    public static final String eIQ1zDi = "ﾘｧﾙ・・異・;
+    public static final String ktvBo0L = "ﾘｧﾙ・ｧﾘｪﾘｬﾘｧﾙ・;
+    public static final String TxtvkB = "ﾘｧﾙ・ｳﾙ・ｪ";
+    public static final String Ionr5 = "ﾘｧﾙ・ｧﾘｱﾘｪﾙ・ｧﾘｹ";
+    public static final String SMMcYUt = "ﾘｪﾘ､ﾘｫﾘｱ ﾘｧﾙ・･ﾘｶﾘｧﾘ｡ﾘｩ ﾙ・・ﾘｧﾙ・・ｸﾙ・ｱﾙ館・ﾘｧﾙ・畏ｧﾙぺｹﾙ・ﾙ畏ｧﾙ・・ｱﾘｪﾙ異・・;
+    public static final String Q2clnpx = "ﾘｧﾘｳﾘｭﾘｨ ﾙ・ぺｷﾘｩ ﾙ・ｪﾘｭﾘｱﾙ館・ﾘｰﾙ・・ﾘｧﾙ・ｶﾙ畏｡. ﾘｧﾙ・ｨﾙぺｹﾘｩ ﾘｧﾙ・ｳﾘｧﾘｷﾘｹﾘｩ ﾘｹﾙ・・ﾘｧﾙ・・ｱﾘｩ ﾙ・・ﾙ・・ｹﾘｧﾙ・・";
+    public static final String K802TLKgl = "ﾘ｣ﾙ・ｧﾙ・;
+    public static final String AJsUy = "ﾘｮﾙ・・;
+    public static final String Hn9f5 = "ﾘｹﾙ・ﾙ・ｰﾘｧ ﾘｧﾙ・・・畏ｰﾘｬ";
+    public static final String XrnXK = "ﾙ・ｧ ﾘｭﾘｱﾙ・ｩ ﾘｮﾘｧﾘｵﾘｩ ﾙ・・ｰﾘｧ ﾘｧﾙ・・・畏ｰﾘｬ.";
+    public static final String gtp81z = "ﾙ畏ｶﾘｹﾙ韓ｩ ﾘｫﾘｧﾘｨﾘｪﾘｩ";
+    public static final String K7J2i7 = "ﾘｧﾘｮﾘｪﾘｱ ﾙ・ぺｷﾘｹﾙ筋ｧ ﾙ・ｪﾘｴﾘｺﾙ館・ﾘｭﾘｱﾙ・ｩ ﾘｧﾙ・・・畏ｰﾘｬ ﾙ・・ｳﾙ・ｧ.";
+    public static final String Lr9cY = "ﾘｪﾘｴﾘｺﾙ館・;
+    public static final String BpOIqxlg = "ﾘ･ﾙ館ぺｧﾙ・ﾙ・､ﾙぺｪ";
+    public static final String A8piLJ = "ﾘｪﾙ・ｱﾘｧﾘｱ";
+    public static final String nDfyRj = "ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ";
+    public static final String M3FHZtEgl = "ﾘｧﾘｨﾘｯﾘ｣ ﾙ・・ｧ";
+    public static final String ubASm = "ﾙ韓ｹﾙ・・ﾘｧﾙ・・ぺｷﾘｹ ﾘｨﾘｲﾙ・・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾙ・・ｳﾙ・ｧﾘ・ﾙ・・ﾘｧﾙ・・ｭﾘｱﾘｱ ﾙ畏ｧﾙ・ｹﾘｱﾘｶ ﾘｧﾙ・・ｳﾘｨﾙ・ﾙ畏ｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ.";
+    public static final String qeHVffBS = "ﾘ｣ﾘｵﾘｨﾘｭﾘｪ ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ ﾙ異・ぺｷﾘｩ ﾘｧﾙ・ｨﾘｯﾘ｡ ﾘｪﾘｪﾘｨﾘｹﾘｧﾙ・ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｶﾘｨﾘｷ ﾘｧﾙ・ｲﾙ・・ﾙ・・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ (ﾙ・畏ｭﾘｩ ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ ﾙ・・ﾘｧﾙ・ｮﾘｷ ﾘｧﾙ・ｲﾙ・・・ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ・. ﾙ・ｧ ﾘｲﾘｧﾙ・ﾘｧﾙ・ｪﾙ・ｱﾘｧﾘｱ ﾙ韓ｹﾙ・・";
+    public static final String V1Nyfy8 = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｪﾘｭﾙ・館・ﾙ・・畏ｰﾘｬ 3D. ﾘ｣ﾘｹﾘｯ ﾘｧﾙ・・ｭﾘｧﾙ異・ｩ ﾘ｣ﾙ・ﾘｧﾙ・ｭﾘｵ ﾙ・・・ｧﾘｪﾙ・";
+    public static final String xLGVs = "ﾘｪﾘｭﾘｱﾙ韓ｱ ﾘｧﾙ・ｬﾘｯﾙ異・;
+    public static final String sWTgFpF = "ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ CSV";
+    public static final String cuxJalo = "ﾙ・ｧ ﾙ館畏ｬﾘｯ ﾘｬﾘｯﾙ異・ﾙ・・ﾘｧﾙ・ｭﾘｧﾙ・ｸﾘｩ ﾙ・・ｵﾙ・;
+    public static final String q1Kn5 = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾘｬﾘｯﾙ異・ﾙ・・ﾘｰﾙ・・ﾘｧﾙ・・・・;
+    public static final String nk5V1 = "ﾘｧﾙ・ｬﾘｯﾙ異・ﾙ・ｨﾙ韓ｱ ﾘｬﾘｯﾙ筋ｧ 窶・ﾘ｣ﾘｨﾙほ拙・ﾘ｣ﾙほ・ﾙ・・256 KB";
+    public static final String Vmx5y = "ﾘｧﾙ・ｵﾙ・ﾘｧﾙ・｣ﾙ異・= ﾘ｣ﾘｳﾙ・ｧﾘ｡ ﾘｧﾙ・｣ﾘｹﾙ・ｯﾘｩ";
+    public static final String AolgDABUP = "ﾘｧﾙ・｣ﾘｹﾙ・ｯﾘｩ";
+    public static final String aAzyXjY = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘｹﾙ・畏ｯ";
+    public static final String mR9lCDKMT = "ﾘｭﾘｰﾙ・ﾘｹﾙ・畏ｯ";
+    public static final String TI6MlN7X = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘｵﾙ・;
+    public static final String Ovbds = "ﾘｭﾘｰﾙ・ﾘｵﾙ・;
+    public static final String Vua6fIbB0 = "ﾘ･ﾙ館ぺｧﾙ・;
+    public static final String gppYSf8ze = "ﾘｧﾙ・ｱﾘｨﾘｷ ﾙ畏ｧﾙ・ｳﾙ・異・韓ｧﾘｪ窶ｦ";
+    public static final String zGimHmR = "ﾘｱﾘｨﾘｷ";
+    public static final String r8HydocZN = "ﾘｪﾘｴﾙ異韓ｴ";
+    public static final String tYwiBV = "ﾘｪﾘｰﾘｨﾘｰﾘｨ";
+    public static final String QdcaHa69 = "ﾘｪﾙ・ｱﾘｧﾘｱ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ";
+    public static final String jPKe5h = "ﾘｮﾘｷﾙ畏ｧﾘｪ";
+    public static final String wReBNmU = "ﾘ｣ﾘｶﾙ・ﾘｨﾘｷﾘｧﾙぺｩ ﾘｨﾘｧﾙ・｣ﾘｳﾙ・・ ﾘｧﾙ・ｱﾘｨﾘｷ ﾙ韓ｭﾘｱﾙ胎・ﾙ・ｰﾙ・ﾘｧﾙ・ｮﾘｧﾘｵﾙ韓ｩ ﾙ・・ﾘｷﾘｨﾙぺｩ ﾘ｣ﾘｮﾘｱﾙ華・ﾙ畏ｧﾙ・ｨﾘｷﾘｧﾙぺｧﾘｪ ﾘｧﾙ・｣ﾘｮﾘｱﾙ・ﾘｪﾘｶﾙ館・ﾘｭﾘｱﾙ・ｩ. ﾘｪﾘｹﾙ・・ﾘｧﾙ・ｨﾘｷﾘｧﾙぺｧﾘｪ ﾙ・・ﾘｧﾙ・｣ﾘｹﾙ・・ﾘ･ﾙ・・ﾘｧﾙ・｣ﾘｳﾙ・・";
+    public static final String MBoqIHG = "ﾙ・・ｰﾙ・ﾘｧﾙ・ｮﾘｧﾘｵﾙ韓ｩ ﾙ・畏ｯ ﾙ・・ｪﾙ畏ｨ ﾙ韓ｯﾙ異館筋ｧ. ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘｨﾘｷﾘｧﾙぺｩ ﾘｳﾘｪﾘｳﾘｪﾘｨﾘｯﾙ・・";
+    public static final String BLW58Hib = "ﾘｹﾘｱﾘｶ ﾘｧﾙ・・畏ｯ";
+    public static final String YhNIBo = "ﾘ･ﾘｮﾙ・ｧﾘ｡ ﾘｧﾙ・・畏ｯ";
+    public static final String tWCCspag = "ﾙ・ｭﾘｱﾘｱ ﾘｧﾙ・・畏ｯ";
+    public static final String k82znm5Q = "ﾘｪﾘｭﾙ異館・ﾘ･ﾙ・・ﾘｪﾘｹﾘｨﾙ韓ｱ";
+    public static final String lCm5r = "ﾘｪﾙ・;
+    public static final String UFqkv = "ﾘｧﾙ・ｱﾘｨﾘｷ ﾘｨﾘ｣ﾙ・ﾘｷﾘｨﾙぺｩﾘ・;
+    public static final String IpnRs = "ﾘ｣ﾙ・ﾘｮﾘｧﾘｵﾙ韓ｩﾘ・;
+    public static final String R3HqM = "(ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ)";
+    public static final String B2Xz6HPY = "ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｺﾙ韓ｱ ﾙ・畏ｬﾙ畏ｯﾘｩ";
+    public static final String OdnpPXyg = "ﾘｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・;
+    public static final String x83PT3c = "ﾘ･ﾘｶﾘｧﾙ・ｩ";
+    public static final String mDBDhw = "ﾘｧﾙ・・ｭﾙ畏ｱ";
+    public static final String ruTIIP = "ﾘｧﾙ・・・;
+    public static final String Wr9bod = "ﾘｪﾘｭﾙ異館・ﾘｧﾙ・・ｷﾘｧﾙ・;
+    public static final String b3DvlD2IU = "ﾘｪﾙほ館韓ｯ";
+    public static final String ntTgPntK = "ﾘｧﾙ・･ﾘｯﾘｮﾘｧﾙ・ﾙ・・;
+    public static final String n9O0k = "ﾘｧﾙ・･ﾘｯﾘｮﾘｧﾙ・ﾘ･ﾙ・・;
+    public static final String ezIpL = "ﾘｧﾙ・･ﾘｮﾘｱﾘｧﾘｬ ﾙ・・;
+    public static final String FZAHrWL = "ﾘｧﾙ・･ﾘｮﾘｱﾘｧﾘｬ ﾘ･ﾙ・・;
+    public static final String qO6lvfHF = "ﾘｶﾘｱﾘｨ";
+    public static final String xyWye = "ﾘ･ﾘｲﾘｧﾘｭﾘｩ";
+    public static final String ViD5PPkmk = "ﾘｪﾘ｣ﾘｮﾙ韓ｱ (ﾘｫ)";
+    public static final String I52ap = "ﾘｧﾙ・・ぺｯﾘｧﾘｱ";
+    public static final String lRjxkm = "ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ (Hz)";
+    public static final String dK8NK = "ﾘｧﾙ・ｨﾘｰﾘｱﾘｩ";
+    public static final String rr9b1UDe = "ﾘｧﾙ・ｷﾙ畏ｱ (ﾂｰ)";
+    public static final String YRIYBg9M7 = "ﾘｯﾙ畏ｱﾘｩ";
+    public static final String DLvq4 = "ﾘｰﾙ・ｧﾘｨ ﾙ畏･ﾙ韓ｧﾘｨ";
+    public static final String DnaEf = "ﾘｪﾘｱﾘｧﾙ・・;
+    public static final String gewAgjjDL = "ﾘｧﾘｳﾘｪﾙ・ｱﾘｧﾘｱ";
+    public static final String ahiS5aTd = "ﾘｮﾘｷﾙ畏ｧﾘｪ / ﾘｫ";
+    public static final String lILWD = "ﾘｧﾙ・・畏ｶﾘｹ (ﾘｧﾙ・・・";
+    public static final String yH1Tibe = "ﾘｧﾙ・ｭﾘｬﾙ・(ﾙ・・ｧﾙ・・ｧ)";
+    public static final String PPBph5 = "ﾙ・ほ・ﾙ・｣ﾘｹﾙ・・;
+    public static final String jI7E8j0kt = "ﾘ･ﾘｲﾘｧﾙ・ｩ ﾘｧﾙ・ｨﾘｷﾘｧﾙぺｩ";
+    public static final String u8iKB1q = "ﾘｪﾘｴﾘｺﾙ館・ﾘｧﾙ・ｨﾘｷﾘｧﾙぺｩ ﾘ｣ﾙ・ﾘ･ﾙ館ぺｧﾙ・・ｧ";
+    public static final String rUsYl = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘｨﾘｷﾘｧﾙぺｩ";
+    public static final String gHgwQX4 = "ﾘｧﾙ・畏ｶﾘｹ";
+    public static final String UX4QT = "ﾘｧﾙ・・ｵﾘｯﾘｱ";
+    public static final String mnhdeYF = "ﾘｭﾘｱﾙ胎・・ｧ ﾙ・・ﾘｮﾘｧﾘｵﾙ韓ｩ ﾘ｣ﾘｮﾘｱﾙ・ﾘ｣ﾙ・ﾙ・・ﾘｴﾘｱﾙ韓ｷ ﾘｪﾙ・ｱﾙ韓ｱ";
+    public static final String FKbd3xY = "ﾘｧﾙ・ｪﾘｲﾘｧﾘｲ ﾘｹﾘｴﾙ畏ｧﾘｦﾙ・;
+    public static final String p08muzCW = "ﾘｪﾘ｣ﾘｱﾘｬﾘｭ ﾘｰﾙ・ｧﾘｨﾙ筋ｧ ﾙ畏･ﾙ韓ｧﾘｨﾙ筋ｧ";
+    public static final String QyROnT = "ﾘｪﾙ・ｱﾘｧﾘｱ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・・ｪﾘｧﾘｭﾙ韓ｩ";
+    public static final String YYlOdBqV = "ﾘｭﾘｱﾙ・ｩ ﾙ・ｪﾙぺｷﾘｹﾘｩ";
+    public static final String DqirW = "ﾘｧﾘｮﾘｪﾙ韓ｧﾘｱ";
+    public static final String iXuPi = "ﾘｧﾙ・ｧﾘｮﾘｪﾙ韓ｧﾘｱ ﾙ・・ﾘ｣ﾙ・ﾘｷﾘｨﾙぺｩﾘ・;
+    public static final String aX95f = "ﾘｧﾙ・ｪﾘｭﾙ異館・;
+    public static final String ioKTpZ = "ﾘｧﾙ・・ほ韓ｧﾘｳ";
+    public static final String AnNgxL = "ﾙ・ぺｷﾘｩ ﾘｧﾙ・ｧﾘｱﾘｪﾙ・ｧﾘｲ";
+    public static final String NMgNnpiEw = "ﾘｪﾘｭﾙ・・;
+    public static final String VeU8L = "ﾘ｣ﾙ・ﾘｹﾙ・ｵﾘｱ ﾘｪﾘｭﾙ・・ﾘｪﾘｱﾙ韓ｯ ﾘ･ﾘｶﾘｧﾙ・ｪﾙ・・;
+    public static final String Nr4zlJD4 = "ﾘ･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・;
+    public static final String tEOHHpp = "ﾘｧﾘｮﾘｪﾘｱ ﾘｷﾘｨﾙぺｩ ﾙ畏ｧﾘｭﾘｯﾘｩ ﾙ・ｭﾙ・ｸﾙ・ｧ ﾙ・･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・;
+    public static final String W9lws = "ﾘｷﾘｨﾙぺｩ ﾘｧﾙ・ｵﾙ畏ｪ ﾙ・ｧ ﾘｪﾘｭﾘｪﾙ異・ﾘｹﾙ・・ﾘｴﾙ韓｡ ﾙ館証ｭﾙ・ｸ ﾙ・･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・;
+    public static final String h2fRkSbJ = "ﾘｭﾙ・ｸ ﾘ･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・;
+    public static final String BoLccl = "ﾘｧﾘｳﾙ・ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｳﾘｨﾙ・;
+    public static final String xGB1Pgx = "ﾘｭﾙ・ｸ ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｳﾘｨﾙ・;
+    public static final String p4n5oRHB = "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｭﾙ・ｸ ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｳﾘｨﾙ・;
+    public static final String uAph957O = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪﾙ・ﾘｧﾙ・・ｳﾘｨﾙぺｩﾘ・ﾙ・ｰﾙ・・ﾙ・・ﾙ韓ｪﾘｺﾙ韓ｱ ﾘｴﾙ韓｡. ﾘ｣ﾘｹﾘｯ ﾘｪﾘｴﾘｺﾙ館・Tsuki ﾙ畏ｭﾘｧﾙ異・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ.";
+    public static final String j1o6b = "ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾙ・ｳﾘｨﾙぺｩ";
+    public static final String IA2DUy = "ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ";
+    public static final String SIymU = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾙ・ｳﾘｨﾙぺｩ ﾘｨﾘｹﾘｯ. ﾘｧﾘｮﾘｪﾘｱ ﾘｷﾘｨﾙぺｩﾘ・ﾘｫﾙ・Layers 窶ｺ ﾘ･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・ﾙ・・ｭﾙ・ｸ.";
+    public static final String tY7m5zs = "ﾘｫﾘｧﾘｨﾘｪ";
+    public static final String hPGHGLCb = "ﾘｪﾘｹﾘｨﾙ韓ｱ";
+    public static final String kkmNj4q = "ﾘｧﾙ・・ｲﾙ韓ｯ";
+    public static final String m3vXUA3D = "ﾘｪﾘｭﾘｯﾙ韓ｫ ﾙ・・ﾘｧﾙ・ｷﾘｨﾙぺｩ";
+    public static final String Cib9uFq = "ﾙ・ｴﾘｧﾘｱﾙ・ｩ窶ｦ";
+    public static final String zhic5 = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｪﾘｳﾙ・韓ｩ ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｳﾘｨﾙ・;
+    public static final String C43Scbnp = "ﾘｧﾘｮﾘｪﾘｱ ﾘｷﾘｨﾙぺｩ ﾘ｣ﾙ異・筋ｧ";
+    public static final String rYUmK0mzt = "ﾙ・ｴﾘｧﾘｱﾙ・ｩ ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾘｧﾙ・・ｳﾘｨﾙぺｩ";
+    public static final String EW2ye2cOl = "ﾘｧﾘｮﾘｪﾘｱ ﾙ畏ｧﾘｭﾘｯﾙ筋ｧ ﾘ｣ﾙ・ﾘ｣ﾙ・ｫﾘｱ. ﾘｪﾙ証ｱﾘｳﾙ・ﾙ・・・ｧ ﾙ・・ﾙ・・・ﾘｵﾘｺﾙ韓ｱ ﾙ畏ｧﾘｭﾘｯ.";
+    public static final String Occ3s = "ﾘｧﾘｳﾙ・ﾘｧﾙ・ｭﾘｲﾙ・ｩ";
+    public static final String QbdNPN = "ﾘｭﾙ・ｸ ﾘｹﾙ・・ﾘｧﾙ・ｬﾙ・ｧﾘｲ";
+    public static final String vaAlQLFWD = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙ・ｴﾘｧﾘｱﾙ・ｩ ﾘｧﾙ・・・・;
+    public static final String w0hAi = "ﾘｯﾘｧﾘｮﾙ・ﾙ・ｰﾘｧ ﾘｧﾙ・・・・;
+    public static final String ajxYnc8 = "ﾘｪﾘｹﾙ・・ﾘｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ Pro ﾙ・・ﾘｧﾙ・・ｭﾘｱﾘｱ. ﾘｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ ﾙ韓ｪﾘｷﾙ・ｨ Pro.";
+    public static final String u6dVVfDh7 = "ﾙ・ｰﾘｧ ﾘｧﾙ・・・・ﾙ・韓ｳ ﾙ・・・ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾙ・ｳﾘｨﾙぺｩ ﾙ・・Tsuki";
+    public static final String g8qYjP = "ﾘ｣ﾙ詔・ｴﾘｦ ﾙ・・・ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾘｧﾙ・・ｳﾘｨﾙぺｩ ﾙ・ｰﾘｧ ﾘｨﾘ･ﾘｵﾘｯﾘｧﾘｱ ﾘ｣ﾘｭﾘｯﾘｫ ﾙ・・Tsuki. ﾘｭﾘｯﾙ滞ｫ ﾘｧﾙ・ｪﾘｷﾘｨﾙ館・ﾙ・・ｪﾘｭﾙ・";
+    public static final String JcKZFJQve = "ﾙ・ｰﾘｧ ﾘｧﾙ・・・・ﾘ｣ﾙ・ｨﾘｱ ﾙ・・ﾘ｣ﾙ・ﾙ館・異・ﾙ・・・ﾘ･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾙ・ｳﾘｨﾙぺｩ";
+    public static final String E6RLb2C = "ﾙ・・・ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾘｧﾙ・・ｳﾘｨﾙぺｩ ﾙ・ｰﾘｧ ﾘｪﾘｧﾙ・・ﾙ畏ｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｪﾙ・;
+    public static final String y3HHov = "ﾙ・・ﾘｧﾙ・｣ﾙ・ｧﾙ・;
+    public static final String PBLX9 = "ﾘｧﾙ・・ｯﾙ・;
+    public static final String tghk91g58 = "ﾘｭﾙ韓ｫ ﾘｪﾘｪﾘｯﾘｧﾘｮﾙ・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ ﾙ・ｹ ﾙ・・ｳﾙ・ｧﾘ・ﾘｪﾙ証ｱﾘｳﾙ・ﾘｧﾙ・・・ｷﾙぺｩ ﾘｭﾙ異・ﾘｯﾘｨﾙ畏ｳ Front ﾙ・・ﾘｧﾙ・｣ﾘｹﾙ・・ ﾘｧﾙ・ほ館・ｩ ﾘｧﾙ・｣ﾙほ・ﾙ・・0 ﾘｪﾘｱﾘｳﾙ・・ｧ ﾘ･ﾙ・・ﾘｧﾙ・ｮﾙ・・ ﾙ館詔ぺｧﾘｳ ﾘｧﾙ・・ｯﾙ・ﾘｹﾙ・・ﾘｧﾙ・ｪﾘｯﾘｧﾘｯ ﾘｧﾙ・ｵﾙ畏ｱﾘｩ.";
+    public static final String i0XyEa = "ﾘｪﾘｳﾘｬﾙ館・;
+    public static final String UvmACzv = "ﾘｧﾙ・ｳﾘｱﾘｹﾘｩ";
+    public static final String PltOS = "ﾘｧﾙ・ｪﾙ・ｹﾙ館・;
+    public static final String dh902MtP9 = "ﾘｧﾘｶﾘｺﾘｷ ﾙ・ｷﾙ異・筋ｧ ﾘｹﾙ・・ﾘｧﾙ・ｯﾘｨﾙ畏ｳ ﾙ畏ｧﾘｳﾘｭﾘｨﾙ・ ﾙ韓ｪﾘｭﾘｱﾙ・ﾙ・､ﾘｴﾘｱ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・ﾙ畏ｪﾘｪﾘｭﾙ異・ﾘｭﾘｱﾙ・ｪﾙ・ﾘ･ﾙ・・ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾙ・・ｪﾘｧﾘｭﾙ韓ｩ. ﾘ･ﾘｵﾘｨﾘｹﾘｧﾙ・ﾙ・・･ﾙ・ｺﾘｧﾘ｡.";
+    public static final String M0vJUkky = "Null ﾘｹﾙ・ｯ ﾘｧﾙ・ｯﾘｨﾙ畏ｳ";
+    public static final String Mcml6r = "ﾘｱﾘｨﾘｷ ﾘｨﾙ Null";
+    public static final String YHKDZ = "ﾘｨﾘｯﾙ異・ﾘｱﾘｨﾘｷ";
+    public static final String m7Td3MS0 = "ﾙ・ｧ ﾘｪﾙ畏ｬﾘｯ ﾘｷﾘｨﾙぺｧﾘｪ Null ﾘｨﾘｹﾘｯ";
+    public static final String KRcImUyU = "ﾘｧﾙ・・ｹﾘｧﾙ・・ｧﾘｪ";
+    public static final String RrZNvaJgJ = "ﾙ・ｹﾘｧﾙ・・;
+    public static final String xTirdsCZF = "ﾘｶﾘｨﾘｷ ﾘｧﾙ・ｴﾙ・・;
     public static final String IzZIzfA = "Warp";
-    public static final String ViHNOGjvD = "رمش تلقائي";
-    public static final String DZiAEa8a = "حركة الفم (صوت)";
-    public static final String noDzM1cI9 = "ريغ وجه سريع";
-    public static final String oipjGSO = "المعاملات أشرطة تمرير تحرّك الأشكال المحفوظة لهذه الطبقة وللطبقات التي بداخلها.";
-    public static final String jwhq4Tl = "إضافة معامل";
-    public static final String YaRCkX = "التفات الرأس";
-    public static final String KXDKy6VS = "إيماءة";
-    public static final String x89T44 = "ميل";
-    public static final String AyRzAj = "فتح العين اليسرى";
-    public static final String cYDAC = "فتح العين اليمنى";
-    public static final String MkA1Ef = "فتح الفم";
-    public static final String VDY5eRwen = "الجسم";
-    public static final String BiACEwx = "النطاق";
-    public static final String CdOtRs = "الحد الأدنى";
-    public static final String cfYo74I = "الحد الأقصى";
-    public static final String xA9snrtB = "قيمة الراحة";
-    public static final String BIAphC = "حذف الشكل عند هذه القيمة";
-    public static final String wQq6P = "حذف المعامل";
-    public static final String kKNQMheG = "لا يوجد شكل محفوظ عند هذه القيمة";
-    public static final String Cj5dcbNqg = "تم حذف الشكل";
-    public static final String Exbo7p = "دمج مع…";
-    public static final String GRG5ciOJY = "جارٍ تسجيل شكل: عدّل الطبقات ثم اضغط حفظ على اللوحة.";
-    public static final String osynhCxY = "حرّك شريط التمرير بعيدًا عن قيمة الراحة أولًا";
-    public static final String DM851jHaj = "لم يتغير شيء، لذا لم يُحفظ أي شكل";
-    public static final String yee1uIs = "تم تخطي الخصائص التي لها expression نشط";
-    public static final String pw8t1d = "هذه الطبقة تحمل بالفعل أقصى عدد من المعاملات";
-    public static final String OYcW4 = "لا يوجد معامل آخر للدمج معه";
-    public static final String SPBvN2 = "تشغيل Warp";
-    public static final String guuj97 = "أعمدة";
-    public static final String zvVt8V1ny = "صفوف";
-    public static final String ZMUExkYtf = "ناعم";
-    public static final String myPf3U3b = "مستقيم";
-    public static final String C70TrQ = "نقاط";
-    public static final String fTW8PVxf = "مربع";
-    public static final String z5X76 = "إعادة تعيين";
-    public static final String RaEV3q = "إزالة Warp";
-    public static final String K1ZYs = "استخدام Warp مجاني في المحرر؛ تصديره يتطلب Pro.";
-    public static final String xud3bMvuI = "اسحب النقاط على اللوحة لثني الصورة. استخدم ضبط الشكل على معامل لتحريكها.";
-    public static final String cf6jIWG = "غيّر حجم الشبكة بعد انتهاء التسجيل";
-    public static final String nV4sM42 = "شبكة Warp";
-    public static final String gmwDG8 = "متوسط الفاصل";
-    public static final String i1xHil7q = "العشوائية";
-    public static final String W2cV2SiD = "الإغلاق";
-    public static final String WOvcIp = "مغلقة";
-    public static final String ETJKZ = "الفتح";
-    public static final String gV37I = "رمشة مزدوجة";
+    public static final String ViHNOGjvD = "ﾘｱﾙ・ｴ ﾘｪﾙ・ぺｧﾘｦﾙ・;
+    public static final String DZiAEa8a = "ﾘｭﾘｱﾙ・ｩ ﾘｧﾙ・・・(ﾘｵﾙ畏ｪ)";
+    public static final String noDzM1cI9 = "ﾘｱﾙ韓ｺ ﾙ畏ｬﾙ・ﾘｳﾘｱﾙ韓ｹ";
+    public static final String oipjGSO = "ﾘｧﾙ・・ｹﾘｧﾙ・・ｧﾘｪ ﾘ｣ﾘｴﾘｱﾘｷﾘｩ ﾘｪﾙ・ｱﾙ韓ｱ ﾘｪﾘｭﾘｱﾙ胎・ﾘｧﾙ・｣ﾘｴﾙ・ｧﾙ・ﾘｧﾙ・・ｭﾙ・畏ｸﾘｩ ﾙ・・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾙ異・・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・ｪﾙ・ﾘｨﾘｯﾘｧﾘｮﾙ・・ｧ.";
+    public static final String jwhq4Tl = "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾙ・ｹﾘｧﾙ・・;
+    public static final String YaRCkX = "ﾘｧﾙ・ｪﾙ・ｧﾘｪ ﾘｧﾙ・ｱﾘ｣ﾘｳ";
+    public static final String KXDKy6VS = "ﾘ･ﾙ館・ｧﾘ｡ﾘｩ";
+    public static final String x89T44 = "ﾙ・館・;
+    public static final String AyRzAj = "ﾙ・ｪﾘｭ ﾘｧﾙ・ｹﾙ館・ﾘｧﾙ・韓ｳﾘｱﾙ・;
+    public static final String cYDAC = "ﾙ・ｪﾘｭ ﾘｧﾙ・ｹﾙ館・ﾘｧﾙ・館・・・;
+    public static final String MkA1Ef = "ﾙ・ｪﾘｭ ﾘｧﾙ・・・;
+    public static final String VDY5eRwen = "ﾘｧﾙ・ｬﾘｳﾙ・;
+    public static final String BiACEwx = "ﾘｧﾙ・・ｷﾘｧﾙ・;
+    public static final String CdOtRs = "ﾘｧﾙ・ｭﾘｯ ﾘｧﾙ・｣ﾘｯﾙ・・;
+    public static final String cfYo74I = "ﾘｧﾙ・ｭﾘｯ ﾘｧﾙ・｣ﾙぺｵﾙ・;
+    public static final String xA9snrtB = "ﾙほ館・ｩ ﾘｧﾙ・ｱﾘｧﾘｭﾘｩ";
+    public static final String BIAphC = "ﾘｭﾘｰﾙ・ﾘｧﾙ・ｴﾙ・・ﾘｹﾙ・ｯ ﾙ・ｰﾙ・ﾘｧﾙ・ほ館・ｩ";
+    public static final String wQq6P = "ﾘｭﾘｰﾙ・ﾘｧﾙ・・ｹﾘｧﾙ・・;
+    public static final String kKNQMheG = "ﾙ・ｧ ﾙ館畏ｬﾘｯ ﾘｴﾙ・・ﾙ・ｭﾙ・畏ｸ ﾘｹﾙ・ｯ ﾙ・ｰﾙ・ﾘｧﾙ・ほ館・ｩ";
+    public static final String Cj5dcbNqg = "ﾘｪﾙ・ﾘｭﾘｰﾙ・ﾘｧﾙ・ｴﾙ・・;
+    public static final String Exbo7p = "ﾘｯﾙ・ｬ ﾙ・ｹ窶ｦ";
+    public static final String GRG5ciOJY = "ﾘｬﾘｧﾘｱﾙ・ﾘｪﾘｳﾘｬﾙ館・ﾘｴﾙ・・ ﾘｹﾘｯﾙ胎・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｫﾙ・ﾘｧﾘｶﾘｺﾘｷ ﾘｭﾙ・ｸ ﾘｹﾙ・・ﾘｧﾙ・・畏ｭﾘｩ.";
+    public static final String osynhCxY = "ﾘｭﾘｱﾙ胎・ﾘｴﾘｱﾙ韓ｷ ﾘｧﾙ・ｪﾙ・ｱﾙ韓ｱ ﾘｨﾘｹﾙ韓ｯﾙ筋ｧ ﾘｹﾙ・ﾙほ館・ｩ ﾘｧﾙ・ｱﾘｧﾘｭﾘｩ ﾘ｣ﾙ異・筋ｧ";
+    public static final String DM851jHaj = "ﾙ・・ﾙ韓ｪﾘｺﾙ韓ｱ ﾘｴﾙ韓｡ﾘ・ﾙ・ｰﾘｧ ﾙ・・ﾙ館証ｭﾙ・ｸ ﾘ｣ﾙ・ﾘｴﾙ・・;
+    public static final String yee1uIs = "ﾘｪﾙ・ﾘｪﾘｮﾘｷﾙ・ﾘｧﾙ・ｮﾘｵﾘｧﾘｦﾘｵ ﾘｧﾙ・ｪﾙ・ﾙ・・ｧ expression ﾙ・ｴﾘｷ";
+    public static final String pw8t1d = "ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｪﾘｭﾙ・・ﾘｨﾘｧﾙ・・ｹﾙ・ﾘ｣ﾙぺｵﾙ・ﾘｹﾘｯﾘｯ ﾙ・・ﾘｧﾙ・・ｹﾘｧﾙ・・ｧﾘｪ";
+    public static final String OYcW4 = "ﾙ・ｧ ﾙ館畏ｬﾘｯ ﾙ・ｹﾘｧﾙ・・ﾘ｢ﾘｮﾘｱ ﾙ・・ｯﾙ・ｬ ﾙ・ｹﾙ・;
+    public static final String SPBvN2 = "ﾘｪﾘｴﾘｺﾙ館・Warp";
+    public static final String guuj97 = "ﾘ｣ﾘｹﾙ・ｯﾘｩ";
+    public static final String zvVt8V1ny = "ﾘｵﾙ・異・;
+    public static final String ZMUExkYtf = "ﾙ・ｧﾘｹﾙ・;
+    public static final String myPf3U3b = "ﾙ・ｳﾘｪﾙほ館・;
+    public static final String C70TrQ = "ﾙ・ぺｧﾘｷ";
+    public static final String fTW8PVxf = "ﾙ・ｱﾘｨﾘｹ";
+    public static final String z5X76 = "ﾘ･ﾘｹﾘｧﾘｯﾘｩ ﾘｪﾘｹﾙ館館・;
+    public static final String RaEV3q = "ﾘ･ﾘｲﾘｧﾙ・ｩ Warp";
+    public static final String K1ZYs = "ﾘｧﾘｳﾘｪﾘｮﾘｯﾘｧﾙ・Warp ﾙ・ｬﾘｧﾙ・・ﾙ・・ﾘｧﾙ・・ｭﾘｱﾘｱﾘ・ﾘｪﾘｵﾘｯﾙ韓ｱﾙ・ﾙ韓ｪﾘｷﾙ・ｨ Pro.";
+    public static final String xud3bMvuI = "ﾘｧﾘｳﾘｭﾘｨ ﾘｧﾙ・・ぺｧﾘｷ ﾘｹﾙ・・ﾘｧﾙ・・畏ｭﾘｩ ﾙ・ｫﾙ・・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ. ﾘｧﾘｳﾘｪﾘｮﾘｯﾙ・ﾘｶﾘｨﾘｷ ﾘｧﾙ・ｴﾙ・・ﾘｹﾙ・・ﾙ・ｹﾘｧﾙ・・ﾙ・ｪﾘｭﾘｱﾙ館・・ｧ.";
+    public static final String cf6jIWG = "ﾘｺﾙ館滞ｱ ﾘｭﾘｬﾙ・ﾘｧﾙ・ｴﾘｨﾙ・ｩ ﾘｨﾘｹﾘｯ ﾘｧﾙ・ｪﾙ・ｧﾘ｡ ﾘｧﾙ・ｪﾘｳﾘｬﾙ館・;
+    public static final String nV4sM42 = "ﾘｴﾘｨﾙ・ｩ Warp";
+    public static final String gmwDG8 = "ﾙ・ｪﾙ畏ｳﾘｷ ﾘｧﾙ・・ｧﾘｵﾙ・;
+    public static final String i1xHil7q = "ﾘｧﾙ・ｹﾘｴﾙ畏ｧﾘｦﾙ韓ｩ";
+    public static final String W2cV2SiD = "ﾘｧﾙ・･ﾘｺﾙ・ｧﾙ・;
+    public static final String WOvcIp = "ﾙ・ｺﾙ・ぺｩ";
+    public static final String ETJKZ = "ﾘｧﾙ・・ｪﾘｭ";
+    public static final String gV37I = "ﾘｱﾙ・ｴﾘｩ ﾙ・ｲﾘｯﾙ畏ｬﾘｩ";
     public static final String uY5ba5R = "Seed";
-    public static final String A2yDED = "قيمة الإغلاق";
-    public static final String vhatE = "قيمة الفتح";
-    public static final String MIsga1 = "الصوت من";
-    public static final String mmKyTe = "أضف طبقة صوت أو فيديو أولًا";
-    public static final String v4nM7k = "الكسب";
-    public static final String lOM56Qgp = "حد الصمت";
-    public static final String DihUC = "الصعود";
-    public static final String E2gbl0 = "الهبوط";
-    public static final String ODTyEQI = "التفاصيل";
-    public static final String rtKoZu = "جارٍ قراءة الصوت…";
-    public static final String Bz57Kiw = "تعذّرت قراءة هذا الصوت";
-    public static final String NlGnwG = "إنشاء إطارات رئيسية";
-    public static final String zNW1K = "استبدال";
+    public static final String A2yDED = "ﾙほ館・ｩ ﾘｧﾙ・･ﾘｺﾙ・ｧﾙ・;
+    public static final String vhatE = "ﾙほ館・ｩ ﾘｧﾙ・・ｪﾘｭ";
+    public static final String MIsga1 = "ﾘｧﾙ・ｵﾙ畏ｪ ﾙ・・;
+    public static final String mmKyTe = "ﾘ｣ﾘｶﾙ・ﾘｷﾘｨﾙぺｩ ﾘｵﾙ畏ｪ ﾘ｣ﾙ・ﾙ・韓ｯﾙ館・ﾘ｣ﾙ異・筋ｧ";
+    public static final String v4nM7k = "ﾘｧﾙ・・ｳﾘｨ";
+    public static final String lOM56Qgp = "ﾘｭﾘｯ ﾘｧﾙ・ｵﾙ・ｪ";
+    public static final String DihUC = "ﾘｧﾙ・ｵﾘｹﾙ畏ｯ";
+    public static final String E2gbl0 = "ﾘｧﾙ・・ｨﾙ畏ｷ";
+    public static final String ODTyEQI = "ﾘｧﾙ・ｪﾙ・ｧﾘｵﾙ館・;
+    public static final String rtKoZu = "ﾘｬﾘｧﾘｱﾙ・ﾙぺｱﾘｧﾘ｡ﾘｩ ﾘｧﾙ・ｵﾙ畏ｪ窶ｦ";
+    public static final String Bz57Kiw = "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾙ・ｰﾘｧ ﾘｧﾙ・ｵﾙ畏ｪ";
+    public static final String NlGnwG = "ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｱﾘｦﾙ韓ｳﾙ韓ｩ";
+    public static final String zNW1K = "ﾘｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・;
     public static final String CF1qAa = "Warp";
-    public static final String Z9QB9l = "شبكة Warp للطبقات والمجموعات";
-    public static final String Fll936DY = "الحجم";
-    public static final String bkmzgIGm9 = "يدوّر الصورة ويغيّر حجمها حول هذه النقطة، وتبقى الدبابيس الأخرى في مكانها. يبقى هذا الدبوس حيث وضعته.";
-    public static final String M4CMoUT = "يحرّك الصورة ويدوّرها ويغيّر حجمها حول هذه النقطة. بعد نحو 100° قد ينثني مثلث أو اثنان بجوار الدبوس، وتبدو 360° مثل 0°.";
+    public static final String Z9QB9l = "ﾘｴﾘｨﾙ・ｩ Warp ﾙ・・ｷﾘｨﾙぺｧﾘｪ ﾙ畏ｧﾙ・・ｬﾙ・畏ｹﾘｧﾘｪ";
+    public static final String Fll936DY = "ﾘｧﾙ・ｭﾘｬﾙ・;
+    public static final String bkmzgIGm9 = "ﾙ韓ｯﾙ異滞ｱ ﾘｧﾙ・ｵﾙ畏ｱﾘｩ ﾙ異韓ｺﾙ館滞ｱ ﾘｭﾘｬﾙ・・ｧ ﾘｭﾙ異・ﾙ・ｰﾙ・ﾘｧﾙ・・ぺｷﾘｩﾘ・ﾙ畏ｪﾘｨﾙほ・ﾘｧﾙ・ｯﾘｨﾘｧﾘｨﾙ韓ｳ ﾘｧﾙ・｣ﾘｮﾘｱﾙ・ﾙ・・ﾙ・・ｧﾙ・・ｧ. ﾙ韓ｨﾙほ・ﾙ・ｰﾘｧ ﾘｧﾙ・ｯﾘｨﾙ畏ｳ ﾘｭﾙ韓ｫ ﾙ畏ｶﾘｹﾘｪﾙ・";
+    public static final String M4CMoUT = "ﾙ韓ｭﾘｱﾙ胎・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ ﾙ異韓ｯﾙ異滞ｱﾙ・ｧ ﾙ異韓ｺﾙ館滞ｱ ﾘｭﾘｬﾙ・・ｧ ﾘｭﾙ異・ﾙ・ｰﾙ・ﾘｧﾙ・・ぺｷﾘｩ. ﾘｨﾘｹﾘｯ ﾙ・ｭﾙ・100ﾂｰ ﾙぺｯ ﾙ館・ｫﾙ・・ﾙ・ｫﾙ・ｫ ﾘ｣ﾙ・ﾘｧﾘｫﾙ・ｧﾙ・ﾘｨﾘｬﾙ畏ｧﾘｱ ﾘｧﾙ・ｯﾘｨﾙ畏ｳﾘ・ﾙ畏ｪﾘｨﾘｯﾙ・360ﾂｰ ﾙ・ｫﾙ・0ﾂｰ.";
 
     public static String W2CfFaub(int i) {
-        return i == 1 ? "إطار رئيسي واحد" : lwH0w.ADIKda(i, "إطارات رئيسية (", ")");
+        return i == 1 ? "ﾘ･ﾘｷﾘｧﾘｱ ﾘｱﾘｦﾙ韓ｳﾙ・ﾙ畏ｧﾘｭﾘｯ" : lwH0w.ADIKda(i, "ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｱﾘｦﾙ韓ｳﾙ韓ｩ (", ")");
     }
 
     public static String Y4rQFLLv(int[] iArr) {
@@ -1340,7 +1340,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AAWjF6fH(String str) {
-        return "هنا: ".concat(str);
+        return "ﾙ・・ｧ: ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1371,9 +1371,9 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String APK7DYvtE(float f) {
         if (f < 0.8f) {
-            return "واسع";
+            return "ﾙ畏ｧﾘｳﾘｹ";
         }
-        return f > 1.25f ? "طويل" : "عادي";
+        return f > 1.25f ? "ﾘｷﾙ異館・ : "ﾘｹﾘｧﾘｯﾙ・;
     }
 
     @Override // core.clnTCv2M
@@ -1394,7 +1394,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AYxwr(String str) {
-        return FrFCZD.M2b6zB(str) ? "الأوزان" : "الأوزان · ".concat(str);
+        return FrFCZD.M2b6zB(str) ? "ﾘｧﾙ・｣ﾙ畏ｲﾘｧﾙ・ : "ﾘｧﾙ・｣ﾙ畏ｲﾘｧﾙ・ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1450,7 +1450,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Au3hwFUl8(int i) {
-        return i > 0 ? "حذف المحدد: ".concat(W2CfFaub(i)) : "حذف الإطارات المحددة";
+        return i > 0 ? "ﾘｭﾘｰﾙ・ﾘｧﾙ・・ｭﾘｯﾘｯ: ".concat(W2CfFaub(i)) : "ﾘｭﾘｰﾙ・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・ｭﾘｯﾘｯﾘｩ";
     }
 
     @Override // core.clnTCv2M
@@ -1480,7 +1480,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String B7IKWc(String str) {
-        return H6OWkXZ5h.VqSO4Lt("لا يوجد ", str, " هنا.");
+        return H6OWkXZ5h.VqSO4Lt("ﾙ・ｧ ﾙ館畏ｬﾘｯ ", str, " ﾙ・・ｧ.");
     }
 
     @Override // core.clnTCv2M
@@ -1517,7 +1517,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String BEo3CeU(String str) {
         str.getClass();
-        return "تم الحفظ في ".concat(str);
+        return "ﾘｪﾙ・ﾘｧﾙ・ｭﾙ・ｸ ﾙ・・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1582,7 +1582,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String BbCaqb(int i, boolean z) {
-        return z ? lwH0w.ADIKda(i, "تحسين الفيديو · ", "% · متوقف مؤقتًا أثناء التشغيل") : lwH0w.ADIKda(i, "تحسين الفيديو للمعاينة · ", "%");
+        return z ? lwH0w.ADIKda(i, "ﾘｪﾘｭﾘｳﾙ館・ﾘｧﾙ・・韓ｯﾙ館・ﾂｷ ", "% ﾂｷ ﾙ・ｪﾙ異ほ・ﾙ・､ﾙぺｪﾙ筋ｧ ﾘ｣ﾘｫﾙ・ｧﾘ｡ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・) : lwH0w.ADIKda(i, "ﾘｪﾘｭﾘｳﾙ館・ﾘｧﾙ・・韓ｯﾙ館・ﾙ・・・ｹﾘｧﾙ館・ｩ ﾂｷ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -1608,7 +1608,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String BmrIJMWdv(String str) {
         str.getClass();
-        return "النتيجة ".concat(str);
+        return "ﾘｧﾙ・・ｪﾙ韓ｬﾘｩ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1705,12 +1705,12 @@ public final class iKjF9NS implements clnTCv2M {
     public final String C2nVV(String str, String str2) {
         str.getClass();
         str2.getClass();
-        return str + " السبب: " + str2 + ".";
+        return str + " ﾘｧﾙ・ｳﾘｨﾘｨ: " + str2 + ".";
     }
 
     @Override // core.clnTCv2M
     public final String C43Scbnp(int i) {
-        return lwH0w.ADIKda(i, "إزاحة الوقت: حتى ", " عمليات تصيير إضافية لكل إطار");
+        return lwH0w.ADIKda(i, "ﾘ･ﾘｲﾘｧﾘｭﾘｩ ﾘｧﾙ・異ぺｪ: ﾘｭﾘｪﾙ・", " ﾘｹﾙ・・韓ｧﾘｪ ﾘｪﾘｵﾙ館韓ｱ ﾘ･ﾘｶﾘｧﾙ・韓ｩ ﾙ・・・ﾘ･ﾘｷﾘｧﾘｱ");
     }
 
     @Override // core.clnTCv2M
@@ -1741,7 +1741,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String CCFXPF0(int i) {
-        return lwH0w.ADIKda(i, "تم نقل ", " كائن إلى المشهد");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾙ・ほ・", " ﾙ・ｧﾘｦﾙ・ﾘ･ﾙ・・ﾘｧﾙ・・ｴﾙ・ｯ");
     }
 
     @Override // core.clnTCv2M
@@ -1792,7 +1792,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String CYlxBT(int i) {
-        return lwH0w.pCMOplmOO(i, "نقطة ");
+        return lwH0w.pCMOplmOO(i, "ﾙ・ぺｷﾘｩ ");
     }
 
     @Override // core.clnTCv2M
@@ -1855,7 +1855,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Cib9uFq(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("الخامة", "الأضواء", "العرض", "النص").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("ﾘｧﾙ・ｮﾘｧﾙ・ｩ", "ﾘｧﾙ・｣ﾘｶﾙ畏ｧﾘ｡", "ﾘｧﾙ・ｹﾘｱﾘｶ", "ﾘｧﾙ・・ｵ").get(i);
     }
 
     @Override // core.clnTCv2M
@@ -1905,7 +1905,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DI7PshGiJ(int i, int i2) {
-        return i == 0 ? "لم يُكتشف أي إطار مكرر." : lwH0w.AAWjF6fH("نطاقات محتملة: ", i, " · إطارات مكررة: ", i2);
+        return i == 0 ? "ﾙ・・ﾙ館詔・ｪﾘｴﾙ・ﾘ｣ﾙ・ﾘ･ﾘｷﾘｧﾘｱ ﾙ・・ｱﾘｱ." : lwH0w.AAWjF6fH("ﾙ・ｷﾘｧﾙぺｧﾘｪ ﾙ・ｭﾘｪﾙ・・ｩ: ", i, " ﾂｷ ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾙ・・ｱﾘｱﾘｩ: ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -1935,7 +1935,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DPdYBU(int i) {
-        return lwH0w.pCMOplmOO(i, "معامل ");
+        return lwH0w.pCMOplmOO(i, "ﾙ・ｹﾘｧﾙ・・");
     }
 
     @Override // core.clnTCv2M
@@ -1950,7 +1950,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DVehOvVpO(String str) {
-        return H6OWkXZ5h.VqSO4Lt("يستخدم تأثير Pro: ", str, ". التحرير مجاني؛ والتصدير معه يتطلب Pro.");
+        return H6OWkXZ5h.VqSO4Lt("ﾙ韓ｳﾘｪﾘｮﾘｯﾙ・ﾘｪﾘ｣ﾘｫﾙ韓ｱ Pro: ", str, ". ﾘｧﾙ・ｪﾘｭﾘｱﾙ韓ｱ ﾙ・ｬﾘｧﾙ・韓・ﾙ畏ｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ ﾙ・ｹﾙ・ﾙ韓ｪﾘｷﾙ・ｨ Pro.");
     }
 
     @Override // core.clnTCv2M
@@ -1961,7 +1961,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DaKZR(int i, int i2) {
-        return lwH0w.QVd7WzeM(" px)", i2, lwH0w.qLct9R1Ik("تم تخطي ", " لأنها كبيرة جدًا (أكبر من ", i, " × ", i2));
+        return lwH0w.QVd7WzeM(" px)", i2, lwH0w.qLct9R1Ik("ﾘｪﾙ・ﾘｪﾘｮﾘｷﾙ・", " ﾙ・｣ﾙ・・ｧ ﾙ・ｨﾙ韓ｱﾘｩ ﾘｬﾘｯﾙ筋ｧ (ﾘ｣ﾙ・ｨﾘｱ ﾙ・・", i, " ﾃ・", i2));
     }
 
     @Override // core.clnTCv2M
@@ -2100,7 +2100,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E7vkrM5kx(int i, boolean z) {
-        return H6OWkXZ5h.qLct9R1Ik("التتبّع ", z ? "للأمام" : "للخلف", " ", i, "%");
+        return H6OWkXZ5h.qLct9R1Ik("ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ ", z ? "ﾙ・・｣ﾙ・ｧﾙ・ : "ﾙ・・ｮﾙ・・, " ", i, "%");
     }
 
     @Override // core.clnTCv2M
@@ -2115,7 +2115,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String E9aJG(int i, int i2) {
-        return i2 <= 1 ? lwH0w.pCMOplmOO(i, "النقاط: ") : lwH0w.AAWjF6fH("النقاط: ", i, " · المسارات: ", i2);
+        return i2 <= 1 ? lwH0w.pCMOplmOO(i, "ﾘｧﾙ・・ぺｧﾘｷ: ") : lwH0w.AAWjF6fH("ﾘｧﾙ・・ぺｧﾘｷ: ", i, " ﾂｷ ﾘｧﾙ・・ｳﾘｧﾘｱﾘｧﾘｪ: ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -2140,7 +2140,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String EKl9N(String str) {
-        return x81uH1X.ETXmI(str, "يحدّه مشفّر هذا الهاتف إلى ", str, " Mbps.");
+        return x81uH1X.ETXmI(str, "ﾙ韓ｭﾘｯﾙ胎・ﾙ・ｴﾙ・滞ｱ ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・ﾘ･ﾙ・・", str, " Mbps.");
     }
 
     @Override // core.clnTCv2M
@@ -2274,7 +2274,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String EzB2z(int i) {
-        return lwH0w.pCMOplmOO(i, "الطبقات المحددة: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・ｭﾘｯﾘｯﾘｩ: ");
     }
 
     @Override // core.clnTCv2M
@@ -2435,7 +2435,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String G8oeKjbx(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("تسجيل الشكل · ", str, " = ", str2);
+        return H6OWkXZ5h.rj2oTU("ﾘｪﾘｳﾘｬﾙ館・ﾘｧﾙ・ｴﾙ・・ﾂｷ ", str, " = ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -2463,7 +2463,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GRG5ciOJY(int i) {
-        return lwH0w.ADIKda(i, "جارٍ حساب أوزان الجلد… ", "%");
+        return lwH0w.ADIKda(i, "ﾘｬﾘｧﾘｱﾙ・ﾘｭﾘｳﾘｧﾘｨ ﾘ｣ﾙ畏ｲﾘｧﾙ・ﾘｧﾙ・ｬﾙ・ｯ窶ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -2473,7 +2473,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GbjrS(String str) {
-        return "حاول مرة أخرى بعد ".concat(str);
+        return "ﾘｭﾘｧﾙ異・ﾙ・ｱﾘｩ ﾘ｣ﾘｮﾘｱﾙ・ﾘｨﾘｹﾘｯ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -2500,7 +2500,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String GsgECIv15(int i) {
-        return lwH0w.ADIKda(i, "تم استيراد ", " طبقة مقصوصة بدون قص");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ", " ﾘｷﾘｨﾙぺｩ ﾙ・ぺｵﾙ畏ｵﾘｩ ﾘｨﾘｯﾙ異・ﾙぺｵ");
     }
 
     @Override // core.clnTCv2M
@@ -2611,7 +2611,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Hn9f5(int i, int i2) {
-        return lwH0w.AAWjF6fH("◆", i, " → ◆", i2);
+        return lwH0w.AAWjF6fH("笳・, i, " 竊・笳・, i2);
     }
 
     @Override // core.clnTCv2M
@@ -2671,7 +2671,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String I98Im(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " صف");
+        return v9PYFr2V.HFMOOd6dn(i, " ﾘｵﾙ・);
     }
 
     @Override // core.clnTCv2M
@@ -2737,7 +2737,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ISKYepzJ(int i, int i2, String str) {
-        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, " إعداد مسبق"), " · ", str, i2 > 0 ? lwH0w.ADIKda(i2, " · يحتوي على ", " عنصر Pro") : "");
+        return cJndfciT.VqSO4Lt(v9PYFr2V.HFMOOd6dn(i, " ﾘ･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・), " ﾂｷ ", str, i2 > 0 ? lwH0w.ADIKda(i2, " ﾂｷ ﾙ韓ｭﾘｪﾙ異・ﾘｹﾙ・・", " ﾘｹﾙ・ｵﾘｱ Pro") : "");
     }
 
     @Override // core.clnTCv2M
@@ -2759,7 +2759,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String IeSHm(int i) {
-        return lwH0w.ADIKda(i, "مضاء بأضواء المشهد: ", ". أضواؤه الخاصة أدناه متوقفة.");
+        return lwH0w.ADIKda(i, "ﾙ・ｶﾘｧﾘ｡ ﾘｨﾘ｣ﾘｶﾙ畏ｧﾘ｡ ﾘｧﾙ・・ｴﾙ・ｯ: ", ". ﾘ｣ﾘｶﾙ畏ｧﾘ､ﾙ・ﾘｧﾙ・ｮﾘｧﾘｵﾘｩ ﾘ｣ﾘｯﾙ・ｧﾙ・ﾙ・ｪﾙ異ほ・ｩ.");
     }
 
     @Override // core.clnTCv2M
@@ -2811,7 +2811,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Is71g(String str, String str2) {
-        return cJndfciT.qLct9R1Ik("غير موجود على هذا الجهاز: ", str, ". باقي ", str2, " ما زال يعمل.");
+        return cJndfciT.qLct9R1Ik("ﾘｺﾙ韓ｱ ﾙ・畏ｬﾙ畏ｯ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ: ", str, ". ﾘｨﾘｧﾙほ・", str2, " ﾙ・ｧ ﾘｲﾘｧﾙ・ﾙ韓ｹﾙ・・");
     }
 
     @Override // core.clnTCv2M
@@ -2897,7 +2897,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String JKtwh() {
         this.f6rOkeW.getClass();
-        return "No handles yet. Make them in Edit 3D → Rig → Handles.";
+        return "No handles yet. Make them in Edit 3D 竊・Rig 竊・Handles.";
     }
 
     @Override // core.clnTCv2M
@@ -2909,13 +2909,13 @@ public final class iKjF9NS implements clnTCv2M {
     public final String JPg2Z1L(String str) {
         switch (str) {
             case "ambient":
-                return "يرفع كل الظلال بالتساوي. اخفضه لتباين أكبر.";
+                return "ﾙ韓ｱﾙ・ｹ ﾙ・・ﾘｧﾙ・ｸﾙ・ｧﾙ・ﾘｨﾘｧﾙ・ｪﾘｳﾘｧﾙ異・ ﾘｧﾘｮﾙ・ｶﾙ・ﾙ・ｪﾘｨﾘｧﾙ館・ﾘ｣ﾙ・ｨﾘｱ.";
             case "key":
-                return "أقوى ضوء. يصنع الإبراز الساطع والظل الرئيسي.";
+                return "ﾘ｣ﾙほ異・ﾘｶﾙ畏｡. ﾙ韓ｵﾙ・ｹ ﾘｧﾙ・･ﾘｨﾘｱﾘｧﾘｲ ﾘｧﾙ・ｳﾘｧﾘｷﾘｹ ﾙ畏ｧﾙ・ｸﾙ・ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ・";
             case "rim":
-                return "يسطع من الخلف ويحدد حواف النموذج.";
+                return "ﾙ韓ｳﾘｷﾘｹ ﾙ・・ﾘｧﾙ・ｮﾙ・・ﾙ異韓ｭﾘｯﾘｯ ﾘｭﾙ畏ｧﾙ・ﾘｧﾙ・・・畏ｰﾘｬ.";
             case "fill":
-                return "ضوء أنعم من الجهة الأخرى، لئلا تكون الظلال سوداء.";
+                return "ﾘｶﾙ畏｡ ﾘ｣ﾙ・ｹﾙ・ﾙ・・ﾘｧﾙ・ｬﾙ・ｩ ﾘｧﾙ・｣ﾘｮﾘｱﾙ華・ﾙ・ｦﾙ・ｧ ﾘｪﾙ・異・ﾘｧﾙ・ｸﾙ・ｧﾙ・ﾘｳﾙ畏ｯﾘｧﾘ｡.";
             default:
                 return str;
         }
@@ -3102,12 +3102,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String KYBRJK(int i) {
-        return lwH0w.ADIKda(i, "لا يمكن لهذا الإصدار استخدام ", " عنصر في هذا الملف");
+        return lwH0w.ADIKda(i, "ﾙ・ｧ ﾙ館・・・ﾙ・・ｰﾘｧ ﾘｧﾙ・･ﾘｵﾘｯﾘｧﾘｱ ﾘｧﾘｳﾘｪﾘｮﾘｯﾘｧﾙ・", " ﾘｹﾙ・ｵﾘｱ ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・・・);
     }
 
     @Override // core.clnTCv2M
     public final String KYmEY(String str) {
-        return H6OWkXZ5h.VqSO4Lt("حذف “", str, "”؟");
+        return H6OWkXZ5h.VqSO4Lt("ﾘｭﾘｰﾙ・窶・, str, "窶旙・);
     }
 
     @Override // core.clnTCv2M
@@ -3140,7 +3140,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String KjEUYn(String str) {
         str.getClass();
-        return "لـ: ".concat(str);
+        return "ﾙ・: ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3230,7 +3230,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String LZj9Mk(int i) {
-        return lwH0w.pCMOplmOO(i, "تأثيرات Pro: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ Pro: ");
     }
 
     @Override // core.clnTCv2M
@@ -3270,7 +3270,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String LjzdkTaiR(int i) {
-        return lwH0w.pCMOplmOO(i, "تم إنشاء مجموعة للطبقات: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｪﾙ・ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾙ・ｬﾙ・畏ｹﾘｩ ﾙ・・ｷﾘｨﾙぺｧﾘｪ: ");
     }
 
     @Override // core.clnTCv2M
@@ -3308,19 +3308,19 @@ public final class iKjF9NS implements clnTCv2M {
         jkjpnh.getClass();
         switch (DAUpCq.f6rOkeW[jkjpnh.ordinal()]) {
             case 1:
-                return "بلا";
+                return "ﾘｨﾙ・ｧ";
             case 2:
-                return "إضافة";
+                return "ﾘ･ﾘｶﾘｧﾙ・ｩ";
             case 3:
-                return "طرح";
+                return "ﾘｷﾘｱﾘｭ";
             case 4:
-                return "تقاطع";
+                return "ﾘｪﾙぺｧﾘｷﾘｹ";
             case 5:
-                return "تفتيح";
+                return "ﾘｪﾙ・ｪﾙ韓ｭ";
             case 6:
-                return "تغميق";
+                return "ﾘｪﾘｺﾙ・館・;
             case 7:
-                return "فرق";
+                return "ﾙ・ｱﾙ・;
             default:
                 hLre3N.ADIKda();
                 return null;
@@ -3425,7 +3425,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MPSftFi5(String str) {
-        return H6OWkXZ5h.VqSO4Lt("الطبقة ", str, " ليست طبقة نص");
+        return H6OWkXZ5h.VqSO4Lt("ﾘｧﾙ・ｷﾘｨﾙぺｩ ", str, " ﾙ・韓ｳﾘｪ ﾘｷﾘｨﾙぺｩ ﾙ・ｵ");
     }
 
     @Override // core.clnTCv2M
@@ -3435,7 +3435,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MaUFXo(int i) {
-        return lwH0w.ADIKda(i, "تم حل ", "% من المقطع، وتثبت الكاميرا خارجه");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｭﾙ・", "% ﾙ・・ﾘｧﾙ・・ぺｷﾘｹﾘ・ﾙ畏ｪﾘｫﾘｨﾘｪ ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ ﾘｮﾘｧﾘｱﾘｬﾙ・);
     }
 
     @Override // core.clnTCv2M
@@ -3476,7 +3476,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String MlwePZr(int i) {
-        return lwH0w.ADIKda(i, "أصبح ", " مجلد مجموعات");
+        return lwH0w.ADIKda(i, "ﾘ｣ﾘｵﾘｨﾘｭ ", " ﾙ・ｬﾙ・ｯ ﾙ・ｬﾙ・畏ｹﾘｧﾘｪ");
     }
 
     @Override // core.clnTCv2M
@@ -3497,7 +3497,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String N9K9Osmg(String str) {
-        return "غير مدعوم بعد: ".concat(str);
+        return "ﾘｺﾙ韓ｱ ﾙ・ｯﾘｹﾙ異・ﾘｨﾘｹﾘｯ: ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3584,7 +3584,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String NmW8EW(String str) {
         str.getClass();
-        return str.equals("camera") ? "تبقى مع العرض" : "تدور مع النموذج";
+        return str.equals("camera") ? "ﾘｪﾘｨﾙほ・ﾙ・ｹ ﾘｧﾙ・ｹﾘｱﾘｶ" : "ﾘｪﾘｯﾙ畏ｱ ﾙ・ｹ ﾘｧﾙ・・・畏ｰﾘｬ";
     }
 
     @Override // core.clnTCv2M
@@ -3658,8 +3658,8 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String O2mmy7(int i) {
-        Object obj = "إضافة";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("إضافة", "طرح", "تنعيم");
+        Object obj = "ﾘ･ﾘｶﾘｧﾙ・ｩ";
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("ﾘ･ﾘｶﾘｧﾙ・ｩ", "ﾘｷﾘｱﾘｭ", "ﾘｪﾙ・ｹﾙ館・);
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -3708,15 +3708,15 @@ public final class iKjF9NS implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "EXIT":
-                return "خروج";
+                return "ﾘｮﾘｱﾙ畏ｬ";
             case "SPIN":
-                return "دوران";
+                return "ﾘｯﾙ畏ｱﾘｧﾙ・;
             case "ENTER":
-                return "دخول";
+                return "ﾘｯﾘｮﾙ異・;
             case "FLOAT":
-                return "طفو";
+                return "ﾘｷﾙ・・;
             case "ORBIT":
-                return "مدار";
+                return "ﾙ・ｯﾘｧﾘｱ";
             default:
                 return str;
         }
@@ -3755,7 +3755,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String OPkSpYt(int i) {
-        return lwH0w.pCMOplmOO(i + 1, "الخامة ");
+        return lwH0w.pCMOplmOO(i + 1, "ﾘｧﾙ・ｮﾘｧﾙ・ｩ ");
     }
 
     @Override // core.clnTCv2M
@@ -3775,7 +3775,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Occ3s(int i) {
-        return H6OWkXZ5h.K9OlLG(i == 1 ? "ملف لم يعد" : "ملفات لم تعد", " على هذا الهاتف وتعذّر تضمينها: ", i);
+        return H6OWkXZ5h.K9OlLG(i == 1 ? "ﾙ・・・ﾙ・・ﾙ韓ｹﾘｯ" : "ﾙ・・・ｧﾘｪ ﾙ・・ﾘｪﾘｹﾘｯ", " ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・ﾙ畏ｪﾘｹﾘｰﾙ滞ｱ ﾘｪﾘｶﾙ・館・・ｧ: ", i);
     }
 
     @Override // core.clnTCv2M
@@ -3864,7 +3864,7 @@ public final class iKjF9NS implements clnTCv2M {
     public final String Ovbds(String str) {
         str.getClass();
         this.f6rOkeW.getClass();
-        return "Physics · ".concat(str);
+        return "Physics ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -3890,7 +3890,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String P7xmDpJpu(int i) {
-        return lwH0w.pCMOplmOO(i + 1, "مقطع ");
+        return lwH0w.pCMOplmOO(i + 1, "ﾙ・ぺｷﾘｹ ");
     }
 
     @Override // core.clnTCv2M
@@ -3941,7 +3941,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String PbssQT(int i) {
-        return lwH0w.pCMOplmOO(i, "شاهد إعلانًا للتصدير · المتبقي اليوم: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｴﾘｧﾙ・ｯ ﾘ･ﾘｹﾙ・ｧﾙ・筋ｧ ﾙ・・ｪﾘｵﾘｯﾙ韓ｱ ﾂｷ ﾘｧﾙ・・ｪﾘｨﾙほ・ﾘｧﾙ・館異・ ");
     }
 
     @Override // core.clnTCv2M
@@ -3982,12 +3982,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Pndr9Bgd(int i) {
-        return lwH0w.ADIKda(i, "لصق (", ")");
+        return lwH0w.ADIKda(i, "ﾙ・ｵﾙ・(", ")");
     }
 
     @Override // core.clnTCv2M
     public final String PoYmn8(int i) {
-        return lwH0w.ADIKda(i, "مثبّت · تحجيم تلقائي ", "%");
+        return lwH0w.ADIKda(i, "ﾙ・ｫﾘｨﾙ滞ｪ ﾂｷ ﾘｪﾘｭﾘｬﾙ館・ﾘｪﾙ・ぺｧﾘｦﾙ・", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4026,27 +4026,27 @@ public final class iKjF9NS implements clnTCv2M {
                 return str;
             case -892145000:
                 if (str.equals("ambient")) {
-                    return "الضوء العام";
+                    return "ﾘｧﾙ・ｶﾙ畏｡ ﾘｧﾙ・ｹﾘｧﾙ・;
                 }
                 return str;
             case -85904877:
                 if (str.equals("environment")) {
-                    return "صورة الانعكاس";
+                    return "ﾘｵﾙ畏ｱﾘｩ ﾘｧﾙ・ｧﾙ・ｹﾙ・ｧﾘｳ";
                 }
                 return str;
             case 106079:
                 if (str.equals("key")) {
-                    return "الضوء الرئيسي";
+                    return "ﾘｧﾙ・ｶﾙ畏｡ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ・;
                 }
                 return str;
             case 112918:
                 if (str.equals("rim")) {
-                    return "الضوء الخلفي";
+                    return "ﾘｧﾙ・ｶﾙ畏｡ ﾘｧﾙ・ｮﾙ・・・;
                 }
                 return str;
             case 3143043:
                 if (str.equals("fill")) {
-                    return "ضوء التعبئة";
+                    return "ﾘｶﾙ畏｡ ﾘｧﾙ・ｪﾘｹﾘｨﾘｦﾘｩ";
                 }
                 return str;
             default:
@@ -4085,17 +4085,17 @@ public final class iKjF9NS implements clnTCv2M {
         str.getClass();
         switch (str.hashCode()) {
             case -2024427263:
-                return !str.equals("MEMORY") ? "لا يمكن تحريك هذه التشكيلات. يحتفظ النموذج بشكله المستورد." : "ذاكرة الرسوميات غير كافية لتحريك التشكيلات. يحتفظ النموذج بشكله المستورد.";
+                return !str.equals("MEMORY") ? "ﾙ・ｧ ﾙ館・・・ﾘｪﾘｭﾘｱﾙ館・ﾙ・ｰﾙ・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ." : "ﾘｰﾘｧﾙ・ｱﾘｩ ﾘｧﾙ・ｱﾘｳﾙ異・韓ｧﾘｪ ﾘｺﾙ韓ｱ ﾙ・ｧﾙ・韓ｩ ﾙ・ｪﾘｭﾘｱﾙ館・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ.";
             case -1368935344:
-                return !str.equals("TOO_LARGE") ? "لا يمكن تحريك هذه التشكيلات. يحتفظ النموذج بشكله المستورد." : "هذه التشكيلات كبيرة جدًا للتحريك على هذا الجهاز. يحتفظ النموذج بشكله المستورد.";
+                return !str.equals("TOO_LARGE") ? "ﾙ・ｧ ﾙ館・・・ﾘｪﾘｭﾘｱﾙ館・ﾙ・ｰﾙ・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ." : "ﾙ・ｰﾙ・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ ﾙ・ｨﾙ韓ｱﾘｩ ﾘｬﾘｯﾙ筋ｧ ﾙ・・ｪﾘｭﾘｱﾙ館・ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ.";
             case -909445897:
-                return !str.equals("MANUAL_RIG") ? "لا يمكن تحريك هذه التشكيلات. يحتفظ النموذج بشكله المستورد." : "لا يمكن تحريك التشكيلات مع هذا الهيكل اليدوي. يحتفظ النموذج بشكله المستورد.";
+                return !str.equals("MANUAL_RIG") ? "ﾙ・ｧ ﾙ館・・・ﾘｪﾘｭﾘｱﾙ館・ﾙ・ｰﾙ・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ." : "ﾙ・ｧ ﾙ館・・・ﾘｪﾘｭﾘｱﾙ館・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ ﾙ・ｹ ﾙ・ｰﾘｧ ﾘｧﾙ・・館・・ﾘｧﾙ・韓ｯﾙ異・ ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ.";
             case 68932:
-                return !str.equals("ES2") ? "لا يمكن تحريك هذه التشكيلات. يحتفظ النموذج بشكله المستورد." : "رسوميات هذا الهاتف لا تستطيع تحريك التشكيلات. يحتفظ النموذج بشكله المستورد.";
+                return !str.equals("ES2") ? "ﾙ・ｧ ﾙ館・・・ﾘｪﾘｭﾘｱﾙ館・ﾙ・ｰﾙ・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ." : "ﾘｱﾘｳﾙ異・韓ｧﾘｪ ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・ﾙ・ｧ ﾘｪﾘｳﾘｪﾘｷﾙ韓ｹ ﾘｪﾘｭﾘｱﾙ館・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ.";
             case 70796:
-                return !str.equals("GPU") ? "لا يمكن تحريك هذه التشكيلات. يحتفظ النموذج بشكله المستورد." : "ذاكرة الرسوميات غير كافية لتحريك التشكيلات. يحتفظ النموذج بشكله المستورد.";
+                return !str.equals("GPU") ? "ﾙ・ｧ ﾙ館・・・ﾘｪﾘｭﾘｱﾙ館・ﾙ・ｰﾙ・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ." : "ﾘｰﾘｧﾙ・ｱﾘｩ ﾘｧﾙ・ｱﾘｳﾙ異・韓ｧﾘｪ ﾘｺﾙ韓ｱ ﾙ・ｧﾙ・韓ｩ ﾙ・ｪﾘｭﾘｱﾙ館・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ.";
             default:
-                return "لا يمكن تحريك هذه التشكيلات. يحتفظ النموذج بشكله المستورد.";
+                return "ﾙ・ｧ ﾙ館・・・ﾘｪﾘｭﾘｱﾙ館・ﾙ・ｰﾙ・ﾘｧﾙ・ｪﾘｴﾙ・館・ｧﾘｪ. ﾙ韓ｭﾘｪﾙ・ｸ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｨﾘｴﾙ・・・ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯ.";
         }
     }
 
@@ -4106,7 +4106,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QEqajtNvz(int i) {
-        return lwH0w.ADIKda(i, "تم حفظ الشكل على ", " طبقة");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｭﾙ・ｸ ﾘｧﾙ・ｴﾙ・・ﾘｹﾙ・・", " ﾘｷﾘｨﾙぺｩ");
     }
 
     @Override // core.clnTCv2M
@@ -4149,7 +4149,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String QVEUB(float f) {
         int i = (int) f;
-        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "×");
+        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "ﾃ・);
     }
 
     @Override // core.clnTCv2M
@@ -4199,7 +4199,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String QhCrI(int i) {
-        return lwH0w.ADIKda(i, "حذف (", ") وإعادة الحل");
+        return lwH0w.ADIKda(i, "ﾘｭﾘｰﾙ・(", ") ﾙ畏･ﾘｹﾘｧﾘｯﾘｩ ﾘｧﾙ・ｭﾙ・);
     }
 
     @Override // core.clnTCv2M
@@ -4219,9 +4219,9 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qt5omzVZV(int i, int i2) {
-        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("يدعم مرمّز الفيديو في هذا الهاتف حتى ", "×", i, "، وسيكون الملف بحجم ", i2);
+        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("ﾙ韓ｯﾘｹﾙ・ﾙ・ｱﾙ・滞ｲ ﾘｧﾙ・・韓ｯﾙ館・ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・ﾘｭﾘｪﾙ・", "ﾃ・, i, "ﾘ・ﾙ畏ｳﾙ館・異・ﾘｧﾙ・・・・ﾘｨﾘｭﾘｬﾙ・", i2);
         sbQLct9R1Ik.append(i);
-        sbQLct9R1Ik.append("×");
+        sbQLct9R1Ik.append("ﾃ・);
         sbQLct9R1Ik.append(i2);
         sbQLct9R1Ik.append(".");
         return sbQLct9R1Ik.toString();
@@ -4234,7 +4234,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qu9x6R(int i) {
-        return lwH0w.ADIKda(i, "حفظ الإعداد المسبق (", ")");
+        return lwH0w.ADIKda(i, "ﾘｭﾙ・ｸ ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｳﾘｨﾙ・(", ")");
     }
 
     @Override // core.clnTCv2M
@@ -4365,11 +4365,11 @@ public final class iKjF9NS implements clnTCv2M {
             case "matcap":
                 return "Matcap";
             case "toon":
-                return "كرتوني";
+                return "ﾙ・ｱﾘｪﾙ異・・;
             case "unlit":
-                return "مسطح";
+                return "ﾙ・ｳﾘｷﾘｭ";
             case "standard":
-                return "واقعي";
+                return "ﾙ畏ｧﾙぺｹﾙ・;
             default:
                 return str;
         }
@@ -4412,7 +4412,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String RrZNvaJgJ(int i) {
-        return lwH0w.pCMOplmOO(i, "الطبقات: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ: ");
     }
 
     @Override // core.clnTCv2M
@@ -4432,7 +4432,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String RuFVU(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("منظور", "أمامي", "خلفي", "يسار", "يمين", "أعلى", "أسفل").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("ﾙ・・ｸﾙ畏ｱ", "ﾘ｣ﾙ・ｧﾙ・・, "ﾘｮﾙ・・・, "ﾙ韓ｳﾘｧﾘｱ", "ﾙ館・館・, "ﾘ｣ﾘｹﾙ・・, "ﾘ｣ﾘｳﾙ・・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -4478,7 +4478,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String SELLX(String str) {
-        return "جرّب بدقة ".concat(str);
+        return "ﾘｬﾘｱﾙ滞ｨ ﾘｨﾘｯﾙぺｩ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -4490,13 +4490,13 @@ public final class iKjF9NS implements clnTCv2M {
     public final String SIXNFp(String str) {
         switch (str) {
             case "toon":
-                return "كرتوني";
+                return "ﾙ・ｱﾘｪﾙ異・・;
             case "matte":
-                return "مطفأ";
+                return "ﾙ・ｷﾙ・｣";
             case "metal":
-                return "معدن";
+                return "ﾙ・ｹﾘｯﾙ・;
             case "unlit":
-                return "مسطح";
+                return "ﾙ・ｳﾘｷﾘｭ";
             default:
                 return str;
         }
@@ -4514,7 +4514,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String SPBvN2(int i) {
-        return lwH0w.ADIKda(i, "تم دمج ", " قناع قص");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｯﾙ・ｬ ", " ﾙほ・ｧﾘｹ ﾙぺｵ");
     }
 
     @Override // core.clnTCv2M
@@ -4653,7 +4653,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String T7yOJhhY(String str) {
-        return x81uH1X.ETXmI(str, "الخط “", str, "” غير مثبّت. سيُستخدم الخط الافتراضي.");
+        return x81uH1X.ETXmI(str, "ﾘｧﾙ・ｮﾘｷ 窶・, str, "窶・ﾘｺﾙ韓ｱ ﾙ・ｫﾘｨﾙ滞ｪ. ﾘｳﾙ館証ｳﾘｪﾘｮﾘｯﾙ・ﾘｧﾙ・ｮﾘｷ ﾘｧﾙ・ｧﾙ・ｪﾘｱﾘｧﾘｶﾙ・");
     }
 
     @Override // core.clnTCv2M
@@ -4679,7 +4679,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String TFGZk(String str, float f) {
         str.getClass();
-        return v9PYFr2V.ETXmI(str, " · ", YjBKwjV(f));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", YjBKwjV(f));
     }
 
     @Override // core.clnTCv2M
@@ -4731,7 +4731,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String TsMot6ozX(String str) {
         str.getClass();
-        return "تم استبدال الوسائط بـ ".concat(str);
+        return "ﾘｪﾙ・ﾘｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷ ﾘｨﾙ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -4818,7 +4818,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UNR1D(String str, String str2) {
-        StringBuilder sbVqSO4Lt = v9PYFr2V.VqSO4Lt(str, str2, "تمت إضافة ", str, " إلى ");
+        StringBuilder sbVqSO4Lt = v9PYFr2V.VqSO4Lt(str, str2, "ﾘｪﾙ・ｪ ﾘ･ﾘｶﾘｧﾙ・ｩ ", str, " ﾘ･ﾙ・・");
         sbVqSO4Lt.append(str2);
         return sbVqSO4Lt.toString();
     }
@@ -4850,7 +4850,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UX4QT(boolean z) {
-        return z ? "مفعّل" : "متوقف";
+        return z ? "ﾙ・・ｹﾙ胎・ : "ﾙ・ｪﾙ異ほ・;
     }
 
     @Override // core.clnTCv2M
@@ -4871,7 +4871,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ud7FOmK(int i) {
-        return lwH0w.ADIKda(i, "ابدأ تجربة مجانية (", " يوم)");
+        return lwH0w.ADIKda(i, "ﾘｧﾘｨﾘｯﾘ｣ ﾘｪﾘｬﾘｱﾘｨﾘｩ ﾙ・ｬﾘｧﾙ・韓ｩ (", " ﾙ館異・");
     }
 
     @Override // core.clnTCv2M
@@ -4896,7 +4896,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UkA3C7b(int i) {
-        return lwH0w.ADIKda(i, "جارٍ تحليل اللقطات… ", "%");
+        return lwH0w.ADIKda(i, "ﾘｬﾘｧﾘｱﾙ・ﾘｪﾘｭﾙ・館・ﾘｧﾙ・・ぺｷﾘｧﾘｪ窶ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -4906,13 +4906,13 @@ public final class iKjF9NS implements clnTCv2M {
         if (iHashCode != -1957365727) {
             if (iHashCode != 2359020) {
                 if (iHashCode == 63285297 && str.equals("BLEND")) {
-                    return "شفاف";
+                    return "ﾘｴﾙ・ｧﾙ・;
                 }
             } else if (str.equals("MASK")) {
-                return "مقصوص";
+                return "ﾙ・ぺｵﾙ畏ｵ";
             }
         } else if (str.equals("OPAQUE")) {
-            return "معتم";
+            return "ﾙ・ｹﾘｪﾙ・;
         }
         return str;
     }
@@ -4935,12 +4935,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String UsdDl(int i) {
-        return lwH0w.pCMOplmOO(i, "الطبقات الملصوقة: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・・ｵﾙ異ぺｩ: ");
     }
 
     @Override // core.clnTCv2M
     public final String Uu0YF(int i) {
-        return lwH0w.ADIKda(i, "تمت إضافة ", " إعداد مسبق");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ｪ ﾘ･ﾘｶﾘｧﾙ・ｩ ", " ﾘ･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・);
     }
 
     @Override // core.clnTCv2M
@@ -5001,7 +5001,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String V6BxoNN8m(String str) {
         str.getClass();
-        return "أُخرجت من ".concat(str);
+        return "ﾘ｣ﾙ証ｮﾘｱﾘｬﾘｪ ﾙ・・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -5027,7 +5027,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String VEUll6t1(String str, String str2) {
-        return x81uH1X.yzolvGg(str2, "تم تخطي ", str, " في ", str2);
+        return x81uH1X.yzolvGg(str2, "ﾘｪﾙ・ﾘｪﾘｮﾘｷﾙ・", str, " ﾙ・・", str2);
     }
 
     @Override // core.clnTCv2M
@@ -5141,12 +5141,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String VnaAqpU(int i) {
-        return lwH0w.pCMOplmOO(i, "قناع ");
+        return lwH0w.pCMOplmOO(i, "ﾙほ・ｧﾘｹ ");
     }
 
     @Override // core.clnTCv2M
     public final String VpEmFpT(int i) {
-        return lwH0w.ADIKda(i, "مجانًا (", " يوم)");
+        return lwH0w.ADIKda(i, "ﾙ・ｬﾘｧﾙ・筋ｧ (", " ﾙ館異・");
     }
 
     @Override // core.clnTCv2M
@@ -5228,7 +5228,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WGSxmQ(int i) {
-        return lwH0w.ADIKda(i, "تم استيراد ", " طبقة");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ", " ﾘｷﾘｨﾙぺｩ");
     }
 
     @Override // core.clnTCv2M
@@ -5253,7 +5253,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String WNnHyU(int i, int i2) {
-        return lwH0w.yzolvGg("لوحة PSD (", " × ", i, ") أكبر من التركيبة، لذا تمتد خارج الإطار.", i2);
+        return lwH0w.yzolvGg("ﾙ・畏ｭﾘｩ PSD (", " ﾃ・", i, ") ﾘ｣ﾙ・ｨﾘｱ ﾙ・・ﾘｧﾙ・ｪﾘｱﾙ・韓ｨﾘｩﾘ・ﾙ・ｰﾘｧ ﾘｪﾙ・ｪﾘｯ ﾘｮﾘｧﾘｱﾘｬ ﾘｧﾙ・･ﾘｷﾘｧﾘｱ.", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5290,7 +5290,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String WcJQ8TJs(String str, String str2) {
         str2.getClass();
-        return "السعر " + str + " لكل " + str2 + ". يتجدد تلقائيًا حتى يُلغى. يمكنك الإلغاء في أي وقت من Google Play.";
+        return "ﾘｧﾙ・ｳﾘｹﾘｱ " + str + " ﾙ・・・" + str2 + ". ﾙ韓ｪﾘｬﾘｯﾘｯ ﾘｪﾙ・ぺｧﾘｦﾙ館筋ｧ ﾘｭﾘｪﾙ・ﾙ館詔・ｺﾙ・ ﾙ館・・・・ﾘｧﾙ・･ﾙ・ｺﾘｧﾘ｡ ﾙ・・ﾘ｣ﾙ・ﾙ異ぺｪ ﾙ・・Google Play.";
     }
 
     @Override // core.clnTCv2M
@@ -5311,7 +5311,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Whm4qt(int i) {
-        return lwH0w.ADIKda(i, "جارٍ حل الكاميرا… ", "%");
+        return lwH0w.ADIKda(i, "ﾘｬﾘｧﾘｱﾙ・ﾘｭﾙ・ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ窶ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -5392,7 +5392,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String XUKoRHI(int i, int i2) {
-        return lwH0w.yzolvGg("حجم التركيب ", " × ", i, " px", i2);
+        return lwH0w.yzolvGg("ﾘｭﾘｬﾙ・ﾘｧﾙ・ｪﾘｱﾙ・韓ｨ ", " ﾃ・", i, " px", i2);
     }
 
     @Override // core.clnTCv2M
@@ -5473,7 +5473,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Y9dQek(int i) {
-        return lwH0w.pCMOplmOO(i, "الصف ");
+        return lwH0w.pCMOplmOO(i, "ﾘｧﾙ・ｵﾙ・");
     }
 
     @Override // core.clnTCv2M
@@ -5484,13 +5484,13 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String YGS7NA(String str) {
         str.getClass();
-        return "من ".concat(str);
+        return "ﾙ・・".concat(str);
     }
 
     @Override // core.clnTCv2M
     public final String YHKDZ(String str) {
         str.getClass();
-        return "فتح في ".concat(str);
+        return "ﾙ・ｪﾘｭ ﾙ・・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -5700,7 +5700,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ze6oUn(String str) {
-        return H6OWkXZ5h.VqSO4Lt("تم تحديث “", str, "”");
+        return H6OWkXZ5h.VqSO4Lt("ﾘｪﾙ・ﾘｪﾘｭﾘｯﾙ韓ｫ 窶・, str, "窶・);
     }
 
     @Override // core.clnTCv2M
@@ -5710,7 +5710,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ZgcfN(int i) {
-        return lwH0w.pCMOplmOO(i, "تم نسخ الحركات: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｪﾙ・ﾙ・ｳﾘｮ ﾘｧﾙ・ｭﾘｱﾙ・ｧﾘｪ: ");
     }
 
     @Override // core.clnTCv2M
@@ -5796,7 +5796,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String aAVitH(String str) {
-        return str.concat(" ث");
+        return str.concat(" ﾘｫ");
     }
 
     @Override // core.clnTCv2M
@@ -5882,23 +5882,23 @@ public final class iKjF9NS implements clnTCv2M {
             if (iHashCode != 98) {
                 if (iHashCode != 103) {
                     if (iHashCode == 114 && str.equals("r")) {
-                        return "أحمر";
+                        return "ﾘ｣ﾘｭﾙ・ｱ";
                     }
                 } else if (str.equals("g")) {
-                    return "أخضر";
+                    return "ﾘ｣ﾘｮﾘｶﾘｱ";
                 }
             } else if (str.equals("b")) {
-                return "أزرق";
+                return "ﾘ｣ﾘｲﾘｱﾙ・;
             }
         } else if (str.equals("a")) {
-            return "ألفا";
+            return "ﾘ｣ﾙ・・ｧ";
         }
         return str;
     }
 
     @Override // core.clnTCv2M
     public final String aaN98VJ(int i) {
-        return i > 0 ? "لصق ".concat(W2CfFaub(i)) : "لصق الإطارات الرئيسية";
+        return i > 0 ? "ﾙ・ｵﾙ・".concat(W2CfFaub(i)) : "ﾙ・ｵﾙ・ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ";
     }
 
     @Override // core.clnTCv2M
@@ -5913,7 +5913,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String adWAG(String str, String str2) {
-        return x81uH1X.yzolvGg(str, "لا يوجد ", str, " في ", str2);
+        return x81uH1X.yzolvGg(str, "ﾙ・ｧ ﾙ館畏ｬﾘｯ ", str, " ﾙ・・", str2);
     }
 
     @Override // core.clnTCv2M
@@ -5956,9 +5956,9 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String b13inq7n(int i, Integer num) {
         if (num == null) {
-            return lwH0w.ADIKda(i, "تم بلوغ أقصى تحجيم ", "% — يبقى بعض الاهتزاز. ارفع أقصى تحجيم أو استخدم حركة سلسة أو إظهار الحواف.");
+            return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｨﾙ・畏ｺ ﾘ｣ﾙぺｵﾙ・ﾘｪﾘｭﾘｬﾙ館・", "% 窶・ﾙ韓ｨﾙほ・ﾘｨﾘｹﾘｶ ﾘｧﾙ・ｧﾙ・ｪﾘｲﾘｧﾘｲ. ﾘｧﾘｱﾙ・ｹ ﾘ｣ﾙぺｵﾙ・ﾘｪﾘｭﾘｬﾙ館・ﾘ｣ﾙ・ﾘｧﾘｳﾘｪﾘｮﾘｯﾙ・ﾘｭﾘｱﾙ・ｩ ﾘｳﾙ・ｳﾘｩ ﾘ｣ﾙ・ﾘ･ﾘｸﾙ・ｧﾘｱ ﾘｧﾙ・ｭﾙ畏ｧﾙ・");
         }
-        return "تم بلوغ أقصى تحجيم " + i + "% — التثبيت الكامل يحتاج " + num + "%. يبقى بعض الاهتزاز؛ ارفع أقصى تحجيم أو استخدم حركة سلسة أو إظهار الحواف.";
+        return "ﾘｪﾙ・ﾘｨﾙ・畏ｺ ﾘ｣ﾙぺｵﾙ・ﾘｪﾘｭﾘｬﾙ館・" + i + "% 窶・ﾘｧﾙ・ｪﾘｫﾘｨﾙ韓ｪ ﾘｧﾙ・・ｧﾙ・・ﾙ韓ｭﾘｪﾘｧﾘｬ " + num + "%. ﾙ韓ｨﾙほ・ﾘｨﾘｹﾘｶ ﾘｧﾙ・ｧﾙ・ｪﾘｲﾘｧﾘｲﾘ・ﾘｧﾘｱﾙ・ｹ ﾘ｣ﾙぺｵﾙ・ﾘｪﾘｭﾘｬﾙ館・ﾘ｣ﾙ・ﾘｧﾘｳﾘｪﾘｮﾘｯﾙ・ﾘｭﾘｱﾙ・ｩ ﾘｳﾙ・ｳﾘｩ ﾘ｣ﾙ・ﾘ･ﾘｸﾙ・ｧﾘｱ ﾘｧﾙ・ｭﾙ畏ｧﾙ・";
     }
 
     @Override // core.clnTCv2M
@@ -5982,13 +5982,13 @@ public final class iKjF9NS implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "chrome":
-                return "كروم";
+                return "ﾙ・ｱﾙ異・;
             case "clay":
-                return "طين";
+                return "ﾘｷﾙ館・;
             case "jade":
-                return "يشم";
+                return "ﾙ韓ｴﾙ・;
             case "toon":
-                return "كرتوني";
+                return "ﾙ・ｱﾘｪﾙ異・・;
             default:
                 return str;
         }
@@ -5999,13 +5999,13 @@ public final class iKjF9NS implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "UNSUPPORTED":
-                return "لا يمكن لهذا الشكل تتبّع مصدره هنا، لذا يُحتفظ بآخر شكل.";
+                return "ﾙ・ｧ ﾙ館・・・ﾙ・・ｰﾘｧ ﾘｧﾙ・ｴﾙ・・ﾘｪﾘｪﾘｨﾙ滞ｹ ﾙ・ｵﾘｯﾘｱﾙ・ﾙ・・ｧﾘ・ﾙ・ｰﾘｧ ﾙ館証ｭﾘｪﾙ・ｸ ﾘｨﾘ｢ﾘｮﾘｱ ﾘｴﾙ・・";
             case "PREVIEW_MAY_LAG":
-                return "هذا المحيط مفصّل: قد تتباطأ المعاينة أثناء تغيّره. يبقى العرض المسبق والتصدير دقيقين.";
+                return "ﾙ・ｰﾘｧ ﾘｧﾙ・・ｭﾙ韓ｷ ﾙ・・ｵﾙ胎・ ﾙぺｯ ﾘｪﾘｪﾘｨﾘｧﾘｷﾘ｣ ﾘｧﾙ・・ｹﾘｧﾙ館・ｩ ﾘ｣ﾘｫﾙ・ｧﾘ｡ ﾘｪﾘｺﾙ館滞ｱﾙ・ ﾙ韓ｨﾙほ・ﾘｧﾙ・ｹﾘｱﾘｶ ﾘｧﾙ・・ｳﾘｨﾙ・ﾙ畏ｧﾙ・ｪﾘｵﾘｯﾙ韓ｱ ﾘｯﾙほ館ほ館・";
             case "INVALID_SOURCE":
-                return "ليس للمصدر 2D تعبئة مغلقة أو خط محيط مرئي هنا، لذا يُحتفظ بآخر شكل.";
+                return "ﾙ・韓ｳ ﾙ・・・ｵﾘｯﾘｱ 2D ﾘｪﾘｹﾘｨﾘｦﾘｩ ﾙ・ｺﾙ・ぺｩ ﾘ｣ﾙ・ﾘｮﾘｷ ﾙ・ｭﾙ韓ｷ ﾙ・ｱﾘｦﾙ・ﾙ・・ｧﾘ・ﾙ・ｰﾘｧ ﾙ館証ｭﾘｪﾙ・ｸ ﾘｨﾘ｢ﾘｮﾘｱ ﾘｴﾙ・・";
             case "RIG_LOCKED":
-                return "التتبّع متوقف ما دام لهذا الشكل هيكل يدوي.";
+                return "ﾘｧﾙ・ｪﾘｪﾘｨﾙ滞ｹ ﾙ・ｪﾙ異ほ・ﾙ・ｧ ﾘｯﾘｧﾙ・ﾙ・・ｰﾘｧ ﾘｧﾙ・ｴﾙ・・ﾙ・館・・ﾙ韓ｯﾙ異・";
             default:
                 return null;
         }
@@ -6018,7 +6018,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bBYynVQU0(int i, String str, String str2) {
-        return str + "–" + str2 + "s · مكرر: " + i;
+        return str + "窶・ + str2 + "s ﾂｷ ﾙ・・ｱﾘｱ: " + i;
     }
 
     @Override // core.clnTCv2M
@@ -6065,7 +6065,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String bJs3AND(String str) {
         str.getClass();
-        return "من النقطة: ".concat(str);
+        return "ﾙ・・ﾘｧﾙ・・ぺｷﾘｩ: ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -6111,12 +6111,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bb8rji(int i) {
-        return lwH0w.ADIKda(i, "تمت إضافة ", " نمط طبقة كتأثيرات");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ｪ ﾘ･ﾘｶﾘｧﾙ・ｩ ", " ﾙ・・ｷ ﾘｷﾘｨﾙぺｩ ﾙ・ｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ");
     }
 
     @Override // core.clnTCv2M
     public final String bbpV7(int i) {
-        return "تم حذف ".concat(W2CfFaub(i));
+        return "ﾘｪﾙ・ﾘｭﾘｰﾙ・".concat(W2CfFaub(i));
     }
 
     @Override // core.clnTCv2M
@@ -6146,7 +6146,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String brRiCPTB(String str) {
-        return x81uH1X.ETXmI(str, "حذف \"", str, "\"؟ ستُحذف أشكاله على كل الطبقات وإطاراته الرئيسية أيضًا.");
+        return x81uH1X.ETXmI(str, "ﾘｭﾘｰﾙ・\"", str, "\"ﾘ・ﾘｳﾘｪﾙ証ｭﾘｰﾙ・ﾘ｣ﾘｴﾙ・ｧﾙ・・ﾘｹﾙ・・ﾙ・・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾙ畏･ﾘｷﾘｧﾘｱﾘｧﾘｪﾙ・ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ韓ｩ ﾘ｣ﾙ韓ｶﾙ筋ｧ.");
     }
 
     @Override // core.clnTCv2M
@@ -6176,7 +6176,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bzfNCpUGK(int i) {
-        return lwH0w.pCMOplmOO(i, "اسم العمود ");
+        return lwH0w.pCMOplmOO(i, "ﾘｧﾘｳﾙ・ﾘｧﾙ・ｹﾙ・畏ｯ ");
     }
 
     @Override // core.clnTCv2M
@@ -6318,20 +6318,20 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String d15MIt(long j, String str) {
         str.getClass();
-        StringBuilder sb = new StringBuilder("المصدر: ");
+        StringBuilder sb = new StringBuilder("ﾘｧﾙ・・ｵﾘｯﾘｱ: ");
         sb.append(str);
-        sb.append(" · ");
+        sb.append(" ﾂｷ ");
         return x81uH1X.ADIKda(j, " ms", sb);
     }
 
     @Override // core.clnTCv2M
     public final String d5ICYTRg(int i) {
-        return lwH0w.pCMOplmOO(i, "تم نسخ التأثيرات: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｪﾙ・ﾙ・ｳﾘｮ ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ: ");
     }
 
     @Override // core.clnTCv2M
     public final String d9Pwyl1I1(String str) {
-        return H6OWkXZ5h.VqSO4Lt("التعديل عند ", str, " · مؤشر التشغيل متوقف");
+        return H6OWkXZ5h.VqSO4Lt("ﾘｧﾙ・ｪﾘｹﾘｯﾙ館・ﾘｹﾙ・ｯ ", str, " ﾂｷ ﾙ・､ﾘｴﾘｱ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・ﾙ・ｪﾙ異ほ・);
     }
 
     @Override // core.clnTCv2M
@@ -6367,7 +6367,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String dY7ONH(int i) {
-        return lwH0w.ADIKda(i, "تم إنشاء ", " إطارًا رئيسيًا");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘ･ﾙ・ｴﾘｧﾘ｡ ", " ﾘ･ﾘｷﾘｧﾘｱﾙ筋ｧ ﾘｱﾘｦﾙ韓ｳﾙ館筋ｧ");
     }
 
     @Override // core.clnTCv2M
@@ -6414,12 +6414,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String doIlQFS7Q(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " وضع مزج غير متاح، تم ضبطه على Normal");
+        return v9PYFr2V.HFMOOd6dn(i, " ﾙ畏ｶﾘｹ ﾙ・ｲﾘｬ ﾘｺﾙ韓ｱ ﾙ・ｪﾘｧﾘｭﾘ・ﾘｪﾙ・ﾘｶﾘｨﾘｷﾙ・ﾘｹﾙ・・Normal");
     }
 
     @Override // core.clnTCv2M
     public final String dplFgy(int i, String str) {
-        return H6OWkXZ5h.rj2oTU("تم لصق ", W2CfFaub(i), " في ", str);
+        return H6OWkXZ5h.rj2oTU("ﾘｪﾙ・ﾙ・ｵﾙ・", W2CfFaub(i), " ﾙ・・", str);
     }
 
     @Override // core.clnTCv2M
@@ -6482,7 +6482,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String eK9rF7(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("الإطار عند ", str, " · ", str2);
+        return H6OWkXZ5h.rj2oTU("ﾘｧﾙ・･ﾘｷﾘｧﾘｱ ﾘｹﾙ・ｯ ", str, " ﾂｷ ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -6493,7 +6493,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String eNaADAB(String str) {
         str.getClass();
-        return "هذه الطبقة لا تحتوي على ".concat(str);
+        return "ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾙ・ｧ ﾘｪﾘｭﾘｪﾙ異・ﾘｹﾙ・・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -6628,12 +6628,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String f9ngf(int i) {
-        return lwH0w.pCMOplmOO(i, "تصدير دون إعلان · المتبقي اليوم: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｪﾘｵﾘｯﾙ韓ｱ ﾘｯﾙ異・ﾘ･ﾘｹﾙ・ｧﾙ・ﾂｷ ﾘｧﾙ・・ｪﾘｨﾙほ・ﾘｧﾙ・館異・ ");
     }
 
     @Override // core.clnTCv2M
     public final String fA64O3(int i) {
-        return lwH0w.pCMOplmOO(i, "تم فك تجميع الطبقات: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｪﾙ・ﾙ・・ﾘｪﾘｬﾙ・韓ｹ ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ: ");
     }
 
     @Override // core.clnTCv2M
@@ -6699,7 +6699,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String fTkY3b8(int i, String str) {
-        return x81uH1X.QVd7WzeM(str, " (بناء ", i, ")");
+        return x81uH1X.QVd7WzeM(str, " (ﾘｨﾙ・ｧﾘ｡ ", i, ")");
     }
 
     @Override // core.clnTCv2M
@@ -6767,15 +6767,15 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String fxCD7W(String str) {
         if (str.equals("Gelapkan")) {
-            return "تغميق";
+            return "ﾘｪﾘｺﾙ・館・;
         }
-        return str.equals("Terangkan") ? "تفتيح" : str;
+        return str.equals("Terangkan") ? "ﾘｪﾙ・ｪﾙ韓ｭ" : str;
     }
 
     @Override // core.clnTCv2M
     public final String g190Ew0u(String str) {
         str.getClass();
-        return "المتبقي نحو ".concat(str);
+        return "ﾘｧﾙ・・ｪﾘｨﾙほ・ﾙ・ｭﾙ・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -6806,7 +6806,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gELwJXF(int i) {
-        return i > 0 ? "نسخ المحدد: ".concat(W2CfFaub(i)) : "نسخ الإطارات المحددة";
+        return i > 0 ? "ﾙ・ｳﾘｮ ﾘｧﾙ・・ｭﾘｯﾘｯ: ".concat(W2CfFaub(i)) : "ﾙ・ｳﾘｮ ﾘｧﾙ・･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・ｭﾘｯﾘｯﾘｩ";
     }
 
     @Override // core.clnTCv2M
@@ -6861,15 +6861,15 @@ public final class iKjF9NS implements clnTCv2M {
         str.getClass();
         switch (str) {
             case "Perbedaan":
-                return "فرق";
+                return "ﾙ・ｱﾙ・;
             case "Terangkan":
-                return "تفتيح";
+                return "ﾘｪﾙ・ｪﾙ韓ｭ";
             case "Warna":
-                return "لون";
+                return "ﾙ・異・;
             case "Kontras":
-                return "تباين";
+                return "ﾘｪﾘｨﾘｧﾙ館・;
             case "Gelapkan":
-                return "تغميق";
+                return "ﾘｪﾘｺﾙ・館・;
             default:
                 return str;
         }
@@ -6949,7 +6949,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gkW2pCA(int i) {
-        return lwH0w.ADIKda(i, "تم تحليل ", "% من المقطع، ويثبت التصحيح خارجه. حلّل مجددًا بعد القص.");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｪﾘｭﾙ・館・", "% ﾙ・・ﾘｧﾙ・・ぺｷﾘｹﾘ・ﾙ異韓ｫﾘｨﾘｪ ﾘｧﾙ・ｪﾘｵﾘｭﾙ韓ｭ ﾘｮﾘｧﾘｱﾘｬﾙ・ ﾘｭﾙ・胎・ﾙ・ｬﾘｯﾘｯﾙ筋ｧ ﾘｨﾘｹﾘｯ ﾘｧﾙ・ぺｵ.");
     }
 
     @Override // core.clnTCv2M
@@ -6959,7 +6959,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String gmbw3u(int i, String str) {
-        return v9PYFr2V.ETXmI(str, " · ", v9PYFr2V.HFMOOd6dn(i, " إعداد مسبق"));
+        return v9PYFr2V.ETXmI(str, " ﾂｷ ", v9PYFr2V.HFMOOd6dn(i, " ﾘ･ﾘｹﾘｯﾘｧﾘｯ ﾙ・ｳﾘｨﾙ・));
     }
 
     @Override // core.clnTCv2M
@@ -7058,7 +7058,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String h8reh2LOS(int i) {
-        return lwH0w.pCMOplmOO(i, "الطبقات المكرّرة: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・・ｱﾙ滞ｱﾘｩ: ");
     }
 
     @Override // core.clnTCv2M
@@ -7139,13 +7139,13 @@ public final class iKjF9NS implements clnTCv2M {
         if (iHashCode != -891901482) {
             if (iHashCode != -835725113) {
                 if (iHashCode == 3535914 && str.equals("soft")) {
-                    return "ناعم";
+                    return "ﾙ・ｧﾘｹﾙ・;
                 }
             } else if (str.equals("dramatic")) {
-                return "درامي";
+                return "ﾘｯﾘｱﾘｧﾙ・・;
             }
         } else if (str.equals("studio")) {
-            return "استوديو";
+            return "ﾘｧﾘｳﾘｪﾙ畏ｯﾙ館・;
         }
         return str;
     }
@@ -7162,7 +7162,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String hjm9lkSA(int i) {
-        return lwH0w.ADIKda(i, "لصق الحركات (", ")");
+        return lwH0w.ADIKda(i, "ﾙ・ｵﾙ・ﾘｧﾙ・ｭﾘｱﾙ・ｧﾘｪ (", ")");
     }
 
     @Override // core.clnTCv2M
@@ -7273,7 +7273,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String i8tsV(String str) {
         str.getClass();
-        return "تعديل الشكل 2D للطبقة ".concat(str);
+        return "ﾘｪﾘｹﾘｯﾙ館・ﾘｧﾙ・ｴﾙ・・2D ﾙ・・ｷﾘｨﾙぺｩ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7319,7 +7319,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String iNOuY1r4(int i) {
-        return lwH0w.ADIKda(i, "تم دمج ", " قناع طبقة في الشفافية");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｯﾙ・ｬ ", " ﾙほ・ｧﾘｹ ﾘｷﾘｨﾙぺｩ ﾙ・・ﾘｧﾙ・ｴﾙ・ｧﾙ・韓ｩ");
     }
 
     @Override // core.clnTCv2M
@@ -7349,7 +7349,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String iTWZIFq(long j, long j2) {
-        return j + " س " + j2 + " د";
+        return j + " ﾘｳ " + j2 + " ﾘｯ";
     }
 
     @Override // core.clnTCv2M
@@ -7390,12 +7390,12 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String igWi8J(String str) {
         str.getClass();
-        return "تشكيلة ".concat(str);
+        return "ﾘｪﾘｴﾙ・館・ｩ ".concat(str);
     }
 
     @Override // core.clnTCv2M
     public final String igkqwSB(String str) {
-        return x81uH1X.ETXmI(str, "حذف \"", str, "\"؟");
+        return x81uH1X.ETXmI(str, "ﾘｭﾘｰﾙ・\"", str, "\"ﾘ・);
     }
 
     @Override // core.clnTCv2M
@@ -7456,13 +7456,13 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String j5KFw(String str) {
         str.getClass();
-        return "لا تقبل الطبقات المحددة ".concat(str);
+        return "ﾙ・ｧ ﾘｪﾙぺｨﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・ｭﾘｯﾘｯﾘｩ ".concat(str);
     }
 
     @Override // core.clnTCv2M
     public final String j8bBm6Bc(String str) {
         str.getClass();
-        return "نُقلت إلى ".concat(str);
+        return "ﾙ・詔ほ・ｪ ﾘ･ﾙ・・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7503,7 +7503,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String jLEBeR(int i) {
-        return lwH0w.pCMOplmOO(i, "المتخطاة (ليست في هذه الطبقة): ");
+        return lwH0w.pCMOplmOO(i, "ﾘｧﾙ・・ｪﾘｮﾘｷﾘｧﾘｩ (ﾙ・韓ｳﾘｪ ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｩ): ");
     }
 
     @Override // core.clnTCv2M
@@ -7519,7 +7519,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String jSvze(int i) {
-        return i == 1 ? "ميزة Pro واحدة في هذا المشروع" : lwH0w.pCMOplmOO(i, "ميزات Pro في هذا المشروع: ");
+        return i == 1 ? "ﾙ・韓ｲﾘｩ Pro ﾙ畏ｧﾘｭﾘｯﾘｩ ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ" : lwH0w.pCMOplmOO(i, "ﾙ・韓ｲﾘｧﾘｪ Pro ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ: ");
     }
 
     @Override // core.clnTCv2M
@@ -7558,7 +7558,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String jenUdAn(int i, String str) {
         str.getClass();
-        return str + " · نقطة " + i;
+        return str + " ﾂｷ ﾙ・ぺｷﾘｩ " + i;
     }
 
     @Override // core.clnTCv2M
@@ -7618,8 +7618,8 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String k3arClo(int i) {
-        Object obj = "بطاقة سميكة";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("اتباع الشفافية", "بطاقة سميكة", "نقش بارز");
+        Object obj = "ﾘｨﾘｷﾘｧﾙぺｩ ﾘｳﾙ・館・ｩ";
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("ﾘｧﾘｪﾘｨﾘｧﾘｹ ﾘｧﾙ・ｴﾙ・ｧﾙ・韓ｩ", "ﾘｨﾘｷﾘｧﾙぺｩ ﾘｳﾙ・館・ｩ", "ﾙ・ぺｴ ﾘｨﾘｧﾘｱﾘｲ");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -7638,12 +7638,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String k82znm5Q(int i) {
-        return lwH0w.ADIKda(i, "وفّر ", "%");
+        return lwH0w.ADIKda(i, "ﾙ異・滞ｱ ", "%");
     }
 
     @Override // core.clnTCv2M
     public final String k8Nyrg(int i, int i2) {
-        return lwH0w.AAWjF6fH("الخطوط المستوردة: ", i, "، المتخطاة: ", i2);
+        return lwH0w.AAWjF6fH("ﾘｧﾙ・ｮﾘｷﾙ畏ｷ ﾘｧﾙ・・ｳﾘｪﾙ畏ｱﾘｯﾘｩ: ", i, "ﾘ・ﾘｧﾙ・・ｪﾘｮﾘｷﾘｧﾘｩ: ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -7675,7 +7675,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kKNQMheG(String str) {
         str.getClass();
-        return "عظمة ".concat(str);
+        return "ﾘｹﾘｸﾙ・ｩ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7735,7 +7735,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String kZeqQfM(int i) {
-        return lwH0w.ADIKda(i, "مسافة التركيز: ", " px");
+        return lwH0w.ADIKda(i, "ﾙ・ｳﾘｧﾙ・ｩ ﾘｧﾙ・ｪﾘｱﾙ・韓ｲ: ", " px");
     }
 
     @Override // core.clnTCv2M
@@ -7754,18 +7754,18 @@ public final class iKjF9NS implements clnTCv2M {
         int iHashCode = str.hashCode();
         if (iHashCode == 1081693479) {
             if (str.equals("MATERIAL")) {
-                return "لا يظهر الانسداد المحيطي إلا على الأسطح الواقعية والكرتونية.";
+                return "ﾙ・ｧ ﾙ韓ｸﾙ・ｱ ﾘｧﾙ・ｧﾙ・ｳﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｭﾙ韓ｷﾙ・ﾘ･ﾙ・ｧ ﾘｹﾙ・・ﾘｧﾙ・｣ﾘｳﾘｷﾘｭ ﾘｧﾙ・畏ｧﾙぺｹﾙ韓ｩ ﾙ畏ｧﾙ・・ｱﾘｪﾙ異・韓ｩ.";
             }
             return null;
         }
         if (iHashCode == 1970119493) {
             if (str.equals("BUDGET")) {
-                return "تم تخطي الانسداد المحيطي: يستهلك هذا النموذج ذاكرة الرسوميات بالكامل.";
+                return "ﾘｪﾙ・ﾘｪﾘｮﾘｷﾙ・ﾘｧﾙ・ｧﾙ・ｳﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｭﾙ韓ｷﾙ・ ﾙ韓ｳﾘｪﾙ・・・ﾙ・ｰﾘｧ ﾘｧﾙ・・・畏ｰﾘｬ ﾘｰﾘｧﾙ・ｱﾘｩ ﾘｧﾙ・ｱﾘｳﾙ異・韓ｧﾘｪ ﾘｨﾘｧﾙ・・ｧﾙ・・";
             }
             return null;
         }
         if (iHashCode == 2013139542 && str.equals("DEVICE")) {
-            return "رسوميات هذا الهاتف لا تستطيع رسم الانسداد المحيطي هنا، لذا يتم تخطيه.";
+            return "ﾘｱﾘｳﾙ異・韓ｧﾘｪ ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・ﾙ・ｧ ﾘｪﾘｳﾘｪﾘｷﾙ韓ｹ ﾘｱﾘｳﾙ・ﾘｧﾙ・ｧﾙ・ｳﾘｯﾘｧﾘｯ ﾘｧﾙ・・ｭﾙ韓ｷﾙ・ﾙ・・ｧﾘ・ﾙ・ｰﾘｧ ﾙ韓ｪﾙ・ﾘｪﾘｮﾘｷﾙ館・";
         }
         return null;
     }
@@ -7779,7 +7779,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String kkmNj4q(String str) {
         str.getClass();
-        return "الحافظة · ".concat(str);
+        return "ﾘｧﾙ・ｭﾘｧﾙ・ｸﾘｩ ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -7819,7 +7819,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ksLEU(String str) {
-        return H6OWkXZ5h.VqSO4Lt("حُفظ الفيديو في المعرض (Movies/Keyflow) بدقة ", str, ".");
+        return H6OWkXZ5h.VqSO4Lt("ﾘｭﾙ詔・ｸ ﾘｧﾙ・・韓ｯﾙ館・ﾙ・・ﾘｧﾙ・・ｹﾘｱﾘｶ (Movies/Tsuki) ﾘｨﾘｯﾙぺｩ ", str, ".");
     }
 
     @Override // core.clnTCv2M
@@ -7889,13 +7889,13 @@ public final class iKjF9NS implements clnTCv2M {
         if (iHashCode != 106079) {
             if (iHashCode != 112918) {
                 if (iHashCode == 3143043 && str.equals("fill")) {
-                    return "التعبئة";
+                    return "ﾘｧﾙ・ｪﾘｹﾘｨﾘｦﾘｩ";
                 }
             } else if (str.equals("rim")) {
-                return "الخلفي";
+                return "ﾘｧﾙ・ｮﾙ・・・;
             }
         } else if (str.equals("key")) {
-            return "الرئيسي";
+            return "ﾘｧﾙ・ｱﾘｦﾙ韓ｳﾙ・;
         }
         return str;
     }
@@ -8028,37 +8028,37 @@ public final class iKjF9NS implements clnTCv2M {
         switch (str.hashCode()) {
             case -1631835703:
                 if (str.equals("direction.x")) {
-                    return "الاتجاه X";
+                    return "ﾘｧﾙ・ｧﾘｪﾘｬﾘｧﾙ・X";
                 }
                 return str;
             case -1631835702:
                 if (str.equals("direction.y")) {
-                    return "الاتجاه Y";
+                    return "ﾘｧﾙ・ｧﾘｪﾘｬﾘｧﾙ・Y";
                 }
                 return str;
             case -1631835701:
                 if (str.equals("direction.z")) {
-                    return "الاتجاه Z";
+                    return "ﾘｧﾙ・ｧﾘｪﾘｬﾘｧﾙ・Z";
                 }
                 return str;
             case -1629152100:
                 if (str.equals("doubleSided")) {
-                    return "إظهار الوجوه الخلفية";
+                    return "ﾘ･ﾘｸﾙ・ｧﾘｱ ﾘｧﾙ・畏ｬﾙ異・ﾘｧﾙ・ｮﾙ・・韓ｩ";
                 }
                 return str;
             case -1444508724:
                 if (str.equals("toonShininess")) {
-                    return "حدّة اللمعان";
+                    return "ﾘｭﾘｯﾙ滞ｩ ﾘｧﾙ・・・ｹﾘｧﾙ・;
                 }
                 return str;
             case -1081254286:
                 if (str.equals("matcap")) {
-                    return "نمط Matcap";
+                    return "ﾙ・・ｷ Matcap";
                 }
                 return str;
             case -1058128892:
                 if (str.equals("glowAsColor")) {
-                    return "استخدام نسيج التوهج كلون";
+                    return "ﾘｧﾘｳﾘｪﾘｮﾘｯﾘｧﾙ・ﾙ・ｳﾙ韓ｬ ﾘｧﾙ・ｪﾙ異・ｬ ﾙ・・異・;
                 }
                 return str;
             case -903579675:
@@ -8068,57 +8068,57 @@ public final class iKjF9NS implements clnTCv2M {
                 return str;
             case -593854431:
                 if (str.equals("alphaMode")) {
-                    return "الشفافية";
+                    return "ﾘｧﾙ・ｴﾙ・ｧﾙ・韓ｩ";
                 }
                 return str;
             case -386050204:
                 if (str.equals("toonBands")) {
-                    return "حزم الألوان";
+                    return "ﾘｭﾘｲﾙ・ﾘｧﾙ・｣ﾙ・畏ｧﾙ・;
                 }
                 return str;
             case -348196865:
                 if (str.equals("roughnessFactor")) {
-                    return "خشونة";
+                    return "ﾘｮﾘｴﾙ異・ｩ";
                 }
                 return str;
             case -40300674:
                 if (str.equals("rotation")) {
-                    return "الدوران";
+                    return "ﾘｧﾙ・ｯﾙ畏ｱﾘｧﾙ・;
                 }
                 return str;
             case 109250890:
                 if (str.equals("scale")) {
-                    return "تفاصيل السطح (خريطة عادية)";
+                    return "ﾘｪﾙ・ｧﾘｵﾙ館・ﾘｧﾙ・ｳﾘｷﾘｭ (ﾘｮﾘｱﾙ韓ｷﾘｩ ﾘｹﾘｧﾘｯﾙ韓ｩ)";
                 }
                 return str;
             case 256281323:
                 if (str.equals("alphaCutoff")) {
-                    return "حد القص";
+                    return "ﾘｭﾘｯ ﾘｧﾙ・ぺｵ";
                 }
                 return str;
             case 400597944:
                 if (str.equals("emissiveStrength")) {
-                    return "قوة التوهج";
+                    return "ﾙほ畏ｩ ﾘｧﾙ・ｪﾙ異・ｬ";
                 }
                 return str;
             case 499324979:
                 if (str.equals("intensity")) {
-                    return "السطوع";
+                    return "ﾘｧﾙ・ｳﾘｷﾙ畏ｹ";
                 }
                 return str;
             case 833029885:
                 if (str.equals("toonSpecular")) {
-                    return "قوة اللمعان";
+                    return "ﾙほ畏ｩ ﾘｧﾙ・・・ｹﾘｧﾙ・;
                 }
                 return str;
             case 1434376270:
                 if (str.equals("metallicFactor")) {
-                    return "معدني";
+                    return "ﾙ・ｹﾘｯﾙ・・;
                 }
                 return str;
             case 1791316033:
                 if (str.equals("strength")) {
-                    return "ظلال الطيّات (انسداد)";
+                    return "ﾘｸﾙ・ｧﾙ・ﾘｧﾙ・ｷﾙ館滞ｧﾘｪ (ﾘｧﾙ・ｳﾘｯﾘｧﾘｯ)";
                 }
                 return str;
             default:
@@ -8144,7 +8144,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mIcXH(int i, int i2) {
-        return lwH0w.AAWjF6fH("الدخل ", i, " · الخرج ", i2);
+        return lwH0w.AAWjF6fH("ﾘｧﾙ・ｯﾘｮﾙ・", i, " ﾂｷ ﾘｧﾙ・ｮﾘｱﾘｬ ", i2);
     }
 
     @Override // core.clnTCv2M
@@ -8164,7 +8164,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mN2S8r5E8(String str) {
-        return H6OWkXZ5h.VqSO4Lt("تم حفظ “", str, "” في الإعدادات المسبقة");
+        return H6OWkXZ5h.VqSO4Lt("ﾘｪﾙ・ﾘｭﾙ・ｸ 窶・, str, "窶・ﾙ・・ﾘｧﾙ・･ﾘｹﾘｯﾘｧﾘｯﾘｧﾘｪ ﾘｧﾙ・・ｳﾘｨﾙぺｩ");
     }
 
     @Override // core.clnTCv2M
@@ -8179,7 +8179,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mQcgmB(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("مسطح", "مستدير").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("ﾙ・ｳﾘｷﾘｭ", "ﾙ・ｳﾘｪﾘｯﾙ韓ｱ").get(i);
     }
 
     @Override // core.clnTCv2M
@@ -8227,7 +8227,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mdb6d(String str) {
-        return x81uH1X.ETXmI(str, "لا تأثيرات تطابق «", str, "»");
+        return x81uH1X.ETXmI(str, "ﾙ・ｧ ﾘｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ ﾘｪﾘｷﾘｧﾘｨﾙ・ﾂｫ", str, "ﾂｻ");
     }
 
     @Override // core.clnTCv2M
@@ -8247,7 +8247,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mkerS(long j) {
-        return "طُلبت " + j + " نسخة — تُرسم أول 1024 فقط";
+        return "ﾘｷﾙ詔・ｨﾘｪ " + j + " ﾙ・ｳﾘｮﾘｩ 窶・ﾘｪﾙ証ｱﾘｳﾙ・ﾘ｣ﾙ異・1024 ﾙ・ぺｷ";
     }
 
     @Override // core.clnTCv2M
@@ -8279,7 +8279,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mtpd5pOCx(int i) {
-        return lwH0w.ADIKda(i, "تم تجاهل ", " قناع متجه");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｪﾘｬﾘｧﾙ・・", " ﾙほ・ｧﾘｹ ﾙ・ｪﾘｬﾙ・);
     }
 
     @Override // core.clnTCv2M
@@ -8308,18 +8308,18 @@ public final class iKjF9NS implements clnTCv2M {
         int iHashCode = str.hashCode();
         if (iHashCode == 894099834) {
             if (str.equals("LIMITED")) {
-                return lwH0w.ADIKda(i, "تم تقليل تفاصيل النقش على هذا الجهاز (", " px).");
+                return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｪﾙほ・館・ﾘｪﾙ・ｧﾘｵﾙ館・ﾘｧﾙ・・ぺｴ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ (", " px).");
             }
             return null;
         }
         if (iHashCode == 1054633244) {
             if (str.equals("LOADING")) {
-                return "جارٍ إنشاء النقش…";
+                return "ﾘｬﾘｧﾘｱﾙ・ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾘｧﾙ・・ぺｴ窶ｦ";
             }
             return null;
         }
         if (iHashCode == 2066319421 && str.equals("FAILED")) {
-            return "تعذّر إنشاء النقش من هذه الصورة.";
+            return "ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘ･ﾙ・ｴﾘｧﾘ｡ ﾘｧﾙ・・ぺｴ ﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｵﾙ畏ｱﾘｩ.";
         }
         return null;
     }
@@ -8351,7 +8351,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nCVPlxav(int i) {
-        return lwH0w.ADIKda(i, "تم تخطي ", " طبقة: لا يدخل المشهد إلا كائنات 3D والإضاءات والكائنات الفارغة");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｪﾘｮﾘｷﾙ・", " ﾘｷﾘｨﾙぺｩ: ﾙ・ｧ ﾙ韓ｯﾘｮﾙ・ﾘｧﾙ・・ｴﾙ・ｯ ﾘ･ﾙ・ｧ ﾙ・ｧﾘｦﾙ・ｧﾘｪ 3D ﾙ畏ｧﾙ・･ﾘｶﾘｧﾘ｡ﾘｧﾘｪ ﾙ畏ｧﾙ・・ｧﾘｦﾙ・ｧﾘｪ ﾘｧﾙ・・ｧﾘｱﾘｺﾘｩ");
     }
 
     @Override // core.clnTCv2M
@@ -8403,7 +8403,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String nZGTs(String str) {
         str.getClass();
-        return "تبدأ الطبقة المقطع عند ".concat(str);
+        return "ﾘｪﾘｨﾘｯﾘ｣ ﾘｧﾙ・ｷﾘｨﾙぺｩ ﾘｧﾙ・・ぺｷﾘｹ ﾘｹﾙ・ｯ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -8444,7 +8444,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nlqKlak(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("النموذج", "الهيكل", "الحركة").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("ﾘｧﾙ・・・畏ｰﾘｬ", "ﾘｧﾙ・・館・・, "ﾘｧﾙ・ｭﾘｱﾙ・ｩ").get(i);
     }
 
     @Override // core.clnTCv2M
@@ -8481,7 +8481,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ntTgPntK(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " د");
+        return v9PYFr2V.pCMOplmOO(j, " ﾘｯ");
     }
 
     @Override // core.clnTCv2M
@@ -8491,7 +8491,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String nwJRr(int i) {
-        return lwH0w.ADIKda(i, "تم تخطي ", " طبقة: إنها موجودة بالفعل في مشهد");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｪﾘｮﾘｷﾙ・", " ﾘｷﾘｨﾙぺｩ: ﾘ･ﾙ・・ｧ ﾙ・畏ｬﾙ畏ｯﾘｩ ﾘｨﾘｧﾙ・・ｹﾙ・ﾙ・・ﾙ・ｴﾙ・ｯ");
     }
 
     @Override // core.clnTCv2M
@@ -8518,7 +8518,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String o0VMb(int i) {
-        return i == 1 ? "إطار مرسوم واحد" : lwH0w.pCMOplmOO(i, "إطارات مرسومة: ");
+        return i == 1 ? "ﾘ･ﾘｷﾘｧﾘｱ ﾙ・ｱﾘｳﾙ異・ﾙ畏ｧﾘｭﾘｯ" : lwH0w.pCMOplmOO(i, "ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾙ・ｱﾘｳﾙ異・ｩ: ");
     }
 
     @Override // core.clnTCv2M
@@ -8556,7 +8556,7 @@ public final class iKjF9NS implements clnTCv2M {
     public final String oBrRiE0vj(String str) {
         str.getClass();
         this.f6rOkeW.getClass();
-        return "Mirror shapes · ".concat(str);
+        return "Mirror shapes ﾂｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -8572,7 +8572,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String oLK0r(String str, String str2) {
-        StringBuilder sbVqSO4Lt = v9PYFr2V.VqSO4Lt(str, str2, "أدخل قيمة من ", str, " إلى ");
+        StringBuilder sbVqSO4Lt = v9PYFr2V.VqSO4Lt(str, str2, "ﾘ｣ﾘｯﾘｮﾙ・ﾙほ館・ｩ ﾙ・・", str, " ﾘ･ﾙ・・");
         sbVqSO4Lt.append(str2);
         return sbVqSO4Lt.toString();
     }
@@ -8620,8 +8620,8 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String oeUUG(int i) {
-        Object obj = "المدى";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("المدى", "ربط جزء", "فرشاة");
+        Object obj = "ﾘｧﾙ・・ｯﾙ・;
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("ﾘｧﾙ・・ｯﾙ・, "ﾘｱﾘｨﾘｷ ﾘｬﾘｲﾘ｡", "ﾙ・ｱﾘｴﾘｧﾘｩ");
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -8630,7 +8630,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String of1LO(String str) {
-        return H6OWkXZ5h.VqSO4Lt("لا يحتوي ", str, " على شيء تقبله هذه الطبقات");
+        return H6OWkXZ5h.VqSO4Lt("ﾙ・ｧ ﾙ韓ｭﾘｪﾙ異・", str, " ﾘｹﾙ・・ﾘｴﾙ韓｡ ﾘｪﾙぺｨﾙ・・ﾙ・ｰﾙ・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ");
     }
 
     @Override // core.clnTCv2M
@@ -8682,9 +8682,9 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String op5Ry(int i, String str) {
         if (i == 0) {
-            return "لا وسائط في هذا المشروع · ".concat(str);
+            return "ﾙ・ｧ ﾙ畏ｳﾘｧﾘｦﾘｷ ﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｴﾘｱﾙ畏ｹ ﾂｷ ".concat(str);
         }
-        return (i == 1 ? "ملف وسائط" : "ملفات وسائط") + ": " + i + " · " + str;
+        return (i == 1 ? "ﾙ・・・ﾙ畏ｳﾘｧﾘｦﾘｷ" : "ﾙ・・・ｧﾘｪ ﾙ畏ｳﾘｧﾘｦﾘｷ") + ": " + i + " ﾂｷ " + str;
     }
 
     @Override // core.clnTCv2M
@@ -8708,10 +8708,10 @@ public final class iKjF9NS implements clnTCv2M {
         str.getClass();
         str2.getClass();
         str3.getClass();
-        StringBuilder sb = new StringBuilder("يأتي وهج العدسة من أضواء ");
+        StringBuilder sb = new StringBuilder("ﾙ韓｣ﾘｪﾙ・ﾙ異・ｬ ﾘｧﾙ・ｹﾘｯﾘｳﾘｩ ﾙ・・ﾘ｣ﾘｶﾙ畏ｧﾘ｡ ");
         sb.append(str);
-        x81uH1X.O6GpiiET(sb, " و", str2, " الظاهرة على الشاشة (وضوء ", str3);
-        sb.append(" فقط عندما يسطع نحو الكاميرا). الأجسام أمام الضوء تُخفت وهجه.");
+        x81uH1X.O6GpiiET(sb, " ﾙ・, str2, " ﾘｧﾙ・ｸﾘｧﾙ・ｱﾘｩ ﾘｹﾙ・・ﾘｧﾙ・ｴﾘｧﾘｴﾘｩ (ﾙ畏ｶﾙ畏｡ ", str3);
+        sb.append(" ﾙ・ぺｷ ﾘｹﾙ・ｯﾙ・ｧ ﾙ韓ｳﾘｷﾘｹ ﾙ・ｭﾙ・ﾘｧﾙ・・ｧﾙ・韓ｱﾘｧ). ﾘｧﾙ・｣ﾘｬﾘｳﾘｧﾙ・ﾘ｣ﾙ・ｧﾙ・ﾘｧﾙ・ｶﾙ畏｡ ﾘｪﾙ証ｮﾙ・ｪ ﾙ異・ｬﾙ・");
         return sb.toString();
     }
 
@@ -8747,7 +8747,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ozb27H(long j) {
-        return v9PYFr2V.pCMOplmOO(j, " ث");
+        return v9PYFr2V.pCMOplmOO(j, " ﾘｫ");
     }
 
     @Override // core.clnTCv2M
@@ -8807,7 +8807,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pEOZpdvmo(int i) {
-        return lwH0w.pCMOplmOO(i, "الطبقات المنسوخة: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ ﾘｧﾙ・・・ｳﾙ畏ｮﾘｩ: ");
     }
 
     @Override // core.clnTCv2M
@@ -8902,7 +8902,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String pyd8GKq(int i) {
-        return lwH0w.ADIKda(i, "جارٍ استيراد الملفات: ", "…");
+        return lwH0w.ADIKda(i, "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾘｧﾙ・・・・ｧﾘｪ: ", "窶ｦ");
     }
 
     @Override // core.clnTCv2M
@@ -8974,7 +8974,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qKXwb9(int i) {
-        return lwH0w.ADIKda(i, "إضافة إلى المكتبة (", ")");
+        return lwH0w.ADIKda(i, "ﾘ･ﾘｶﾘｧﾙ・ｩ ﾘ･ﾙ・・ﾘｧﾙ・・・ｪﾘｨﾘｩ (", ")");
     }
 
     @Override // core.clnTCv2M
@@ -8984,7 +8984,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qLct9R1Ik(int i) {
-        return lwH0w.ADIKda(i, "استبدال ", " إطارًا رئيسيًا على هذا المعامل؟");
+        return lwH0w.ADIKda(i, "ﾘｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・", " ﾘ･ﾘｷﾘｧﾘｱﾙ筋ｧ ﾘｱﾘｦﾙ韓ｳﾙ館筋ｧ ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｹﾘｧﾙ・・・);
     }
 
     @Override // core.clnTCv2M
@@ -9010,7 +9010,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qXVWGl(int i) {
-        return lwH0w.ADIKda(i, "لصق التأثيرات (", ")");
+        return lwH0w.ADIKda(i, "ﾙ・ｵﾙ・ﾘｧﾙ・ｪﾘ｣ﾘｫﾙ韓ｱﾘｧﾘｪ (", ")");
     }
 
     @Override // core.clnTCv2M
@@ -9031,13 +9031,13 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qb1PpZK(int i) {
-        return lwH0w.ADIKda(i, "يستغرق وقتًا أطول على هذا الهاتف، ويبقى الملف بمعدل ", " FPS.");
+        return lwH0w.ADIKda(i, "ﾙ韓ｳﾘｪﾘｺﾘｱﾙ・ﾙ異ぺｪﾙ筋ｧ ﾘ｣ﾘｷﾙ異・ﾘｹﾙ・・ﾙ・ｰﾘｧ ﾘｧﾙ・・ｧﾘｪﾙ・・ﾙ異韓ｨﾙほ・ﾘｧﾙ・・・・ﾘｨﾙ・ｹﾘｯﾙ・", " FPS.");
     }
 
     @Override // core.clnTCv2M
     public final String qbqfZ(String str) {
         str.getClass();
-        return "تم الإخراج من ".concat(str);
+        return "ﾘｪﾙ・ﾘｧﾙ・･ﾘｮﾘｱﾘｧﾘｬ ﾙ・・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -9195,7 +9195,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String rV82kHB3(int i) {
-        return v9PYFr2V.HFMOOd6dn(i, " أضلاع");
+        return v9PYFr2V.HFMOOd6dn(i, " ﾘ｣ﾘｶﾙ・ｧﾘｹ");
     }
 
     @Override // core.clnTCv2M
@@ -9226,7 +9226,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String rhcemTaC(int i) {
-        return lwH0w.ADIKda(i, "يصل 3 أضواء كحد أقصى إلى كائن واحد؛ الأضواء المتجاهلة (الأدنى في المخطط الزمني): ", ".");
+        return lwH0w.ADIKda(i, "ﾙ韓ｵﾙ・3 ﾘ｣ﾘｶﾙ畏ｧﾘ｡ ﾙ・ｭﾘｯ ﾘ｣ﾙぺｵﾙ・ﾘ･ﾙ・・ﾙ・ｧﾘｦﾙ・ﾙ畏ｧﾘｭﾘｯﾘ・ﾘｧﾙ・｣ﾘｶﾙ畏ｧﾘ｡ ﾘｧﾙ・・ｪﾘｬﾘｧﾙ・・ｩ (ﾘｧﾙ・｣ﾘｯﾙ・・ﾙ・・ﾘｧﾙ・・ｮﾘｷﾘｷ ﾘｧﾙ・ｲﾙ・・・: ", ".");
     }
 
     @Override // core.clnTCv2M
@@ -9253,7 +9253,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String rpGjxz(String str) {
         str.getClass();
-        return "تم تخطي ".concat(str);
+        return "ﾘｪﾙ・ﾘｪﾘｮﾘｷﾙ・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -9271,15 +9271,15 @@ public final class iKjF9NS implements clnTCv2M {
         str.getClass();
         switch (str.hashCode()) {
             case 2142494:
-                return !str.equals("EXIT") ? "" : "يصغر عند مؤشر التشغيل";
+                return !str.equals("EXIT") ? "" : "ﾙ韓ｵﾘｺﾘｱ ﾘｹﾙ・ｯ ﾙ・､ﾘｴﾘｱ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・;
             case 2551874:
-                return !str.equals("SPIN") ? "" : "دورة كاملة كل 3 ث";
+                return !str.equals("SPIN") ? "" : "ﾘｯﾙ畏ｱﾘｩ ﾙ・ｧﾙ・・ｩ ﾙ・・3 ﾘｫ";
             case 66129592:
-                return !str.equals("ENTER") ? "" : "يكبر عند مؤشر التشغيل";
+                return !str.equals("ENTER") ? "" : "ﾙ館・ｨﾘｱ ﾘｹﾙ・ｯ ﾙ・､ﾘｴﾘｱ ﾘｧﾙ・ｪﾘｴﾘｺﾙ館・;
             case 66988604:
-                return !str.equals("FLOAT") ? "" : "صعود وهبوط كل 2 ث";
+                return !str.equals("FLOAT") ? "" : "ﾘｵﾘｹﾙ畏ｯ ﾙ異・ｨﾙ畏ｷ ﾙ・・2 ﾘｫ";
             case 75466794:
-                return !str.equals("ORBIT") ? "" : "دوران بقطر 300 px كل 4 ث";
+                return !str.equals("ORBIT") ? "" : "ﾘｯﾙ畏ｱﾘｧﾙ・ﾘｨﾙぺｷﾘｱ 300 px ﾙ・・4 ﾘｫ";
             default:
                 return "";
         }
@@ -9297,12 +9297,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ruTIIP(int i, String str) {
-        return "تم الحل · الخطأ " + str + " px · النقاط: " + i;
+        return "ﾘｪﾙ・ﾘｧﾙ・ｭﾙ・ﾂｷ ﾘｧﾙ・ｮﾘｷﾘ｣ " + str + " px ﾂｷ ﾘｧﾙ・・ぺｧﾘｷ: " + i;
     }
 
     @Override // core.clnTCv2M
     public final String ruh9Zkc(int i) {
-        return lwH0w.ADIKda(i, "تم تخطي ", " (طبقات ضبط أو تعبئة أو فارغة)");
+        return lwH0w.ADIKda(i, "ﾘｪﾙ・ﾘｪﾘｮﾘｷﾙ・", " (ﾘｷﾘｨﾙぺｧﾘｪ ﾘｶﾘｨﾘｷ ﾘ｣ﾙ・ﾘｪﾘｹﾘｨﾘｦﾘｩ ﾘ｣ﾙ・ﾙ・ｧﾘｱﾘｺﾘｩ)");
     }
 
     @Override // core.clnTCv2M
@@ -9368,11 +9368,11 @@ public final class iKjF9NS implements clnTCv2M {
     public final String sMTcF(String str) {
         str.getClass();
         if (str.length() == 0) {
-            return "الدوران";
+            return "ﾘｧﾙ・ｯﾙ畏ｱﾘｧﾙ・;
         }
         String upperCase = str.toUpperCase(Locale.ROOT);
         upperCase.getClass();
-        return "دوران ".concat(upperCase);
+        return "ﾘｯﾙ畏ｱﾘｧﾙ・".concat(upperCase);
     }
 
     @Override // core.clnTCv2M
@@ -9388,7 +9388,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String sUIDbO(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("يسار", "وسط", "يمين").get(i);
+        return (String) oq9Xze3p.w1oFEcp8("ﾙ韓ｳﾘｧﾘｱ", "ﾙ畏ｳﾘｷ", "ﾙ館・館・).get(i);
     }
 
     @Override // core.clnTCv2M
@@ -9678,9 +9678,9 @@ public final class iKjF9NS implements clnTCv2M {
         str.getClass();
         StringBuilder sb = new StringBuilder();
         sb.append(str);
-        sb.append(" للنموذج: ");
+        sb.append(" ﾙ・・・・畏ｰﾘｬ: ");
         sb.append(j);
-        return v9PYFr2V.wZgCypW(sb, "؛ حد هذا الجهاز: ", j2, ".");
+        return v9PYFr2V.wZgCypW(sb, "ﾘ・ﾘｭﾘｯ ﾙ・ｰﾘｧ ﾘｧﾙ・ｬﾙ・ｧﾘｲ: ", j2, ".");
     }
 
     @Override // core.clnTCv2M
@@ -9700,7 +9700,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ubMtR(int i) {
-        return lwH0w.ADIKda(i, "تعذّرت قراءة أنماط ", " طبقة");
+        return lwH0w.ADIKda(i, "ﾘｪﾘｹﾘｰﾙ滞ｱﾘｪ ﾙぺｱﾘｧﾘ｡ﾘｩ ﾘ｣ﾙ・・ｧﾘｷ ", " ﾘｷﾘｨﾙぺｩ");
     }
 
     @Override // core.clnTCv2M
@@ -9715,7 +9715,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String uheUhko(int i) {
-        return x81uH1X.QVd7WzeM(i == 1 ? "ملف وسائط غير مضمّن" : "ملفات وسائط غير مضمّنة", ": ", i, ". استخدم «استبدال الوسائط» على تلك الطبقات.");
+        return x81uH1X.QVd7WzeM(i == 1 ? "ﾙ・・・ﾙ畏ｳﾘｧﾘｦﾘｷ ﾘｺﾙ韓ｱ ﾙ・ｶﾙ・胎・ : "ﾙ・・・ｧﾘｪ ﾙ畏ｳﾘｧﾘｦﾘｷ ﾘｺﾙ韓ｱ ﾙ・ｶﾙ・胎・ｩ", ": ", i, ". ﾘｧﾘｳﾘｪﾘｮﾘｯﾙ・ﾂｫﾘｧﾘｳﾘｪﾘｨﾘｯﾘｧﾙ・ﾘｧﾙ・畏ｳﾘｧﾘｦﾘｷﾂｻ ﾘｹﾙ・・ﾘｪﾙ・・ﾘｧﾙ・ｷﾘｨﾙぺｧﾘｪ.");
     }
 
     @Override // core.clnTCv2M
@@ -9746,7 +9746,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String uwu3zPk3(int i, String str) {
         str.getClass();
-        return H6OWkXZ5h.rj2oTU("تم نسخ ", W2CfFaub(i), " من ", str);
+        return H6OWkXZ5h.rj2oTU("ﾘｪﾙ・ﾙ・ｳﾘｮ ", W2CfFaub(i), " ﾙ・・", str);
     }
 
     @Override // core.clnTCv2M
@@ -9768,37 +9768,37 @@ public final class iKjF9NS implements clnTCv2M {
     public final String v2bbm(String str) {
         switch (str) {
             case "floor.blur":
-                return "ضبابية الانعكاس";
+                return "ﾘｶﾘｨﾘｧﾘｨﾙ韓ｩ ﾘｧﾙ・ｧﾙ・ｹﾙ・ｧﾘｳ";
             case "floor.fade":
-                return "تلاشي الانعكاس";
+                return "ﾘｪﾙ・ｧﾘｴﾙ・ﾘｧﾙ・ｧﾙ・ｹﾙ・ｧﾘｳ";
             case "floor.size":
-                return "الحجم";
+                return "ﾘｧﾙ・ｭﾘｬﾙ・;
             case "flare.intensity":
-                return "الشدة";
+                return "ﾘｧﾙ・ｴﾘｯﾘｩ";
             case "fog.start":
-                return "البداية";
+                return "ﾘｧﾙ・ｨﾘｯﾘｧﾙ韓ｩ";
             case "floor.y":
-                return "الارتفاع";
+                return "ﾘｧﾙ・ｧﾘｱﾘｪﾙ・ｧﾘｹ";
             case "fog.end":
-                return "النهاية";
+                return "ﾘｧﾙ・・・ｧﾙ韓ｩ";
             case "bloom.intensity":
-                return "الشدة";
+                return "ﾘｧﾙ・ｴﾘｯﾘｩ";
             case "floor.reflectivity":
-                return "الانعكاس";
+                return "ﾘｧﾙ・ｧﾙ・ｹﾙ・ｧﾘｳ";
             case "fog.density":
-                return "الكثافة";
+                return "ﾘｧﾙ・・ｫﾘｧﾙ・ｩ";
             case "floor.opacity":
-                return "العتامة";
+                return "ﾘｧﾙ・ｹﾘｪﾘｧﾙ・ｩ";
             case "flare.streaks":
-                return "خطوط النجمة";
+                return "ﾘｮﾘｷﾙ畏ｷ ﾘｧﾙ・・ｬﾙ・ｩ";
             case "bloom.threshold":
-                return "العتبة";
+                return "ﾘｧﾙ・ｹﾘｪﾘｨﾘｩ";
             case "flare.haze":
-                return "الهالة";
+                return "ﾘｧﾙ・・ｧﾙ・ｩ";
             case "flare.size":
-                return "الحجم";
+                return "ﾘｧﾙ・ｭﾘｬﾙ・;
             case "bloom.radius":
-                return "نصف القطر";
+                return "ﾙ・ｵﾙ・ﾘｧﾙ・ぺｷﾘｱ";
             default:
                 return str;
         }
@@ -9806,7 +9806,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String v3ytl(String str) {
-        return "إزالة ".concat(str);
+        return "ﾘ･ﾘｲﾘｧﾙ・ｩ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -9856,7 +9856,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vQQJd5K(int i) {
-        return lwH0w.ADIKda(i, "جارٍ العمل… ", "%");
+        return lwH0w.ADIKda(i, "ﾘｬﾘｧﾘｱﾙ・ﾘｧﾙ・ｹﾙ・・ｦ ", "%");
     }
 
     @Override // core.clnTCv2M
@@ -9867,7 +9867,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vUB1r(String str) {
-        return x81uH1X.ETXmI(str, "سيستخدم المشفّر ", str, " Mbps.");
+        return x81uH1X.ETXmI(str, "ﾘｳﾙ韓ｳﾘｪﾘｮﾘｯﾙ・ﾘｧﾙ・・ｴﾙ・滞ｱ ", str, " Mbps.");
     }
 
     @Override // core.clnTCv2M
@@ -9903,7 +9903,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String vhatE(String str, String str2) {
-        return x81uH1X.yzolvGg(str, "إلى ", str, " عند ", str2);
+        return x81uH1X.yzolvGg(str, "ﾘ･ﾙ・・", str, " ﾘｹﾙ・ｯ ", str2);
     }
 
     @Override // core.clnTCv2M
@@ -9957,8 +9957,8 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String w1oFEcp8(int i, String str) {
-        String strK9OlLG = H6OWkXZ5h.K9OlLG(i == 1 ? "مشروع" : "مشاريع", ": ", i);
-        return str == null ? strK9OlLG : cJndfciT.VqSO4Lt(strK9OlLG, " · ", str, " على الجهاز");
+        String strK9OlLG = H6OWkXZ5h.K9OlLG(i == 1 ? "ﾙ・ｴﾘｱﾙ畏ｹ" : "ﾙ・ｴﾘｧﾘｱﾙ韓ｹ", ": ", i);
+        return str == null ? strK9OlLG : cJndfciT.VqSO4Lt(strK9OlLG, " ﾂｷ ", str, " ﾘｹﾙ・・ﾘｧﾙ・ｬﾙ・ｧﾘｲ");
     }
 
     @Override // core.clnTCv2M
@@ -9978,7 +9978,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wDcZsq(int i, int i2) {
-        return lwH0w.AAWjF6fH("تعذّر استيراد ملفات: ", i, " من ", i2);
+        return lwH0w.AAWjF6fH("ﾘｪﾘｹﾘｰﾙ滞ｱ ﾘｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾙ・・・ｧﾘｪ: ", i, " ﾙ・・", i2);
     }
 
     @Override // core.clnTCv2M
@@ -10023,7 +10023,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wReBNmU(int i) {
-        return lwH0w.pCMOplmOO(i, "نمطي ");
+        return lwH0w.pCMOplmOO(i, "ﾙ・・ｷﾙ・");
     }
 
     @Override // core.clnTCv2M
@@ -10038,7 +10038,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wbZUL(int i) {
-        return lwH0w.ADIKda(i, "مشاركة (", ")");
+        return lwH0w.ADIKda(i, "ﾙ・ｴﾘｧﾘｱﾙ・ｩ (", ")");
     }
 
     @Override // core.clnTCv2M
@@ -10053,7 +10053,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String wcf87(String str) {
-        return H6OWkXZ5h.VqSO4Lt("حُفظت الصورة في المعرض (Pictures/Keyflow) بدقة ", str, ".");
+        return H6OWkXZ5h.VqSO4Lt("ﾘｭﾙ詔・ｸﾘｪ ﾘｧﾙ・ｵﾙ畏ｱﾘｩ ﾙ・・ﾘｧﾙ・・ｹﾘｱﾘｶ (Pictures/Tsuki) ﾘｨﾘｯﾙぺｩ ", str, ".");
     }
 
     @Override // core.clnTCv2M
@@ -10132,7 +10132,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String x1kkxOVU(String str) {
-        return H6OWkXZ5h.VqSO4Lt("حذف \"", str, "\"؟");
+        return H6OWkXZ5h.VqSO4Lt("ﾘｭﾘｰﾙ・\"", str, "\"ﾘ・);
     }
 
     @Override // core.clnTCv2M
@@ -10215,7 +10215,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String xNkxVAt(int i) {
-        return lwH0w.ADIKda(i, "جارٍ عرض إطارات الفيديو (", "%)...");
+        return lwH0w.ADIKda(i, "ﾘｬﾘｧﾘｱﾙ・ﾘｹﾘｱﾘｶ ﾘ･ﾘｷﾘｧﾘｱﾘｧﾘｪ ﾘｧﾙ・・韓ｯﾙ館・(", "%)...");
     }
 
     @Override // core.clnTCv2M
@@ -10322,7 +10322,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String xsHoDzb(String str) {
-        return x81uH1X.ETXmI(str, "تم الاستيراد باسم «", str, "»");
+        return x81uH1X.ETXmI(str, "ﾘｪﾙ・ﾘｧﾙ・ｧﾘｳﾘｪﾙ韓ｱﾘｧﾘｯ ﾘｨﾘｧﾘｳﾙ・ﾂｫ", str, "ﾂｻ");
     }
 
     @Override // core.clnTCv2M
@@ -10443,7 +10443,7 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String yQ9WjVhx(int i, String str) {
         str.getClass();
-        return "نسخ كل " + str + " (" + i + ")";
+        return "ﾙ・ｳﾘｮ ﾙ・・" + str + " (" + i + ")";
     }
 
     @Override // core.clnTCv2M
@@ -10460,9 +10460,9 @@ public final class iKjF9NS implements clnTCv2M {
     public final String ySrvX(int i, String str) {
         str.getClass();
         if (i == 1) {
-            return "تم لصق خاصية واحدة على ".concat(str);
+            return "ﾘｪﾙ・ﾙ・ｵﾙ・ﾘｮﾘｧﾘｵﾙ韓ｩ ﾙ畏ｧﾘｭﾘｯﾘｩ ﾘｹﾙ・・".concat(str);
         }
-        return "تم لصق الخصائص (" + i + ") على " + str;
+        return "ﾘｪﾙ・ﾙ・ｵﾙ・ﾘｧﾙ・ｮﾘｵﾘｧﾘｦﾘｵ (" + i + ") ﾘｹﾙ・・" + str;
     }
 
     @Override // core.clnTCv2M
@@ -10601,11 +10601,11 @@ public final class iKjF9NS implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String zIrTe(int i, String str, String str2) {
         str2.getClass();
-        StringBuilder sb = new StringBuilder("مجاني لمدة ");
+        StringBuilder sb = new StringBuilder("ﾙ・ｬﾘｧﾙ・・ﾙ・・ｯﾘｩ ");
         sb.append(i);
-        sb.append(" يوم، ثم ");
+        sb.append(" ﾙ館異・・ﾘｫﾙ・");
         sb.append(str);
-        return lwH0w.LyrUgTu(" لكل ", str2, ". يتجدد تلقائيًا حتى يُلغى. يمكنك الإلغاء في أي وقت من Google Play.", sb);
+        return lwH0w.LyrUgTu(" ﾙ・・・", str2, ". ﾙ韓ｪﾘｬﾘｯﾘｯ ﾘｪﾙ・ぺｧﾘｦﾙ館筋ｧ ﾘｭﾘｪﾙ・ﾙ館詔・ｺﾙ・ ﾙ館・・・・ﾘｧﾙ・･ﾙ・ｺﾘｧﾘ｡ ﾙ・・ﾘ｣ﾙ・ﾙ異ぺｪ ﾙ・・Google Play.", sb);
     }
 
     @Override // core.clnTCv2M
@@ -10631,12 +10631,12 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String zPZfl(String str, String str2) {
-        return x81uH1X.yzolvGg(str2, "تم تطبيق ", str, " على ", str2);
+        return x81uH1X.yzolvGg(str2, "ﾘｪﾙ・ﾘｪﾘｷﾘｨﾙ館・", str, " ﾘｹﾙ・・", str2);
     }
 
     @Override // core.clnTCv2M
     public final String zPZt4ZDH(String str) {
-        return "تم الحفظ في ".concat(str);
+        return "ﾘｪﾙ・ﾘｧﾙ・ｭﾙ・ｸ ﾙ・・".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -10672,7 +10672,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String zh5wx(int i) {
-        return lwH0w.pCMOplmOO(i, "المستبدلة: ");
+        return lwH0w.pCMOplmOO(i, "ﾘｧﾙ・・ｳﾘｪﾘｨﾘｯﾙ・ｩ: ");
     }
 
     @Override // core.clnTCv2M
@@ -10692,8 +10692,8 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String znGojyAQ(int i) {
-        Object obj = "متوازٍ";
-        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("متوازٍ", "نقطي", "مسلّط", "محيطي");
+        Object obj = "ﾙ・ｪﾙ畏ｧﾘｲﾙ・;
+        List listW1oFEcp8 = oq9Xze3p.w1oFEcp8("ﾙ・ｪﾙ畏ｧﾘｲﾙ・, "ﾙ・ぺｷﾙ・, "ﾙ・ｳﾙ・滞ｷ", "ﾙ・ｭﾙ韓ｷﾙ・);
         if (i >= 0 && i < listW1oFEcp8.size()) {
             obj = listW1oFEcp8.get(i);
         }
@@ -10751,3 +10751,4 @@ public final class iKjF9NS implements clnTCv2M {
         return DQzGl;
     }
 }
+

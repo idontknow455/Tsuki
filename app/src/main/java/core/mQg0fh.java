@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -19,7 +19,7 @@ public final /* synthetic */ class mQg0fh extends igZqu implements dLG4I {
     public final /* synthetic */ Map wG8XtF;
 
     public mQg0fh(List list, Map map, Map map2, LinkedHashMap linkedHashMap, xIoW1C xiow1c, ixiNe ixine, List list2, boolean z, jAL4kp1Rj jal4kp1rj, long j, long j2, Map map3) {
-        super(1, VVuLd.class, "layerAnchorOnCanvas", "EditorCanvas_dmKeXIk$layerAnchorOnCanvas(Ljava/util/List;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;Lcom/angkin/keyflow/model/Composition;Lcom/angkin/keyflow/gl/GlUtil$Camera3D;Ljava/util/List;ZLjava/util/Map;JJLjava/util/Map;Ljava/lang/String;)Landroidx/compose/ui/geometry/Offset;", 0);
+        super(1, VVuLd.class, "layerAnchorOnCanvas", "EditorCanvas_dmKeXIk$layerAnchorOnCanvas(Ljava/util/List;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;Lcom/tsuki/tsuki/model/Composition;Lcom/tsuki/tsuki/gl/GlUtil$Camera3D;Ljava/util/List;ZLjava/util/Map;JJLjava/util/Map;Ljava/lang/String;)Landroidx/compose/ui/geometry/Offset;", 0);
         this.VqSO4Lt = list;
         this.qLct9R1Ik = map;
         this.rj2oTU = map2;
@@ -41,3 +41,4 @@ public final /* synthetic */ class mQg0fh extends igZqu implements dLG4I {
         return kpF3wsvz.VqSO4Lt(this.nccOKIk2y, this.efpUr, this.O6GpiiET, this.v1apS, this.u7AVZt5, str, this.rGxYDgGQl, this.VqSO4Lt, this.LjzdkTaiR, this.qLct9R1Ik, this.rj2oTU, this.wG8XtF, this.kYyJL6z);
     }
 }
+

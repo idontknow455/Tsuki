@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -170,7 +170,7 @@ public final /* synthetic */ class LOUczobE implements dLG4I {
                 context.getClass();
                 str5.getClass();
                 List listLjzdkTaiR = xc1.LjzdkTaiR(str5);
-                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "keyflow_recent_effects").AAWjF6fH).getString("ids", null);
+                String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "tsuki_recent_effects").AAWjF6fH).getString("ids", null);
                 if (string == null) {
                     string = "";
                 }
@@ -191,7 +191,7 @@ public final /* synthetic */ class LOUczobE implements dLG4I {
                         arrayList2.add(obj8);
                     }
                 }
-                merbN6e.udFZ2CUi(context, "keyflow_recent_effects").wZgCypW("ids", BVWVeKmIb.RB9Whqf(BVWVeKmIb.tDwmhV29(BVWVeKmIb.UwABhz(arrayList2, listLjzdkTaiR), 12), ",", null, null, null, 62));
+                merbN6e.udFZ2CUi(context, "tsuki_recent_effects").wZgCypW("ids", BVWVeKmIb.RB9Whqf(BVWVeKmIb.tDwmhV29(BVWVeKmIb.UwABhz(arrayList2, listLjzdkTaiR), 12), ",", null, null, null, 62));
                 dlg4i.invoke(str5);
                 return RHta768t.f6rOkeW;
             case 9:
@@ -634,7 +634,7 @@ public final /* synthetic */ class LOUczobE implements dLG4I {
                 boolean zBooleanValue2 = ((Boolean) obj).booleanValue();
                 v7NJtcpjE.UgSSdblux(zBooleanValue2);
                 context4.getClass();
-                merbN6e.udFZ2CUi(context4, "keyflow_settings").wZgCypW("canvas_pinch_zoom", zBooleanValue2 ? "1" : "0");
+                merbN6e.udFZ2CUi(context4, "tsuki_settings").wZgCypW("canvas_pinch_zoom", zBooleanValue2 ? "1" : "0");
                 return RHta768t.f6rOkeW;
             case 20:
                 rDGEZzxE rdgezzxe = (rDGEZzxE) this.AAWjF6fH;
@@ -762,3 +762,4 @@ public final /* synthetic */ class LOUczobE implements dLG4I {
         }
     }
 }
+

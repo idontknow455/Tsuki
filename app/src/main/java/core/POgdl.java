@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 import android.content.Context;
 import java.util.ArrayList;
@@ -17,7 +17,7 @@ public final /* synthetic */ class POgdl extends igZqu implements HZG6iE9 {
     public final /* synthetic */ LeA3oG rj2oTU;
 
     public POgdl(ku1nCC8J ku1ncc8j, BiWD0 biWD0, LeA3oG leA3oG, Context context, clnTCv2M clntcv2m) {
-        super(2, VVuLd.class, "copyLaneKeyframes", "EditorScreenContent$copyLaneKeyframes(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/angkin/keyflow/engine/KeyframeStore;Lcom/angkin/keyflow/engine/EffectStore;Landroid/content/Context;Lcom/angkin/keyflow/i18n/Strings;Ljava/lang/String;Ljava/util/List;)V", 0);
+        super(2, VVuLd.class, "copyLaneKeyframes", "EditorScreenContent$copyLaneKeyframes(Landroidx/compose/runtime/snapshots/SnapshotStateList;Lcom/tsuki/tsuki/engine/KeyframeStore;Lcom/tsuki/tsuki/engine/EffectStore;Landroid/content/Context;Lcom/tsuki/tsuki/i18n/Strings;Ljava/lang/String;Ljava/util/List;)V", 0);
         this.VqSO4Lt = ku1ncc8j;
         this.qLct9R1Ik = biWD0;
         this.rj2oTU = leA3oG;
@@ -216,3 +216,4 @@ public final /* synthetic */ class POgdl extends igZqu implements HZG6iE9 {
         return RHta768t.f6rOkeW;
     }
 }
+

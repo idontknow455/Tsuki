@@ -1,11 +1,11 @@
-package core;
+﻿package core;
 
 import android.graphics.Bitmap;
 import java.io.ByteArrayOutputStream;
 import java.nio.ByteBuffer;
 
 public final /* synthetic */ class DiI5B extends igZqu implements dLG4I {
-    public static final DiI5B VqSO4Lt = new DiI5B(1, q6Jrxn.class, "encodeModelPng", "encodeModelPng(Lcom/angkin/keyflow/model3d/DecodedModelImage;)[B", 1);
+    public static final DiI5B VqSO4Lt = new DiI5B(1, q6Jrxn.class, "encodeModelPng", "encodeModelPng(Lcom/tsuki/tsuki/model3d/DecodedModelImage;)[B", 1);
 
     @Override // core.dLG4I
     public final Object invoke(Object obj) {
@@ -30,3 +30,4 @@ public final /* synthetic */ class DiI5B extends igZqu implements dLG4I {
         }
     }
 }
+

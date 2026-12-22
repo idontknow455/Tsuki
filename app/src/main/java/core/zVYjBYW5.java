@@ -1,4 +1,4 @@
-package core;
+﻿package core;
 
 public final /* synthetic */ class zVYjBYW5 extends igZqu implements HZG6iE9 {
     public final /* synthetic */ aM3NVof VqSO4Lt;
@@ -6,7 +6,7 @@ public final /* synthetic */ class zVYjBYW5 extends igZqu implements HZG6iE9 {
     public final /* synthetic */ OJUnVTXYQ rj2oTU;
 
     public zVYjBYW5(aM3NVof am3nvof, float f, OJUnVTXYQ oJUnVTXYQ) {
-        super(2, VVuLd.class, "planeBasis", "SceneEditLayer_S34taXM$planeBasis(Lcom/angkin/keyflow/ui/screens/editor/scene/SceneEditCanvas;FLcom/angkin/keyflow/ui/screens/editor/scene/SceneEditScene;Lcom/angkin/keyflow/ui/screens/editor/scene/SceneGizmoNow;Lcom/angkin/keyflow/ui/screens/editor/scene/SceneEditProjector;)Lkotlin/Triple;", 0);
+        super(2, VVuLd.class, "planeBasis", "SceneEditLayer_S34taXM$planeBasis(Lcom/tsuki/tsuki/ui/screens/editor/scene/SceneEditCanvas;FLcom/tsuki/tsuki/ui/screens/editor/scene/SceneEditScene;Lcom/tsuki/tsuki/ui/screens/editor/scene/SceneGizmoNow;Lcom/tsuki/tsuki/ui/screens/editor/scene/SceneEditProjector;)Lkotlin/Triple;", 0);
         this.VqSO4Lt = am3nvof;
         this.qLct9R1Ik = f;
         this.rj2oTU = oJUnVTXYQ;
@@ -46,3 +46,4 @@ public final /* synthetic */ class zVYjBYW5 extends igZqu implements HZG6iE9 {
         return new ghIqyIBc(p8co9j2, p8co9j3, Float.valueOf(100.0f / fL844Z));
     }
 }
+
