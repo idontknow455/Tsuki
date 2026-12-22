@@ -1,9 +1,9 @@
 package core;
 
 import android.media.AudioTrack;
-import android.media.AudioTrack$StreamEventCallback;
+import android.media.AudioTrack.StreamEventCallback;
 
-public final class k32 extends AudioTrack$StreamEventCallback {
+public final class k32 extends StreamEventCallback {
     public final /* synthetic */ M1A8Hm7 f6rOkeW;
 
     public k32(M1A8Hm7 m1A8Hm7) {

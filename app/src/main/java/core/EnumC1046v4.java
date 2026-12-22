@@ -22,34 +22,6 @@ public enum EnumC1046v4 {
     public static final C0421fu QVd7WzeM;
     public final int ADIKda;
 
-    EnumC1046v4 SERVICE_TIMEOUT;
-
-    EnumC1046v4 FEATURE_NOT_SUPPORTED;
-
-    EnumC1046v4 SERVICE_DISCONNECTED;
-
-    EnumC1046v4 OK;
-
-    EnumC1046v4 USER_CANCELED;
-
-    EnumC1046v4 SERVICE_UNAVAILABLE;
-
-    EnumC1046v4 BILLING_UNAVAILABLE;
-
-    EnumC1046v4 ITEM_UNAVAILABLE;
-
-    EnumC1046v4 DEVELOPER_ERROR;
-
-    EnumC1046v4 ERROR;
-
-    EnumC1046v4 ITEM_ALREADY_OWNED;
-
-    EnumC1046v4 ITEM_NOT_OWNED;
-
-    EnumC1046v4 EXPIRED_OFFER_TOKEN;
-
-    EnumC1046v4 NETWORK_ERROR;
-
     static {
         C1079w0 c1079w0 = new C1079w0((char) 0, 21);
         c1079w0.QVd7WzeM = new Object[8];

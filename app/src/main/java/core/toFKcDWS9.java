@@ -1,9 +1,9 @@
 package core;
 
 import android.media.Spatializer;
-import android.media.Spatializer$OnSpatializerStateChangedListener;
+import android.media.Spatializer.OnSpatializerStateChangedListener;
 
-public final class toFKcDWS9 implements Spatializer$OnSpatializerStateChangedListener {
+public final class toFKcDWS9 implements OnSpatializerStateChangedListener {
     public final /* synthetic */ Runnable f6rOkeW;
 
     public toFKcDWS9(dFMsijD dfmsijd, Runnable runnable) {

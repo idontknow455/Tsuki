@@ -1,6 +1,6 @@
 package core;
 
-import android.p002os.OutcomeReceiver;
+import android.os.OutcomeReceiver;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 public final class ZUTvJer9 extends AtomicBoolean implements OutcomeReceiver {
