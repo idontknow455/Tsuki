@@ -9388,7 +9388,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String sUIDbO(int i) {
-        return (String) oq9Xze3p.w1oFEcp8("・咎沒・ｳ・假ｽｧ・假ｽｱ", "・咏撫・ｳ・假ｽｷ", "・咎､ｨ繝ｻ鬢ｨ繝ｻ").get(i);).get(i);
+        return (String) oq9Xze3p.w1oFEcp8("・咎沒・ｳ・假ｽｧ・假ｽｱ", "・咏撫・ｳ・假ｽｷ", "・咎､ｨ繝ｻ鬢ｨ繝ｻ").get(i);
     }
 
     @Override // core.clnTCv2M
