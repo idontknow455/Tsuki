@@ -1373,7 +1373,7 @@ public final class iKjF9NS implements clnTCv2M {
         if (f < 0.8f) {
             return "・咏撫・ｧ・假ｽｳ・假ｽｹ";
         }
-        return f > 1.25f ? "・假ｽｷ・咏焚鬢ｨ繝ｻ : "・假ｽｹ・假ｽｧ・假ｽｯ・吶・;
+        return f > 1.25f ? "・假ｽｷ・咏焚鬢ｨ繝ｻ" : "・假ｽｹ・假ｽｧ・假ｽｯ・吶・;
     }
 
     @Override // core.clnTCv2M
@@ -1394,7 +1394,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AYxwr(String str) {
-        return FrFCZD.M2b6zB(str) ? "・假ｽｧ・吶・・｣・咏撫・ｲ・假ｽｧ・吶・ : "・假ｽｧ・吶・・｣・咏撫・ｲ・假ｽｧ・吶・・ゑｽｷ ".concat(str);
+        return FrFCZD.M2b6zB(str) ? "・假ｽｧ・吶・・｣・咏撫・ｲ・假ｽｧ・吶・" : "・假ｽｧ・吶・・｣・咏撫・ｲ・假ｽｧ・吶・・ゑｽｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1582,7 +1582,7 @@ public final class iKjF9NS implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String BbCaqb(int i, boolean z) {
-        return z ? lwH0w.ADIKda(i, "・假ｽｪ・假ｽｭ・假ｽｳ・咎､ｨ繝ｻ・假ｽｧ・吶・繝ｻ髻難ｽｯ・咎､ｨ繝ｻ・ゑｽｷ ", "% ・ゑｽｷ ・吶・・ｪ・咏焚縺ｻ繝ｻ・吶・・､・吶⊆・ｪ・咏ｭ具ｽｧ ・假ｽ｣・假ｽｫ・吶・・ｧ・假ｽ｡ ・假ｽｧ・吶・・ｪ・假ｽｴ・假ｽｺ・咎､ｨ繝ｻ) : lwH0w.ADIKda(i, "・假ｽｪ・假ｽｭ・假ｽｳ・咎､ｨ繝ｻ・假ｽｧ・吶・繝ｻ髻難ｽｯ・咎､ｨ繝ｻ・吶・繝ｻ繝ｻ・ｹ・假ｽｧ・咎､ｨ繝ｻ・ｩ ・ゑｽｷ ", "%");
+        return z ? lwH0w.ADIKda(i, "・假ｽｪ・假ｽｭ・假ｽｳ・咎､ｨ繝ｻ・假ｽｧ・吶・繝ｻ髻難ｽｯ・咎､ｨ繝ｻ・ゑｽｷ ", "% ・ゑｽｷ ・吶・・ｪ・咏焚縺ｻ繝ｻ・吶・・､・吶⊆・ｪ・咏ｭ具ｽｧ ・假ｽ｣・假ｽｫ・吶・・ｧ・假ｽ｡ ・假ｽｧ・吶・・ｪ・假ｽｴ・假ｽｺ・咎､ｨ繝ｻ") : lwH0w.ADIKda(i, "・假ｽｪ・假ｽｭ・假ｽｳ・咎､ｨ繝ｻ・假ｽｧ・吶・繝ｻ髻難ｽｯ・咎､ｨ繝ｻ・吶・繝ｻ繝ｻ・ｹ・假ｽｧ・咎､ｨ繝ｻ・ｩ ・ゑｽｷ ", "%");
     }
 
     @Override // core.clnTCv2M
