@@ -668,8 +668,8 @@ public final class KfScriptApi {
 //         r3 = r3.getSharedPreferences("Tsukix_script_storage", 0).getString(r6, null);
 //      */
 //     /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
+//         Code decompiled incorrectly, please refer to instructions dump.
+//         To view partially-correct code enable 'Show inconsistent code' option in preferences
 //     */
     static /* synthetic */ java.lang.Object lambda$buildStorage$35(android.app.Activity r3, org.mozilla.javascript.Context r4, org.mozilla.javascript.Scriptable r5, java.lang.Object[] r6) throws java.lang.Exception {
 //         /*
