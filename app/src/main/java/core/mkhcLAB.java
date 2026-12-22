@@ -1902,15 +1902,15 @@ public abstract class mkhcLAB {
                 }
 //                 r9.VqSO4Lt(r0);
 //                 r9.rinpGNjq6(1675797023);
-//                 ?? arrayList = new ArrayList();
+                ArrayList arrayList = new ArrayList();
                 for (Object obj4 : list3) {
                     if (kpF3wsvz.efpUr(((vvBYCvMfL) obj4).whjgU, str4)) {
                         arrayList.add(obj4);
                     }
                 }
                 int size = arrayList.size();
-                for (?? r15 = r0; r15 < size; r15++) {
-                    AbstractC0972t4.f6rOkeW((vvBYCvMfL) arrayList.get(r15), r9, r0);
+                for (int r15 = 0; r15 < size; r15++) {
+                    AbstractC0972t4.f6rOkeW((vvBYCvMfL) arrayList.get(r15), a9wpCYS3, 0);
                 }
 //                 r9.VqSO4Lt(r0);
                 List list8 = list4;
@@ -2611,6 +2611,8 @@ public abstract class mkhcLAB {
 //                     throw new UnsupportedOperationException("Not implemented):void");
                 }
 
+                }
+            }
                 public static final PNx7Pcb6 f6rOkeW(long j, float f) {
                     return new PNx7Pcb6(f, new T6lqm57d(j));
                 }
@@ -3199,8 +3201,8 @@ public abstract class mkhcLAB {
                             PZx69Wt pZx69Wt = new PZx69Wt(0.05f, 0.95f);
 //                             ?? r22 = (((Boolean) bcoboemnlJFnKp.getValue()) == null || ((Boolean) bcoboemnl15.getValue()).booleanValue()) ? r41 : 
 //                                 jadx.core.utils.exceptions.CodegenException: Error generate insn: ?: TERNARY (r22v1 'r22' ??) = (((wrap java.lang.Boolean:0x037b: CHECK_CAST (java.lang.Boolean) (wrap java.lang.Object:0x0377: INVOKE (r39v0 'bcoboemnlJFnKp' bcOBOeMNL) INTERFACE call: de0C1i.getValue():java.lang.Object A[MD:():java.lang.Object (m), WRAPPED])) == (null java.lang.Boolean) || (wrap boolean:0x0385: INVOKE 
-                                  (wrap java.lang.Boolean:0x0383: CHECK_CAST (java.lang.Boolean) (wrap java.lang.Object:0x037f: INVOKE (r2v19 'bcoboemnl15' bcOBOeMNL) INTERFACE call: de0C1i.getValue():java.lang.Object A[MD:():java.lang.Object (m), WRAPPED]))
-                                 VIRTUAL call: java.lang.Boolean.booleanValue():boolean A[MD:():boolean (c), WRAPPED]) == true)) ? (r41v0 'r41' ?? I:??[int, float, boolean, short, byte, char, OBJECT, ARRAY]) : (r45v0 ?? I:??[int, float, boolean, short, byte, char, OBJECT, ARRAY]) in method: mkhcLAB.l844Z(eCfmV, vIMA6, qkDvyY, dLG4I, A9wpCYS, int):void, file: classes.dex
+// (wrap java.lang.Boolean:0x0383: CHECK_CAST (java.lang.Boolean) (wrap java.lang.Object:0x037f: INVOKE (r2v19 'bcoboemnl15' bcOBOeMNL) INTERFACE call: de0C1i.getValue():java.lang.Object A[MD:():java.lang.Object (m), WRAPPED]))
+// VIRTUAL call: java.lang.Boolean.booleanValue():boolean A[MD:():boolean (c), WRAPPED]) == true)) ? (r41v0 'r41' ?? I:??[int, float, boolean, short, byte, char, OBJECT, ARRAY]) : (r45v0 ?? I:??[int, float, boolean, short, byte, char, OBJECT, ARRAY]) in method: mkhcLAB.l844Z(eCfmV, vIMA6, qkDvyY, dLG4I, A9wpCYS, int):void, file: classes.dex
 //                                 	at jadx.core.codegen.InsnGen.makeInsn(InsnGen.java:310)
 //                                 	at jadx.core.codegen.InsnGen.makeInsn(InsnGen.java:273)
 //                                 	at jadx.core.codegen.RegionGen.makeSimpleBlock(RegionGen.java:94)
