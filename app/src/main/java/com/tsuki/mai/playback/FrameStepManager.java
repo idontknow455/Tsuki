@@ -1,6 +1,5 @@
 package com.tsuki.mai.playback;
 
-import android.app.ActivityThread;
 import android.app.Application;
 import android.content.Context;
 import android.os.Handler;
@@ -81,7 +80,9 @@ public final class FrameStepManager {
         } catch (Throwable unused) {
         }
         try {
-            Application applicationCurrentApplication = ActivityThread.currentApplication();
+            Class<?> activityThread = Class.forName("android.app.ActivityThread");
+            Object applicationObject = activityThread.getDeclaredMethod("currentApplication").invoke(null);
+            Application applicationCurrentApplication = applicationObject instanceof Application ? (Application) applicationObject : null;
             if (applicationCurrentApplication == null) {
                 return null;
             }
