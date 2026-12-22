@@ -184,7 +184,4 @@ final class AutoValue_ImageSegmenter_ImageSegmenterOptions extends ImageSegmente
         return v9PYFr2V.K9OlLG(sb, this.errorListener, "}");
     }
 
-    public /* synthetic */ AutoValue_ImageSegmenter_ImageSegmenterOptions(BaseOptions baseOptions, RunningMode runningMode, String str, boolean z, boolean z2, Optional optional, Optional optional2) {
-        this(baseOptions, runningMode, str, z, z2, optional, optional2);
-    }
 }
