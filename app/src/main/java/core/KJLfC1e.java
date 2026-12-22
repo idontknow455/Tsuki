@@ -73,6 +73,6 @@ public final class KJLfC1e implements YwNa7r {
 //             RHta768t r5 = core.RHta768t.f6rOkeW
 //             return r5
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 }

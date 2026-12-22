@@ -36,7 +36,7 @@ public final /* synthetic */ class OFsoWC1J7 extends igZqu implements dLG4I {
 //             Method dump skipped, instruction units count: 948
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.OFsoWC1J7.invoke(java.lang.Object):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented: core.OFsoWC1J7.invoke(java.lang.Object):java.lang.Object");
     }
 
     public OFsoWC1J7(List list, HsZSY hsZSY, long j) {

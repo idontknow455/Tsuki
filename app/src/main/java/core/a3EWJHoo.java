@@ -164,7 +164,7 @@ public final class a3EWJHoo extends WPeoRG implements dKlOwe, myIlNXjX8 {
 //             r8.<init>(r6)
 //             return r8
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 
     @Override // core.myIlNXjX8

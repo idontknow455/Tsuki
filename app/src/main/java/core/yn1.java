@@ -2118,7 +2118,7 @@ public final class yn1 implements ho1 {
 //             Method dump skipped, instruction units count: 3616
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.yn1.kYyJL6z(java.lang.Object, byte[], int, int, int, kk0):int");
+//         throw new UnsupportedOperationException("Not implemented: core.yn1.kYyJL6z(java.lang.Object, byte[], int, int, int, kk0):int");
     }
 
     @Override // core.ho1
@@ -2784,6 +2784,6 @@ public final class yn1 implements ho1 {
 //             Method dump skipped, instruction units count: 2454
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.yn1.whjgU(en1):int");
+//         throw new UnsupportedOperationException("Not implemented: core.yn1.whjgU(en1):int");
     }
 }

@@ -38,7 +38,7 @@ public final /* synthetic */ class fnXdGT implements dLG4I {
 //             Method dump skipped, instruction units count: 1478
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 
     public /* synthetic */ fnXdGT(Object obj, Object obj2, Object obj3, int i, int i2) {

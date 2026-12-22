@@ -542,7 +542,7 @@ public final class YRGtOdXc {
         layoutParams2.leftMargin = TsukiUiKit.UHRdfFZU(displayMetrics2, 13.0f);
         linearLayout3.setLayoutParams(layoutParams2);
         TextView textView = new TextView(activity);
-        textView.setText("ALLUKA 郢晢ｽｻ郢ｧ謇假ｽｽ・ｽ繝ｻ・ｷ TsukiX");
+        textView.setText("ALLUKA 驛｢譎｢・ｽ・ｻ驛｢・ｧ隰・∞・ｽ・ｽ繝ｻ・ｽ郢晢ｽｻ繝ｻ・ｷ TsukiX");
         textView.setTextColor(TsukiUiKit.CGCJaHsiIM);
         textView.setTextSize(2, 10.5f);
         Typeface typeface = Typeface.SANS_SERIF;
@@ -552,7 +552,7 @@ public final class YRGtOdXc {
         if (z3) {
             str = "System Notice";
         } else if (lavxrmeb.rebHBOT7M.length() > 0) {
-            str = "App Update 郢晢ｽｻ郢ｧ謇假ｽｽ・ｽ繝ｻ・ｷ " + lavxrmeb.rebHBOT7M;
+            str = "App Update 驛｢譎｢・ｽ・ｻ驛｢・ｧ隰・∞・ｽ・ｽ繝ｻ・ｽ郢晢ｽｻ繝ｻ・ｷ " + lavxrmeb.rebHBOT7M;
         } else {
             str = "App Update";
         }
@@ -630,7 +630,7 @@ public final class YRGtOdXc {
             textView6.setTypeface(typeface2, 0);
             linearLayout4.addView(textView6);
             TextView textView7 = new TextView(activity);
-            textView7.setText("  鬩包ｽｶ驗呻ｽｫ郢晢ｽｻ ");
+            textView7.setText("  鬯ｩ蛹・ｽｽ・ｶ鬩怜遜・ｽ・ｫ驛｢譎｢・ｽ・ｻ ");
             textView7.setTextColor(-9276814);
             textView7.setTextSize(2, 12.5f);
             linearLayout4.addView(textView7);
@@ -844,6 +844,6 @@ public final class YRGtOdXc {
 //             Method dump skipped, instruction units count: 1820
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.YRGtOdXc.w0KhwPmH4(android.app.Activity, lavxrMEB, int):void");
+//         throw new UnsupportedOperationException("Not implemented: core.YRGtOdXc.w0KhwPmH4(android.app.Activity, lavxrMEB, int):void");
     }
 }

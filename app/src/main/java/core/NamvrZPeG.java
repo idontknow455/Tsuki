@@ -128,6 +128,6 @@ public final class NamvrZPeG {
 //             java.lang.Boolean r5 = java.lang.Boolean.FALSE
 //             return r5
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 }

@@ -26,7 +26,7 @@ public final class JGojcDECM implements de0C1i {
 //             Method dump skipped, instruction units count: 203
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 
     @Override // core.de0C1i

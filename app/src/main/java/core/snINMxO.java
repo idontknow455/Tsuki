@@ -70,6 +70,6 @@ public final class snINMxO implements InputFilter {
 //             r5.pCMOplmOO(r3)
 //             return r4
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.snINMxO.filter(java.lang.CharSequence, int, int, android.text.Spanned, int, int):java.lang.CharSequence");
+//         throw new UnsupportedOperationException("Not implemented: core.snINMxO.filter(java.lang.CharSequence, int, int, android.text.Spanned, int, int):java.lang.CharSequence");
     }
 }

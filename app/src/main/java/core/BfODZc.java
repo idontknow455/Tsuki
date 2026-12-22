@@ -561,7 +561,7 @@ public abstract class BfODZc implements SyYIMECNS {
 //                                                 Method dump skipped, instruction units count: 1564
 //                                                 To view this dump change 'Code comments level' option to 'DEBUG'
 //                                             */
-                                            throw new UnsupportedOperationException("Not implemented):void");
+//                                             throw new UnsupportedOperationException("Not implemented):void");
                                         }
 
                                         public static final float UgSSdblux(float f, float f2, double d, float f3, double d2) {
@@ -1468,7 +1468,7 @@ public abstract class BfODZc implements SyYIMECNS {
 //                                                     Method dump skipped, instruction units count: 402
 //                                                     To view this dump change 'Code comments level' option to 'DEBUG'
 //                                                 */
-                                                throw new UnsupportedOperationException("Not implemented):void");
+//                                                 throw new UnsupportedOperationException("Not implemented):void");
                                             }
 
                                             public abstract Typeface ETXmI(Context context, EOUJD[] eoujdArr, int i);

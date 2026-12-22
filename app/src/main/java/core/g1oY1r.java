@@ -133,6 +133,6 @@ public final class g1oY1r extends XKP1i implements HZG6iE9 {
 //             r12.invoke(r1)
 //             goto L26
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 }

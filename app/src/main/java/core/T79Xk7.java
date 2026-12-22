@@ -36,7 +36,7 @@ public final /* synthetic */ class T79Xk7 extends igZqu implements dLG4I {
 //             Method dump skipped, instruction units count: 514
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.T79Xk7.invoke(java.lang.Object):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented: core.T79Xk7.invoke(java.lang.Object):java.lang.Object");
     }
 
     public T79Xk7(bcOBOeMNL bcoboemnl, bcOBOeMNL bcoboemnl2, rDGEZzxE rdgezzxe) {

@@ -66,7 +66,7 @@ public final class h4H6InyB extends XKP1i implements HZG6iE9 {
 //             Method dump skipped, instruction units count: 656
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 
     public h4H6InyB(umLoksz umloksz, bcOBOeMNL bcoboemnl, bcOBOeMNL bcoboemnl2, Skjdi skjdi) {

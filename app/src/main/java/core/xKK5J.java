@@ -246,7 +246,7 @@ public final class xKK5J implements Set, ruJt8t {
 //         L5c:
 //             return r1
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.xKK5J.remove(java.lang.Object):boolean");
+//         throw new UnsupportedOperationException("Not implemented: core.xKK5J.remove(java.lang.Object):boolean");
     }
 
     @Override // java.util.Set, java.util.Collection

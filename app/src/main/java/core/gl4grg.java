@@ -122,7 +122,7 @@ public final class gl4grg extends z42 {
 //             Method dump skipped, instruction units count: 236
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):int");
+//         throw new UnsupportedOperationException("Not implemented):int");
     }
 
     public static final boolean ZcicS(String str) {

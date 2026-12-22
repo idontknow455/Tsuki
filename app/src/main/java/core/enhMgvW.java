@@ -544,7 +544,7 @@ public final class enhMgvW {
 //             Method dump skipped, instruction units count: 256
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.io.Serializable");
+//         throw new UnsupportedOperationException("Not implemented):java.io.Serializable");
     }
 }
 

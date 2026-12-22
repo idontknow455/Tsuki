@@ -61,7 +61,7 @@ public final class zxTAO extends XKP1i implements HZG6iE9 {
 //             Method dump skipped, instruction units count: 266
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.zxTAO.invokeSuspend(java.lang.Object):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented: core.zxTAO.invokeSuspend(java.lang.Object):java.lang.Object");
     }
 
     public zxTAO(XnahOE xnahOE, W4jPN9 w4jPN9, Skjdi skjdi) {

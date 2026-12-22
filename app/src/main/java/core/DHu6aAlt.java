@@ -29,7 +29,7 @@ public final class DHu6aAlt implements YwNa7r {
 //             Method dump skipped, instruction units count: 328
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 
     public /* synthetic */ DHu6aAlt(int i, Object obj, Object obj2, Object obj3) {

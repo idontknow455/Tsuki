@@ -133,7 +133,7 @@ public final class ruZAPGb extends ml5g8EE implements HZG6iE9 {
 //             Method dump skipped, instruction units count: 1864
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.ruZAPGb.invokeSuspend(java.lang.Object):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented: core.ruZAPGb.invokeSuspend(java.lang.Object):java.lang.Object");
     }
 
     public ruZAPGb(bcOBOeMNL bcoboemnl, bcOBOeMNL bcoboemnl2, bcOBOeMNL bcoboemnl3, rDGEZzxE rdgezzxe, rDGEZzxE rdgezzxe2, Skjdi skjdi) {

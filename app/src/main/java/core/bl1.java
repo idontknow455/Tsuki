@@ -17,6 +17,6 @@ public abstract class bl1 {
 //             Method dump skipped, instruction units count: 278
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):byte[]");
+//         throw new UnsupportedOperationException("Not implemented):byte[]");
     }
 }

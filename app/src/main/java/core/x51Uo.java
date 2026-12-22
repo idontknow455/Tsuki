@@ -34,7 +34,7 @@ public final /* synthetic */ class x51Uo implements dLG4I {
 //             Method dump skipped, instruction units count: 442
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.x51Uo.invoke(java.lang.Object):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented: core.x51Uo.invoke(java.lang.Object):java.lang.Object");
     }
 
     public /* synthetic */ x51Uo(lntaN lntan, V0kqJS v0kqJS, NAQmzX nAQmzX, int i) {

@@ -273,7 +273,7 @@ public final class AkL4EL2G4 extends ml5g8EE implements HZG6iE9 {
 //             Method dump skipped, instruction units count: 2838
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 
     public /* synthetic */ AkL4EL2G4(Object obj, Skjdi skjdi, int i) {

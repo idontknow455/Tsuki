@@ -364,7 +364,7 @@ public final class cr0 extends AbstractBinderC0693n8 implements InterfaceC0748oq
 //             Method dump skipped, instruction units count: 296
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):void");
+//         throw new UnsupportedOperationException("Not implemented):void");
     }
 
 //     /*
@@ -376,7 +376,7 @@ public final class cr0 extends AbstractBinderC0693n8 implements InterfaceC0748oq
 //             Method dump skipped, instruction units count: 536
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):boolean");
+//         throw new UnsupportedOperationException("Not implemented):boolean");
     }
 
     @Override // core.InterfaceC0748oq

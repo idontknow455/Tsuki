@@ -149,7 +149,7 @@ public final class EZX81a extends ml5g8EE implements HZG6iE9 {
 //             Method dump skipped, instruction units count: 1264
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 
     public EZX81a(int i, EAtHAUGGw eAtHAUGGw, Skjdi skjdi) {

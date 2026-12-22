@@ -100,6 +100,6 @@ public final /* synthetic */ class jBfE0N2Y implements OeH2scV0n {
 //             r4.invoke(r2)
 //             return r1
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 }

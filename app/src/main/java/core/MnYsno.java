@@ -121,6 +121,6 @@ public final /* synthetic */ class MnYsno implements dLG4I {
 //         L94:
 //             return r1
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 }

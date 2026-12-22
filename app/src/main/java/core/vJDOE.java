@@ -147,6 +147,6 @@ public final class vJDOE extends XKP1i implements HZG6iE9 {
 //             RHta768t r0 = core.RHta768t.f6rOkeW
 //             return r0
 //         */
-        throw new UnsupportedOperationException("Not implemented: core.vJDOE.invokeSuspend(java.lang.Object):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented: core.vJDOE.invokeSuspend(java.lang.Object):java.lang.Object");
     }
 }

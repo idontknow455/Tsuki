@@ -26,7 +26,7 @@ public final /* synthetic */ class CallableC0690n5 implements Callable {
 //             Method dump skipped, instruction units count: 1838
 //             To view this dump change 'Code comments level' option to 'DEBUG'
 //         */
-        throw new UnsupportedOperationException("Not implemented):java.lang.Object");
+//         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 
     public /* synthetic */ CallableC0690n5(Object obj, int i, Object obj2) {
