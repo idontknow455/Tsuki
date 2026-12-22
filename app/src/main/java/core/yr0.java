@@ -2,12 +2,11 @@ package core;
 
 import android.content.Context;
 import android.content.pm.PackageManager;
-import com.amazon.privacypass.PrivacyPass;
-import com.amazon.privacypass.VerificationContext;
-import com.amazon.privacypass.callback.AttestAPICallback;
 import com.google.mediapipe.framework.AssetCacheDbHelper;
 import java.net.MalformedURLException;
 import java.net.URL;
+import java.lang.reflect.Constructor;
+import java.lang.reflect.Method;
 import java.util.Collections;
 import java.util.Map;
 
@@ -70,9 +69,23 @@ public final class yr0 implements wr0 {
             try {
                 new URL(str);
                 if (str.startsWith("https://") || str.startsWith("http://")) {
-                    PrivacyPass.getInstance(this.f6rOkeW).attest(new VerificationContext(Collections.singletonList(str)), (AttestAPICallback) null, str2);
+                    Class<?> privacyPassType = Class.forName("com.amazon.privacypass.PrivacyPass");
+                    Object privacyPass = privacyPassType.getMethod("getInstance", Context.class).invoke(null, this.f6rOkeW);
+                    Class<?> verificationContextType = Class.forName("com.amazon.privacypass.VerificationContext");
+                    Constructor<?> verificationContextConstructor = verificationContextType.getConstructor(List.class);
+                    Object verificationContext = verificationContextConstructor.newInstance(Collections.singletonList(str));
+                    Method attestMethod = null;
+                    for (Method candidate : privacyPassType.getMethods()) {
+                        if ("attest".equals(candidate.getName()) && candidate.getParameterTypes().length == 3) {
+                            attestMethod = candidate;
+                            break;
+                        }
+                    }
+                    if (attestMethod != null) {
+                        attestMethod.invoke(privacyPass, verificationContext, null, str2);
+                    }
                 }
-            } catch (IllegalArgumentException | MalformedURLException | Exception unused3) {
+            } catch (Exception | LinkageError unused3) {
             }
         }
     }
