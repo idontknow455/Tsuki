@@ -118,10 +118,6 @@ public class dfMed extends AbstractMap implements Map, NmmK3C {
         return new unUAI(1, this);
     }
 
-    public /* bridge */ XlxuYhds9 whjgU() {
-        return whjgU();
-    }
-
     @Override // java.util.AbstractMap, java.util.Map
     public Object remove(Object obj) {
         this.ETXmI = null;
