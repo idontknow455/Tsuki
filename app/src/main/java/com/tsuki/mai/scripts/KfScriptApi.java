@@ -673,28 +673,28 @@ public final class KfScriptApi {
 //     */
     static /* synthetic */ java.lang.Object lambda$buildStorage$35(android.app.Activity r3, org.mozilla.javascript.Context r4, org.mozilla.javascript.Scriptable r5, java.lang.Object[] r6) throws java.lang.Exception {
 //         /*
-            java.lang.String r0 = ""
+//             java.lang.String r0 = ""
 //             r1 = 0
-            java.lang.String r6 = com.tsuki.mai.scripts.KfScriptHost.asString(r6, r1, r0)
+//             java.lang.String r6 = com.tsuki.mai.scripts.KfScriptHost.asString(r6, r1, r0)
 //             r0 = 0
-            if (r3 == 0) goto L25
-            boolean r2 = r6.isEmpty()
-            if (r2 == 0) goto L11
-            goto L25
-        L11:
-            java.lang.String r2 = "Tsukix_script_storage"
-            android.content.SharedPreferences r3 = r3.getSharedPreferences(r2, r1)
-            java.lang.String r3 = r3.getString(r6, r0)
-            if (r3 != 0) goto L1e
-            return r0
-        L1e:
-            java.lang.Object r3 = org.mozilla.javascript.NativeJSON.parse(r4, r5, r3, r0)     // Catch: java.lang.Throwable -> L23
-            return r3
-        L23:
+//             if (r3 == 0) goto L25
+//             boolean r2 = r6.isEmpty()
+//             if (r2 == 0) goto L11
+//             goto L25
+//         L11:
+//             java.lang.String r2 = "Tsukix_script_storage"
+//             android.content.SharedPreferences r3 = r3.getSharedPreferences(r2, r1)
+//             java.lang.String r3 = r3.getString(r6, r0)
+//             if (r3 != 0) goto L1e
+//             return r0
+//         L1e:
+//             java.lang.Object r3 = org.mozilla.javascript.NativeJSON.parse(r4, r5, r3, r0)     // Catch: java.lang.Throwable -> L23
+//             return r3
+//         L23:
 //             r4 = move-exception
-            return r3
-        L25:
-            return r0
+//             return r3
+//         L25:
+//             return r0
 //         */
         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
