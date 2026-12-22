@@ -665,18 +665,18 @@ public final class KfScriptApi {
     }
 
     
-        r3 = r3.getSharedPreferences("Tsukix_script_storage", 0).getString(r6, null);
-     */
-    /*
+//         r3 = r3.getSharedPreferences("Tsukix_script_storage", 0).getString(r6, null);
+//      */
+//     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
+//     */
     static /* synthetic */ java.lang.Object lambda$buildStorage$35(android.app.Activity r3, org.mozilla.javascript.Context r4, org.mozilla.javascript.Scriptable r5, java.lang.Object[] r6) throws java.lang.Exception {
-        /*
+//         /*
             java.lang.String r0 = ""
-            r1 = 0
+//             r1 = 0
             java.lang.String r6 = com.tsuki.mai.scripts.KfScriptHost.asString(r6, r1, r0)
-            r0 = 0
+//             r0 = 0
             if (r3 == 0) goto L25
             boolean r2 = r6.isEmpty()
             if (r2 == 0) goto L11
@@ -691,11 +691,11 @@ public final class KfScriptApi {
             java.lang.Object r3 = org.mozilla.javascript.NativeJSON.parse(r4, r5, r3, r0)     // Catch: java.lang.Throwable -> L23
             return r3
         L23:
-            r4 = move-exception
+//             r4 = move-exception
             return r3
         L25:
             return r0
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 

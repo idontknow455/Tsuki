@@ -740,9 +740,9 @@ public final class KfScriptUi {
         linearLayout3.addView(textView);
         TextView textView2 = new TextView(activity);
         if (z) {
-            str = "Handle tepi " + (zIsEdgeSideRight ? "kanan" : "kiri") + " · geser untuk pindah";
+            str = "Handle tepi " + (zIsEdgeSideRight ? "kanan" : "kiri") + " ﾂｷ geser untuk pindah";
         } else {
-            str = "Edge handle on " + (zIsEdgeSideRight ? "right" : "left") + " · drag to reposition";
+            str = "Edge handle on " + (zIsEdgeSideRight ? "right" : "left") + " ﾂｷ drag to reposition";
         }
         textView2.setText(str);
         textView2.setTextColor(TXT_MUTED);
@@ -908,7 +908,7 @@ public final class KfScriptUi {
             str3 = "v" + scriptInfo.version.trim();
         }
         AzMarqueeTextView azMarqueeTextView2 = new AzMarqueeTextView(activity);
-        azMarqueeTextView2.setText((z ? "Oleh " : "By ") + strTrim + "  ·  " + str3);
+        azMarqueeTextView2.setText((z ? "Oleh " : "By ") + strTrim + "  ﾂｷ  " + str3);
         azMarqueeTextView2.setTextColor(-5000269);
         azMarqueeTextView2.setTextSize(2, 12.0f);
         LinearLayout.LayoutParams layoutParams4 = new LinearLayout.LayoutParams(-1, -2);
@@ -916,7 +916,7 @@ public final class KfScriptUi {
         azMarqueeTextView2.setLayoutParams(layoutParams4);
         linearLayout3.addView(azMarqueeTextView2);
         AzMarqueeTextView azMarqueeTextView3 = new AzMarqueeTextView(activity);
-        azMarqueeTextView3.setText((scriptInfo.fileName != null ? scriptInfo.fileName : "script.js") + "  ·  " + fileSize);
+        azMarqueeTextView3.setText((scriptInfo.fileName != null ? scriptInfo.fileName : "script.js") + "  ﾂｷ  " + fileSize);
         azMarqueeTextView3.setTextColor(TXT_MUTED);
         azMarqueeTextView3.setTextSize(2, 12.0f);
         LinearLayout.LayoutParams layoutParams5 = new LinearLayout.LayoutParams(-1, -2);
@@ -1026,7 +1026,7 @@ public final class KfScriptUi {
             azMarqueeTextView4.setTypeface(Typeface.SANS_SERIF, 1);
             linearLayout7.addView(azMarqueeTextView4);
             TextView textView4 = new TextView(activity);
-            textView4.setText("Rhino JS  ·  " + fileSize);
+            textView4.setText("Rhino JS  ﾂｷ  " + fileSize);
             textView4.setTextColor(TXT_HINT);
             textView4.setTextSize(2, 11.0f);
             linearLayout7.addView(textView4);
@@ -1246,9 +1246,9 @@ public final class KfScriptUi {
             }
         }
         if (z) {
-            return "Skrip Tsuki Mai adalah file .js yang berjalan di sandbox Rhino tanpa akses file atau jaringan.\n\nHeader metadata:\n// @name Nama Skrip\n// @short Short\n// @icon layers\n// @author Namamu\n// @version 1.0\n// @description Penjelasan singkat skrip.\n\nNamespace API 1.7.2:\n• kf.project — info proyek, durasi, fps, playhead, seleksi\n• kf.layers — tambah, duplikasi, potong, parent, hapus layer\n• kf.keyframes — baca & tulis keyframe + bezier easing\n• kf.text — tambah & ubah style teks\n• kf.fx — katalog efek, pasang, ubah parameter\n• kf.frames — sample luma, deteksi dead frame, depth layer\n• kf.ui — panel kontrol, toast, confirm, progress\n• kf.storage — simpan pengaturan skrip secara persisten\n\nSetiap aksi otomatis dibungkus dalam 1-Tap Undo.";
+            return "Skrip Tsuki Mai adalah file .js yang berjalan di sandbox Rhino tanpa akses file atau jaringan.\n\nHeader metadata:\n// @name Nama Skrip\n// @short Short\n// @icon layers\n// @author Namamu\n// @version 1.0\n// @description Penjelasan singkat skrip.\n\nNamespace API 1.7.2:\n窶｢ kf.project 窶・info proyek, durasi, fps, playhead, seleksi\n窶｢ kf.layers 窶・tambah, duplikasi, potong, parent, hapus layer\n窶｢ kf.keyframes 窶・baca & tulis keyframe + bezier easing\n窶｢ kf.text 窶・tambah & ubah style teks\n窶｢ kf.fx 窶・katalog efek, pasang, ubah parameter\n窶｢ kf.frames 窶・sample luma, deteksi dead frame, depth layer\n窶｢ kf.ui 窶・panel kontrol, toast, confirm, progress\n窶｢ kf.storage 窶・simpan pengaturan skrip secara persisten\n\nSetiap aksi otomatis dibungkus dalam 1-Tap Undo.";
         }
-        return "Tsuki Mai scripts are .js files running in a sealed Rhino sandbox with no file or network access.\n\nMetadata header:\n// @name Script Name\n// @short Short\n// @icon layers\n// @author Your Name\n// @version 1.0\n// @description Short description.\n\n1.7.2 API namespaces:\n• kf.project — project info, duration, fps, playhead, selection\n• kf.layers — add, duplicate, split, parent, remove layers\n• kf.keyframes — get/set keyframes with bezier easing\n• kf.text — add & edit text styling\n• kf.fx — effect catalog, apply, edit parameters\n• kf.frames — luma sampling, dead frames, depth layer\n• kf.ui — side panel controls, toast, confirm, progress\n• kf.storage — persistent per-script key/value storage\n\nAll edits are automatically grouped into 1-Tap Undo.";
+        return "Tsuki Mai scripts are .js files running in a sealed Rhino sandbox with no file or network access.\n\nMetadata header:\n// @name Script Name\n// @short Short\n// @icon layers\n// @author Your Name\n// @version 1.0\n// @description Short description.\n\n1.7.2 API namespaces:\n窶｢ kf.project 窶・project info, duration, fps, playhead, selection\n窶｢ kf.layers 窶・add, duplicate, split, parent, remove layers\n窶｢ kf.keyframes 窶・get/set keyframes with bezier easing\n窶｢ kf.text 窶・add & edit text styling\n窶｢ kf.fx 窶・effect catalog, apply, edit parameters\n窶｢ kf.frames 窶・luma sampling, dead frames, depth layer\n窶｢ kf.ui 窶・side panel controls, toast, confirm, progress\n窶｢ kf.storage 窶・persistent per-script key/value storage\n\nAll edits are automatically grouped into 1-Tap Undo.";
     }
 
     private static CharSequence formatScriptGuideSpannable(String str) {
@@ -1286,15 +1286,10 @@ public final class KfScriptUi {
         return spannableStringBuilder;
     }
 
-        jadx.core.utils.exceptions.JadxRuntimeException: Can't find top splitter block for handler:B:28:0x0062
-        	at jadx.core.utils.BlockUtils.getTopSplitterForHandler(BlockUtils.java:1478)
-        	at jadx.core.dex.visitors.regions.maker.ExcHandlersRegionMaker.collectHandlerRegions(ExcHandlersRegionMaker.java:53)
-        	at jadx.core.dex.visitors.regions.maker.ExcHandlersRegionMaker.process(ExcHandlersRegionMaker.java:38)
-        	at jadx.core.dex.visitors.regions.RegionMakerVisitor.visit(RegionMakerVisitor.java:27)
-        */
+//         */
     private static boolean saveScriptGuideToDownloads(android.app.Activity r7, java.lang.String r8) {
-        /*
-            r0 = 0
+//         /*
+//             r0 = 0
             if (r7 == 0) goto L9c
             if (r8 != 0) goto L7
             goto L9c
@@ -1302,10 +1297,10 @@ public final class KfScriptUi {
             java.nio.charset.Charset r1 = java.nio.charset.StandardCharsets.UTF_8
             byte[] r8 = r8.getBytes(r1)
             int r1 = android.os.Build.VERSION.SDK_INT
-            r2 = 29
-            r3 = 1
+//             r2 = 29
+//             r3 = 1
             java.lang.String r4 = "TSUKIMAI_SCRIPTS_JS_GUIDE_EN.md"
-            r5 = 0
+//             r5 = 0
             if (r1 < r2) goto L64
         L18:
             android.content.ContentResolver r7 = r7.getContentResolver()     // Catch: java.lang.Throwable -> L5a
@@ -1330,28 +1325,28 @@ public final class KfScriptUi {
             r7.close()     // Catch: java.lang.Throwable -> L4f
             goto L50
         L4f:
-            r7 = move-exception
+//             r7 = move-exception
         L50:
             return r3
         L51:
-            r1 = move-exception
+//             r1 = move-exception
             goto L5c
         L53:
-            r7 = r5
+//             r7 = r5
         L54:
             if (r7 == 0) goto L64
             r7.close()     // Catch: java.lang.Throwable -> L62
             goto L61
         L5a:
-            r7 = move-exception
-            r7 = r5
+//             r7 = move-exception
+//             r7 = r5
         L5c:
             if (r7 == 0) goto L64
             r7.close()     // Catch: java.lang.Throwable -> L62
         L61:
             goto L64
         L62:
-            r7 = move-exception
+//             r7 = move-exception
             goto L61
         L64:
             java.lang.String r7 = android.os.Environment.DIRECTORY_DOWNLOADS     // Catch: java.lang.Throwable -> L92
@@ -1370,30 +1365,30 @@ public final class KfScriptUi {
             r7.close()     // Catch: java.lang.Throwable -> L8c
             goto L8d
         L8c:
-            r7 = move-exception
+//             r7 = move-exception
         L8d:
             return r3
         L8e:
-            r8 = move-exception
-            r5 = r7
+//             r8 = move-exception
+//             r5 = r7
             goto L93
         L91:
             goto L9b
         L92:
-            r7 = move-exception
+//             r7 = move-exception
         L93:
             if (r5 == 0) goto L9b
             r5.close()     // Catch: java.lang.Throwable -> L99
         L98:
             goto L9b
         L99:
-            r7 = move-exception
+//             r7 = move-exception
             goto L98
         L9b:
             return r0
         L9c:
             return r0
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented):boolean");
     }
 
@@ -1595,7 +1590,7 @@ public final class KfScriptUi {
         final Dialog dialogCreateOverlayDialog = createOverlayDialog(activity);
         LinearLayout linearLayoutCreateCenterCard = createCenterCard(activity, displayMetrics);
         linearLayoutCreateCenterCard.addView(makeLabel(activity, displayMetrics, "Run \"" + scriptInfo.name + "\"?", 17.0f, -1, true));
-        TextView textViewMakeLabel = makeLabel(activity, displayMetrics, "Author: " + scriptInfo.author + "  ·  v" + scriptInfo.version + "\n\n" + scriptInfo.description + "\n\nScripts run in a sealed sandbox with no file or network access. Changes undo in one tap.", 13.5f, -5000269, false);
+        TextView textViewMakeLabel = makeLabel(activity, displayMetrics, "Author: " + scriptInfo.author + "  ﾂｷ  v" + scriptInfo.version + "\n\n" + scriptInfo.description + "\n\nScripts run in a sealed sandbox with no file or network access. Changes undo in one tap.", 13.5f, -5000269, false);
         textViewMakeLabel.setLineSpacing(TypedValue.applyDimension(1, 3.0f, displayMetrics), 1.0f);
         LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, -2);
         layoutParams.topMargin = m38dp(displayMetrics, 10.0f);
@@ -3440,7 +3435,7 @@ public final class KfScriptUi {
             azMarqueeTextView4.setLayoutParams(layoutParams9);
             linearLayout6.addView(azMarqueeTextView4);
             TextView textView3 = new TextView(activity);
-            textView3.setText("Sandbox  ·  1-Tap Undo");
+            textView3.setText("Sandbox  ﾂｷ  1-Tap Undo");
             textView3.setTextColor(TXT_HINT);
             textView3.setTextSize(2, 12.0f);
             textView3.setTypeface(Typeface.SANS_SERIF, 0);
