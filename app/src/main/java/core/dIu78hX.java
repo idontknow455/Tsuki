@@ -12,7 +12,7 @@ public final class dIu78hX extends WPeoRG implements iYGErAw52, PncqM, p2qBjXAnJ
     public k9aSAXlAz kYyJL6z;
     public k3IZj lfEweIeJ;
     public int nccOKIk2y;
-    public TckYczR rDKpR1;
+    public dLG4I rDKpR1;
     public Cx6aSDZpW u7AVZt5;
     public HashMap wDcZsq;
     public int wG8XtF;
@@ -82,15 +82,15 @@ public final class dIu78hX extends WPeoRG implements iYGErAw52, PncqM, p2qBjXAnJ
 
     @Override // core.p2qBjXAnJ
     public final void YjE2wtb2(ve0l8Zy8R ve0l8zy8r) {
-        TckYczR tckYczR = this.rDKpR1;
+        dLG4I tckYczR = this.rDKpR1;
 //         ?? r0 = tckYczR;
         if (tckYczR == null) {
             final int i = 0;
-//             ?? r1 = new dLG4I(this) { // from class: TckYczR
+            dLG4I r1 = new dLG4I() {
                 public final /* synthetic */ dIu78hX AAWjF6fH;
 
                 {
-                    this.AAWjF6fH = this;
+                    this.AAWjF6fH = dIu78hX.this;
                 }
 
                 @Override // core.dLG4I
