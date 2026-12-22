@@ -342,20 +342,12 @@ public final class GestureClassifierGraphOptionsProto {
                 return this;
             }
 
-            @Override // core.G07r1S
-            public /* bridge */ /* synthetic */ iCCvwEy mo94clone() {
-                return super.mo94clone();
-            }
 
             @Override // core.G07r1S, core.Pya3MTG
             public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
                 return super.mergeFrom(bArr, i, i2);
             }
 
-            @Override // core.G07r1S
-            public /* bridge */ /* synthetic */ Object mo94clone() {
-                return super.mo94clone();
-            }
 
             @Override // core.G07r1S, core.Pya3MTG
             public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
@@ -379,10 +371,6 @@ public final class GestureClassifierGraphOptionsProto {
                 return super.mergeFrom(kZyfnzK);
             }
 
-            @Override // core.G07r1S, core.iCCvwEy
-            public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(KZyfnzK kZyfnzK, MKhzAcm mKhzAcm) {
-                return super.mergeFrom(kZyfnzK, mKhzAcm);
-            }
 
             @Override // core.Pya3MTG, core.iCCvwEy
             public /* bridge */ /* synthetic */ iCCvwEy mergeFrom(fYtANAXOh fytanaxoh) {
