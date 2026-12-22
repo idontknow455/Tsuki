@@ -1286,110 +1286,45 @@ public final class KfScriptUi {
         return spannableStringBuilder;
     }
 
-//         */
-    private static boolean saveScriptGuideToDownloads(android.app.Activity r7, java.lang.String r8) {
-//         /*
-//             r0 = 0
-            if (r7 == 0) goto L9c
-            if (r8 != 0) goto L7
-            goto L9c
-        L7:
-            java.nio.charset.Charset r1 = java.nio.charset.StandardCharsets.UTF_8
-            byte[] r8 = r8.getBytes(r1)
-            int r1 = android.os.Build.VERSION.SDK_INT
-//             r2 = 29
-//             r3 = 1
-            java.lang.String r4 = "TSUKIMAI_SCRIPTS_JS_GUIDE_EN.md"
-//             r5 = 0
-            if (r1 < r2) goto L64
-        L18:
-            android.content.ContentResolver r7 = r7.getContentResolver()     // Catch: java.lang.Throwable -> L5a
-            android.content.ContentValues r1 = new android.content.ContentValues     // Catch: java.lang.Throwable -> L5a
-            r1.<init>()     // Catch: java.lang.Throwable -> L5a
-            java.lang.String r2 = "_display_name"
-            r1.put(r2, r4)     // Catch: java.lang.Throwable -> L5a
-            java.lang.String r2 = "mime_type"
-            java.lang.String r6 = "text/markdown"
-            r1.put(r2, r6)     // Catch: java.lang.Throwable -> L5a
-            java.lang.String r2 = "relative_path"
-            java.lang.String r6 = android.os.Environment.DIRECTORY_DOWNLOADS     // Catch: java.lang.Throwable -> L5a
-            r1.put(r2, r6)     // Catch: java.lang.Throwable -> L5a
-            android.net.Uri r2 = android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI     // Catch: java.lang.Throwable -> L5a
-            android.net.Uri r1 = r7.insert(r2, r1)     // Catch: java.lang.Throwable -> L5a
-            if (r1 == 0) goto L53
-            java.io.OutputStream r7 = r7.openOutputStream(r1)     // Catch: java.lang.Throwable -> L5a
-            if (r7 == 0) goto L54
-            r7.write(r8)     // Catch: java.lang.Throwable -> L51
-            r7.flush()     // Catch: java.lang.Throwable -> L51
-            if (r7 == 0) goto L50
-            r7.close()     // Catch: java.lang.Throwable -> L4f
-            goto L50
-        L4f:
-//             r7 = move-exception
-        L50:
-            return r3
-        L51:
-//             r1 = move-exception
-            goto L5c
-        L53:
-//             r7 = r5
-        L54:
-            if (r7 == 0) goto L64
-            r7.close()     // Catch: java.lang.Throwable -> L62
-            goto L61
-        L5a:
-//             r7 = move-exception
-//             r7 = r5
-        L5c:
-            if (r7 == 0) goto L64
-            r7.close()     // Catch: java.lang.Throwable -> L62
-        L61:
-            goto L64
-        L62:
-//             r7 = move-exception
-            goto L61
-        L64:
-            java.lang.String r7 = android.os.Environment.DIRECTORY_DOWNLOADS     // Catch: java.lang.Throwable -> L92
-            java.io.File r7 = android.os.Environment.getExternalStoragePublicDirectory(r7)     // Catch: java.lang.Throwable -> L92
-            if (r7 == 0) goto L91
-            boolean r1 = r7.exists()     // Catch: java.lang.Throwable -> L92
-            if (r1 != 0) goto L76
-            r7.mkdirs()     // Catch: java.lang.Throwable -> L92
-        L76:
-            java.io.File r1 = new java.io.File     // Catch: java.lang.Throwable -> L92
-            r1.<init>(r7, r4)     // Catch: java.lang.Throwable -> L92
-            java.io.FileOutputStream r7 = new java.io.FileOutputStream     // Catch: java.lang.Throwable -> L92
-            r7.<init>(r1)     // Catch: java.lang.Throwable -> L92
-            r7.write(r8)     // Catch: java.lang.Throwable -> L8e
-            r7.flush()     // Catch: java.lang.Throwable -> L8e
-            r7.close()     // Catch: java.lang.Throwable -> L8c
-            goto L8d
-        L8c:
-//             r7 = move-exception
-        L8d:
-            return r3
-        L8e:
-//             r8 = move-exception
-//             r5 = r7
-            goto L93
-        L91:
-            goto L9b
-        L92:
-//             r7 = move-exception
-        L93:
-            if (r5 == 0) goto L9b
-            r5.close()     // Catch: java.lang.Throwable -> L99
-        L98:
-            goto L9b
-        L99:
-//             r7 = move-exception
-            goto L98
-        L9b:
-            return r0
-        L9c:
-            return r0
-//         */
-        throw new UnsupportedOperationException("Not implemented):boolean");
+    private static boolean saveScriptGuideToDownloads(Activity activity, String text) {
+        if (activity == null || text == null) {
+            return false;
+        }
+        byte[] bytes = text.getBytes(java.nio.charset.StandardCharsets.UTF_8);
+        String name = "TSUKIMAI_SCRIPTS_JS_GUIDE_EN.md";
+        if (android.os.Build.VERSION.SDK_INT >= 29) {
+            try {
+                android.content.ContentResolver resolver = activity.getContentResolver();
+                android.content.ContentValues values = new android.content.ContentValues();
+                values.put("_display_name", name);
+                values.put("mime_type", "text/markdown");
+                values.put("relative_path", android.os.Environment.DIRECTORY_DOWNLOADS);
+                android.net.Uri uri = resolver.insert(android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI, values);
+                if (uri != null) {
+                    try (java.io.OutputStream out = resolver.openOutputStream(uri)) {
+                        if (out != null) {
+                            out.write(bytes);
+                            return true;
+                        }
+                    }
+                }
+            } catch (Exception e) {
+                android.util.Log.w("KfScriptUi", "MediaStore save failed", e);
+            }
+        }
+        try {
+            java.io.File dir = android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS);
+            if (!dir.exists()) {
+                dir.mkdirs();
+            }
+            try (java.io.FileOutputStream out = new java.io.FileOutputStream(new java.io.File(dir, name))) {
+                out.write(bytes);
+                return true;
+            }
+        } catch (Exception e) {
+            android.util.Log.w("KfScriptUi", "File save failed", e);
+            return false;
+        }
     }
 
     private static TextView createGuideTopPill(Activity activity, DisplayMetrics displayMetrics, String str) {
@@ -1524,7 +1459,7 @@ public final class KfScriptUi {
     }
 
     private static Dialog createFullScreenPageDialog(Activity activity) {
-        Dialog dialog = new Dialog(activity, R.style.Theme.Black.NoTitleBar);
+        Dialog dialog = new Dialog(activity, android.R.style.Theme_Black_NoTitleBar);
         Window window = dialog.getWindow();
         if (window != null) {
             window.setLayout(-1, -1);
@@ -1533,7 +1468,7 @@ public final class KfScriptUi {
             window.clearFlags(67108864);
             window.setStatusBarColor(-16645630);
             window.setNavigationBarColor(-16645630);
-            window.setWindowAnimations(R.style.Animation.Activity);
+            window.setWindowAnimations(android.R.style.Animation_Activity);
         }
         return dialog;
     }
@@ -1994,36 +1929,10 @@ public final class KfScriptUi {
             }
         }
 
-        class C01581 implements AzControlEntry {
-            final /* synthetic */ AzViewBuilder val$builder;
-
-            C01581() {
-                azViewBuilder = azViewBuilder;
-            }
-
-            @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzControlEntry
-            public boolean startsNewCard() {
-                return false;
-            }
-
-            @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzControlEntry
-            public String cardTitle() {
-                return null;
-            }
-
-            @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzControlEntry
-            public View buildAzView(Activity activity, DisplayMetrics displayMetrics, AzScriptsOverlay.AzTheme azTheme, AzScriptsOverlay azScriptsOverlay) {
-                return azViewBuilder.build(activity, displayMetrics, azTheme, azScriptsOverlay);
-            }
-        }
 
         private void addSimple(AzViewBuilder azViewBuilder) {
             this.azControls.add(new AzControlEntry() { // from class: com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.1
                 final /* synthetic */ AzViewBuilder val$builder;
-
-                C01581() {
-                    azViewBuilder = azViewBuilder;
-                }
 
                 @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzControlEntry
                 public boolean startsNewCard() {
@@ -2047,138 +1956,113 @@ public final class KfScriptUi {
             KfScriptHost.defFn(scriptableObjectNewNamespace, "section", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda16
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m40xcf820b54(scriptableObjectNewNamespace, context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m40xcf820b54(scriptableObjectNewNamespace, context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "tileGrid", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda24
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m54x1a37197(scriptableObjectNewNamespace, context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m54x1a37197(scriptableObjectNewNamespace, context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "toggleGrid", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda25
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m64x33c4d7da(context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m64x33c4d7da(context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "actionRow", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda26
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m67x65e63e1d(scriptableObjectNewNamespace, context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m67x65e63e1d(scriptableObjectNewNamespace, context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "switchRow", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda27
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m42xb0b136e7(context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m42xb0b136e7(context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "label", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda28
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m43xd21cd069(scriptableObjectNewNamespace, context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m43xd21cd069(scriptableObjectNewNamespace, context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "status", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda29
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m44xf38869eb(context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m44xf38869eb(context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "slider", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda30
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m45x25a9d02e(context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m45x25a9d02e(context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "checkbox", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda31
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m47xb6b50246(context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m47xb6b50246(context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "dropdown", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda32
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m48xd8209bc8(context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m48xd8209bc8(context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "textInput", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda17
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m50xf98c354a(context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m50xf98c354a(context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "button", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda18
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m53x2bad9b8d(scriptableObjectNewNamespace, context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m53x2bad9b8d(scriptableObjectNewNamespace, context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "secondaryButton", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda19
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m57xbcb8cda5(scriptableObjectNewNamespace, context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m57xbcb8cda5(scriptableObjectNewNamespace, context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "dangerButton", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda20
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m60xeeda33e8(scriptableObjectNewNamespace, context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m60xeeda33e8(scriptableObjectNewNamespace, context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "onExpand", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda21
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m61xff9000a9(scriptableObjectNewNamespace, context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m61xff9000a9(scriptableObjectNewNamespace, context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "show", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda22
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m62x1045cd6a(scriptableObjectNewNamespace, context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m62x1045cd6a(scriptableObjectNewNamespace, context2, scriptable2, objArr);
                 }
             });
             KfScriptHost.defFn(scriptableObjectNewNamespace, "close", new KfScriptHost.JsFn() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda23
                 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn
                 public final Object invoke(org.mozilla.javascript.Context context2, Scriptable scriptable2, Object[] objArr) {
-                    return this.f$0.m63x20fb9a2b(context2, scriptable2, objArr);
+                    return ScriptPanelSession.this.m63x20fb9a2b(context2, scriptable2, objArr);
                 }
             });
             return scriptableObjectNewNamespace;
         }
 
-        class C01602 implements AzControlEntry {
-            final /* synthetic */ String val$secTitle;
-
-            C01602() {
-                str = str;
-            }
-
-            @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzControlEntry
-            public boolean startsNewCard() {
-                return true;
-            }
-
-            @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzControlEntry
-            public String cardTitle() {
-                return str;
-            }
-
-            @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzControlEntry
-            public View buildAzView(Activity activity, DisplayMetrics displayMetrics, AzScriptsOverlay.AzTheme azTheme, AzScriptsOverlay azScriptsOverlay) {
-                return null;
-            }
-        }
 
         /* synthetic */ Object m40xcf820b54(ScriptableObject scriptableObject, org.mozilla.javascript.Context context, Scriptable scriptable, Object[] objArr) throws Exception {
+            final String str = KfScriptHost.asString(objArr, 0, "");
             this.azControls.add(new AzControlEntry() { // from class: com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.2
                 final /* synthetic */ String val$secTitle;
-
-                C01602() {
-                    str = str;
-                }
 
                 @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzControlEntry
                 public boolean startsNewCard() {
@@ -2226,7 +2110,7 @@ public final class KfScriptUi {
             addSimple(new AzViewBuilder() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda6
                 @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzViewBuilder
                 public final View build(Activity activity, DisplayMetrics displayMetrics, AzScriptsOverlay.AzTheme azTheme, AzScriptsOverlay azScriptsOverlay) {
-                    return this.f$0.m46xf0eda4d6(arrayList, iMax, arrayList2, arrayList3, arrayList4, activity, displayMetrics, azTheme, azScriptsOverlay);
+                    return ScriptPanelSession.this.m46xf0eda4d6(arrayList, iMax, arrayList2, arrayList3, arrayList4, activity, displayMetrics, azTheme, azScriptsOverlay);
                 }
             });
             return scriptableObject;
@@ -2256,7 +2140,7 @@ public final class KfScriptUi {
                             viewBuildM3ActionTile.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda10
                                 @Override // android.view.View.OnClickListener
                                 public final void onClick(View view) {
-                                    this.f$0.m41xe037d815(callable, view);
+                                    ScriptPanelSession.this.m41xe037d815(callable, view);
                                 }
                             });
                             linearLayout2.addView(viewBuildM3ActionTile, layoutParams);
@@ -2324,11 +2208,6 @@ public final class KfScriptUi {
                 final /* synthetic */ List val$keys;
                 final /* synthetic */ List val$values;
 
-                C01613() {
-                    list = arrayList;
-                    list = arrayList4;
-                }
-
                 @Override // org.mozilla.javascript.ScriptableObject, org.mozilla.javascript.Scriptable
                 public String getClassName() {
                     return "KfToggleGridControl";
@@ -2336,15 +2215,15 @@ public final class KfScriptUi {
 
                 @Override // org.mozilla.javascript.ScriptableObject, org.mozilla.javascript.Scriptable
                 public Object get(String str, Scriptable scriptable3) {
-                    int iIndexOf = list.indexOf(str);
-                    return iIndexOf >= 0 ? list.get(iIndexOf) : super.get(str, scriptable3);
+                    int iIndexOf = arrayList.indexOf(str);
+                    return iIndexOf >= 0 ? arrayList4.get(iIndexOf) : super.get(str, scriptable3);
                 }
 
                 @Override // org.mozilla.javascript.ScriptableObject, org.mozilla.javascript.Scriptable
                 public void put(String str, Scriptable scriptable3, Object obj7) {
-                    int iIndexOf = list.indexOf(str);
+                    int iIndexOf = arrayList.indexOf(str);
                     if (iIndexOf >= 0) {
-                        list.set(iIndexOf, Boolean.valueOf(org.mozilla.javascript.Context.toBoolean(obj7)));
+                        arrayList4.set(iIndexOf, Boolean.valueOf(org.mozilla.javascript.Context.toBoolean(obj7)));
                     } else {
                         super.put(str, scriptable3, obj7);
                     }
@@ -2402,36 +2281,6 @@ public final class KfScriptUi {
             AzScriptsOverlay.updateCompactToggleTile(view, displayMetrics, azTheme, z);
         }
 
-        class C01613 extends ScriptableObject {
-            final /* synthetic */ List val$keys;
-            final /* synthetic */ List val$values;
-
-            C01613() {
-                list = arrayList;
-                list = arrayList4;
-            }
-
-            @Override // org.mozilla.javascript.ScriptableObject, org.mozilla.javascript.Scriptable
-            public String getClassName() {
-                return "KfToggleGridControl";
-            }
-
-            @Override // org.mozilla.javascript.ScriptableObject, org.mozilla.javascript.Scriptable
-            public Object get(String str, Scriptable scriptable3) {
-                int iIndexOf = list.indexOf(str);
-                return iIndexOf >= 0 ? list.get(iIndexOf) : super.get(str, scriptable3);
-            }
-
-            @Override // org.mozilla.javascript.ScriptableObject, org.mozilla.javascript.Scriptable
-            public void put(String str, Scriptable scriptable3, Object obj7) {
-                int iIndexOf = list.indexOf(str);
-                if (iIndexOf >= 0) {
-                    list.set(iIndexOf, Boolean.valueOf(org.mozilla.javascript.Context.toBoolean(obj7)));
-                } else {
-                    super.put(str, scriptable3, obj7);
-                }
-            }
-        }
 
         /* synthetic */ Object m67x65e63e1d(ScriptableObject scriptableObject, org.mozilla.javascript.Context context, Scriptable scriptable, Object[] objArr) throws Exception {
             int i;
@@ -2464,7 +2313,7 @@ public final class KfScriptUi {
             addSimple(new AzViewBuilder() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda1
                 @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzViewBuilder
                 public final View build(Activity activity, DisplayMetrics displayMetrics, AzScriptsOverlay.AzTheme azTheme, AzScriptsOverlay azScriptsOverlay) {
-                    return this.f$0.m66x5530715c(arrayList, arrayList2, arrayList3, activity, displayMetrics, azTheme, azScriptsOverlay);
+                    return ScriptPanelSession.this.m66x5530715c(arrayList, arrayList2, arrayList3, activity, displayMetrics, azTheme, azScriptsOverlay);
                 }
             });
             return scriptableObject;
@@ -2481,7 +2330,7 @@ public final class KfScriptUi {
                 viewBuildM3Button.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda2
                     @Override // android.view.View.OnClickListener
                     public final void onClick(View view) {
-                        this.f$0.m65x447aa49b(callable, view);
+                        ScriptPanelSession.this.m65x447aa49b(callable, view);
                     }
                 });
                 LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(0, KfScriptUi.m38dp(displayMetrics, 32.0f), 1.0f);
@@ -2533,7 +2382,7 @@ public final class KfScriptUi {
             zArr[0] = z;
         }
 
-        class C01624 extends ScriptableObject {
+        static class C01624 extends ScriptableObject {
             final /* synthetic */ boolean[] val$checked;
             final /* synthetic */ AtomicReference val$rowRef;
 
@@ -2619,7 +2468,7 @@ public final class KfScriptUi {
             return textViewBuildM3Status;
         }
 
-        class C01635 extends ScriptableObject {
+        static class C01635 extends ScriptableObject {
             final /* synthetic */ String[] val$textHolder;
             final /* synthetic */ AtomicReference val$tvRef;
 
@@ -2728,7 +2577,7 @@ public final class KfScriptUi {
             textView.setText(KfScriptUi.formatNumber(d2, d));
         }
 
-        class C01646 extends ScriptableObject {
+        static class C01646 extends ScriptableObject {
             final /* synthetic */ double val$max;
             final /* synthetic */ double val$min;
             final /* synthetic */ AtomicReference val$readoutRef;
@@ -2821,7 +2670,7 @@ public final class KfScriptUi {
             zArr[0] = z;
         }
 
-        class C01657 extends ScriptableObject {
+        static class C01657 extends ScriptableObject {
             final /* synthetic */ boolean[] val$checked;
             final /* synthetic */ AtomicReference val$rowRef;
 
@@ -2907,7 +2756,7 @@ public final class KfScriptUi {
             return linearLayout;
         }
 
-        class C01668 extends ScriptableObject {
+        static class C01668 extends ScriptableObject {
             final /* synthetic */ List val$items;
             final /* synthetic */ int[] val$selIdx;
             final /* synthetic */ AtomicReference val$trigRef;
@@ -2965,7 +2814,7 @@ public final class KfScriptUi {
             addSimple(new AzViewBuilder() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda8
                 @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzViewBuilder
                 public final View build(Activity activity, DisplayMetrics displayMetrics, AzScriptsOverlay.AzTheme azTheme, AzScriptsOverlay azScriptsOverlay) {
-                    return this.f$0.m49xe8d66889(strAsString, strArr, atomicReference, activity, displayMetrics, azTheme, azScriptsOverlay);
+                    return ScriptPanelSession.this.m49xe8d66889(strAsString, strArr, atomicReference, activity, displayMetrics, azTheme, azScriptsOverlay);
                 }
             });
             return new C015910(strArr, atomicReference);
@@ -2983,10 +2832,6 @@ public final class KfScriptUi {
             EditText editTextBuildM3Input = AzScriptsOverlay.buildM3Input(activity, displayMetrics, azTheme, str, strArr[0], false);
             editTextBuildM3Input.addTextChangedListener(new TextWatcher() { // from class: com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.9
                 final /* synthetic */ String[] val$txt;
-
-                C01679() {
-                    strArr = strArr;
-                }
 
                 @Override // android.text.TextWatcher
                 public void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
@@ -3006,28 +2851,8 @@ public final class KfScriptUi {
             return linearLayout;
         }
 
-        class C01679 implements TextWatcher {
-            final /* synthetic */ String[] val$txt;
 
-            C01679() {
-                strArr = strArr;
-            }
-
-            @Override // android.text.TextWatcher
-            public void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-            }
-
-            @Override // android.text.TextWatcher
-            public void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-                strArr[0] = charSequence != null ? charSequence.toString() : "";
-            }
-
-            @Override // android.text.TextWatcher
-            public void afterTextChanged(Editable editable) {
-            }
-        }
-
-        class C015910 extends ScriptableObject {
+        static class C015910 extends ScriptableObject {
             final /* synthetic */ AtomicReference val$etRef;
             final /* synthetic */ String[] val$txt;
 
@@ -3078,7 +2903,7 @@ public final class KfScriptUi {
             addSimple(new AzViewBuilder() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda12
                 @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzViewBuilder
                 public final View build(Activity activity, DisplayMetrics displayMetrics, AzScriptsOverlay.AzTheme azTheme, AzScriptsOverlay azScriptsOverlay) {
-                    return this.f$0.m52x1af7cecc(strAsString, callableAsCallable, activity, displayMetrics, azTheme, azScriptsOverlay);
+                    return ScriptPanelSession.this.m52x1af7cecc(strAsString, callableAsCallable, activity, displayMetrics, azTheme, azScriptsOverlay);
                 }
             });
             return scriptableObject;
@@ -3092,7 +2917,7 @@ public final class KfScriptUi {
             viewBuildM3Button.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda34
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
-                    this.f$0.m51xa42020b(callable, view);
+                    ScriptPanelSession.this.m51xa42020b(callable, view);
                 }
             });
             linearLayout.addView(viewBuildM3Button, new LinearLayout.LayoutParams(0, KfScriptUi.m38dp(displayMetrics, 32.0f), 1.0f));
@@ -3113,7 +2938,7 @@ public final class KfScriptUi {
             addSimple(new AzViewBuilder() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda37
                 @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzViewBuilder
                 public final View build(Activity activity, DisplayMetrics displayMetrics, AzScriptsOverlay.AzTheme azTheme, AzScriptsOverlay azScriptsOverlay) {
-                    return this.f$0.m56xac0300e4(strAsString, callableAsCallable, activity, displayMetrics, azTheme, azScriptsOverlay);
+                    return ScriptPanelSession.this.m56xac0300e4(strAsString, callableAsCallable, activity, displayMetrics, azTheme, azScriptsOverlay);
                 }
             });
             return scriptableObject;
@@ -3127,7 +2952,7 @@ public final class KfScriptUi {
             viewBuildM3Button.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda15
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
-                    this.f$0.m55x9b4d3423(callable, view);
+                    ScriptPanelSession.this.m55x9b4d3423(callable, view);
                 }
             });
             linearLayout.addView(viewBuildM3Button, new LinearLayout.LayoutParams(0, KfScriptUi.m38dp(displayMetrics, 32.0f), 1.0f));
@@ -3148,7 +2973,7 @@ public final class KfScriptUi {
             addSimple(new AzViewBuilder() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda0
                 @Override // com.tsuki.mai.scripts.KfScriptUi.ScriptPanelSession.AzViewBuilder
                 public final View build(Activity activity, DisplayMetrics displayMetrics, AzScriptsOverlay.AzTheme azTheme, AzScriptsOverlay azScriptsOverlay) {
-                    return this.f$0.m59xde246727(strAsString, callableAsCallable, activity, displayMetrics, azTheme, azScriptsOverlay);
+                    return ScriptPanelSession.this.m59xde246727(strAsString, callableAsCallable, activity, displayMetrics, azTheme, azScriptsOverlay);
                 }
             });
             return scriptableObject;
@@ -3162,7 +2987,7 @@ public final class KfScriptUi {
             viewBuildM3Button.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda13
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
-                    this.f$0.m58xcd6e9a66(callable, view);
+                    ScriptPanelSession.this.m58xcd6e9a66(callable, view);
                 }
             });
             linearLayout.addView(viewBuildM3Button, new LinearLayout.LayoutParams(0, KfScriptUi.m38dp(displayMetrics, 32.0f), 1.0f));
@@ -3201,7 +3026,7 @@ public final class KfScriptUi {
                 KfScriptUi.MAIN.post(new Runnable() { // from class: com.tsuki.mai.scripts.KfScriptUi$ScriptPanelSession$$ExternalSyntheticLambda38
                     @Override // java.lang.Runnable
                     public final void run() {
-                        this.f$0.m39x6cf66f35();
+                        ScriptPanelSession.this.m39x6cf66f35();
                     }
                 });
             }
@@ -3566,14 +3391,14 @@ public final class KfScriptUi {
     }
 
     private static Dialog createSuiteStyleBottomSheetDialog(Activity activity) {
-        Dialog dialog = new Dialog(activity, R.style.Theme.Translucent.NoTitleBar);
+        Dialog dialog = new Dialog(activity, android.R.style.Theme_Translucent_NoTitleBar);
         Window window = dialog.getWindow();
         if (window != null) {
             window.setGravity(81);
             window.setLayout(-1, -1);
             window.setBackgroundDrawable(new ColorDrawable(-1728053248));
             window.setSoftInputMode(18);
-            window.setWindowAnimations(R.style.Animation.InputMethod);
+            window.setWindowAnimations(android.R.style.Animation_InputMethod);
         }
         return dialog;
     }
@@ -3622,10 +3447,6 @@ public final class KfScriptUi {
         editText.addTextChangedListener(new TextWatcher() { // from class: com.tsuki.mai.scripts.KfScriptUi.1
             final /* synthetic */ FrameLayout val$clearBtn;
 
-            C01551() {
-                frameLayout = frameLayout;
-            }
-
             @Override // android.text.TextWatcher
             public void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
             }
@@ -3651,29 +3472,9 @@ public final class KfScriptUi {
         return editText;
     }
 
-    class C01551 implements TextWatcher {
-        final /* synthetic */ FrameLayout val$clearBtn;
-
-        C01551() {
-            frameLayout = frameLayout;
-        }
-
-        @Override // android.text.TextWatcher
-        public void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-        }
-
-        @Override // android.text.TextWatcher
-        public void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-            frameLayout.setVisibility((charSequence == null || charSequence.length() <= 0) ? 8 : 0);
-        }
-
-        @Override // android.text.TextWatcher
-        public void afterTextChanged(Editable editable) {
-        }
-    }
 
     private static Dialog createOverlayDialog(Activity activity) {
-        Dialog dialog = new Dialog(activity, R.style.Theme.Translucent.NoTitleBar.Fullscreen);
+        Dialog dialog = new Dialog(activity, android.R.style.Theme_Translucent_NoTitleBar_Fullscreen);
         dialog.requestWindowFeature(1);
         Window window = dialog.getWindow();
         if (window != null) {
@@ -3687,7 +3488,7 @@ public final class KfScriptUi {
     }
 
     private static Dialog createBottomSheetDialog(Activity activity) {
-        Dialog dialog = new Dialog(activity, R.style.Theme.Translucent.NoTitleBar.Fullscreen);
+        Dialog dialog = new Dialog(activity, android.R.style.Theme_Translucent_NoTitleBar_Fullscreen);
         dialog.requestWindowFeature(1);
         Window window = dialog.getWindow();
         if (window != null) {
@@ -3697,7 +3498,7 @@ public final class KfScriptUi {
             window.addFlags(2);
             window.setDimAmount(0.55f);
             window.setSoftInputMode(18);
-            window.setWindowAnimations(R.style.Animation.InputMethod);
+            window.setWindowAnimations(android.R.style.Animation_InputMethod);
         }
         return dialog;
     }
@@ -3994,10 +3795,6 @@ public final class KfScriptUi {
         editText.addTextChangedListener(new TextWatcher() { // from class: com.tsuki.mai.scripts.KfScriptUi.2
             final /* synthetic */ FrameLayout val$clearBtn;
 
-            C01562() {
-                frameLayout = frameLayout;
-            }
-
             @Override // android.text.TextWatcher
             public void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
             }
@@ -4017,26 +3814,6 @@ public final class KfScriptUi {
         return editText;
     }
 
-    class C01562 implements TextWatcher {
-        final /* synthetic */ FrameLayout val$clearBtn;
-
-        C01562() {
-            frameLayout = frameLayout;
-        }
-
-        @Override // android.text.TextWatcher
-        public void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-        }
-
-        @Override // android.text.TextWatcher
-        public void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-            frameLayout.setVisibility((charSequence == null || charSequence.length() <= 0) ? 8 : 0);
-        }
-
-        @Override // android.text.TextWatcher
-        public void afterTextChanged(Editable editable) {
-        }
-    }
 
     private static EditText createStandaloneInputBox(Activity activity, final DisplayMetrics displayMetrics, String str) {
         final EditText editText = new EditText(activity);
@@ -4066,32 +3843,14 @@ public final class KfScriptUi {
         return linearLayout;
     }
 
-    class C01573 extends ScrollView {
-        final /* synthetic */ int val$maxPx;
-
-        C01573(Context context) {
-            super(context);
-            i = i;
-        }
-
-        @Override // android.widget.ScrollView, android.widget.FrameLayout, android.view.View
-        protected void onMeasure(int i, int i2) {
-            super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(i, Integer.MIN_VALUE));
-        }
-    }
 
     private static ScrollView wrapMaxHeightScroll(Activity activity, DisplayMetrics displayMetrics, View view, float f) {
-        C01573 c01573 = new ScrollView(activity) { // from class: com.tsuki.mai.scripts.KfScriptUi.3
-            final /* synthetic */ int val$maxPx;
-
-            C01573(Context activity2) {
-                super(activity2);
-                i = i;
-            }
+        ScrollView c01573 = new ScrollView(activity) { // from class: com.tsuki.mai.scripts.KfScriptUi.3
+            final /* synthetic */ int val$maxPx = m38dp(displayMetrics, f);
 
             @Override // android.widget.ScrollView, android.widget.FrameLayout, android.view.View
             protected void onMeasure(int i, int i2) {
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(i, Integer.MIN_VALUE));
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(this.val$maxPx, Integer.MIN_VALUE));
             }
         };
         c01573.setOverScrollMode(2);
