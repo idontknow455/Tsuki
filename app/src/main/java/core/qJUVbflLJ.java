@@ -1,7 +1,6 @@
 package core;
 
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-import sun.misc.Unsafe;
 
 public class qJUVbflLJ {
     public static final /* synthetic */ AtomicReferenceFieldUpdater AAWjF6fH;
