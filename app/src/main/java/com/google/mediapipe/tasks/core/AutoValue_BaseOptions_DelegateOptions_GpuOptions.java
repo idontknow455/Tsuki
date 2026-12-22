@@ -84,7 +84,4 @@ final class AutoValue_BaseOptions_DelegateOptions_GpuOptions extends BaseOptions
         return v9PYFr2V.K9OlLG(sb, this.modelToken, "}");
     }
 
-    public /* synthetic */ AutoValue_BaseOptions_DelegateOptions_GpuOptions(Optional optional, Optional optional2, Optional optional3) {
-        this(optional, optional2, optional3);
-    }
 }
