@@ -13,24 +13,24 @@ import java.util.List;
 // 	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
 // 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
 //  */
-public final class hdYbi {
-    POS_X(0, "Position X"),
-    POS_Y(1, "Position Y"),
-    POS_Z(2, "Position Z"),
-    SCALE(3, "Scale X"),
-    SCALE_Y(4, "Scale Y"),
-    ROTATION(5, "Rotation"),
-    ROTATION_X(6, "Rotation X"),
-    ROTATION_Y(7, "Rotation Y"),
-    OPACITY(8, "Opacity"),
-    ANCHOR_X(9, "Anchor X"),
-    ANCHOR_Y(10, "Anchor Y"),
-    STRENGTH(11, "Anim Strength");
+public enum hdYbi {
+    POS_X("Position X"),
+    POS_Y("Position Y"),
+    POS_Z("Position Z"),
+    SCALE("Scale X"),
+    SCALE_Y("Scale Y"),
+    ROTATION("Rotation"),
+    ROTATION_X("Rotation X"),
+    ROTATION_Y("Rotation Y"),
+    OPACITY("Opacity"),
+    ANCHOR_X("Anchor X"),
+    ANCHOR_Y("Anchor Y"),
+    STRENGTH("Anim Strength");
 
     public static final List ETXmI;
     public static final List LyrUgTu;
     public static final ts1 QVd7WzeM;
-    public static final /* synthetic */ OymPr wG8XtF;
+    public static final OymPr wG8XtF;
     public static final List yzolvGg;
     public final String AAWjF6fH;
     public final String ADIKda;
@@ -47,24 +47,16 @@ public final class hdYbi {
         hdYbi hdybi9 = OPACITY;
         hdYbi hdybi10 = ANCHOR_X;
         hdYbi hdybi11 = ANCHOR_Y;
-        wG8XtF = new OymPr(hdybiArr);
+        wG8XtF = new OymPr(values());
         QVd7WzeM = new ts1(26);
         ETXmI = oq9Xze3p.w1oFEcp8(hdybi, hdybi2, hdybi3, hdybi4, hdybi5, hdybi6, hdybi7, hdybi8, hdybi9, hdybi10, hdybi11);
         yzolvGg = oq9Xze3p.w1oFEcp8(hdybi, hdybi2, hdybi3);
         LyrUgTu = oq9Xze3p.w1oFEcp8(hdybi7, hdybi8, hdybi6);
     }
 
-    public hdYbi(int i, String str) {
-        super(str, i);
+    private hdYbi(String str) {
         this.ADIKda = str;
         this.AAWjF6fH = str;
     }
 
-    public static hdYbi valueOf(String str) {
-        return (hdYbi) Enum.valueOf(hdYbi.class, str);
-    }
-
-    public static hdYbi[] values() {
-        return (hdYbi[]) efpUr.clone();
-    }
 }
