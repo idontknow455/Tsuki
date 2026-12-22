@@ -85,7 +85,4 @@ final class AutoValue_BaseOptions_DelegateOptions_NpuOptions extends BaseOptions
         return H6OWkXZ5h.rGxYDgGQl(this.compilerPluginLibraryDirectory, "}", sb);
     }
 
-    public /* synthetic */ AutoValue_BaseOptions_DelegateOptions_NpuOptions(String str, String str2) {
-        this(str, str2);
-    }
 }
