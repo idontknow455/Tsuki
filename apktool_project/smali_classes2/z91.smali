@@ -1,0 +1,57 @@
+.class public final Lz91;
+.super Lo91;
+.source "SourceFile"
+
+
+# instance fields
+.field public final K9OlLG:Ljava/lang/Integer;
+
+.field public final LyrUgTu:Lq20;
+
+.field public final wZgCypW:Lol1;
+
+.field public final yzolvGg:Lca1;
+
+
+# direct methods
+.method public constructor <init>(Lca1;Lq20;Lol1;Ljava/lang/Integer;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lz91;->yzolvGg:Lca1;
+
+    iput-object p2, p0, Lz91;->LyrUgTu:Lq20;
+
+    iput-object p3, p0, Lz91;->wZgCypW:Lol1;
+
+    iput-object p4, p0, Lz91;->K9OlLG:Ljava/lang/Integer;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic BeCsUfuE()Le91;
+    .locals 0
+
+    iget-object p0, p0, Lz91;->yzolvGg:Lca1;
+
+    return-object p0
+.end method
+
+.method public final DeqBrqJkz()Lol1;
+    .locals 0
+
+    iget-object p0, p0, Lz91;->wZgCypW:Lol1;
+
+    return-object p0
+.end method
+
+.method public final HyZdy()Ljava/lang/Integer;
+    .locals 0
+
+    iget-object p0, p0, Lz91;->K9OlLG:Ljava/lang/Integer;
+
+    return-object p0
+.end method

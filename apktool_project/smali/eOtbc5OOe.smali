@@ -1,0 +1,924 @@
+.class public LeOtbc5OOe;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final f6rOkeW:I
+
+.field public static final whjgU:LeOtbc5OOe;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget v0, LmIuZtFwRG;->ezDzCv6:I
+
+    const v0, 0xbdfcb8
+
+    sput v0, LeOtbc5OOe;->f6rOkeW:I
+
+    new-instance v0, LeOtbc5OOe;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LeOtbc5OOe;->whjgU:LeOtbc5OOe;
+
+    return-void
+.end method
+
+.method public static f6rOkeW(Landroid/content/Context;)I
+    .locals 2
+
+    sget v0, LmIuZtFwRG;->ezDzCv6:I
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object p0
+
+    const-string v1, "com.google.android.gms"
+
+    invoke-virtual {p0, v1, v0}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+
+    move-result-object p0
+    :try_end_0
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    iget p0, p0, Landroid/content/pm/PackageInfo;->versionCode:I
+
+    return p0
+
+    :catch_0
+    return v0
+.end method
+
+
+# virtual methods
+.method public ezDzCv6(Landroid/content/Context;I)I
+    .locals 10
+
+    sget p0, LmIuZtFwRG;->ezDzCv6:I
+
+    :try_start_0
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    const v0, 0x7f10003c
+
+    invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "com.google.android.gms"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    const/4 v0, 0x1
+
+    if-nez p0, :cond_5
+
+    sget-object p0, LmIuZtFwRG;->whjgU:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    goto/16 :goto_2
+
+    :cond_0
+    sget-object p0, LrFNUJbAal;->UgSSdblux:Ljava/lang/Object;
+
+    monitor-enter p0
+
+    :try_start_1
+    sget-boolean v1, LrFNUJbAal;->HFMOOd6dn:Z
+
+    if-eqz v1, :cond_1
+
+    monitor-exit p0
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    goto :goto_1
+
+    :cond_1
+    sput-boolean v0, LrFNUJbAal;->HFMOOd6dn:Z
+
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p1}, LF2hTx;->f6rOkeW(Landroid/content/Context;)Ljs0;
+
+    move-result-object v2
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    const/16 v3, 0x80
+
+    :try_start_2
+    invoke-virtual {v2, v3, v1}, Ljs0;->whjgU(ILjava/lang/String;)Landroid/content/pm/ApplicationInfo;
+
+    move-result-object v1
+
+    iget-object v1, v1, Landroid/content/pm/ApplicationInfo;->metaData:Landroid/os/Bundle;
+    :try_end_2
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_2 .. :try_end_2} :catch_0
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    if-nez v1, :cond_2
+
+    :try_start_3
+    monitor-exit p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    goto :goto_0
+
+    :cond_2
+    :try_start_4
+    const-string v2, "com.google.app.id"
+
+    invoke-virtual {v1, v2}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    const-string v2, "com.google.android.gms.version"
+
+    invoke-virtual {v1, v2}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;)I
+
+    move-result v1
+
+    sput v1, LrFNUJbAal;->pCMOplmOO:I
+    :try_end_4
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_4 .. :try_end_4} :catch_0
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    :catch_0
+    :try_start_5
+    monitor-exit p0
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
+
+    :goto_0
+    sget p0, LrFNUJbAal;->pCMOplmOO:I
+
+    if-eqz p0, :cond_4
+
+    const v1, 0xbdfcb8
+
+    if-ne p0, v1, :cond_3
+
+    goto :goto_2
+
+    :cond_3
+    new-instance p1, Lcom/google/android/gms/common/GooglePlayServicesIncorrectManifestValueException;
+
+    sget p2, LeOtbc5OOe;->f6rOkeW:I
+
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    invoke-static {p0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    add-int/lit8 v0, v0, 0x68
+
+    add-int/2addr v0, v1
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    add-int/lit16 v0, v0, 0xc2
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    const-string v0, "The meta-data tag in your app\'s AndroidManifest.xml does not have the right value.  Expected "
+
+    const-string v2, " but found "
+
+    invoke-static {p2, p0, v0, v2, v1}, LcJndfciT;->O6GpiiET(IILjava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)V
+
+    const-string p0, ".  You must have the following declaration within the <application> element:     <meta-data android:name=\"com.google.android.gms.version\" android:value=\"@integer/google_play_services_version\" />"
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_4
+    new-instance p0, Lcom/google/android/gms/common/GooglePlayServicesMissingManifestValueException;
+
+    const-string p1, "A required meta-data tag in your app\'s AndroidManifest.xml does not exist.  You must have the following declaration within the <application> element:     <meta-data android:name=\"com.google.android.gms.version\" android:value=\"@integer/google_play_services_version\" />"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :goto_1
+    :try_start_6
+    monitor-exit p0
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+
+    throw p1
+
+    :cond_5
+    :goto_2
+    invoke-static {p1}, LmkhcLAB;->UhKhm3qDn(Landroid/content/Context;)Z
+
+    move-result p0
+
+    const/4 v1, 0x0
+
+    if-nez p0, :cond_7
+
+    sget-object p0, LmkhcLAB;->wZgCypW:Ljava/lang/Boolean;
+
+    if-nez p0, :cond_6
+
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object p0
+
+    const-string v2, "android.hardware.type.embedded"
+
+    invoke-virtual {p0, v2}, Landroid/content/pm/PackageManager;->hasSystemFeature(Ljava/lang/String;)Z
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    sput-object p0, LmkhcLAB;->wZgCypW:Ljava/lang/Boolean;
+
+    :cond_6
+    sget-object p0, LmkhcLAB;->wZgCypW:Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p0
+
+    if-nez p0, :cond_7
+
+    move p0, v0
+
+    goto :goto_3
+
+    :cond_7
+    move p0, v1
+
+    :goto_3
+    if-ltz p2, :cond_8
+
+    move v2, v0
+
+    goto :goto_4
+
+    :cond_8
+    move v2, v1
+
+    :goto_4
+    invoke-static {v2}, LNah0nt;->yzolvGg(Z)V
+
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v3
+
+    const/16 v4, 0x1c
+
+    const/16 v5, 0x9
+
+    if-eqz p0, :cond_a
+
+    :try_start_7
+    sget v6, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    if-lt v6, v4, :cond_9
+
+    const v6, 0x8002040
+
+    goto :goto_5
+
+    :cond_9
+    const/16 v6, 0x2040
+
+    :goto_5
+    const-string v7, "com.android.vending"
+
+    invoke-virtual {v3, v7, v6}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+
+    move-result-object v6
+    :try_end_7
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_7 .. :try_end_7} :catch_1
+
+    goto :goto_6
+
+    :catch_1
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p2, " requires the Google Play Store, but it is missing."
+
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    goto/16 :goto_10
+
+    :cond_a
+    const/4 v6, 0x0
+
+    :goto_6
+    :try_start_8
+    sget v7, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    if-lt v7, v4, :cond_b
+
+    const v4, 0x8000040
+
+    goto :goto_7
+
+    :cond_b
+    const/16 v4, 0x40
+
+    :goto_7
+    const-string v7, "com.google.android.gms"
+
+    invoke-virtual {v3, v7, v4}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+
+    move-result-object v4
+    :try_end_8
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_8 .. :try_end_8} :catch_3
+
+    const-class v7, LMxOrvpb7;
+
+    monitor-enter v7
+
+    :try_start_9
+    sget-object v8, LMxOrvpb7;->AAWjF6fH:LMxOrvpb7;
+
+    if-nez v8, :cond_d
+
+    sget-object v8, Lzy1;->f6rOkeW:Lqz;
+
+    const-class v8, Lzy1;
+
+    monitor-enter v8
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_3
+
+    :try_start_a
+    sget-object v9, Lzy1;->ezDzCv6:Landroid/content/Context;
+
+    if-nez v9, :cond_c
+
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v9
+
+    sput-object v9, Lzy1;->ezDzCv6:Landroid/content/Context;
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_2
+
+    :try_start_b
+    monitor-exit v8
+
+    goto :goto_8
+
+    :catchall_2
+    move-exception p0
+
+    goto :goto_9
+
+    :cond_c
+    monitor-exit v8
+
+    :goto_8
+    new-instance v8, LMxOrvpb7;
+
+    invoke-direct {v8, v1}, LMxOrvpb7;-><init>(I)V
+
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    sput-object v8, LMxOrvpb7;->AAWjF6fH:LMxOrvpb7;
+    :try_end_b
+    .catchall {:try_start_b .. :try_end_b} :catchall_3
+
+    goto :goto_a
+
+    :catchall_3
+    move-exception p0
+
+    goto/16 :goto_f
+
+    :goto_9
+    :try_start_c
+    monitor-exit v8
+    :try_end_c
+    .catchall {:try_start_c .. :try_end_c} :catchall_2
+
+    :try_start_d
+    throw p0
+
+    :cond_d
+    :goto_a
+    monitor-exit v7
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_3
+
+    invoke-static {v4}, LMxOrvpb7;->oi1me3gJ(Landroid/content/pm/PackageInfo;)Z
+
+    move-result v7
+
+    if-nez v7, :cond_e
+
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p2, " requires Google Play services, but their signature is invalid."
+
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    goto/16 :goto_10
+
+    :cond_e
+    if-eqz p0, :cond_f
+
+    invoke-static {v6}, LNah0nt;->rj2oTU(Ljava/lang/Object;)V
+
+    invoke-static {v6}, LMxOrvpb7;->oi1me3gJ(Landroid/content/pm/PackageInfo;)Z
+
+    move-result v7
+
+    if-nez v7, :cond_f
+
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p2, " requires Google Play Store, but its signature is invalid."
+
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    goto/16 :goto_10
+
+    :cond_f
+    if-eqz p0, :cond_10
+
+    if-eqz v6, :cond_10
+
+    iget-object p0, v6, Landroid/content/pm/PackageInfo;->signatures:[Landroid/content/pm/Signature;
+
+    aget-object p0, p0, v1
+
+    iget-object v6, v4, Landroid/content/pm/PackageInfo;->signatures:[Landroid/content/pm/Signature;
+
+    aget-object v6, v6, v1
+
+    invoke-virtual {p0, v6}, Landroid/content/pm/Signature;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_10
+
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p2, " requires Google Play Store, but its signature doesn\'t match that of Google Play services."
+
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    goto :goto_10
+
+    :cond_10
+    iget p0, v4, Landroid/content/pm/PackageInfo;->versionCode:I
+
+    const/4 v5, -0x1
+
+    if-ne p0, v5, :cond_11
+
+    move v6, v5
+
+    goto :goto_b
+
+    :cond_11
+    div-int/lit16 v6, p0, 0x3e8
+
+    :goto_b
+    if-ne p2, v5, :cond_12
+
+    goto :goto_c
+
+    :cond_12
+    div-int/lit16 v5, p2, 0x3e8
+
+    :goto_c
+    if-ge v6, v5, :cond_13
+
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p2
+
+    add-int/lit8 v2, v2, 0x31
+
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result p2
+
+    invoke-static {p0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    add-int/2addr v2, p2
+
+    add-int/lit8 v2, v2, 0xb
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result p0
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    add-int/2addr v2, p0
+
+    invoke-direct {p2, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    const/4 v5, 0x2
+
+    goto :goto_10
+
+    :cond_13
+    iget-object p0, v4, Landroid/content/pm/PackageInfo;->applicationInfo:Landroid/content/pm/ApplicationInfo;
+
+    if-nez p0, :cond_14
+
+    :try_start_e
+    const-string p0, "com.google.android.gms"
+
+    invoke-virtual {v3, p0, v1}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+
+    move-result-object p0
+    :try_end_e
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_e .. :try_end_e} :catch_2
+
+    goto :goto_e
+
+    :catch_2
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p2, " requires Google Play services, but they\'re missing when getting application info."
+
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    :goto_d
+    move v5, v0
+
+    goto :goto_10
+
+    :cond_14
+    :goto_e
+    iget-boolean p0, p0, Landroid/content/pm/ApplicationInfo;->enabled:Z
+
+    if-nez p0, :cond_15
+
+    const/4 v5, 0x3
+
+    goto :goto_10
+
+    :cond_15
+    move v5, v1
+
+    goto :goto_10
+
+    :goto_f
+    :try_start_f
+    monitor-exit v7
+    :try_end_f
+    .catchall {:try_start_f .. :try_end_f} :catchall_3
+
+    throw p0
+
+    :catch_3
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p2, " requires Google Play services, but they are missing."
+
+    invoke-virtual {p0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    goto :goto_d
+
+    :goto_10
+    const/16 p0, 0x12
+
+    if-ne v5, p0, :cond_16
+
+    goto :goto_11
+
+    :cond_16
+    if-ne v5, v0, :cond_19
+
+    const-string p2, "com.google.android.gms"
+
+    :try_start_10
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/pm/PackageManager;->getPackageInstaller()Landroid/content/pm/PackageInstaller;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/pm/PackageInstaller;->getAllSessions()Ljava/util/List;
+
+    move-result-object v2
+    :try_end_10
+    .catch Ljava/lang/Exception; {:try_start_10 .. :try_end_10} :catch_4
+
+    invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_17
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_18
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/content/pm/PackageInstaller$SessionInfo;
+
+    invoke-virtual {v3}, Landroid/content/pm/PackageInstaller$SessionInfo;->getAppPackageName()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {p2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_17
+
+    goto :goto_11
+
+    :cond_18
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object p1
+
+    const/16 v0, 0x2000
+
+    :try_start_11
+    invoke-virtual {p1, p2, v0}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+
+    move-result-object p1
+
+    iget-boolean p1, p1, Landroid/content/pm/ApplicationInfo;->enabled:Z
+    :try_end_11
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_11 .. :try_end_11} :catch_4
+
+    move v0, p1
+
+    goto :goto_11
+
+    :catch_4
+    :cond_19
+    move v0, v1
+
+    :goto_11
+    if-eqz v0, :cond_1a
+
+    return p0
+
+    :cond_1a
+    return v5
+.end method
+
+.method public whjgU(ILandroid/content/Context;Ljava/lang/String;)Landroid/content/Intent;
+    .locals 2
+
+    const/4 p0, 0x1
+
+    const-string v0, "com.google.android.gms"
+
+    if-eq p1, p0, :cond_1
+
+    const/4 p0, 0x2
+
+    if-eq p1, p0, :cond_1
+
+    const/4 p0, 0x3
+
+    const/4 p2, 0x0
+
+    if-eq p1, p0, :cond_0
+
+    return-object p2
+
+    :cond_0
+    const-string p0, "package"
+
+    invoke-static {p0, v0, p2}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object p0
+
+    new-instance p1, Landroid/content/Intent;
+
+    const-string p2, "android.settings.APPLICATION_DETAILS_SETTINGS"
+
+    invoke-direct {p1, p2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p0}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+
+    return-object p1
+
+    :cond_1
+    if-eqz p2, :cond_3
+
+    invoke-static {p2}, LmkhcLAB;->UhKhm3qDn(Landroid/content/Context;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    new-instance p0, Landroid/content/Intent;
+
+    const-string p1, "com.google.android.clockwork.home.UPDATE_ANDROID_WEAR_ACTION"
+
+    invoke-direct {p0, p1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    const-string p1, "com.google.android.wearable.app"
+
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    return-object p0
+
+    :cond_3
+    :goto_0
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string p1, "gcore_"
+
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    sget p1, LeOtbc5OOe;->f6rOkeW:I
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, "-"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {p3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_4
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    if-eqz p2, :cond_5
+
+    invoke-virtual {p2}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object p3
+
+    invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_5
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    if-eqz p2, :cond_6
+
+    :try_start_0
+    invoke-static {p2}, LF2hTx;->f6rOkeW(Landroid/content/Context;)Ljs0;
+
+    move-result-object p1
+
+    invoke-virtual {p2}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object p2
+
+    const/4 p3, 0x0
+
+    invoke-virtual {p1, p3, p2}, Ljs0;->ezDzCv6(ILjava/lang/String;)Landroid/content/pm/PackageInfo;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/content/pm/PackageInfo;->versionCode:I
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    :try_end_0
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_6
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-instance p1, Landroid/content/Intent;
+
+    const-string p2, "android.intent.action.VIEW"
+
+    invoke-direct {p1, p2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    const-string p2, "market://details"
+
+    invoke-static {p2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;
+
+    move-result-object p2
+
+    const-string p3, "id"
+
+    invoke-virtual {p2, p3, v0}, Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object p2
+
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p3
+
+    if-nez p3, :cond_7
+
+    const-string p3, "pcampaignid"
+
+    invoke-virtual {p2, p3, p0}, Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    :cond_7
+    invoke-virtual {p2}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+
+    const-string p0, "com.android.vending"
+
+    invoke-virtual {p1, p0}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    const/high16 p0, 0x80000
+
+    invoke-virtual {p1, p0}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    return-object p1
+.end method

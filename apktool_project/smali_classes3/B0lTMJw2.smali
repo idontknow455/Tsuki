@@ -1,0 +1,27 @@
+.class public abstract LB0lTMJw2;
+.super LuSApBf3UC;
+
+
+# direct methods
+.method public static UycxZ1sk(Ljava/util/List;)Ljava/lang/Object;
+    .locals 1
+
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method

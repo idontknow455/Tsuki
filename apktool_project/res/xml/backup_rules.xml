@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="tsuki_access.xml" />
+    <exclude domain="sharedpref" path="tsuki_entitlements.xml" />
+    <exclude domain="sharedpref" path="tsuki_firebase_auth.xml" />
+    <exclude domain="sharedpref" path="tsuki_user_profile.xml" />
+    <exclude domain="sharedpref" path="tsuki_policy_cache.xml" />
+    <exclude domain="sharedpref" path="tsuki_auth_overrides.xml" />
+    <exclude domain="sharedpref" path="tsuki_guard_prefs.xml" />
+</full-backup-content>

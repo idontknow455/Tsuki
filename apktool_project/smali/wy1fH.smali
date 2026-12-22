@@ -1,0 +1,107 @@
+.class public final Lwy1fH;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
+
+
+# instance fields
+.field public final synthetic ezDzCv6:Ljava/lang/Object;
+
+.field public final synthetic f6rOkeW:I
+
+.field public final synthetic whjgU:Landroid/content/Intent;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/content/Intent;Ljava/lang/Object;I)V
+    .locals 0
+
+    iput p3, p0, Lwy1fH;->f6rOkeW:I
+
+    iput-object p1, p0, Lwy1fH;->whjgU:Landroid/content/Intent;
+
+    iput-object p2, p0, Lwy1fH;->ezDzCv6:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final f6rOkeW()V
+    .locals 3
+
+    iget v0, p0, Lwy1fH;->f6rOkeW:I
+
+    const/4 v1, 0x2
+
+    iget-object v2, p0, Lwy1fH;->ezDzCv6:Ljava/lang/Object;
+
+    iget-object p0, p0, Lwy1fH;->whjgU:Landroid/content/Intent;
+
+    packed-switch v0, :pswitch_data_0
+
+    if-eqz p0, :cond_0
+
+    check-cast v2, LE71Tw;
+
+    invoke-virtual {v2, p0, v1}, Landroid/app/Fragment;->startActivityForResult(Landroid/content/Intent;I)V
+
+    :cond_0
+    return-void
+
+    :pswitch_0
+    if-eqz p0, :cond_1
+
+    check-cast v2, Lcom/google/android/gms/common/api/GoogleApiActivity;
+
+    invoke-virtual {v2, p0, v1}, Landroid/app/Activity;->startActivityForResult(Landroid/content/Intent;I)V
+
+    :cond_1
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 0
+
+    :try_start_0
+    invoke-virtual {p0}, Lwy1fH;->f6rOkeW()V
+    :try_end_0
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_1
+
+    :catch_0
+    :try_start_1
+    sget-object p0, Landroid/os/Build;->FINGERPRINT:Ljava/lang/String;
+
+    const-string p2, "generic"
+
+    invoke-virtual {p0, p2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :goto_0
+    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
+
+    return-void
+
+    :goto_1
+    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
+
+    throw p0
+.end method

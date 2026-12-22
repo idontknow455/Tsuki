@@ -1,0 +1,98 @@
+.class Lorg/tensorflow/lite/InterpreterFactoryImpl;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lorg/tensorflow/lite/InterpreterFactoryApi;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method private static native nativeRuntimeVersion()Ljava/lang/String;
+.end method
+
+.method private static native nativeSchemaVersion()Ljava/lang/String;
+.end method
+
+
+# virtual methods
+.method public create(Ljava/io/File;Lorg/tensorflow/lite/InterpreterApi$Options;)Lorg/tensorflow/lite/InterpreterApi;
+    .locals 1
+
+    new-instance p0, Lorg/tensorflow/lite/InterpreterImpl;
+
+    if-nez p2, :cond_0
+
+    const/4 p2, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Lorg/tensorflow/lite/InterpreterImpl$Options;
+
+    invoke-direct {v0, p2}, Lorg/tensorflow/lite/InterpreterImpl$Options;-><init>(Lorg/tensorflow/lite/InterpreterApi$Options;)V
+
+    move-object p2, v0
+
+    :goto_0
+    invoke-direct {p0, p1, p2}, Lorg/tensorflow/lite/InterpreterImpl;-><init>(Ljava/io/File;Lorg/tensorflow/lite/InterpreterImpl$Options;)V
+
+    return-object p0
+.end method
+
+.method public create(Ljava/nio/ByteBuffer;Lorg/tensorflow/lite/InterpreterApi$Options;)Lorg/tensorflow/lite/InterpreterApi;
+    .locals 1
+
+    .line 16
+    new-instance p0, Lorg/tensorflow/lite/InterpreterImpl;
+
+    if-nez p2, :cond_0
+
+    const/4 p2, 0x0
+
+    goto :goto_0
+
+    .line 17
+    :cond_0
+    new-instance v0, Lorg/tensorflow/lite/InterpreterImpl$Options;
+
+    invoke-direct {v0, p2}, Lorg/tensorflow/lite/InterpreterImpl$Options;-><init>(Lorg/tensorflow/lite/InterpreterApi$Options;)V
+
+    move-object p2, v0
+
+    :goto_0
+    invoke-direct {p0, p1, p2}, Lorg/tensorflow/lite/InterpreterImpl;-><init>(Ljava/nio/ByteBuffer;Lorg/tensorflow/lite/InterpreterImpl$Options;)V
+
+    return-object p0
+.end method
+
+.method public runtimeVersion()Ljava/lang/String;
+    .locals 0
+
+    invoke-static {}, Lorg/tensorflow/lite/TensorFlowLite;->init()V
+
+    invoke-static {}, Lorg/tensorflow/lite/InterpreterFactoryImpl;->nativeRuntimeVersion()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public schemaVersion()Ljava/lang/String;
+    .locals 0
+
+    invoke-static {}, Lorg/tensorflow/lite/TensorFlowLite;->init()V
+
+    invoke-static {}, Lorg/tensorflow/lite/InterpreterFactoryImpl;->nativeSchemaVersion()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,84 +1,29 @@
-﻿name: Build TsukiMai (recovered)
+﻿name: Build APK from smali
 
 on:
-  workflow_dispatch:
   push:
     branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
-
-      - name: Accept Android SDK licenses
-        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
-
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.11.1'
-
-      - name: Ownership proof (keystore)
+          java-version: 17
+      - name: Download tools
         run: |
-          mkdir -p _recovery
-          {
-            echo "date: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            echo "repo: $GITHUB_REPOSITORY"
-            echo "commit: $GITHUB_SHA"
-            echo "actor: $GITHUB_ACTOR"
-            echo "package: com.tsuki.mai"
-            echo "keystore: signing/tsukimai.jks (alias tsukimai)"
-            echo "--- keystore certificate ---"
-            keytool -list -v -keystore signing/tsukimai.jks -storepass tsukimai -alias tsukimai | grep -E "Alias name|Owner:|Issuer:|SHA256:|Signature algorithm|Valid from" || true
-          } > _recovery/ownership.txt
-          cat _recovery/ownership.txt
-
-      - name: Fix raw numeric resource values
-        run: python3 tools/fix_res_values.py
-
+          curl -sL -o apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar
+          curl -sL -o uber-apk-signer.jar https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
       - name: Build APK
-        run: |
-          set -o pipefail
-          gradle :app:assembleRelease --stacktrace --no-daemon 2>&1 | tee build.log
-
-      - name: Align and sign APK with recovered keystore
-        if: success()
-        run: |
-          APK=$(ls app/build/outputs/apk/release/*.apk | head -n1)
-          echo "Built APK: $APK"
-          ZIPALIGN=$(ls "$ANDROID_HOME"/build-tools/*/zipalign | tail -n1)
-          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | tail -n1)
-          "$ZIPALIGN" -f 4 "$APK" app/build/outputs/apk/release/app-aligned.apk
-          "$APKSIGNER" sign \
-            --ks signing/tsukimai.jks --ks-pass pass:tsukimai \
-            --key-pass pass:tsukimai --ks-key-alias tsukimai \
-            --out app/build/outputs/apk/release/TsukiMai-release.apk \
-            app/build/outputs/apk/release/app-aligned.apk
-          "$APKSIGNER" verify --print-certs app/build/outputs/apk/release/TsukiMai-release.apk | tee _recovery/apk-signer.txt
-
-      - name: Upload ownership proof
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: ownership-proof
-          path: _recovery/
-
+        run: java -jar apktool.jar b apktool_project -o Suki_unsigned.apk
+      - name: Sign
+        run: java -jar uber-apk-signer.jar --apks Suki_unsigned.apk --out signed_out
       - name: Upload APK
-        if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: TsukiMai-apk
-          path: app/build/outputs/apk/release/TsukiMai-release.apk
-
-      - name: Upload build log
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: build-log
-          path: build.log
+          name: Suki-apk
+          path: signed_out/*.apk

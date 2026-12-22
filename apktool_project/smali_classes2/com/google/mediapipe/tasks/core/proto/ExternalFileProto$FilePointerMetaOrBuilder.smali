@@ -1,0 +1,37 @@
+.class public interface abstract Lcom/google/mediapipe/tasks/core/proto/ExternalFileProto$FilePointerMetaOrBuilder;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LocRHAsFW;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/mediapipe/tasks/core/proto/ExternalFileProto;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "FilePointerMetaOrBuilder"
+.end annotation
+
+
+# virtual methods
+.method public abstract synthetic getDefaultInstanceForType()LfYtANAXOh;
+.end method
+
+.method public abstract getLength()J
+.end method
+
+.method public abstract getPointer()J
+.end method
+
+.method public abstract hasLength()Z
+.end method
+
+.method public abstract hasPointer()Z
+.end method
+
+.method public abstract synthetic isInitialized()Z
+.end method

@@ -1,0 +1,48 @@
+.class public abstract Lcom/google/mediapipe/tasks/core/BaseOptions$DelegateOptions$NpuOptions;
+.super Lcom/google/mediapipe/tasks/core/BaseOptions$DelegateOptions;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/mediapipe/tasks/core/BaseOptions$DelegateOptions;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "NpuOptions"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/mediapipe/tasks/core/BaseOptions$DelegateOptions$NpuOptions$Builder;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/google/mediapipe/tasks/core/BaseOptions$DelegateOptions;-><init>()V
+
+    return-void
+.end method
+
+.method public static builder()Lcom/google/mediapipe/tasks/core/BaseOptions$DelegateOptions$NpuOptions$Builder;
+    .locals 1
+
+    new-instance v0, Lcom/google/mediapipe/tasks/core/AutoValue_BaseOptions_DelegateOptions_NpuOptions$Builder;
+
+    invoke-direct {v0}, Lcom/google/mediapipe/tasks/core/AutoValue_BaseOptions_DelegateOptions_NpuOptions$Builder;-><init>()V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public abstract compilerPluginLibraryDirectory()Ljava/lang/String;
+.end method
+
+.method public abstract dispatchLibraryDirectory()Ljava/lang/String;
+.end method

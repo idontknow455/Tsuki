@@ -1,0 +1,622 @@
+.class public final Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+.super LG07r1S;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/mediapipe/formats/proto/RectProto$RectOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LG07r1S;",
+        "Lcom/google/mediapipe/formats/proto/RectProto$RectOrBuilder;"
+    }
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    invoke-static {}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$000()Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, LG07r1S;-><init>(Lcom/google/protobuf/V1u4irID;)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/google/mediapipe/formats/proto/RectProto$1;)V
+    .locals 0
+
+    .line 8
+    invoke-direct {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic build()LfYtANAXOh;
+    .locals 0
+
+    invoke-virtual {p0}, LG07r1S;->build()Lcom/google/protobuf/V1u4irID;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic buildPartial()LfYtANAXOh;
+    .locals 0
+
+    invoke-super {p0}, LG07r1S;->buildPartial()Lcom/google/protobuf/V1u4irID;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic clear()LiCCvwEy;
+    .locals 0
+
+    invoke-virtual {p0}, LG07r1S;->clear()LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public clearHeight()Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$600(Lcom/google/mediapipe/formats/proto/RectProto$Rect;)V
+
+    return-object p0
+.end method
+
+.method public clearRectId()Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$1200(Lcom/google/mediapipe/formats/proto/RectProto$Rect;)V
+
+    return-object p0
+.end method
+
+.method public clearRotation()Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$1000(Lcom/google/mediapipe/formats/proto/RectProto$Rect;)V
+
+    return-object p0
+.end method
+
+.method public clearWidth()Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$800(Lcom/google/mediapipe/formats/proto/RectProto$Rect;)V
+
+    return-object p0
+.end method
+
+.method public clearXCenter()Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$200(Lcom/google/mediapipe/formats/proto/RectProto$Rect;)V
+
+    return-object p0
+.end method
+
+.method public clearYCenter()Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$400(Lcom/google/mediapipe/formats/proto/RectProto$Rect;)V
+
+    return-object p0
+.end method
+
+.method public bridge synthetic clone()LPya3MTG;
+    .locals 0
+
+    invoke-super {p0}, LG07r1S;->clone()LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic clone()LiCCvwEy;
+    .locals 0
+
+    .line 5
+    invoke-super {p0}, LG07r1S;->clone()LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic clone()Ljava/lang/Object;
+    .locals 0
+
+    .line 6
+    invoke-super {p0}, LG07r1S;->clone()LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic getDefaultInstanceForType()LfYtANAXOh;
+    .locals 0
+
+    invoke-super {p0}, LG07r1S;->getDefaultInstanceForType()Lcom/google/protobuf/V1u4irID;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getHeight()I
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->getHeight()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public getRectId()J
+    .locals 2
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->getRectId()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public getRotation()F
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->getRotation()F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public getWidth()I
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->getWidth()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public getXCenter()I
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->getXCenter()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public getYCenter()I
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->getYCenter()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public hasHeight()Z
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->hasHeight()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public hasRectId()Z
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->hasRectId()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public hasRotation()Z
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->hasRotation()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public hasWidth()Z
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->hasWidth()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public hasXCenter()Z
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->hasXCenter()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public hasYCenter()Z
+    .locals 0
+
+    iget-object p0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast p0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-virtual {p0}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->hasYCenter()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public bridge synthetic internalMergeFrom(LK6SP5uRv;)LPya3MTG;
+    .locals 0
+
+    check-cast p1, Lcom/google/protobuf/V1u4irID;
+
+    invoke-super {p0, p1}, LG07r1S;->internalMergeFrom(Lcom/google/protobuf/V1u4irID;)LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom(LKZyfnzK;LMKhzAcm;)LPya3MTG;
+    .locals 0
+
+    invoke-super {p0, p1, p2}, LG07r1S;->mergeFrom(LKZyfnzK;LMKhzAcm;)LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom([BII)LPya3MTG;
+    .locals 0
+
+    .line 5
+    invoke-super {p0, p1, p2, p3}, LG07r1S;->mergeFrom([BII)LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom([BIILMKhzAcm;)LPya3MTG;
+    .locals 0
+
+    .line 6
+    invoke-super {p0, p1, p2, p3, p4}, LG07r1S;->mergeFrom([BIILMKhzAcm;)LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom(LKZyfnzK;)LiCCvwEy;
+    .locals 0
+
+    .line 9
+    invoke-super {p0, p1}, LPya3MTG;->mergeFrom(LKZyfnzK;)LPya3MTG;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom(LKZyfnzK;LMKhzAcm;)LiCCvwEy;
+    .locals 0
+
+    .line 10
+    invoke-super {p0, p1, p2}, LG07r1S;->mergeFrom(LKZyfnzK;LMKhzAcm;)LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom(LOHcOk;)LiCCvwEy;
+    .locals 0
+
+    .line 7
+    invoke-super {p0, p1}, LPya3MTG;->mergeFrom(LOHcOk;)LPya3MTG;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom(LOHcOk;LMKhzAcm;)LiCCvwEy;
+    .locals 0
+
+    .line 8
+    invoke-super {p0, p1, p2}, LPya3MTG;->mergeFrom(LOHcOk;LMKhzAcm;)LPya3MTG;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom(LfYtANAXOh;)LiCCvwEy;
+    .locals 0
+
+    .line 11
+    invoke-super {p0, p1}, LPya3MTG;->mergeFrom(LfYtANAXOh;)LPya3MTG;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom(Ljava/io/InputStream;)LiCCvwEy;
+    .locals 0
+
+    .line 12
+    invoke-super {p0, p1}, LPya3MTG;->mergeFrom(Ljava/io/InputStream;)LPya3MTG;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom(Ljava/io/InputStream;LMKhzAcm;)LiCCvwEy;
+    .locals 0
+
+    .line 13
+    invoke-super {p0, p1, p2}, LPya3MTG;->mergeFrom(Ljava/io/InputStream;LMKhzAcm;)LPya3MTG;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom([B)LiCCvwEy;
+    .locals 0
+
+    .line 14
+    invoke-super {p0, p1}, LPya3MTG;->mergeFrom([B)LPya3MTG;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom([BII)LiCCvwEy;
+    .locals 0
+
+    .line 15
+    invoke-super {p0, p1, p2, p3}, LG07r1S;->mergeFrom([BII)LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom([BIILMKhzAcm;)LiCCvwEy;
+    .locals 0
+
+    .line 16
+    invoke-super {p0, p1, p2, p3, p4}, LG07r1S;->mergeFrom([BIILMKhzAcm;)LG07r1S;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic mergeFrom([BLMKhzAcm;)LiCCvwEy;
+    .locals 0
+
+    .line 17
+    invoke-super {p0, p1, p2}, LPya3MTG;->mergeFrom([BLMKhzAcm;)LPya3MTG;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public setHeight(I)Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0, p1}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$500(Lcom/google/mediapipe/formats/proto/RectProto$Rect;I)V
+
+    return-object p0
+.end method
+
+.method public setRectId(J)Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0, p1, p2}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$1100(Lcom/google/mediapipe/formats/proto/RectProto$Rect;J)V
+
+    return-object p0
+.end method
+
+.method public setRotation(F)Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0, p1}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$900(Lcom/google/mediapipe/formats/proto/RectProto$Rect;F)V
+
+    return-object p0
+.end method
+
+.method public setWidth(I)Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0, p1}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$700(Lcom/google/mediapipe/formats/proto/RectProto$Rect;I)V
+
+    return-object p0
+.end method
+
+.method public setXCenter(I)Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0, p1}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$100(Lcom/google/mediapipe/formats/proto/RectProto$Rect;I)V
+
+    return-object p0
+.end method
+
+.method public setYCenter(I)Lcom/google/mediapipe/formats/proto/RectProto$Rect$Builder;
+    .locals 1
+
+    invoke-virtual {p0}, LG07r1S;->copyOnWrite()V
+
+    iget-object v0, p0, LG07r1S;->instance:Lcom/google/protobuf/V1u4irID;
+
+    check-cast v0, Lcom/google/mediapipe/formats/proto/RectProto$Rect;
+
+    invoke-static {v0, p1}, Lcom/google/mediapipe/formats/proto/RectProto$Rect;->access$300(Lcom/google/mediapipe/formats/proto/RectProto$Rect;I)V
+
+    return-object p0
+.end method
