@@ -218,7 +218,4 @@ final class AutoValue_ObjectDetector_ObjectDetectorOptions extends ObjectDetecto
         return v9PYFr2V.K9OlLG(sb, this.errorListener, "}");
     }
 
-    public /* synthetic */ AutoValue_ObjectDetector_ObjectDetectorOptions(BaseOptions baseOptions, RunningMode runningMode, Optional optional, Optional optional2, Optional optional3, List list, List list2, Optional optional4, Optional optional5) {
-        this(baseOptions, runningMode, optional, optional2, optional3, list, list2, optional4, optional5);
-    }
 }
