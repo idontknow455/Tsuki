@@ -3493,110 +3493,21 @@ public abstract class IbZHUkiv {
         return arrayList;
     }
 
-    
-//         if (r2.equals("green") == false) goto L26;
-//      */
-    
-//         r2 = core.tIm1TTabZ.UhKhm3qDn;
-//      */
-    
-        return core.tIm1TTabZ.LjzdkTaiR;
-//      */
-    
-//         if (r2.equals("blue") == false) goto L26;
-//      */
-    
-//         if (r2.equals("biru") == false) goto L26;
-//      */
-    
-//         r2 = core.tIm1TTabZ.UhKhm3qDn;
-//      */
-    
-        return core.tIm1TTabZ.j8bBm6Bc;
-//      */
-    
-//         if (r2.equals("red") == false) goto L26;
-//      */
-    
-//         r2 = core.tIm1TTabZ.UhKhm3qDn;
-//      */
-    
-        return core.tIm1TTabZ.wG8XtF;
-//      */
-    
-//         if (r2.equals("merah") != false) goto L28;
-//      */
-    
-//         if (r2.equals("hijau") == false) goto L26;
-//      */
-//     /*
-//         Code decompiled incorrectly, please refer to instructions dump.
-//         To view partially-correct code enable 'Show inconsistent code' option in preferences
-//     */
-    public static final long JDp16(java.lang.String r2) {
-//         /*
-//             java.util.Locale r0 = java.util.Locale.ROOT
-//             java.lang.String r2 = r2.toLowerCase(r0)
-//             r2.getClass()
-//             int r0 = r2.hashCode()
-            switch(r0) {
-//                 case 112785: goto L48;
-//                 case 3024074: goto L3a;
-//                 case 3027034: goto L31;
-//                 case 98619139: goto L23;
-//                 case 99279229: goto L1a;
-//                 case 103785345: goto L11;
-//                 default: goto L10;
-            }
-//         L10:
-//             goto L50
-//         L11:
-//             java.lang.String r0 = "merah"
-//             boolean r2 = r2.equals(r0)
-//             if (r2 == 0) goto L50
-//             goto L55
-//         L1a:
-//             java.lang.String r0 = "hijau"
-//             boolean r2 = r2.equals(r0)
-//             if (r2 != 0) goto L2c
-//             goto L50
-//         L23:
-//             java.lang.String r0 = "green"
-//             boolean r2 = r2.equals(r0)
-//             if (r2 != 0) goto L2c
-//             goto L50
-//         L2c:
-//             int r2 = core.tIm1TTabZ.UhKhm3qDn
-//             long r0 = core.tIm1TTabZ.LjzdkTaiR
-//             return r0
-//         L31:
-//             java.lang.String r0 = "blue"
-//             boolean r2 = r2.equals(r0)
-//             if (r2 != 0) goto L43
-//             goto L50
-//         L3a:
-//             java.lang.String r0 = "biru"
-//             boolean r2 = r2.equals(r0)
-//             if (r2 != 0) goto L43
-//             goto L50
-//         L43:
-//             int r2 = core.tIm1TTabZ.UhKhm3qDn
-//             long r0 = core.tIm1TTabZ.j8bBm6Bc
-//             return r0
-//         L48:
-//             java.lang.String r0 = "red"
-//             boolean r2 = r2.equals(r0)
-//             if (r2 != 0) goto L55
-//         L50:
-//             V5wTnZ r2 = core.XcKdE5p6S.f6rOkeW
-//             long r0 = core.XcKdE5p6S.jFnKp
-//             return r0
-//         L55:
-//             int r2 = core.tIm1TTabZ.UhKhm3qDn
-//             long r0 = core.tIm1TTabZ.wG8XtF
-//             return r0
-//         */
-//         throw new UnsupportedOperationException("Not implemented):long");
+    public static final long JDp16(String colorName) {
+        colorName.getClass();
+        switch (colorName.toLowerCase(java.util.Locale.ROOT)) {
+            case "green":
+            case "hijau":
+                return tIm1TTabZ.LjzdkTaiR;
+            case "blue":
+            case "biru":
+                return tIm1TTabZ.j8bBm6Bc;
+            case "red":
+            case "merah":
+                return tIm1TTabZ.wG8XtF;
+            default:
+                return XcKdE5p6S.jFnKp;
+        }
     }
 
     public static final String JYycKj(String str, String str2, String str3) {
@@ -7013,7 +6924,7 @@ public abstract class IbZHUkiv {
 //      */
     
 //         r9.nccOKIk2y();
-        udFZ2CUi(r9);
+// Removed orphaned statement from failed JADX method: udFZ2CUi(r9);
 //      */
     
 //         return r7;
@@ -7040,7 +6951,7 @@ public abstract class IbZHUkiv {
 //         if (r10.equals("GlbO") != false) goto L97;
 //      */
     
-        return nATouEU(r9, r11);
+// Removed orphaned statement from failed JADX method: return nATouEU(r9, r11);
 //      */
     
 //         if (r10.equals("tdta") != false) goto L90;
