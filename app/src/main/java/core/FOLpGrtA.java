@@ -1369,7 +1369,7 @@ public final class FOLpGrtA implements clnTCv2M {
         if (f < 0.8f) {
             return "辷ｬ蜀・ｽｦ・ｯ辷ｬ・ｼ辷ｬ・ｾ辷ｬ繝ｻ・ｦ・｡";
         }
-        return f > 1.25f ? "辷ｬ・ｲ辷ｬ繝ｻ : "辷ｬ・ｨ辷ｬ・ｰ辷ｬ・ｮ辷ｬ・ｾ辷ｬ・ｲ";
+        return f > 1.25f ? "辷ｬ・ｲ辷ｬ繝ｻ" : "辷ｬ・ｨ辷ｬ・ｰ辷ｬ・ｮ辷ｬ・ｾ辷ｬ・ｲ";
     }
 
     @Override // core.clnTCv2M
@@ -1390,7 +1390,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String AYxwr(String str) {
-        return FrFCZD.M2b6zB(str) ? "辷ｬ蜀・ｽｦ・ｯ辷ｬ・ｼ辷ｰ繝ｻ・ｦ繝ｻ : "辷ｬ蜀・ｽｦ・ｯ辷ｬ・ｼ辷ｰ繝ｻ・ｦ繝ｻ・ゑｽｷ ".concat(str);
+        return FrFCZD.M2b6zB(str) ? "辷ｬ蜀・ｽｦ・ｯ辷ｬ・ｼ辷ｰ繝ｻ・ｦ繝ｻ" : "辷ｬ蜀・ｽｦ・ｯ辷ｬ・ｼ辷ｰ繝ｻ・ｦ繝ｻ・ゑｽｷ ".concat(str);
     }
 
     @Override // core.clnTCv2M
@@ -1513,7 +1513,7 @@ public final class FOLpGrtA implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String BEo3CeU(String str) {
         str.getClass();
-        return str.concat("-辷ｬ繝ｻ辷ｬ・ｸ辷ｰ繝ｻ・ｦ・ｭ 辷ｬ・ｹ辷ｬ・ｯ辷ｬ・ｼ辷ｰ繝ｻ・ｦ蟾ｵ・ｧ繝ｻ);
+        return str.concat("-辷ｬ繝ｻ辷ｬ・ｸ辷ｰ繝ｻ・ｦ・ｭ 辷ｬ・ｹ辷ｬ・ｯ辷ｬ・ｼ辷ｰ繝ｻ・ｦ蟾ｵ・ｧ繝ｻ");
     }
 
     @Override // core.clnTCv2M
@@ -1578,7 +1578,7 @@ public final class FOLpGrtA implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String BbCaqb(int i, boolean z) {
-        return z ? lwH0w.ADIKda(i, "辷ｬ・ｭ辷ｬ・ｿ辷ｬ・｡辷ｬ・ｿ辷ｬ繝ｻ辷ｬ繝ｻ・ｦ・ｪ辷ｰ雋｡・ｦ貂ｸ・ｦ・ｿ辷ｬ・ｮ辷ｬ・ｾ辷ｬ繝ｻ・ｦ繝ｻ辷ｬ・ｹ辷ｬ螢滂ｽｧ雋｡・ｦ蟾ｵ・ｧ繝ｻ・ゑｽｷ ", "% ・ゑｽｷ 辷ｬ螢滂ｽｦ・ｾ辷ｬ・ｲ辷ｬ・ｾ辷ｬ・ｨ辷ｰ驥托ｽｦ・ｰ 辷ｬ・ｸ辷ｬ・ｮ辷ｬ・ｯ辷ｬ・ｼ 辷ｬ・･辷ｰ繝ｻ・ｦ・ｮ辷ｰ繝ｻ辷ｬ繝ｻ・ｦ蟾ｵ・ｧ繝ｻ) : lwH0w.ADIKda(i, "辷ｬ・ｪ辷ｰ雋｡・ｦ・ｰ辷ｬ・ｿ辷ｬ・ｭ辷ｬ・ｿ辷ｬ髴橸ｽｦ・ｯ辷ｬ・ｼ辷ｰ繝ｻ・ｦ・ｰ 辷ｬ諞ｫ・ｦ・ｨ辷ｰ雋｡・ｦ・ｯ 辷ｬ・ｭ辷ｬ・ｿ辷ｬ・｡辷ｬ・ｿ辷ｬ繝ｻ辷ｬ繝ｻ・ｦ・ｪ辷ｰ雋｡・ｦ貂ｸ・ｦ・ｿ辷ｬ・ｮ辷ｬ・ｾ辷ｬ繝ｻ・ｦ繝ｻ辷ｬ・ｹ辷ｬ螢滂ｽｧ雋｡・ｦ蟾ｵ・ｧ繝ｻ・ゑｽｷ ", "%");
+
     }
 
     @Override // core.clnTCv2M
