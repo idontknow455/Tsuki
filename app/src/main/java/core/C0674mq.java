@@ -11,7 +11,7 @@ public final class C0674mq {
     public final AudioFocusRequest ul9uLJUM;
     public final Handler whjgU;
 
-    public C0674mq(C0523im c0523im, Handler handler, C0609kz c0609kz) {
+    public C0674mq(AudioManager.OnAudioFocusChangeListener c0523im, Handler handler, C0609kz c0609kz) {
         this.whjgU = handler;
         this.ezDzCv6 = c0609kz;
         this.f6rOkeW = c0523im;

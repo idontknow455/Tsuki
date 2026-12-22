@@ -152,9 +152,5 @@ public class Timers {
         public int hashCode() {
             return (int) this.expiration;
         }
-
-        public /* synthetic */ Timeout() {
-            this();
-        }
     }
 }

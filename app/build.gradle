@@ -2,10 +2,54 @@ plugins {
     id 'com.android.application'
 }
 
+// The recovered protobuf runtime references sun.misc.Unsafe. Android's SDK
+// stubs omit this JDK type, so expose the JDK signature at compile time only.
+// The class is not packaged in the APK; Android supplies its platform runtime.
+def jdkHome = new File(System.getProperty("java.home"))
+def jdkUnsupportedJmod = new File(jdkHome, "jmods/jdk.unsupported.jmod")
+if (!jdkUnsupportedJmod.isFile() && jdkHome.parentFile != null) {
+    jdkUnsupportedJmod = new File(jdkHome.parentFile, "jmods/jdk.unsupported.jmod")
+}
+def unsafeCompileApiDir = file("$buildDir/compileOnly/unsafe")
+
+tasks.register("prepareUnsafeCompileApi") {
+    inputs.file(jdkUnsupportedJmod)
+    outputs.file(file("$buildDir/compileOnly/unsafe/sun/misc/Unsafe.class"))
+    doLast {
+        if (!jdkUnsupportedJmod.isFile()) {
+            throw new GradleException("The build JDK must provide jmods/jdk.unsupported.jmod for the legacy protobuf runtime.")
+        }
+        delete(unsafeCompileApiDir)
+        copy {
+            from(zipTree(jdkUnsupportedJmod)) {
+                include "classes/sun/misc/Unsafe.class"
+                eachFile { details ->
+                    details.path = details.path.substring("classes/".length())
+                }
+                includeEmptyDirs = false
+            }
+            into(unsafeCompileApiDir)
+        }
+    }
+}
+
+tasks.withType(org.gradle.api.tasks.compile.JavaCompile).configureEach {
+    dependsOn(tasks.named("prepareUnsafeCompileApi"))
+}
+
 android {
     sourceSets {
         main {
             jniLibs.srcDirs = ['src/main/lib']
+
+            // The Android app does not use Rhino's AWT/Swing desktop tools.
+            // Keep the scripting engine and CLI support, but omit desktop UIs.
+            java {
+                exclude 'org/mozilla/javascript/tools/debugger/**'
+                exclude 'org/mozilla/javascript/tools/shell/ConsoleTextArea.java'
+                exclude 'org/mozilla/javascript/tools/shell/ConsoleWriter.java'
+                exclude 'org/mozilla/javascript/tools/shell/JSConsole.java'
+            }
         }
     }
 	namespace "com.tsuki.mai"
@@ -44,6 +88,7 @@ android {
 }
 
 dependencies {
-    // TODO: dependencies
+    // Compile against the JDK signature only; never package Unsafe in the APK.
+    compileOnly files(unsafeCompileApiDir)
 }
 

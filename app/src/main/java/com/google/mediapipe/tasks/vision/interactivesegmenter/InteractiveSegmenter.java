@@ -364,15 +364,6 @@ public final class InteractiveSegmenter extends BaseVisionTaskApi {
             return ImageSegmenterResult.create(optionalEmpty, optionalEmpty2, arrayList2, BaseVisionTaskApi.generateResultTimestampMs(RunningMode.IMAGE, list.get(i)));
         }
 
-        @Override // com.google.mediapipe.tasks.core.OutputHandler.OutputPacketConverter
-        public /* bridge */ /* synthetic */ MPImage convertToTaskInput(List list) {
-            return convertToTaskInput((List<Packet>) list);
-        }
-
-        @Override // com.google.mediapipe.tasks.core.OutputHandler.OutputPacketConverter
-        public /* bridge */ /* synthetic */ TaskResult convertToTaskResult(List list) {
-            return convertToTaskResult((List<Packet>) list);
-        }
     }
 
     public void segmentWithResultListener(MPImage mPImage, RegionOfInterest regionOfInterest) {
