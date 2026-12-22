@@ -283,7 +283,7 @@ public abstract class UkhMl {
 //         r4.add(r1);
 //      */
     
-        core.hLre3N.wZgCypW(r5);
+        // Removed orphaned statement from incomplete JADX method.
 //      */
     
 //         return r16;
@@ -351,7 +351,7 @@ public abstract class UkhMl {
 //         r1.put("baseColorFactor.a", java.lang.Float.valueOf(r2));
 //      */
     
-        core.hLre3N.wZgCypW(r5);
+        // Removed orphaned statement from incomplete JADX method.
 //      */
     
 //         return r16;
