@@ -106,12 +106,7 @@ public abstract class G07r1S extends Pya3MTG {
         return mergeFrom(v1u4irID);
     }
 
-    @Override // core.Pya3MTG
-    public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2) {
-        return mergeFrom(bArr, 0, i2);
-    }
-
-    @Override // core.Pya3MTG
+@Override // core.Pya3MTG
     public /* bridge */ /* synthetic */ Pya3MTG mergeFrom(byte[] bArr, int i, int i2, MKhzAcm mKhzAcm) {
         return mergeFrom(bArr, 0, i2, mKhzAcm);
     }
