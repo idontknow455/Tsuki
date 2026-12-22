@@ -26,14 +26,6 @@ public enum rMiNPd {
         this.displayName = str;
     }
 
-    public static rMiNPd valueOf(String str) {
-        return (rMiNPd) Enum.valueOf(rMiNPd.class, str);
-    }
-
-    public static rMiNPd[] values() {
-        return (rMiNPd[]) $VALUES.clone();
-    }
-
     public final String f6rOkeW() {
         return this.displayName;
     }
