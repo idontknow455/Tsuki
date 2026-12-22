@@ -721,10 +721,10 @@ public abstract class uQWw0DwbQ {
                 if (number.intValue() <= 256) {
                     Number number2 = (Number) obj5;
                     if (number2.intValue() > 256 || number.intValue() <= 0 || number2.intValue() <= 0) {
-                        arrayList.add(new rZajfrK("icon.size", "icon.png is " + obj6 + "ﾃ・ + obj5 + "; the limit is 256ﾃ・56", 8, str22));
+                        arrayList.add(new rZajfrK("icon.size", "icon.png is " + obj6 + " × " + obj5 + "; the limit is 256×256", 8, str22));
                     }
                 } else {
-                    arrayList.add(new rZajfrK("icon.size", "icon.png is " + obj6 + "ﾃ・ + obj5 + "; the limit is 256ﾃ・56", 8, str22));
+                    arrayList.add(new rZajfrK("icon.size", "icon.png is " + obj6 + " × " + obj5 + "; the limit is 256×256", 8, str22));
                 }
             }
         }
