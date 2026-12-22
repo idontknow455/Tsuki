@@ -94,9 +94,6 @@ public final class iiBFhl6 extends d8JNVniWx {
         this.HFMOOd6dn = accessibilityManager;
         this.pCMOplmOO = 100L;
         this.ADIKda = new AccessibilityManager.AccessibilityStateChangeListener() { // from class: C7jt2PMbR
-            public /* synthetic */ C7jt2PMbR() {
-            }
-
             @Override // android.view.accessibility.AccessibilityManager.AccessibilityStateChangeListener
             public final void onAccessibilityStateChanged(boolean z) {
                 iiBFhl6 iibfhl6 = this.f6rOkeW;
@@ -104,9 +101,6 @@ public final class iiBFhl6 extends d8JNVniWx {
             }
         };
         this.AAWjF6fH = new AccessibilityManager.TouchExplorationStateChangeListener() { // from class: pXUHPp2d
-            public /* synthetic */ pXUHPp2d() {
-            }
-
             @Override // android.view.accessibility.AccessibilityManager.TouchExplorationStateChangeListener
             public final void onTouchExplorationStateChanged(boolean z) {
                 iiBFhl6 iibfhl6 = this.f6rOkeW;
