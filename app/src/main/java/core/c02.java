@@ -6,7 +6,7 @@ import java.util.concurrent.Callable;
 public final class c02 implements Callable {
     public final long f6rOkeW;
 
-    public c02(long j) {
+    {
         this.f6rOkeW = j;
     }
 

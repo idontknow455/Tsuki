@@ -6,7 +6,7 @@ public final class c00 implements HgJy4y4c {
     public final mn0 AAWjF6fH;
     public final f00 ADIKda;
 
-    public c00(f00 f00Var, mn0 mn0Var) {
+    {
         this.ADIKda = f00Var;
         this.AAWjF6fH = mn0Var;
     }

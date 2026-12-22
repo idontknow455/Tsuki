@@ -740,9 +740,9 @@ public final class KfScriptUi {
         linearLayout3.addView(textView);
         TextView textView2 = new TextView(activity);
         if (z) {
-            str = "Handle tepi " + (zIsEdgeSideRight ? "kanan" : "kiri") + " ﾂｷ geser untuk pindah";
+            str = "Handle tepi " + (zIsEdgeSideRight ? "kanan" : "kiri") + " ・ゑｽｷ geser untuk pindah";
         } else {
-            str = "Edge handle on " + (zIsEdgeSideRight ? "right" : "left") + " ﾂｷ drag to reposition";
+            str = "Edge handle on " + (zIsEdgeSideRight ? "right" : "left") + " ・ゑｽｷ drag to reposition";
         }
         textView2.setText(str);
         textView2.setTextColor(TXT_MUTED);
@@ -908,7 +908,7 @@ public final class KfScriptUi {
             str3 = "v" + scriptInfo.version.trim();
         }
         AzMarqueeTextView azMarqueeTextView2 = new AzMarqueeTextView(activity);
-        azMarqueeTextView2.setText((z ? "Oleh " : "By ") + strTrim + "  ﾂｷ  " + str3);
+        azMarqueeTextView2.setText((z ? "Oleh " : "By ") + strTrim + "  ・ゑｽｷ  " + str3);
         azMarqueeTextView2.setTextColor(-5000269);
         azMarqueeTextView2.setTextSize(2, 12.0f);
         LinearLayout.LayoutParams layoutParams4 = new LinearLayout.LayoutParams(-1, -2);
@@ -916,7 +916,7 @@ public final class KfScriptUi {
         azMarqueeTextView2.setLayoutParams(layoutParams4);
         linearLayout3.addView(azMarqueeTextView2);
         AzMarqueeTextView azMarqueeTextView3 = new AzMarqueeTextView(activity);
-        azMarqueeTextView3.setText((scriptInfo.fileName != null ? scriptInfo.fileName : "script.js") + "  ﾂｷ  " + fileSize);
+        azMarqueeTextView3.setText((scriptInfo.fileName != null ? scriptInfo.fileName : "script.js") + "  ・ゑｽｷ  " + fileSize);
         azMarqueeTextView3.setTextColor(TXT_MUTED);
         azMarqueeTextView3.setTextSize(2, 12.0f);
         LinearLayout.LayoutParams layoutParams5 = new LinearLayout.LayoutParams(-1, -2);
@@ -1026,7 +1026,7 @@ public final class KfScriptUi {
             azMarqueeTextView4.setTypeface(Typeface.SANS_SERIF, 1);
             linearLayout7.addView(azMarqueeTextView4);
             TextView textView4 = new TextView(activity);
-            textView4.setText("Rhino JS  ﾂｷ  " + fileSize);
+            textView4.setText("Rhino JS  ・ゑｽｷ  " + fileSize);
             textView4.setTextColor(TXT_HINT);
             textView4.setTextSize(2, 11.0f);
             linearLayout7.addView(textView4);
@@ -1246,9 +1246,9 @@ public final class KfScriptUi {
             }
         }
         if (z) {
-            return "Skrip Tsuki Mai adalah file .js yang berjalan di sandbox Rhino tanpa akses file atau jaringan.\n\nHeader metadata:\n// @name Nama Skrip\n// @short Short\n// @icon layers\n// @author Namamu\n// @version 1.0\n// @description Penjelasan singkat skrip.\n\nNamespace API 1.7.2:\n窶｢ kf.project 窶・info proyek, durasi, fps, playhead, seleksi\n窶｢ kf.layers 窶・tambah, duplikasi, potong, parent, hapus layer\n窶｢ kf.keyframes 窶・baca & tulis keyframe + bezier easing\n窶｢ kf.text 窶・tambah & ubah style teks\n窶｢ kf.fx 窶・katalog efek, pasang, ubah parameter\n窶｢ kf.frames 窶・sample luma, deteksi dead frame, depth layer\n窶｢ kf.ui 窶・panel kontrol, toast, confirm, progress\n窶｢ kf.storage 窶・simpan pengaturan skrip secara persisten\n\nSetiap aksi otomatis dibungkus dalam 1-Tap Undo.";
+            return "Skrip Tsuki Mai adalah file .js yang berjalan di sandbox Rhino tanpa akses file atau jaringan.\n\nHeader metadata:\n// @name Nama Skrip\n// @short Short\n// @icon layers\n// @author Namamu\n// @version 1.0\n// @description Penjelasan singkat skrip.\n\nNamespace API 1.7.2:\n遯ｶ・｢ kf.project 遯ｶ繝ｻinfo proyek, durasi, fps, playhead, seleksi\n遯ｶ・｢ kf.layers 遯ｶ繝ｻtambah, duplikasi, potong, parent, hapus layer\n遯ｶ・｢ kf.keyframes 遯ｶ繝ｻbaca & tulis keyframe + bezier easing\n遯ｶ・｢ kf.text 遯ｶ繝ｻtambah & ubah style teks\n遯ｶ・｢ kf.fx 遯ｶ繝ｻkatalog efek, pasang, ubah parameter\n遯ｶ・｢ kf.frames 遯ｶ繝ｻsample luma, deteksi dead frame, depth layer\n遯ｶ・｢ kf.ui 遯ｶ繝ｻpanel kontrol, toast, confirm, progress\n遯ｶ・｢ kf.storage 遯ｶ繝ｻsimpan pengaturan skrip secara persisten\n\nSetiap aksi otomatis dibungkus dalam 1-Tap Undo.";
         }
-        return "Tsuki Mai scripts are .js files running in a sealed Rhino sandbox with no file or network access.\n\nMetadata header:\n// @name Script Name\n// @short Short\n// @icon layers\n// @author Your Name\n// @version 1.0\n// @description Short description.\n\n1.7.2 API namespaces:\n窶｢ kf.project 窶・project info, duration, fps, playhead, selection\n窶｢ kf.layers 窶・add, duplicate, split, parent, remove layers\n窶｢ kf.keyframes 窶・get/set keyframes with bezier easing\n窶｢ kf.text 窶・add & edit text styling\n窶｢ kf.fx 窶・effect catalog, apply, edit parameters\n窶｢ kf.frames 窶・luma sampling, dead frames, depth layer\n窶｢ kf.ui 窶・side panel controls, toast, confirm, progress\n窶｢ kf.storage 窶・persistent per-script key/value storage\n\nAll edits are automatically grouped into 1-Tap Undo.";
+        return "Tsuki Mai scripts are .js files running in a sealed Rhino sandbox with no file or network access.\n\nMetadata header:\n// @name Script Name\n// @short Short\n// @icon layers\n// @author Your Name\n// @version 1.0\n// @description Short description.\n\n1.7.2 API namespaces:\n遯ｶ・｢ kf.project 遯ｶ繝ｻproject info, duration, fps, playhead, selection\n遯ｶ・｢ kf.layers 遯ｶ繝ｻadd, duplicate, split, parent, remove layers\n遯ｶ・｢ kf.keyframes 遯ｶ繝ｻget/set keyframes with bezier easing\n遯ｶ・｢ kf.text 遯ｶ繝ｻadd & edit text styling\n遯ｶ・｢ kf.fx 遯ｶ繝ｻeffect catalog, apply, edit parameters\n遯ｶ・｢ kf.frames 遯ｶ繝ｻluma sampling, dead frames, depth layer\n遯ｶ・｢ kf.ui 遯ｶ繝ｻside panel controls, toast, confirm, progress\n遯ｶ・｢ kf.storage 遯ｶ繝ｻpersistent per-script key/value storage\n\nAll edits are automatically grouped into 1-Tap Undo.";
     }
 
     private static CharSequence formatScriptGuideSpannable(String str) {
@@ -1525,7 +1525,7 @@ public final class KfScriptUi {
         final Dialog dialogCreateOverlayDialog = createOverlayDialog(activity);
         LinearLayout linearLayoutCreateCenterCard = createCenterCard(activity, displayMetrics);
         linearLayoutCreateCenterCard.addView(makeLabel(activity, displayMetrics, "Run \"" + scriptInfo.name + "\"?", 17.0f, -1, true));
-        TextView textViewMakeLabel = makeLabel(activity, displayMetrics, "Author: " + scriptInfo.author + "  ﾂｷ  v" + scriptInfo.version + "\n\n" + scriptInfo.description + "\n\nScripts run in a sealed sandbox with no file or network access. Changes undo in one tap.", 13.5f, -5000269, false);
+        TextView textViewMakeLabel = makeLabel(activity, displayMetrics, "Author: " + scriptInfo.author + "  ・ゑｽｷ  v" + scriptInfo.version + "\n\n" + scriptInfo.description + "\n\nScripts run in a sealed sandbox with no file or network access. Changes undo in one tap.", 13.5f, -5000269, false);
         textViewMakeLabel.setLineSpacing(TypedValue.applyDimension(1, 3.0f, displayMetrics), 1.0f);
         LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, -2);
         layoutParams.topMargin = m38dp(displayMetrics, 10.0f);
@@ -2386,7 +2386,7 @@ public final class KfScriptUi {
             final /* synthetic */ boolean[] val$checked;
             final /* synthetic */ AtomicReference val$rowRef;
 
-            C01624(boolean[] zArr, AtomicReference atomicReference) {
+            {
                 this.val$checked = zArr;
                 this.val$rowRef = atomicReference;
             }
@@ -2472,7 +2472,7 @@ public final class KfScriptUi {
             final /* synthetic */ String[] val$textHolder;
             final /* synthetic */ AtomicReference val$tvRef;
 
-            C01635(String[] strArr, AtomicReference atomicReference) {
+            {
                 this.val$textHolder = strArr;
                 this.val$tvRef = atomicReference;
             }
@@ -2585,7 +2585,7 @@ public final class KfScriptUi {
             final /* synthetic */ double val$step;
             final /* synthetic */ double[] val$valHolder;
 
-            C01646(double[] dArr, double d, double d2, AtomicReference atomicReference, AtomicReference atomicReference2, double d3) {
+            {
                 this.val$valHolder = dArr;
                 this.val$min = d;
                 this.val$max = d2;
@@ -2674,7 +2674,7 @@ public final class KfScriptUi {
             final /* synthetic */ boolean[] val$checked;
             final /* synthetic */ AtomicReference val$rowRef;
 
-            C01657(boolean[] zArr, AtomicReference atomicReference) {
+            {
                 this.val$checked = zArr;
                 this.val$rowRef = atomicReference;
             }
@@ -2761,7 +2761,7 @@ public final class KfScriptUi {
             final /* synthetic */ int[] val$selIdx;
             final /* synthetic */ AtomicReference val$trigRef;
 
-            C01668(int[] iArr, List list, AtomicReference atomicReference) {
+            {
                 this.val$selIdx = iArr;
                 this.val$items = list;
                 this.val$trigRef = atomicReference;
@@ -2856,7 +2856,7 @@ public final class KfScriptUi {
             final /* synthetic */ AtomicReference val$etRef;
             final /* synthetic */ String[] val$txt;
 
-            C015910(String[] strArr, AtomicReference atomicReference) {
+            {
                 this.val$txt = strArr;
                 this.val$etRef = atomicReference;
             }
@@ -3260,7 +3260,7 @@ public final class KfScriptUi {
             azMarqueeTextView4.setLayoutParams(layoutParams9);
             linearLayout6.addView(azMarqueeTextView4);
             TextView textView3 = new TextView(activity);
-            textView3.setText("Sandbox  ﾂｷ  1-Tap Undo");
+            textView3.setText("Sandbox  ・ゑｽｷ  1-Tap Undo");
             textView3.setTextColor(TXT_HINT);
             textView3.setTextSize(2, 12.0f);
             textView3.setTypeface(Typeface.SANS_SERIF, 0);

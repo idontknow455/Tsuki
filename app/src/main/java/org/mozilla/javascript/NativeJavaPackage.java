@@ -72,7 +72,7 @@ public class NativeJavaPackage extends ScriptableObject {
             return obj;
         }
         Set<String> set = this.negativeCache;
-        ?? WrapJavaClass = 0;
+//         ?? WrapJavaClass = 0;
         WrapJavaClass = 0;
         if (set != null && set.contains(str)) {
             return null;

@@ -24,7 +24,7 @@ final class MemberBox implements Serializable {
     public class C07531 extends BaseFunction {
         final /* synthetic */ String val$name;
 
-        public C07531(Scriptable scriptable, Scriptable scriptable2) {
+        {
             super(scriptable, scriptable2);
             str = str;
         }
@@ -64,7 +64,7 @@ final class MemberBox implements Serializable {
     public class C07542 extends BaseFunction {
         final /* synthetic */ String val$name;
 
-        public C07542(Scriptable scriptable, Scriptable scriptable2) {
+        {
             super(scriptable, scriptable2);
             str = str;
         }
@@ -247,7 +247,7 @@ final class MemberBox implements Serializable {
             this.asGetterFunction = new BaseFunction(scriptable, ScriptableObject.getFunctionPrototype(scriptable)) { // from class: org.mozilla.javascript.MemberBox.1
                 final /* synthetic */ String val$name;
 
-                public C07531(Scriptable scriptable2, Scriptable scriptable3) {
+                {
                     super(scriptable2, scriptable3);
                     str = str;
                 }
@@ -292,7 +292,7 @@ final class MemberBox implements Serializable {
             this.asSetterFunction = new BaseFunction(scriptable, ScriptableObject.getFunctionPrototype(scriptable)) { // from class: org.mozilla.javascript.MemberBox.2
                 final /* synthetic */ String val$name;
 
-                public C07542(Scriptable scriptable2, Scriptable scriptable3) {
+                {
                     super(scriptable2, scriptable3);
                     str = str;
                 }

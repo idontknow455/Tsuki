@@ -42,7 +42,7 @@ public final class xAHeaZ {
     public final CopyOnWriteArrayList AAWjF6fH = new CopyOnWriteArrayList();
 
     public xAHeaZ(Context context, String str, Y2LQdvT y2LQdvT) {
-        ?? arrayList;
+//         ?? arrayList;
         int i = 0;
         this.f6rOkeW = context;
         Nah0nt.K9OlLG(str);

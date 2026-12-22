@@ -501,7 +501,7 @@ public final class p62 implements v52, eDfWaj {
         int i3;
         k62[] k62VarArr;
         int i4;
-        ?? r4;
+//         ?? r4;
         int i5;
         un0 un0Var;
         int i6;
@@ -550,7 +550,7 @@ public final class p62 implements v52, eDfWaj {
             if (i11 >= length2) {
                 break;
             }
-            ?? r14 = u62VarArr[i11];
+//             ?? r14 = u62VarArr[i11];
             if (r14 != 0) {
                 if (lyWrbTPVjArr2[i11] == null || !zArr[i11]) {
                     obj2 = null;
@@ -585,7 +585,7 @@ public final class p62 implements v52, eDfWaj {
         boolean z10 = (!m62Var.HFMOOd6dn ? !(j == 0 || this.j8bBm6Bc) : i9 == 0) ? z2 : true;
         boolean z11 = z2;
         boolean z12 = z11;
-        ?? r15 = z11;
+//         ?? r15 = z11;
         while (r15 < lyWrbTPVjArr2.length) {
             if (u62VarArr[r15] != 0 || (lyWrbTPVj = lyWrbTPVjArr2[r15]) == null) {
                 z6 = z;

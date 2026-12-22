@@ -67,9 +67,9 @@ public abstract class K1RHrz extends V1u4irID implements ocRHAsFW {
 //         ?? r0 = (Type) new ArrayList();
         Iterator it = ((List) type).iterator();
         while (it.hasNext()) {
-            r0.add(c6vieuAccess$000.f6rOkeW(it.next()));
+//             r0.add(c6vieuAccess$000.f6rOkeW(it.next()));
         }
-        return r0;
+//         return r0;
     }
 
     public final <Type> int getExtensionCount(PckWl pckWl) {

@@ -20,7 +20,7 @@ public final class tjYvOs {
     public tjYvOs(int r7, java.lang.String r8, float[] r9, java.util.ArrayList r10, java.lang.String r11) {
 //         /*
             r6 = this;
-            r6.<init>()
+//             r6.<init>()
             r6.f6rOkeW = r7
             r6.whjgU = r8
             r6.ezDzCv6 = r9
@@ -36,11 +36,11 @@ public final class tjYvOs {
             int r8 = r8 * r7
             float[] r7 = new float[r8]
             int r8 = r10.size()
-            r9 = 0
-            r11 = r9
-            r0 = r11
-        L2a:
-            r1 = 0
+//             r9 = 0
+//             r11 = r9
+//             r0 = r11
+//         L2a:
+//             r1 = 0
 //             if (r0 >= r8) goto L50
             java.lang.Object r2 = r10.get(r0)
             int r0 = r0 + 1
@@ -51,18 +51,18 @@ public final class tjYvOs {
             int r5 = r6.l844Z
 //             if (r4 != r5) goto L46
             int r11 = r11 * r5
-            r1 = 12
+//             r1 = 12
             core.vgE25n5N.vm8bbaTX(r11, r1, r2, r7)
-            r11 = r3
+//             r11 = r3
 //             goto L2a
-        L46:
+//         L46:
             java.lang.String r6 = "Failed requirement."
             core.hLre3N.wZgCypW(r6)
-            throw r1
-        L4c:
+//             throw r1
+//         L4c:
             core.oq9Xze3p.Je7HgT()
-            throw r1
-        L50:
+//             throw r1
+//         L50:
             r6.HFMOOd6dn = r7
             java.lang.String r7 = r6.whjgU
             int r8 = r7.hashCode()
@@ -73,37 +73,37 @@ public final class tjYvOs {
 //                 case 1230441723: goto L5c;
 //                 default: goto L5b;
             }
-        L5b:
+//         L5b:
 //             goto L85
-        L5c:
+//         L5c:
             java.lang.String r8 = "weights"
             boolean r7 = r7.equals(r8)
 //             if (r7 == 0) goto L85
-            r9 = -1
+//             r9 = -1
 //             goto L82
-        L66:
+//         L66:
             java.lang.String r8 = "scale"
             boolean r7 = r7.equals(r8)
 //             if (r7 == 0) goto L85
-            r9 = 7
+//             r9 = 7
 //             goto L82
-        L70:
+//         L70:
             java.lang.String r8 = "rotation"
             boolean r7 = r7.equals(r8)
 //             if (r7 == 0) goto L85
-            r9 = 3
+//             r9 = 3
 //             goto L82
-        L7a:
+//         L7a:
             java.lang.String r8 = "translation"
             boolean r7 = r7.equals(r8)
 //             if (r7 == 0) goto L85
-        L82:
+//         L82:
             r6.pCMOplmOO = r9
             return
-        L85:
+//         L85:
             java.lang.String r6 = "Invalid TRS path"
             core.xd5R7wH.UgSSdblux(r6)
-            throw r1
+//             throw r1
 //         */
         throw new UnsupportedOperationException("Not implemented: core.tjYvOs.<init>(int, java.lang.String, float[], java.util.ArrayList, java.lang.String):void");
     }

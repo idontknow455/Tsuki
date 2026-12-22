@@ -34,7 +34,7 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
         float f6;
         int i;
         float f7;
-        ?? r7;
+//         ?? r7;
         ArrayList arrayList2;
         float f8;
         int i2;
@@ -50,7 +50,7 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
         int i6;
         int i7;
         float f9;
-        ?? VlVBNV4cW;
+//         ?? VlVBNV4cW;
         int i8;
         QM13DLl5f qM13DLl5f;
         float f10;
@@ -118,7 +118,7 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
             paintNccOKIk2y.setFontFeatureSettings(str2);
         }
         long j3 = qM13DLl5fRinpGNjq6.ezDzCv6;
-        ?? r22 = str2;
+//         ?? r22 = str2;
         wrznDVW wrzndvw = wrzndvwWhjgU;
         float f12 = (int) (j3 >> 32);
         float f13 = (int) (j3 & 4294967295L);
@@ -146,7 +146,7 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
                 break;
             default:
                 hLre3N.ADIKda();
-                return r22;
+//                 return r22;
         }
         float fO6GpiiET = yhKfRoIU.O6GpiiET(ynf4kkn3, ynf4kkn3.ADIKda, f13);
         Path path4 = new Path();
@@ -165,20 +165,20 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
                 i = 6;
             } else {
                 String str5 = qM13DLl5fRinpGNjq6.f6rOkeW.f6rOkeW.AAWjF6fH;
-                ?? r33 = r22;
+//                 ?? r33 = r22;
                 while (i11 < i12) {
                     int iHFMOOd6dn = qM13DLl5fRinpGNjq6.HFMOOd6dn(i11);
                     if (iHFMOOd6dn <= 0 || iHFMOOd6dn > str5.length()) {
                         f9 = f12;
                     } else {
                         f9 = f12;
-                        ?? arrayList6 = r33;
+//                         ?? arrayList6 = r33;
                         if (str5.charAt(iHFMOOd6dn - 1) != '\n') {
                             if (r33 == 0) {
                                 arrayList6 = new ArrayList();
                             }
-                            ?? r14 = arrayList6;
-                            r14.add(Integer.valueOf(iHFMOOd6dn));
+//                             ?? r14 = arrayList6;
+//                             r14.add(Integer.valueOf(iHFMOOd6dn));
                             r33 = r14;
                         }
                     }
@@ -215,7 +215,7 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
             float[] fArr7 = new float[i16];
             float[] fArr8 = new float[i16];
             boolean[] zArr = new boolean[i16];
-            ?? r47 = ccO9W.yzolvGg(arrayList7) ? new float[i16] : r22;
+//             ?? r47 = ccO9W.yzolvGg(arrayList7) ? new float[i16] : r22;
             int i17 = 0;
             int i18 = 0;
             while (i17 < str6.length()) {
@@ -315,7 +315,7 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
                                 int i25 = i22 + 1;
                                 if (i22 < 0) {
                                     oq9Xze3p.Je7HgT();
-                                    throw r22;
+//                                     throw r22;
                                 }
                                 int iIntValue3 = ((Number) obj6).intValue();
                                 int i26 = size3;
@@ -337,7 +337,7 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
                                 int i30 = i27 + 1;
                                 if (i27 < 0) {
                                     oq9Xze3p.Je7HgT();
-                                    throw r22;
+//                                     throw r22;
                                 }
                                 int iIntValue4 = ((Number) obj7).intValue();
                                 G47j96X g47j96X = (G47j96X) arrayList9.get(i27);
@@ -782,6 +782,6 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
                 return new HpA4EkJv((List) arrayList2, etFoia.NON_ZERO, true, oq9Xze3p.w1oFEcp8(Float.valueOf(f4), Float.valueOf(f7), Float.valueOf(f2), Float.valueOf(f3)));
             }
         }
-        return r22;
+//         return r22;
     }
 }

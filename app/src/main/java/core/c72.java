@@ -3,7 +3,7 @@ package core;
 public final class c72 extends C1152y {
     public final h41 QVd7WzeM;
 
-    public c72(String str, l51 l51Var) {
+    {
         super(str, null, false, 1);
         this.QVd7WzeM = h41.O6GpiiET(l51Var);
     }

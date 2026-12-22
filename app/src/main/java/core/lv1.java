@@ -623,8 +623,8 @@ public final class lv1 implements zrkgli9, hykPaUvU, aeJj2uU {
     }
 
     public Typeface rGxYDgGQl(int i, int i2, gvdXcGa4 gvdxcga4) {
-        ?? r9;
-        ?? r14;
+//         ?? r9;
+//         ?? r14;
         int resourceId = ((TypedArray) this.QVd7WzeM).getResourceId(i, 0);
         Typeface typefaceF6rOkeW = null;
         if (resourceId != 0) {
@@ -684,7 +684,7 @@ public final class lv1 implements zrkgli9, hykPaUvU, aeJj2uU {
                         }
                         return typefaceF6rOkeW;
                     } catch (IOException | XmlPullParserException unused) {
-                        r9.f6rOkeW(-3);
+//                         r9.f6rOkeW(-3);
                         return typefaceF6rOkeW;
                     }
                 } catch (IOException | XmlPullParserException unused2) {

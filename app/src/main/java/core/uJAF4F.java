@@ -166,9 +166,9 @@ public final class uJAF4F implements INDktqpx {
         H2ruV h2ruV2;
         H2ruV h2ruVF6rOkeW3;
         float fSqrt;
-        ?? r8;
+//         ?? r8;
         float fFloatValue;
-        ?? r4;
+//         ?? r4;
         xTCUf4aI xtcuf4ai = (xTCUf4aI) this.VqSO4Lt;
         gUo9vfan guo9vfan = (gUo9vfan) this.AAWjF6fH;
         List list = zizyfv.ul9uLJUM;

@@ -97,7 +97,7 @@ public final class EAtHAUGGw extends Thread {
         eyVXRY2.ADIKda = eGLSurface;
         EyVXRY eyVXRY3 = new EyVXRY();
         EyVXRY eyVXRY4 = new EyVXRY();
-        ?? r13 = 0;
+//         ?? r13 = 0;
         A1FpYw3H5 a1FpYw3H5 = null;
         try {
             EGLDisplay eGLDisplayEglGetDisplay = EGL14.eglGetDisplay(0);

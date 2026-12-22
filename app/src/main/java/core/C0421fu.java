@@ -27,14 +27,14 @@ public final class C0421fu implements Map, Serializable {
         boolean z;
         int i2;
         char c;
-        ?? r3;
+//         ?? r3;
         char c2;
         short[] sArr;
         boolean z2;
         int i3;
-        ?? r16;
+//         ?? r16;
         boolean z3;
-        ?? r4;
+//         ?? r4;
         Object[] objArr2;
         C0029an c0029an;
         boolean z4;
@@ -44,7 +44,7 @@ public final class C0421fu implements Map, Serializable {
             return wZgCypW;
         }
         C0029an c0029an2 = null;
-        ?? r5 = 0;
+//         ?? r5 = 0;
         C0029an c0029an3 = null;
         C0029an c0029an4 = null;
         boolean z5 = false;

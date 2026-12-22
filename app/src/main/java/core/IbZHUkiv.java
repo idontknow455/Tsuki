@@ -567,7 +567,7 @@ public abstract class IbZHUkiv {
         Object khcldsln;
         boolean z3;
         boolean z4;
-        ?? arrayList;
+//         ?? arrayList;
         a9wpCYS.tGbU5au(-2118572703);
         int i6 = (i4 & 6) == 0 ? (a9wpCYS.HFMOOd6dn(xxxbs8) ? 4 : 2) | i4 : i4;
         if ((i4 & 48) == 0) {
@@ -3537,7 +3537,7 @@ public abstract class IbZHUkiv {
 //         /*
             java.util.Locale r0 = java.util.Locale.ROOT
             java.lang.String r2 = r2.toLowerCase(r0)
-            r2.getClass()
+//             r2.getClass()
             int r0 = r2.hashCode()
             switch(r0) {
 //                 case 112785: goto L48;
@@ -3548,53 +3548,53 @@ public abstract class IbZHUkiv {
 //                 case 103785345: goto L11;
 //                 default: goto L10;
             }
-        L10:
+//         L10:
 //             goto L50
-        L11:
+//         L11:
             java.lang.String r0 = "merah"
             boolean r2 = r2.equals(r0)
 //             if (r2 == 0) goto L50
 //             goto L55
-        L1a:
+//         L1a:
             java.lang.String r0 = "hijau"
             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L2c
 //             goto L50
-        L23:
+//         L23:
             java.lang.String r0 = "green"
             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L2c
 //             goto L50
-        L2c:
+//         L2c:
             int r2 = core.tIm1TTabZ.UhKhm3qDn
             long r0 = core.tIm1TTabZ.LjzdkTaiR
-            return r0
-        L31:
+//             return r0
+//         L31:
             java.lang.String r0 = "blue"
             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L43
 //             goto L50
-        L3a:
+//         L3a:
             java.lang.String r0 = "biru"
             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L43
 //             goto L50
-        L43:
+//         L43:
             int r2 = core.tIm1TTabZ.UhKhm3qDn
             long r0 = core.tIm1TTabZ.j8bBm6Bc
-            return r0
-        L48:
+//             return r0
+//         L48:
             java.lang.String r0 = "red"
             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L55
-        L50:
+//         L50:
             V5wTnZ r2 = core.XcKdE5p6S.f6rOkeW
             long r0 = core.XcKdE5p6S.jFnKp
-            return r0
-        L55:
+//             return r0
+//         L55:
             int r2 = core.tIm1TTabZ.UhKhm3qDn
             long r0 = core.tIm1TTabZ.wG8XtF
-            return r0
+//             return r0
 //         */
         throw new UnsupportedOperationException("Not implemented):long");
     }
@@ -6321,9 +6321,9 @@ public abstract class IbZHUkiv {
                             }
                             s6jImW7A.qLct9R1Ik(a9wpCYS, b4nhmkOZi8, xxxbs8HnbcH4);
                             if (((Boolean) bcoboemnl2.getValue()).booleanValue()) {
-                                str = "隨・ｽｾ ";
+                                str = "髫ｨ繝ｻ・ｽ・ｾ ";
                             } else {
-                                str = "隨・ｽｸ ";
+                                str = "髫ｨ繝ｻ・ｽ・ｸ ";
                             }
                             SOH0xex.whjgU(str.concat(clntcv2m2.hI510bb(str4)), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(10), null, ZSYDwg6.K9OlLG, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 1597824, 0, 262058);
                             a9wpCYS3 = a9wpCYS;
@@ -6532,9 +6532,9 @@ public abstract class IbZHUkiv {
                         }
                         s6jImW7A.qLct9R1Ik(a9wpCYS, b4nhmkOZi12, xxxbs8HnbcH7);
                         if (((Boolean) bcoboemnl2.getValue()).booleanValue()) {
-                            str = "隨・ｽｾ ";
+                            str = "髫ｨ繝ｻ・ｽ・ｾ ";
                         } else {
-                            str = "隨・ｽｸ ";
+                            str = "髫ｨ繝ｻ・ｽ・ｸ ";
                         }
                         SOH0xex.whjgU(str.concat(clntcv2m2.hI510bb(str4)), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(10), null, ZSYDwg6.K9OlLG, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 1597824, 0, 262058);
                         a9wpCYS3 = a9wpCYS;
@@ -7012,11 +7012,11 @@ public abstract class IbZHUkiv {
 //         if (r10.equals("GlbC") != false) goto L101;
 //      */
     
-        r9.nccOKIk2y();
+//         r9.nccOKIk2y();
         udFZ2CUi(r9);
 //      */
     
-        return r7;
+//         return r7;
 //      */
     
 //         if (r10.equals("alis") != false) goto L90;
@@ -7028,10 +7028,10 @@ public abstract class IbZHUkiv {
 //         if (r10.equals("Pth ") != false) goto L90;
 //      */
     
-        r9.qLct9R1Ik(r9.kYyJL6z());
+//         r9.qLct9R1Ik(r9.kYyJL6z());
 //      */
     
-        return r7;
+//         return r7;
 //      */
     
 //         if (r10.equals("Objc") != false) goto L97;
@@ -8957,17 +8957,17 @@ public abstract class IbZHUkiv {
 //                 	at jadx.core.codegen.ClassGen.addMethodCode(ClassGen.java:420)
 //                 	at jadx.core.codegen.ClassGen.addMethod(ClassGen.java:345)
 //                 	at jadx.core.codegen.ClassGen.lambda$addInnerClsAndMethods$2(ClassGen.java:299)
-                	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(Unknown Source)
-                	at java.base/java.util.ArrayList.forEach(Unknown Source)
-                	at java.base/java.util.stream.SortedOps$RefSortingSink.end(Unknown Source)
-                	at java.base/java.util.stream.Sink$ChainedReference.end(Unknown Source)
-                	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.end(Unknown Source)
-                	at java.base/java.util.stream.AbstractPipeline.copyInto(Unknown Source)
-                	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
-                	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(Unknown Source)
-                	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(Unknown Source)
-                	at java.base/java.util.stream.AbstractPipeline.evaluate(Unknown Source)
-                	at java.base/java.util.stream.ReferencePipeline.forEach(Unknown Source)
+//                 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(Unknown Source)
+//                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                 	at java.base/java.util.stream.SortedOps$RefSortingSink.end(Unknown Source)
+//                 	at java.base/java.util.stream.Sink$ChainedReference.end(Unknown Source)
+//                 	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.end(Unknown Source)
+//                 	at java.base/java.util.stream.AbstractPipeline.copyInto(Unknown Source)
+//                 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
+//                 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(Unknown Source)
+//                 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(Unknown Source)
+//                 	at java.base/java.util.stream.AbstractPipeline.evaluate(Unknown Source)
+//                 	at java.base/java.util.stream.ReferencePipeline.forEach(Unknown Source)
 //                 	at jadx.core.codegen.ClassGen.addInnerClsAndMethods(ClassGen.java:295)
 //                 	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:284)
 //                 	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:268)

@@ -173,7 +173,7 @@ final class NativeString extends IdScriptableObject {
     }
 
 //         jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r7v4 java.lang.String, still in use, count: 2, list:
-          (r7v4 java.lang.String) from 0x002a: INVOKE (r7v4 java.lang.String) VIRTUAL call: java.lang.String.length():int A[MD:():int (c), WRAPPED]
+//           (r7v4 java.lang.String) from 0x002a: INVOKE (r7v4 java.lang.String) VIRTUAL call: java.lang.String.length():int A[MD:():int (c), WRAPPED]
 //           (r7v4 java.lang.String) from 0x0033: PHI (r7 I:??) = (r7v4 java.lang.String) binds: [B:10:0x002e] A[DONT_GENERATE, DONT_INLINE]
 //         	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
 //         	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
@@ -191,49 +191,49 @@ final class NativeString extends IdScriptableObject {
 //         /*
             java.lang.Object r4 = org.mozilla.javascript.ScriptRuntimeES6.requireObjectCoercible(r4, r5, r6)
             java.lang.String r4 = org.mozilla.javascript.ScriptRuntime.toString(r4)
-            r5 = 0
+//             r5 = 0
             long r0 = org.mozilla.javascript.ScriptRuntime.toLength(r7, r5)
             int r6 = r4.length()
             long r2 = (long) r6
             int r6 = (r0 > r2 ? 1 : (r0 == r2 ? 0 : -1))
 //             if (r6 > 0) goto L17
 //             goto L30
-        L17:
+//         L17:
             int r6 = r7.length
-            r2 = 2
+//             r2 = 2
 //             if (r6 < r2) goto L31
-            r6 = 1
-            r2 = r7[r6]
+//             r6 = 1
+//             r2 = r7[r6]
             boolean r2 = org.mozilla.javascript.Undefined.isUndefined(r2)
 //             if (r2 != 0) goto L31
-            r7 = r7[r6]
+//             r7 = r7[r6]
             java.lang.String r7 = org.mozilla.javascript.ScriptRuntime.toString(r7)
             int r2 = r7.length()
 //             if (r2 >= r6) goto L33
-        L30:
-            return r4
-        L31:
+//         L30:
+//             return r4
+//         L31:
             java.lang.String r7 = " "
-        L33:
+//         L33:
             int r6 = r4.length()
             long r2 = (long) r6
             long r0 = r0 - r2
             int r6 = (int) r0
             java.lang.StringBuilder r0 = new java.lang.StringBuilder
-            r0.<init>()
-        L3f:
-            r0.append(r7)
+//             r0.<init>()
+//         L3f:
+//             r0.append(r7)
             int r1 = r0.length()
 //             if (r1 < r6) goto L3f
-            r0.setLength(r6)
+//             r0.setLength(r6)
 //             if (r8 == 0) goto L55
-            r0.append(r4)
+//             r0.append(r4)
             java.lang.String r4 = r0.toString()
-            return r4
-        L55:
+//             return r4
+//         L55:
             java.lang.StringBuilder r4 = r0.insert(r5, r4)
             java.lang.String r4 = r4.toString()
-            return r4
+//             return r4
 //         */
         throw new UnsupportedOperationException("Not implemented):java.lang.String");
     }

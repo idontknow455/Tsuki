@@ -78,7 +78,7 @@ public interface ModelProvider {
     public static final class C01731 extends ml5g8EE implements HZG6iE9 {
         int label;
 
-        public C01731(Skjdi skjdi) {
+        {
             super(2, skjdi);
         }
 

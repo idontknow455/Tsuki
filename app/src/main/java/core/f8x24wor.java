@@ -83,8 +83,8 @@ public final class f8x24wor implements A0HM74MYr {
         long jO6GpiiET;
         XeDxT xeDxT2;
         b0RV0Gzu b0rv0gzu2;
-        ?? je4okqsd2;
-        ?? zhunpay;
+//         ?? je4okqsd2;
+//         ?? zhunpay;
         XeDxT xeDxT3;
         int iBeCsUfuE;
         this.UgSSdblux.getClass();

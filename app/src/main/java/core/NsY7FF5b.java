@@ -69,7 +69,7 @@ public abstract class NsY7FF5b {
         I5TUgJER i5TUgJERABtCvv2;
         long jF6rOkeW;
         boolean z3;
-        ?? r12;
+//         ?? r12;
         dxk4a dxk4aVar;
         Object objNypfFTf;
         boolean zADIKda;
@@ -620,11 +620,11 @@ public abstract class NsY7FF5b {
                     z3 = true;
                     a9wpCYS3.VqSO4Lt(true);
                     a9wpCYS3.VqSO4Lt(true);
-                    r12 = 0;
+//                     r12 = 0;
                     a9wpCYS3.VqSO4Lt(false);
                 } else {
                     z3 = true;
-                    r12 = 0;
+//                     r12 = 0;
                     a9wpCYS3.rinpGNjq6(71701796);
                     i5TUgJERABtCvv.invoke(a9wpCYS3, 6);
                     i5TUgJERABtCvv2.invoke(a9wpCYS3, 6);
@@ -977,11 +977,11 @@ public abstract class NsY7FF5b {
                 z3 = true;
                 a9wpCYS3.VqSO4Lt(true);
                 a9wpCYS3.VqSO4Lt(true);
-                r12 = 0;
+//                 r12 = 0;
                 a9wpCYS3.VqSO4Lt(false);
             } else {
                 z3 = true;
-                r12 = 0;
+//                 r12 = 0;
                 a9wpCYS3.rinpGNjq6(71701796);
                 i5TUgJERABtCvv.invoke(a9wpCYS3, 6);
                 i5TUgJERABtCvv2.invoke(a9wpCYS3, 6);

@@ -238,7 +238,7 @@ public abstract class b7ZaW2Sr {
         List list;
         A9wpCYS a9wpCYS3;
         List listLjzdkTaiR;
-        ?? r12;
+//         ?? r12;
         rNQUL1DZ rnqul1dz;
         Bitmap bitmap3;
         PKZt48 pKZt49 = pKZt48;
@@ -400,12 +400,12 @@ public abstract class b7ZaW2Sr {
                 Object objNypfFTf10 = a9wpCYS4.NypfFTf();
                 if (zADIKda3 || objNypfFTf10 == obj) {
                     str = null;
-                    r12 = 0;
+//                     r12 = 0;
                     objNypfFTf10 = new rHAZiAX(obpsH4, context3, null, 0);
                     a9wpCYS4.IlzY9q(objNypfFTf10);
                 } else {
                     str = null;
-                    r12 = 0;
+//                     r12 = 0;
                 }
                 list = (List) lpDEzQ097.jFnKp(list2, str2, (HZG6iE9) objNypfFTf10, a9wpCYS4, r12).getValue();
                 a9wpCYS4.VqSO4Lt(r12);

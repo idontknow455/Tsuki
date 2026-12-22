@@ -54,7 +54,7 @@ public abstract class YYuRW {
         double d;
         F8KzipiH f8KzipiHEzDzCv6;
         boolean z;
-        ?? r6;
+//         ?? r6;
         boolean z2;
         double d2;
         List list;
@@ -310,10 +310,10 @@ public abstract class YYuRW {
                     f8KzipiHEzDzCv6 = f8KzipiH2;
                 } else {
                     linkedHashMap.put(aklfkbt, f8KzipiHEzDzCv6);
-                    ?? r20 = z;
+//                     ?? r20 = z;
                     while (true) {
                         if (linkedHashMap.size() <= 64) {
-                            ?? r7 = r20;
+//                             ?? r7 = r20;
                             if (linkedHashMap.size() <= r7) {
                                 break;
                             }

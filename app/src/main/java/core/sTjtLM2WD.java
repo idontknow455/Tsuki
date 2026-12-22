@@ -468,10 +468,10 @@ public abstract class sTjtLM2WD {
         int i2;
         dLG4I dlg4i4;
         dLG4I dlg4i5;
-        ?? r15;
+//         ?? r15;
         boolean z;
-        ?? r1;
-        ?? r16;
+//         ?? r1;
+//         ?? r16;
         A9wpCYS a9wpCYS2 = a9wpCYS;
         a9wpCYS2.tGbU5au(1067399939);
         if ((i & 48) == 0) {
@@ -523,19 +523,19 @@ public abstract class sTjtLM2WD {
             if (zIsEmpty) {
                 a9wpCYS2.rinpGNjq6(-1025830123);
                 z = true;
-                r1 = 0;
+//                 r1 = 0;
                 SOH0xex.whjgU(clntcv2m.eWAvqcxt8(), androidx.compose.foundation.layout.X5PRUel.wZgCypW(ag92vGOx1, 4.0f, 6.0f), XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(11), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 25008, 0, 262120);
                 r16 = a9wpCYS;
             } else {
                 z = true;
-                r1 = 0;
+//                 r1 = 0;
                 a9wpCYS2.rinpGNjq6(-1032356801);
                 r16 = a9wpCYS2;
             }
-            r16.VqSO4Lt(r1);
-            r16.rinpGNjq6(-725822211);
+//             r16.VqSO4Lt(r1);
+//             r16.rinpGNjq6(-725822211);
             int size = arrayList.size();
-            ?? r14 = r1;
+//             ?? r14 = r1;
             while (r14 < size) {
                 l844Z((Zddpd) arrayList.get(r14), dlg4i, dlg4i4, dlg4i5, r16, (i2 >> 3) & 8176);
                 dlg4i5 = dlg4i3;
@@ -543,7 +543,7 @@ public abstract class sTjtLM2WD {
                 r14++;
                 dlg4i4 = dlg4i2;
             }
-            r16.VqSO4Lt(r1);
+//             r16.VqSO4Lt(r1);
             LyrUgTu(clntcv2m.jHOMB(), r16, r1);
             xxxBs8 xxxbs8VnhhF08tq = AbstractC1173yk.vnhhF08tq(K1RHrz.UgSSdblux(ag92vGOx1, 1.0f), fr1.QVd7WzeM(r16));
             wf0ukyY wf0ukyyF6rOkeW = CLSlJ9DB.f6rOkeW(new xCKivj(6.0f, z, new bnwYWoiN(3, r1)), MxOrvpb7.rGxYDgGQl, r16, 6);
@@ -552,11 +552,11 @@ public abstract class sTjtLM2WD {
             xxxBs8 xxxbs8HnbcH = wMIEmhTEE.hnbcH(r16, xxxbs8VnhhF08tq);
             msyZfDThs.whjgU.getClass();
             KJ6awnFR5 kJ6awnFR5 = aeKBw8qF.whjgU;
-            r16.WfEYtijf();
+//             r16.WfEYtijf();
             if (r16.w1oFEcp8) {
-                r16.ETXmI(kJ6awnFR5);
+//                 r16.ETXmI(kJ6awnFR5);
             } else {
-                r16.tbvUv();
+//                 r16.tbvUv();
             }
             s6jImW7A.qLct9R1Ik(r16, aeKBw8qF.UgSSdblux, wf0ukyyF6rOkeW);
             s6jImW7A.qLct9R1Ik(r16, aeKBw8qF.l844Z, sLvc5MhYzolvGg);
@@ -566,28 +566,28 @@ public abstract class sTjtLM2WD {
             }
             s6jImW7A.qLct9R1Ik(r16, aeKBw8qF.ul9uLJUM, xxxbs8HnbcH);
             if (oeH2scV0n == null) {
-                r16.rinpGNjq6(37272727);
+//                 r16.rinpGNjq6(37272727);
             } else {
-                r16.rinpGNjq6(37272728);
+//                 r16.rinpGNjq6(37272728);
                 f6rOkeW(jW6AA4Gg.f6rOkeW(), clntcv2m.MBoqIHG(), oeH2scV0n, r16, r1);
             }
-            r16.VqSO4Lt(r1);
+//             r16.VqSO4Lt(r1);
             if (oeH2scV0n2 == null) {
-                r16.rinpGNjq6(37360736);
+//                 r16.rinpGNjq6(37360736);
             } else {
-                r16.rinpGNjq6(37360737);
+//                 r16.rinpGNjq6(37360737);
                 f6rOkeW((PKZt48) rl2gL.whjgU.getValue(), clntcv2m.ROry8QFPC(), oeH2scV0n2, r16, r1);
             }
-            r16.VqSO4Lt(r1);
+//             r16.VqSO4Lt(r1);
             if (oeH2scV0n3 == null) {
-                r16.rinpGNjq6(37439166);
+//                 r16.rinpGNjq6(37439166);
             } else {
-                r16.rinpGNjq6(37439167);
+//                 r16.rinpGNjq6(37439167);
                 f6rOkeW(lpDEzQ097.efpUr(), clntcv2m.Px2ttb7(), oeH2scV0n3, r16, r1);
             }
-            r16.VqSO4Lt(r1);
+//             r16.VqSO4Lt(r1);
             f6rOkeW((PKZt48) rl2gL.ul9uLJUM.getValue(), clntcv2m.HJSUd(), oeH2scV0n4, r16, (i2 >> 18) & 896);
-            r16.VqSO4Lt(z);
+//             r16.VqSO4Lt(z);
             r15 = r16;
         } else {
             a9wpCYS2.VIhQS3();
@@ -637,7 +637,7 @@ public abstract class sTjtLM2WD {
     }
 
     public static List LjzdkTaiR(Context context) {
-        ?? qTFpCLH;
+//         ?? qTFpCLH;
         context.getClass();
         List list = s1O9w6Ua.K9OlLG;
         String string = ((SharedPreferences) merbN6e.udFZ2CUi(context, "tsuki_text_styles").AAWjF6fH).getString("presets", null);
@@ -664,7 +664,7 @@ public abstract class sTjtLM2WD {
                     qTFpCLH.add(s1o9w6uaQVd7WzeM);
                 }
             }
-            ?? r1 = isrlw8zyg;
+//             ?? r1 = isrlw8zyg;
             if (!(qTFpCLH instanceof QTFpCLH)) {
                 r1 = qTFpCLH;
             }
@@ -1033,8 +1033,8 @@ public abstract class sTjtLM2WD {
             if ((((WPeoRG) mKA2OqNGgTGbU5au.HyZdy.wZgCypW).ETXmI & 262144) != 0) {
                 while (wPeoRG2 != null) {
                     if ((wPeoRG2.QVd7WzeM & 262144) != 0) {
-                        ?? J8bBm6Bc = wPeoRG2;
-                        ?? vu2eyto = 0;
+//                         ?? J8bBm6Bc = wPeoRG2;
+//                         ?? vu2eyto = 0;
                         while (J8bBm6Bc != 0) {
                             if (J8bBm6Bc instanceof dKlOwe) {
                                 dKlOwe dklowe2 = (dKlOwe) J8bBm6Bc;
@@ -1270,7 +1270,7 @@ public abstract class sTjtLM2WD {
             yzolvGg(strJTq6z, z6, (dLG4I) objNypfFTf2, a9wpCYS2, 0);
             if (xkk1a.f6rOkeW) {
                 a9wpCYS2.rinpGNjq6(839090455);
-                String strETXmI = v9PYFr2V.ETXmI(clntcv2m2.jTq6z(), " ﾂｷ ", clntcv2m2.getColor());
+                String strETXmI = v9PYFr2V.ETXmI(clntcv2m2.jTq6z(), " ・ゑｽｷ ", clntcv2m2.getColor());
                 int i8 = xkk1a.ul9uLJUM;
                 boolean z8 = (i5 & 458752) == 131072;
                 Object objNypfFTf3 = a9wpCYS2.NypfFTf();
@@ -1386,7 +1386,7 @@ public abstract class sTjtLM2WD {
             yzolvGg(strCOscr, z11, (dLG4I) objNypfFTf5, a9wpCYS2, 0);
             if (yhinQsE.f6rOkeW) {
                 a9wpCYS2.rinpGNjq6(839559113);
-                String strETXmI2 = v9PYFr2V.ETXmI(clntcv2m2.cOscr(), " ﾂｷ ", clntcv2m2.getColor());
+                String strETXmI2 = v9PYFr2V.ETXmI(clntcv2m2.cOscr(), " ・ゑｽｷ ", clntcv2m2.getColor());
                 int i11 = yhinQsE.whjgU;
                 boolean z13 = (i5 & 458752) == 131072;
                 Object objNypfFTf6 = a9wpCYS2.NypfFTf();
@@ -1610,8 +1610,8 @@ public abstract class sTjtLM2WD {
                 while (true) {
                     if (wPeoRG5 != null) {
                         if ((wPeoRG5.QVd7WzeM & 262144) != 0) {
-                            ?? J8bBm6Bc = wPeoRG5;
-                            ?? vu2eyto2 = 0;
+//                             ?? J8bBm6Bc = wPeoRG5;
+//                             ?? vu2eyto2 = 0;
                             while (J8bBm6Bc != 0) {
                                 if (J8bBm6Bc instanceof dKlOwe) {
                                     dKlOwe dklowe2 = (dKlOwe) J8bBm6Bc;
@@ -2755,8 +2755,8 @@ public abstract class sTjtLM2WD {
             if ((((WPeoRG) mKA2OqNGgTGbU5au.HyZdy.wZgCypW).ETXmI & 262144) != 0) {
                 while (wPeoRG2 != null) {
                     if ((wPeoRG2.QVd7WzeM & 262144) != 0) {
-                        ?? J8bBm6Bc = wPeoRG2;
-                        ?? vu2eyto = 0;
+//                         ?? J8bBm6Bc = wPeoRG2;
+//                         ?? vu2eyto = 0;
                         while (J8bBm6Bc != 0) {
                             boolean zBooleanValue = true;
                             if (J8bBm6Bc instanceof dKlOwe) {
@@ -3020,8 +3020,8 @@ public abstract class sTjtLM2WD {
             if ((((WPeoRG) mKA2OqNGgTGbU5au.HyZdy.wZgCypW).ETXmI & 262144) != 0) {
                 while (wPeoRG != null) {
                     if ((wPeoRG.QVd7WzeM & 262144) != 0) {
-                        ?? J8bBm6Bc = wPeoRG;
-                        ?? vu2eyto = 0;
+//                         ?? J8bBm6Bc = wPeoRG;
+//                         ?? vu2eyto = 0;
                         while (J8bBm6Bc != 0) {
                             if (J8bBm6Bc instanceof dKlOwe) {
                                 dKlOwe dklowe = (dKlOwe) J8bBm6Bc;

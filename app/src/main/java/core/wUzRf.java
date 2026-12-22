@@ -340,10 +340,10 @@ public abstract class wUzRf implements JNul2WDn {
                             b4nhmkOZi4 = b4nhmkOZi9;
                             SOH0xex.whjgU(fwjSc3.whjgU, new LayoutWeightElement(1.0f, false), XcKdE5p6S.BeCsUfuE, swMCD5Wa.kYyJL6z(17), null, ZSYDwg6.wZgCypW, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS4, 1597824, 0, 262056);
                             RG1xsfDXV.l844Z(a9wpCYS4, K1RHrz.rj2oTU(ag92vGOx2, 10.0f));
-                            r20.QVd7WzeM(aRK7g, null, false, a9wpCYS4, 0, 6);
+//                             r20.QVd7WzeM(aRK7g, null, false, a9wpCYS4, 0, 6);
                             a9wpCYS4.VqSO4Lt(true);
                             clntcv2m2 = clntcv2m3;
-                            SOH0xex.whjgU(BVWVeKmIb.RB9Whqf(oq9Xze3p.w1oFEcp8(clntcv2m3.ATeIoEz(fwjSc3.l844Z), clntcv2m3.DrZmwry(fwjSc3.ezDzCv6)), "  ・ゑｽｷ  ", null, null, null, 62), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(13), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS4, 24960, 0, 262122);
+                            SOH0xex.whjgU(BVWVeKmIb.RB9Whqf(oq9Xze3p.w1oFEcp8(clntcv2m3.ATeIoEz(fwjSc3.l844Z), clntcv2m3.DrZmwry(fwjSc3.ezDzCv6)), "  繝ｻ繧托ｽｽ・ｷ  ", null, null, null, 62), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(13), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS4, 24960, 0, 262122);
                             A9wpCYS a9wpCYS5 = a9wpCYS4;
                             String str3 = str;
                             if (str3 != null) {
@@ -2067,7 +2067,7 @@ public abstract class wUzRf implements JNul2WDn {
                             if (layout.getEllipsisCount(i) <= 0 || layout.getParagraphDirection(i) != 1 || lineLeft >= 0.0f) {
                                 return 0.0f;
                             }
-                            float fMeasureText = paint.measureText("遯ｶ・ｦ") + (layout.getPrimaryHorizontal(layout.getEllipsisStart(i) + layout.getLineStart(i)) - lineLeft);
+                            float fMeasureText = paint.measureText("驕ｯ・ｶ繝ｻ・ｦ") + (layout.getPrimaryHorizontal(layout.getEllipsisStart(i) + layout.getLineStart(i)) - lineLeft);
                             Layout.Alignment paragraphAlignment = layout.getParagraphAlignment(i);
                             if ((paragraphAlignment == null ? -1 : VENXXb.f6rOkeW[paragraphAlignment.ordinal()]) == 1) {
                                 return v9PYFr2V.nccOKIk2y(layout.getWidth(), fMeasureText, 2.0f, Math.abs(lineLeft));
@@ -2642,7 +2642,7 @@ public abstract class wUzRf implements JNul2WDn {
                             if (layout.getParagraphDirection(i) != -1 || layout.getWidth() >= layout.getLineRight(i)) {
                                 return 0.0f;
                             }
-                            float fMeasureText = paint.measureText("遯ｶ・ｦ") + (layout.getLineRight(i) - layout.getPrimaryHorizontal(layout.getEllipsisStart(i) + layout.getLineStart(i)));
+                            float fMeasureText = paint.measureText("驕ｯ・ｶ繝ｻ・ｦ") + (layout.getLineRight(i) - layout.getPrimaryHorizontal(layout.getEllipsisStart(i) + layout.getLineStart(i)));
                             Layout.Alignment paragraphAlignment = layout.getParagraphAlignment(i);
                             if ((paragraphAlignment != null ? VENXXb.f6rOkeW[paragraphAlignment.ordinal()] : -1) == 1) {
                                 width = layout.getWidth() - layout.getLineRight(i);
@@ -2656,7 +2656,7 @@ public abstract class wUzRf implements JNul2WDn {
 
                         public static int wG8XtF() {
                             boolean zBeCsUfuE = BeCsUfuE();
-                            ?? r0 = zBeCsUfuE;
+//                             ?? r0 = zBeCsUfuE;
                             if (jFnKp()) {
                                 r0 = (zBeCsUfuE ? 1 : 0) | 2;
                             }

@@ -777,12 +777,12 @@ public final class YAHK1u {
             r7 = this;
             java.lang.Object r0 = r7.l844Z
             java.util.PriorityQueue r0 = (java.util.PriorityQueue) r0
-            r1 = -9223372036854775807(0x8000000000000001, double:-4.9E-324)
+//             r1 = -9223372036854775807(0x8000000000000001, double:-4.9E-324)
             int r3 = (r8 > r1 ? 1 : (r8 == r1 ? 0 : -1))
 //             if (r3 == 0) goto L9b
             int r1 = r7.f6rOkeW
 //             if (r1 == 0) goto L9c
-            r2 = -1
+//             r2 = -1
 //             if (r1 == r2) goto L2c
             int r1 = r0.size()
             int r3 = r7.f6rOkeW
@@ -794,24 +794,24 @@ public final class YAHK1u {
             int r1 = (r8 > r3 ? 1 : (r8 == r3 ? 0 : -1))
 //             if (r1 >= 0) goto L2c
 //             goto L9c
-        L2c:
+//         L2c:
             java.lang.Object r1 = r7.ezDzCv6
             java.util.ArrayDeque r1 = (java.util.ArrayDeque) r1
             boolean r3 = r1.isEmpty()
 //             if (r3 == 0) goto L3c
             xi0 r1 = new xi0
-            r1.<init>()
+//             r1.<init>()
 //             goto L42
-        L3c:
+//         L3c:
             java.lang.Object r1 = r1.pop()
             xi0 r1 = (core.xi0) r1
-        L42:
+//         L42:
             int r3 = r10.wG8XtF()
-            r1.u7AVZt5(r3)
+//             r1.u7AVZt5(r3)
             byte[] r3 = r10.f6rOkeW
             int r10 = r10.whjgU
             byte[] r4 = r1.f6rOkeW
-            r5 = 0
+//             r5 = 0
             int r6 = r1.wG8XtF()
             java.lang.System.arraycopy(r3, r10, r4, r5, r6)
             java.lang.Object r10 = r7.UgSSdblux
@@ -821,40 +821,40 @@ public final class YAHK1u {
             int r3 = (r8 > r3 ? 1 : (r8 == r3 ? 0 : -1))
 //             if (r3 == 0) goto L64
 //             goto L6a
-        L64:
+//         L64:
             java.util.ArrayList r7 = r10.ADIKda
-            r7.add(r1)
+//             r7.add(r1)
             return
-        L6a:
+//         L6a:
             java.lang.Object r10 = r7.ul9uLJUM
             java.util.ArrayDeque r10 = (java.util.ArrayDeque) r10
             boolean r3 = r10.isEmpty()
 //             if (r3 == 0) goto L7a
             x71 r10 = new x71
-            r10.<init>()
+//             r10.<init>()
 //             goto L80
-        L7a:
+//         L7a:
             java.lang.Object r10 = r10.pop()
             x71 r10 = (core.x71) r10
-        L80:
+//         L80:
             java.util.ArrayList r3 = r10.ADIKda
             boolean r4 = r3.isEmpty()
             core.ATPsxy9L.QsFrG(r4)
             r10.AAWjF6fH = r8
-            r3.add(r1)
-            r0.add(r10)
+//             r3.add(r1)
+//             r0.add(r10)
             r7.UgSSdblux = r10
             int r8 = r7.f6rOkeW
 //             if (r8 == r2) goto L9a
-            r7.j8bBm6Bc(r8)
-        L9a:
+//             r7.j8bBm6Bc(r8)
+//         L9a:
             return
-        L9b:
-            r8 = r1
-        L9c:
+//         L9b:
+//             r8 = r1
+//         L9c:
             java.lang.Object r7 = r7.whjgU
             j81 r7 = (core.j81) r7
-            r7.l844Z(r8, r10)
+//             r7.l844Z(r8, r10)
             return
 //         */
         throw new UnsupportedOperationException("Not implemented: core.YAHK1u.lfEweIeJ(long, xi0):void");

@@ -27,10 +27,10 @@ public final /* synthetic */ class W8FEgu implements dLG4I {
 //      */
     @Override // core.dLG4I
     public final Object invoke(Object obj) throws GWv0u {
-        ?? TDwmhV29;
+//         ?? TDwmhV29;
         int i = this.ADIKda;
         RHta768t rHta768t = RHta768t.f6rOkeW;
-        ?? r3 = this.QVd7WzeM;
+//         ?? r3 = this.QVd7WzeM;
         Context context = this.AAWjF6fH;
         switch (i) {
             case 0:
@@ -56,72 +56,72 @@ public final /* synthetic */ class W8FEgu implements dLG4I {
                     TDwmhV29 = BVWVeKmIb.tDwmhV29(BVWVeKmIb.UwABhz(listUl9uLJUM, xc1.LjzdkTaiR(jpjvk)), 12);
                 }
                 m6o74.l844Z(context, "pinned", TDwmhV29);
-                r3.setValue(TDwmhV29);
+//                 r3.setValue(TDwmhV29);
                 break;
             case 1:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 2:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 3:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 4:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 5:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 6:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 7:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 8:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 9:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 10:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 11:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 12:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 13:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 14:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 15:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 16:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 17:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 18:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 19:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 20:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 21:
                 oV6mVb ov6mvb = (oV6mVb) obj;
                 ov6mvb.getClass();
-                r3.setValue(ov6mvb);
+//                 r3.setValue(ov6mvb);
                 context.getClass();
                 ODfsaj oDfsajUdFZ2CUi = merbN6e.udFZ2CUi(context, "tsuki_settings");
                 if (ov6mvb.equals(oV6mVb.ezDzCv6)) {
@@ -131,22 +131,22 @@ public final /* synthetic */ class W8FEgu implements dLG4I {
                 }
                 break;
             case 22:
-                r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.QVd7WzeM(context, ((Long) obj).longValue()));
                 break;
             case 23:
-                r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
+//                 r3.setValue(rFNUJbAal.jFnKp(context, ((Long) obj).longValue()));
                 break;
             case 24:
                 NwgEerz nwgEerz = (NwgEerz) obj;
                 nwgEerz.getClass();
-                r3.setValue(nwgEerz);
+//                 r3.setValue(nwgEerz);
                 context.getClass();
                 merbN6e.udFZ2CUi(context, "tsuki_settings").wZgCypW("replace_media_fit", nwgEerz.name());
                 break;
             case 25:
                 JdZMxY jdZMxY = (JdZMxY) obj;
                 jdZMxY.getClass();
-                r3.setValue(jdZMxY);
+//                 r3.setValue(jdZMxY);
                 context.getClass();
                 merbN6e.udFZ2CUi(context, "tsuki_settings").wZgCypW("import_arrangement", jdZMxY.name());
                 break;
@@ -164,7 +164,7 @@ public final /* synthetic */ class W8FEgu implements dLG4I {
                     }
                 }
                 sTjtLM2WD.nccOKIk2y(context, arrayList);
-                r3.setValue(arrayList);
+//                 r3.setValue(arrayList);
                 break;
         }
         return rHta768t;

@@ -27,7 +27,7 @@ public abstract class IgBeZFXj {
         String str;
         String str2;
         String str3;
-        ?? arrayList;
+//         ?? arrayList;
         boolean z;
         int i;
         YAHK1u yAHK1u;
@@ -45,7 +45,7 @@ public abstract class IgBeZFXj {
         int i2;
         YAHK1u yAHK1u2;
         String str9;
-        ?? arrayList2;
+//         ?? arrayList2;
         owCtUf owctuf2;
         int i3;
         int i4;

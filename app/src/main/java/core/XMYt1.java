@@ -33,7 +33,7 @@ public final /* synthetic */ class XMYt1 implements OeH2scV0n {
         yluye yluyeVar3;
         Object obj;
         List list;
-        ?? arrayList;
+//         ?? arrayList;
         fHqyRIS fhqyris;
         LQieKsISC lQieKsISC;
         Set set;
@@ -685,7 +685,7 @@ public final /* synthetic */ class XMYt1 implements OeH2scV0n {
 
 //         jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r3v36 java.lang.Object, still in use, count: 2, list:
 //           (r3v36 java.lang.Object) from 0x004e: PHI (r3 I:??) = (r3v32 java.lang.Object), (r3v36 java.lang.Object) binds: [B:10:0x004d, B:202:0x004e] A[DONT_GENERATE, DONT_INLINE]
-          (r3v36 java.lang.Object) from 0x0042: CHECK_CAST (wrznDVW) (r3v36 java.lang.Object)
+//           (r3v36 java.lang.Object) from 0x0042: CHECK_CAST (wrznDVW) (r3v36 java.lang.Object)
 //         	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
 //         	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
 //         	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)

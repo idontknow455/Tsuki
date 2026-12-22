@@ -17,7 +17,7 @@ public final class c01 extends wj0 implements RandomAccess, j11 {
         yzolvGg = new c01(0, iArr, false);
     }
 
-    public c01(int i, int[] iArr, boolean z) {
+    {
         super(z);
         this.AAWjF6fH = iArr;
         this.QVd7WzeM = i;

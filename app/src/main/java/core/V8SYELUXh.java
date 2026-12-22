@@ -41,11 +41,11 @@ public final /* synthetic */ class V8SYELUXh extends igZqu implements dLG4I {
         List listLjzdkTaiR;
         u6rhnCywH u6rhncywhO6GpiiET;
         Collection collectionUwABhz2;
-        ?? arrayList;
+//         ?? arrayList;
         gUo9vfan guo9vfan;
         AQxJ86p36 aQxJ86p36;
         Object next2;
-        ?? arrayList2;
+//         ?? arrayList2;
         AQxJ86p36 aQxJ86p37;
         yluye yluyeVar;
         String str2 = (String) obj;
@@ -88,7 +88,7 @@ public final /* synthetic */ class V8SYELUXh extends igZqu implements dLG4I {
                     List listUl9uLJUM = QZ1oqTZB.ul9uLJUM(str4);
                     if (listUl9uLJUM.isEmpty()) {
                         aQxJ86p37 = aQxJ86p38;
-                        yluyeVar = new yluye(QZ1oqTZB.whjgU(str5, str4), v9PYFr2V.ETXmI(zizyfv.whjgU, " ﾂｷ ", clntcv2m.ttsFboFV4(str4)));
+                        yluyeVar = new yluye(QZ1oqTZB.whjgU(str5, str4), v9PYFr2V.ETXmI(zizyfv.whjgU, " ・ゑｽｷ ", clntcv2m.ttsFboFV4(str4)));
                     } else {
                         Iterator it = listUl9uLJUM.iterator();
                         while (true) {
@@ -101,7 +101,7 @@ public final /* synthetic */ class V8SYELUXh extends igZqu implements dLG4I {
                                 }
                             } else {
                                 aQxJ86p37 = aQxJ86p38;
-                                yluyeVar = new yluye(QZ1oqTZB.whjgU(str5, str4), v9PYFr2V.ETXmI(zizyfv.whjgU, " ﾂｷ ", clntcv2m.ttsFboFV4(str4)));
+                                yluyeVar = new yluye(QZ1oqTZB.whjgU(str5, str4), v9PYFr2V.ETXmI(zizyfv.whjgU, " ・ゑｽｷ ", clntcv2m.ttsFboFV4(str4)));
                             }
                         }
                     }
@@ -116,7 +116,7 @@ public final /* synthetic */ class V8SYELUXh extends igZqu implements dLG4I {
                 List<Z0ijdx5D> list2 = guo9vfan.nccOKIk2y;
                 ArrayList arrayList4 = new ArrayList(vughN.nRQYckxJL(list2, 10));
                 for (Z0ijdx5D z0ijdx5D : list2) {
-                    arrayList4.add(new yluye(AzTh91e.K9OlLG(z0ijdx5D.f6rOkeW), v9PYFr2V.ETXmI(z0ijdx5D.whjgU, " ﾂｷ ", clntcv2m.ttsFboFV4("weight"))));
+                    arrayList4.add(new yluye(AzTh91e.K9OlLG(z0ijdx5D.f6rOkeW), v9PYFr2V.ETXmI(z0ijdx5D.whjgU, " ・ゑｽｷ ", clntcv2m.ttsFboFV4("weight"))));
                 }
                 ArrayList arrayList5 = new ArrayList();
                 int size = arrayList4.size();

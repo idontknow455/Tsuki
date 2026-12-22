@@ -1575,42 +1575,42 @@ public class ScriptRuntime {
     public static long indexFromString(java.lang.String r12) {
 //         /*
             int r0 = r12.length()
-            r1 = -1
+//             r1 = -1
 //             if (r0 <= 0) goto L68
-            r3 = 0
+//             r3 = 0
             char r4 = r12.charAt(r3)
-            r5 = 45
-            r6 = 48
-            r7 = 1
+//             r5 = 45
+//             r6 = 48
+//             r7 = 1
 //             if (r4 != r5) goto L20
 //             if (r0 <= r7) goto L20
             char r4 = r12.charAt(r7)
 //             if (r4 != r6) goto L1d
-            return r1
-        L1d:
-            r5 = r7
-        L1e:
-            r8 = r5
+//             return r1
+//         L1d:
+//             r5 = r7
+//         L1e:
+//             r8 = r5
 //             goto L22
-        L20:
-            r5 = r3
+//         L20:
+//             r5 = r3
 //             goto L1e
-        L22:
+//         L22:
             int r4 = r4 + (-48)
 //             if (r4 < 0) goto L68
-            r9 = 9
+//             r9 = 9
 //             if (r4 > r9) goto L68
 //             if (r5 == 0) goto L2f
-            r10 = 11
+//             r10 = 11
 //             goto L31
-        L2f:
-            r10 = 10
-        L31:
+//         L2f:
+//             r10 = 10
+//         L31:
 //             if (r0 > r10) goto L68
             int r10 = -r4
             int r8 = r8 + r7
 //             if (r10 == 0) goto L4b
-        L37:
+//         L37:
 //             if (r8 == r0) goto L4b
             char r4 = r12.charAt(r8)
             int r4 = r4 - r6
@@ -1619,34 +1619,34 @@ public class ScriptRuntime {
             int r3 = r10 * 10
             int r3 = r3 - r4
             int r8 = r8 + 1
-            r11 = r10
-            r10 = r3
-            r3 = r11
+//             r11 = r10
+//             r10 = r3
+//             r3 = r11
 //             goto L37
-        L4b:
+//         L4b:
 //             if (r8 != r0) goto L68
-            r12 = -214748364(0xfffffffff3333334, float:-1.4197688E31)
+//             r12 = -214748364(0xfffffffff3333334, float:-1.4197688E31)
 //             if (r3 > r12) goto L5c
 //             if (r3 != r12) goto L68
 //             if (r5 == 0) goto L59
-            r12 = 8
+//             r12 = 8
 //             goto L5a
-        L59:
-            r12 = 7
-        L5a:
+//         L59:
+//             r12 = 7
+//         L5a:
 //             if (r4 > r12) goto L68
-        L5c:
+//         L5c:
 //             if (r5 == 0) goto L5f
 //             goto L60
-        L5f:
+//         L5f:
             int r10 = -r10
-        L60:
+//         L60:
             long r0 = (long) r10
-            r2 = 4294967295(0xffffffff, double:2.1219957905E-314)
+//             r2 = 4294967295(0xffffffff, double:2.1219957905E-314)
             long r0 = r0 & r2
-            return r0
-        L68:
-            return r1
+//             return r0
+//         L68:
+//             return r1
 //         */
         throw new UnsupportedOperationException("Not implemented):long");
     }

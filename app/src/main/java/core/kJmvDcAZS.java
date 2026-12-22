@@ -48,7 +48,7 @@ public abstract class kJmvDcAZS {
         if (!name.equals("selector")) {
             throw new XmlPullParserException(xmlPullParser.getPositionDescription() + ": invalid color state list tag " + name);
         }
-        ?? r4 = 1;
+//         ?? r4 = 1;
         int depth2 = xmlPullParser.getDepth() + 1;
         Object[] objArr = new int[20][];
         int[] iArr = new int[20];
@@ -61,7 +61,7 @@ public abstract class kJmvDcAZS {
             }
             if (next == 2 && depth <= depth2 && xmlPullParser.getName().equals("item")) {
                 int[] iArr2 = BzknUw7s.f6rOkeW;
-                ?? ObtainAttributes = theme == null ? resources.obtainAttributes(attributeSet, iArr2) : theme.obtainStyledAttributes(attributeSet, iArr2, i2, i2);
+//                 ?? ObtainAttributes = theme == null ? resources.obtainAttributes(attributeSet, iArr2) : theme.obtainStyledAttributes(attributeSet, iArr2, i2, i2);
                 int resourceId = ObtainAttributes.getResourceId(i2, -1);
                 if (resourceId != -1) {
                     ThreadLocal threadLocal = f6rOkeW;
@@ -91,7 +91,7 @@ public abstract class kJmvDcAZS {
                 } else {
                     f = ObtainAttributes.hasValue(3) ? ObtainAttributes.getFloat(3, 1.0f) : 1.0f;
                 }
-                ?? r16 = r4;
+//                 ?? r16 = r4;
                 float f3 = (Build.VERSION.SDK_INT < 31 || !ObtainAttributes.hasValue(2)) ? ObtainAttributes.getFloat(4, -1.0f) : ObtainAttributes.getFloat(2, -1.0f);
                 ObtainAttributes.recycle();
                 int attributeCount = attributeSet.getAttributeCount();

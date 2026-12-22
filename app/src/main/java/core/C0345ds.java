@@ -37,10 +37,10 @@ public final class C0345ds extends AbstractC0309cs {
         String string;
         String str6;
         FileOutputStream fileOutputStream;
-        ?? r8;
+//         ?? r8;
         String str7;
-        ?? r9;
-        ?? r10;
+//         ?? r9;
+//         ?? r10;
         long jElapsedRealtime;
         boolean z;
         int i3;

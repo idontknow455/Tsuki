@@ -71,46 +71,46 @@ public abstract /* synthetic */ class lw0 {
 //     */
     public static final int AAWjF6fH(int r2, int r3, int r4, boolean r5) {
 //         /*
-            r0 = 0
+//             r0 = 0
 //             if (r3 < r4) goto L8
 //             if (r5 == 0) goto L6
-            return r0
-        L6:
+//             return r0
+//         L6:
             int r4 = r4 - r3
-            return r4
-        L8:
+//             return r4
+//         L8:
 //             if (r5 != 0) goto Ld
 //             if (r3 > r2) goto L16
 //             goto L11
-        Ld:
+//         Ld:
             int r1 = r4 - r3
 //             if (r1 <= r2) goto L16
-        L11:
+//         L11:
 //             if (r5 == 0) goto L14
 //             goto L21
-        L14:
+//         L14:
             int r2 = r2 - r3
-            return r2
-        L16:
+//             return r2
+//         L16:
 //             if (r5 == 0) goto L1b
 //             if (r3 > r2) goto L24
 //             goto L1f
-        L1b:
+//         L1b:
             int r1 = r4 - r3
 //             if (r1 <= r2) goto L24
-        L1f:
+//         L1f:
 //             if (r5 != 0) goto L22
-        L21:
-            return r2
-        L22:
+//         L21:
+//             return r2
+//         L22:
             int r2 = r2 - r3
-            return r2
-        L24:
+//             return r2
+//         L24:
 //             if (r5 != 0) goto L27
-            return r0
-        L27:
+//             return r0
+//         L27:
             int r4 = r4 - r3
-            return r4
+//             return r4
 //         */
         throw new UnsupportedOperationException("Not implemented):int");
     }
@@ -1226,7 +1226,7 @@ public abstract /* synthetic */ class lw0 {
         if (chValueOf == null) {
             String lowerCase6 = str.toLowerCase(Locale.ROOT);
             lowerCase6.getClass();
-            for (yluye yluyeVar : oq9Xze3p.w1oFEcp8(new yluye("left", 'l'), new yluye("right", 'r'), new yluye("陝ｾ・ｦ", 'l'), new yluye("陷ｿ・ｳ", 'r'))) {
+            for (yluye yluyeVar : oq9Xze3p.w1oFEcp8(new yluye("left", 'l'), new yluye("right", 'r'), new yluye("髯晢ｽｾ繝ｻ・ｦ", 'l'), new yluye("髯ｷ・ｿ繝ｻ・ｳ", 'r'))) {
                 String str5 = (String) yluyeVar.ADIKda;
                 Character ch = (Character) yluyeVar.AAWjF6fH;
                 ch.getClass();
@@ -3214,39 +3214,39 @@ public abstract /* synthetic */ class lw0 {
 //   0x0bea: PHI (r15v59 float) = (r15v58 float), (r15v61 float) binds: [B:283:0x0bee, B:280:0x0be9] A[DONT_GENERATE, DONT_INLINE]] */
 //   0x0de2: PHI (r2v137 int) = (r2v133 int), (r2v134 int), (r2v134 int), (r2v135 int), (r2v135 int), (r2v140 int) binds: [B:382:0x0e16, B:378:0x0e05, B:380:0x0e08, B:374:0x0df4, B:376:0x0df7, B:369:0x0ddf] A[DONT_GENERATE, DONT_INLINE]
 //   0x0de2: PHI (r13v43 java.util.List) = 
-  (r13v39 java.util.List)
-  (r13v40 java.util.List)
-  (r13v40 java.util.List)
-  (r13v41 java.util.List)
-  (r13v41 java.util.List)
-  (r13v44 java.util.List)
+//   (r13v39 java.util.List)
+//   (r13v40 java.util.List)
+//   (r13v40 java.util.List)
+//   (r13v41 java.util.List)
+//   (r13v41 java.util.List)
+//   (r13v44 java.util.List)
 //  binds: [B:382:0x0e16, B:378:0x0e05, B:380:0x0e08, B:374:0x0df4, B:376:0x0df7, B:369:0x0ddf] A[DONT_GENERATE, DONT_INLINE]] */
     public static Dg554EJZ VqSO4Lt(YyhVdtUrz yyhVdtUrz, nAQQfTi9 naqqfti9, int i) throws Throwable {
         Throwable th;
         Object obj;
-        ?? ValueOf;
+//         ?? ValueOf;
         TXEfk3 tXEfk3;
         Object obj2;
         List listRj2oTU;
         yluye yluyeVar;
         float f;
         TXEfk3 tXEfk4;
-        ?? r24;
+//         ?? r24;
         float f2;
         TXEfk3 tXEfk5;
         float f3;
         yluye yluyeVar2;
         float f4;
-        ?? r22;
+//         ?? r22;
         float fAtan2;
-        ?? r23;
+//         ?? r23;
         float f5;
         float f6;
         NOXDWhz nOXDWhzADIKda;
         int i2;
         Object obj3;
         int i3;
-        ?? r16;
+//         ?? r16;
         float[] fArr;
         float f7;
         Object obj4;
@@ -3288,7 +3288,7 @@ public abstract /* synthetic */ class lw0 {
         int i9;
         ArrayList arrayList2;
         int size3;
-        ?? r5;
+//         ?? r5;
         int i10;
         int i11;
         List list3;
@@ -3307,7 +3307,7 @@ public abstract /* synthetic */ class lw0 {
         Object obj6;
         int i15;
         int i16;
-        ?? CaRhJh1;
+//         ?? CaRhJh1;
         List list5;
         ArrayList arrayList3;
         Object obj7;
@@ -5659,7 +5659,7 @@ public abstract /* synthetic */ class lw0 {
                     float fETXmI = (naqqfti9.ETXmI() * UhKhm3qDn(map6, "pathSpeed", 0.0f)) + UhKhm3qDn(map6, "pathOffset", 0.0f);
                     ArrayList arrayList11 = new ArrayList(iK9OlLG6);
                     int i39 = 0;
-                    ?? r7 = smr4hn;
+//                     ?? r7 = smr4hn;
                     while (i39 < iK9OlLG6) {
                         if (r7.f6rOkeW) {
                             float f32 = (i39 / iK9OlLG6) + fETXmI;
@@ -5690,7 +5690,7 @@ public abstract /* synthetic */ class lw0 {
                         } else {
                             if (zWZgCypW) {
                                 f4 = fETXmI;
-                                ?? r25 = r7;
+//                                 ?? r25 = r7;
                                 awtYwvbE awtywvbeAAWjF6fH2 = naqqfti9.AAWjF6fH((((float) Math.cos(fArrF6rOkeW[2])) * 4.0f) + fArrF6rOkeW[0], (((float) Math.sin(fArrF6rOkeW[2])) * 4.0f) + fArrF6rOkeW[1]);
                                 r22 = r25;
                                 if (awtywvbeAAWjF6fH2 != null) {
@@ -6120,7 +6120,7 @@ public abstract /* synthetic */ class lw0 {
                         float f46 = fUhKhm3qDn24 / fVqSO4Lt;
                         ArrayList arrayList12 = new ArrayList(iK9OlLG7);
                         int i40 = 0;
-                        ?? r1 = obj3;
+//                         ?? r1 = obj3;
                         while (i40 < iK9OlLG7) {
                             r5si7mVN r5si7mvn20 = new r5si7mVN(i40);
                             float[] fArrWZgCypW2 = i40 == 0 ? fArrWZgCypW : naqqfti9.wZgCypW(i40 * f46);
@@ -6909,7 +6909,7 @@ public abstract /* synthetic */ class lw0 {
             case 8:
                 map7 = map7;
                 String str5 = (String) map5.get("fillLayer");
-                ?? HFMOOd6dn2 = str5 != null ? naqqfti9.HFMOOd6dn(str5) : th;
+//                 ?? HFMOOd6dn2 = str5 != null ? naqqfti9.HFMOOd6dn(str5) : th;
                 if (str5 == null || HFMOOd6dn2 == 0) {
                     listRj2oTU = xc1.LjzdkTaiR(new r5si7mVN(0));
                     tXEfk3 = tXEfk6;

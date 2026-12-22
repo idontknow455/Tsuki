@@ -250,17 +250,17 @@ public abstract class QZ1oqTZB {
 //      */
     
         r0 = new java.util.ArrayList(3);
-        r2 = 0;
+//         r2 = 0;
 //      */
     
 //         if (r2 >= 3) goto L29;
 //      */
     
-        r0.add(r6 + "." + "xyz".charAt(r2));
+//         r0.add(r6 + "." + "xyz".charAt(r2));
         r2 = r2 + 1;
 //      */
     
-        return r0;
+//         return r0;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
@@ -268,7 +268,7 @@ public abstract class QZ1oqTZB {
 //     */
     public static java.util.List ul9uLJUM(java.lang.String r6) {
 //         /*
-            r6.getClass()
+//             r6.getClass()
             int r0 = r6.hashCode()
             switch(r0) {
 //                 case -791592328: goto L66;
@@ -278,65 +278,65 @@ public abstract class QZ1oqTZB {
 //                 case 109764752: goto Lb;
 //                 default: goto La;
             }
-        La:
+//         La:
 //             goto L6e
-        Lb:
+//         Lb:
             java.lang.String r0 = "stick"
             boolean r6 = r6.equals(r0)
 //             if (r6 != 0) goto L14
 //             goto L6e
-        L14:
+//         L14:
             java.lang.String r6 = "stick.x"
             java.lang.String r0 = "stick.y"
             java.lang.String[] r6 = new java.lang.String[]{r6, r0}
             java.util.List r6 = core.oq9Xze3p.w1oFEcp8(r6)
-            return r6
-        L21:
+//             return r6
+//         L21:
             java.lang.String r0 = "pole"
             boolean r0 = r6.equals(r0)
 //             if (r0 != 0) goto L3c
 //             goto L6e
-        L2a:
+//         L2a:
             java.lang.String r0 = "rot"
             boolean r0 = r6.equals(r0)
 //             if (r0 != 0) goto L3c
 //             goto L6e
-        L33:
+//         L33:
             java.lang.String r0 = "pos"
             boolean r0 = r6.equals(r0)
 //             if (r0 != 0) goto L3c
 //             goto L6e
-        L3c:
+//         L3c:
             java.util.ArrayList r0 = new java.util.ArrayList
-            r1 = 3
-            r0.<init>(r1)
-            r2 = 0
-        L43:
+//             r1 = 3
+//             r0.<init>(r1)
+//             r2 = 0
+//         L43:
 //             if (r2 >= r1) goto L65
             java.lang.String r3 = "xyz"
             char r3 = r3.charAt(r2)
             java.lang.StringBuilder r4 = new java.lang.StringBuilder
-            r4.<init>()
-            r4.append(r6)
+//             r4.<init>()
+//             r4.append(r6)
             java.lang.String r5 = "."
-            r4.append(r5)
-            r4.append(r3)
+//             r4.append(r5)
+//             r4.append(r3)
             java.lang.String r3 = r4.toString()
-            r0.add(r3)
+//             r0.add(r3)
             int r2 = r2 + 1
 //             goto L43
-        L65:
-            return r0
-        L66:
+//         L65:
+//             return r0
+//         L66:
             java.lang.String r0 = "weight"
             boolean r6 = r6.equals(r0)
 //             if (r6 != 0) goto L71
-        L6e:
+//         L6e:
             iSrlW8ZYG r6 = core.iSrlW8ZYG.ADIKda
-            return r6
-        L71:
+//             return r6
+//         L71:
             java.util.List r6 = core.xc1.LjzdkTaiR(r0)
-            return r6
+//             return r6
 //         */
         throw new UnsupportedOperationException("Not implemented: core.QZ1oqTZB.ul9uLJUM(java.lang.String):java.util.List");
     }

@@ -2403,8 +2403,8 @@ public final class x1Yof7A extends ViewGroup implements G03L4g, t7sQCn, bJTeW, t
             if ((wPeoRG4.ETXmI & 16) != 0) {
                 for (WPeoRG wPeoRG5 = wPeoRG4; wPeoRG5 != null; wPeoRG5 = wPeoRG5.LyrUgTu) {
                     if ((wPeoRG5.QVd7WzeM & 16) != 0) {
-                        ?? J8bBm6Bc = wPeoRG5;
-                        ?? vu2eyto2 = 0;
+//                         ?? J8bBm6Bc = wPeoRG5;
+//                         ?? vu2eyto2 = 0;
                         while (J8bBm6Bc != 0) {
                             if (J8bBm6Bc instanceof S75vzb) {
                                 S75vzb s75vzb = (S75vzb) J8bBm6Bc;

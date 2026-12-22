@@ -175,7 +175,7 @@ public final class QLRQuka {
         float[] fArrCaRhJh1;
         float f9;
         float f10;
-        ?? r7;
+//         ?? r7;
         ArrayList arrayList2;
         bVWC7MU bvwc7mu;
         Object obj;
@@ -184,7 +184,7 @@ public final class QLRQuka {
         bVWC7MU bvwc7mu2;
         char c2;
         yNf4kkN ynf4kkn2;
-        ?? r42;
+//         ?? r42;
         float f11;
         Map mapM2b6zB;
         char c3;
@@ -202,7 +202,7 @@ public final class QLRQuka {
         float f15;
         float f16;
         float[] fArr5;
-        ?? r3;
+//         ?? r3;
         char cF6rOkeW;
         Object obj2;
         Object obj3;
@@ -214,7 +214,7 @@ public final class QLRQuka {
         float f19;
         int i10;
         float f20;
-        ?? arrayList3;
+//         ?? arrayList3;
         float f21;
         int iQVd7WzeM;
         boolean z;
@@ -787,14 +787,14 @@ public final class QLRQuka {
                     FvyDl fvyDl2 = ynf4kknWhjgU.HFMOOd6dn;
                     ArrayList arrayList8 = new ArrayList(vughN.nRQYckxJL(list2, 10));
                     Iterator it3 = list2.iterator();
-                    ?? r14 = obj;
+//                     ?? r14 = obj;
                     while (it3.hasNext()) {
                         int iIntValue3 = ((Number) it3.next()).intValue();
                         Iterator it4 = it3;
                         Jga6Kqg4 jga6Kqg4 = (Jga6Kqg4) list5.get(iIntValue3);
                         yNf4kkN ynf4kkn3 = ynf4kknWhjgU;
                         float f40 = jga6Kqg4.f6rOkeW;
-                        ?? r43 = r14;
+//                         ?? r43 = r14;
                         float f41 = f10;
                         arrayList8.add(new sAD3B3i(f40, jga6Kqg4.ezDzCv6 + f40, jga6Kqg4.ETXmI, r43 == 0 ? 0.0f : cxyMMlUArr2[iIntValue3].whjgU - r43[iIntValue3].whjgU));
                         it3 = it4;
@@ -819,7 +819,7 @@ public final class QLRQuka {
                     float[] fArr11 = new float[size];
                     float[] fArr12 = new float[size];
                     boolean[] zArr = new boolean[size];
-                    ?? r30 = zYzolvGg ? new float[size] : th2;
+//                     ?? r30 = zYzolvGg ? new float[size] : th2;
                     Iterator it5 = list5.iterator();
                     int i22 = i4;
                     while (it5.hasNext()) {
@@ -911,7 +911,7 @@ public final class QLRQuka {
                         int i27 = length;
                         if (jga6Kqg7.l844Z) {
                             if (r42 != 0) {
-                                ?? r4 = r42[i26];
+//                                 ?? r4 = r42[i26];
                                 r3 = r4;
                                 if (r4 == 0) {
                                     r3 = cxyMMlUArr4[i26];
@@ -926,7 +926,7 @@ public final class QLRQuka {
                                 nAWvZYE nawvzye = W76vKx.f6rOkeW;
                                 cF6rOkeW = W76vKx.f6rOkeW(gulrxr2.ADIKda.charAt(i26), r3.qLct9R1Ik, r3.rj2oTU);
                             }
-                            ?? r5 = cF6rOkeW != gulrxr2.ADIKda.charAt(i26) ? (Jga6Kqg4) gulrxr2.ETXmI.get(Character.valueOf(cF6rOkeW)) : th2;
+//                             ?? r5 = cF6rOkeW != gulrxr2.ADIKda.charAt(i26) ? (Jga6Kqg4) gulrxr2.ETXmI.get(Character.valueOf(cF6rOkeW)) : th2;
                             if (r5 != 0) {
                                 float f46 = (jga6Kqg7.ezDzCv6 / 2.0f) + jga6Kqg7.f6rOkeW;
                                 float f47 = r5.ezDzCv6;
@@ -1065,14 +1065,14 @@ public final class QLRQuka {
                                         f21 = 0.0f;
                                     }
                                     DoSOwRon doSOwRon4 = doSOwRon2;
-                                    ?? r9 = arrayList3;
+//                                     ?? r9 = arrayList3;
                                     float f58 = (r3.f6rOkeW * f13) / 100.0f;
                                     iAknp iaknp = this.whjgU;
                                     gRCyGQy grcygqy = this.ul9uLJUM;
                                     doSOwRon = doSOwRon4;
                                     DoSOwRon doSOwRon5 = grcygqy.K9OlLG;
                                     if (doSOwRon5 == null) {
-                                        doSOwRon5 = new DoSOwRon(grcygqy, this.f6rOkeW.whjgU("\n        uniform mat4 uMVP;\n        uniform mat4 uSTMatrix;\n        attribute vec2 aPos;\n        attribute vec2 aTex;\n        varying vec2 vTex;\n        varying vec2 vLayerUv;\n        void main() {\n            gl_Position = uMVP * vec4(aPos, 0.0, 1.0);\n            vTex = (uSTMatrix * vec4(aTex, 0.0, 1.0)).xy;\n            vLayerUv = aPos;\n        }\n    ", "\n        precision highp float;\n        uniform sampler2D uTexture;\n        uniform float uAlpha;\n        uniform vec4 uCell;\n        uniform vec4 uStrokeCell;\n        uniform vec2 uReach;\n        uniform vec2 uHalfTexel;\n        uniform float uSplit;\n        uniform float uPass;\n        // 1 = the outline sits OVER the body (CENTER / INSIDE outlines): passes run fills first,\n        // and neither the whole glyph nor the outline pass hides any of the outline under the fill.\n        uniform float uOver;\n        uniform vec4 uFillRgb;\n        uniform vec4 uFillHsb;\n        uniform vec4 uStrokeRgb;\n        uniform vec4 uStrokeHsb;\n        varying vec2 vTex;\n        vec4 ink(vec4 c, vec4 rgb, vec4 hsb) {\n            if (c.a <= 0.0) return vec4(0.0);\n            vec3 r = mix(c.rgb / c.a, rgb.rgb, rgb.a);\n            if (hsb.x != 0.0 || hsb.y != 0.0 || hsb.z != 0.0) {\n                float hi = max(r.r, max(r.g, r.b));\n                float lo = min(r.r, min(r.g, r.b));\n                float d = hi - lo;\n                float h = 0.0;\n                if (d > 0.000001) {\n                    if (hi == r.r) h = (r.g-r.b)/d/6.0;\n                    else if (hi == r.g) h = ((r.b-r.r)/d+2.0)/6.0;\n                    else h = ((r.r-r.g)/d+4.0)/6.0;\n                }\n                float s = clamp((hi == 0.0 ? 0.0 : d/hi) + hsb.y, 0.0, 1.0);\n                float v = clamp(hi + hsb.z, 0.0, 1.0);\n                vec3 p = abs(fract(vec3(h + hsb.x/360.0) + vec3(0.0, 2.0/3.0, 1.0/3.0))*6.0-3.0);\n                r = v * mix(vec3(1.0), clamp(p-1.0, 0.0, 1.0), s);\n            }\n            float a = c.a * hsb.w;\n            return vec4(r*a, a);\n        }\n        vec4 cell(vec4 rect, vec2 p) {\n            if (p.x < 0.0 || p.y < 0.0 || p.x > 1.0 || p.y > 1.0) return vec4(0.0);\n            return texture2D(uTexture, clamp(rect.xy + p*rect.zw,\n                rect.xy + uHalfTexel, rect.xy + rect.zw - uHalfTexel));\n        }\n        vec4 fillAt(vec2 p) { return ink(cell(uCell, p), uFillRgb, uFillHsb); }\n        vec4 strokeAt(vec2 p) {\n            if (uSplit < 0.5) return vec4(0.0);\n            return ink(cell(uStrokeCell, p), uStrokeRgb, uStrokeHsb);\n        }\n        // uPass: 0 = the glyph whole (fill over its own outline); 1 = only its outline, under a\n        // fill pass that follows for EVERY glyph; 2 = only its fill. Passes 1+2 are \"all fills\n        // over all strokes\": no letter's outline can land on a neighbour's body.\n        vec4 shade(vec4 f, vec4 s, vec4 whole) {\n            if (uPass < 0.5) return (uOver > 0.5 ? s + f*(1.0 - s.a) : whole)*uAlpha;\n            if (uPass > 1.5) return f*uAlpha;\n            if (uOver > 0.5) return s*uAlpha;\n            // The outline pass, scaled so that once this glyph's own fill lands on top the pair\n            // is exactly what the glyph drawn alone (fill over outline, then faded) would be:\n            // a·s·(1-f.a)/(1-a·f.a). At a = 1 that is the full outline (no seam at the fill's\n            // anti-aliased edge); fading, the outline under its own body drops out.\n            float d = 1.0 - uAlpha*f.a;\n            float k = d > 0.0001 ? min(1.0, (1.0 - f.a)/d) : 1.0;\n            return s*uAlpha*k;\n        }\n        void main() {\n            vec2 p = vTex * (vec2(1.0) + 2.0*uReach) - uReach;\n            if (uReach.x == 0.0 && uReach.y == 0.0) {\n                vec4 f = fillAt(p);\n                vec4 s = strokeAt(p);\n                gl_FragColor = shade(f, s, f + s*(1.0-f.a));\n                return;\n            }\n            vec4 sumF = vec4(0.0);\n            vec4 sumS = vec4(0.0);\n            vec4 sum = vec4(0.0);\n            float weight = 0.0;\n            for (int y = -4; y <= 4; y++) {\n                for (int x = -4; x <= 4; x++) {\n                    if ((uReach.x > 0.0 || x == 0) && (uReach.y > 0.0 || y == 0)) {\n                        vec2 t = vec2(float(x), float(y))/4.0;\n                        float w = exp(-4.5*dot(t,t));\n                        vec4 f = fillAt(p + t*uReach);\n                        vec4 s = strokeAt(p + t*uReach);\n                        sumF += f*w;\n                        sumS += s*w;\n                        sum += (f + s*(1.0-f.a))*w;\n                        weight += w;\n                    }\n                }\n            }\n            gl_FragColor = shade(sumF/weight, sumS/weight, sum/weight);\n        }\n    "));
+                                        doSOwRon5 = new DoSOwRon(grcygqy, this.f6rOkeW.whjgU("\n        uniform mat4 uMVP;\n        uniform mat4 uSTMatrix;\n        attribute vec2 aPos;\n        attribute vec2 aTex;\n        varying vec2 vTex;\n        varying vec2 vLayerUv;\n        void main() {\n            gl_Position = uMVP * vec4(aPos, 0.0, 1.0);\n            vTex = (uSTMatrix * vec4(aTex, 0.0, 1.0)).xy;\n            vLayerUv = aPos;\n        }\n    ", "\n        precision highp float;\n        uniform sampler2D uTexture;\n        uniform float uAlpha;\n        uniform vec4 uCell;\n        uniform vec4 uStrokeCell;\n        uniform vec2 uReach;\n        uniform vec2 uHalfTexel;\n        uniform float uSplit;\n        uniform float uPass;\n        // 1 = the outline sits OVER the body (CENTER / INSIDE outlines): passes run fills first,\n        // and neither the whole glyph nor the outline pass hides any of the outline under the fill.\n        uniform float uOver;\n        uniform vec4 uFillRgb;\n        uniform vec4 uFillHsb;\n        uniform vec4 uStrokeRgb;\n        uniform vec4 uStrokeHsb;\n        varying vec2 vTex;\n        vec4 ink(vec4 c, vec4 rgb, vec4 hsb) {\n            if (c.a <= 0.0) return vec4(0.0);\n            vec3 r = mix(c.rgb / c.a, rgb.rgb, rgb.a);\n            if (hsb.x != 0.0 || hsb.y != 0.0 || hsb.z != 0.0) {\n                float hi = max(r.r, max(r.g, r.b));\n                float lo = min(r.r, min(r.g, r.b));\n                float d = hi - lo;\n                float h = 0.0;\n                if (d > 0.000001) {\n                    if (hi == r.r) h = (r.g-r.b)/d/6.0;\n                    else if (hi == r.g) h = ((r.b-r.r)/d+2.0)/6.0;\n                    else h = ((r.r-r.g)/d+4.0)/6.0;\n                }\n                float s = clamp((hi == 0.0 ? 0.0 : d/hi) + hsb.y, 0.0, 1.0);\n                float v = clamp(hi + hsb.z, 0.0, 1.0);\n                vec3 p = abs(fract(vec3(h + hsb.x/360.0) + vec3(0.0, 2.0/3.0, 1.0/3.0))*6.0-3.0);\n                r = v * mix(vec3(1.0), clamp(p-1.0, 0.0, 1.0), s);\n            }\n            float a = c.a * hsb.w;\n            return vec4(r*a, a);\n        }\n        vec4 cell(vec4 rect, vec2 p) {\n            if (p.x < 0.0 || p.y < 0.0 || p.x > 1.0 || p.y > 1.0) return vec4(0.0);\n            return texture2D(uTexture, clamp(rect.xy + p*rect.zw,\n                rect.xy + uHalfTexel, rect.xy + rect.zw - uHalfTexel));\n        }\n        vec4 fillAt(vec2 p) { return ink(cell(uCell, p), uFillRgb, uFillHsb); }\n        vec4 strokeAt(vec2 p) {\n            if (uSplit < 0.5) return vec4(0.0);\n            return ink(cell(uStrokeCell, p), uStrokeRgb, uStrokeHsb);\n        }\n        // uPass: 0 = the glyph whole (fill over its own outline); 1 = only its outline, under a\n        // fill pass that follows for EVERY glyph; 2 = only its fill. Passes 1+2 are \"all fills\n        // over all strokes\": no letter's outline can land on a neighbour's body.\n        vec4 shade(vec4 f, vec4 s, vec4 whole) {\n            if (uPass < 0.5) return (uOver > 0.5 ? s + f*(1.0 - s.a) : whole)*uAlpha;\n            if (uPass > 1.5) return f*uAlpha;\n            if (uOver > 0.5) return s*uAlpha;\n            // The outline pass, scaled so that once this glyph's own fill lands on top the pair\n            // is exactly what the glyph drawn alone (fill over outline, then faded) would be:\n            // aﾂｷsﾂｷ(1-f.a)/(1-aﾂｷf.a). At a = 1 that is the full outline (no seam at the fill's\n            // anti-aliased edge); fading, the outline under its own body drops out.\n            float d = 1.0 - uAlpha*f.a;\n            float k = d > 0.0001 ? min(1.0, (1.0 - f.a)/d) : 1.0;\n            return s*uAlpha*k;\n        }\n        void main() {\n            vec2 p = vTex * (vec2(1.0) + 2.0*uReach) - uReach;\n            if (uReach.x == 0.0 && uReach.y == 0.0) {\n                vec4 f = fillAt(p);\n                vec4 s = strokeAt(p);\n                gl_FragColor = shade(f, s, f + s*(1.0-f.a));\n                return;\n            }\n            vec4 sumF = vec4(0.0);\n            vec4 sumS = vec4(0.0);\n            vec4 sum = vec4(0.0);\n            float weight = 0.0;\n            for (int y = -4; y <= 4; y++) {\n                for (int x = -4; x <= 4; x++) {\n                    if ((uReach.x > 0.0 || x == 0) && (uReach.y > 0.0 || y == 0)) {\n                        vec2 t = vec2(float(x), float(y))/4.0;\n                        float w = exp(-4.5*dot(t,t));\n                        vec4 f = fillAt(p + t*uReach);\n                        vec4 s = strokeAt(p + t*uReach);\n                        sumF += f*w;\n                        sumS += s*w;\n                        sum += (f + s*(1.0-f.a))*w;\n                        weight += w;\n                    }\n                }\n            }\n            gl_FragColor = shade(sumF/weight, sumS/weight, sum/weight);\n        }\n    "));
                                         grcygqy.K9OlLG = doSOwRon5;
                                     }
                                     int i28 = doSOwRon5.f6rOkeW;
@@ -1081,12 +1081,12 @@ public final class QLRQuka {
                                     HFMOOd6dn(this, gulrxr2, doSOwRon5, "uCell", jga6Kqg7);
                                     List list7 = gulrxr2.QVd7WzeM;
                                     HFMOOd6dn(this, gulrxr2, doSOwRon5, "uStrokeCell", obj9 == null ? jga6Kqg7 : obj9);
-                                    ?? r6 = r3.LyrUgTu;
+//                                     ?? r6 = r3.LyrUgTu;
                                     if (list7 == null) {
                                         r6 = th2;
                                     }
                                     l844Z(this, doSOwRon5, "uFillRgb", "uFillHsb", r6);
-                                    ?? r8 = r3.wZgCypW;
+//                                     ?? r8 = r3.wZgCypW;
                                     if (list7 == null) {
                                         r8 = th2;
                                     }

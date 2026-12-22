@@ -341,7 +341,7 @@ public class NativePromise extends ScriptableObject {
         Capability capability = new Capability(context, scriptable, scriptable2);
         try {
             IteratorLikeIterable iteratorLikeIterable = new IteratorLikeIterable(context, scriptable, ScriptRuntime.callIterator(objArr.length > 0 ? objArr[0] : Undefined.instance, context, scriptable));
-            ?? it = iteratorLikeIterable.iterator();
+//             ?? it = iteratorLikeIterable.iterator();
             try {
                 try {
                     Object objResolve = new PromiseAllResolver(it, scriptable2, capability, z).resolve(context, scriptable);
@@ -532,7 +532,7 @@ public class NativePromise extends ScriptableObject {
         Capability capability = new Capability(context, scriptable, scriptable2);
         try {
             IteratorLikeIterable iteratorLikeIterable = new IteratorLikeIterable(context, scriptable, ScriptRuntime.callIterator(objArr.length > 0 ? objArr[0] : Undefined.instance, context, scriptable));
-            ?? it = iteratorLikeIterable.iterator();
+//             ?? it = iteratorLikeIterable.iterator();
             try {
                 try {
                     Object objPerformRace = performRace(context, scriptable, it, scriptable2, capability);

@@ -294,7 +294,7 @@ public abstract class qaKvrPKX {
         int i2;
         InputStream inputStream = null;
         FileOutputStream fileOutputStream = null;
-        ?? r0 = 0;
+//         ?? r0 = 0;
         try {
             InputStream inputStreamOpenRawResource = resources.openRawResource(i);
             try {
@@ -337,7 +337,7 @@ public abstract class qaKvrPKX {
                             r0 = fileOutputStream2;
                             if (r0 != 0) {
                                 try {
-                                    r0.close();
+//                                     r0.close();
                                 } catch (IOException unused3) {
                                 }
                             }

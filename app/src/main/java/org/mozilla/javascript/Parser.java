@@ -1522,7 +1522,7 @@ public class Parser {
     }
 
     private AstNode memberExprTail(boolean z, AstNode astNode) {
-        ?? r3;
+//         ?? r3;
         if (astNode == 0) {
             codeBug();
         }
@@ -1542,7 +1542,7 @@ public class Parser {
                     i = tokenStream2.tokenBeg;
                     nodeEnd = tokenStream2.tokenEnd;
                 }
-                ?? elementGet = new ElementGet(position, nodeEnd - position);
+//                 ?? elementGet = new ElementGet(position, nodeEnd - position);
                 elementGet.setTarget(astNode);
                 elementGet.setElement(astNodeExpr);
                 elementGet.setParens(i2, i);
@@ -1567,7 +1567,7 @@ public class Parser {
                         i = tokenStream4.tokenBeg;
                         nodeEnd2 = tokenStream4.tokenEnd;
                     }
-                    ?? xmlDotQuery = new XmlDotQuery(position, nodeEnd2 - position);
+//                     ?? xmlDotQuery = new XmlDotQuery(position, nodeEnd2 - position);
                     xmlDotQuery.setLeft(astNode);
                     xmlDotQuery.setRight(astNodeExpr2);
                     xmlDotQuery.setOperatorPosition(i5);
@@ -1596,7 +1596,7 @@ public class Parser {
                 int i9 = this.f140ts.lineno;
                 consumeToken();
                 checkCallRequiresActivation(astNode);
-                ?? functionCall = new FunctionCall(position);
+//                 ?? functionCall = new FunctionCall(position);
                 functionCall.setTarget(astNode);
                 functionCall.setLineno(i9);
                 functionCall.setLp(this.f140ts.tokenBeg - position);

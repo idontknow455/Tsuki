@@ -1217,7 +1217,7 @@ public final class AzScriptsOverlay {
         final /* synthetic */ Activity val$act;
         final /* synthetic */ boolean val$animate;
 
-        C01513(Activity activity, boolean z) {
+        {
             this.val$act = activity;
             this.val$animate = z;
         }
@@ -1468,7 +1468,7 @@ public final class AzScriptsOverlay {
         this.feedContent.removeAllViews();
         LinearLayout linearLayoutBuildM3Card = buildM3Card(activity, this.f25dm, this.theme, "Trust Script");
         TextView textView = new TextView(activity);
-        textView.setText("By " + scriptInfo.author + " ﾂｷ v" + scriptInfo.version + "\nRuns in sandbox with 1-tap undo.");
+        textView.setText("By " + scriptInfo.author + " ・ゑｽｷ v" + scriptInfo.version + "\nRuns in sandbox with 1-tap undo.");
         textView.setTextColor(this.theme.onSurfaceVariant);
         textView.setTextSize(2, 10.5f);
         linearLayoutBuildM3Card.addView(textView);

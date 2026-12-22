@@ -10,7 +10,7 @@ public final class c32 extends vxl0oNhg {
     public final long ETXmI;
     public final String QVd7WzeM;
 
-    public c32(int i, int i2, long j, String str) {
+    {
         this.ADIKda = i;
         this.AAWjF6fH = i2;
         this.QVd7WzeM = str;

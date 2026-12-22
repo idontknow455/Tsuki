@@ -6,7 +6,7 @@ import android.animation.AnimatorListenerAdapter;
 public final class c22 extends AnimatorListenerAdapter {
     public final /* synthetic */ v32 f6rOkeW;
 
-    public c22(v32 v32Var) {
+    {
         this.f6rOkeW = v32Var;
     }
 

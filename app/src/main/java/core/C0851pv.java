@@ -183,7 +183,7 @@ public final /* synthetic */ class C0851pv implements hNSQ3YVwM, aPoUV194k, y71,
     public String AAWjF6fH(ArrayList arrayList) {
         StringBuilder sb = new StringBuilder();
         int size = arrayList.size();
-        ?? r3 = 0;
+//         ?? r3 = 0;
         for (int i = 0; i < size; i++) {
             sb.append(((String) arrayList.get(i)).toLowerCase(Locale.US));
             sb.append('\n');
@@ -227,7 +227,7 @@ public final /* synthetic */ class C0851pv implements hNSQ3YVwM, aPoUV194k, y71,
             i3++;
             strArrSplit = strArrSplit;
             byteArrayOutputStream = byteArrayOutputStream;
-            r3 = 0;
+//             r3 = 0;
         }
         ByteArrayOutputStream byteArrayOutputStream2 = byteArrayOutputStream;
         Iterator it = priorityQueue.iterator();

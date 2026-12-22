@@ -119,13 +119,13 @@ public final class C0602ks extends hc1 {
         boolean z3;
         long jElapsedRealtime;
         StringBuilder sb;
-        ?? string;
+//         ?? string;
         ek1 ek1Var2 = ek1Var;
         if (this.rGxYDgGQl) {
             hLre3N.ETXmI("Attempt to open an already open GcacheDataSource.");
             return 0L;
         }
-        ?? r5 = 1;
+//         ?? r5 = 1;
         this.rGxYDgGQl = true;
         Uri uri = ek1Var2.f6rOkeW;
         this.O6GpiiET = uri;
@@ -176,7 +176,7 @@ public final class C0602ks extends hc1 {
             c0328da3.VqSO4Lt = str2 != null ? str2 : "";
             this.v1apS.qLct9R1Ik = this.VqSO4Lt;
             long jLongValue = (this.v1apS.wZgCypW ? (Long) c0433g5.ezDzCv6.f6rOkeW(AbstractC0980tc.ni3GddxR9) : (Long) c0433g5.ezDzCv6.f6rOkeW(AbstractC0980tc.DPdYBU)).longValue();
-            ?? string2 = h32.YjE2wtb2;
+//             ?? string2 = h32.YjE2wtb2;
             string2.QVd7WzeM.getClass();
             long jElapsedRealtime2 = SystemClock.elapsedRealtime();
             C0401fa c0401faWG8XtF = gYOzq72AO.wG8XtF(this.yzolvGg, this.v1apS);
@@ -256,9 +256,9 @@ public final class C0602ks extends hc1 {
                         th = th;
                         h32.YjE2wtb2.QVd7WzeM.getClass();
                         long jElapsedRealtime5 = SystemClock.elapsedRealtime() - jElapsedRealtime2;
-                        ?? r2 = ((C0922rs) this.wZgCypW.AAWjF6fH).qLct9R1Ik;
+//                         ?? r2 = ((C0922rs) this.wZgCypW.AAWjF6fH).qLct9R1Ik;
                         if (r2 != 0) {
-                            r2.whjgU(jElapsedRealtime5, r5);
+//                             r2.whjgU(jElapsedRealtime5, r5);
                         }
                         this.kYyJL6z = r5;
                         StringBuilder sb4 = new StringBuilder(String.valueOf(jElapsedRealtime5).length() + 24);
@@ -274,7 +274,7 @@ public final class C0602ks extends hc1 {
                     z2 = false;
                 } catch (Throwable th2) {
                     th = th2;
-                    r5 = 0;
+//                     r5 = 0;
                 }
                 s90.f6rOkeW(string);
             } catch (Throwable th3) {

@@ -11,7 +11,7 @@ public class igZqu extends KEnXnDQ4 implements Dnch79Iri, QfjWaFuW1, EevsR {
     }
 
     public final boolean equals(Object obj) {
-        ?? r2;
+//         ?? r2;
         if (obj == this) {
             return true;
         }

@@ -16,7 +16,7 @@ public class c31 extends AbstractMap {
     public final /* synthetic */ i51 ETXmI;
     public final transient Map QVd7WzeM;
 
-    public c31(i51 i51Var, Map map) {
+    {
         Objects.requireNonNull(i51Var);
         this.ETXmI = i51Var;
         this.QVd7WzeM = map;

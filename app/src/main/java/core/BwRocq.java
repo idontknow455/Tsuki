@@ -50,7 +50,7 @@ public final class BwRocq implements ydArgQww, ZSskfUko, InterfaceC0720nz, XixKA
             h32.YjE2wtb2.QVd7WzeM.getClass();
             bundle.putLong("server-response-parse-start", System.currentTimeMillis());
         }
-        ?? arrayList = Collections.EMPTY_LIST;
+//         ?? arrayList = Collections.EMPTY_LIST;
         ArrayList arrayList2 = new ArrayList();
         jsonReader.beginObject();
         bn0 bn0Var = null;

@@ -219,13 +219,13 @@ public abstract class h6UR0pgEo {
         int iPCMOplmOO3;
         boolean z2;
         ArrayList arrayList;
-        ?? r31;
+//         ?? r31;
         long[] jArr;
         int[] iArr;
         xi0 xi0Var;
         long[] jArrCopyOf;
         int i;
-        ?? r3;
+//         ?? r3;
         US2fhEs uS2fhEs;
         int i2;
         int i3;
@@ -240,8 +240,8 @@ public abstract class h6UR0pgEo {
         int iPCMOplmOO5;
         VlUIBYft vlUIBYft2;
         long[] jArr2;
-        ?? CopyOf;
-        ?? r15;
+//         ?? CopyOf;
+//         ?? r15;
         long j4;
         boolean z3;
         int i8;
@@ -261,7 +261,7 @@ public abstract class h6UR0pgEo {
         int iWhjgU;
         int i14;
         int[] iArr2;
-        ?? r29;
+//         ?? r29;
         long j8;
         VlUIBYft vlUIBYft3;
         int i15;
@@ -296,14 +296,14 @@ public abstract class h6UR0pgEo {
         boolean z8;
         long[] jArr6;
         int[] iArr9;
-        ?? r6;
+//         ?? r6;
         ArrayList arrayList3;
         long[] jArr7;
         int i22;
         int i23;
         boolean z9;
         long jF6rOkeW;
-        ?? r7;
+//         ?? r7;
         boolean z10;
         long jF6rOkeW2;
         int i24;
@@ -312,7 +312,7 @@ public abstract class h6UR0pgEo {
         int[] iArr10;
         int i26;
         int i27;
-        ?? r8;
+//         ?? r8;
         int i28;
         long jLjzdkTaiR2;
         boolean z11;
@@ -434,9 +434,9 @@ public abstract class h6UR0pgEo {
             }
             arrayList = new ArrayList();
             if (xi0Var4 == null) {
-                r31 = 1;
+//                 r31 = 1;
             } else {
-                r31 = 0;
+//                 r31 = 0;
             }
             if (z2) {
                 i36 = bmm2rbejq.f6rOkeW;
@@ -957,7 +957,7 @@ public abstract class h6UR0pgEo {
                 r8 = r7;
                 while (i24 < i25) {
                     i28 = i24;
-                    ?? r210 = r8;
+//                     ?? r210 = r8;
                     long j22 = vlUIBYft5.ul9uLJUM;
                     RoundingMode roundingMode2 = RoundingMode.DOWN;
                     long jLjzdkTaiR8 = to0.LjzdkTaiR(jF6rOkeW, 1000000L, j22, roundingMode2);
@@ -989,7 +989,7 @@ public abstract class h6UR0pgEo {
                 r7 = r8;
                 i22 = i26;
             }
-            ?? r211 = r7;
+//             ?? r211 = r7;
             long[] jArr12 = jArr7;
             z10 = z9;
             long jLjzdkTaiR9 = to0.LjzdkTaiR(jF6rOkeW, 1000000L, vlUIBYft5.ul9uLJUM, RoundingMode.DOWN);
@@ -1007,9 +1007,9 @@ public abstract class h6UR0pgEo {
         z2 = false;
         arrayList = new ArrayList();
         if (xi0Var4 == null) {
-            r31 = 1;
+//             r31 = 1;
         } else {
-            r31 = 0;
+//             r31 = 0;
         }
         if (z2) {
             i36 = bmm2rbejq.f6rOkeW;
@@ -1494,7 +1494,7 @@ public abstract class h6UR0pgEo {
             r8 = r7;
             while (i24 < i25) {
                 i28 = i24;
-                ?? r212 = r8;
+//                 ?? r212 = r8;
                 long j24 = vlUIBYft5.ul9uLJUM;
                 RoundingMode roundingMode4 = RoundingMode.DOWN;
                 long jLjzdkTaiR10 = to0.LjzdkTaiR(jF6rOkeW, 1000000L, j24, roundingMode4);
@@ -1525,7 +1525,7 @@ public abstract class h6UR0pgEo {
             r7 = r8;
             i22 = i26;
         }
-        ?? r213 = r7;
+//         ?? r213 = r7;
         long[] jArr14 = jArr7;
         z10 = z9;
         long jLjzdkTaiR11 = to0.LjzdkTaiR(jF6rOkeW, 1000000L, vlUIBYft5.ul9uLJUM, RoundingMode.DOWN);
@@ -4184,7 +4184,7 @@ public abstract class h6UR0pgEo {
                             xi0Var.JDp16(i5);
                             xi0Var.lfEweIeJ(i2);
                             ArrayList arrayList = new ArrayList();
-                            ?? r3 = z3;
+//                             ?? r3 = z3;
                             while (true) {
                                 int i6 = xi0Var.whjgU;
                                 if (i6 >= iWhjgU3) {
@@ -4369,7 +4369,7 @@ public abstract class h6UR0pgEo {
                                     arrayList.add(objQLct9R1Ik);
                                 }
                                 i2 = 8;
-                                r3 = 0;
+//                                 r3 = 0;
                                 i4 = 13;
                                 str2 = null;
                             }

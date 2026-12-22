@@ -33,7 +33,7 @@ public final class ModelSelector {
         int label;
         /* synthetic */ Object result;
 
-        public C01741(Skjdi skjdi) {
+        {
             super(skjdi);
         }
 
@@ -50,7 +50,7 @@ public final class ModelSelector {
         final /* synthetic */ Environment $env;
         int label;
 
-        public C01751(Environment environment, Skjdi skjdi) {
+        {
             super(2, skjdi);
             this.$env = environment;
         }

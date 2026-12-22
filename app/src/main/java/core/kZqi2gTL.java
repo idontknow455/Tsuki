@@ -14,8 +14,8 @@ public final class kZqi2gTL implements chSjDiT {
         try {
             parcelObtain.writeInterfaceToken(chSjDiT.l844Z);
             parcelObtain.writeStrongInterface(n3m2wu);
-            r20.ETXmI(parcelObtain, uri);
-            r20.ETXmI(parcelObtain, bundle);
+//             r20.ETXmI(parcelObtain, uri);
+//             r20.ETXmI(parcelObtain, bundle);
             this.ADIKda.transact(11, parcelObtain, parcelObtain2, 0);
             parcelObtain2.readException();
             return parcelObtain2.readInt() != 0;
@@ -51,7 +51,7 @@ public final class kZqi2gTL implements chSjDiT {
         try {
             parcelObtain.writeInterfaceToken(chSjDiT.l844Z);
             parcelObtain.writeStrongInterface(n3m2wu);
-            r20.ETXmI(parcelObtain, uri);
+//             r20.ETXmI(parcelObtain, uri);
             this.ADIKda.transact(7, parcelObtain, parcelObtain2, 0);
             parcelObtain2.readException();
             return parcelObtain2.readInt() != 0;
@@ -68,7 +68,7 @@ public final class kZqi2gTL implements chSjDiT {
             parcelObtain.writeInterfaceToken(chSjDiT.l844Z);
             parcelObtain.writeStrongInterface(n3m2wu);
             parcelObtain.writeString(str);
-            r20.ETXmI(parcelObtain, bundle);
+//             r20.ETXmI(parcelObtain, bundle);
             this.ADIKda.transact(8, parcelObtain, parcelObtain2, 0);
             parcelObtain2.readException();
             return parcelObtain2.readInt();

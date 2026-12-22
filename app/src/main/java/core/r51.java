@@ -24,14 +24,14 @@ public final class r51 implements Map, Serializable {
         boolean z;
         int i2;
         char c;
-        ?? r3;
+//         ?? r3;
         char c2;
         short[] sArr;
         boolean z2;
         int i3;
-        ?? r16;
+//         ?? r16;
         boolean z3;
-        ?? r4;
+//         ?? r4;
         Object[] objArr2;
         i41 i41Var;
         boolean z4;
@@ -41,7 +41,7 @@ public final class r51 implements Map, Serializable {
             return ETXmI;
         }
         i41 i41Var2 = null;
-        ?? r5 = 0;
+//         ?? r5 = 0;
         i41 i41Var3 = null;
         i41 i41Var4 = null;
         boolean z5 = false;

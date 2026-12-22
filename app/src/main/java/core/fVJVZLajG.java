@@ -582,7 +582,7 @@ public final class fVJVZLajG implements BrWb7v {
                 eQ19LYR eq19lyr3 = eq19lyr;
                 int i23 = 3;
                 int size = arrayList.size();
-                ?? r2 = new uOT3x3828[size];
+//                 ?? r2 = new uOT3x3828[size];
                 for (int i24 = 0; i24 < size; i24++) {
                     r2[i24] = gd97N2.whjgU(i24);
                 }
@@ -591,7 +591,7 @@ public final class fVJVZLajG implements BrWb7v {
                 int i25 = 0;
                 int i26 = 0;
                 int i27 = 0;
-                ?? r3 = r2;
+//                 ?? r3 = r2;
                 while (i26 < i7) {
                     int[] iArr4 = iArrCopyOf2;
                     int i28 = iArr4[i26];
@@ -607,7 +607,7 @@ public final class fVJVZLajG implements BrWb7v {
                         c = 65535;
                         iHFMOOd6dn2 = uj7tU9.HFMOOd6dn(jF6rOkeW3) == Integer.MAX_VALUE ? Integer.MAX_VALUE : uj7tU9.HFMOOd6dn(jF6rOkeW3) - i27;
                     }
-                    ?? r8 = r3;
+//                     ?? r8 = r3;
                     int[] iArr5 = iArrCopyOf;
                     int i29 = i12;
                     int i30 = i8;

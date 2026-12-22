@@ -56,7 +56,7 @@ public class NodeTransformer {
 
 //   0x0284: PHI (r4v9 org.mozilla.javascript.Node) = (r4v7 org.mozilla.javascript.Node), (r4v12 org.mozilla.javascript.Node) binds: [B:151:0x0282, B:154:0x028c] A[DONT_GENERATE, DONT_INLINE]] */
     private void transformCompilationUnit_r(ScriptNode scriptNode, Node node, Scope scope, boolean z, boolean z2) {
-        ?? AddBeforeCurrent;
+//         ?? AddBeforeCurrent;
         Scope scope2;
         int i;
         Node node2;
@@ -69,7 +69,7 @@ public class NodeTransformer {
         Node node3;
         Node firstChild4;
         int i2;
-        ?? r0 = this;
+//         ?? r0 = this;
         scriptNode = scriptNode;
         scope = scope;
         Map<String, org.mozilla.javascript.ast.Symbol> map = null;
@@ -145,7 +145,7 @@ public class NodeTransformer {
                                 Node node8 = new Node(Token.EXPR_RESULT, firstChild5);
                                 node6.addChildToFront(node8);
                                 node6.addChildToBack(new Node(65));
-                                r0.transformCompilationUnit_r(scriptNode, node8, scope, z, z2);
+//                                 r0.transformCompilationUnit_r(scriptNode, node8, scope, z, z2);
                             }
                             next = nodeReplaceCurrent2;
                         }
@@ -172,7 +172,7 @@ public class NodeTransformer {
                 } else {
                     if (type != 8) {
                         if (type == 38) {
-                            r0.visitCall(next, scriptNode);
+//                             r0.visitCall(next, scriptNode);
                         } else if (type != 39) {
                             if (type == 73) {
                                 ((FunctionNode) scriptNode).addResumptionPoint(next);
@@ -228,7 +228,7 @@ public class NodeTransformer {
                             } else if (type != 169) {
                                 switch (type) {
                                     case Token.NEW /* 30 */:
-                                        r0.visitNew(next, scriptNode);
+//                                         r0.visitNew(next, scriptNode);
                                         break;
                                     case Token.DELPROP /* 31 */:
                                         break;
@@ -459,7 +459,7 @@ public class NodeTransformer {
                 } else {
                     scope2 = scope;
                 }
-                r0.transformCompilationUnit_r(scriptNode, next, scope2, z, z2);
+//                 r0.transformCompilationUnit_r(scriptNode, next, scope2, z, z2);
                 r0 = this;
             } else {
                 if (!r0.loopEnds.isEmpty()) {
@@ -471,7 +471,7 @@ public class NodeTransformer {
                 } else {
                     scope2 = scope;
                 }
-                r0.transformCompilationUnit_r(scriptNode, next, scope2, z, z2);
+//                 r0.transformCompilationUnit_r(scriptNode, next, scope2, z, z2);
                 r0 = this;
             }
             map = null;

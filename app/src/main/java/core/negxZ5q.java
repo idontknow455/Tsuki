@@ -46,9 +46,9 @@ public final class negxZ5q {
         boolean z;
         float f3;
         Path path;
-        ?? r1;
+//         ?? r1;
         boolean zOp;
-        ?? r0;
+//         ?? r0;
         PathMeasure pathMeasure;
         boolean z2;
         Path path2;
@@ -172,7 +172,7 @@ public final class negxZ5q {
                     }
                     r1 = path;
                 }
-                ?? path6 = new Path();
+//                 ?? path6 = new Path();
                 zOp = path6.op(r1, new Path(), Path.Op.UNION);
                 r0 = path6;
                 if (!zOp) {
@@ -287,7 +287,7 @@ public final class negxZ5q {
             r1 = path3;
         }
         return null;
-        ?? path11 = new Path();
+//         ?? path11 = new Path();
         zOp = path11.op(r1, new Path(), Path.Op.UNION);
         r0 = path11;
         if (!zOp) {

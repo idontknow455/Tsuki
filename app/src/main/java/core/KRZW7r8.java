@@ -661,25 +661,25 @@ public final class KRZW7r8 {
         MediaCodec.BufferInfo bufferInfo;
         boolean z3;
         int i;
-        ?? r6;
+//         ?? r6;
         boolean z4;
         OeH2scV0n oeH2scV0n;
         int i2;
         long j5;
         long j6;
         int iDequeueOutputBuffer;
-        ?? r11;
+//         ?? r11;
         long j7;
         long j8;
         long j9;
-        ?? r10;
+//         ?? r10;
         int i3;
-        ?? r12;
+//         ?? r12;
         int i4;
         long j10;
-        ?? r13;
+//         ?? r13;
         String str2;
-        ?? r14;
+//         ?? r14;
         long j11;
         long jUptimeMillis;
         long j12;
@@ -868,14 +868,14 @@ public final class KRZW7r8 {
                                                 mediaExtractor = mediaExtractor;
                                                 z3 = z3;
                                                 j5 = j13;
-                                                r6.queueInputBuffer(iDequeueInputBuffer, 0, 0, 0L, 4);
+//                                                 r6.queueInputBuffer(iDequeueInputBuffer, 0, 0, 0L, 4);
                                                 this.jFnKp = z5;
                                             } else {
                                                 mediaExtractor = mediaExtractor;
                                                 z3 = z3;
                                                 j5 = j13;
                                                 j6 = 3000;
-                                                r6.queueInputBuffer(iDequeueInputBuffer, 0, sampleData, mediaExtractor.getSampleTime(), 0);
+//                                                 r6.queueInputBuffer(iDequeueInputBuffer, 0, sampleData, mediaExtractor.getSampleTime(), 0);
                                                 mediaExtractor.advance();
                                             }
                                         } else {
@@ -921,7 +921,7 @@ public final class KRZW7r8 {
                                                 }
                                             }
                                             if (r12 == 0 || i4 != 0) {
-                                                r13 = 1;
+//                                                 r13 = 1;
                                             } else {
                                                 r13 = i5;
                                             }
@@ -934,7 +934,7 @@ public final class KRZW7r8 {
                                             }
                                             Trace.beginSection(str2);
                                             try {
-                                                r6.releaseOutputBuffer(iDequeueOutputBuffer, r13);
+//                                                 r6.releaseOutputBuffer(iDequeueOutputBuffer, r13);
                                                 Trace.endSection();
                                                 if (i4 != 0) {
                                                     this.pCMOplmOO = j5;
@@ -1076,9 +1076,9 @@ public final class KRZW7r8 {
                                         }
                                     }
                                     if (r12 == 0) {
-                                        r13 = 1;
+//                                         r13 = 1;
                                     } else {
-                                        r13 = 1;
+//                                         r13 = 1;
                                     }
                                     if (r12 != 0) {
                                         str2 = "kf:render";
@@ -1088,7 +1088,7 @@ public final class KRZW7r8 {
                                         str2 = "kf:drop";
                                     }
                                     Trace.beginSection(str2);
-                                    r6.releaseOutputBuffer(iDequeueOutputBuffer, r13);
+//                                     r6.releaseOutputBuffer(iDequeueOutputBuffer, r13);
                                     Trace.endSection();
                                     if (i4 != 0) {
                                         this.pCMOplmOO = j5;
@@ -1248,14 +1248,14 @@ public final class KRZW7r8 {
                                 mediaExtractor = mediaExtractor;
                                 z3 = z3;
                                 j5 = j13;
-                                r6.queueInputBuffer(iDequeueInputBuffer, 0, 0, 0L, 4);
+//                                 r6.queueInputBuffer(iDequeueInputBuffer, 0, 0, 0L, 4);
                                 this.jFnKp = z5;
                             } else {
                                 mediaExtractor = mediaExtractor;
                                 z3 = z3;
                                 j5 = j13;
                                 j6 = 3000;
-                                r6.queueInputBuffer(iDequeueInputBuffer, 0, sampleData, mediaExtractor.getSampleTime(), 0);
+//                                 r6.queueInputBuffer(iDequeueInputBuffer, 0, sampleData, mediaExtractor.getSampleTime(), 0);
                                 mediaExtractor.advance();
                             }
                         } else {
@@ -1301,9 +1301,9 @@ public final class KRZW7r8 {
                                 }
                             }
                             if (r12 == 0) {
-                                r13 = 1;
+//                                 r13 = 1;
                             } else {
-                                r13 = 1;
+//                                 r13 = 1;
                             }
                             if (r12 != 0) {
                                 str2 = "kf:render";
@@ -1313,7 +1313,7 @@ public final class KRZW7r8 {
                                 str2 = "kf:drop";
                             }
                             Trace.beginSection(str2);
-                            r6.releaseOutputBuffer(iDequeueOutputBuffer, r13);
+//                             r6.releaseOutputBuffer(iDequeueOutputBuffer, r13);
                             Trace.endSection();
                             if (i4 != 0) {
                                 this.pCMOplmOO = j5;
@@ -1439,9 +1439,9 @@ public final class KRZW7r8 {
                             }
                         }
                         if (r12 == 0) {
-                            r13 = 1;
+//                             r13 = 1;
                         } else {
-                            r13 = 1;
+//                             r13 = 1;
                         }
                         if (r12 != 0) {
                             str2 = "kf:render";
@@ -1451,7 +1451,7 @@ public final class KRZW7r8 {
                             str2 = "kf:drop";
                         }
                         Trace.beginSection(str2);
-                        r6.releaseOutputBuffer(iDequeueOutputBuffer, r13);
+//                         r6.releaseOutputBuffer(iDequeueOutputBuffer, r13);
                         Trace.endSection();
                         if (i4 != 0) {
                             this.pCMOplmOO = j5;

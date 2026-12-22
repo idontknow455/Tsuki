@@ -110,25 +110,25 @@ public final class DPWBoTDMT extends Thread {
     }
 
 //   0x00ad: PHI (r1v14 android.opengl.EGLDisplay) = 
-  (r1v18 android.opengl.EGLDisplay)
-  (r1v19 android.opengl.EGLDisplay)
-  (r1v20 android.opengl.EGLDisplay)
-  (r1v21 android.opengl.EGLDisplay)
-  (r1v22 android.opengl.EGLDisplay)
+//   (r1v18 android.opengl.EGLDisplay)
+//   (r1v19 android.opengl.EGLDisplay)
+//   (r1v20 android.opengl.EGLDisplay)
+//   (r1v21 android.opengl.EGLDisplay)
+//   (r1v22 android.opengl.EGLDisplay)
 //  binds: [B:161:0x02ca, B:198:0x0365, B:141:0x0279, B:119:0x021d, B:24:0x00ab] A[DONT_GENERATE, DONT_INLINE]
 //   0x00ad: PHI (r3v7 android.opengl.EGLContext) = 
-  (r3v4 android.opengl.EGLContext)
-  (r3v5 android.opengl.EGLContext)
-  (r3v0 android.opengl.EGLContext)
-  (r3v13 android.opengl.EGLContext)
-  (r3v0 android.opengl.EGLContext)
+//   (r3v4 android.opengl.EGLContext)
+//   (r3v5 android.opengl.EGLContext)
+//   (r3v0 android.opengl.EGLContext)
+//   (r3v13 android.opengl.EGLContext)
+//   (r3v0 android.opengl.EGLContext)
 //  binds: [B:161:0x02ca, B:198:0x0365, B:141:0x0279, B:119:0x021d, B:24:0x00ab] A[DONT_GENERATE, DONT_INLINE]
 //   0x00ad: PHI (r4v7 ??) = (r4v12 ??), (r4v13 ??), (r4v14 ??), (r4v9 ??), (r4v15 ??) binds: [B:161:0x02ca, B:198:0x0365, B:141:0x0279, B:119:0x021d, B:24:0x00ab] A[DONT_GENERATE, DONT_INLINE]
 //   0x00ad: PHI (r5v7 ??) = (r5v4 ??), (r5v5 ??), (r5v8 ??), (r5v11 ??), (r5v12 ??) binds: [B:161:0x02ca, B:198:0x0365, B:141:0x0279, B:119:0x021d, B:24:0x00ab] A[DONT_GENERATE, DONT_INLINE]] */
     @Override // java.lang.Thread, java.lang.Runnable
     public final void run() throws Throwable {
-        ?? r5;
-        ?? r4;
+//         ?? r5;
+//         ?? r4;
         EGLDisplay eGLDisplay;
         boolean z;
         boolean z2;
@@ -138,18 +138,18 @@ public final class DPWBoTDMT extends Thread {
         int i3;
         boolean z3;
         GL10 gl10;
-        ?? r1 = this;
+//         ?? r1 = this;
         EyVXRY eyVXRY = new EyVXRY();
         EGLDisplay eGLDisplay2 = EGL14.EGL_NO_DISPLAY;
         eGLDisplay2.getClass();
         eyVXRY.ADIKda = eGLDisplay2;
         EGLContext eGLContext = EGL14.EGL_NO_CONTEXT;
         eGLContext.getClass();
-        ?? eyVXRY2 = new EyVXRY();
+//         ?? eyVXRY2 = new EyVXRY();
         EGLSurface eGLSurface = EGL14.EGL_NO_SURFACE;
         eGLSurface.getClass();
         eyVXRY2.ADIKda = eGLSurface;
-        ?? eyVXRY3 = new EyVXRY();
+//         ?? eyVXRY3 = new EyVXRY();
         EyVXRY eyVXRY4 = new EyVXRY();
         boolean z4 = false;
         try {
@@ -177,11 +177,11 @@ public final class DPWBoTDMT extends Thread {
                     whjgU(eyVXRY2, eyVXRY, eyVXRY3, eyVXRY4);
                     Object obj2 = r1.QVd7WzeM;
                     synchronized (obj2) {
-                        r5 = 1;
+//                         r5 = 1;
                         eyVXRY3 = 1;
                         r1.qLct9R1Ik = true;
                     }
-                    r1.f6rOkeW(null);
+//                     r1.f6rOkeW(null);
                     if (!eGLContext.equals(EGL14.EGL_NO_CONTEXT)) {
                         EGL14.eglDestroyContext((EGLDisplay) eyVXRY.ADIKda, eGLContext);
                     }
@@ -223,7 +223,7 @@ public final class DPWBoTDMT extends Thread {
                         synchronized (obj5) {
                             r1.qLct9R1Ik = true;
                         }
-                        r1.f6rOkeW(null);
+//                         r1.f6rOkeW(null);
                         if (!eGLContext.equals(EGL14.EGL_NO_CONTEXT)) {
                             EGL14.eglDestroyContext((EGLDisplay) eyVXRY.ADIKda, eGLContext);
                         }
@@ -284,12 +284,12 @@ public final class DPWBoTDMT extends Thread {
                                         }
                                         whjgU(eyVXRY2, eyVXRY, eyVXRY3, eyVXRY4);
                                         synchronized (r1.QVd7WzeM) {
-                                            r4 = 1;
+//                                             r4 = 1;
                                             eyVXRY2 = 1;
                                             r1.qLct9R1Ik = true;
                                         }
                                         eGLContext = null;
-                                        r1.f6rOkeW(null);
+//                                         r1.f6rOkeW(null);
                                         if (!eGLContext2.equals(EGL14.EGL_NO_CONTEXT)) {
                                             EGL14.eglDestroyContext((EGLDisplay) eyVXRY.ADIKda, eGLContext2);
                                         }
@@ -307,7 +307,7 @@ public final class DPWBoTDMT extends Thread {
                                         if (z2 && eyVXRY4.ADIKda != surfaceTexture) {
                                             whjgU(eyVXRY2, eyVXRY, eyVXRY3, eyVXRY4);
                                         }
-                                        r1.f6rOkeW((SurfaceTexture) eyVXRY4.ADIKda);
+//                                         r1.f6rOkeW((SurfaceTexture) eyVXRY4.ADIKda);
                                         if (surfaceTexture == null) {
                                             i3 = i4;
                                         } else if (kpF3wsvz.efpUr(eyVXRY2.ADIKda, EGL14.EGL_NO_SURFACE)) {
@@ -407,11 +407,11 @@ public final class DPWBoTDMT extends Thread {
                                     whjgU(eyVXRY2, eyVXRY, eyVXRY3, eyVXRY4);
                                     Object obj11 = r1.QVd7WzeM;
                                     synchronized (obj11) {
-                                        r5 = 1;
+//                                         r5 = 1;
                                         eyVXRY3 = 1;
                                         r1.qLct9R1Ik = true;
                                     }
-                                    r1.f6rOkeW(null);
+//                                     r1.f6rOkeW(null);
                                     if (!eGLContext.equals(EGL14.EGL_NO_CONTEXT)) {
                                         EGL14.eglDestroyContext((EGLDisplay) eyVXRY.ADIKda, eGLContext);
                                     }
@@ -441,7 +441,7 @@ public final class DPWBoTDMT extends Thread {
                                     synchronized (r1.QVd7WzeM) {
                                         r1.qLct9R1Ik = true;
                                     }
-                                    r1.f6rOkeW(null);
+//                                     r1.f6rOkeW(null);
                                     if (!eGLContext.equals(EGL14.EGL_NO_CONTEXT)) {
                                         EGL14.eglDestroyContext((EGLDisplay) eyVXRY.ADIKda, eGLContext);
                                     }
@@ -466,10 +466,10 @@ public final class DPWBoTDMT extends Thread {
                                 whjgU(eyVXRY2, eyVXRY, eyVXRY3, eyVXRY4);
                                 Object obj15 = r1.QVd7WzeM;
                                 synchronized (obj15) {
-                                    r5 = 1;
+//                                     r5 = 1;
                                     r1.qLct9R1Ik = true;
                                 }
-                                r1.f6rOkeW(null);
+//                                 r1.f6rOkeW(null);
                                 if (!eGLContext.equals(EGL14.EGL_NO_CONTEXT)) {
                                     EGL14.eglDestroyContext((EGLDisplay) eyVXRY.ADIKda, eGLContext);
                                 }

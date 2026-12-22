@@ -241,7 +241,7 @@ public abstract class UkhMl {
     }
 
     
-        r1 = 0;
+//         r1 = 0;
 //      */
     
 //         if (r1 >= r3) goto L376;
@@ -269,24 +269,24 @@ public abstract class UkhMl {
 //         if (r0.size() != 1) goto L112;
 //      */
     
-        r8 = 0;
+//         r8 = 0;
 //      */
     
         r8 = r1;
 //      */
     
-        r3.put(r2, java.lang.Float.valueOf(core.p54LN8d.j8bBm6Bc(((java.lang.Number) r0.get(r8)).floatValue(), 0.0f, 1.0f)));
+//         r3.put(r2, java.lang.Float.valueOf(core.p54LN8d.j8bBm6Bc(((java.lang.Number) r0.get(r8)).floatValue(), 0.0f, 1.0f)));
         r1 = r1 + 1;
-        r3 = 3;
+//         r3 = 3;
 //      */
     
-        r4.add(r1);
+//         r4.add(r1);
 //      */
     
         core.hLre3N.wZgCypW(r5);
 //      */
     
-        return r16;
+//         return r16;
 //      */
     
 //         if (r5.equals("d") == false) goto L17;
@@ -309,7 +309,7 @@ public abstract class UkhMl {
 //         if (core.kpF3wsvz.efpUr((java.lang.String) r6, "-halo") != false) goto L374;
 //      */
     
-        r3.add(r6);
+//         r3.add(r6);
 //      */
     
         r2 = UgSSdblux(r3);
@@ -333,7 +333,7 @@ public abstract class UkhMl {
 //         if (r2 != 0) goto L136;
 //      */
     
-        r4.add(r1);
+//         r4.add(r1);
 //      */
     
         r1 = (java.util.Map) r11.ADIKda;
@@ -342,19 +342,19 @@ public abstract class UkhMl {
 //         if (r5.equals("tr") == false) goto L139;
 //      */
     
-        r2 = 1.0f - r2.floatValue();
+//         r2 = 1.0f - r2.floatValue();
 //      */
     
         r2 = r2.floatValue();
 //      */
     
-        r1.put("baseColorFactor.a", java.lang.Float.valueOf(r2));
+//         r1.put("baseColorFactor.a", java.lang.Float.valueOf(r2));
 //      */
     
         core.hLre3N.wZgCypW(r5);
 //      */
     
-        return r16;
+//         return r16;
 //      */
     
 //         if (r5.equals("") == false) goto L146;
@@ -372,7 +372,7 @@ public abstract class UkhMl {
         r2 = r28;
         r39 = r29;
         r3 = "map_ke";
-        r17 = 1.0f;
+//         r17 = 1.0f;
 //      */
     
         r24 = "rgb";
@@ -412,13 +412,13 @@ public abstract class UkhMl {
 //         if (r0.size() == 1) goto L99;
 //      */
     
-        r3 = 3;
+//         r3 = 3;
 //      */
     
 //         if (r0.size() >= 3) goto L100;
 //      */
     
-        r3 = 3;
+//         r3 = 3;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

@@ -122,7 +122,7 @@ public final class GIicG {
         H2ruV h2ruV;
         Object qTFpCLH;
         int i3;
-        ?? arrayList2;
+//         ?? arrayList2;
         GIicG gIicG2;
         Iterator it;
         boolean[] zArr;

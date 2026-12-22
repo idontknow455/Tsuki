@@ -21,7 +21,7 @@ public final class c10 extends AbstractBinderC0693n8 implements l80 {
     public final String wZgCypW;
     public final List yzolvGg;
 
-    public c10(zm0 zm0Var, String str, te0 te0Var, bn0 bn0Var, String str2) {
+    {
         String str3;
         super("com.google.android.gms.ads.internal.client.IResponseInfo");
         String string = null;

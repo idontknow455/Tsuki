@@ -8,7 +8,7 @@ public final class c62 {
     public final Object f6rOkeW;
     public final Object whjgU;
 
-    public c62(CopyOnWriteArrayList copyOnWriteArrayList, w52 w52Var) {
+    {
         this.whjgU = copyOnWriteArrayList;
         this.f6rOkeW = w52Var;
     }
@@ -30,7 +30,7 @@ public final class c62 {
         }
     }
 
-    public c62(Handler handler, su1 su1Var) {
+    {
         this.f6rOkeW = handler;
         this.whjgU = su1Var;
     }

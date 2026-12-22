@@ -205,9 +205,9 @@ public final /* synthetic */ class HFC7p implements dLG4I {
         FibivntCh fibivntChF6rOkeW;
         List list;
         Iterator it;
-        ?? r3;
+//         ?? r3;
         float f;
-        ?? r0;
+//         ?? r0;
         int iEdgpIq;
         kQodHQ kqodhqF6rOkeW;
         int iEdgpIq2;
@@ -594,14 +594,14 @@ public final /* synthetic */ class HFC7p implements dLG4I {
                                     }
                                 }
                                 it = it2;
-                                ?? r20 = ecd0vo1oF6rOkeW;
+//                                 ?? r20 = ecd0vo1oF6rOkeW;
                                 ArrayList arrayList3 = new ArrayList();
                                 int i26 = 0;
                                 for (Object obj7 : list2) {
                                     int i27 = i26 + 1;
                                     if (i26 < 0) {
                                         oq9Xze3p.Je7HgT();
-                                        throw r20;
+//                                         throw r20;
                                     }
                                     ((Number) obj7).floatValue();
                                     if (i26 != iEdgpIq2) {
@@ -617,7 +617,7 @@ public final /* synthetic */ class HFC7p implements dLG4I {
                                 z = true;
                                 r3 = objF6rOkeW;
                             }
-                            r0 = 0;
+//                             r0 = 0;
                             z = true;
                             if (r0 != 0) {
                                 arrayList.add(r0);
@@ -673,7 +673,7 @@ public final /* synthetic */ class HFC7p implements dLG4I {
                                 kqodhqF6rOkeW = kQodHQ.f6rOkeW(r3, null, arrayList5, arrayList4, 15);
                             }
                             if (kqodhqF6rOkeW == null) {
-                                r0 = 0;
+//                                 r0 = 0;
                                 z = true;
                             } else {
                                 z = true;
@@ -690,12 +690,12 @@ public final /* synthetic */ class HFC7p implements dLG4I {
                         if (r0 != kqodhq) {
                             List list7 = r0.UgSSdblux;
                             if (list7.isEmpty()) {
-                                r0 = 0;
+//                                 r0 = 0;
                             } else {
                                 Iterator it3 = list7.iterator();
                                 do {
                                     if (!it3.hasNext()) {
-                                        r0 = 0;
+//                                         r0 = 0;
                                     }
                                 } while (((fHqyRIS) it3.next()).whjgU());
                             }

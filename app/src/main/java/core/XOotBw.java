@@ -850,14 +850,14 @@ public final class XOotBw {
                             } catch (Throwable th) {
                                 th = th;
                                 eyVXRY = eyVXRY;
-                                ?? r6 = yphwxh;
+//                                 ?? r6 = yphwxh;
                                 EyVXRY eyVXRY4 = eyVXRY;
                                 Ugh3Qh5.whjgU();
                                 GQLkfXa gQLkfXa4 = (GQLkfXa) eyVXRY4.ADIKda;
                                 if (gQLkfXa4 != null) {
                                     gQLkfXa4.close();
                                 }
-                                r6.close();
+//                                 r6.close();
                                 executorServiceNewSingleThreadExecutor.shutdown();
                                 throw th;
                             }

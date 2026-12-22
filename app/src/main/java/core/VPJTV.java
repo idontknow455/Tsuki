@@ -70,9 +70,9 @@ public abstract class VPJTV {
                 qTFpCLH = new QTFpCLH(th);
             }
             boolean z = qTFpCLH instanceof QTFpCLH;
-            ?? r2 = qTFpCLH;
+//             ?? r2 = qTFpCLH;
             if (z) {
-                r2 = 0;
+//                 r2 = 0;
             }
             bArr = (byte[]) r2;
             whjgU = new YFwOZ(bArr);

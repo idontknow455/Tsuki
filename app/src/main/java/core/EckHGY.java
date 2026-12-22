@@ -82,7 +82,7 @@ public final class EckHGY {
         v01 v01Var;
         Throwable th;
         List list;
-        ?? r4;
+//         ?? r4;
         V1flrAY6 v1flrAY6;
         lv1 lv1VarF6rOkeW;
         ARK7g aRK7g;
@@ -107,13 +107,13 @@ public final class EckHGY {
         Iterator it4;
         e1XgQsvpp e1xgqsvpp3;
         List<rZajfrK> listLjzdkTaiR;
-        ?? r9;
+//         ?? r9;
         lv1 lv1Var;
         ArrayList arrayList4;
         int[] iArr;
         int[] iArr2;
         ArrayList arrayList5;
-        ?? r10;
+//         ?? r10;
         EGLSurface eGLSurfaceYzolvGg;
         String message;
         int size;
@@ -128,7 +128,7 @@ public final class EckHGY {
         int i6;
         int size2;
         int i7;
-        ?? r11;
+//         ?? r11;
         int size3;
         int i8;
         int i9;
@@ -795,7 +795,7 @@ public final class EckHGY {
                                                                                                     r4 = r11;
                                                                                                     fArr = fArr2;
                                                                                                     i5 = 2;
-                                                                                                    r11 = 2;
+//                                                                                                     r11 = 2;
                                                                                                 } catch (Throwable th11) {
                                                                                                     th = th11;
                                                                                                     arrayList5 = arrayList3;
@@ -851,7 +851,7 @@ public final class EckHGY {
                                                                                         } else if (dMax > 500.0d) {
                                                                                             arrayList5 = arrayList3;
                                                                                             try {
-                                                                                                arrayList5.add(new rZajfrK("device.too_slow", "a 1080ﾃ・920 frame took " + ((int) dMax) + " ms (limit 500 ms)", 12, (String) null));
+                                                                                                arrayList5.add(new rZajfrK("device.too_slow", "a 1080・・・920 frame took " + ((int) dMax) + " ms (limit 500 ms)", 12, (String) null));
                                                                                             } catch (Throwable th13) {
                                                                                                 th = th13;
                                                                                                 r10 = r10;
@@ -881,7 +881,7 @@ public final class EckHGY {
                                                                                         } else {
                                                                                             arrayList5 = arrayList3;
                                                                                             if (dMax > 40.0d) {
-                                                                                                arrayList5.add(new rZajfrK("device.slow", "heavy effect: a 1080ﾃ・920 frame took " + ((int) dMax) + " ms", 12, (String) null));
+                                                                                                arrayList5.add(new rZajfrK("device.slow", "heavy effect: a 1080・・・920 frame took " + ((int) dMax) + " ms", 12, (String) null));
                                                                                             }
                                                                                         }
                                                                                         try {
@@ -978,7 +978,7 @@ public final class EckHGY {
                                                             }
                                                             ARK7g aRK7g6 = aRK7g;
                                                             e1xgqsvpp2 = e1xgqsvpp;
-                                                            ?? r12 = r4;
+//                                                             ?? r12 = r4;
                                                             arrayList = new ArrayList(vughN.nRQYckxJL(r12, 10));
                                                             it = r12.iterator();
                                                             while (it.hasNext()) {
@@ -1360,7 +1360,7 @@ public final class EckHGY {
                         r4 = r11;
                         fArr = fArr3;
                         i5 = 2;
-                        r11 = 2;
+//                         r11 = 2;
                     }
                     r10 = r4;
                     if (GLES20.glGetError() != 1287) {
@@ -1406,7 +1406,7 @@ public final class EckHGY {
         }
         ARK7g aRK7g7 = aRK7g;
         e1xgqsvpp2 = e1xgqsvpp;
-        ?? r13 = r4;
+//         ?? r13 = r4;
         arrayList = new ArrayList(vughN.nRQYckxJL(r13, 10));
         it = r13.iterator();
         while (it.hasNext()) {

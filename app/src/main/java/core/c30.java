@@ -357,7 +357,7 @@ public final /* synthetic */ class c30 implements h30, y71, InterfaceC1130xe, In
         this.ADIKda = 9;
     }
 
-    public c30(l10 l10Var, C0568jv c0568jv) {
+    {
         this.ADIKda = 5;
         this.AAWjF6fH = c0568jv;
     }

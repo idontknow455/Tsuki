@@ -55,7 +55,7 @@ public final class skFP3 {
         boolean z4;
         LinkedHashMap linkedHashMap;
         Integer num;
-        ?? r3;
+//         ?? r3;
         kwxop kwxopVar;
         Map map2;
         List list;
@@ -75,7 +75,7 @@ public final class skFP3 {
         kwxop kwxopVar2;
         int i3;
         String str11;
-        ?? r4;
+//         ?? r4;
         FdpW8 fdpW8;
         String str12;
         HNN5Y hnn5yF6rOkeW;
@@ -253,15 +253,15 @@ public final class skFP3 {
                 }
                 Integer num10 = (Integer) linkedHashMap.get("uTextDepthShift");
                 if (num10 != null) {
-                    r3.wZgCypW(f, num10.intValue());
+//                     r3.wZgCypW(f, num10.intValue());
                 }
-                r3.ETXmI(ezDzCv6(edw6u7, "uMvp"), fArr);
-                r3.ETXmI(ezDzCv6(edw6u7, "uModelView"), fArr8);
-                r3.ETXmI(ezDzCv6(edw6u7, "uNormalMatrix"), fArr7);
-                r3.wZgCypW(jPznM1.ul9uLJUM, ezDzCv6(edw6u7, "uTangentSign"));
+//                 r3.ETXmI(ezDzCv6(edw6u7, "uMvp"), fArr);
+//                 r3.ETXmI(ezDzCv6(edw6u7, "uModelView"), fArr8);
+//                 r3.ETXmI(ezDzCv6(edw6u7, "uNormalMatrix"), fArr7);
+//                 r3.wZgCypW(jPznM1.ul9uLJUM, ezDzCv6(edw6u7, "uTangentSign"));
                 l844Z(r3, edw6u7, "uAmbient", cgmduv8.f6rOkeW);
                 int i26 = 0;
-                ?? r5 = r3;
+//                 ?? r5 = r3;
                 while (i26 < i25) {
                     KluSSK kluSSK = (KluSSK) BVWVeKmIb.rhcemTaC(cgmduv8.whjgU, i26);
                     String strPCMOplmOO = lwH0w.pCMOplmOO(i26, "uDirection");
@@ -286,7 +286,7 @@ public final class skFP3 {
                         float f24 = h2ruV2.ezDzCv6;
                         i22 = 3;
                         i21 = i28;
-                        r5.K9OlLG(f22, f23, f24, f21, iIntValue7);
+//                         r5.K9OlLG(f22, f23, f24, f21, iIntValue7);
                     } else {
                         i21 = i26;
                         i22 = 3;
@@ -320,20 +320,20 @@ public final class skFP3 {
                         oq9Xze3p.Je7HgT();
                         throw null;
                     }
-                    r5.QVd7WzeM(ezDzCv6(edw6u7, ((l9QR6) obj2).whjgU), i29, str4);
+//                     r5.QVd7WzeM(ezDzCv6(edw6u7, ((l9QR6) obj2).whjgU), i29, str4);
                     i29 = i30;
                 }
-                r5.QVd7WzeM(ezDzCv6(edw6u7, "uMatcap"), 5, str4);
+//                 r5.QVd7WzeM(ezDzCv6(edw6u7, "uMatcap"), 5, str4);
                 yCftPInf ycftpinf = jPznM1.l844Z;
                 Integer num13 = (Integer) linkedHashMap.get("uEnvironment");
                 r3 = r5;
                 if (num13 != null) {
-                    r5.QVd7WzeM(num13.intValue(), 7, str4);
+//                     r5.QVd7WzeM(num13.intValue(), 7, str4);
                     Integer num14 = (Integer) linkedHashMap.get("uEnvironmentMap");
                     if (num14 != null) {
                         int iIntValue9 = num14.intValue();
                         if (ycftpinf == null) {
-                            r5.K9OlLG(0.0f, 0.0f, 0.0f, 0.0f, iIntValue9);
+//                             r5.K9OlLG(0.0f, 0.0f, 0.0f, 0.0f, iIntValue9);
                         } else {
                             btopmzh.K9OlLG(1.0f, ycftpinf.whjgU, ycftpinf.ezDzCv6, ycftpinf.ul9uLJUM ? 1.0f : 0.0f, iIntValue9);
                         }
@@ -355,10 +355,10 @@ public final class skFP3 {
                     }
                 }
                 if (nt31MBi != null) {
-                    r3.QVd7WzeM(ezDzCv6(edw6u7, "uJoints"), 6, str4);
+//                     r3.QVd7WzeM(ezDzCv6(edw6u7, "uJoints"), 6, str4);
                     int iEzDzCv6 = ezDzCv6(edw6u7, "uJointLayout");
                     int i31 = nt31MBi.ezDzCv6;
-                    r3.K9OlLG(1.0f / (i31 * 4), 1.0f / (((nt31MBi.whjgU + i31) - 1) / i31), i31, 0.0f, iEzDzCv6);
+//                     r3.K9OlLG(1.0f / (i31 * 4), 1.0f / (((nt31MBi.whjgU + i31) - 1) / i31), i31, 0.0f, iEzDzCv6);
                 }
                 if (dlg4i2 != 0) {
                     dlg4i2.invoke(edw6u7);
@@ -399,20 +399,20 @@ public final class skFP3 {
                     } else {
                         str18 = str9;
                     }
-                    r3.AAWjF6fH(32926, str18);
+//                     r3.AAWjF6fH(32926, str18);
                 }
                 if (f15 == 2.0f || yluyeVar != null) {
                     str15 = str9;
                 } else {
                     str15 = str11;
                 }
-                r3.AAWjF6fH(3042, str15);
+//                 r3.AAWjF6fH(3042, str15);
                 if (f15 == 2.0f || yluyeVar != null) {
                     i13 = 1;
                 } else {
                     i13 = 0;
                 }
-                r3.AAWjF6fH(i13, "depthMask");
+//                 r3.AAWjF6fH(i13, "depthMask");
                 it2 = list.iterator();
                 i14 = 0;
                 while (it2.hasNext()) {
@@ -443,8 +443,8 @@ public final class skFP3 {
                         str16 = str14;
                         iIntValue5 = i23;
                     }
-                    r3.AAWjF6fH(i14 + 33984, "activeTexture");
-                    r3.QVd7WzeM(3553, iIntValue5, "bindTexture");
+//                     r3.AAWjF6fH(i14 + 33984, "activeTexture");
+//                     r3.QVd7WzeM(3553, iIntValue5, "bindTexture");
                     i20 = iIntValue5;
                     tvamoqaij = (tvAmOQAiJ) kwxopVar2.l844Z.get(l9qr6.f6rOkeW);
                     String str24 = l9qr6.ezDzCv6;
@@ -477,7 +477,7 @@ public final class skFP3 {
                         fArr10[1] = f17;
                         fArr10[c] = f26;
                         fArr10[i2] = fUl9uLJUM2;
-                        r3.VqSO4Lt(ezDzCv6(edw6u7, str24), fArr10);
+//                         r3.VqSO4Lt(ezDzCv6(edw6u7, str24), fArr10);
                         it2 = it3;
                         str6 = str23;
                         i14 = i19;
@@ -495,7 +495,7 @@ public final class skFP3 {
                     fArr11[1] = f17;
                     fArr11[c] = f26;
                     fArr11[i2] = fUl9uLJUM2;
-                    r3.VqSO4Lt(ezDzCv6(edw6u7, str24), fArr11);
+//                     r3.VqSO4Lt(ezDzCv6(edw6u7, str24), fArr11);
                     it2 = it3;
                     str6 = str23;
                     i14 = i19;
@@ -504,13 +504,13 @@ public final class skFP3 {
                 str8 = str6;
                 str10 = str14;
                 i3 = 2;
-                r3.AAWjF6fH(33989, "activeTexture");
+//                 r3.AAWjF6fH(33989, "activeTexture");
                 if (kpF3wsvz.efpUr(str13, "matcap")) {
                     iIntValue2 = ((Number) dlg4i3.invoke(Integer.valueOf(p54LN8d.Nz1TwXGk((int) ul9uLJUM(kwxopVar2, "matcap", 0.0f), 0, i2)))).intValue();
                 } else {
                     iIntValue2 = 0;
                 }
-                r3.QVd7WzeM(3553, iIntValue2, "bindTexture");
+//                 r3.QVd7WzeM(3553, iIntValue2, "bindTexture");
                 a9fVfH659 = jPznM1.UgSSdblux;
                 if (a9fVfH659 != null) {
                     if (!kpF3wsvz.efpUr(str13, "standard") && !kpF3wsvz.efpUr(str13, "toon")) {
@@ -521,11 +521,11 @@ public final class skFP3 {
                     }
                 }
                 if (ayzSnuX != null && oq9Xze3p.w1oFEcp8("standard", "toon").contains(str13)) {
-                    r3.AAWjF6fH(ayzSnuX.whjgU + 33984, "activeTexture");
-                    r3.QVd7WzeM(3553, ayzSnuX.f6rOkeW, "bindTexture");
+//                     r3.AAWjF6fH(ayzSnuX.whjgU + 33984, "activeTexture");
+//                     r3.QVd7WzeM(3553, ayzSnuX.f6rOkeW, "bindTexture");
                     num5 = (Integer) linkedHashMap.get("uAoTexture");
                     if (num5 != null) {
-                        r3.QVd7WzeM(num5.intValue(), ayzSnuX.whjgU, str4);
+//                         r3.QVd7WzeM(num5.intValue(), ayzSnuX.whjgU, str4);
                     }
                     num6 = (Integer) linkedHashMap.get("uAoSize");
                     if (num6 != null) {
@@ -534,7 +534,7 @@ public final class skFP3 {
                             hLre3N.wZgCypW("Required value was null.");
                             return;
                         }
-                        r3.VqSO4Lt(iIntValue4, fArr2);
+//                         r3.VqSO4Lt(iIntValue4, fArr2);
                     }
                     num7 = (Integer) linkedHashMap.get("uAoDepthProjection");
                     if (num7 != null) {
@@ -543,22 +543,22 @@ public final class skFP3 {
                             hLre3N.wZgCypW("Required value was null.");
                             return;
                         }
-                        r3.VqSO4Lt(iIntValue3, fArr3);
+//                         r3.VqSO4Lt(iIntValue3, fArr3);
                     }
                     num8 = (Integer) linkedHashMap.get("uAoStrength");
                     if (num8 != null) {
-                        r3.wZgCypW(ayzSnuX.ezDzCv6, num8.intValue());
+//                         r3.wZgCypW(ayzSnuX.ezDzCv6, num8.intValue());
                     }
                 }
-                r3.wZgCypW(f15, ezDzCv6(edw6u7, "uAlphaMode"));
-                r3.wZgCypW(ul9uLJUM(kwxopVar2, "alphaCutoff", 0.5f), ezDzCv6(edw6u7, "uCutoff"));
+//                 r3.wZgCypW(f15, ezDzCv6(edw6u7, "uAlphaMode"));
+//                 r3.wZgCypW(ul9uLJUM(kwxopVar2, "alphaCutoff", 0.5f), ezDzCv6(edw6u7, "uCutoff"));
                 fArr5 = new float[4];
                 i16 = 0;
                 for (i15 = 4; i16 < i15; i15 = 4) {
                     fArr5[i16] = ul9uLJUM(kwxopVar2, "baseColorFactor." + "rgba".charAt(i16), 1.0f);
                     i16++;
                 }
-                r3.VqSO4Lt(ezDzCv6(edw6u7, "uBase"), fArr5);
+//                 r3.VqSO4Lt(ezDzCv6(edw6u7, "uBase"), fArr5);
                 fArr6 = new float[4];
                 i18 = 0;
                 for (i17 = 4; i18 < i17; i17 = 4) {
@@ -570,9 +570,9 @@ public final class skFP3 {
                     fArr6[i18] = fUl9uLJUM;
                     i18++;
                 }
-                r3.VqSO4Lt(ezDzCv6(edw6u7, "uEmissive"), fArr6);
-                r3.VqSO4Lt(ezDzCv6(edw6u7, "uSurface"), new float[]{ul9uLJUM(kwxopVar2, "metallicFactor", 1.0f), ul9uLJUM(kwxopVar2, "roughnessFactor", 1.0f), ul9uLJUM(kwxopVar2, "scale", 1.0f), ul9uLJUM(kwxopVar2, "strength", 1.0f)});
-                r3.VqSO4Lt(ezDzCv6(edw6u7, "uToon"), new float[]{ul9uLJUM(kwxopVar2, "toonBands", 4.0f), ul9uLJUM(kwxopVar2, "toonSpecular", 0.35f), ul9uLJUM(kwxopVar2, "toonShininess", 32.0f), 0.0f});
+//                 r3.VqSO4Lt(ezDzCv6(edw6u7, "uEmissive"), fArr6);
+//                 r3.VqSO4Lt(ezDzCv6(edw6u7, "uSurface"), new float[]{ul9uLJUM(kwxopVar2, "metallicFactor", 1.0f), ul9uLJUM(kwxopVar2, "roughnessFactor", 1.0f), ul9uLJUM(kwxopVar2, "scale", 1.0f), ul9uLJUM(kwxopVar2, "strength", 1.0f)});
+//                 r3.VqSO4Lt(ezDzCv6(edw6u7, "uToon"), new float[]{ul9uLJUM(kwxopVar2, "toonBands", 4.0f), ul9uLJUM(kwxopVar2, "toonSpecular", 0.35f), ul9uLJUM(kwxopVar2, "toonShininess", 32.0f), 0.0f});
             } else {
                 str7 = "uMvp";
                 str8 = "depthMask";
@@ -586,11 +586,11 @@ public final class skFP3 {
             if (ibo9fsvb == null && nt31MBi == null) {
                 fdpW8 = fdpW10;
                 float[] fArrBeCsUfuE = fdpW10 != null ? MxOrvpb7.BeCsUfuE(fArr8, fdpW8.f6rOkeW) : fArr8;
-                r3.ETXmI(ezDzCv6(edw6u7, str7), fdpW8 != null ? MxOrvpb7.BeCsUfuE(fArr, fdpW8.f6rOkeW) : fArr);
-                r3.ETXmI(ezDzCv6(edw6u7, str3), fArrBeCsUfuE);
-                r3.ETXmI(ezDzCv6(edw6u7, str2), fdpW8 == null ? fArr4 : wMIEmhTEE.RB9Whqf(fArrBeCsUfuE));
+//                 r3.ETXmI(ezDzCv6(edw6u7, str7), fdpW8 != null ? MxOrvpb7.BeCsUfuE(fArr, fdpW8.f6rOkeW) : fArr);
+//                 r3.ETXmI(ezDzCv6(edw6u7, str3), fArrBeCsUfuE);
+//                 r3.ETXmI(ezDzCv6(edw6u7, str2), fdpW8 == null ? fArr4 : wMIEmhTEE.RB9Whqf(fArrBeCsUfuE));
                 boolean z8 = yluyeVar == null && !z2 && (kpF3wsvz.efpUr(str10, str5) || f3 < 0.999f);
-                r3.AAWjF6fH(3042, z8 ? str11 : str9);
+//                 r3.AAWjF6fH(3042, z8 ? str11 : str9);
                 if (z8) {
                     boolean z9 = z3;
                     z5 = z9;
@@ -599,7 +599,7 @@ public final class skFP3 {
                         z6 = z9;
                     }
                     str12 = str8;
-                    r3.AAWjF6fH(i12, str12);
+//                     r3.AAWjF6fH(i12, str12);
                     r4 = z6;
                 } else {
                     z5 = z3;
@@ -607,7 +607,7 @@ public final class skFP3 {
                 i12 = 1;
                 z6 = z5;
                 str12 = str8;
-                r3.AAWjF6fH(i12, str12);
+//                 r3.AAWjF6fH(i12, str12);
                 r4 = z6;
             } else {
                 r4 = z3;
@@ -615,8 +615,8 @@ public final class skFP3 {
                 str12 = str8;
             }
             if (z) {
-                r3.AAWjF6fH(3042, str11);
-                r3.AAWjF6fH(r4, str12);
+//                 r3.AAWjF6fH(3042, str11);
+//                 r3.AAWjF6fH(r4, str12);
             }
             if (fdpW8 != null) {
                 hnn5yF6rOkeW = fdpW8.f6rOkeW(kwxopVar2.f6rOkeW);
@@ -646,7 +646,7 @@ public final class skFP3 {
                 } else {
                     f14 = 0.0f;
                 }
-                r3.K9OlLG(f11, f12, f13, f14, iIntValue11);
+//                 r3.K9OlLG(f11, f12, f13, f14, iIntValue11);
             }
             num3 = (Integer) linkedHashMap.get("uPieceHsb");
             if (num3 != null) {
@@ -901,20 +901,20 @@ public final class skFP3 {
                 } else {
                     str18 = str9;
                 }
-                r3.AAWjF6fH(32926, str18);
+//                 r3.AAWjF6fH(32926, str18);
             }
             if (f15 == 2.0f) {
                 str15 = str9;
             } else {
                 str15 = str9;
             }
-            r3.AAWjF6fH(3042, str15);
+//             r3.AAWjF6fH(3042, str15);
             if (f15 == 2.0f) {
                 i13 = 1;
             } else {
                 i13 = 1;
             }
-            r3.AAWjF6fH(i13, "depthMask");
+//             r3.AAWjF6fH(i13, "depthMask");
             it2 = list.iterator();
             i14 = 0;
             while (it2.hasNext()) {
@@ -945,8 +945,8 @@ public final class skFP3 {
                     str16 = str14;
                     iIntValue5 = i23;
                 }
-                r3.AAWjF6fH(i14 + 33984, "activeTexture");
-                r3.QVd7WzeM(3553, iIntValue5, "bindTexture");
+//                 r3.AAWjF6fH(i14 + 33984, "activeTexture");
+//                 r3.QVd7WzeM(3553, iIntValue5, "bindTexture");
                 i20 = iIntValue5;
                 tvamoqaij = (tvAmOQAiJ) kwxopVar2.l844Z.get(l9qr6.f6rOkeW);
                 String str28 = l9qr6.ezDzCv6;
@@ -980,7 +980,7 @@ public final class skFP3 {
                     fArr12[1] = f17;
                     fArr12[c] = f26;
                     fArr12[i2] = fUl9uLJUM2;
-                    r3.VqSO4Lt(ezDzCv6(edw6u7, str28), fArr12);
+//                     r3.VqSO4Lt(ezDzCv6(edw6u7, str28), fArr12);
                     it2 = it4;
                     str6 = str27;
                     i14 = i19;
@@ -998,7 +998,7 @@ public final class skFP3 {
                 fArr13[1] = f17;
                 fArr13[c] = f26;
                 fArr13[i2] = fUl9uLJUM2;
-                r3.VqSO4Lt(ezDzCv6(edw6u7, str28), fArr13);
+//                 r3.VqSO4Lt(ezDzCv6(edw6u7, str28), fArr13);
                 it2 = it4;
                 str6 = str27;
                 i14 = i19;
@@ -1007,13 +1007,13 @@ public final class skFP3 {
             str8 = str6;
             str10 = str14;
             i3 = 2;
-            r3.AAWjF6fH(33989, "activeTexture");
+//             r3.AAWjF6fH(33989, "activeTexture");
             if (kpF3wsvz.efpUr(str13, "matcap")) {
                 iIntValue2 = ((Number) dlg4i3.invoke(Integer.valueOf(p54LN8d.Nz1TwXGk((int) ul9uLJUM(kwxopVar2, "matcap", 0.0f), 0, i2)))).intValue();
             } else {
                 iIntValue2 = 0;
             }
-            r3.QVd7WzeM(3553, iIntValue2, "bindTexture");
+//             r3.QVd7WzeM(3553, iIntValue2, "bindTexture");
             a9fVfH659 = jPznM1.UgSSdblux;
             if (a9fVfH659 != null) {
                 if (!kpF3wsvz.efpUr(str13, "standard")) {
@@ -1024,11 +1024,11 @@ public final class skFP3 {
                 }
             }
             if (ayzSnuX != null) {
-                r3.AAWjF6fH(ayzSnuX.whjgU + 33984, "activeTexture");
-                r3.QVd7WzeM(3553, ayzSnuX.f6rOkeW, "bindTexture");
+//                 r3.AAWjF6fH(ayzSnuX.whjgU + 33984, "activeTexture");
+//                 r3.QVd7WzeM(3553, ayzSnuX.f6rOkeW, "bindTexture");
                 num5 = (Integer) linkedHashMap.get("uAoTexture");
                 if (num5 != null) {
-                    r3.QVd7WzeM(num5.intValue(), ayzSnuX.whjgU, str4);
+//                     r3.QVd7WzeM(num5.intValue(), ayzSnuX.whjgU, str4);
                 }
                 num6 = (Integer) linkedHashMap.get("uAoSize");
                 if (num6 != null) {
@@ -1037,7 +1037,7 @@ public final class skFP3 {
                         hLre3N.wZgCypW("Required value was null.");
                         return;
                     }
-                    r3.VqSO4Lt(iIntValue4, fArr2);
+//                     r3.VqSO4Lt(iIntValue4, fArr2);
                 }
                 num7 = (Integer) linkedHashMap.get("uAoDepthProjection");
                 if (num7 != null) {
@@ -1046,22 +1046,22 @@ public final class skFP3 {
                         hLre3N.wZgCypW("Required value was null.");
                         return;
                     }
-                    r3.VqSO4Lt(iIntValue3, fArr3);
+//                     r3.VqSO4Lt(iIntValue3, fArr3);
                 }
                 num8 = (Integer) linkedHashMap.get("uAoStrength");
                 if (num8 != null) {
-                    r3.wZgCypW(ayzSnuX.ezDzCv6, num8.intValue());
+//                     r3.wZgCypW(ayzSnuX.ezDzCv6, num8.intValue());
                 }
             }
-            r3.wZgCypW(f15, ezDzCv6(edw6u7, "uAlphaMode"));
-            r3.wZgCypW(ul9uLJUM(kwxopVar2, "alphaCutoff", 0.5f), ezDzCv6(edw6u7, "uCutoff"));
+//             r3.wZgCypW(f15, ezDzCv6(edw6u7, "uAlphaMode"));
+//             r3.wZgCypW(ul9uLJUM(kwxopVar2, "alphaCutoff", 0.5f), ezDzCv6(edw6u7, "uCutoff"));
             fArr5 = new float[4];
             i16 = 0;
             while (i16 < i15) {
                 fArr5[i16] = ul9uLJUM(kwxopVar2, "baseColorFactor." + "rgba".charAt(i16), 1.0f);
                 i16++;
             }
-            r3.VqSO4Lt(ezDzCv6(edw6u7, "uBase"), fArr5);
+//             r3.VqSO4Lt(ezDzCv6(edw6u7, "uBase"), fArr5);
             fArr6 = new float[4];
             i18 = 0;
             while (i18 < i17) {
@@ -1073,9 +1073,9 @@ public final class skFP3 {
                 fArr6[i18] = fUl9uLJUM;
                 i18++;
             }
-            r3.VqSO4Lt(ezDzCv6(edw6u7, "uEmissive"), fArr6);
-            r3.VqSO4Lt(ezDzCv6(edw6u7, "uSurface"), new float[]{ul9uLJUM(kwxopVar2, "metallicFactor", 1.0f), ul9uLJUM(kwxopVar2, "roughnessFactor", 1.0f), ul9uLJUM(kwxopVar2, "scale", 1.0f), ul9uLJUM(kwxopVar2, "strength", 1.0f)});
-            r3.VqSO4Lt(ezDzCv6(edw6u7, "uToon"), new float[]{ul9uLJUM(kwxopVar2, "toonBands", 4.0f), ul9uLJUM(kwxopVar2, "toonSpecular", 0.35f), ul9uLJUM(kwxopVar2, "toonShininess", 32.0f), 0.0f});
+//             r3.VqSO4Lt(ezDzCv6(edw6u7, "uEmissive"), fArr6);
+//             r3.VqSO4Lt(ezDzCv6(edw6u7, "uSurface"), new float[]{ul9uLJUM(kwxopVar2, "metallicFactor", 1.0f), ul9uLJUM(kwxopVar2, "roughnessFactor", 1.0f), ul9uLJUM(kwxopVar2, "scale", 1.0f), ul9uLJUM(kwxopVar2, "strength", 1.0f)});
+//             r3.VqSO4Lt(ezDzCv6(edw6u7, "uToon"), new float[]{ul9uLJUM(kwxopVar2, "toonBands", 4.0f), ul9uLJUM(kwxopVar2, "toonSpecular", 0.35f), ul9uLJUM(kwxopVar2, "toonShininess", 32.0f), 0.0f});
         } else {
             str7 = "uMvp";
             str8 = "depthMask";
@@ -1096,8 +1096,8 @@ public final class skFP3 {
             str12 = str8;
         }
         if (z) {
-            r3.AAWjF6fH(3042, str11);
-            r3.AAWjF6fH(r4, str12);
+//             r3.AAWjF6fH(3042, str11);
+//             r3.AAWjF6fH(r4, str12);
         }
         if (fdpW8 != null) {
             hnn5yF6rOkeW = fdpW8.f6rOkeW(kwxopVar2.f6rOkeW);
@@ -1127,7 +1127,7 @@ public final class skFP3 {
             } else {
                 f14 = 0.0f;
             }
-            r3.K9OlLG(f11, f12, f13, f14, iIntValue17);
+//             r3.K9OlLG(f11, f12, f13, f14, iIntValue17);
         }
         num3 = (Integer) linkedHashMap.get("uPieceHsb");
         if (num3 != null) {

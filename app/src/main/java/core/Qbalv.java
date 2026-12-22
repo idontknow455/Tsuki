@@ -44,8 +44,8 @@ public final class Qbalv extends o8cH9EtO {
         for (int i2 = 0; i2 < i; i2++) {
             ((Qbalv) objArr[i2]).ezDzCv6();
         }
-        ?? J8bBm6Bc = this.ezDzCv6;
-        ?? vu2eyto2 = 0;
+//         ?? J8bBm6Bc = this.ezDzCv6;
+//         ?? vu2eyto2 = 0;
         while (J8bBm6Bc != 0) {
             if (J8bBm6Bc instanceof S75vzb) {
                 ((S75vzb) J8bBm6Bc).jFnKp();
@@ -94,10 +94,10 @@ public final class Qbalv extends o8cH9EtO {
         int i2;
         boolean z4;
         boolean zF6rOkeW = super.f6rOkeW(zrgxi, hCC68jVF, jFQRMx, z);
-        ?? J8bBm6Bc = this.ezDzCv6;
+//         ?? J8bBm6Bc = this.ezDzCv6;
         boolean z5 = true;
         if (J8bBm6Bc.v1apS) {
-            ?? vu2eyto = 0;
+//             ?? vu2eyto = 0;
             while (J8bBm6Bc != 0) {
                 if (J8bBm6Bc instanceof S75vzb) {
                     this.UgSSdblux = ts0.rinpGNjq6((S75vzb) J8bBm6Bc, 16);
@@ -303,15 +303,15 @@ public final class Qbalv extends o8cH9EtO {
                     z2 = false;
                 }
                 if (!z7 && x2nRp2.l844Z == 3 && (x2nRp = this.HFMOOd6dn) != null) {
-                    ?? r1 = x2nRp.f6rOkeW;
+//                     ?? r1 = x2nRp.f6rOkeW;
                     int size3 = r1.size();
-                    ?? r4 = x2nRp2.f6rOkeW;
+//                     ?? r4 = x2nRp2.f6rOkeW;
                     if (size3 != r4.size()) {
                         z3 = z8;
                         break;
                     }
                     int size4 = r4.size();
-                    ?? r5 = z2;
+//                     ?? r5 = z2;
                     while (true) {
                         if (r5 >= size4) {
                             z3 = z2;
@@ -338,7 +338,7 @@ public final class Qbalv extends o8cH9EtO {
         if (this.l844Z.UgSSdblux() == 0) {
             return false;
         }
-        ?? J8bBm6Bc = this.ezDzCv6;
+//         ?? J8bBm6Bc = this.ezDzCv6;
         if (!J8bBm6Bc.v1apS) {
             return false;
         }
@@ -347,8 +347,8 @@ public final class Qbalv extends o8cH9EtO {
         S5IhT s5IhT = this.UgSSdblux;
         s5IhT.getClass();
         long j = s5IhT.QVd7WzeM;
-        ?? J8bBm6Bc2 = J8bBm6Bc;
-        ?? vu2eyto = 0;
+//         ?? J8bBm6Bc2 = J8bBm6Bc;
+//         ?? vu2eyto = 0;
         while (J8bBm6Bc2 != 0) {
             if (J8bBm6Bc2 instanceof S75vzb) {
                 ((S75vzb) J8bBm6Bc2).efpUr(x2nRp, gLc475y7.ADIKda, j);
@@ -394,7 +394,7 @@ public final class Qbalv extends o8cH9EtO {
             }
         }
         if (J8bBm6Bc.v1apS) {
-            ?? vu2eyto3 = 0;
+//             ?? vu2eyto3 = 0;
             while (J8bBm6Bc != 0) {
                 if (J8bBm6Bc instanceof S75vzb) {
                     ((S75vzb) J8bBm6Bc).efpUr(x2nRp, gLc475y7.AAWjF6fH, j);
@@ -449,8 +449,8 @@ public final class Qbalv extends o8cH9EtO {
                 S5IhT s5IhT = this.UgSSdblux;
                 s5IhT.getClass();
                 long j = s5IhT.QVd7WzeM;
-                ?? J8bBm6Bc = wPeoRG;
-                ?? vu2eyto = 0;
+//                 ?? J8bBm6Bc = wPeoRG;
+//                 ?? vu2eyto = 0;
                 while (J8bBm6Bc != 0) {
                     if (J8bBm6Bc instanceof S75vzb) {
                         ((S75vzb) J8bBm6Bc).efpUr(x2nRp, gLc475y7.QVd7WzeM, j);

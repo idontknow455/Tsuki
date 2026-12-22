@@ -15,7 +15,7 @@ public final class C0648m0 {
     public final byte[] whjgU;
 
     public C0648m0(int i, byte[] bArr, Map map, boolean z) {
-        ?? arrayList;
+//         ?? arrayList;
         if (map == null) {
             arrayList = 0;
         } else if (map.isEmpty()) {
@@ -38,7 +38,7 @@ public final class C0648m0 {
     }
 
     public C0648m0(int i, byte[] bArr, boolean z, List list) {
-        ?? treeMap;
+//         ?? treeMap;
         if (list == null) {
             treeMap = 0;
         } else if (list.isEmpty()) {

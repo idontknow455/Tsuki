@@ -1353,7 +1353,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1364,7 +1364,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1375,7 +1375,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1396,7 +1396,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1407,7 +1407,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1418,7 +1418,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1429,7 +1429,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1440,7 +1440,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1451,7 +1451,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1462,7 +1462,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1473,7 +1473,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1484,7 +1484,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1495,7 +1495,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1506,7 +1506,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1517,7 +1517,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -1569,7 +1569,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1580,7 +1580,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1591,7 +1591,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1612,7 +1612,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1623,7 +1623,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1634,7 +1634,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1645,7 +1645,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1656,7 +1656,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1667,7 +1667,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1678,7 +1678,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1689,7 +1689,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1700,7 +1700,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1711,7 +1711,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1722,7 +1722,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1733,7 +1733,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1766,7 +1766,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1777,7 +1777,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1788,7 +1788,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1809,7 +1809,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1820,7 +1820,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1831,7 +1831,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1842,7 +1842,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1853,7 +1853,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1864,7 +1864,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1875,7 +1875,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1886,7 +1886,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1897,7 +1897,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1908,7 +1908,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1919,7 +1919,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -1930,7 +1930,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2064,7 +2064,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2075,7 +2075,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2086,7 +2086,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2107,7 +2107,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2118,7 +2118,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2129,7 +2129,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2140,7 +2140,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2151,7 +2151,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2162,7 +2162,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2173,7 +2173,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2184,7 +2184,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2195,7 +2195,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2206,7 +2206,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2217,7 +2217,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2228,7 +2228,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -2277,7 +2277,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2288,7 +2288,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2299,7 +2299,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2320,7 +2320,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2331,7 +2331,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2342,7 +2342,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2353,7 +2353,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2364,7 +2364,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2375,7 +2375,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2386,7 +2386,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2397,7 +2397,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2408,7 +2408,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2419,7 +2419,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2430,7 +2430,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2441,7 +2441,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2471,7 +2471,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2482,7 +2482,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2493,7 +2493,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2514,7 +2514,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2525,7 +2525,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2536,7 +2536,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2547,7 +2547,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2558,7 +2558,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2569,7 +2569,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2580,7 +2580,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2591,7 +2591,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2602,7 +2602,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2613,7 +2613,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2624,7 +2624,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2635,7 +2635,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -2761,7 +2761,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2772,7 +2772,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2783,7 +2783,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2804,7 +2804,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2815,7 +2815,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2826,7 +2826,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2837,7 +2837,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2848,7 +2848,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2859,7 +2859,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2870,7 +2870,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2881,7 +2881,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2892,7 +2892,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2903,7 +2903,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2914,7 +2914,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2925,7 +2925,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                         Caused by: java.lang.NullPointerException
@@ -2971,7 +2971,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -2982,7 +2982,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -2993,7 +2993,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3014,7 +3014,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3025,7 +3025,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3036,7 +3036,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3047,7 +3047,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3058,7 +3058,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3069,7 +3069,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3080,7 +3080,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3091,7 +3091,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3102,7 +3102,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3113,7 +3113,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3124,7 +3124,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3135,7 +3135,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3163,7 +3163,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3174,7 +3174,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3185,7 +3185,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3206,7 +3206,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3217,7 +3217,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3228,7 +3228,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3239,7 +3239,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3250,7 +3250,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3261,7 +3261,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3272,7 +3272,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3283,7 +3283,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3294,7 +3294,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3305,7 +3305,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3316,7 +3316,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3327,7 +3327,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                     Caused by: java.lang.NullPointerException
@@ -3463,7 +3463,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3474,7 +3474,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3485,7 +3485,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3506,7 +3506,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3517,7 +3517,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3528,7 +3528,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3539,7 +3539,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3550,7 +3550,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3561,7 +3561,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3572,7 +3572,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3583,7 +3583,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3594,7 +3594,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3605,7 +3605,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3616,7 +3616,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3627,7 +3627,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                                 Caused by: java.lang.NullPointerException
@@ -3673,7 +3673,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3684,7 +3684,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3695,7 +3695,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3716,7 +3716,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3727,7 +3727,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3738,7 +3738,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3749,7 +3749,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3760,7 +3760,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3771,7 +3771,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3782,7 +3782,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3793,7 +3793,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3804,7 +3804,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3815,7 +3815,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3826,7 +3826,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3837,7 +3837,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3865,7 +3865,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3876,7 +3876,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3887,7 +3887,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3908,7 +3908,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3919,7 +3919,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3930,7 +3930,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3941,7 +3941,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3952,7 +3952,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3963,7 +3963,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3974,7 +3974,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3985,7 +3985,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -3996,7 +3996,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -4007,7 +4007,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -4018,7 +4018,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -4029,7 +4029,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                                             Caused by: java.lang.NullPointerException
@@ -4465,7 +4465,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4476,7 +4476,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4487,7 +4487,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4508,7 +4508,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4519,7 +4519,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4530,7 +4530,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4541,7 +4541,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4552,7 +4552,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4563,7 +4563,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4574,7 +4574,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4585,7 +4585,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4596,7 +4596,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4607,7 +4607,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4618,7 +4618,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4629,7 +4629,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                         Caused by: java.lang.NullPointerException
@@ -4675,7 +4675,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4686,7 +4686,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4697,7 +4697,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4718,7 +4718,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4729,7 +4729,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4740,7 +4740,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4751,7 +4751,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4762,7 +4762,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4773,7 +4773,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4784,7 +4784,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4795,7 +4795,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4806,7 +4806,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4817,7 +4817,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4828,7 +4828,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4839,7 +4839,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4867,7 +4867,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4878,7 +4878,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4889,7 +4889,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4910,7 +4910,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4921,7 +4921,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4932,7 +4932,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4943,7 +4943,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4954,7 +4954,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4965,7 +4965,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4976,7 +4976,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4987,7 +4987,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -4998,7 +4998,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5009,7 +5009,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5020,7 +5020,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5031,7 +5031,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5161,7 +5161,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5172,7 +5172,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5183,7 +5183,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5204,7 +5204,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5215,7 +5215,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5226,7 +5226,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5237,7 +5237,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5248,7 +5248,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5259,7 +5259,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5270,7 +5270,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5281,7 +5281,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5292,7 +5292,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5303,7 +5303,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5314,7 +5314,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5325,7 +5325,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -5371,7 +5371,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5382,7 +5382,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5393,7 +5393,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5414,7 +5414,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5425,7 +5425,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5436,7 +5436,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5447,7 +5447,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5458,7 +5458,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5469,7 +5469,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5480,7 +5480,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5491,7 +5491,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5502,7 +5502,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5513,7 +5513,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5524,7 +5524,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5535,7 +5535,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5563,7 +5563,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5574,7 +5574,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5585,7 +5585,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5606,7 +5606,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5617,7 +5617,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5628,7 +5628,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5639,7 +5639,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5650,7 +5650,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5661,7 +5661,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5672,7 +5672,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5683,7 +5683,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5694,7 +5694,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5705,7 +5705,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5716,7 +5716,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -5727,7 +5727,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6188,7 +6188,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6199,7 +6199,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6210,7 +6210,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6231,7 +6231,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6242,7 +6242,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6253,7 +6253,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6264,7 +6264,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6275,7 +6275,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6286,7 +6286,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6297,7 +6297,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6308,7 +6308,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6319,7 +6319,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6330,7 +6330,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6341,7 +6341,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6352,7 +6352,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -6398,7 +6398,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6409,7 +6409,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6420,7 +6420,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6441,7 +6441,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6452,7 +6452,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6463,7 +6463,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6474,7 +6474,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6485,7 +6485,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6496,7 +6496,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6507,7 +6507,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6518,7 +6518,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6529,7 +6529,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6540,7 +6540,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6551,7 +6551,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6562,7 +6562,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6590,7 +6590,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6601,7 +6601,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6612,7 +6612,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6633,7 +6633,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6644,7 +6644,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6655,7 +6655,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6666,7 +6666,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6677,7 +6677,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6688,7 +6688,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6699,7 +6699,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6710,7 +6710,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6721,7 +6721,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6732,7 +6732,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6743,7 +6743,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6754,7 +6754,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6884,7 +6884,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6895,7 +6895,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6906,7 +6906,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6927,7 +6927,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6938,7 +6938,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6949,7 +6949,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6960,7 +6960,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6971,7 +6971,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6982,7 +6982,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -6993,7 +6993,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7004,7 +7004,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7015,7 +7015,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7026,7 +7026,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7037,7 +7037,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7048,7 +7048,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7094,7 +7094,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7105,7 +7105,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7116,7 +7116,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7137,7 +7137,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7148,7 +7148,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7159,7 +7159,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7170,7 +7170,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7181,7 +7181,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7192,7 +7192,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7203,7 +7203,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7214,7 +7214,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7225,7 +7225,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7236,7 +7236,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7247,7 +7247,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7258,7 +7258,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7286,7 +7286,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7297,7 +7297,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7308,7 +7308,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7329,7 +7329,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7340,7 +7340,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7351,7 +7351,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7362,7 +7362,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7373,7 +7373,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7384,7 +7384,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7395,7 +7395,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7406,7 +7406,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7417,7 +7417,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7428,7 +7428,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7439,7 +7439,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7450,7 +7450,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -7574,7 +7574,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7585,7 +7585,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7596,7 +7596,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7617,7 +7617,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7628,7 +7628,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7639,7 +7639,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7650,7 +7650,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7661,7 +7661,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7672,7 +7672,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7683,7 +7683,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7694,7 +7694,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7705,7 +7705,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7716,7 +7716,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7727,7 +7727,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7738,7 +7738,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                     Caused by: java.lang.NullPointerException
@@ -7784,7 +7784,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7795,7 +7795,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7806,7 +7806,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7827,7 +7827,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7838,7 +7838,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7849,7 +7849,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7860,7 +7860,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7871,7 +7871,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7882,7 +7882,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7893,7 +7893,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7904,7 +7904,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7915,7 +7915,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7926,7 +7926,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7937,7 +7937,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7948,7 +7948,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7976,7 +7976,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7987,7 +7987,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -7998,7 +7998,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8019,7 +8019,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8030,7 +8030,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8041,7 +8041,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8052,7 +8052,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8063,7 +8063,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8074,7 +8074,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8085,7 +8085,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8096,7 +8096,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8107,7 +8107,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8118,7 +8118,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8129,7 +8129,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8140,7 +8140,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8270,7 +8270,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8281,7 +8281,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8292,7 +8292,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8313,7 +8313,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8324,7 +8324,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8335,7 +8335,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8346,7 +8346,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8357,7 +8357,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8368,7 +8368,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8379,7 +8379,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8390,7 +8390,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8401,7 +8401,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8412,7 +8412,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8423,7 +8423,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8434,7 +8434,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -8480,7 +8480,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8491,7 +8491,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8502,7 +8502,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8523,7 +8523,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8534,7 +8534,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8545,7 +8545,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8556,7 +8556,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8567,7 +8567,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8578,7 +8578,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8589,7 +8589,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8600,7 +8600,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8611,7 +8611,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8622,7 +8622,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8633,7 +8633,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8644,7 +8644,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8672,7 +8672,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8683,7 +8683,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8694,7 +8694,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8715,7 +8715,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8726,7 +8726,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8737,7 +8737,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8748,7 +8748,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8759,7 +8759,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8770,7 +8770,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8781,7 +8781,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8792,7 +8792,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8803,7 +8803,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8814,7 +8814,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8825,7 +8825,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -8836,7 +8836,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9332,7 +9332,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9343,7 +9343,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9354,7 +9354,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9375,7 +9375,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9386,7 +9386,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9397,7 +9397,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9408,7 +9408,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9419,7 +9419,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9430,7 +9430,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9441,7 +9441,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9452,7 +9452,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9463,7 +9463,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9474,7 +9474,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9485,7 +9485,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9496,7 +9496,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -9542,7 +9542,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9553,7 +9553,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9564,7 +9564,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9585,7 +9585,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9596,7 +9596,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9607,7 +9607,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9618,7 +9618,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9629,7 +9629,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9640,7 +9640,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9651,7 +9651,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9662,7 +9662,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9673,7 +9673,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9684,7 +9684,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9695,7 +9695,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9706,7 +9706,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9734,7 +9734,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9745,7 +9745,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9756,7 +9756,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9777,7 +9777,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9788,7 +9788,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9799,7 +9799,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9810,7 +9810,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9821,7 +9821,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9832,7 +9832,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9843,7 +9843,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9854,7 +9854,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9865,7 +9865,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9876,7 +9876,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9887,7 +9887,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -9898,7 +9898,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10028,7 +10028,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10039,7 +10039,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10050,7 +10050,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10071,7 +10071,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10082,7 +10082,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10093,7 +10093,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10104,7 +10104,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10115,7 +10115,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10126,7 +10126,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10137,7 +10137,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10148,7 +10148,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10159,7 +10159,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10170,7 +10170,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10181,7 +10181,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10192,7 +10192,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10238,7 +10238,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10249,7 +10249,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10260,7 +10260,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10281,7 +10281,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10292,7 +10292,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10303,7 +10303,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10314,7 +10314,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10325,7 +10325,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10336,7 +10336,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10347,7 +10347,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10358,7 +10358,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10369,7 +10369,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10380,7 +10380,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10391,7 +10391,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10402,7 +10402,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10430,7 +10430,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10441,7 +10441,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10452,7 +10452,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10473,7 +10473,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10484,7 +10484,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10495,7 +10495,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10506,7 +10506,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10517,7 +10517,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10528,7 +10528,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10539,7 +10539,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10550,7 +10550,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10561,7 +10561,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10572,7 +10572,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10583,7 +10583,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10594,7 +10594,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -10718,7 +10718,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10729,7 +10729,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10740,7 +10740,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10761,7 +10761,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10772,7 +10772,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10783,7 +10783,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10794,7 +10794,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10805,7 +10805,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10816,7 +10816,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10827,7 +10827,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10838,7 +10838,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10849,7 +10849,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10860,7 +10860,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10871,7 +10871,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10882,7 +10882,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                                	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                                 	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                                 	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                                 Caused by: java.lang.NullPointerException
@@ -10928,7 +10928,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10939,7 +10939,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10950,7 +10950,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10971,7 +10971,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10982,7 +10982,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -10993,7 +10993,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11004,7 +11004,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11015,7 +11015,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11026,7 +11026,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11037,7 +11037,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11048,7 +11048,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11059,7 +11059,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11070,7 +11070,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11081,7 +11081,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11092,7 +11092,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11120,7 +11120,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11131,7 +11131,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11142,7 +11142,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11163,7 +11163,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11174,7 +11174,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11185,7 +11185,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11196,7 +11196,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11207,7 +11207,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11218,7 +11218,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11229,7 +11229,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11240,7 +11240,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11251,7 +11251,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11262,7 +11262,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11273,7 +11273,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11284,7 +11284,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11414,7 +11414,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11425,7 +11425,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11436,7 +11436,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11457,7 +11457,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11468,7 +11468,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11479,7 +11479,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11490,7 +11490,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11501,7 +11501,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11512,7 +11512,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11523,7 +11523,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11534,7 +11534,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11545,7 +11545,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11556,7 +11556,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11567,7 +11567,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11578,7 +11578,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                            	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                             	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                             	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                             Caused by: java.lang.NullPointerException
@@ -11624,7 +11624,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11635,7 +11635,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11646,7 +11646,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11667,7 +11667,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11678,7 +11678,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11689,7 +11689,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11700,7 +11700,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11711,7 +11711,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11722,7 +11722,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11733,7 +11733,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11744,7 +11744,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11755,7 +11755,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11766,7 +11766,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11777,7 +11777,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11788,7 +11788,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11816,7 +11816,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11827,7 +11827,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11838,7 +11838,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11859,7 +11859,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11870,7 +11870,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11881,7 +11881,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11892,7 +11892,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11903,7 +11903,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11914,7 +11914,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11925,7 +11925,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11936,7 +11936,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11947,7 +11947,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11958,7 +11958,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11969,7 +11969,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -11980,7 +11980,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-                        	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//                         	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //                         	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
                         Caused by: java.lang.NullPointerException
@@ -12034,17 +12034,17 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //         	at jadx.core.codegen.ClassGen.addMethodCode(ClassGen.java:415)
 //         	at jadx.core.codegen.ClassGen.addMethod(ClassGen.java:345)
 //         	at jadx.core.codegen.ClassGen.lambda$addInnerClsAndMethods$2(ClassGen.java:299)
-        	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(Unknown Source)
-        	at java.base/java.util.ArrayList.forEach(Unknown Source)
-        	at java.base/java.util.stream.SortedOps$RefSortingSink.end(Unknown Source)
-        	at java.base/java.util.stream.Sink$ChainedReference.end(Unknown Source)
-        	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.end(Unknown Source)
-        	at java.base/java.util.stream.AbstractPipeline.copyInto(Unknown Source)
-        	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
-        	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(Unknown Source)
-        	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(Unknown Source)
-        	at java.base/java.util.stream.AbstractPipeline.evaluate(Unknown Source)
-        	at java.base/java.util.stream.ReferencePipeline.forEach(Unknown Source)
+//         	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(Unknown Source)
+//         	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//         	at java.base/java.util.stream.SortedOps$RefSortingSink.end(Unknown Source)
+//         	at java.base/java.util.stream.Sink$ChainedReference.end(Unknown Source)
+//         	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.end(Unknown Source)
+//         	at java.base/java.util.stream.AbstractPipeline.copyInto(Unknown Source)
+//         	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
+//         	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(Unknown Source)
+//         	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(Unknown Source)
+//         	at java.base/java.util.stream.AbstractPipeline.evaluate(Unknown Source)
+//         	at java.base/java.util.stream.ReferencePipeline.forEach(Unknown Source)
 //         	at jadx.core.codegen.ClassGen.addInnerClsAndMethods(ClassGen.java:295)
 //         	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:284)
 //         	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:268)
@@ -12207,10 +12207,10 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
     }
 
     public final void ADIKda(wrznDVW wrzndvw, jled6n jled6nVar, float[] fArr, long j, long j2, List list, Map map, Map map2, Map map3, Map map4) throws Throwable {
-        ?? r1;
-        ?? r3;
-        ?? r2;
-        ?? r4;
+//         ?? r1;
+//         ?? r3;
+//         ?? r2;
+//         ?? r4;
         jled6n jled6nVar2;
         ArrayList arrayList;
         int size;
@@ -12220,7 +12220,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
         List list2;
         Collection collectionValues2;
         Collection collectionValues3;
-        ?? HasNext;
+//         ?? HasNext;
         Collection collectionValues4;
         try {
             try {
@@ -12229,11 +12229,11 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                     list3 = iSrlW8ZYG.ADIKda;
                 }
                 Iterator it = LayerStyleManager.appendLayerStyleEffects(wrzndvw, list3, j2).iterator();
-                ?? r5 = 0;
+//                 ?? r5 = 0;
                 while (true) {
                     HasNext = it.hasNext();
                     if (HasNext == 0) {
-                        r5 = -1;
+//                         r5 = -1;
                         break;
                     }
                     Xke4AdRM xke4AdRM = (Xke4AdRM) it.next();
@@ -12246,7 +12246,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                         r5++;
                     }
                 }
-                ?? r14 = r5;
+//                 ?? r14 = r5;
                 try {
                     if (r14 >= 0) {
                         qcMlACWN qcmlacwn = this;
@@ -12281,7 +12281,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                 if (map6 != null && (collectionValues4 = map6.values()) != null) {
                                     Iterator it2 = collectionValues4.iterator();
                                     while (it2.hasNext()) {
-                                        r5.kYyJL6z().pCMOplmOO((Ua1erJ78) it2.next());
+//                                         r5.kYyJL6z().pCMOplmOO((Ua1erJ78) it2.next());
                                     }
                                 }
                             }
@@ -12291,7 +12291,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                     e = e;
                     r2 = r5;
                     r4 = HasNext;
-                    r2.y5Wb1RRUB(wrzndvw.f6rOkeW, "render failure: " + e.getMessage());
+//                     r2.y5Wb1RRUB(wrzndvw.f6rOkeW, "render failure: " + e.getMessage());
                     r2.wZgCypW.jFnKp(wrzndvw, "model intersection target");
                     if (!r2.wZgCypW.wG8XtF && !r2.ezDzCv6.ABtCvv) {
                         xuhRWx0Hg xuhrwx0hg = r2.ezDzCv6;
@@ -12318,7 +12318,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                         if (map7 != null && (collectionValues3 = map7.values()) != null) {
                                             Iterator it3 = collectionValues3.iterator();
                                             while (it3.hasNext()) {
-                                                r2.kYyJL6z().pCMOplmOO((Ua1erJ78) it3.next());
+//                                                 r2.kYyJL6z().pCMOplmOO((Ua1erJ78) it3.next());
                                             }
                                         }
                                     }
@@ -12334,7 +12334,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                     e = e2;
                     r1 = r5;
                     r3 = HasNext;
-                    r1.y5Wb1RRUB(wrzndvw.f6rOkeW, "render memory failure");
+//                     r1.y5Wb1RRUB(wrzndvw.f6rOkeW, "render memory failure");
                     r1.wZgCypW.jFnKp(wrzndvw, "model intersection memory");
                     if (!r1.wZgCypW.wG8XtF && !r1.ezDzCv6.ABtCvv) {
                         xuhRWx0Hg xuhrwx0hg2 = r1.ezDzCv6;
@@ -12361,7 +12361,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                         if (map8 != null && (collectionValues2 = map8.values()) != null) {
                                             Iterator it4 = collectionValues2.iterator();
                                             while (it4.hasNext()) {
-                                                r1.kYyJL6z().pCMOplmOO((Ua1erJ78) it4.next());
+//                                                 r1.kYyJL6z().pCMOplmOO((Ua1erJ78) it4.next());
                                             }
                                         }
                                     }
@@ -12668,14 +12668,14 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
     }
 
     public final void DeqBrqJkz() {
-        ?? r2;
+//         ?? r2;
         int i;
         int i2;
         bc9lbTAx bc9lbtax = this.tGbU5au;
         if (bc9lbtax != null) {
             bc9lbtax.ezDzCv6();
         }
-        ?? r1 = 0;
+//         ?? r1 = 0;
         this.tGbU5au = null;
         this.JDp16.LjzdkTaiR();
         this.ETXmI.getClass();
@@ -12688,7 +12688,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
             pquFic3D.ezDzCv6();
         }
         this.w1oFEcp8 = null;
-        ?? r3 = 0;
+//         ?? r3 = 0;
         udFZ2CUi(false);
         DoSOwRon doSOwRon = this.EdgpIq;
         if (doSOwRon != null) {
@@ -12707,8 +12707,8 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
             if (wd8jh == null) {
                 break;
             }
-            ?? r25 = r3;
-            ?? r4 = r1;
+//             ?? r25 = r3;
+//             ?? r4 = r1;
             rj2oTU(wd8jh, wd8jh.ADIKda == this.qKXwb9 ? true : r25 == true ? 1 : 0);
             r3 = r25 == true ? 1 : 0;
             r1 = r4;
@@ -12983,7 +12983,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                     GLES20.glDeleteProgram(i22);
                 }
             }
-            r2 = 0;
+//             r2 = 0;
             sjskmubh.ul9uLJUM = null;
             sjskmubh.l844Z = null;
             sjskmubh.UgSSdblux = null;
@@ -13005,7 +13005,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
             i = 0;
             sjskmubh.ezDzCv6 = false;
         } else {
-            ?? r26 = r3;
+//             ?? r26 = r3;
             r2 = r1;
             i = r26 == true ? 1 : 0;
         }
@@ -13234,7 +13234,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
         long j7;
         long j8;
         boolean z5;
-        ?? r3;
+//         ?? r3;
         ohuv88Ti ohuv88ti;
         boolean z6;
         wd8jH wd8jh2;
@@ -13578,7 +13578,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                                                                         yh9SB1.lfEweIeJ++;
                                                                                         yh9SB1.j8bBm6Bc += xfipftt.ADIKda;
                                                                                         this.wZgCypW.Nz1TwXGk = (SystemClock.uptimeMillis() - jUptimeMillis) + yh9SB1.Nz1TwXGk;
-                                                                                        r3 = 0;
+//                                                                                         r3 = 0;
                                                                                     } catch (Throwable th2) {
                                                                                         th = th2;
                                                                                         z4 = z6;
@@ -14603,14 +14603,14 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
         z47OdpLL4 z47odpll4;
         int i;
         char c2;
-        ?? r12 = 1;
-        r12 = 1;
-        r12 = 1;
-        ?? r13 = new int[1];
+//         ?? r12 = 1;
+//         r12 = 1;
+//         r12 = 1;
+//         ?? r13 = new int[1];
         this.ETXmI.getClass();
         JSgGb7 jSgGb7 = null;
         GLES20.glGetIntegerv(36006, r13, 0);
-        ?? r15 = new int[4];
+//         ?? r15 = new int[4];
         this.ETXmI.getClass();
         GLES20.glGetIntegerv(2978, r15, 0);
         this.ETXmI.getClass();
@@ -14639,10 +14639,10 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                 jSgGb7.ezDzCv6.l844Z = qzuxm6b2;
                                 iAknp.ul9uLJUM(this.ETXmI, r13[jSgGb7]);
                                 iAknp iaknp = this.ETXmI;
-                                ?? r3 = r15[0];
-                                ?? r4 = r15[c];
-                                ?? r5 = r15[2];
-                                ?? r6 = r15[3];
+//                                 ?? r3 = r15[0];
+//                                 ?? r4 = r15[c];
+//                                 ?? r5 = r15[2];
+//                                 ?? r6 = r15[3];
                                 iaknp.getClass();
                                 GLES20.glViewport(r3, r4, r5, r6);
                                 if (zGlIsEnabled) {
@@ -14709,10 +14709,10 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                 jSgGb7.ezDzCv6.l844Z = qzuxm6b2;
                                 iAknp.ul9uLJUM(this.ETXmI, r13[jSgGb7]);
                                 iAknp iaknp2 = this.ETXmI;
-                                ?? r7 = r15[0];
-                                ?? r8 = r15[c];
-                                ?? r9 = r15[2];
-                                ?? r10 = r15[3];
+//                                 ?? r7 = r15[0];
+//                                 ?? r8 = r15[c];
+//                                 ?? r9 = r15[2];
+//                                 ?? r10 = r15[3];
                                 iaknp2.getClass();
                                 GLES20.glViewport(r7, r8, r9, r10);
                                 if (zGlIsEnabled) {
@@ -14757,10 +14757,10 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                 th = th8;
                 iAknp.ul9uLJUM(this.ETXmI, r13[0]);
                 iAknp iaknp3 = this.ETXmI;
-                ?? r11 = r15[0];
-                ?? r14 = r15[1];
-                ?? r16 = r15[2];
-                ?? r17 = r15[3];
+//                 ?? r11 = r15[0];
+//                 ?? r14 = r15[1];
+//                 ?? r16 = r15[2];
+//                 ?? r17 = r15[3];
                 iaknp3.getClass();
                 GLES20.glViewport(r11, r14, r16, r17);
                 if (zGlIsEnabled) {
@@ -15102,11 +15102,11 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //         /*
             r7 = this;
             pbcfT r0 = r10.AAWjF6fH
-            r0.getClass()
+//             r0.getClass()
             r8.K9OlLG = r0
             pbcfT r0 = r10.AAWjF6fH
             pbcfT r1 = core.pbcfT.NONE
-            r2 = 0
+//             r2 = 0
 //             if (r0 != r1) goto L1f
             boolean r3 = r8.qLct9R1Ik
 //             if (r3 != 0) goto L1f
@@ -15114,24 +15114,24 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //             if (r3 == 0) goto L1f
             sjskmuBh r4 = r7.lfEweIeJ
 //             if (r4 == 0) goto L1d
-            r4.v1apS(r3)
-        L1d:
+//             r4.v1apS(r3)
+//         L1d:
             r8.VqSO4Lt = r2
-        L1f:
-            r3 = -9223372036854775808
+//         L1f:
+//             r3 = -9223372036854775808
 //             if (r0 != r1) goto L27
             boolean r0 = r8.qLct9R1Ik
 //             if (r0 == 0) goto L2d
-        L27:
+//         L27:
             boolean r0 = r7.rGxYDgGQl()
 //             if (r0 != 0) goto L30
-        L2d:
+//         L2d:
             r8.rj2oTU = r3
-            return r13
-        L30:
+//             return r13
+//         L30:
             long r0 = r8.rj2oTU
             int r5 = (r0 > r3 ? 1 : (r0 == r3 ? 0 : -1))
-            r6 = 1
+//             r6 = 1
 //             if (r5 == 0) goto L5a
             int r0 = (r0 > r13 ? 1 : (r0 == r13 ? 0 : -1))
 //             if (r0 != 0) goto L58
@@ -15141,33 +15141,33 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
             boolean r7 = r7.f6rOkeW(r9)
 //             if (r7 != r6) goto L4a
             r8.rj2oTU = r3
-            return r13
-        L4a:
+//             return r13
+//         L4a:
             long r9 = r8.yzolvGg
             long r11 = r8.rGxYDgGQl
             int r7 = (r9 > r11 ? 1 : (r9 == r11 ? 0 : -1))
 //             if (r7 != 0) goto L57
             r8.rj2oTU = r3
             r8.O6GpiiET = r13
-            return r13
-        L57:
-            return r11
-        L58:
+//             return r13
+//         L57:
+//             return r11
+//         L58:
             r8.rj2oTU = r3
-        L5a:
+//         L5a:
             long r0 = r8.O6GpiiET
             int r0 = (r0 > r13 ? 1 : (r0 == r13 ? 0 : -1))
 //             if (r0 == 0) goto L91
             boolean r0 = ICM9sxe(r8, r13)
 //             if (r0 != 0) goto L67
 //             goto L91
-        L67:
+//         L67:
             dQ28VL r7 = r7.O6GpiiET(r8, r9, r10, r11, r13)
             boolean r9 = r7 instanceof core.MTNPpkg
 //             if (r9 == 0) goto L72
-            r2 = r7
+//             r2 = r7
             MTNPpkg r2 = (core.MTNPpkg) r2
-        L72:
+//         L72:
 //             if (r2 == 0) goto L81
             long r9 = r2.f6rOkeW
             Uj9Bsd r7 = r8.VqSO4Lt
@@ -15175,18 +15175,18 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
             boolean r7 = r7.f6rOkeW(r9)
 //             if (r7 != r6) goto L8c
 //             goto L91
-        L81:
+//         L81:
             long r9 = M2b6zB(r8)
-            r11 = 0
+//             r11 = 0
             int r7 = (r9 > r11 ? 1 : (r9 == r11 ? 0 : -1))
 //             if (r7 >= 0) goto L8c
 //             goto L91
-        L8c:
+//         L8c:
             r8.rj2oTU = r13
             r8.rGxYDgGQl = r9
-            return r9
-        L91:
-            return r13
+//             return r9
+//         L91:
+//             return r13
 //         */
         throw new UnsupportedOperationException("Not implemented: core.qcMlACWN.UgSSdblux(wd8jH, wrznDVW, FLGIkr, long, long):long");
     }
@@ -15721,22 +15721,22 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
 //      */
     public final Ua1erJ78 f6rOkeW(wrznDVW wrzndvw, jled6n jled6nVar, float[] fArr, long j, Map map, Map map2, Map map3, J5JQN j5jqn, List list, ArrayList arrayList) throws Throwable {
-        ?? r1;
+//         ?? r1;
         gUo9vfan guo9vfan;
         boolean z;
-        ?? r2;
-        ?? r3;
-        ?? r4;
-        ?? r5;
+//         ?? r2;
+//         ?? r3;
+//         ?? r4;
+//         ?? r5;
         boolean z2;
         qcMlACWN qcmlacwn = this;
         J5JQN j5jqn2 = j5jqn;
         iSrlW8ZYG isrlw8zyg = iSrlW8ZYG.ADIKda;
-        ?? F6rOkeW = qcmlacwn.kYyJL6z().f6rOkeW(j5jqn2.f6rOkeW, j5jqn2.whjgU);
+//         ?? F6rOkeW = qcmlacwn.kYyJL6z().f6rOkeW(j5jqn2.f6rOkeW, j5jqn2.whjgU);
         try {
             F6rOkeW.f6rOkeW(new ADtrlR9(26), true);
             int i = 0;
-            ?? r6 = qcmlacwn;
+//             ?? r6 = qcmlacwn;
             F6rOkeW = F6rOkeW;
             for (Object obj : list) {
                 int i2 = i + 1;
@@ -15760,7 +15760,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                 ixiNe ixine = mmdAG0h6.ul9uLJUM;
                 xuhRWx0Hg xuhrwx0hg = r6.ezDzCv6;
                 if (ixine == null || ixine.equals(xuhrwx0hg.whjgU)) {
-                    ?? r7 = F6rOkeW;
+//                     ?? r7 = F6rOkeW;
                     wrznDVW wrzndvw3 = wrzndvw2;
                     List list2 = (List) map3.get(wrzndvw.f6rOkeW);
                     if (list2 == null) {
@@ -15818,15 +15818,15 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                         try {
                                             DoSOwRon doSOwRon = r1.K9OlLG.UgSSdblux;
                                             if (doSOwRon == null) {
-                                                r1.kYyJL6z().pCMOplmOO(ua1erJ78F6rOkeW);
+//                                                 r1.kYyJL6z().pCMOplmOO(ua1erJ78F6rOkeW);
                                             } else {
                                                 z = true;
                                                 ua1erJ78F6rOkeW.f6rOkeW(new Liogb(5, (Object) r1, doSOwRon, lPY1tlpdNccOKIk2y), true);
-                                                r1.OR3ZV9Ue(ua1erJ78F6rOkeW);
+//                                                 r1.OR3ZV9Ue(ua1erJ78F6rOkeW);
                                                 S7kOENk s7kOENk = new S7kOENk((qcMlACWN) r1, doSOwRon, ua1erJ78NccOKIk2y, list, ua1erJ78F6rOkeW);
                                                 r2 = r7;
                                                 try {
-                                                    r2.f6rOkeW(s7kOENk, false);
+//                                                     r2.f6rOkeW(s7kOENk, false);
                                                     kYyJL6z().pCMOplmOO(ua1erJ78F6rOkeW);
                                                 } catch (Throwable th) {
                                                     th = th;
@@ -15875,8 +15875,8 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                         if (list5 == null) {
                             list5 = isrlw8zyg;
                         }
-                        ?? r23 = F6rOkeW;
-                        ?? ICM9sxe = wrzndvw2;
+//                         ?? r23 = F6rOkeW;
+//                         ?? ICM9sxe = wrzndvw2;
                         try {
                             Ua1erJ78 ua1erJ78NccOKIk2y2 = r6.nccOKIk2y(ICM9sxe, jled6nVar, fArr, jLongValue, j, mmdAG0h6, map, map2, BVWVeKmIb.tDwmhV29(list5, size2), j5jqn2);
                             lfMxK lfmxkLfEweIeJ2 = r6.lfEweIeJ(ICM9sxe, jLongValue);
@@ -15918,10 +15918,10 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                     }
                                     ICM9sxe = vg0.ICM9sxe(h2ruVWhjgU2, m9fuur4, r5.HFMOOd6dn, r5.pCMOplmOO);
                                     r5 = r6.ETXmI;
-                                    r5.getClass();
+//                                     r5.getClass();
                                     try {
                                         try {
-                                            ?? RDKpR1 = r6.rDKpR1();
+//                                             ?? RDKpR1 = r6.rDKpR1();
                                             j5jqn2 = j5jqn;
                                             r5 = j5jqn2.ezDzCv6;
                                             LPY1tlpd lPY1tlpdNccOKIk2y2 = RDKpR1.nccOKIk2y(dPBdyMuJDp17, r5, j5jqn2.ul9uLJUM, bC2Y2x2, r6.AAWjF6fH, r6.wZgCypW.wG8XtF || r6.ezDzCv6.ABtCvv || r6.ezDzCv6.s58UT5AXy, jled6nVarLjzdkTaiR2, wMIEmhTEE.jdqpC(mmdAG0h6.ul9uLJUM, r6.ezDzCv6.f6rOkeW.whjgU), new float[]{ICM9sxe.f6rOkeW, ICM9sxe.whjgU, ICM9sxe.ezDzCv6});
@@ -15933,15 +15933,15 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                                     try {
                                                         DoSOwRon doSOwRon2 = r6.K9OlLG.UgSSdblux;
                                                         if (doSOwRon2 == null) {
-                                                            r6.kYyJL6z().pCMOplmOO(ua1erJ78F6rOkeW2);
+//                                                             r6.kYyJL6z().pCMOplmOO(ua1erJ78F6rOkeW2);
                                                         } else {
                                                             ua1erJ78F6rOkeW2.f6rOkeW(new Liogb(5, (Object) r6, doSOwRon2, lPY1tlpdNccOKIk2y2), true);
-                                                            r6.OR3ZV9Ue(ua1erJ78F6rOkeW2);
+//                                                             r6.OR3ZV9Ue(ua1erJ78F6rOkeW2);
                                                             z2 = false;
                                                             S7kOENk s7kOENk2 = new S7kOENk((qcMlACWN) r6, doSOwRon2, ua1erJ78NccOKIk2y2, list, ua1erJ78F6rOkeW2);
-                                                            ?? r8 = r23;
+//                                                             ?? r8 = r23;
                                                             try {
-                                                                r8.f6rOkeW(s7kOENk2, false);
+//                                                                 r8.f6rOkeW(s7kOENk2, false);
                                                                 try {
                                                                     kYyJL6z().pCMOplmOO(ua1erJ78F6rOkeW2);
                                                                     r1 = r8;
@@ -15949,7 +15949,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                                                     th = th7;
                                                                     r3 = xuhrwx0hg;
                                                                     r4 = ixine2;
-                                                                    r3.qLct9R1Ik(r4);
+//                                                                     r3.qLct9R1Ik(r4);
                                                                     throw th;
                                                                 }
                                                             } catch (Throwable th8) {
@@ -15980,7 +15980,7 @@ public final class qcMlACWN implements GLSurfaceView.Renderer {
                                         th = th12;
                                         r3 = ICM9sxe;
                                         r4 = r5;
-                                        r3.qLct9R1Ik(r4);
+//                                         r3.qLct9R1Ik(r4);
                                         throw th;
                                     }
                                 } catch (Throwable th13) {

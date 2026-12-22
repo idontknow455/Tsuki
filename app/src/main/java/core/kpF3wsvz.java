@@ -552,7 +552,7 @@ public abstract class kpF3wsvz {
                     Object next;
                     un0 un0Var;
                     long j5;
-                    ?? r13;
+//                     ?? r13;
                     boolean z5;
                     jAL4kp1Rj jal4kp1rj2;
                     Map map4;
@@ -2105,7 +2105,7 @@ public abstract class kpF3wsvz {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2126,7 +2126,7 @@ public abstract class kpF3wsvz {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2137,7 +2137,7 @@ public abstract class kpF3wsvz {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2148,7 +2148,7 @@ public abstract class kpF3wsvz {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2159,7 +2159,7 @@ public abstract class kpF3wsvz {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2170,7 +2170,7 @@ public abstract class kpF3wsvz {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2180,7 +2180,7 @@ public abstract class kpF3wsvz {
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.applyWithWiderIgnSame(TypeUpdate.java:73)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setImmutableType(TypeInferenceVisitor.java:111)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$0(TypeInferenceVisitor.java:102)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:102)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2328,7 +2328,7 @@ public abstract class kpF3wsvz {
             d2 = 0.0d;
         }
         List listPKfbhz1 = BVWVeKmIb.pKfbhz1(p54LN8d.rinpGNjq6(0, i), new JlxCVgW(dArrCopyOf, i));
-        ?? r6 = new double[i];
+//         ?? r6 = new double[i];
         for (int i25 = 0; i25 < i; i25++) {
             r6[i25] = dArrCopyOf[((Number) listPKfbhz1.get(i25)).intValue() + (((Number) listPKfbhz1.get(i25)).intValue() * i)];
         }
@@ -2469,7 +2469,7 @@ public abstract class kpF3wsvz {
     public static final bI7TBFTZ oi1me3gJ(String str, boolean z) {
         Integer numWDcZsq;
         Integer numWDcZsq2;
-        ?? RDKpR1;
+//         ?? RDKpR1;
         Number numberRDKpR1;
         Number numberValueOf;
         Integer numWDcZsq3;
@@ -2481,8 +2481,8 @@ public abstract class kpF3wsvz {
         Integer numValueOf2;
         Number numberValueOf2;
         Integer num2;
-        ?? r10;
-        ?? r12;
+//         ?? r10;
+//         ?? r12;
         Integer num3;
         long jLongValue;
         int trackCount;
@@ -2600,18 +2600,18 @@ public abstract class kpF3wsvz {
                                     num2 = null;
                                 }
                                 if (RDKpR1 != 0) {
-                                    r10 = 0;
+//                                     r10 = 0;
                                 } else {
-                                    r10 = 0;
+//                                     r10 = 0;
                                 }
                                 if (numberRDKpR1 != null) {
                                     jLongValue = numberRDKpR1.longValue();
                                     r12 = numberRDKpR1;
                                     if (jLongValue <= r0) {
-                                        r12 = 0;
+//                                         r12 = 0;
                                     }
                                 } else {
-                                    r12 = 0;
+//                                     r12 = 0;
                                 }
                                 if (numValueOf != null) {
                                     numValueOf = null;
@@ -2690,18 +2690,18 @@ public abstract class kpF3wsvz {
                                         num2 = null;
                                     }
                                     if (RDKpR1 != 0) {
-                                        r10 = 0;
+//                                         r10 = 0;
                                     } else {
-                                        r10 = 0;
+//                                         r10 = 0;
                                     }
                                     if (numberRDKpR1 != null) {
                                         jLongValue = numberRDKpR1.longValue();
                                         r12 = numberRDKpR1;
                                         if (jLongValue <= r0) {
-                                            r12 = 0;
+//                                             r12 = 0;
                                         }
                                     } else {
-                                        r12 = 0;
+//                                         r12 = 0;
                                     }
                                     if (numValueOf != null) {
                                         numValueOf = null;
@@ -2779,18 +2779,18 @@ public abstract class kpF3wsvz {
                                             num2 = null;
                                         }
                                         if (RDKpR1 != 0) {
-                                            r10 = 0;
+//                                             r10 = 0;
                                         } else {
-                                            r10 = 0;
+//                                             r10 = 0;
                                         }
                                         if (numberRDKpR1 != null) {
                                             jLongValue = numberRDKpR1.longValue();
                                             r12 = numberRDKpR1;
                                             if (jLongValue <= r0) {
-                                                r12 = 0;
+//                                                 r12 = 0;
                                             }
                                         } else {
-                                            r12 = 0;
+//                                             r12 = 0;
                                         }
                                         if (numValueOf != null) {
                                             numValueOf = null;
@@ -2867,18 +2867,18 @@ public abstract class kpF3wsvz {
                                                 num2 = null;
                                             }
                                             if (RDKpR1 != 0) {
-                                                r10 = 0;
+//                                                 r10 = 0;
                                             } else {
-                                                r10 = 0;
+//                                                 r10 = 0;
                                             }
                                             if (numberRDKpR1 != null) {
                                                 jLongValue = numberRDKpR1.longValue();
                                                 r12 = numberRDKpR1;
                                                 if (jLongValue <= r0) {
-                                                    r12 = 0;
+//                                                     r12 = 0;
                                                 }
                                             } else {
-                                                r12 = 0;
+//                                                 r12 = 0;
                                             }
                                             if (numValueOf != null) {
                                                 numValueOf = null;
@@ -2962,18 +2962,18 @@ public abstract class kpF3wsvz {
                                                     num2 = null;
                                                 }
                                                 if (RDKpR1 != 0) {
-                                                    r10 = 0;
+//                                                     r10 = 0;
                                                 } else {
-                                                    r10 = 0;
+//                                                     r10 = 0;
                                                 }
                                                 if (numberRDKpR1 != null) {
                                                     jLongValue = numberRDKpR1.longValue();
                                                     r12 = numberRDKpR1;
                                                     if (jLongValue <= r0) {
-                                                        r12 = 0;
+//                                                         r12 = 0;
                                                     }
                                                 } else {
-                                                    r12 = 0;
+//                                                     r12 = 0;
                                                 }
                                                 if (numValueOf != null) {
                                                     numValueOf = null;
@@ -3064,18 +3064,18 @@ public abstract class kpF3wsvz {
                                             num2 = null;
                                         }
                                         if (RDKpR1 != 0) {
-                                            r10 = 0;
+//                                             r10 = 0;
                                         } else {
-                                            r10 = 0;
+//                                             r10 = 0;
                                         }
                                         if (numberRDKpR1 != null) {
                                             jLongValue = numberRDKpR1.longValue();
                                             r12 = numberRDKpR1;
                                             if (jLongValue <= r0) {
-                                                r12 = 0;
+//                                                 r12 = 0;
                                             }
                                         } else {
-                                            r12 = 0;
+//                                             r12 = 0;
                                         }
                                         if (numValueOf != null) {
                                             numValueOf = null;
@@ -3143,18 +3143,18 @@ public abstract class kpF3wsvz {
                                         num2 = null;
                                     }
                                     if (RDKpR1 != 0) {
-                                        r10 = 0;
+//                                         r10 = 0;
                                     } else {
-                                        r10 = 0;
+//                                         r10 = 0;
                                     }
                                     if (numberRDKpR1 != null) {
                                         jLongValue = numberRDKpR1.longValue();
                                         r12 = numberRDKpR1;
                                         if (jLongValue <= r0) {
-                                            r12 = 0;
+//                                             r12 = 0;
                                         }
                                     } else {
-                                        r12 = 0;
+//                                         r12 = 0;
                                     }
                                     if (numValueOf != null) {
                                         numValueOf = null;
@@ -3223,18 +3223,18 @@ public abstract class kpF3wsvz {
                                     num2 = null;
                                 }
                                 if (RDKpR1 != 0) {
-                                    r10 = 0;
+//                                     r10 = 0;
                                 } else {
-                                    r10 = 0;
+//                                     r10 = 0;
                                 }
                                 if (numberRDKpR1 != null) {
                                     jLongValue = numberRDKpR1.longValue();
                                     r12 = numberRDKpR1;
                                     if (jLongValue <= r0) {
-                                        r12 = 0;
+//                                         r12 = 0;
                                     }
                                 } else {
-                                    r12 = 0;
+//                                     r12 = 0;
                                 }
                                 if (numValueOf != null) {
                                     numValueOf = null;
@@ -3304,18 +3304,18 @@ public abstract class kpF3wsvz {
                                 num2 = null;
                             }
                             if (RDKpR1 != 0) {
-                                r10 = 0;
+//                                 r10 = 0;
                             } else {
-                                r10 = 0;
+//                                 r10 = 0;
                             }
                             if (numberRDKpR1 != null) {
                                 jLongValue = numberRDKpR1.longValue();
                                 r12 = numberRDKpR1;
                                 if (jLongValue <= r0) {
-                                    r12 = 0;
+//                                     r12 = 0;
                                 }
                             } else {
-                                r12 = 0;
+//                                 r12 = 0;
                             }
                             if (numValueOf != null) {
                                 numValueOf = null;
@@ -3440,7 +3440,7 @@ public abstract class kpF3wsvz {
             num2 = numWDcZsq2;
         }
         if (RDKpR1 != 0 || RDKpR1.longValue() <= 0) {
-            r10 = 0;
+//             r10 = 0;
         } else {
             r10 = RDKpR1;
         }
@@ -3448,10 +3448,10 @@ public abstract class kpF3wsvz {
             jLongValue = numberRDKpR1.longValue();
             r12 = numberRDKpR1;
             if (jLongValue <= r0) {
-                r12 = 0;
+//                 r12 = 0;
             }
         } else {
-            r12 = 0;
+//             r12 = 0;
         }
         if (numValueOf != null || numValueOf.intValue() <= 0) {
             numValueOf = null;

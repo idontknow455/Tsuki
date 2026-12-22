@@ -574,14 +574,14 @@ public abstract class z42 implements fy1 {
 
     public void j8bBm6Bc(long j, long j2) {
         boolean z;
-        ?? r5;
+//         ?? r5;
         boolean z2;
-        ?? r2;
+//         ?? r2;
         t42 t42VarYjE2wtb2;
         int i;
         StackTraceElement[] stackTrace;
         ax1 ax1Var;
-        ?? r3;
+//         ?? r3;
         boolean z3;
         ax1 ax1Var2;
         int iWZgCypW;
@@ -593,13 +593,13 @@ public abstract class z42 implements fy1 {
         long j4;
         boolean z4;
         boolean z5;
-        ?? r6;
-        ?? r4;
+//         ?? r6;
+//         ?? r4;
         int i3;
         xs1 xs1Var;
         boolean z6;
-        ?? r7;
-        ?? r0;
+//         ?? r7;
+//         ?? r0;
         long j5;
         int iRDKpR1;
         long j6;
@@ -607,7 +607,7 @@ public abstract class z42 implements fy1 {
         ByteBuffer byteBuffer;
         long j7;
         boolean z7;
-        ?? r28;
+//         ?? r28;
         xs1 xs1Var2;
         boolean z8;
         boolean z9;
@@ -625,10 +625,10 @@ public abstract class z42 implements fy1 {
                     rinpGNjq6();
                     return;
                 }
-                r5 = 2;
+//                 r5 = 2;
                 int i7 = 2;
-                ?? r8 = 2;
-                ?? r9 = 2;
+//                 ?? r8 = 2;
+//                 ?? r9 = 2;
                 if (this.HyZdy == null && !O6GpiiET(2)) {
                     return;
                 }
@@ -640,7 +640,7 @@ public abstract class z42 implements fy1 {
                 byte b = -5;
                 int i8 = 4;
                 xs1 xs1Var3 = this.rDKpR1;
-                ?? r13 = 0;
+//                 ?? r13 = 0;
                 try {
                     try {
                         try {
@@ -663,13 +663,13 @@ public abstract class z42 implements fy1 {
                                                             boolean zEzDzCv6 = p42Var.ezDzCv6(i8);
                                                             i42 i42Var3 = this.DeqBrqJkz;
                                                             if (i42Var3 == null) {
-                                                                throw r13;
+//                                                                 throw r13;
                                                             }
                                                             ax1Var = ax1Var3;
                                                             if (QsFrG(j, j2, null, byteBuffer3, i9, 0, iPCMOplmOO, j9, zICM9sxe, zEzDzCv6, i42Var3)) {
                                                                 nATouEU(p42Var.pCMOplmOO);
                                                                 p42Var.f6rOkeW();
-                                                                r3 = 0;
+//                                                                 r3 = 0;
                                                             } else {
                                                                 z12 = true;
                                                             }
@@ -739,7 +739,7 @@ public abstract class z42 implements fy1 {
                                                                                 if (!this.qKXwb9) {
                                                                                     i42Var2 = this.HyZdy;
                                                                                     if (i42Var2 != null) {
-                                                                                        throw r3;
+//                                                                                         throw r3;
                                                                                     }
                                                                                     this.DeqBrqJkz = i42Var2;
                                                                                     if (!Objects.equals(i42Var2.wZgCypW, "audio/opus")) {
@@ -771,7 +771,7 @@ public abstract class z42 implements fy1 {
                                                                             if (!this.qKXwb9) {
                                                                                 i42Var2 = this.HyZdy;
                                                                                 if (i42Var2 != null) {
-                                                                                    throw r3;
+//                                                                                     throw r3;
                                                                                 }
                                                                                 this.DeqBrqJkz = i42Var2;
                                                                                 if (!Objects.equals(i42Var2.wZgCypW, "audio/opus")) {
@@ -860,7 +860,7 @@ public abstract class z42 implements fy1 {
                                                                             if (!this.qKXwb9) {
                                                                                 i42Var2 = this.HyZdy;
                                                                                 if (i42Var2 != null) {
-                                                                                    throw r3;
+//                                                                                     throw r3;
                                                                                 }
                                                                                 this.DeqBrqJkz = i42Var2;
                                                                                 if (!Objects.equals(i42Var2.wZgCypW, "audio/opus") && !this.DeqBrqJkz.qLct9R1Ik.isEmpty()) {
@@ -906,7 +906,7 @@ public abstract class z42 implements fy1 {
                                                                         if (!this.qKXwb9) {
                                                                             i42Var2 = this.HyZdy;
                                                                             if (i42Var2 != null) {
-                                                                                throw r3;
+//                                                                                 throw r3;
                                                                             }
                                                                             this.DeqBrqJkz = i42Var2;
                                                                             if (!Objects.equals(i42Var2.wZgCypW, "audio/opus")) {
@@ -997,7 +997,7 @@ public abstract class z42 implements fy1 {
                                     } else {
                                         int i11 = 4;
                                         xs1 xs1Var5 = xs1Var3;
-                                        ?? r10 = 0;
+//                                         ?? r10 = 0;
                                         boolean z15 = false;
                                         try {
                                             if (this.EdgpIq != null) {
@@ -1010,7 +1010,7 @@ public abstract class z42 implements fy1 {
                                                     while (true) {
                                                         r42 r42Var = this.EdgpIq;
                                                         if (r42Var == null) {
-                                                            throw r10;
+//                                                             throw r10;
                                                         }
                                                         boolean z16 = this.WfEYtijf >= 0 ? z12 : z15;
                                                         j4 = this.NypfFTf;
@@ -1026,7 +1026,7 @@ public abstract class z42 implements fy1 {
                                                                         try {
                                                                             int iETXmI = r42Var.ETXmI(bufferInfo);
                                                                             if (iETXmI >= 0) {
-                                                                                ?? r29 = r10;
+//                                                                                 ?? r29 = r10;
                                                                                 z4 = z12;
                                                                                 try {
                                                                                     try {
@@ -1040,7 +1040,7 @@ public abstract class z42 implements fy1 {
                                                                                             } catch (IllegalStateException e4) {
                                                                                                 e = e4;
                                                                                                 z = z4;
-                                                                                                r9 = 0;
+//                                                                                                 r9 = 0;
                                                                                                 z2 = e instanceof MediaCodec.CodecException;
                                                                                                 if (!z2) {
                                                                                                     stackTrace = e.getStackTrace();
@@ -1086,7 +1086,7 @@ public abstract class z42 implements fy1 {
                                                                                         i42 i42Var5 = this.DeqBrqJkz;
                                                                                         if (i42Var5 == null) {
                                                                                             z5 = false;
-                                                                                            throw r29;
+//                                                                                             throw r29;
                                                                                         }
                                                                                         nRQYckxJL(i42Var5, this.A05T2PMh);
                                                                                         z5 = false;
@@ -1170,7 +1170,7 @@ public abstract class z42 implements fy1 {
                                                                                 this.vMWSEP5G = z12;
                                                                                 r42 r42Var2 = this.EdgpIq;
                                                                                 if (r42Var2 == null) {
-                                                                                    throw r10;
+//                                                                                     throw r10;
                                                                                 }
                                                                                 MediaFormat mediaFormatL844Z = r42Var2.l844Z();
                                                                                 if (Build.VERSION.SDK_INT >= 29 && !s51Var.isEmpty()) {
@@ -1265,7 +1265,7 @@ public abstract class z42 implements fy1 {
                                                                 }
                                                                 i42 i42Var6 = this.DeqBrqJkz;
                                                                 if (i42Var6 == null) {
-                                                                    throw r28;
+//                                                                     throw r28;
                                                                 }
                                                                 j4 = j4;
                                                                 ax1Var4 = ax1Var4;
@@ -1273,7 +1273,7 @@ public abstract class z42 implements fy1 {
                                                                 boolean z17 = z10;
                                                                 if (!QsFrG(j, j2, r42Var, byteBuffer2, i5, i6, 1, j8, z9, z17, i42Var6)) {
                                                                     i3 = -1;
-                                                                    r4 = 0;
+//                                                                     r4 = 0;
                                                                     i11 = 4;
                                                                     break;
                                                                 }
@@ -1286,8 +1286,8 @@ public abstract class z42 implements fy1 {
                                                                 }
                                                                 i3 = -1;
                                                                 this.WfEYtijf = -1;
-                                                                r4 = 0;
-                                                                r4 = 0;
+//                                                                 r4 = 0;
+//                                                                 r4 = 0;
                                                                 this.nATouEU = null;
                                                                 if (z18) {
                                                                     krCyMP();
@@ -1381,7 +1381,7 @@ public abstract class z42 implements fy1 {
                                                         y42 y42VarBZnQgG = bZnQgG();
                                                         u62 u62VarY5Wb1RRUB = y5Wb1RRUB();
                                                         if (u62VarY5Wb1RRUB == null) {
-                                                            throw r4;
+//                                                             throw r4;
                                                         }
                                                         y42VarBZnQgG.f6rOkeW(u62VarY5Wb1RRUB.l844Z());
                                                         r42 r42Var3 = this.EdgpIq;
@@ -1413,7 +1413,7 @@ public abstract class z42 implements fy1 {
                                                                         try {
                                                                             i42 i42Var7 = this.ABtCvv;
                                                                             if (i42Var7 == null) {
-                                                                                throw r4;
+//                                                                                 throw r4;
                                                                             }
                                                                             if (i12 >= i42Var7.qLct9R1Ik.size()) {
                                                                                 this.IlzY9q = 2;
@@ -1422,19 +1422,19 @@ public abstract class z42 implements fy1 {
                                                                             byte[] bArr2 = (byte[]) this.ABtCvv.qLct9R1Ik.get(i12);
                                                                             ByteBuffer byteBuffer5 = xs1Var.ul9uLJUM;
                                                                             if (byteBuffer5 == null) {
-                                                                                throw r4;
+//                                                                                 throw r4;
                                                                             }
                                                                             byteBuffer5.put(bArr2);
                                                                             i12++;
                                                                         } catch (IllegalStateException e15) {
                                                                             e = e15;
-                                                                            r9 = 0;
+//                                                                             r9 = 0;
                                                                         }
                                                                     }
                                                                 }
                                                                 ByteBuffer byteBuffer6 = xs1Var.ul9uLJUM;
                                                                 if (byteBuffer6 == null) {
-                                                                    throw r4;
+//                                                                     throw r4;
                                                                 }
                                                                 int iPosition = byteBuffer6.position();
                                                                 ax1 ax1Var5 = ax1Var4;
@@ -1479,14 +1479,14 @@ public abstract class z42 implements fy1 {
                                                                                             gvdXcGa4 gvdxcga4 = y42VarBZnQgG2.ul9uLJUM;
                                                                                             i42 i42Var8 = this.HyZdy;
                                                                                             if (i42Var8 == null) {
-                                                                                                throw r4;
+//                                                                                                 throw r4;
                                                                                             }
                                                                                             gvdxcga4.wZgCypW(j14, i42Var8);
                                                                                             y42VarBZnQgG2.whjgU();
-                                                                                            r6 = 0;
+//                                                                                             r6 = 0;
                                                                                             this.qKXwb9 = false;
                                                                                         } else {
-                                                                                            r6 = 0;
+//                                                                                             r6 = 0;
                                                                                         }
                                                                                         this.K54fJgGL = Math.max(this.K54fJgGL, j14);
                                                                                         long jYzolvGg = yzolvGg();
@@ -1622,19 +1622,19 @@ public abstract class z42 implements fy1 {
                                                                                     if (j4 != -9223372036854775807L) {
                                                                                         this.wZgCypW.getClass();
                                                                                         if (SystemClock.elapsedRealtime() - jWfEYtijf < j4) {
-                                                                                            r0 = 1;
+//                                                                                             r0 = 1;
                                                                                         } else {
                                                                                             r0 = r7;
                                                                                         }
                                                                                     } else {
-                                                                                        r0 = 1;
+//                                                                                         r0 = 1;
                                                                                     }
                                                                                     if (r0 != 0) {
                                                                                         break;
                                                                                     }
                                                                                     xs1Var5 = xs1Var;
                                                                                     ax1Var4 = ax1Var5;
-                                                                                    r4 = 0;
+//                                                                                     r4 = 0;
                                                                                     i11 = 4;
                                                                                 } else {
                                                                                     xs1Var.f6rOkeW();
@@ -1643,16 +1643,16 @@ public abstract class z42 implements fy1 {
                                                                                         this.IlzY9q = 1;
                                                                                     }
                                                                                 }
-                                                                                r7 = 0;
+//                                                                                 r7 = 0;
                                                                                 if (j4 != -9223372036854775807L) {
                                                                                     this.wZgCypW.getClass();
                                                                                     if (SystemClock.elapsedRealtime() - jWfEYtijf < j4) {
-                                                                                        r0 = 1;
+//                                                                                         r0 = 1;
                                                                                     } else {
                                                                                         r0 = r7;
                                                                                     }
                                                                                 } else {
-                                                                                    r0 = 1;
+//                                                                                     r0 = 1;
                                                                                 }
                                                                                 if (r0 != 0) {
                                                                                     break;
@@ -1660,7 +1660,7 @@ public abstract class z42 implements fy1 {
                                                                                 }
                                                                                 xs1Var5 = xs1Var;
                                                                                 ax1Var4 = ax1Var5;
-                                                                                r4 = 0;
+//                                                                                 r4 = 0;
                                                                                 i11 = 4;
                                                                             } else if (vMWSEP5G()) {
                                                                                 bZnQgG().ezDzCv6((bZnQgG().UgSSdblux & 1) != 0 ? this.fOimT : this.K54fJgGL);
@@ -1679,7 +1679,7 @@ public abstract class z42 implements fy1 {
                                                                     }
                                                                 } catch (IllegalStateException e20) {
                                                                     e = e20;
-                                                                    r8 = 0;
+//                                                                     r8 = 0;
                                                                     z = true;
                                                                     r9 = r8;
                                                                 }
@@ -1726,7 +1726,7 @@ public abstract class z42 implements fy1 {
             }
         } catch (MediaCodec.CryptoException e29) {
             e = e29;
-            r5 = 0;
+//             r5 = 0;
         }
     }
 
@@ -1851,24 +1851,24 @@ public abstract class z42 implements fy1 {
             r12 = this;
             long r7 = r12.nccOKIk2y
             u62 r13 = r12.VqSO4Lt
-            r13.getClass()
+//             r13.getClass()
             int r9 = r13.l844Z()
             y42 r13 = r12.RB9Whqf
             long r0 = r13.ezDzCv6
-            r10 = -9223372036854775807(0x8000000000000001, double:-4.9E-324)
+//             r10 = -9223372036854775807(0x8000000000000001, double:-4.9E-324)
             int r13 = (r0 > r10 ? 1 : (r0 == r10 ? 0 : -1))
 //             if (r13 != 0) goto L30
             y42 r0 = new y42
-            r1 = -9223372036854775807(0x8000000000000001, double:-4.9E-324)
-            r3 = r14
-            r5 = r16
-            r0.<init>(r1, r3, r5, r7, r9)
-            r12.IlzY9q(r0)
+//             r1 = -9223372036854775807(0x8000000000000001, double:-4.9E-324)
+//             r3 = r14
+//             r5 = r16
+//             r0.<init>(r1, r3, r5, r7, r9)
+//             r12.IlzY9q(r0)
             boolean r13 = r12.DVehOvVpO
 //             if (r13 == 0) goto L63
-            r12.vm8bbaTX()
+//             r12.vm8bbaTX()
             return
-        L30:
+//         L30:
             java.util.ArrayDeque r13 = r12.IexGxNR
             boolean r0 = r13.isEmpty()
 //             if (r0 == 0) goto L64
@@ -1880,27 +1880,27 @@ public abstract class z42 implements fy1 {
 //             if (r4 == 0) goto L64
             int r0 = (r2 > r0 ? 1 : (r2 == r0 ? 0 : -1))
 //             if (r0 < 0) goto L64
-        L48:
+//         L48:
             y42 r0 = new y42
-            r1 = -9223372036854775807(0x8000000000000001, double:-4.9E-324)
-            r3 = r14
-            r5 = r16
-            r0.<init>(r1, r3, r5, r7, r9)
-            r12.IlzY9q(r0)
+//             r1 = -9223372036854775807(0x8000000000000001, double:-4.9E-324)
+//             r3 = r14
+//             r5 = r16
+//             r0.<init>(r1, r3, r5, r7, r9)
+//             r12.IlzY9q(r0)
             y42 r13 = r12.RB9Whqf
             long r0 = r13.ezDzCv6
             int r13 = (r0 > r10 ? 1 : (r0 == r10 ? 0 : -1))
 //             if (r13 == 0) goto L63
-            r12.vm8bbaTX()
-        L63:
+//             r12.vm8bbaTX()
+//         L63:
             return
-        L64:
+//         L64:
             y42 r0 = new y42
             long r1 = r12.K54fJgGL
-            r3 = r14
-            r5 = r16
-            r0.<init>(r1, r3, r5, r7, r9)
-            r13.add(r0)
+//             r3 = r14
+//             r5 = r16
+//             r0.<init>(r1, r3, r5, r7, r9)
+//             r13.add(r0)
             return
 //         */
         throw new UnsupportedOperationException("Not implemented: core.z42.rhcemTaC(i42[], long, long, w52):void");
@@ -1968,7 +1968,7 @@ public abstract class z42 implements fy1 {
         z42 z42Var;
         Exception exc;
         x42 x42Var;
-        ?? diagnosticInfo;
+//         ?? diagnosticInfo;
         x42 x42Var2;
         z42 z42Var2;
         long j;
@@ -1979,7 +1979,7 @@ public abstract class z42 implements fy1 {
         if (z42Var3.EdgpIq != null || z42Var3.OR3ZV9Ue || (i42Var = z42Var3.HyZdy) == null) {
             return;
         }
-        ?? r9 = 1;
+//         ?? r9 = 1;
         boolean z2 = true;
         if (z42Var3.vnhhF08tq == null && z42Var3.udFZ2CUi(i42Var)) {
             z42Var3.OR3ZV9Ue = false;
@@ -2263,12 +2263,12 @@ public abstract class z42 implements fy1 {
                 z42Var4.nRQYckxJL = th2;
             } catch (x42 e9) {
                 e = e9;
-                throw r9.LyrUgTu(e, i42Var, false, 4001);
+//                 throw r9.LyrUgTu(e, i42Var, false, 4001);
             }
         } catch (x42 e10) {
             e = e10;
             r9 = z42Var3;
-            throw r9.LyrUgTu(e, i42Var, false, 4001);
+//             throw r9.LyrUgTu(e, i42Var, false, 4001);
         }
     }
 

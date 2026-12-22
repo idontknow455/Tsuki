@@ -237,8 +237,8 @@ public final class FMZ0sF4cE extends qv0 {
         List list4;
         ArrayList arrayList4;
         SpannableString spannableString3;
-        ?? arrayList5;
-        ?? arrayList6;
+//         ?? arrayList5;
+//         ?? arrayList6;
         int size4;
         int i19;
         int size5;

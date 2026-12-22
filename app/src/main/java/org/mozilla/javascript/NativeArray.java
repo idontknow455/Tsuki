@@ -129,7 +129,7 @@ public class NativeArray extends IdScriptableObject implements List {
         final /* synthetic */ int val$len;
         final /* synthetic */ int val$start;
 
-        public C07562(int i, int i2) {
+        {
             this.val$start = i;
             this.val$len = i2;
             this.cursor = i;
@@ -2339,7 +2339,7 @@ public class NativeArray extends IdScriptableObject implements List {
                 final /* synthetic */ int val$len;
                 final /* synthetic */ int val$start;
 
-                public C07562(int i2, int size2) {
+                {
                     this.val$start = i2;
                     this.val$len = size2;
                     this.cursor = i2;

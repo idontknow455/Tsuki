@@ -27,7 +27,7 @@ public final class c12 extends vxl0oNhg {
     public final c12[] wZgCypW;
     public final int yzolvGg;
 
-    public c12(Context context, bbMhSW[] bbmhswArr) {
+    {
         int i;
         int i2;
         String string;
@@ -200,7 +200,7 @@ public final class c12 extends vxl0oNhg {
         fr1.Nz1TwXGk(parcel, iRDKpR1);
     }
 
-    public c12(String str, int i, int i2, boolean z, int i3, int i4, c12[] c12VarArr, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6, boolean z7, boolean z8, boolean z9, boolean z10) {
+    {
         this.ADIKda = str;
         this.AAWjF6fH = i;
         this.QVd7WzeM = i2;
@@ -223,7 +223,7 @@ public final class c12 extends vxl0oNhg {
         this("interstitial_mb", 0, 0, true, 0, 0, null, false, false, false, false, false, false, false, false, false);
     }
 
-    public c12(Context context, bbMhSW bbmhsw) {
+    {
         this(context, new bbMhSW[]{bbmhsw});
     }
 }

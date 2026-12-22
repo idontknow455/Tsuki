@@ -170,7 +170,7 @@ public final class ziZyFV {
 //         if (r8 >= 17) goto L112;
 //      */
     
-        r8 = 0;
+//         r8 = 0;
 //      */
     
 //         if (r8 >= r11.length()) goto L135;

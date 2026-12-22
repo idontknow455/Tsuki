@@ -49,7 +49,7 @@ public class NativeJavaTopPackage extends NativeJavaPackage implements Function,
             if (obj instanceof Wrapper) {
                 String name = ((Wrapper) obj).unwrap().getClass().getName();
                 int i = 0;
-                ?? r2 = this;
+//                 ?? r2 = this;
                 while (true) {
                     int iIndexOf = name.indexOf(46, i);
                     Object obj2 = r2.get(iIndexOf == -1 ? name.substring(i) : name.substring(i, iIndexOf), r2);

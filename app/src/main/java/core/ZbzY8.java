@@ -679,8 +679,8 @@ public abstract class ZbzY8 {
         float f3;
         boolean z4;
         A9wpCYS a9wpCYS3;
-        ?? r8;
-        ?? r13;
+//         ?? r8;
+//         ?? r13;
         KJ6awnFR5 kJ6awnFR6;
         oeH2scV0n.getClass();
         oeH2scV0n2.getClass();
@@ -747,9 +747,9 @@ public abstract class ZbzY8 {
                 kJ6awnFR5 = kJ6awnFR7;
                 c = 0;
                 if (l != null) {
-                    strConcat = H6OWkXZ5h.VqSO4Lt("In ", BeCsUfuE(i, l.longValue()), " · Out —");
+                    strConcat = H6OWkXZ5h.VqSO4Lt("In ", BeCsUfuE(i, l.longValue()), " ﾂｷ Out 窶・);
                 } else {
-                    strConcat = l2 != null ? "In — · Out ".concat(BeCsUfuE(i, l2.longValue())) : "Move the playhead, tap In / Out";
+                    strConcat = l2 != null ? "In 窶・ﾂｷ Out ".concat(BeCsUfuE(i, l2.longValue())) : "Move the playhead, tap In / Out";
                 }
             } else {
                 c = 0;
@@ -760,7 +760,7 @@ public abstract class ZbzY8 {
                 String strBeCsUfuE = BeCsUfuE(i, jMin);
                 String strBeCsUfuE2 = BeCsUfuE(i, jMax);
                 int iJYycKj = QJYaQJypl.JYycKj(((jMax - jMin) / 1000.0f) * 10.0f);
-                strConcat = strBeCsUfuE + " → " + strBeCsUfuE2 + " · " + ((iJYycKj / 10) + "." + (iJYycKj % 10)) + "s";
+                strConcat = strBeCsUfuE + " 竊・" + strBeCsUfuE2 + " ﾂｷ " + ((iJYycKj / 10) + "." + (iJYycKj % 10)) + "s";
             }
             long j2 = XcKdE5p6S.nxY6Wnl;
             long jKYyJL6z = swMCD5Wa.kYyJL6z(11);
@@ -797,7 +797,7 @@ public abstract class ZbzY8 {
                 a9wpCYS3.rinpGNjq6(120939481);
                 RG1xsfDXV.l844Z(a9wpCYS3, K1RHrz.pCMOplmOO(xxxbs9, 4.0f));
                 A9wpCYS a9wpCYS5 = a9wpCYS3;
-                r8 = 0;
+//                 r8 = 0;
                 SOH0xex.whjgU(str3, null, z3 ? XcKdE5p6S.JDp16 : j2, swMCD5Wa.kYyJL6z(11), null, null, null, 0L, null, 0L, 0, false, 2, 0, null, null, a9wpCYS5, ((i5 >> 18) & 14) | 24576, 24576, 245738);
                 r13 = a9wpCYS5;
             } else {
@@ -805,20 +805,20 @@ public abstract class ZbzY8 {
                 a9wpCYS3.rinpGNjq6(116839297);
                 r13 = a9wpCYS3;
             }
-            r13.VqSO4Lt(r8);
+//             r13.VqSO4Lt(r8);
             RG1xsfDXV.l844Z(r13, K1RHrz.pCMOplmOO(xxxbs9, f3));
             xxxBs8 xxxbs8UgSSdblux2 = K1RHrz.UgSSdblux(xxxbs9, 1.0f);
             wf0ukyY wf0ukyyF6rOkeW2 = CLSlJ9DB.f6rOkeW(pn7nluk0v, rn7KVJ, r13, 48);
             int iHashCode3 = Long.hashCode(r13.UhKhm3qDn);
             SLvc5Mh sLvc5MhYzolvGg3 = r13.yzolvGg();
             xxxBs8 xxxbs8HnbcH3 = wMIEmhTEE.hnbcH(r13, xxxbs8UgSSdblux2);
-            r13.WfEYtijf();
+//             r13.WfEYtijf();
             if (r13.w1oFEcp8) {
                 kJ6awnFR6 = kJ6awnFR5;
-                r13.ETXmI(kJ6awnFR6);
+//                 r13.ETXmI(kJ6awnFR6);
             } else {
                 kJ6awnFR6 = kJ6awnFR5;
-                r13.tbvUv();
+//                 r13.tbvUv();
             }
             s6jImW7A.qLct9R1Ik(r13, b4nhmkOZi, wf0ukyyF6rOkeW2);
             s6jImW7A.qLct9R1Ik(r13, b4nhmkOZi2, sLvc5MhYzolvGg3);
@@ -834,11 +834,11 @@ public abstract class ZbzY8 {
             int iHashCode4 = Long.hashCode(r13.UhKhm3qDn);
             SLvc5Mh sLvc5MhYzolvGg4 = r13.yzolvGg();
             xxxBs8 xxxbs8HnbcH4 = wMIEmhTEE.hnbcH(r13, xxxbs8VnhhF08tq);
-            r13.WfEYtijf();
+//             r13.WfEYtijf();
             if (r13.w1oFEcp8) {
-                r13.ETXmI(kJ6awnFR6);
+//                 r13.ETXmI(kJ6awnFR6);
             } else {
-                r13.tbvUv();
+//                 r13.tbvUv();
             }
             s6jImW7A.qLct9R1Ik(r13, b4nhmkOZi, wf0ukyyF6rOkeW3);
             s6jImW7A.qLct9R1Ik(r13, b4nhmkOZi2, sLvc5MhYzolvGg4);
@@ -857,7 +857,7 @@ public abstract class ZbzY8 {
             a9wpCYS.VqSO4Lt(true);
             RG1xsfDXV.l844Z(a9wpCYS, K1RHrz.rj2oTU(xxxbs9, 10.0f));
             xxxBs8 xxxbs8WhjgU = androidx.compose.foundation.X5PRUel.whjgU(AbstractC0349dw.kYyJL6z(xxxbs9, kw71SC.whjgU(10.0f)), XcKdE5p6S.qLct9R1Ik, tkgrjv);
-            ?? r1 = (i5 & Token.DOT) == 32 ? 1 : r8;
+//             ?? r1 = (i5 & Token.DOT) == 32 ? 1 : r8;
             Object objNypfFTf = a9wpCYS.NypfFTf();
             if (r1 != 0 || objNypfFTf == FIgRr.f6rOkeW) {
                 objNypfFTf = new yfKa3Cq9(16, oeH2scV0n8);

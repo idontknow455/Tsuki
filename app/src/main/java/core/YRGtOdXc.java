@@ -359,7 +359,7 @@ public final class YRGtOdXc {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -542,7 +542,7 @@ public final class YRGtOdXc {
         layoutParams2.leftMargin = TsukiUiKit.UHRdfFZU(displayMetrics2, 13.0f);
         linearLayout3.setLayoutParams(layoutParams2);
         TextView textView = new TextView(activity);
-        textView.setText("ALLUKA ・ゑｽｷ TsukiX");
+        textView.setText("ALLUKA 繝ｻ繧托ｽｽ・ｷ TsukiX");
         textView.setTextColor(TsukiUiKit.CGCJaHsiIM);
         textView.setTextSize(2, 10.5f);
         Typeface typeface = Typeface.SANS_SERIF;
@@ -552,7 +552,7 @@ public final class YRGtOdXc {
         if (z3) {
             str = "System Notice";
         } else if (lavxrmeb.rebHBOT7M.length() > 0) {
-            str = "App Update ・ゑｽｷ " + lavxrmeb.rebHBOT7M;
+            str = "App Update 繝ｻ繧托ｽｽ・ｷ " + lavxrmeb.rebHBOT7M;
         } else {
             str = "App Update";
         }
@@ -630,7 +630,7 @@ public final class YRGtOdXc {
             textView6.setTypeface(typeface2, 0);
             linearLayout4.addView(textView6);
             TextView textView7 = new TextView(activity);
-            textView7.setText("  遶翫・ ");
+            textView7.setText("  驕ｶ鄙ｫ繝ｻ ");
             textView7.setTextColor(-9276814);
             textView7.setTextSize(2, 12.5f);
             linearLayout4.addView(textView7);
@@ -785,8 +785,8 @@ public final class YRGtOdXc {
         linearLayout.addView(textView12, layoutParams14);
         
 //             jadx.core.utils.exceptions.CodegenException: Error generate insn: 0x06f0: INVOKE 
-              (r20v0 ?? I:??[OBJECT, ARRAY])
-              (r15v5 'linearLayout' android.widget.LinearLayout)
+//               (r20v0 ?? I:??[OBJECT, ARRAY])
+//               (r15v5 'linearLayout' android.widget.LinearLayout)
               (wrap android.widget.FrameLayout$LayoutParams:0x06ed: CONSTRUCTOR (r14v6 'i2' int), (-2 int), (17 int) A[MD:(int, int, int):void (c), WRAPPED] call: android.widget.FrameLayout.LayoutParams.<init>(int, int, int):void type: CONSTRUCTOR)
              VIRTUAL call: android.view.ViewGroup.addView(android.view.View, android.view.ViewGroup$LayoutParams):void A[MD:(android.view.View, android.view.ViewGroup$LayoutParams):void (c)] in method: YRGtOdXc.w0KhwPmH4(android.app.Activity, lavxrMEB, int):void, file: classes3.dex
 //             	at jadx.core.codegen.InsnGen.makeInsn(InsnGen.java:310)
@@ -813,17 +813,17 @@ public final class YRGtOdXc {
 //             	at jadx.core.codegen.ClassGen.addMethodCode(ClassGen.java:420)
 //             	at jadx.core.codegen.ClassGen.addMethod(ClassGen.java:345)
 //             	at jadx.core.codegen.ClassGen.lambda$addInnerClsAndMethods$2(ClassGen.java:299)
-            	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(Unknown Source)
-            	at java.base/java.util.ArrayList.forEach(Unknown Source)
-            	at java.base/java.util.stream.SortedOps$RefSortingSink.end(Unknown Source)
-            	at java.base/java.util.stream.Sink$ChainedReference.end(Unknown Source)
-            	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.end(Unknown Source)
-            	at java.base/java.util.stream.AbstractPipeline.copyInto(Unknown Source)
-            	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
-            	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(Unknown Source)
-            	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(Unknown Source)
-            	at java.base/java.util.stream.AbstractPipeline.evaluate(Unknown Source)
-            	at java.base/java.util.stream.ReferencePipeline.forEach(Unknown Source)
+//             	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(Unknown Source)
+//             	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//             	at java.base/java.util.stream.SortedOps$RefSortingSink.end(Unknown Source)
+//             	at java.base/java.util.stream.Sink$ChainedReference.end(Unknown Source)
+//             	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.end(Unknown Source)
+//             	at java.base/java.util.stream.AbstractPipeline.copyInto(Unknown Source)
+//             	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source)
+//             	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(Unknown Source)
+//             	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(Unknown Source)
+//             	at java.base/java.util.stream.AbstractPipeline.evaluate(Unknown Source)
+//             	at java.base/java.util.stream.ReferencePipeline.forEach(Unknown Source)
 //             	at jadx.core.codegen.ClassGen.addInnerClsAndMethods(ClassGen.java:295)
 //             	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:284)
 //             	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:268)

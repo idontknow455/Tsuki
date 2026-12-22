@@ -30,13 +30,13 @@ public final /* synthetic */ class yniGfN6 implements Function {
         char c;
         short[] sArr;
         boolean z2;
-        ?? r6;
+//         ?? r6;
         boolean z3;
-        ?? r16;
+//         ?? r16;
         KOhSKqo kOhSKqo;
         boolean z4 = false;
         VZec3yRV vZec3yRV = null;
-        ?? r2 = 0;
+//         ?? r2 = 0;
         VZec3yRV vZec3yRV2 = null;
         VZec3yRV vZec3yRV3 = null;
         switch (this.f6rOkeW) {
@@ -194,7 +194,7 @@ public final /* synthetic */ class yniGfN6 implements Function {
                     if (iIntValue == 1) {
                         Objects.requireNonNull(objArrCopyOf2[0]);
                         Objects.requireNonNull(objArrCopyOf2[1]);
-                        r16 = 0;
+//                         r16 = 0;
                         iIntValue = 1;
                         c = 2;
                     } else {
@@ -318,7 +318,7 @@ public final /* synthetic */ class yniGfN6 implements Function {
                                     int iF6rOkeW7 = fr1.f6rOkeW(obj9.hashCode());
                                     while (true) {
                                         int i24 = iF6rOkeW7 & i6;
-                                        ?? r15 = sArr[i24];
+//                                         ?? r15 = sArr[i24];
                                         if (r15 == b) {
                                             sArr[i24] = i22;
                                             if (i21 < i20) {
@@ -356,7 +356,7 @@ public final /* synthetic */ class yniGfN6 implements Function {
                         }
                     }
                     boolean z5 = r2 instanceof Object[];
-                    ?? r3 = r2;
+//                     ?? r3 = r2;
                     if (z5) {
                         Object[] objArr2 = (Object[]) r2;
                         ypvobde.ezDzCv6 = (VZec3yRV) objArr2[c];

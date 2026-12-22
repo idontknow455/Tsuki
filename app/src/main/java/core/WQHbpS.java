@@ -152,8 +152,8 @@ public final class WQHbpS extends WPeoRG implements eMW3Cfj, vGZr0, cyF6uYmy, sB
                             return;
                         }
                         if ((i & 4096) != 0) {
-                            ?? J8bBm6Bc = wPeoRG2;
-                            ?? vu2eyto = 0;
+//                             ?? J8bBm6Bc = wPeoRG2;
+//                             ?? vu2eyto = 0;
                             while (J8bBm6Bc != 0) {
                                 if (J8bBm6Bc instanceof iYghCe) {
                                     iYghCe iyghce = (iYghCe) J8bBm6Bc;
@@ -283,8 +283,8 @@ public final class WQHbpS extends WPeoRG implements eMW3Cfj, vGZr0, cyF6uYmy, sB
                             break loop0;
                         }
                         if ((i2 & 2048) != 0) {
-                            ?? vu2eyto = 0;
-                            ?? J8bBm6Bc = wPeoRG2;
+//                             ?? vu2eyto = 0;
+//                             ?? J8bBm6Bc = wPeoRG2;
                             while (J8bBm6Bc != 0) {
                                 if (J8bBm6Bc instanceof TOVfE716) {
                                     ((TOVfE716) J8bBm6Bc).lfEweIeJ(gvxk2);

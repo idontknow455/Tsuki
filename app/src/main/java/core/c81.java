@@ -10,7 +10,7 @@ public final class c81 implements h2YQEP {
     public static final JUo6Fsb QVd7WzeM = new JUo6Fsb(3, c81.class);
     public final Object ADIKda;
 
-    public c81(Object obj) {
+    {
         this.ADIKda = obj;
     }
 

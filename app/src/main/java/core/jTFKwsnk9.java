@@ -60,12 +60,12 @@ public abstract class jTFKwsnk9 {
         boolean z;
         int i4;
         int i5;
-        ?? r3;
+//         ?? r3;
         String lowerCase3;
         String str5;
         boolean z2;
         int size2;
-        ?? linearLayout;
+//         ?? linearLayout;
         boolean z3;
         int iIAaOLnv;
         String str6;
@@ -84,7 +84,7 @@ public abstract class jTFKwsnk9 {
         String str13;
         String str14;
         int i9;
-        ?? linearLayout2;
+//         ?? linearLayout2;
         int i10;
         String str15;
         String string2;
@@ -111,11 +111,11 @@ public abstract class jTFKwsnk9 {
         String str23;
         KfSuiteUi.refreshList(activity);
         int i13 = 1;
-        ?? r4 = GNJJJSAf;
+//         ?? r4 = GNJJJSAf;
         if (r4 == 0 || activity == null) {
             return;
         }
-        r4.removeAllViews();
+//         r4.removeAllViews();
         DisplayMetrics displayMetrics = activity.getResources().getDisplayMetrics();
         boolean zGKq38MfC = TsukiUiKit.GKq38MfC(null);
         int iUHRdfFZU = TsukiUiKit.UHRdfFZU(displayMetrics, 14.0f);
@@ -142,7 +142,7 @@ public abstract class jTFKwsnk9 {
                     sb3.append(size8);
                     sb3.append(' ');
                     sb3.append(size8 == 1 ? "suite installed" : "suites installed");
-                    sb3.append("  ·  ");
+                    sb3.append("  ﾂｷ  ");
                     sb3.append(size7);
                     sb3.append(' ');
                     sb3.append(size7 == 1 ? "effect" : "effects");
@@ -152,12 +152,12 @@ public abstract class jTFKwsnk9 {
             } else if (size8 == 0) {
                 str23 = "Belum ada suite terpasang";
             } else {
-                str23 = size8 + " suite terpasang  ·  " + size7 + " efek aktif";
+                str23 = size8 + " suite terpasang  ﾂｷ  " + size7 + " efek aktif";
             }
             textView.setText(str23);
         }
         if (listUnmodifiableList.isEmpty()) {
-            ?? linearLayout3 = new LinearLayout(activity);
+//             ?? linearLayout3 = new LinearLayout(activity);
             linearLayout3.setOrientation(1);
             linearLayout3.setGravity(1);
             linearLayout3.setPadding(iUHRdfFZU, TsukiUiKit.UHRdfFZU(displayMetrics, 32.0f), iUHRdfFZU, TsukiUiKit.UHRdfFZU(displayMetrics, 24.0f));
@@ -190,14 +190,14 @@ public abstract class jTFKwsnk9 {
             layoutParams2.topMargin = iUHRdfFZU4;
             textView3.setLayoutParams(layoutParams2);
             linearLayout3.addView(textView3);
-            r4.addView(linearLayout3);
+//             r4.addView(linearLayout3);
             return;
         }
         String lowerCase7 = GKq38MfC.toLowerCase(Locale.ROOT);
         SpeIa36AK.UHRdfFZU(lowerCase7, "toLowerCase(...)");
         Iterator it3 = listUnmodifiableList.iterator();
         int i14 = 0;
-        ?? r5 = r4;
+//         ?? r5 = r4;
         while (it3.hasNext()) {
             final RVOPG4v9f rVOPG4v9f = (RVOPG4v9f) it3.next();
             if (lowerCase7.length() != 0) {
@@ -222,7 +222,7 @@ public abstract class jTFKwsnk9 {
                         linearLayout = new LinearLayout(activity);
                         linearLayout.setOrientation(1);
                         z3 = z2;
-                        ?? r24 = r5;
+//                         ?? r24 = r5;
                         z = zGKq38MfC;
                         linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                         LinearLayout.LayoutParams layoutParams3 = new LinearLayout.LayoutParams(-1, -2);
@@ -236,7 +236,7 @@ public abstract class jTFKwsnk9 {
                                 return true;
                             }
                         });
-                        ?? linearLayout4 = new LinearLayout(activity);
+//                         ?? linearLayout4 = new LinearLayout(activity);
                         linearLayout4.setOrientation(0);
                         linearLayout4.setGravity(16);
                         linearLayout4.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -258,12 +258,12 @@ public abstract class jTFKwsnk9 {
                         }
                         frameLayout2.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU8, iUHRdfFZU8, 17));
                         linearLayout4.addView(frameLayout2);
-                        ?? linearLayout5 = new LinearLayout(activity);
+//                         ?? linearLayout5 = new LinearLayout(activity);
                         linearLayout5.setOrientation(1);
                         LinearLayout.LayoutParams layoutParams5 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                         layoutParams5.rightMargin = iUHRdfFZU4;
                         linearLayout5.setLayoutParams(layoutParams5);
-                        ?? linearLayout6 = new LinearLayout(activity);
+//                         ?? linearLayout6 = new LinearLayout(activity);
                         linearLayout6.setOrientation(0);
                         linearLayout6.setGravity(16);
                         TextView textView4 = new TextView(activity);
@@ -483,7 +483,7 @@ public abstract class jTFKwsnk9 {
                                     break;
                                 }
                                 int i16 = i11 + 1;
-                                ?? linearLayout7 = new LinearLayout(activity);
+//                                 ?? linearLayout7 = new LinearLayout(activity);
                                 linearLayout7.setOrientation(0);
                                 linearLayout7.setGravity(16);
                                 ArrayList arrayList3 = arrayList2;
@@ -526,7 +526,7 @@ public abstract class jTFKwsnk9 {
                                 sb2 = new StringBuilder();
                                 sb2.append(str18);
                                 if (size5 > 0) {
-                                    sb2.append("  ·  ");
+                                    sb2.append("  ﾂｷ  ");
                                     sb2.append(size5);
                                     if (z) {
                                         str19 = " param";
@@ -536,7 +536,7 @@ public abstract class jTFKwsnk9 {
                                     sb2.append(str19);
                                 }
                                 if (size6 > 1) {
-                                    sb2.append("  ·  ");
+                                    sb2.append("  ﾂｷ  ");
                                     sb2.append(size6);
                                     sb2.append(" pass");
                                 }
@@ -561,7 +561,7 @@ public abstract class jTFKwsnk9 {
                             str14 = str7;
                             i9 = i7;
                         }
-                        r24.addView(linearLayout);
+//                         r24.addView(linearLayout);
                         r3 = r24;
                         iUHRdfFZU = i9;
                         lowerCase7 = str14;
@@ -589,7 +589,7 @@ public abstract class jTFKwsnk9 {
                             linearLayout = new LinearLayout(activity);
                             linearLayout.setOrientation(1);
                             z3 = z2;
-                            ?? r25 = r5;
+//                             ?? r25 = r5;
                             z = zGKq38MfC;
                             linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                             LinearLayout.LayoutParams layoutParams12 = new LinearLayout.LayoutParams(-1, -2);
@@ -603,7 +603,7 @@ public abstract class jTFKwsnk9 {
                                     return true;
                                 }
                             });
-                            ?? linearLayout8 = new LinearLayout(activity);
+//                             ?? linearLayout8 = new LinearLayout(activity);
                             linearLayout8.setOrientation(0);
                             linearLayout8.setGravity(16);
                             linearLayout8.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -625,12 +625,12 @@ public abstract class jTFKwsnk9 {
                             }
                             frameLayout5.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU12, iUHRdfFZU12, 17));
                             linearLayout8.addView(frameLayout5);
-                            ?? linearLayout9 = new LinearLayout(activity);
+//                             ?? linearLayout9 = new LinearLayout(activity);
                             linearLayout9.setOrientation(1);
                             LinearLayout.LayoutParams layoutParams14 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                             layoutParams14.rightMargin = iUHRdfFZU4;
                             linearLayout9.setLayoutParams(layoutParams14);
-                            ?? linearLayout10 = new LinearLayout(activity);
+//                             ?? linearLayout10 = new LinearLayout(activity);
                             linearLayout10.setOrientation(0);
                             linearLayout10.setGravity(16);
                             TextView textView12 = new TextView(activity);
@@ -850,7 +850,7 @@ public abstract class jTFKwsnk9 {
                                         break;
                                     }
                                     int i110 = i11 + 1;
-                                    ?? linearLayout11 = new LinearLayout(activity);
+//                                     ?? linearLayout11 = new LinearLayout(activity);
                                     linearLayout11.setOrientation(0);
                                     linearLayout11.setGravity(16);
                                     ArrayList arrayList4 = arrayList2;
@@ -893,7 +893,7 @@ public abstract class jTFKwsnk9 {
                                     sb2 = new StringBuilder();
                                     sb2.append(str18);
                                     if (size5 > 0) {
-                                        sb2.append("  ·  ");
+                                        sb2.append("  ﾂｷ  ");
                                         sb2.append(size5);
                                         if (z) {
                                             str19 = " param";
@@ -903,7 +903,7 @@ public abstract class jTFKwsnk9 {
                                         sb2.append(str19);
                                     }
                                     if (size6 > 1) {
-                                        sb2.append("  ·  ");
+                                        sb2.append("  ﾂｷ  ");
                                         sb2.append(size6);
                                         sb2.append(" pass");
                                     }
@@ -928,7 +928,7 @@ public abstract class jTFKwsnk9 {
                                 str14 = str7;
                                 i9 = i7;
                             }
-                            r25.addView(linearLayout);
+//                             r25.addView(linearLayout);
                             r3 = r25;
                             iUHRdfFZU = i9;
                             lowerCase7 = str14;
@@ -968,7 +968,7 @@ public abstract class jTFKwsnk9 {
                                         linearLayout = new LinearLayout(activity);
                                         linearLayout.setOrientation(1);
                                         z3 = z2;
-                                        ?? r26 = r5;
+//                                         ?? r26 = r5;
                                         z = zGKq38MfC;
                                         linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                                         LinearLayout.LayoutParams layoutParams111 = new LinearLayout.LayoutParams(-1, -2);
@@ -982,7 +982,7 @@ public abstract class jTFKwsnk9 {
                                                 return true;
                                             }
                                         });
-                                        ?? linearLayout12 = new LinearLayout(activity);
+//                                         ?? linearLayout12 = new LinearLayout(activity);
                                         linearLayout12.setOrientation(0);
                                         linearLayout12.setGravity(16);
                                         linearLayout12.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -1004,12 +1004,12 @@ public abstract class jTFKwsnk9 {
                                         }
                                         frameLayout8.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU16, iUHRdfFZU16, 17));
                                         linearLayout12.addView(frameLayout8);
-                                        ?? linearLayout13 = new LinearLayout(activity);
+//                                         ?? linearLayout13 = new LinearLayout(activity);
                                         linearLayout13.setOrientation(1);
                                         LinearLayout.LayoutParams layoutParams113 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                                         layoutParams113.rightMargin = iUHRdfFZU4;
                                         linearLayout13.setLayoutParams(layoutParams113);
-                                        ?? linearLayout14 = new LinearLayout(activity);
+//                                         ?? linearLayout14 = new LinearLayout(activity);
                                         linearLayout14.setOrientation(0);
                                         linearLayout14.setGravity(16);
                                         TextView textView110 = new TextView(activity);
@@ -1229,7 +1229,7 @@ public abstract class jTFKwsnk9 {
                                                     break;
                                                 }
                                                 int i114 = i11 + 1;
-                                                ?? linearLayout15 = new LinearLayout(activity);
+//                                                 ?? linearLayout15 = new LinearLayout(activity);
                                                 linearLayout15.setOrientation(0);
                                                 linearLayout15.setGravity(16);
                                                 ArrayList arrayList6 = arrayList2;
@@ -1272,7 +1272,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2 = new StringBuilder();
                                                 sb2.append(str18);
                                                 if (size5 > 0) {
-                                                    sb2.append("  ·  ");
+                                                    sb2.append("  ﾂｷ  ");
                                                     sb2.append(size5);
                                                     if (z) {
                                                         str19 = " param";
@@ -1282,7 +1282,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2.append(str19);
                                                 }
                                                 if (size6 > 1) {
-                                                    sb2.append("  ·  ");
+                                                    sb2.append("  ﾂｷ  ");
                                                     sb2.append(size6);
                                                     sb2.append(" pass");
                                                 }
@@ -1307,7 +1307,7 @@ public abstract class jTFKwsnk9 {
                                             str14 = str7;
                                             i9 = i7;
                                         }
-                                        r26.addView(linearLayout);
+//                                         r26.addView(linearLayout);
                                         r3 = r26;
                                         iUHRdfFZU = i9;
                                         lowerCase7 = str14;
@@ -1334,7 +1334,7 @@ public abstract class jTFKwsnk9 {
                                             linearLayout = new LinearLayout(activity);
                                             linearLayout.setOrientation(1);
                                             z3 = z2;
-                                            ?? r27 = r5;
+//                                             ?? r27 = r5;
                                             z = zGKq38MfC;
                                             linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                                             LinearLayout.LayoutParams layoutParams1110 = new LinearLayout.LayoutParams(-1, -2);
@@ -1348,7 +1348,7 @@ public abstract class jTFKwsnk9 {
                                                     return true;
                                                 }
                                             });
-                                            ?? linearLayout16 = new LinearLayout(activity);
+//                                             ?? linearLayout16 = new LinearLayout(activity);
                                             linearLayout16.setOrientation(0);
                                             linearLayout16.setGravity(16);
                                             linearLayout16.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -1370,12 +1370,12 @@ public abstract class jTFKwsnk9 {
                                             }
                                             frameLayout11.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU110, iUHRdfFZU110, 17));
                                             linearLayout16.addView(frameLayout11);
-                                            ?? linearLayout17 = new LinearLayout(activity);
+//                                             ?? linearLayout17 = new LinearLayout(activity);
                                             linearLayout17.setOrientation(1);
                                             LinearLayout.LayoutParams layoutParams1112 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                                             layoutParams1112.rightMargin = iUHRdfFZU4;
                                             linearLayout17.setLayoutParams(layoutParams1112);
-                                            ?? linearLayout18 = new LinearLayout(activity);
+//                                             ?? linearLayout18 = new LinearLayout(activity);
                                             linearLayout18.setOrientation(0);
                                             linearLayout18.setGravity(16);
                                             TextView textView118 = new TextView(activity);
@@ -1595,7 +1595,7 @@ public abstract class jTFKwsnk9 {
                                                         break;
                                                     }
                                                     int i118 = i11 + 1;
-                                                    ?? linearLayout19 = new LinearLayout(activity);
+//                                                     ?? linearLayout19 = new LinearLayout(activity);
                                                     linearLayout19.setOrientation(0);
                                                     linearLayout19.setGravity(16);
                                                     ArrayList arrayList7 = arrayList2;
@@ -1638,7 +1638,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2 = new StringBuilder();
                                                     sb2.append(str18);
                                                     if (size5 > 0) {
-                                                        sb2.append("  ·  ");
+                                                        sb2.append("  ﾂｷ  ");
                                                         sb2.append(size5);
                                                         if (z) {
                                                             str19 = " param";
@@ -1648,7 +1648,7 @@ public abstract class jTFKwsnk9 {
                                                         sb2.append(str19);
                                                     }
                                                     if (size6 > 1) {
-                                                        sb2.append("  ·  ");
+                                                        sb2.append("  ﾂｷ  ");
                                                         sb2.append(size6);
                                                         sb2.append(" pass");
                                                     }
@@ -1673,7 +1673,7 @@ public abstract class jTFKwsnk9 {
                                                 str14 = str7;
                                                 i9 = i7;
                                             }
-                                            r27.addView(linearLayout);
+//                                             r27.addView(linearLayout);
                                             r3 = r27;
                                             iUHRdfFZU = i9;
                                             lowerCase7 = str14;
@@ -1725,7 +1725,7 @@ public abstract class jTFKwsnk9 {
                         linearLayout = new LinearLayout(activity);
                         linearLayout.setOrientation(1);
                         z3 = z2;
-                        ?? r28 = r5;
+//                         ?? r28 = r5;
                         z = zGKq38MfC;
                         linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                         LinearLayout.LayoutParams layoutParams1119 = new LinearLayout.LayoutParams(-1, -2);
@@ -1739,7 +1739,7 @@ public abstract class jTFKwsnk9 {
                                 return true;
                             }
                         });
-                        ?? linearLayout110 = new LinearLayout(activity);
+//                         ?? linearLayout110 = new LinearLayout(activity);
                         linearLayout110.setOrientation(0);
                         linearLayout110.setGravity(16);
                         linearLayout110.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -1761,12 +1761,12 @@ public abstract class jTFKwsnk9 {
                         }
                         frameLayout14.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU114, iUHRdfFZU114, 17));
                         linearLayout110.addView(frameLayout14);
-                        ?? linearLayout111 = new LinearLayout(activity);
+//                         ?? linearLayout111 = new LinearLayout(activity);
                         linearLayout111.setOrientation(1);
                         LinearLayout.LayoutParams layoutParams11111 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                         layoutParams11111.rightMargin = iUHRdfFZU4;
                         linearLayout111.setLayoutParams(layoutParams11111);
-                        ?? linearLayout112 = new LinearLayout(activity);
+//                         ?? linearLayout112 = new LinearLayout(activity);
                         linearLayout112.setOrientation(0);
                         linearLayout112.setGravity(16);
                         TextView textView1116 = new TextView(activity);
@@ -1986,7 +1986,7 @@ public abstract class jTFKwsnk9 {
                                     break;
                                 }
                                 int i1112 = i11 + 1;
-                                ?? linearLayout113 = new LinearLayout(activity);
+//                                 ?? linearLayout113 = new LinearLayout(activity);
                                 linearLayout113.setOrientation(0);
                                 linearLayout113.setGravity(16);
                                 ArrayList arrayList8 = arrayList2;
@@ -2029,7 +2029,7 @@ public abstract class jTFKwsnk9 {
                                 sb2 = new StringBuilder();
                                 sb2.append(str18);
                                 if (size5 > 0) {
-                                    sb2.append("  ·  ");
+                                    sb2.append("  ﾂｷ  ");
                                     sb2.append(size5);
                                     if (z) {
                                         str19 = " param";
@@ -2039,7 +2039,7 @@ public abstract class jTFKwsnk9 {
                                     sb2.append(str19);
                                 }
                                 if (size6 > 1) {
-                                    sb2.append("  ·  ");
+                                    sb2.append("  ﾂｷ  ");
                                     sb2.append(size6);
                                     sb2.append(" pass");
                                 }
@@ -2064,7 +2064,7 @@ public abstract class jTFKwsnk9 {
                             str14 = str7;
                             i9 = i7;
                         }
-                        r28.addView(linearLayout);
+//                         r28.addView(linearLayout);
                         r3 = r28;
                         iUHRdfFZU = i9;
                         lowerCase7 = str14;
@@ -2104,7 +2104,7 @@ public abstract class jTFKwsnk9 {
                                     linearLayout = new LinearLayout(activity);
                                     linearLayout.setOrientation(1);
                                     z3 = z2;
-                                    ?? r29 = r5;
+//                                     ?? r29 = r5;
                                     z = zGKq38MfC;
                                     linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                                     LinearLayout.LayoutParams layoutParams11118 = new LinearLayout.LayoutParams(-1, -2);
@@ -2118,7 +2118,7 @@ public abstract class jTFKwsnk9 {
                                             return true;
                                         }
                                     });
-                                    ?? linearLayout114 = new LinearLayout(activity);
+//                                     ?? linearLayout114 = new LinearLayout(activity);
                                     linearLayout114.setOrientation(0);
                                     linearLayout114.setGravity(16);
                                     linearLayout114.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -2140,12 +2140,12 @@ public abstract class jTFKwsnk9 {
                                     }
                                     frameLayout17.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU118, iUHRdfFZU118, 17));
                                     linearLayout114.addView(frameLayout17);
-                                    ?? linearLayout115 = new LinearLayout(activity);
+//                                     ?? linearLayout115 = new LinearLayout(activity);
                                     linearLayout115.setOrientation(1);
                                     LinearLayout.LayoutParams layoutParams111110 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                                     layoutParams111110.rightMargin = iUHRdfFZU4;
                                     linearLayout115.setLayoutParams(layoutParams111110);
-                                    ?? linearLayout116 = new LinearLayout(activity);
+//                                     ?? linearLayout116 = new LinearLayout(activity);
                                     linearLayout116.setOrientation(0);
                                     linearLayout116.setGravity(16);
                                     TextView textView11114 = new TextView(activity);
@@ -2365,7 +2365,7 @@ public abstract class jTFKwsnk9 {
                                                 break;
                                             }
                                             int i1116 = i11 + 1;
-                                            ?? linearLayout117 = new LinearLayout(activity);
+//                                             ?? linearLayout117 = new LinearLayout(activity);
                                             linearLayout117.setOrientation(0);
                                             linearLayout117.setGravity(16);
                                             ArrayList arrayList10 = arrayList2;
@@ -2408,7 +2408,7 @@ public abstract class jTFKwsnk9 {
                                             sb2 = new StringBuilder();
                                             sb2.append(str18);
                                             if (size5 > 0) {
-                                                sb2.append("  ·  ");
+                                                sb2.append("  ﾂｷ  ");
                                                 sb2.append(size5);
                                                 if (z) {
                                                     str19 = " param";
@@ -2418,7 +2418,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2.append(str19);
                                             }
                                             if (size6 > 1) {
-                                                sb2.append("  ·  ");
+                                                sb2.append("  ﾂｷ  ");
                                                 sb2.append(size6);
                                                 sb2.append(" pass");
                                             }
@@ -2443,7 +2443,7 @@ public abstract class jTFKwsnk9 {
                                         str14 = str7;
                                         i9 = i7;
                                     }
-                                    r29.addView(linearLayout);
+//                                     r29.addView(linearLayout);
                                     r3 = r29;
                                     iUHRdfFZU = i9;
                                     lowerCase7 = str14;
@@ -2470,7 +2470,7 @@ public abstract class jTFKwsnk9 {
                                         linearLayout = new LinearLayout(activity);
                                         linearLayout.setOrientation(1);
                                         z3 = z2;
-                                        ?? r210 = r5;
+//                                         ?? r210 = r5;
                                         z = zGKq38MfC;
                                         linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                                         LinearLayout.LayoutParams layoutParams111117 = new LinearLayout.LayoutParams(-1, -2);
@@ -2484,7 +2484,7 @@ public abstract class jTFKwsnk9 {
                                                 return true;
                                             }
                                         });
-                                        ?? linearLayout118 = new LinearLayout(activity);
+//                                         ?? linearLayout118 = new LinearLayout(activity);
                                         linearLayout118.setOrientation(0);
                                         linearLayout118.setGravity(16);
                                         linearLayout118.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -2506,12 +2506,12 @@ public abstract class jTFKwsnk9 {
                                         }
                                         frameLayout110.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU1112, iUHRdfFZU1112, 17));
                                         linearLayout118.addView(frameLayout110);
-                                        ?? linearLayout119 = new LinearLayout(activity);
+//                                         ?? linearLayout119 = new LinearLayout(activity);
                                         linearLayout119.setOrientation(1);
                                         LinearLayout.LayoutParams layoutParams111119 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                                         layoutParams111119.rightMargin = iUHRdfFZU4;
                                         linearLayout119.setLayoutParams(layoutParams111119);
-                                        ?? linearLayout1110 = new LinearLayout(activity);
+//                                         ?? linearLayout1110 = new LinearLayout(activity);
                                         linearLayout1110.setOrientation(0);
                                         linearLayout1110.setGravity(16);
                                         TextView textView111112 = new TextView(activity);
@@ -2731,7 +2731,7 @@ public abstract class jTFKwsnk9 {
                                                     break;
                                                 }
                                                 int i11110 = i11 + 1;
-                                                ?? linearLayout1111 = new LinearLayout(activity);
+//                                                 ?? linearLayout1111 = new LinearLayout(activity);
                                                 linearLayout1111.setOrientation(0);
                                                 linearLayout1111.setGravity(16);
                                                 ArrayList arrayList11 = arrayList2;
@@ -2774,7 +2774,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2 = new StringBuilder();
                                                 sb2.append(str18);
                                                 if (size5 > 0) {
-                                                    sb2.append("  ·  ");
+                                                    sb2.append("  ﾂｷ  ");
                                                     sb2.append(size5);
                                                     if (z) {
                                                         str19 = " param";
@@ -2784,7 +2784,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2.append(str19);
                                                 }
                                                 if (size6 > 1) {
-                                                    sb2.append("  ·  ");
+                                                    sb2.append("  ﾂｷ  ");
                                                     sb2.append(size6);
                                                     sb2.append(" pass");
                                                 }
@@ -2809,7 +2809,7 @@ public abstract class jTFKwsnk9 {
                                             str14 = str7;
                                             i9 = i7;
                                         }
-                                        r210.addView(linearLayout);
+//                                         r210.addView(linearLayout);
                                         r3 = r210;
                                         iUHRdfFZU = i9;
                                         lowerCase7 = str14;
@@ -2870,7 +2870,7 @@ public abstract class jTFKwsnk9 {
                                     linearLayout = new LinearLayout(activity);
                                     linearLayout.setOrientation(1);
                                     z3 = z2;
-                                    ?? r211 = r5;
+//                                     ?? r211 = r5;
                                     z = zGKq38MfC;
                                     linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                                     LinearLayout.LayoutParams layoutParams1111116 = new LinearLayout.LayoutParams(-1, -2);
@@ -2884,7 +2884,7 @@ public abstract class jTFKwsnk9 {
                                             return true;
                                         }
                                     });
-                                    ?? linearLayout1112 = new LinearLayout(activity);
+//                                     ?? linearLayout1112 = new LinearLayout(activity);
                                     linearLayout1112.setOrientation(0);
                                     linearLayout1112.setGravity(16);
                                     linearLayout1112.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -2906,12 +2906,12 @@ public abstract class jTFKwsnk9 {
                                     }
                                     frameLayout113.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU1116, iUHRdfFZU1116, 17));
                                     linearLayout1112.addView(frameLayout113);
-                                    ?? linearLayout1113 = new LinearLayout(activity);
+//                                     ?? linearLayout1113 = new LinearLayout(activity);
                                     linearLayout1113.setOrientation(1);
                                     LinearLayout.LayoutParams layoutParams1111118 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                                     layoutParams1111118.rightMargin = iUHRdfFZU4;
                                     linearLayout1113.setLayoutParams(layoutParams1111118);
-                                    ?? linearLayout1114 = new LinearLayout(activity);
+//                                     ?? linearLayout1114 = new LinearLayout(activity);
                                     linearLayout1114.setOrientation(0);
                                     linearLayout1114.setGravity(16);
                                     TextView textView1111110 = new TextView(activity);
@@ -3131,7 +3131,7 @@ public abstract class jTFKwsnk9 {
                                                 break;
                                             }
                                             int i11114 = i11 + 1;
-                                            ?? linearLayout1115 = new LinearLayout(activity);
+//                                             ?? linearLayout1115 = new LinearLayout(activity);
                                             linearLayout1115.setOrientation(0);
                                             linearLayout1115.setGravity(16);
                                             ArrayList arrayList13 = arrayList2;
@@ -3174,7 +3174,7 @@ public abstract class jTFKwsnk9 {
                                             sb2 = new StringBuilder();
                                             sb2.append(str18);
                                             if (size5 > 0) {
-                                                sb2.append("  ·  ");
+                                                sb2.append("  ﾂｷ  ");
                                                 sb2.append(size5);
                                                 if (z) {
                                                     str19 = " param";
@@ -3184,7 +3184,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2.append(str19);
                                             }
                                             if (size6 > 1) {
-                                                sb2.append("  ·  ");
+                                                sb2.append("  ﾂｷ  ");
                                                 sb2.append(size6);
                                                 sb2.append(" pass");
                                             }
@@ -3209,7 +3209,7 @@ public abstract class jTFKwsnk9 {
                                         str14 = str7;
                                         i9 = i7;
                                     }
-                                    r211.addView(linearLayout);
+//                                     r211.addView(linearLayout);
                                     r3 = r211;
                                     iUHRdfFZU = i9;
                                     lowerCase7 = str14;
@@ -3236,7 +3236,7 @@ public abstract class jTFKwsnk9 {
                                         linearLayout = new LinearLayout(activity);
                                         linearLayout.setOrientation(1);
                                         z3 = z2;
-                                        ?? r212 = r5;
+//                                         ?? r212 = r5;
                                         z = zGKq38MfC;
                                         linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                                         LinearLayout.LayoutParams layoutParams11111115 = new LinearLayout.LayoutParams(-1, -2);
@@ -3250,7 +3250,7 @@ public abstract class jTFKwsnk9 {
                                                 return true;
                                             }
                                         });
-                                        ?? linearLayout1116 = new LinearLayout(activity);
+//                                         ?? linearLayout1116 = new LinearLayout(activity);
                                         linearLayout1116.setOrientation(0);
                                         linearLayout1116.setGravity(16);
                                         linearLayout1116.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -3272,12 +3272,12 @@ public abstract class jTFKwsnk9 {
                                         }
                                         frameLayout116.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU11110, iUHRdfFZU11110, 17));
                                         linearLayout1116.addView(frameLayout116);
-                                        ?? linearLayout1117 = new LinearLayout(activity);
+//                                         ?? linearLayout1117 = new LinearLayout(activity);
                                         linearLayout1117.setOrientation(1);
                                         LinearLayout.LayoutParams layoutParams11111117 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                                         layoutParams11111117.rightMargin = iUHRdfFZU4;
                                         linearLayout1117.setLayoutParams(layoutParams11111117);
-                                        ?? linearLayout1118 = new LinearLayout(activity);
+//                                         ?? linearLayout1118 = new LinearLayout(activity);
                                         linearLayout1118.setOrientation(0);
                                         linearLayout1118.setGravity(16);
                                         TextView textView1111118 = new TextView(activity);
@@ -3497,7 +3497,7 @@ public abstract class jTFKwsnk9 {
                                                     break;
                                                 }
                                                 int i11118 = i11 + 1;
-                                                ?? linearLayout1119 = new LinearLayout(activity);
+//                                                 ?? linearLayout1119 = new LinearLayout(activity);
                                                 linearLayout1119.setOrientation(0);
                                                 linearLayout1119.setGravity(16);
                                                 ArrayList arrayList14 = arrayList2;
@@ -3540,7 +3540,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2 = new StringBuilder();
                                                 sb2.append(str18);
                                                 if (size5 > 0) {
-                                                    sb2.append("  ·  ");
+                                                    sb2.append("  ﾂｷ  ");
                                                     sb2.append(size5);
                                                     if (z) {
                                                         str19 = " param";
@@ -3550,7 +3550,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2.append(str19);
                                                 }
                                                 if (size6 > 1) {
-                                                    sb2.append("  ·  ");
+                                                    sb2.append("  ﾂｷ  ");
                                                     sb2.append(size6);
                                                     sb2.append(" pass");
                                                 }
@@ -3575,7 +3575,7 @@ public abstract class jTFKwsnk9 {
                                             str14 = str7;
                                             i9 = i7;
                                         }
-                                        r212.addView(linearLayout);
+//                                         r212.addView(linearLayout);
                                         r3 = r212;
                                         iUHRdfFZU = i9;
                                         lowerCase7 = str14;
@@ -3622,7 +3622,7 @@ public abstract class jTFKwsnk9 {
                 linearLayout = new LinearLayout(activity);
                 linearLayout.setOrientation(1);
                 z3 = z2;
-                ?? r213 = r5;
+//                 ?? r213 = r5;
                 z = zGKq38MfC;
                 linearLayout.setBackground(TsukiUiKit.c3kDDFvK3(displayMetrics, -15987700, -14013910, 14.0f, 1.0f));
                 LinearLayout.LayoutParams layoutParams111111114 = new LinearLayout.LayoutParams(-1, -2);
@@ -3636,7 +3636,7 @@ public abstract class jTFKwsnk9 {
                         return true;
                     }
                 });
-                ?? linearLayout11110 = new LinearLayout(activity);
+//                 ?? linearLayout11110 = new LinearLayout(activity);
                 linearLayout11110.setOrientation(0);
                 linearLayout11110.setGravity(16);
                 linearLayout11110.setPadding(iUHRdfFZU, iUHRdfFZU2, iUHRdfFZU3, iUHRdfFZU2);
@@ -3658,12 +3658,12 @@ public abstract class jTFKwsnk9 {
                 }
                 frameLayout119.addView(new iJuSCbeMzi(activity, 3, iIAaOLnv), new FrameLayout.LayoutParams(iUHRdfFZU11114, iUHRdfFZU11114, 17));
                 linearLayout11110.addView(frameLayout119);
-                ?? linearLayout11111 = new LinearLayout(activity);
+//                 ?? linearLayout11111 = new LinearLayout(activity);
                 linearLayout11111.setOrientation(1);
                 LinearLayout.LayoutParams layoutParams111111116 = new LinearLayout.LayoutParams(0, -2, 1.0f);
                 layoutParams111111116.rightMargin = iUHRdfFZU4;
                 linearLayout11111.setLayoutParams(layoutParams111111116);
-                ?? linearLayout11112 = new LinearLayout(activity);
+//                 ?? linearLayout11112 = new LinearLayout(activity);
                 linearLayout11112.setOrientation(0);
                 linearLayout11112.setGravity(16);
                 TextView textView11111116 = new TextView(activity);
@@ -3883,7 +3883,7 @@ public abstract class jTFKwsnk9 {
                             break;
                         }
                         int i111112 = i11 + 1;
-                        ?? linearLayout11113 = new LinearLayout(activity);
+//                         ?? linearLayout11113 = new LinearLayout(activity);
                         linearLayout11113.setOrientation(0);
                         linearLayout11113.setGravity(16);
                         ArrayList arrayList15 = arrayList2;
@@ -3926,7 +3926,7 @@ public abstract class jTFKwsnk9 {
                         sb2 = new StringBuilder();
                         sb2.append(str18);
                         if (size5 > 0) {
-                            sb2.append("  ·  ");
+                            sb2.append("  ﾂｷ  ");
                             sb2.append(size5);
                             if (z) {
                                 str19 = " param";
@@ -3936,7 +3936,7 @@ public abstract class jTFKwsnk9 {
                             sb2.append(str19);
                         }
                         if (size6 > 1) {
-                            sb2.append("  ·  ");
+                            sb2.append("  ﾂｷ  ");
                             sb2.append(size6);
                             sb2.append(" pass");
                         }
@@ -3961,7 +3961,7 @@ public abstract class jTFKwsnk9 {
                     str14 = str7;
                     i9 = i7;
                 }
-                r213.addView(linearLayout);
+//                 r213.addView(linearLayout);
                 r3 = r213;
                 iUHRdfFZU = i9;
                 lowerCase7 = str14;
@@ -3974,11 +3974,11 @@ public abstract class jTFKwsnk9 {
             i13 = 1;
             r5 = r3;
         }
-        ?? r1 = r5;
+//         ?? r1 = r5;
         boolean z4 = zGKq38MfC;
         int i23 = iUHRdfFZU;
         if (i14 == 0) {
-            ?? linearLayout20 = new LinearLayout(activity);
+//             ?? linearLayout20 = new LinearLayout(activity);
             linearLayout20.setOrientation(1);
             linearLayout20.setGravity(1);
             linearLayout20.setPadding(i23, TsukiUiKit.UHRdfFZU(displayMetrics, 22.0f), i23, TsukiUiKit.UHRdfFZU(displayMetrics, 22.0f));
@@ -4003,7 +4003,7 @@ public abstract class jTFKwsnk9 {
             layoutParams20.topMargin = TsukiUiKit.UHRdfFZU(displayMetrics, 6.0f);
             textView21.setLayoutParams(layoutParams20);
             linearLayout20.addView(textView21);
-            r1.addView(linearLayout20);
+//             r1.addView(linearLayout20);
         }
     }
 

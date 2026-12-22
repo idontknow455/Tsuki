@@ -860,7 +860,7 @@ public final class JSgGb7 {
                 wrznDVW wrzndvw = (wrznDVW) it.next();
                 String str = wrzndvw.f6rOkeW;
                 str.getClass();
-                String strSubstring = str.startsWith("遲ｴ蝟ｶlip:") ? str.substring(6) : null;
+                String strSubstring = str.startsWith("驕ｲ・ｴ陜滂ｽｶlip:") ? str.substring(6) : null;
                 if (strSubstring != null && (dSuqhX = (DSuqhX) map.get(strSubstring)) != null) {
                     if (map2 == null) {
                         map2 = new HashMap(map);
@@ -2234,7 +2234,7 @@ public final class JSgGb7 {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2245,7 +2245,7 @@ public final class JSgGb7 {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2256,7 +2256,7 @@ public final class JSgGb7 {
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
-    	at java.base/java.util.ArrayList.forEach(Unknown Source)
+//     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
@@ -2513,10 +2513,10 @@ public final class JSgGb7 {
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
 //      */
     public final void LyrUgTu(List list, DSuqhX dSuqhX, FvZMtrYmJ fvZMtrYmJ, ynJCihk5 ynjcihk5, boolean z, ktUO5n5xH ktuo5n5xh, String str, xSpp1 xspp1) {
-        ?? arrayList;
+//         ?? arrayList;
         int iPCMOplmOO;
         gRCyGQy grcygqy;
-        ?? r2 = this.UgSSdblux;
+//         ?? r2 = this.UgSSdblux;
         GX4rmNf gX4rmNf = r2.l844Z;
         gRCyGQy grcygqy2 = r2.ul9uLJUM;
         xuhRWx0Hg xuhrwx0hg = r2.ezDzCv6;
@@ -2545,10 +2545,10 @@ public final class JSgGb7 {
         if (i3 <= 0 || i4 <= 0) {
             return;
         }
-        ?? r39 = arrayList;
+//         ?? r39 = arrayList;
         int[] iArr2 = new int[1];
         GLES20.glGetIntegerv(36006, iArr2, 0);
-        r2.O6GpiiET(i3, i4);
+//         r2.O6GpiiET(i3, i4);
         if (xuhrwx0hg.wG8XtF == 0 || xuhrwx0hg.YjE2wtb2 == 0 || xuhrwx0hg.wDcZsq == 0 || xuhrwx0hg.JDp16 == 0) {
             return;
         }
@@ -2849,7 +2849,7 @@ public final class JSgGb7 {
         ArrayList arrayList4;
         float[] fArr;
         lv1 lv1Var;
-        ?? r11;
+//         ?? r11;
         float[] fArr2;
         xnXlp xnxlp = xnXlp.f6rOkeW;
         int i2 = 0;
@@ -2881,12 +2881,12 @@ public final class JSgGb7 {
                             qcMlACWN qcmlacwn;
                             Map map4;
                             long j;
-                            ?? arrayList5;
+//                             ?? arrayList5;
                             int i6;
                             List list2;
                             Object next;
                             w3fDSVV w3fdsvv;
-                            ?? arrayList6;
+//                             ?? arrayList6;
                             int iABtCvv = P70L5.ABtCvv(1);
                             JSgGb7 jSgGb7 = this.ADIKda;
                             Map map5 = map;
@@ -3331,18 +3331,18 @@ public final class JSgGb7 {
                                     ArrayList arrayList7 = new ArrayList();
                                     int size5 = arrayList.size();
                                     int i11 = 0;
-                                    ?? r22 = z;
+//                                     ?? r22 = z;
                                     while (i11 < size5) {
                                         Object obj5 = arrayList.get(i11);
                                         i11++;
                                         int i12 = i2 + 1;
                                         if (i2 < 0) {
-                                            ?? r12 = r22;
+//                                             ?? r12 = r22;
                                             oq9Xze3p.Je7HgT();
-                                            throw r12;
+//                                             throw r12;
                                         }
                                         wrznDVW wrzndvw = (wrznDVW) obj5;
-                                        ?? r7 = wrzndvw.ETXmI ? (Uyu850x6) hZG6iE11.invoke(wrzndvw, Integer.valueOf(i2)) : r22;
+//                                         ?? r7 = wrzndvw.ETXmI ? (Uyu850x6) hZG6iE11.invoke(wrzndvw, Integer.valueOf(i2)) : r22;
                                         if (r7 != 0) {
                                             arrayList7.add(new yluye(wrzndvw, r7));
                                             fArr2 = fArr4;
@@ -3356,7 +3356,7 @@ public final class JSgGb7 {
                                             } else {
                                                 fArr2 = fArr4;
                                                 r11 = r22;
-                                                r20.IexGxNR(arrayList7, arrayList6, fArr2);
+//                                                 r20.IexGxNR(arrayList7, arrayList6, fArr2);
                                                 arrayList6.add(new NNs2qiH1(wrzndvw, (List) r11, (jled6n) r11, 12));
                                             }
                                         }
@@ -3364,7 +3364,7 @@ public final class JSgGb7 {
                                         fArr4 = fArr2;
                                         r22 = r11;
                                     }
-                                    r20.IexGxNR(arrayList7, arrayList6, fArr4);
+//                                     r20.IexGxNR(arrayList7, arrayList6, fArr4);
                                     return arrayList6;
                                 }
                                 z = false;
@@ -3426,7 +3426,7 @@ public final class JSgGb7 {
                                     arrayList4 = arrayList12;
                                     fArr = fArr5;
                                     lv1Var = lv1Var2;
-                                    r20.BeCsUfuE(arrayList10, lv1Var, arrayList4, arrayList3, fArr, fArrOOSfM96gc, arrayList13);
+//                                     r20.BeCsUfuE(arrayList10, lv1Var, arrayList4, arrayList3, fArr, fArrOOSfM96gc, arrayList13);
                                     arrayList2 = arrayList13;
                                     arrayList2.add(new NNs2qiH1(wrzndvw2, (List) null, (jled6n) null, 12));
                                 }
@@ -3455,7 +3455,7 @@ public final class JSgGb7 {
                         hZG6iE11 = hZG6iE9;
                     }
                     ArrayList arrayList14 = arrayList9;
-                    r20.BeCsUfuE(arrayList10, lv1Var2, arrayList12, arrayList11, fArr5, fArrOOSfM96gc, arrayList14);
+//                     r20.BeCsUfuE(arrayList10, lv1Var2, arrayList12, arrayList11, fArr5, fArrOOSfM96gc, arrayList14);
                     return arrayList14;
                 }
             }
@@ -4579,7 +4579,7 @@ public final class JSgGb7 {
         int[] iArr;
         char c;
         char c2;
-        ?? r27;
+//         ?? r27;
         char c3;
         iAknp iaknp;
         boolean z4;
@@ -5309,7 +5309,7 @@ public final class JSgGb7 {
                                                             c5 = 1;
                                                             iArr4 = iArr2;
                                                             iArr = iArr3;
-                                                            r27 = 0;
+//                                                             r27 = 0;
                                                             c3 = c4;
                                                             c2 = c5;
                                                         }
@@ -5320,7 +5320,7 @@ public final class JSgGb7 {
                                                         c5 = 1;
                                                         iArr4 = iArr2;
                                                         iArr = iArr3;
-                                                        r27 = 0;
+//                                                         r27 = 0;
                                                         c3 = c4;
                                                         c2 = c5;
                                                     }
@@ -5701,7 +5701,7 @@ public final class JSgGb7 {
                                         iArr = iArr5;
                                         c4 = 1;
                                         c5 = 1;
-                                        r27 = 0;
+//                                         r27 = 0;
                                         c3 = c4;
                                         c2 = c5;
                                         xuhRWx0Hg xuhrwx0hg25 = jSgGb8.ezDzCv6;
@@ -6066,7 +6066,7 @@ public final class JSgGb7 {
                     i12 = i12;
                     c3 = 1;
                     c2 = 1;
-                    r27 = 0;
+//                     r27 = 0;
                 }
             } catch (Throwable th22) {
                 th = th22;
@@ -9449,7 +9449,7 @@ public final class JSgGb7 {
         final ?? r13;
         float[] fArr6;
         wrznDVW wrzndvw2;
-        ?? r1;
+//         ?? r1;
         List list3;
         long j4;
         float[] fArr7;
@@ -9468,8 +9468,8 @@ public final class JSgGb7 {
         float[] fArr8;
         String str;
         String str2;
-        ?? r2;
-        ?? r3;
+//         ?? r2;
+//         ?? r3;
         BR5hKZl9 bR5hKZl11;
         float fF6rOkeW;
         nyPG7 nypg7;
@@ -9511,7 +9511,7 @@ public final class JSgGb7 {
         wrznDVW wrzndvw3;
         boolean z4;
         Object next2;
-        ?? r18;
+//         ?? r18;
         ynJCihk5 ynjcihk7;
         boolean z5;
         boolean z6;
@@ -10174,7 +10174,7 @@ public final class JSgGb7 {
                 }
                 if (i4 == 0 && fvZMtrYmJGzHHoVv == null && (yluyeVar2 == null || r13 != 0)) {
                     wrzndvw2 = wrzndvw;
-                    ?? r4 = this;
+//                     ?? r4 = this;
                     lv1 lv1VarXBmcM2 = r4.xBmcM(wrzndvw2, listAppendLayerStyleEffects, j, fArr5);
                     list3 = listAppendLayerStyleEffects;
                     j4 = j;
@@ -10427,7 +10427,7 @@ public final class JSgGb7 {
                                             try {
                                                 r3 = this;
                                                 try {
-                                                    r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z10, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
+//                                                     r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z10, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
                                                         @Override // core.dLG4I
                                                         public final Object invoke(Object obj8) throws Throwable {
                                                             yluye yluyeVar4 = yluyeVar2;
@@ -10675,7 +10675,7 @@ public final class JSgGb7 {
                                 boolean z11 = bR5hKZl10 instanceof uPkbNEF;
                                 final List list14 = list5;
                                 r3 = this;
-                                r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z11, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
+//                                 r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z11, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
                                     @Override // core.dLG4I
                                     public final Object invoke(Object obj8) throws Throwable {
                                         yluye yluyeVar4 = yluyeVar2;
@@ -10814,7 +10814,7 @@ public final class JSgGb7 {
                     boolean z12 = bR5hKZl10 instanceof uPkbNEF;
                     final List list15 = list5;
                     r3 = this;
-                    r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z12, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
+//                     r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z12, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
                         @Override // core.dLG4I
                         public final Object invoke(Object obj8) throws Throwable {
                             yluye yluyeVar4 = yluyeVar2;
@@ -10918,7 +10918,7 @@ public final class JSgGb7 {
                 boolean z13 = bR5hKZl10 instanceof uPkbNEF;
                 final List list16 = list5;
                 r3 = this;
-                r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z13, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
+//                 r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z13, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
                     @Override // core.dLG4I
                     public final Object invoke(Object obj8) throws Throwable {
                         yluye yluyeVar4 = yluyeVar2;
@@ -11188,7 +11188,7 @@ public final class JSgGb7 {
             boolean z14 = bR5hKZl10 instanceof uPkbNEF;
             final List list17 = list5;
             r3 = this;
-            r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z14, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
+//             r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z14, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
                 @Override // core.dLG4I
                 public final Object invoke(Object obj8) throws Throwable {
                     yluye yluyeVar4 = yluyeVar2;
@@ -11455,7 +11455,7 @@ public final class JSgGb7 {
         boolean z15 = bR5hKZl10 instanceof uPkbNEF;
         final List list18 = list5;
         r3 = this;
-        r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z15, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
+//         r3.UhKhm3qDn(list3, ynjcihk5, dSuqhX, fArr6, i18, fvZMtrYmJGzHHoVv, u8KyugD, i5, objNRQYckxJL, z15, v0kqJSUdFZ2CUi, list4, fArr8, this.UgSSdblux.ADIKda(wrzndvw, map, list3, list, j, j2, map2, map3, map4), wrzndvw.f6rOkeW, objNRQYckxJL, new dLG4I() { // from class: ueDnRI
             @Override // core.dLG4I
             public final Object invoke(Object obj8) throws Throwable {
                 yluye yluyeVar4 = yluyeVar2;
@@ -11698,7 +11698,7 @@ public final class JSgGb7 {
     }
 
     public final Voy7nJ yAWRFT8N(wrznDVW wrzndvw, long j) {
-        ?? r18;
+//         ?? r18;
         yluye yluyeVar;
         wrzndvw.getClass();
         Voy7nJ voy7nJUJwlhs = UJwlhs(wrzndvw, j);
@@ -11746,13 +11746,13 @@ public final class JSgGb7 {
                         }
                     }
                 } else {
-                    r18 = 1;
+//                     r18 = 1;
                 }
             } else {
-                r18 = 1;
+//                 r18 = 1;
             }
         } else {
-            r18 = 1;
+//             r18 = 1;
         }
         if (list.isEmpty()) {
             return voy7nJUJwlhs;

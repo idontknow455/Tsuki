@@ -420,8 +420,8 @@ public class Global extends ImporterTopLevel {
     }
 
     public static Object runCommand(Context context, Scriptable scriptable, Object[] objArr, Function function) {
-        ?? r2;
-        ?? r3;
+//         ?? r2;
+//         ?? r3;
         Object obj;
         Scriptable scriptable2;
         String[] strArr;
@@ -429,7 +429,7 @@ public class Global extends ImporterTopLevel {
         InputStream inputStream;
         Object property;
         OutputStream err;
-        ?? r16;
+//         ?? r16;
         String[] strArr2;
         Object outputStream;
         Object obj2;
@@ -560,8 +560,8 @@ public class Global extends ImporterTopLevel {
             r3 = obj2;
             r16 = outputStream2;
         } else {
-            r2 = 0;
-            r3 = 0;
+//             r2 = 0;
+//             r3 = 0;
             obj = null;
             scriptable2 = null;
             strArr = null;
@@ -569,7 +569,7 @@ public class Global extends ImporterTopLevel {
             inputStream = null;
             property = null;
             err = null;
-            r16 = 0;
+//             r16 = 0;
         }
         Global global = getInstance(function);
         if (out == null) {
@@ -588,7 +588,7 @@ public class Global extends ImporterTopLevel {
                 strArr4[length + i3] = ScriptRuntime.toString((Object) r2[i3]);
             }
         }
-        ?? r12 = out;
+//         ?? r12 = out;
         Scriptable scriptable5 = scriptable2;
         int iRunProcess = runProcess(strArr4, strArr, file, inputStream, r12, outputStream3);
         if (r3 != 0) {

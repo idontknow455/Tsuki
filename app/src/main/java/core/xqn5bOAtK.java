@@ -74,7 +74,7 @@ public abstract class xqn5bOAtK {
 //         if (r6 >= 1) goto L54;
 //      */
     
-        r5 = 1;
+//         r5 = 1;
 //      */
     
         r5 = r6;
@@ -100,13 +100,13 @@ public abstract class xqn5bOAtK {
 //         if (r6 >= 1) goto L63;
 //      */
     
-        r2 = 1;
+//         r2 = 1;
 //      */
     
         r2 = r6;
 //      */
     
-        r1.add(java.lang.Long.valueOf((long) java.lang.Math.floor((r10 / ((double) r2)) + 0.5d)));
+//         r1.add(java.lang.Long.valueOf((long) java.lang.Math.floor((r10 / ((double) r2)) + 0.5d)));
 //      */
     
         r0 = new java.util.ArrayList();
@@ -123,10 +123,10 @@ public abstract class xqn5bOAtK {
 //         if (((java.lang.Number) r5).longValue() < r23) goto L89;
 //      */
     
-        r0.add(r5);
+//         r0.add(r5);
 //      */
     
-        return r0;
+//         return r0;
 //      */
     
         r0 = core.p54LN8d.udFZ2CUi(r0 - 1, 0);
@@ -140,7 +140,7 @@ public abstract class xqn5bOAtK {
 //         if (r7.QVd7WzeM == false) goto L91;
 //      */
     
-        r5.add(java.lang.Long.valueOf(r21 - core.QJYaQJypl.RJNeFuOXC((((double) r7.nextInt()) * 1000.0d) / ((double) r6))));
+//         r5.add(java.lang.Long.valueOf(r21 - core.QJYaQJypl.RJNeFuOXC((((double) r7.nextInt()) * 1000.0d) / ((double) r6))));
 //      */
     
         r0 = new java.util.ArrayList();
@@ -157,10 +157,10 @@ public abstract class xqn5bOAtK {
 //         if (((java.lang.Number) r2).longValue() < r23) goto L95;
 //      */
     
-        r0.add(r2);
+//         r0.add(r2);
 //      */
     
-        return r0;
+//         return r0;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

@@ -1809,11 +1809,11 @@ public final class NnFHqt {
         String str11;
         String str12;
         float f2;
-        ?? arrayList3;
+//         ?? arrayList3;
         BR5hKZl9 cHcog;
         Object objQVd7WzeM2;
         LRzXLP lRzXLP;
-        ?? arrayList4;
+//         ?? arrayList4;
         Object objQVd7WzeM3;
         float f3;
         float f4;
@@ -4990,7 +4990,7 @@ public final class NnFHqt {
         char c;
         char c2;
         int i;
-        ?? arrayList;
+//         ?? arrayList;
         char c3;
         Zk6Q0Gjpq zk6Q0Gjpq;
         Object fgwhn;
@@ -5153,7 +5153,7 @@ public final class NnFHqt {
         List list;
         String str;
         Gs0LuPN gs0LuPN;
-        ?? r19;
+//         ?? r19;
         String str2 = "opacity";
         cIEeezFy.getClass();
         Map map2 = cIEeezFy.wG8XtF;
@@ -5161,10 +5161,10 @@ public final class NnFHqt {
             Gs0LuPN gs0LuPN2 = new Gs0LuPN();
             owCtUf owctuf = new owCtUf();
             Iterator it2 = cIEeezFy.f6rOkeW.iterator();
-            ?? r4 = owctuf;
+//             ?? r4 = owctuf;
             while (it2.hasNext()) {
                 wrznDVW wrzndvw = (wrznDVW) it2.next();
-                ?? gs0LuPN3 = new Gs0LuPN();
+//                 ?? gs0LuPN3 = new Gs0LuPN();
                 String strHFMOOd6dn = wrzndvw.HFMOOd6dn();
                 List list2 = wrzndvw.wZgCypW;
                 gs0LuPN3.v1apS(strHFMOOd6dn, "id");
@@ -5431,8 +5431,8 @@ public final class NnFHqt {
                 if (sv0x9qWZgCypW != null) {
                     gs0LuPN3.v1apS(EdgpIq(sv0x9qWZgCypW), "warp");
                 }
-                ?? r0 = r19;
-                r0.LyrUgTu(gs0LuPN3);
+//                 ?? r0 = r19;
+//                 r0.LyrUgTu(gs0LuPN3);
                 r4 = r0;
                 map2 = map;
                 it2 = it;
@@ -5441,80 +5441,80 @@ public final class NnFHqt {
             }
             String str6 = str2;
             Map map3 = map2;
-            ?? r22 = gs0LuPN2;
-            r22.v1apS(r4, "layers");
+//             ?? r22 = gs0LuPN2;
+//             r22.v1apS(r4, "layers");
             Map map4 = cIEeezFy.whjgU;
             Gs0LuPN gs0LuPN9 = new Gs0LuPN();
             for (Map.Entry entry3 : map4.entrySet()) {
                 gs0LuPN9.v1apS(String.valueOf(((Integer) entry3.getValue()).intValue()), (String) entry3.getKey());
             }
-            r22.v1apS(gs0LuPN9, "transformX");
+//             r22.v1apS(gs0LuPN9, "transformX");
             Map map5 = cIEeezFy.ezDzCv6;
             Gs0LuPN gs0LuPN10 = new Gs0LuPN();
             for (Map.Entry entry4 : map5.entrySet()) {
                 gs0LuPN10.v1apS(String.valueOf(((Integer) entry4.getValue()).intValue()), (String) entry4.getKey());
             }
-            r22.v1apS(gs0LuPN10, "transformY");
+//             r22.v1apS(gs0LuPN10, "transformY");
             Map map6 = cIEeezFy.ul9uLJUM;
             Gs0LuPN gs0LuPN11 = new Gs0LuPN();
             for (Map.Entry entry5 : map6.entrySet()) {
                 gs0LuPN11.v1apS(String.valueOf(((Integer) entry5.getValue()).intValue()), (String) entry5.getKey());
             }
-            r22.v1apS(gs0LuPN11, "scale");
+//             r22.v1apS(gs0LuPN11, "scale");
             Map map7 = cIEeezFy.l844Z;
             Gs0LuPN gs0LuPN12 = new Gs0LuPN();
             for (Map.Entry entry6 : map7.entrySet()) {
                 gs0LuPN12.v1apS(String.valueOf(((Integer) entry6.getValue()).intValue()), (String) entry6.getKey());
             }
-            r22.v1apS(gs0LuPN12, "transformZ");
+//             r22.v1apS(gs0LuPN12, "transformZ");
             Map map8 = cIEeezFy.UgSSdblux;
             Gs0LuPN gs0LuPN13 = new Gs0LuPN();
             for (Map.Entry entry7 : map8.entrySet()) {
                 gs0LuPN13.v1apS(String.valueOf(((Integer) entry7.getValue()).intValue()), (String) entry7.getKey());
             }
-            r22.v1apS(gs0LuPN13, "rotateX");
+//             r22.v1apS(gs0LuPN13, "rotateX");
             Map map9 = cIEeezFy.HFMOOd6dn;
             Gs0LuPN gs0LuPN14 = new Gs0LuPN();
             for (Map.Entry entry8 : map9.entrySet()) {
                 gs0LuPN14.v1apS(String.valueOf(((Integer) entry8.getValue()).intValue()), (String) entry8.getKey());
             }
-            r22.v1apS(gs0LuPN14, "rotateY");
+//             r22.v1apS(gs0LuPN14, "rotateY");
             Map map10 = cIEeezFy.pCMOplmOO;
             Gs0LuPN gs0LuPN15 = new Gs0LuPN();
             for (Map.Entry entry9 : map10.entrySet()) {
                 gs0LuPN15.v1apS(String.valueOf(((Integer) entry9.getValue()).intValue()), (String) entry9.getKey());
             }
-            r22.v1apS(gs0LuPN15, "scaleY");
+//             r22.v1apS(gs0LuPN15, "scaleY");
             Map map11 = cIEeezFy.ADIKda;
             Gs0LuPN gs0LuPN16 = new Gs0LuPN();
             for (Map.Entry entry10 : map11.entrySet()) {
                 gs0LuPN16.v1apS(String.valueOf(((Integer) entry10.getValue()).intValue()), (String) entry10.getKey());
             }
-            r22.v1apS(gs0LuPN16, "rotate");
+//             r22.v1apS(gs0LuPN16, "rotate");
             Map map12 = cIEeezFy.AAWjF6fH;
             Gs0LuPN gs0LuPN17 = new Gs0LuPN();
             for (Map.Entry entry11 : map12.entrySet()) {
                 gs0LuPN17.v1apS(String.valueOf(((Float) entry11.getValue()).floatValue()), (String) entry11.getKey());
             }
-            r22.v1apS(gs0LuPN17, "anchorX");
+//             r22.v1apS(gs0LuPN17, "anchorX");
             Map map13 = cIEeezFy.QVd7WzeM;
             Gs0LuPN gs0LuPN18 = new Gs0LuPN();
             for (Map.Entry entry12 : map13.entrySet()) {
                 gs0LuPN18.v1apS(String.valueOf(((Float) entry12.getValue()).floatValue()), (String) entry12.getKey());
             }
-            r22.v1apS(gs0LuPN18, "anchorY");
+//             r22.v1apS(gs0LuPN18, "anchorY");
             Map map14 = cIEeezFy.ETXmI;
             Gs0LuPN gs0LuPN19 = new Gs0LuPN();
             for (Map.Entry entry13 : map14.entrySet()) {
                 gs0LuPN19.v1apS(String.valueOf(((Float) entry13.getValue()).floatValue()), (String) entry13.getKey());
             }
-            r22.v1apS(gs0LuPN19, str6);
+//             r22.v1apS(gs0LuPN19, str6);
             Map map15 = cIEeezFy.yzolvGg;
             Gs0LuPN gs0LuPN20 = new Gs0LuPN();
             for (Map.Entry entry14 : map15.entrySet()) {
                 gs0LuPN20.v1apS(String.valueOf(((Boolean) entry14.getValue()).booleanValue()), (String) entry14.getKey());
             }
-            r22.v1apS(gs0LuPN20, "visibility");
+//             r22.v1apS(gs0LuPN20, "visibility");
             Map map16 = cIEeezFy.LyrUgTu;
             Gs0LuPN gs0LuPN21 = new Gs0LuPN();
             for (Map.Entry entry15 : map16.entrySet()) {
@@ -5523,19 +5523,19 @@ public final class NnFHqt {
                 str8.getClass();
                 gs0LuPN21.v1apS(str8, str7);
             }
-            r22.v1apS(gs0LuPN21, "blendMode");
+//             r22.v1apS(gs0LuPN21, "blendMode");
             Map map17 = cIEeezFy.wZgCypW;
             Gs0LuPN gs0LuPN22 = new Gs0LuPN();
             for (Map.Entry entry16 : map17.entrySet()) {
                 gs0LuPN22.v1apS(String.valueOf(((Float) entry16.getValue()).floatValue()), (String) entry16.getKey());
             }
-            r22.v1apS(gs0LuPN22, "blendOpacity");
+//             r22.v1apS(gs0LuPN22, "blendOpacity");
             Map map18 = cIEeezFy.K9OlLG;
             Gs0LuPN gs0LuPN23 = new Gs0LuPN();
             for (Map.Entry entry17 : map18.entrySet()) {
                 gs0LuPN23.v1apS(String.valueOf(((Float) entry17.getValue()).floatValue()), (String) entry17.getKey());
             }
-            r22.v1apS(gs0LuPN23, "blendStrength");
+//             r22.v1apS(gs0LuPN23, "blendStrength");
             Map map19 = cIEeezFy.VqSO4Lt;
             Gs0LuPN gs0LuPN24 = new Gs0LuPN();
             for (Map.Entry entry18 : map19.entrySet()) {
@@ -5544,16 +5544,16 @@ public final class NnFHqt {
                 str10.getClass();
                 gs0LuPN24.v1apS(str10, str9);
             }
-            r22.v1apS(gs0LuPN24, "maskMode");
+//             r22.v1apS(gs0LuPN24, "maskMode");
             Map map20 = cIEeezFy.qLct9R1Ik;
             Gs0LuPN gs0LuPN25 = new Gs0LuPN();
             for (Map.Entry entry19 : map20.entrySet()) {
                 gs0LuPN25.v1apS(String.valueOf(((Boolean) entry19.getValue()).booleanValue()), (String) entry19.getKey());
             }
-            r22.v1apS(gs0LuPN25, "motionBlur");
-            r22.LjzdkTaiR("shutterAngle", cIEeezFy.rj2oTU);
-            r22.O6GpiiET(cIEeezFy.rGxYDgGQl, "backgroundColor");
-            r22.LjzdkTaiR("textPxPerUnit", 2.75d);
+//             r22.v1apS(gs0LuPN25, "motionBlur");
+//             r22.LjzdkTaiR("shutterAngle", cIEeezFy.rj2oTU);
+//             r22.O6GpiiET(cIEeezFy.rGxYDgGQl, "backgroundColor");
+//             r22.LjzdkTaiR("textPxPerUnit", 2.75d);
             owCtUf owctuf4 = new owCtUf();
             for (xG1gGP xg1ggp : cIEeezFy.O6GpiiET) {
                 String str11 = xg1ggp.whjgU;
@@ -5567,14 +5567,14 @@ public final class NnFHqt {
                     owctuf4.LyrUgTu(gs0LuPN26);
                 }
             }
-            r22.v1apS(owctuf4, "markers");
+//             r22.v1apS(owctuf4, "markers");
             Map map21 = cIEeezFy.v1apS;
             Gs0LuPN gs0LuPN27 = new Gs0LuPN();
             for (Map.Entry entry20 : map21.entrySet()) {
                 gs0LuPN27.v1apS(String.valueOf(((Float) entry20.getValue()).floatValue()), (String) entry20.getKey());
             }
-            r22.v1apS(gs0LuPN27, "volume");
-            r22.kYyJL6z("gridVisible", cIEeezFy.whjgU().f6rOkeW);
+//             r22.v1apS(gs0LuPN27, "volume");
+//             r22.kYyJL6z("gridVisible", cIEeezFy.whjgU().f6rOkeW);
             if (!kpF3wsvz.efpUr(cIEeezFy.whjgU(), NCJVZmqK.f6rOkeW(NCJVZmqK.ADIKda, cIEeezFy.whjgU().f6rOkeW, 0, 0L, 0.0f, false, false, 0.0f, false, 254))) {
                 Gs0LuPN gs0LuPN28 = new Gs0LuPN();
                 gs0LuPN28.rGxYDgGQl(cIEeezFy.whjgU().ezDzCv6(), "divisions");
@@ -5586,10 +5586,10 @@ public final class NnFHqt {
                 if (!cIEeezFy.whjgU().l844Z()) {
                     gs0LuPN28.kYyJL6z("motionPath", false);
                 }
-                r22.v1apS(gs0LuPN28, "guides");
+//                 r22.v1apS(gs0LuPN28, "guides");
             }
-            r22.v1apS(cIEeezFy.kYyJL6z, "previewQuality");
-            r22.kYyJL6z("groupSpanGates", true);
+//             r22.v1apS(cIEeezFy.kYyJL6z, "previewQuality");
+//             r22.kYyJL6z("groupSpanGates", true);
             OymPr oymPr = hdYbi.wG8XtF;
             ArrayList arrayList = new ArrayList(vughN.nRQYckxJL(oymPr, 10));
             Iterator it5 = oymPr.iterator();
@@ -5602,7 +5602,7 @@ public final class NnFHqt {
             }
             Set<String> setVeVFw0SX = BVWVeKmIb.veVFw0SX(arrayList);
             for (String str12 : setVeVFw0SX) {
-                r22.v1apS(nccOKIk2y(cIEeezFy.ezDzCv6(str12)), str12);
+//                 r22.v1apS(nccOKIk2y(cIEeezFy.ezDzCv6(str12)), str12);
             }
             Map map22 = cIEeezFy.u7AVZt5;
             LinkedHashMap linkedHashMap = new LinkedHashMap();
@@ -5616,7 +5616,7 @@ public final class NnFHqt {
                 for (Map.Entry entry22 : linkedHashMap.entrySet()) {
                     gs0LuPN29.v1apS(nccOKIk2y((Map) entry22.getValue()), (String) entry22.getKey());
                 }
-                r22.v1apS(gs0LuPN29, "kfChannels");
+//                 r22.v1apS(gs0LuPN29, "kfChannels");
             }
             Map map23 = cIEeezFy.nccOKIk2y;
             LinkedHashMap linkedHashMap2 = new LinkedHashMap();
@@ -5627,7 +5627,7 @@ public final class NnFHqt {
             }
             String str13 = "enabled";
             if (!linkedHashMap2.isEmpty()) {
-                ?? gs0LuPN30 = new Gs0LuPN();
+//                 ?? gs0LuPN30 = new Gs0LuPN();
                 for (Map.Entry entry24 : linkedHashMap2.entrySet()) {
                     String str14 = (String) entry24.getKey();
                     Map map24 = (Map) entry24.getValue();
@@ -5642,10 +5642,10 @@ public final class NnFHqt {
                     }
                     gs0LuPN30.v1apS(gs0LuPN31, str14);
                 }
-                r22.v1apS(gs0LuPN30, "expressions");
+//                 r22.v1apS(gs0LuPN30, "expressions");
             }
             if (!map3.isEmpty()) {
-                r22.v1apS(AbstractC1040uz.rGxYDgGQl(map3), "cameraTracks");
+//                 r22.v1apS(AbstractC1040uz.rGxYDgGQl(map3), "cameraTracks");
             }
             Map map25 = cIEeezFy.efpUr;
             LinkedHashMap linkedHashMap3 = new LinkedHashMap();
@@ -5655,11 +5655,11 @@ public final class NnFHqt {
                 }
             }
             if (!linkedHashMap3.isEmpty()) {
-                ?? gs0LuPN33 = new Gs0LuPN();
+//                 ?? gs0LuPN33 = new Gs0LuPN();
                 for (Map.Entry entry27 : linkedHashMap3.entrySet()) {
                     String str16 = (String) entry27.getKey();
                     List list3 = (List) entry27.getValue();
-                    ?? owctuf5 = new owCtUf();
+//                     ?? owctuf5 = new owCtUf();
                     Iterator it6 = list3.iterator();
                     while (it6.hasNext()) {
                         HyAptSK hyAptSK = (HyAptSK) it6.next();
@@ -5696,7 +5696,7 @@ public final class NnFHqt {
                     gs0LuPN33.v1apS(owctuf5, str16);
                     str13 = str13;
                 }
-                r22.v1apS(gs0LuPN33, "fx");
+//                 r22.v1apS(gs0LuPN33, "fx");
             }
             MotionBlurLayerManager.writeLayerShuttersToProjectJson(r22);
             LayerStyleManager.writeLayerStylesToProjectJson(r22);
@@ -6412,8 +6412,8 @@ public final class NnFHqt {
         Object qTFpCLH6;
         Object qTFpCLH7;
         Object qTFpCLH8;
-        ?? arrayList;
-        ?? arrayList2;
+//         ?? arrayList;
+//         ?? arrayList2;
         Object qTFpCLH9;
         OfhZnUJa ofhZnUJa = new OfhZnUJa(131071, null);
         if (gs0LuPN == null) {

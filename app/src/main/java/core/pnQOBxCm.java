@@ -54,8 +54,8 @@ public final class pnQOBxCm implements qqwvC3 {
         cbGm3L cbgm3l;
         JAvXTOIr7 jAvXTOIr8;
         ArrayList arrayList3;
-        ?? arrayList4;
-        ?? arrayList5;
+//         ?? arrayList4;
+//         ?? arrayList5;
         Object obj;
         DFY8Tr9 dFY8Tr9;
         List list2;
@@ -600,7 +600,7 @@ public final class pnQOBxCm implements qqwvC3 {
                     arrayList4 = arrayList4;
                     while (i120 < size9) {
                         Object obj4 = arrayList8.get(i120);
-                        ?? r52 = arrayList4;
+//                         ?? r52 = arrayList4;
                         if (((trJvN1QP) obj4).f6rOkeW > ((trJvN1QP) jAvXTOIr8.last()).f6rOkeW) {
                             arrayList5.add(obj4);
                         }
@@ -608,7 +608,7 @@ public final class pnQOBxCm implements qqwvC3 {
                         arrayList4 = r52;
                     }
                 }
-                ?? r53 = arrayList4;
+//                 ?? r53 = arrayList4;
                 if (!arrayList3.isEmpty()) {
                     obj = arrayList3.get(0);
                     int i121 = ((trJvN1QP) obj).AAWjF6fH;

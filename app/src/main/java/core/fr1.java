@@ -164,7 +164,7 @@ public final class fr1 {
 
     public static float[] ETXmI(float f, float f2, float f3, float f4, float f5, float f6, float f7) {
         int i;
-        ?? r18;
+//         ?? r18;
         int i2 = 0;
         boolean z = true;
         boolean z2 = f == f4;
@@ -211,7 +211,7 @@ public final class fr1 {
             r18 = z;
         } else {
             i = 0;
-            r18 = 1;
+//             r18 = 1;
             double dAcos = Math.acos(d);
             double dSin = Math.sin(dAcos);
             double d3 = f7;

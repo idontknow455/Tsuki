@@ -208,7 +208,7 @@ public final class XeFtj {
             int i16 = 0;
             while (i12 < i13) {
                 i16 = tqnzqG.ADIKda[i12] & 255;
-                ?? r8 = z;
+//                 ?? r8 = z;
                 switch (i16) {
                     case 0:
                     case Token.EMPTY /* 132 */:
@@ -1200,7 +1200,7 @@ public final class XeFtj {
                     case Token.XMLEND /* 152 */:
                         pCMOplmOO();
                         pCMOplmOO();
-                        r8 = 1;
+//                         r8 = 1;
                         AAWjF6fH(r8);
                         i = 5;
                         iUgSSdblux = 0;
@@ -3213,7 +3213,7 @@ public final class XeFtj {
                     case 190:
                     case 193:
                         pCMOplmOO();
-                        r8 = 1;
+//                         r8 = 1;
                         AAWjF6fH(r8);
                         i = 5;
                         iUgSSdblux = 0;

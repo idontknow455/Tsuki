@@ -37,8 +37,8 @@ public final class J38UB {
                 while (true) {
                     if (wPeoRG5 != null) {
                         if ((wPeoRG5.QVd7WzeM & 32) != 0) {
-                            ?? J8bBm6Bc = wPeoRG5;
-                            ?? vu2eyto2 = 0;
+//                             ?? J8bBm6Bc = wPeoRG5;
+//                             ?? vu2eyto2 = 0;
                             while (J8bBm6Bc != 0) {
                                 if (J8bBm6Bc instanceof cyF6uYmy) {
                                     cyF6uYmy cyf6uymy = (cyF6uYmy) J8bBm6Bc;
