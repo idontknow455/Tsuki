@@ -225,7 +225,4 @@ final class AutoValue_FaceLandmarker_FaceLandmarkerOptions extends FaceLandmarke
         return v9PYFr2V.K9OlLG(sb, this.errorListener, "}");
     }
 
-    public /* synthetic */ AutoValue_FaceLandmarker_FaceLandmarkerOptions(BaseOptions baseOptions, RunningMode runningMode, Optional optional, Optional optional2, Optional optional3, Optional optional4, boolean z, boolean z2, Optional optional5, Optional optional6) {
-        this(baseOptions, runningMode, optional, optional2, optional3, optional4, z, z2, optional5, optional6);
-    }
 }
