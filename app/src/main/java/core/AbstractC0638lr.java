@@ -187,48 +187,8 @@ public abstract class AbstractC0638lr {
         return v9PYFr2V.whjgU(f3, f2, f, f2);
     }
 
-//     jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v0 int, still in use, count: 3, list:
-//   (r0v0 int) from 0x0007: SWITCH (r0v0 int)
- case -1811142716: goto B:118:0x0130
- case -1811142715: goto B:113:0x0123
- case -1811142714: goto B:108:0x0116
- case -1811142713: goto B:103:0x0109
- case -1811142712: goto B:98:0x00fc
- case -1811142711: goto B:93:0x00ef
- case -1811142710: goto B:88:0x00e2
- case -1811142709: goto B:83:0x00d5
- case -1811142708: goto B:78:0x00c8
- case -1811142707: goto B:73:0x00bb
- default: goto B:5:0x000a A[RegionRef:SW:4]
-//   (r0v0 int) from 0x000a: SWITCH (r0v0 int)
- case -1811142685: goto B:68:0x00ae
- case -1811142684: goto B:63:0x00a1
- case -1811142683: goto B:58:0x0094
- default: goto B:6:0x000d A[RegionRef:SW:5]
-//   (r0v0 int) from 0x000d: SWITCH (r0v0 int)
- case 80123371: goto B:53:0x0087
- case 80123372: goto B:48:0x007a
- case 80123373: goto B:43:0x006d
- case 80123374: goto B:38:0x0060
- case 80123375: goto B:33:0x0053
- case 80123376: goto B:28:0x0046
- case 80123377: goto B:23:0x0039
- case 80123378: goto B:18:0x002c
- case 80123379: goto B:13:0x001f
- case 80123380: goto B:8:0x0012
- default: goto B:331:? A[RegionRef:SW:6]
-//     	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-//     	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-//     	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
-//     	at jadx.core.utils.InsnRemover.remove(InsnRemover.java:226)
-//     	at jadx.core.utils.InsnRemover.remove(InsnRemover.java:215)
-//     	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.replaceWithMergedSwitch(SwitchOverStringVisitor.java:355)
-//     	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.restoreSwitchOverString(SwitchOverStringVisitor.java:111)
-//     	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.visitRegion(SwitchOverStringVisitor.java:72)
-//     	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseIterativeStepInternal(DepthRegionTraversal.java:140)
-//     	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseIterative(DepthRegionTraversal.java:47)
-//     	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.visit(SwitchOverStringVisitor.java:66)
-//      */
+    // Removed invalid orphaned JADX switch pseudocode.
+
     public static String ETXmI(String str) {
         switch (str) {
             case "kotlin.jvm.internal.DoubleCompanionObject":

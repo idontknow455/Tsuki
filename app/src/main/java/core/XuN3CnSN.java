@@ -2084,7 +2084,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String DlTIRa(String str) {
-        return x81uH1X.ETXmI(str, "Preset 窶・, str, "窶・saved.");
+        return x81uH1X.ETXmI(str, "Preset 窶・", str, "窶・saved.");
     }
 
     @Override // core.clnTCv2M
@@ -2652,7 +2652,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Hn9f5(int i, int i2) {
-        return lwH0w.AAWjF6fH("笳・, i, " 竊・笳・, i2);
+        return lwH0w.AAWjF6fH("笳・", i, " 竊・笳・", i2);
     }
 
     @Override // core.clnTCv2M
@@ -3146,7 +3146,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String KYmEY(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Delete 窶・, str, "窶・");
+        return H6OWkXZ5h.VqSO4Lt("Delete 窶・", str, "窶・");
     }
 
     @Override // core.clnTCv2M
@@ -4161,7 +4161,7 @@ public final class XuN3CnSN implements clnTCv2M {
     @Override // core.clnTCv2M
     public final String QVEUB(float f) {
         int i = (int) f;
-        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "ﾃ・);
+        return v9PYFr2V.AAWjF6fH(f == ((float) i) ? String.valueOf(i) : String.valueOf(f), "ﾃ・");
     }
 
     @Override // core.clnTCv2M
@@ -4231,9 +4231,9 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Qt5omzVZV(int i, int i2) {
-        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("This phone's video encoder supports up to ", "ﾃ・, i, " 窶・the file will be ", i2);
+        StringBuilder sbQLct9R1Ik = lwH0w.qLct9R1Ik("This phone's video encoder supports up to ", "ﾃ・", i, " 窶・the file will be ", i2);
         sbQLct9R1Ik.append(i);
-        sbQLct9R1Ik.append("ﾃ・);
+        sbQLct9R1Ik.append("ﾃ・");
         sbQLct9R1Ik.append(i2);
         sbQLct9R1Ik.append(".");
         return sbQLct9R1Ik.toString();
@@ -4654,7 +4654,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String T7yOJhhY(String str) {
-        return x81uH1X.ETXmI(str, "Font 窶・, str, "窶・isn't installed. The default font is used.");
+        return x81uH1X.ETXmI(str, "Font 窶・", str, "窶・isn't installed. The default font is used.");
     }
 
     @Override // core.clnTCv2M
@@ -5666,7 +5666,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String ZLvIgRiFz(String str) {
-        return x81uH1X.ETXmI(str, "Show 窶・, str, "窶・only when");
+        return x81uH1X.ETXmI(str, "Show 窶・", str, "窶・only when");
     }
 
     @Override // core.clnTCv2M
@@ -5701,7 +5701,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String Ze6oUn(String str) {
-        return H6OWkXZ5h.VqSO4Lt("窶・, str, "窶・updated");
+        return H6OWkXZ5h.VqSO4Lt("窶・", str, "窶・updated");
     }
 
     @Override // core.clnTCv2M
@@ -6014,7 +6014,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String bBYynVQU0(int i, String str, String str2) {
-        return str + "窶・ + str2 + "s ﾂｷ " + i + " repeated";
+        return str + "窶・" + str2 + "s ﾂｷ " + i + " repeated";
     }
 
     @Override // core.clnTCv2M
@@ -6997,7 +6997,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String h3AhcO61(String str) {
-        return x81uH1X.ETXmI(str, "Delete preset 窶・, str, "窶・");
+        return x81uH1X.ETXmI(str, "Delete preset 窶・", str, "窶・");
     }
 
     @Override // core.clnTCv2M
@@ -7621,7 +7621,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String kAIBts8Y(String str) {
-        return x81uH1X.ETXmI(str, "IK 窶・, str, "窶・holds this bone: drag the handle, or lower its weight to turn the bone.");
+        return x81uH1X.ETXmI(str, "IK 窶・", str, "窶・holds this bone: drag the handle, or lower its weight to turn the bone.");
     }
 
     @Override // core.clnTCv2M
@@ -8116,7 +8116,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String mN2S8r5E8(String str) {
-        return H6OWkXZ5h.VqSO4Lt("Saved 窶・, str, "窶・to Presets");
+        return H6OWkXZ5h.VqSO4Lt("Saved 窶・", str, "窶・to Presets");
     }
 
     @Override // core.clnTCv2M
@@ -8975,7 +8975,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String qeHVffBS() {
-        return "Mirror 竊・;
+        return "Mirror 竊・";
     }
 
     @Override // core.clnTCv2M
@@ -10477,7 +10477,7 @@ public final class XuN3CnSN implements clnTCv2M {
 
     @Override // core.clnTCv2M
     public final String yv9I8(String str, String str2) {
-        return H6OWkXZ5h.rj2oTU("Shown ", str, "窶・, str2);
+        return H6OWkXZ5h.rj2oTU("Shown ", str, "窶・", str2);
     }
 
     @Override // core.clnTCv2M
