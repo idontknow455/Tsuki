@@ -128,7 +128,4 @@ final class AutoValue_BaseOptions extends BaseOptions {
         return v9PYFr2V.K9OlLG(sb, this.delegateOptions, "}");
     }
 
-    public /* synthetic */ AutoValue_BaseOptions(Optional optional, Optional optional2, Optional optional3, Delegate delegate, Optional optional4) {
-        this(optional, optional2, optional3, delegate, optional4);
-    }
 }
