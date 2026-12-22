@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 public final /* synthetic */ class nzA5YC extends igZqu implements HZG6iE9 {
     public final /* synthetic */ Object O6GpiiET;

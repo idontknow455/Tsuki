@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.content.ClipData;
 import android.content.ClipboardManager;

@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import androidx.compose.foundation.layout.FillElement;
 import androidx.compose.foundation.layout.K1RHrz;

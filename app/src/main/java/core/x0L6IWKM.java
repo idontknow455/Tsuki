@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 public final /* synthetic */ class x0L6IWKM extends igZqu implements HZG6iE9 {
     public static final x0L6IWKM VqSO4Lt = new x0L6IWKM(2, NvEbgrG1.class, "decodeModelImage", "decodeModelImage([BI)Lcom/tsuki/tsuki/model3d/DecodedModelImage;", 1);

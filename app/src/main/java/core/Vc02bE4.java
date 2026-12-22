@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.graphics.Rect;
 import android.os.Build;

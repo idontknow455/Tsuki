@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.graphics.drawable.Drawable;
 import java.io.File;

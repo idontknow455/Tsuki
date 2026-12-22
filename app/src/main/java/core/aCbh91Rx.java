@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.view.KeyCharacterMap;
 import android.view.KeyEvent;

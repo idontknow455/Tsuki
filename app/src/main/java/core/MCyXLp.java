@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 public final /* synthetic */ class MCyXLp extends igZqu implements dLG4I {
     public final /* synthetic */ int VqSO4Lt = 0;

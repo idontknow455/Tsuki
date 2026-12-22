@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 public final /* synthetic */ class li92Nyw extends igZqu implements dLG4I {
     public final /* synthetic */ float LjzdkTaiR;

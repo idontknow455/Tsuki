@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;

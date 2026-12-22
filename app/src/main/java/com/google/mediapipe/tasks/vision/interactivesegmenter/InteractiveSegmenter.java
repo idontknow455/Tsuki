@@ -148,7 +148,7 @@ public final class InteractiveSegmenter extends BaseVisionTaskApi {
             final /* synthetic */ int val$qualityScoresOutStreamIndex;
             final /* synthetic */ InteractiveSegmenterOptions val$segmenterOptions;
 
-            public C02901() {
+//             public C02901() {
                 i = size4;
                 interactiveSegmenterOptions = interactiveSegmenterOptions;
                 i = size;
@@ -311,7 +311,7 @@ public final class InteractiveSegmenter extends BaseVisionTaskApi {
         final /* synthetic */ int val$qualityScoresOutStreamIndex;
         final /* synthetic */ InteractiveSegmenterOptions val$segmenterOptions;
 
-        public C02901() {
+//         public C02901() {
             i = size4;
             interactiveSegmenterOptions = interactiveSegmenterOptions;
             i = size;

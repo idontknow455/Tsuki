@@ -64,7 +64,7 @@ public abstract class K1RHrz extends V1u4irID implements ocRHAsFW {
         if (tobfirtq.QVd7WzeM.ADIKda != lEQ3MlMC.ENUM) {
             return type;
         }
-        ?? r0 = (Type) new ArrayList();
+//         ?? r0 = (Type) new ArrayList();
         Iterator it = ((List) type).iterator();
         while (it.hasNext()) {
             r0.add(c6vieuAccess$000.f6rOkeW(it.next()));

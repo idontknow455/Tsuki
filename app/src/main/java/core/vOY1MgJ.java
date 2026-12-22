@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.R;
 import android.content.Context;

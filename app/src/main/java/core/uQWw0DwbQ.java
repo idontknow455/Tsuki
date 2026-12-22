@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import com.google.mediapipe.framework.AssetCacheDbHelper;
 import java.util.ArrayList;

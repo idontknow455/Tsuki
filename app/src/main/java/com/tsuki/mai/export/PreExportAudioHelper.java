@@ -1,4 +1,4 @@
-﻿package com.tsuki.mai.export;
+package com.tsuki.mai.export;
 
 import android.app.ActivityManager;
 import android.content.Context;

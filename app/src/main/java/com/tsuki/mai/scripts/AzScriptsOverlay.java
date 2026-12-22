@@ -1,4 +1,4 @@
-﻿package com.tsuki.mai.scripts;
+package com.tsuki.mai.scripts;
 
 import android.R;
 import android.app.Activity;

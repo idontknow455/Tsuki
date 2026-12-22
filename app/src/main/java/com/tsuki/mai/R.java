@@ -1,4 +1,4 @@
-﻿package com.tsuki.mai;
+package com.tsuki.mai;
 
 public final class R {
 

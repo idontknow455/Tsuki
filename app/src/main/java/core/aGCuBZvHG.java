@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.graphics.Canvas;
 import android.graphics.Paint;

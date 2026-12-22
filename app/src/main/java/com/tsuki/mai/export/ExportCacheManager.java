@@ -1,4 +1,4 @@
-﻿package com.tsuki.mai.export;
+package com.tsuki.mai.export;
 
 import android.content.Context;
 import java.io.ByteArrayOutputStream;

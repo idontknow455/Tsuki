@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.content.ContentUris;
 import android.content.Context;

@@ -1,4 +1,4 @@
-﻿package com.tsuki.mai.ui;
+package com.tsuki.mai.ui;
 
 import android.content.Context;
 import android.content.SharedPreferences;

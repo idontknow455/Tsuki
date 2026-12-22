@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import org.mozilla.javascript.Context;
 import org.mozilla.javascript.ContextFactory;

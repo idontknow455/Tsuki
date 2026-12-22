@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.graphics.Bitmap;
 import android.os.Handler;

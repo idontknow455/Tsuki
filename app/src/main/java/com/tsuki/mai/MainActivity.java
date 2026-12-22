@@ -1,4 +1,4 @@
-﻿package com.tsuki.mai;
+package com.tsuki.mai;
 
 import android.app.Activity;
 import android.app.ActivityManager;

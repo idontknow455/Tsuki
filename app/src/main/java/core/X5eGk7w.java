@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import com.tsuki.mai.effects.loader.SuiteRegistrar;
 import java.util.ArrayList;

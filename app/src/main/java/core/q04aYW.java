@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import android.opengl.GLES20;
 import android.os.SystemClock;

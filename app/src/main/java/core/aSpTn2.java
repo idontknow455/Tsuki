@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 public final /* synthetic */ class aSpTn2 extends igZqu implements HZG6iE9 {
     public static final aSpTn2 VqSO4Lt = new aSpTn2(2, NvEbgrG1.class, "decodeModelImage", "decodeModelImage([BI)Lcom/tsuki/tsuki/model3d/DecodedModelImage;", 1);

@@ -113,7 +113,7 @@ public final class AiPackModelProvider implements ModelProvider {
         }
         final fPHcPXCO fphcpxco = new fPHcPXCO(1, ahYTF0COw.HyZdy(skjdi));
         fphcpxco.rj2oTU();
-        final ?? r15 = new gFQ2LE() { // from class: com.google.ai.edge.litert.deployment.AiPackModelProvider$download$2$listener$1
+//         final ?? r15 = new gFQ2LE() { // from class: com.google.ai.edge.litert.deployment.AiPackModelProvider$download$2$listener$1
             @Override // core.iuuWtA
             public void onStateUpdate(HswGe03K hswGe03K) {
                 hswGe03K.getClass();

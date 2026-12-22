@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 import java.security.GeneralSecurityException;
 import java.security.PublicKey;

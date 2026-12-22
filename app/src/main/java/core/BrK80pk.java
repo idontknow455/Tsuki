@@ -1,4 +1,4 @@
-﻿package core;
+package core;
 
 public final /* synthetic */ class BrK80pk extends igZqu implements HZG6iE9 {
     public final /* synthetic */ bcOBOeMNL LjzdkTaiR;
