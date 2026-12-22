@@ -25,190 +25,35 @@ public final class ziZyFV {
     public final String whjgU;
     public final float yzolvGg;
 
-    
-//         r11 = r10.length();
-//      */
-    
-//         if (1 > r11) goto L112;
-//      */
-    
-//         if (r11 >= 17) goto L112;
-//      */
-    
-//         if (r12 >= r10.length()) goto L139;
-//      */
-    
-//         r11 = r10.charAt(r12);
-//      */
-    
-//         if ('a' > r11) goto L109;
-//      */
-    
-//         if (r11 >= '{') goto L109;
-//      */
-    
-//         if ('0' > r11) goto L140;
-//      */
-    
-//         if (r11 >= ':') goto L141;
-//      */
-    
-//         r12 = r12 + 1;
-//      */
-    
-        core.hLre3N.wZgCypW("Failed requirement.");
-//      */
-    
-        throw null;
-//      */
-    
-        return;
-//      */
-    
-        core.hLre3N.wZgCypW("Failed requirement.");
-//      */
-    
-        throw null;
-//      */
-    
-        core.hLre3N.wZgCypW("Failed requirement.");
-//      */
-    
-        throw null;
-//      */
-    
-        return;
-//      */
-    
-//         if (r11 < 3) goto L52;
-//      */
-    
-//         if (r10.ul9uLJUM.size() <= 1) goto L52;
-//      */
-    
-//         if (r10.ul9uLJUM.isEmpty() == false) goto L52;
-//      */
-    
-//         if (r10.ul9uLJUM.size() == 3) goto L52;
-//      */
-    
-//         if (r10.ul9uLJUM.size() == 1) goto L52;
-//      */
-    
-//         if (java.lang.Math.abs(r10.HFMOOd6dn) > Float.MAX_VALUE) goto L117;
-//      */
-    
-//         r11 = r10.HFMOOd6dn;
-//      */
-    
-//         if (0.25f > r11) goto L117;
-//      */
-    
-//         if (r11 > 4.0f) goto L117;
-//      */
-    
-//         r11 = core.oq9Xze3p.w1oFEcp8(r10.pCMOplmOO, r10.ADIKda, r10.AAWjF6fH, r10.VqSO4Lt);
-//      */
-    
-//         if (r11.isEmpty() == false) goto L61;
-//      */
-    
-//         r11 = r11.iterator();
-//      */
-    
-//         if (r11.hasNext() == false) goto L132;
-//      */
-    
-//         r4 = (core.H2ruV) r11.next();
-//      */
-    
-//         if (java.lang.Math.abs(r4.f6rOkeW) > Float.MAX_VALUE) goto L129;
-//      */
-    
-//         if (java.lang.Math.abs(r4.whjgU) > Float.MAX_VALUE) goto L130;
-//      */
-    
-//         if (java.lang.Math.abs(r4.ezDzCv6) > Float.MAX_VALUE) goto L131;
-//      */
-    
-        core.hLre3N.wZgCypW("Failed requirement.");
-//      */
-    
-        throw null;
-//      */
-    
-//         if (java.lang.Math.abs(r10.QVd7WzeM) > Float.MAX_VALUE) goto L115;
-//      */
-    
-//         if (java.lang.Math.abs(r10.ETXmI) > Float.MAX_VALUE) goto L115;
-//      */
-    
-//         if (java.lang.Math.abs(r10.yzolvGg) > Float.MAX_VALUE) goto L115;
-//      */
-    
-//         r11 = r10.yzolvGg;
-//      */
-    
-//         if (0.0f > r11) goto L115;
-//      */
-    
-//         if (r11 > 100.0f) goto L115;
-//      */
-    
-//         r11 = r10.wZgCypW;
-//      */
-    
-//         if (r11 == null) goto L98;
-//      */
-    
-//         r8 = r11.length();
-//      */
-    
-//         if (1 > r8) goto L112;
-//      */
-    
-//         if (r8 >= 17) goto L112;
-//      */
-    
-//         r8 = 0;
-//      */
-    
-//         if (r8 >= r11.length()) goto L135;
-//      */
-    
-//         r9 = r11.charAt(r8);
-//      */
-    
-//         if ('a' > r9) goto L95;
-//      */
-    
-//         if (r9 >= '{') goto L95;
-//      */
-    
-//         if ('0' > r9) goto L136;
-//      */
-    
-//         if (r9 >= ':') goto L134;
-//      */
-    
-//         r8 = r8 + 1;
-//      */
-    
-//         r10 = r10.K9OlLG;
-//      */
-    
-//         if (r10 == null) goto L114;
-//      */
-//     /*
-//         Code decompiled incorrectly, please refer to instructions dump.
-//         To view partially-correct code enable 'Show inconsistent code' option in preferences
-//     */
     public ziZyFV(java.lang.String r11, java.lang.String r12, core.WewPgth r13, java.util.List r14, core.Ixl3hV35m r15, int r16, float r17, core.H2ruV r18, core.H2ruV r19, core.H2ruV r20, float r21, float r22, float r23, boolean r24, java.lang.String r25, java.lang.String r26, core.H2ruV r27, boolean r28) {
-//         /*
-//             Method dump skipped, instruction units count: 506
-//             To view this dump change 'Code comments level' option to 'DEBUG'
-//         */
-//         throw new UnsupportedOperationException("Not implemented: core.ziZyFV.<init>(java.lang.String, java.lang.String, WewPgth, java.util.List, Ixl3hV35m, int, float, H2ruV, H2ruV, H2ruV, float, float, float, boolean, java.lang.String, java.lang.String, H2ruV, boolean):void");
+        r11.getClass();
+        r12.getClass();
+        r13.getClass();
+        r14.getClass();
+        r15.getClass();
+        r18.getClass();
+        r19.getClass();
+        r20.getClass();
+        r27.getClass();
+
+        this.f6rOkeW = r11;
+        this.whjgU = r12;
+        this.ezDzCv6 = r13;
+        this.ul9uLJUM = r14;
+        this.l844Z = r15;
+        this.UgSSdblux = r16;
+        this.HFMOOd6dn = r17;
+        this.pCMOplmOO = r18;
+        this.ADIKda = r19;
+        this.AAWjF6fH = r20;
+        this.QVd7WzeM = r21;
+        this.ETXmI = r22;
+        this.yzolvGg = r23;
+        this.LyrUgTu = r24;
+        this.wZgCypW = r25;
+        this.K9OlLG = r26;
+        this.VqSO4Lt = r27;
+        this.qLct9R1Ik = r28;
     }
 
     public static ziZyFV f6rOkeW(ziZyFV zizyfv, String str, String str2, List list, Ixl3hV35m ixl3hV35m, int i, float f, H2ruV h2ruV, H2ruV h2ruV2, H2ruV h2ruV3, float f2, float f3, float f4, boolean z, String str3, String str4, H2ruV h2ruV4, boolean z2, int i2) {
