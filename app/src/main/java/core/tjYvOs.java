@@ -11,11 +11,11 @@ public final class tjYvOs {
     public final String whjgU;
 
     
-        if (r7.equals("translation") != false) goto L28;
+//         if (r7.equals("translation") != false) goto L28;
      */
     /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
+//         Code decompiled incorrectly, please refer to instructions dump.
+//         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
     public tjYvOs(int r7, java.lang.String r8, float[] r9, java.util.ArrayList r10, java.lang.String r11) {
         /*
@@ -41,20 +41,20 @@ public final class tjYvOs {
             r0 = r11
         L2a:
             r1 = 0
-            if (r0 >= r8) goto L50
+//             if (r0 >= r8) goto L50
             java.lang.Object r2 = r10.get(r0)
             int r0 = r0 + 1
             int r3 = r11 + 1
-            if (r11 < 0) goto L4c
+//             if (r11 < 0) goto L4c
             float[] r2 = (float[]) r2
             int r4 = r2.length
             int r5 = r6.l844Z
-            if (r4 != r5) goto L46
+//             if (r4 != r5) goto L46
             int r11 = r11 * r5
             r1 = 12
             core.vgE25n5N.vm8bbaTX(r11, r1, r2, r7)
             r11 = r3
-            goto L2a
+//             goto L2a
         L46:
             java.lang.String r6 = "Failed requirement."
             core.hLre3N.wZgCypW(r6)
@@ -67,36 +67,36 @@ public final class tjYvOs {
             java.lang.String r7 = r6.whjgU
             int r8 = r7.hashCode()
             switch(r8) {
-                case -1840647503: goto L7a;
-                case -40300674: goto L70;
-                case 109250890: goto L66;
-                case 1230441723: goto L5c;
-                default: goto L5b;
+//                 case -1840647503: goto L7a;
+//                 case -40300674: goto L70;
+//                 case 109250890: goto L66;
+//                 case 1230441723: goto L5c;
+//                 default: goto L5b;
             }
         L5b:
-            goto L85
+//             goto L85
         L5c:
             java.lang.String r8 = "weights"
             boolean r7 = r7.equals(r8)
-            if (r7 == 0) goto L85
+//             if (r7 == 0) goto L85
             r9 = -1
-            goto L82
+//             goto L82
         L66:
             java.lang.String r8 = "scale"
             boolean r7 = r7.equals(r8)
-            if (r7 == 0) goto L85
+//             if (r7 == 0) goto L85
             r9 = 7
-            goto L82
+//             goto L82
         L70:
             java.lang.String r8 = "rotation"
             boolean r7 = r7.equals(r8)
-            if (r7 == 0) goto L85
+//             if (r7 == 0) goto L85
             r9 = 3
-            goto L82
+//             goto L82
         L7a:
             java.lang.String r8 = "translation"
             boolean r7 = r7.equals(r8)
-            if (r7 == 0) goto L85
+//             if (r7 == 0) goto L85
         L82:
             r6.pCMOplmOO = r9
             return

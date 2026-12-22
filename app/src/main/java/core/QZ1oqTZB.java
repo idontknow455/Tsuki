@@ -240,20 +240,20 @@ public abstract class QZ1oqTZB {
     }
 
     
-        if (r6.equals("pole") == false) goto L25;
+//         if (r6.equals("pole") == false) goto L25;
      */
     
-        if (r6.equals("rot") == false) goto L25;
+//         if (r6.equals("rot") == false) goto L25;
      */
     
-        if (r6.equals("pos") == false) goto L25;
+//         if (r6.equals("pos") == false) goto L25;
      */
     
         r0 = new java.util.ArrayList(3);
         r2 = 0;
      */
     
-        if (r2 >= 3) goto L29;
+//         if (r2 >= 3) goto L29;
      */
     
         r0.add(r6 + "." + "xyz".charAt(r2));
@@ -263,28 +263,28 @@ public abstract class QZ1oqTZB {
         return r0;
      */
     /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
+//         Code decompiled incorrectly, please refer to instructions dump.
+//         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
     public static java.util.List ul9uLJUM(java.lang.String r6) {
         /*
             r6.getClass()
             int r0 = r6.hashCode()
             switch(r0) {
-                case -791592328: goto L66;
-                case 111188: goto L33;
-                case 113111: goto L2a;
-                case 3446712: goto L21;
-                case 109764752: goto Lb;
-                default: goto La;
+//                 case -791592328: goto L66;
+//                 case 111188: goto L33;
+//                 case 113111: goto L2a;
+//                 case 3446712: goto L21;
+//                 case 109764752: goto Lb;
+//                 default: goto La;
             }
         La:
-            goto L6e
+//             goto L6e
         Lb:
             java.lang.String r0 = "stick"
             boolean r6 = r6.equals(r0)
-            if (r6 != 0) goto L14
-            goto L6e
+//             if (r6 != 0) goto L14
+//             goto L6e
         L14:
             java.lang.String r6 = "stick.x"
             java.lang.String r0 = "stick.y"
@@ -294,25 +294,25 @@ public abstract class QZ1oqTZB {
         L21:
             java.lang.String r0 = "pole"
             boolean r0 = r6.equals(r0)
-            if (r0 != 0) goto L3c
-            goto L6e
+//             if (r0 != 0) goto L3c
+//             goto L6e
         L2a:
             java.lang.String r0 = "rot"
             boolean r0 = r6.equals(r0)
-            if (r0 != 0) goto L3c
-            goto L6e
+//             if (r0 != 0) goto L3c
+//             goto L6e
         L33:
             java.lang.String r0 = "pos"
             boolean r0 = r6.equals(r0)
-            if (r0 != 0) goto L3c
-            goto L6e
+//             if (r0 != 0) goto L3c
+//             goto L6e
         L3c:
             java.util.ArrayList r0 = new java.util.ArrayList
             r1 = 3
             r0.<init>(r1)
             r2 = 0
         L43:
-            if (r2 >= r1) goto L65
+//             if (r2 >= r1) goto L65
             java.lang.String r3 = "xyz"
             char r3 = r3.charAt(r2)
             java.lang.StringBuilder r4 = new java.lang.StringBuilder
@@ -324,13 +324,13 @@ public abstract class QZ1oqTZB {
             java.lang.String r3 = r4.toString()
             r0.add(r3)
             int r2 = r2 + 1
-            goto L43
+//             goto L43
         L65:
             return r0
         L66:
             java.lang.String r0 = "weight"
             boolean r6 = r6.equals(r0)
-            if (r6 != 0) goto L71
+//             if (r6 != 0) goto L71
         L6e:
             iSrlW8ZYG r6 = core.iSrlW8ZYG.ADIKda
             return r6

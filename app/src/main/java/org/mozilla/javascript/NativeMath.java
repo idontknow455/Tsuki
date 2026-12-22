@@ -2349,7 +2349,7 @@ final class NativeMath extends ScriptableObject {
         return ScriptRuntime.wrapNumber(dMin);
     }
 
-  0x006f: PHI (r5v1 double) = (r5v0 double), (r5v0 double), (r5v0 double), (r5v0 double), (r5v0 double), (r5v0 double), (r5v2 double), (r5v0 double) binds: [B:64:0x00a5, B:54:0x008e, B:43:0x007a, B:45:0x007e, B:37:0x006d, B:22:0x0048, B:24:0x004b, B:12:0x0032] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x006f: PHI (r5v1 double) = (r5v0 double), (r5v0 double), (r5v0 double), (r5v0 double), (r5v0 double), (r5v0 double), (r5v2 double), (r5v0 double) binds: [B:64:0x00a5, B:54:0x008e, B:43:0x007a, B:45:0x007e, B:37:0x006d, B:22:0x0048, B:24:0x004b, B:12:0x0032] A[DONT_GENERATE, DONT_INLINE]] */
     public static Object pow(Context context, Scriptable scriptable, Scriptable scriptable2, Object[] objArr) {
         double number = ScriptRuntime.toNumber(objArr, 0);
         double number2 = ScriptRuntime.toNumber(objArr, 1);

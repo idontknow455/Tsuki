@@ -552,8 +552,8 @@ public class DoubleFormatter {
         */
     private static org.mozilla.javascript.dtoa.Decimal toDecimalFull(int r23, long r24, int r26, boolean r27) {
         /*
-            Method dump skipped, instruction units count: 224
-            To view this dump change 'Code comments level' option to 'DEBUG'
+//             Method dump skipped, instruction units count: 224
+//             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Not implemented):org.mozilla.javascript.dtoa.Decimal");
     }

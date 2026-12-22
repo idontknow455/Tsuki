@@ -29,8 +29,8 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
         return ScriptRuntime.constructError(str, str2, str3, i, str4, i2);
     }
 
-  0x0040: PHI (r6v5 int) = (r6v1 int), (r6v2 int) binds: [B:16:0x003e, B:62:0x00d0] A[DONT_GENERATE, DONT_INLINE]
-  0x0040: PHI (r8v22 int) = (r8v2 int), (r8v10 int) binds: [B:16:0x003e, B:62:0x00d0] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x0040: PHI (r6v5 int) = (r6v1 int), (r6v2 int) binds: [B:16:0x003e, B:62:0x00d0] A[DONT_GENERATE, DONT_INLINE]
+//   0x0040: PHI (r8v22 int) = (r8v2 int), (r8v10 int) binds: [B:16:0x003e, B:62:0x00d0] A[DONT_GENERATE, DONT_INLINE]] */
     private static String decode(String str, boolean z) {
         int i;
         int i2;
@@ -381,11 +381,11 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
     }
 
     
-        if ((r11 & (-8)) == 0) goto L14;
+//         if ((r11 & (-8)) == 0) goto L14;
      */
     /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
+//         Code decompiled incorrectly, please refer to instructions dump.
+//         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
     private static java.lang.Object js_escape(java.lang.Object[] r11) {
         /*
@@ -393,18 +393,18 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
             java.lang.String r1 = org.mozilla.javascript.ScriptRuntime.toString(r11, r0)
             int r2 = r11.length
             r3 = 1
-            if (r2 <= r3) goto L29
+//             if (r2 <= r3) goto L29
             r11 = r11[r3]
             double r4 = org.mozilla.javascript.ScriptRuntime.toNumber(r11)
             boolean r11 = java.lang.Double.isNaN(r4)
-            if (r11 != 0) goto L20
+//             if (r11 != 0) goto L20
             int r11 = (int) r4
             double r6 = (double) r11
             int r2 = (r6 > r4 ? 1 : (r6 == r4 ? 0 : -1))
-            if (r2 != 0) goto L20
+//             if (r2 != 0) goto L20
             r2 = r11 & (-8)
-            if (r2 != 0) goto L20
-            goto L2a
+//             if (r2 != 0) goto L20
+//             goto L2a
         L20:
             java.lang.String r11 = "msg.bad.esc.mask"
             java.lang.Object[] r0 = new java.lang.Object[r0]
@@ -416,47 +416,47 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
             int r2 = r1.length()
             r4 = 0
         L2f:
-            if (r0 == r2) goto Lc0
+//             if (r0 == r2) goto Lc0
             char r5 = r1.charAt(r0)
             r6 = 43
-            if (r11 == 0) goto L76
+//             if (r11 == 0) goto L76
             r7 = 48
-            if (r5 < r7) goto L41
+//             if (r5 < r7) goto L41
             r7 = 57
-            if (r5 <= r7) goto L6f
+//             if (r5 <= r7) goto L6f
         L41:
             r7 = 65
-            if (r5 < r7) goto L49
+//             if (r5 < r7) goto L49
             r7 = 90
-            if (r5 <= r7) goto L6f
+//             if (r5 <= r7) goto L6f
         L49:
             r7 = 97
-            if (r5 < r7) goto L51
+//             if (r5 < r7) goto L51
             r7 = 122(0x7a, float:1.71E-43)
-            if (r5 <= r7) goto L6f
+//             if (r5 <= r7) goto L6f
         L51:
             r7 = 64
-            if (r5 == r7) goto L6f
+//             if (r5 == r7) goto L6f
             r7 = 42
-            if (r5 == r7) goto L6f
+//             if (r5 == r7) goto L6f
             r7 = 95
-            if (r5 == r7) goto L6f
+//             if (r5 == r7) goto L6f
             r7 = 45
-            if (r5 == r7) goto L6f
+//             if (r5 == r7) goto L6f
             r7 = 46
-            if (r5 == r7) goto L6f
+//             if (r5 == r7) goto L6f
             r7 = r11 & 4
-            if (r7 == 0) goto L76
+//             if (r7 == 0) goto L76
             r7 = 47
-            if (r5 == r7) goto L6f
-            if (r5 != r6) goto L76
+//             if (r5 == r7) goto L6f
+//             if (r5 != r6) goto L76
         L6f:
-            if (r4 == 0) goto Lbc
+//             if (r4 == 0) goto Lbc
             char r5 = (char) r5
             r4.append(r5)
-            goto Lbc
+//             goto Lbc
         L76:
-            if (r4 != 0) goto L85
+//             if (r4 != 0) goto L85
             java.lang.StringBuilder r4 = new java.lang.StringBuilder
             int r7 = r2 + 3
             r4.<init>(r7)
@@ -466,16 +466,16 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
             r7 = 256(0x100, float:3.59E-43)
             r8 = 37
             r9 = 4
-            if (r5 >= r7) goto L9b
+//             if (r5 >= r7) goto L9b
             r7 = 32
             r10 = 2
-            if (r5 != r7) goto L97
-            if (r11 != r10) goto L97
+//             if (r5 != r7) goto L97
+//             if (r11 != r10) goto L97
             r4.append(r6)
-            goto Lbc
+//             goto Lbc
         L97:
             r4.append(r8)
-            goto La4
+//             goto La4
         L9b:
             r4.append(r8)
             r6 = 117(0x75, float:1.64E-43)
@@ -485,25 +485,25 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
             int r10 = r10 - r3
             int r10 = r10 * r9
         La6:
-            if (r10 < 0) goto Lbc
+//             if (r10 < 0) goto Lbc
             int r6 = r5 >> r10
             r6 = r6 & 15
             r7 = 10
-            if (r6 >= r7) goto Lb3
+//             if (r6 >= r7) goto Lb3
             int r6 = r6 + 48
-            goto Lb5
+//             goto Lb5
         Lb3:
             int r6 = r6 + 55
         Lb5:
             char r6 = (char) r6
             r4.append(r6)
             int r10 = r10 + (-4)
-            goto La6
+//             goto La6
         Lbc:
             int r0 = r0 + 1
-            goto L2f
+//             goto L2f
         Lc0:
-            if (r4 != 0) goto Lc3
+//             if (r4 != 0) goto Lc3
             return r1
         Lc3:
             java.lang.String r11 = r4.toString()
@@ -627,7 +627,7 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
         return ScriptRuntime.NaNobj;
     }
 
-  0x002e: PHI (r0v1 boolean) = (r0v0 boolean), (r0v3 boolean) binds: [B:13:0x0025, B:17:0x002c] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x002e: PHI (r0v1 boolean) = (r0v0 boolean), (r0v3 boolean) binds: [B:13:0x0025, B:17:0x002c] A[DONT_GENERATE, DONT_INLINE]] */
     public static Object js_parseInt(Context context, Object[] objArr) {
         char cCharAt;
         char cCharAt2;

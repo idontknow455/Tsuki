@@ -754,7 +754,7 @@ public final class KfSuiteUi {
         linearLayout3.addView(linearLayout4);
         String str3 = (rVOPG4v9f.VjuiSz15 == null || rVOPG4v9f.VjuiSz15.isEmpty()) ? "Community" : rVOPG4v9f.VjuiSz15;
         TextView textView3 = new TextView(activity);
-        textView3.setText((z ? "Oleh " : "By ") + str3 + "  ·  .kfpack");
+        textView3.setText((z ? "Oleh " : "By ") + str3 + "  ﾂｷ  .kfpack");
         textView3.setTextColor(COLOR_TEXT_MUTED);
         textView3.setTextSize(2, 12.0f);
         textView3.setSingleLine(true);
@@ -898,7 +898,7 @@ public final class KfSuiteUi {
                         StringBuilder sb2 = new StringBuilder();
                         sb2.append(size3).append(z ? " param" : " ctrl");
                         if (size4 > 1) {
-                            sb2.append("  ·  ").append(size4).append(" pass");
+                            sb2.append("  ﾂｷ  ").append(size4).append(" pass");
                         }
                         TextView textView8 = new TextView(activity);
                         textView8.setText(sb2.toString());
@@ -1289,13 +1289,13 @@ public final class KfSuiteUi {
     }
 
     /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
+//         Code decompiled incorrectly, please refer to instructions dump.
+//         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
     static /* synthetic */ void lambda$runScanWithSavedTree$25(final android.app.Activity r10, final boolean r11) {
         /*
-            Method dump skipped, instruction units count: 201
-            To view this dump change 'Code comments level' option to 'DEBUG'
+//             Method dump skipped, instruction units count: 201
+//             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Not implemented):void");
     }

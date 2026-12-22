@@ -542,7 +542,7 @@ public final class YRGtOdXc {
         layoutParams2.leftMargin = TsukiUiKit.UHRdfFZU(displayMetrics2, 13.0f);
         linearLayout3.setLayoutParams(layoutParams2);
         TextView textView = new TextView(activity);
-        textView.setText("ALLUKA · TsukiX");
+        textView.setText("ALLUKA ﾂｷ TsukiX");
         textView.setTextColor(TsukiUiKit.CGCJaHsiIM);
         textView.setTextSize(2, 10.5f);
         Typeface typeface = Typeface.SANS_SERIF;
@@ -552,7 +552,7 @@ public final class YRGtOdXc {
         if (z3) {
             str = "System Notice";
         } else if (lavxrmeb.rebHBOT7M.length() > 0) {
-            str = "App Update · " + lavxrmeb.rebHBOT7M;
+            str = "App Update ﾂｷ " + lavxrmeb.rebHBOT7M;
         } else {
             str = "App Update";
         }
@@ -630,7 +630,7 @@ public final class YRGtOdXc {
             textView6.setTypeface(typeface2, 0);
             linearLayout4.addView(textView6);
             TextView textView7 = new TextView(activity);
-            textView7.setText("  →  ");
+            textView7.setText("  竊・ ");
             textView7.setTextColor(-9276814);
             textView7.setTextSize(2, 12.5f);
             linearLayout4.addView(textView7);
@@ -841,8 +841,8 @@ public final class YRGtOdXc {
             	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
             */
         /*
-            Method dump skipped, instruction units count: 1820
-            To view this dump change 'Code comments level' option to 'DEBUG'
+//             Method dump skipped, instruction units count: 1820
+//             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Not implemented: core.YRGtOdXc.w0KhwPmH4(android.app.Activity, lavxrMEB, int):void");
     }

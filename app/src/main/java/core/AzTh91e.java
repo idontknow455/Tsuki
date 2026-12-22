@@ -131,7 +131,7 @@ public abstract class AzTh91e {
         return ~i3;
     }
 
-  0x013a: PHI (r13v13 WPeoRG) = (r13v7 WPeoRG), (r13v14 WPeoRG) binds: [B:91:0x0138, B:120:0x0187] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x013a: PHI (r13v13 WPeoRG) = (r13v7 WPeoRG), (r13v14 WPeoRG) binds: [B:91:0x0138, B:120:0x0187] A[DONT_GENERATE, DONT_INLINE]] */
     public static final boolean ABtCvv(WQHbpS wQHbpS, WQHbpS wQHbpS2, int i, a7iScCOR0 a7isccor0) {
         WPeoRG wPeoRG;
         WPeoRG wPeoRG2;
@@ -1789,7 +1789,7 @@ public abstract class AzTh91e {
             }
             s6jImW7A.qLct9R1Ik(a9wpCYS, aeKBw8qF.ul9uLJUM, xxxbs8HnbcH);
             SOH0xex.whjgU(str, new LayoutWeightElement(1.0f, true), XcKdE5p6S.IexGxNR, swMCD5Wa.kYyJL6z(12), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, (i2 & 14) | 24960, 0, 262120);
-            SOH0xex.whjgU("×" + (QJYaQJypl.JYycKj(f * 100.0f) / 100.0f), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(12), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 24960, 0, 262122);
+            SOH0xex.whjgU("ﾃ・ + (QJYaQJypl.JYycKj(f * 100.0f) / 100.0f), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(12), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 24960, 0, 262122);
             a9wpCYS.VqSO4Lt(true);
             float fLog = (float) Math.log((double) f);
             boolean z2 = (458752 & i2) == 131072;

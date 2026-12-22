@@ -476,7 +476,7 @@ public abstract class P7QN3tBz {
         long jHyZdy = HyZdy(i2) * 360;
         long j = i;
         int i3 = (int) (j % jHyZdy);
-        return (j / jHyZdy) + "x" + (i3 >= 0 ? "+" : "") + rGxYDgGQl(i3, i2) + "°";
+        return (j / jHyZdy) + "x" + (i3 >= 0 ? "+" : "") + rGxYDgGQl(i3, i2) + "ﾂｰ";
     }
 
     public static final H2ruV QVd7WzeM(float f, float f2, float f3) {
@@ -2720,8 +2720,8 @@ public abstract class P7QN3tBz {
                         	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
                         */
                     /*
-                        Method dump skipped, instruction units count: 985
-                        To view this dump change 'Code comments level' option to 'DEBUG'
+//                         Method dump skipped, instruction units count: 985
+//                         To view this dump change 'Code comments level' option to 'DEBUG'
                     */
                     throw new UnsupportedOperationException("Not implemented: core.P7QN3tBz.ul9uLJUM(eCfmV, java.lang.String, dLG4I, A9wpCYS, int):void");
                 }
@@ -2738,82 +2738,82 @@ public abstract class P7QN3tBz {
                     return core.S4qHje.UCHAR;
                  */
                 
-                    if (r1.equals("short") != false) goto L20;
+//                     if (r1.equals("short") != false) goto L20;
                  */
                 
-                    if (r1.equals("int32") != false) goto L37;
+//                     if (r1.equals("int32") != false) goto L37;
                  */
                 
-                    if (r1.equals("int16") != false) goto L20;
+//                     if (r1.equals("int16") != false) goto L20;
                  */
                 
                     return core.S4qHje.SHORT;
                  */
                 
-                    if (r1.equals("float") != false) goto L44;
+//                     if (r1.equals("float") != false) goto L44;
                  */
                 
-                    if (r1.equals("uint") != false) goto L51;
+//                     if (r1.equals("uint") != false) goto L51;
                  */
                 
-                    if (r1.equals("int8") != false) goto L33;
+//                     if (r1.equals("int8") != false) goto L33;
                  */
                 
-                    if (r1.equals("char") != false) goto L33;
+//                     if (r1.equals("char") != false) goto L33;
                  */
                 
                     return core.S4qHje.CHAR;
                  */
                 
-                    if (r1.equals("int") != false) goto L37;
+//                     if (r1.equals("int") != false) goto L37;
                  */
                 
                     return core.S4qHje.INT;
                  */
                 
-                    if (r1.equals("float64") != false) goto L59;
+//                     if (r1.equals("float64") != false) goto L59;
                  */
                 
-                    if (r1.equals("float32") != false) goto L44;
+//                     if (r1.equals("float32") != false) goto L44;
                  */
                 
                     return core.S4qHje.FLOAT;
                  */
                 
-                    if (r1.equals("ushort") != false) goto L55;
+//                     if (r1.equals("ushort") != false) goto L55;
                  */
                 
-                    if (r1.equals("uint32") != false) goto L51;
+//                     if (r1.equals("uint32") != false) goto L51;
                  */
                 
                     return core.S4qHje.UINT;
                  */
                 
-                    if (r1.equals("uint16") != false) goto L55;
+//                     if (r1.equals("uint16") != false) goto L55;
                  */
                 
                     return core.S4qHje.USHORT;
                  */
                 
-                    if (r1.equals("double") != false) goto L59;
+//                     if (r1.equals("double") != false) goto L59;
                  */
                 
                     return core.S4qHje.DOUBLE;
                  */
                 
-                    if (r1.equals("uint8") != false) goto L10;
+//                     if (r1.equals("uint8") != false) goto L10;
                  */
                 
-                    if (r1.equals("uchar") != false) goto L10;
+//                     if (r1.equals("uchar") != false) goto L10;
                  */
                 /*
-                    Code decompiled incorrectly, please refer to instructions dump.
-                    To view partially-correct code enable 'Show inconsistent code' option in preferences
+//                     Code decompiled incorrectly, please refer to instructions dump.
+//                     To view partially-correct code enable 'Show inconsistent code' option in preferences
                 */
                 public static core.S4qHje vnhhF08tq(java.lang.String r1) {
                     /*
-                        Method dump skipped, instruction units count: 250
-                        To view this dump change 'Code comments level' option to 'DEBUG'
+//                         Method dump skipped, instruction units count: 250
+//                         To view this dump change 'Code comments level' option to 'DEBUG'
                     */
                     throw new UnsupportedOperationException("Not implemented: core.P7QN3tBz.vnhhF08tq(java.lang.String):S4qHje");
                 }

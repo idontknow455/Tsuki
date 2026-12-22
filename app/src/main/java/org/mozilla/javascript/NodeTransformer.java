@@ -54,7 +54,7 @@ public class NodeTransformer {
         transformCompilationUnit_r(scriptNode, scriptNode, scriptNode, z2, z);
     }
 
-  0x0284: PHI (r4v9 org.mozilla.javascript.Node) = (r4v7 org.mozilla.javascript.Node), (r4v12 org.mozilla.javascript.Node) binds: [B:151:0x0282, B:154:0x028c] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x0284: PHI (r4v9 org.mozilla.javascript.Node) = (r4v7 org.mozilla.javascript.Node), (r4v12 org.mozilla.javascript.Node) binds: [B:151:0x0282, B:154:0x028c] A[DONT_GENERATE, DONT_INLINE]] */
     private void transformCompilationUnit_r(ScriptNode scriptNode, Node node, Scope scope, boolean z, boolean z2) {
         ?? AddBeforeCurrent;
         Scope scope2;

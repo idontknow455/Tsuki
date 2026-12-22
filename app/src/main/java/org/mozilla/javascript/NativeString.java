@@ -174,7 +174,7 @@ final class NativeString extends IdScriptableObject {
 
         jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r7v4 java.lang.String, still in use, count: 2, list:
           (r7v4 java.lang.String) from 0x002a: INVOKE (r7v4 java.lang.String) VIRTUAL call: java.lang.String.length():int A[MD:():int (c), WRAPPED]
-          (r7v4 java.lang.String) from 0x0033: PHI (r7 I:??) = (r7v4 java.lang.String) binds: [B:10:0x002e] A[DONT_GENERATE, DONT_INLINE]
+//           (r7v4 java.lang.String) from 0x0033: PHI (r7 I:??) = (r7v4 java.lang.String) binds: [B:10:0x002e] A[DONT_GENERATE, DONT_INLINE]
         	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
         	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
         	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
@@ -196,20 +196,20 @@ final class NativeString extends IdScriptableObject {
             int r6 = r4.length()
             long r2 = (long) r6
             int r6 = (r0 > r2 ? 1 : (r0 == r2 ? 0 : -1))
-            if (r6 > 0) goto L17
-            goto L30
+//             if (r6 > 0) goto L17
+//             goto L30
         L17:
             int r6 = r7.length
             r2 = 2
-            if (r6 < r2) goto L31
+//             if (r6 < r2) goto L31
             r6 = 1
             r2 = r7[r6]
             boolean r2 = org.mozilla.javascript.Undefined.isUndefined(r2)
-            if (r2 != 0) goto L31
+//             if (r2 != 0) goto L31
             r7 = r7[r6]
             java.lang.String r7 = org.mozilla.javascript.ScriptRuntime.toString(r7)
             int r2 = r7.length()
-            if (r2 >= r6) goto L33
+//             if (r2 >= r6) goto L33
         L30:
             return r4
         L31:
@@ -224,9 +224,9 @@ final class NativeString extends IdScriptableObject {
         L3f:
             r0.append(r7)
             int r1 = r0.length()
-            if (r1 < r6) goto L3f
+//             if (r1 < r6) goto L3f
             r0.setLength(r6)
-            if (r8 == 0) goto L55
+//             if (r8 == 0) goto L55
             r0.append(r4)
             java.lang.String r4 = r0.toString()
             return r4
@@ -289,7 +289,7 @@ final class NativeString extends IdScriptableObject {
         return sb.toString();
     }
 
-  0x003f: PHI (r6v4 double) = (r6v3 double), (r6v5 double) binds: [B:26:0x0044, B:22:0x003c] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x003f: PHI (r6v4 double) = (r6v3 double), (r6v5 double) binds: [B:26:0x0044, B:22:0x003c] A[DONT_GENERATE, DONT_INLINE]] */
     private static CharSequence js_slice(CharSequence charSequence, Object[] objArr) {
         Object obj;
         double d = 0.0d;
@@ -419,7 +419,7 @@ final class NativeString extends IdScriptableObject {
         return sb.toString();
     }
 
-  0x0251: PHI (r12v7 int) = (r12v1 int), (r12v4 int), (r12v5 int) binds: [B:150:0x024f, B:157:0x025d, B:154:0x0257] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x0251: PHI (r12v7 int) = (r12v1 int), (r12v4 int), (r12v5 int) binds: [B:150:0x024f, B:157:0x025d, B:154:0x0257] A[DONT_GENERATE, DONT_INLINE]] */
         jadx.core.utils.exceptions.JadxOverflowException: Regions stack size limit reached
         	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
@@ -428,8 +428,8 @@ final class NativeString extends IdScriptableObject {
     @Override // org.mozilla.javascript.IdScriptableObject, org.mozilla.javascript.IdFunctionCall
     public java.lang.Object execIdCall(org.mozilla.javascript.IdFunctionObject r9, org.mozilla.javascript.Context r10, org.mozilla.javascript.Scriptable r11, org.mozilla.javascript.Scriptable r12, java.lang.Object[] r13) {
         /*
-            Method dump skipped, instruction units count: 1332
-            To view this dump change 'Code comments level' option to 'DEBUG'
+//             Method dump skipped, instruction units count: 1332
+//             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }

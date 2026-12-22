@@ -248,7 +248,7 @@ public abstract class nUSbh9Ev {
         }
     }
 
-  0x0073: PHI (r0v12 int) = (r0v7 int), (r0v7 int), (r0v13 int) binds: [B:37:0x0077, B:33:0x0070, B:34:0x0072] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x0073: PHI (r0v12 int) = (r0v7 int), (r0v7 int), (r0v13 int) binds: [B:37:0x0077, B:33:0x0070, B:34:0x0072] A[DONT_GENERATE, DONT_INLINE]] */
     public static final void HFMOOd6dn(final List list, final int i, final dLG4I dlg4i, final float f, int i2, A9wpCYS a9wpCYS, final int i3, final int i4) {
         int i5;
         int i6;
@@ -582,8 +582,8 @@ public abstract class nUSbh9Ev {
                 v9PYFr2V.rGxYDgGQl(iHashCode, a9wpCYS2, iHashCode, b4nhmkOZi);
             }
             s6jImW7A.qLct9R1Ik(a9wpCYS2, aeKBw8qF.ul9uLJUM, xxxbs8HnbcH);
-            SOH0xex.whjgU(xiow1cK9OlLG.f6rOkeW + " × " + xiow1cK9OlLG.whjgU, new LayoutWeightElement(1.0f, true), XcKdE5p6S.BeCsUfuE, swMCD5Wa.kYyJL6z(13), null, ZSYDwg6.wZgCypW, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 1597824, 0, 262056);
-            SOH0xex.whjgU(x81uH1X.QVd7WzeM((String) reyzdt6.HFMOOd6dn.getValue(), " · ", reyzdt6.whjgU(), " FPS"), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(11), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 24960, 0, 262122);
+            SOH0xex.whjgU(xiow1cK9OlLG.f6rOkeW + " ﾃ・" + xiow1cK9OlLG.whjgU, new LayoutWeightElement(1.0f, true), XcKdE5p6S.BeCsUfuE, swMCD5Wa.kYyJL6z(13), null, ZSYDwg6.wZgCypW, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 1597824, 0, 262056);
+            SOH0xex.whjgU(x81uH1X.QVd7WzeM((String) reyzdt6.HFMOOd6dn.getValue(), " ﾂｷ ", reyzdt6.whjgU(), " FPS"), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(11), null, null, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 24960, 0, 262122);
             a9wpCYS2 = a9wpCYS;
             a9wpCYS2.VqSO4Lt(true);
         } else {

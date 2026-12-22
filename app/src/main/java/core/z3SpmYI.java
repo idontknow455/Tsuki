@@ -96,7 +96,7 @@ public final class z3SpmYI {
             int r0 = r5.length
             r1 = 10240(0x2800, float:1.4349E-41)
             r2 = 0
-            if (r0 > r1) goto L4b
+//             if (r0 > r1) goto L4b
             java.util.HashMap r0 = new java.util.HashMap
             r0.<init>()
             java.io.ByteArrayInputStream r1 = new java.io.ByteArrayInputStream
@@ -105,37 +105,37 @@ public final class z3SpmYI {
             r5.<init>(r1)     // Catch: java.lang.Throwable -> L35 java.lang.Throwable -> L3f
             int r2 = r5.readInt()     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L2c
         L19:
-            if (r2 <= 0) goto L2e
+//             if (r2 <= 0) goto L2e
             java.lang.String r3 = r5.readUTF()     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L2c
             java.lang.Object r4 = r5.readObject()     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L2c
             r0.put(r3, r4)     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L2c
             int r2 = r2 + (-1)
-            goto L19
+//             goto L19
         L29:
             r0 = move-exception
             r2 = r5
-            goto L36
+//             goto L36
         L2c:
             r2 = r5
-            goto L3f
+//             goto L3f
         L2e:
             r5.close()     // Catch: java.io.IOException -> L31
         L31:
             r1.close()     // Catch: java.io.IOException -> L45
-            goto L45
+//             goto L45
         L35:
             r0 = move-exception
         L36:
-            if (r2 == 0) goto L3b
+//             if (r2 == 0) goto L3b
             r2.close()     // Catch: java.io.IOException -> L3b
         L3b:
             r1.close()     // Catch: java.io.IOException -> L3e
         L3e:
             throw r0
         L3f:
-            if (r2 == 0) goto L31
+//             if (r2 == 0) goto L31
             r2.close()     // Catch: java.io.IOException -> L31
-            goto L31
+//             goto L31
         L45:
             z3SpmYI r5 = new z3SpmYI
             r5.<init>(r0)

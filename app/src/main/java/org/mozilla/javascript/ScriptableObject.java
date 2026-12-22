@@ -84,8 +84,8 @@ public abstract class ScriptableObject implements Scriptable, SymbolScriptable, 
         this.slotMap = createSlotMap(0);
     }
 
-  0x0197: PHI (r5v3 java.lang.reflect.Method) = (r5v2 java.lang.reflect.Method), (r5v2 java.lang.reflect.Method), (r5v4 java.lang.reflect.Method) binds: [B:131:0x0200, B:105:0x01a6, B:101:0x0194] A[DONT_GENERATE, DONT_INLINE]
-  0x0197: PHI (r28v3 java.lang.String) = (r28v1 java.lang.String), (r28v2 java.lang.String), (r28v4 java.lang.String) binds: [B:131:0x0200, B:105:0x01a6, B:101:0x0194] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x0197: PHI (r5v3 java.lang.reflect.Method) = (r5v2 java.lang.reflect.Method), (r5v2 java.lang.reflect.Method), (r5v4 java.lang.reflect.Method) binds: [B:131:0x0200, B:105:0x01a6, B:101:0x0194] A[DONT_GENERATE, DONT_INLINE]
+//   0x0197: PHI (r28v3 java.lang.String) = (r28v1 java.lang.String), (r28v2 java.lang.String), (r28v4 java.lang.String) binds: [B:131:0x0200, B:105:0x01a6, B:101:0x0194] A[DONT_GENERATE, DONT_INLINE]] */
     public static <T extends Scriptable> BaseFunction buildClassCtor(Scriptable scriptable, Class<T> cls, boolean z, boolean z2) throws IllegalAccessException, InvocationTargetException {
         Constructor<?> constructor;
         Class<T> cls2;

@@ -46,8 +46,8 @@ public final class vJDOE extends XKP1i implements HZG6iE9 {
             r2 = 0
             r3 = 8
             r4 = 1
-            if (r1 == 0) goto L2c
-            if (r1 != r4) goto L25
+//             if (r1 == 0) goto L2c
+//             if (r1 != r4) goto L25
             int r1 = r0.K9OlLG
             int r5 = r0.wZgCypW
             long r6 = r0.VqSO4Lt
@@ -59,7 +59,7 @@ public final class vJDOE extends XKP1i implements HZG6iE9 {
             java.lang.Object r13 = r0.rj2oTU
             ju7kUcQ r13 = (core.ju7kUcQ) r13
             core.s6jImW7A.rGxYDgGQl(r21)
-            goto L94
+//             goto L94
         L25:
             java.lang.String r0 = "call to 'resume' before 'invoke' with coroutine"
             core.xd5R7wH.UgSSdblux(r0)
@@ -74,7 +74,7 @@ public final class vJDOE extends XKP1i implements HZG6iE9 {
             long[] r6 = r6.f6rOkeW
             int r7 = r6.length
             int r7 = r7 + (-2)
-            if (r7 < 0) goto La4
+//             if (r7 < 0) goto La4
             W4jPN9 r8 = r0.O6GpiiET
             r9 = r2
         L41:
@@ -86,7 +86,7 @@ public final class vJDOE extends XKP1i implements HZG6iE9 {
             r14 = -9187201950435737472(0x8080808080808080, double:-2.937446524422997E-306)
             long r12 = r12 & r14
             int r12 = (r12 > r14 ? 1 : (r12 == r14 ? 0 : -1))
-            if (r12 == 0) goto L9f
+//             if (r12 == 0) goto L9f
             int r12 = r9 - r7
             int r12 = ~r12
             int r12 = r12 >>> 31
@@ -102,12 +102,12 @@ public final class vJDOE extends XKP1i implements HZG6iE9 {
             r9 = r7
             r6 = r18
         L64:
-            if (r1 >= r5) goto L97
+//             if (r1 >= r5) goto L97
             r14 = 255(0xff, double:1.26E-321)
             long r14 = r14 & r6
             r16 = 128(0x80, double:6.3E-322)
             int r14 = (r14 > r16 ? 1 : (r14 == r16 ? 0 : -1))
-            if (r14 >= 0) goto L94
+//             if (r14 >= 0) goto L94
             int r2 = r8 << 3
             int r2 = r2 + r1
             r12.AAWjF6fH = r2
@@ -130,9 +130,9 @@ public final class vJDOE extends XKP1i implements HZG6iE9 {
         L94:
             long r6 = r6 >> r3
             int r1 = r1 + r4
-            goto L64
+//             goto L64
         L97:
-            if (r5 != r3) goto La4
+//             if (r5 != r3) goto La4
             r7 = r9
             r6 = r10
             r5 = r11
@@ -140,9 +140,9 @@ public final class vJDOE extends XKP1i implements HZG6iE9 {
             r9 = r8
             r8 = r12
         L9f:
-            if (r9 == r7) goto La4
+//             if (r9 == r7) goto La4
             int r9 = r9 + 1
-            goto L41
+//             goto L41
         La4:
             RHta768t r0 = core.RHta768t.f6rOkeW
             return r0

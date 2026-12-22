@@ -407,26 +407,26 @@ public final class mH4x0fxI {
     }
 
     
-        if (r3.equals("y") == false) goto L24;
+//         if (r3.equals("y") == false) goto L24;
      */
     
-        if (r3.equals("x") == false) goto L24;
+//         if (r3.equals("x") == false) goto L24;
      */
     
-        if (r3.equals("r") == false) goto L24;
+//         if (r3.equals("r") == false) goto L24;
      */
     
         return core.H2ruV.f6rOkeW(r5, r4, 0.0f, 0.0f, 6);
      */
     
-        if (r3.equals("g") == false) goto L24;
+//         if (r3.equals("g") == false) goto L24;
      */
     
         return core.H2ruV.f6rOkeW(r5, 0.0f, r4, 0.0f, 5);
      */
     /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
+//         Code decompiled incorrectly, please refer to instructions dump.
+//         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
     public static final core.H2ruV LyrUgTu(core.byduVZTB r3, float r4, core.H2ruV r5) {
         /*
@@ -436,29 +436,29 @@ public final class mH4x0fxI {
             int r0 = r3.hashCode()
             r1 = 103(0x67, float:1.44E-43)
             r2 = 0
-            if (r0 == r1) goto L3f
+//             if (r0 == r1) goto L3f
             r1 = 114(0x72, float:1.6E-43)
-            if (r0 == r1) goto L30
+//             if (r0 == r1) goto L30
             r1 = 120(0x78, float:1.68E-43)
-            if (r0 == r1) goto L27
+//             if (r0 == r1) goto L27
             r1 = 121(0x79, float:1.7E-43)
-            if (r0 == r1) goto L1e
-            goto L47
+//             if (r0 == r1) goto L1e
+//             goto L47
         L1e:
             java.lang.String r0 = "y"
             boolean r3 = r3.equals(r0)
-            if (r3 != 0) goto L4d
-            goto L47
+//             if (r3 != 0) goto L4d
+//             goto L47
         L27:
             java.lang.String r0 = "x"
             boolean r3 = r3.equals(r0)
-            if (r3 != 0) goto L39
-            goto L47
+//             if (r3 != 0) goto L39
+//             goto L47
         L30:
             java.lang.String r0 = "r"
             boolean r3 = r3.equals(r0)
-            if (r3 != 0) goto L39
-            goto L47
+//             if (r3 != 0) goto L39
+//             goto L47
         L39:
             r3 = 6
             H2ruV r3 = core.H2ruV.f6rOkeW(r5, r4, r2, r2, r3)
@@ -466,7 +466,7 @@ public final class mH4x0fxI {
         L3f:
             java.lang.String r0 = "g"
             boolean r3 = r3.equals(r0)
-            if (r3 != 0) goto L4d
+//             if (r3 != 0) goto L4d
         L47:
             r3 = 3
             H2ruV r3 = core.H2ruV.f6rOkeW(r5, r2, r2, r4, r3)

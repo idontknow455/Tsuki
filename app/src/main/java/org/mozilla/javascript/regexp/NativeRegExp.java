@@ -245,8 +245,8 @@ public class NativeRegExp extends IdScriptableObject {
         */
     private static boolean calculateBitmapSize(org.mozilla.javascript.regexp.CompilerState r11, org.mozilla.javascript.regexp.RENode r12, char[] r13, int r14, int r15) {
         /*
-            Method dump skipped, instruction units count: 298
-            To view this dump change 'Code comments level' option to 'DEBUG'
+//             Method dump skipped, instruction units count: 298
+//             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Not implemented):boolean");
     }
@@ -552,8 +552,8 @@ public class NativeRegExp extends IdScriptableObject {
         */
     private static boolean executeREBytecode(org.mozilla.javascript.Context r19, org.mozilla.javascript.regexp.REGlobalData r20, java.lang.String r21, int r22) {
         /*
-            Method dump skipped, instruction units count: 1218
-            To view this dump change 'Code comments level' option to 'DEBUG'
+//             Method dump skipped, instruction units count: 1218
+//             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Not implemented):boolean");
     }
@@ -1298,8 +1298,8 @@ public class NativeRegExp extends IdScriptableObject {
         */
     private static void processCharSetImpl(org.mozilla.javascript.regexp.REGlobalData r17, org.mozilla.javascript.regexp.RECharSet r18) {
         /*
-            Method dump skipped, instruction units count: 494
-            To view this dump change 'Code comments level' option to 'DEBUG'
+//             Method dump skipped, instruction units count: 494
+//             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Not implemented):void");
     }
@@ -1345,7 +1345,7 @@ public class NativeRegExp extends IdScriptableObject {
         this.lastIndex = obj;
     }
 
-  0x002d: PHI (r7v9 int) = 
+//   0x002d: PHI (r7v9 int) = 
   (r7v0 int)
   (r7v0 int)
   (r7v0 int)
@@ -1371,8 +1371,8 @@ public class NativeRegExp extends IdScriptableObject {
   (r7v8 int)
   (r7v10 int)
   (r7v10 int)
- binds: [B:105:0x01bc, B:107:0x01c8, B:99:0x01ab, B:101:0x01b5, B:67:0x0147, B:71:0x0159, B:63:0x0134, B:65:0x013e, B:59:0x0121, B:61:0x012b, B:55:0x010e, B:57:0x0118, B:51:0x00fb, B:53:0x0105, B:47:0x00e8, B:49:0x00f2, B:43:0x00d5, B:45:0x00df, B:34:0x008e, B:20:0x005b, B:22:0x0061, B:13:0x0039, B:17:0x0049, B:7:0x0014, B:9:0x0024] A[DONT_GENERATE, DONT_INLINE]] */
-  0x0183: PHI (r5v10 boolean) = (r5v5 boolean), (r5v13 boolean), (r5v13 boolean) binds: [B:95:0x01a4, B:80:0x0176, B:82:0x0180] A[DONT_GENERATE, DONT_INLINE]] */
+//  binds: [B:105:0x01bc, B:107:0x01c8, B:99:0x01ab, B:101:0x01b5, B:67:0x0147, B:71:0x0159, B:63:0x0134, B:65:0x013e, B:59:0x0121, B:61:0x012b, B:55:0x010e, B:57:0x0118, B:51:0x00fb, B:53:0x0105, B:47:0x00e8, B:49:0x00f2, B:43:0x00d5, B:45:0x00df, B:34:0x008e, B:20:0x005b, B:22:0x0061, B:13:0x0039, B:17:0x0049, B:7:0x0014, B:9:0x0024] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x0183: PHI (r5v10 boolean) = (r5v5 boolean), (r5v13 boolean), (r5v13 boolean) binds: [B:95:0x01a4, B:80:0x0176, B:82:0x0180] A[DONT_GENERATE, DONT_INLINE]] */
     private static int simpleMatch(REGlobalData rEGlobalData, String str, int i, byte[] bArr, int i2, int i3, boolean z) {
         boolean z2;
         int i4;

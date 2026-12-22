@@ -77,8 +77,8 @@ public class TsukiMainBase extends tFO73nW {
 //         if (r8 != null) goto L6;
 //      */
     /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
+//         Code decompiled incorrectly, please refer to instructions dump.
+//         To view partially-correct code enable 'Show inconsistent code' option in preferences
 //     */
     public final boolean VjuiSz15(android.net.Uri r8) {
         /*

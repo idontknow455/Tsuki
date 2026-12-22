@@ -995,8 +995,8 @@ public final class Interpreter extends Icode implements Evaluator {
         */
     private static java.lang.Object interpretLoop(org.mozilla.javascript.Context r39, org.mozilla.javascript.Interpreter.CallFrame r40, java.lang.Object r41) {
         /*
-            Method dump skipped, instruction units count: 7282
-            To view this dump change 'Code comments level' option to 'DEBUG'
+//             Method dump skipped, instruction units count: 7282
+//             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }

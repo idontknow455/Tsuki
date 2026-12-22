@@ -145,7 +145,7 @@ public abstract class YEM40JkT {
             TsukiUiKit.be1UVu8(textViewArr[i3], displayMetrics, iArr[i3] == iDPcYq08IPM);
         }
         if (!z4) {
-            textView7.setText(z ? c3kDDFvK3(iDPcYq08IPM, z2) : (z2 ? "Pilih layer di timeline untuk atur per layer • " : "Select a layer for per-layer shutter • ").concat(c3kDDFvK3(iDPcYq08IPM, z2)));
+            textView7.setText(z ? c3kDDFvK3(iDPcYq08IPM, z2) : (z2 ? "Pilih layer di timeline untuk atur per layer 窶｢ " : "Select a layer for per-layer shutter 窶｢ ").concat(c3kDDFvK3(iDPcYq08IPM, z2)));
             textView7.setTextColor(iDPcYq08IPM > 0 ? TsukiUiKit.CGCJaHsiIM : -9276814);
             return;
         }
@@ -158,7 +158,7 @@ public abstract class YEM40JkT {
             StringBuilder sb2 = new StringBuilder();
             StringBuilder sb3 = z2 ? new StringBuilder("Kustom layer (") : new StringBuilder("Layer custom (");
             sb3.append(iDPcYq08IPM);
-            sb3.append("°) • ");
+            sb3.append("ﾂｰ) 窶｢ ");
             sb2.append(sb3.toString());
             sb2.append(c3kDDFvK3(iDPcYq08IPM, z2));
             textView7.setText(sb2.toString());
@@ -169,14 +169,14 @@ public abstract class YEM40JkT {
         StringBuilder sb4 = new StringBuilder();
         StringBuilder sb5 = z2 ? new StringBuilder("Mengikuti default proyek (") : new StringBuilder("Inheriting project default (");
         sb5.append(iDPcYq08IPM2);
-        sb5.append("°) • ");
+        sb5.append("ﾂｰ) 窶｢ ");
         sb4.append(sb5.toString());
         sb4.append(c3kDDFvK3(iDPcYq08IPM, z2));
         textView7.setText(sb4.toString());
         textView7.setTextColor(-7303024);
     }
 
-  0x0014: PHI (r12v15 double) = (r12v0 double), (r12v1 double) binds: [B:3:0x0012, B:6:0x001a] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x0014: PHI (r12v15 double) = (r12v0 double), (r12v1 double) binds: [B:3:0x0012, B:6:0x001a] A[DONT_GENERATE, DONT_INLINE]] */
     public static final float[] PQeTSVc(double[] dArr, double d, double d2, double d3) {
         double d4 = -dArr[6];
         double d5 = -1.0d;
@@ -261,7 +261,7 @@ public abstract class YEM40JkT {
             return z ? "Blur halus & tajam" : "Crisp subtle blur";
         }
         if (i == 180) {
-            return z ? "Aturan 180° standar film" : "Cinema 180° standard";
+            return z ? "Aturan 180ﾂｰ standar film" : "Cinema 180ﾂｰ standard";
         }
         if (i <= 360) {
             return z ? "Blur gerak lebih halus" : "Smooth heavy blur";
@@ -416,7 +416,7 @@ public abstract class YEM40JkT {
         OoSFfuaRsz(dg5ilkkab, z, textView, displayMetrics, textView2, linearLayout, arrayList2, textView3, z2, textView4, textView5, textView6, gxuuvpnwdn, iArr, textViewArr, textView7);
     }
 
-  0x003f: PHI (r17v2 double) = (r17v0 double), (r17v1 double) binds: [B:10:0x003d, B:13:0x0046] A[DONT_GENERATE, DONT_INLINE]] */
+//   0x003f: PHI (r17v2 double) = (r17v0 double), (r17v1 double) binds: [B:10:0x003d, B:13:0x0046] A[DONT_GENERATE, DONT_INLINE]] */
     public static double[] rebHBOT7M(double[] dArr) {
         double d = dArr[0];
         double d2 = dArr[1];
