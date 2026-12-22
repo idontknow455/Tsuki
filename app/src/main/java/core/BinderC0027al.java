@@ -415,13 +415,13 @@ public final class BinderC0027al extends AbstractBinderC0693n8 implements Interf
 //         if (r3.equals("banner") != false) goto L29;
 //      */
     
-        new java.util.ArrayList().add(new core.as1(28));
+// Removed orphaned decompiler statement: new java.util.ArrayList().add(new core.as1(28));
 //         r5 = (android.content.Context) core.Pb4JcqXq.VyNX2(r2);
-        new core.bbMhSW(r6.yzolvGg, r6.AAWjF6fH, r6.ADIKda);
+// Removed orphaned decompiler statement: new core.bbMhSW(r6.yzolvGg, r6.AAWjF6fH, r6.ADIKda);
 //         r1.collectSignals(new core.KbpuTpgBQ(), r4);
 //      */
     
-        return;
+// Removed orphaned decompiler statement: return;
 //      */
     
 //         if (r3.equals("rewarded_interstitial") != false) goto L29;
@@ -432,100 +432,7 @@ public final class BinderC0027al extends AbstractBinderC0693n8 implements Interf
 //         To view partially-correct code enable 'Show inconsistent code' option in preferences
 //     */
     public final void UJwlhs(core.PXDHu r2, java.lang.String r3, android.os.Bundle r4, android.os.Bundle r5, core.c12 r6, core.InterfaceC1136xk r7) throws android.os.RemoteException {
-//         /*
-//             r1 = this;
-//             SidGeT8 r4 = new SidGeT8     // Catch: java.lang.Throwable -> L38
-//             r5 = 29
-//             r4.<init>(r5)     // Catch: java.lang.Throwable -> L38
-//             com.google.android.gms.ads.mediation.rtb.RtbAdapter r1 = r1.ADIKda     // Catch: java.lang.Throwable -> L38
-//             as1 r5 = new as1     // Catch: java.lang.Throwable -> L38
-//             int r7 = r3.hashCode()     // Catch: java.lang.Throwable -> L38
-            switch(r7) {
-//                 case -1396342996: goto L5e;
-//                 case -1052618729: goto L55;
-//                 case -239580146: goto L4c;
-//                 case 604727084: goto L43;
-//                 case 1167692200: goto L3a;
-//                 case 1778294298: goto L1d;
-//                 case 1911491517: goto L14;
-//                 default: goto L12;
-            }
-//         L12:
-//             goto L8d
-//         L14:
-//             java.lang.String r7 = "rewarded_interstitial"
-//             boolean r3 = r3.equals(r7)
-//             if (r3 == 0) goto L8d
-//             goto L66
-//         L1d:
-//             java.lang.String r7 = "app_open_ad"
-//             boolean r3 = r3.equals(r7)
-//             if (r3 == 0) goto L8d
-//             qc r3 = core.AbstractC0980tc.RZJhYR7     // Catch: java.lang.Throwable -> L38
-//             g5 r7 = core.C0433g5.l844Z     // Catch: java.lang.Throwable -> L38
-//             sc r7 = r7.ezDzCv6     // Catch: java.lang.Throwable -> L38
-//             java.lang.Object r3 = r7.f6rOkeW(r3)     // Catch: java.lang.Throwable -> L38
-//             java.lang.Boolean r3 = (java.lang.Boolean) r3     // Catch: java.lang.Throwable -> L38
-//             boolean r3 = r3.booleanValue()     // Catch: java.lang.Throwable -> L38
-//             if (r3 == 0) goto L8d
-//             goto L66
-//         L38:
-//             r1 = move-exception
-//             goto L95
-//         L3a:
-//             java.lang.String r7 = "app_open"
-//             boolean r3 = r3.equals(r7)
-//             if (r3 == 0) goto L8d
-//             goto L66
-//         L43:
-//             java.lang.String r7 = "interstitial"
-//             boolean r3 = r3.equals(r7)
-//             if (r3 == 0) goto L8d
-//             goto L66
-//         L4c:
-//             java.lang.String r7 = "rewarded"
-//             boolean r3 = r3.equals(r7)
-//             if (r3 == 0) goto L8d
-//             goto L66
-//         L55:
-//             java.lang.String r7 = "native"
-//             boolean r3 = r3.equals(r7)
-//             if (r3 == 0) goto L8d
-//             goto L66
-//         L5e:
-//             java.lang.String r7 = "banner"
-//             boolean r3 = r3.equals(r7)
-//             if (r3 == 0) goto L8d
-//         L66:
-//             r3 = 28
-//             r5.<init>(r3)     // Catch: java.lang.Throwable -> L38
-//             java.util.ArrayList r3 = new java.util.ArrayList     // Catch: java.lang.Throwable -> L38
-//             r3.<init>()     // Catch: java.lang.Throwable -> L38
-//             r3.add(r5)     // Catch: java.lang.Throwable -> L38
-//             KbpuTpgBQ r3 = new KbpuTpgBQ     // Catch: java.lang.Throwable -> L38
-//             java.lang.Object r5 = core.Pb4JcqXq.VyNX2(r2)     // Catch: java.lang.Throwable -> L38
-//             android.content.Context r5 = (android.content.Context) r5     // Catch: java.lang.Throwable -> L38
-//             int r5 = r6.yzolvGg     // Catch: java.lang.Throwable -> L38
-//             int r7 = r6.AAWjF6fH     // Catch: java.lang.Throwable -> L38
-//             java.lang.String r6 = r6.ADIKda     // Catch: java.lang.Throwable -> L38
-//             bbMhSW r0 = new bbMhSW     // Catch: java.lang.Throwable -> L38
-//             r0.<init>(r5, r7, r6)     // Catch: java.lang.Throwable -> L38
-//             r3.<init>()     // Catch: java.lang.Throwable -> L38
-//             r1.collectSignals(r3, r4)     // Catch: java.lang.Throwable -> L38
-            return
-//         L8d:
-//             java.lang.IllegalArgumentException r1 = new java.lang.IllegalArgumentException     // Catch: java.lang.Throwable -> L38
-//             java.lang.String r3 = "Internal Error"
-//             r1.<init>(r3)     // Catch: java.lang.Throwable -> L38
-//             throw r1     // Catch: java.lang.Throwable -> L38
-//         L95:
-//             core.s90.l844Z()
-//             java.lang.String r3 = "adapter.collectSignals"
-//             core.naDfNLY.IexGxNR(r2, r1, r3)
-//             core.BvM6dqV.whjgU()
-            return
-//         */
-//         throw new UnsupportedOperationException("Not implemented):void");
+        throw new UnsupportedOperationException("Not implemented: core.BinderC0027al.UJwlhs");
     }
 
     @Override // core.InterfaceC1062vk
