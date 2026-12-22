@@ -53,16 +53,10 @@ public abstract class l52 extends e52 {
     public final void rGxYDgGQl(Integer num, e52 e52Var) {
         HashMap map = this.ADIKda;
         ATPsxy9L.IexGxNR(!map.containsKey(num));
-        f52 f52Var = new x52() { // from class: f52
-            public final /* synthetic */ Object whjgU;
-
-            public /* synthetic */ f52() {
-                obj = num;
-            }
-
+        f52 f52Var = new x52() {
             @Override // core.x52
-            public final /* synthetic */ void f6rOkeW(e52 e52Var2, AbstractC0436g8 abstractC0436g8) {
-                this.f6rOkeW.rj2oTU(obj, e52Var2, abstractC0436g8);
+            public final void f6rOkeW(e52 e52Var2, AbstractC0436g8 abstractC0436g8) {
+                l52.this.rj2oTU(num, e52Var2, abstractC0436g8);
             }
         };
         g52 g52Var = new g52(this, num);
