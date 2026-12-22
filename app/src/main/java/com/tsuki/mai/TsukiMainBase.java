@@ -82,70 +82,70 @@ public class TsukiMainBase extends tFO73nW {
 //     */
     public final boolean VjuiSz15(android.net.Uri r8) {
 //         /*
-            r7 = this;
-            r0 = 0
-            android.content.ContentResolver r1 = r7.getContentResolver()     // Catch: java.lang.Throwable -> L5c
-            java.io.InputStream r8 = r1.openInputStream(r8)     // Catch: java.lang.Throwable -> L5c
+//             r7 = this;
+//             r0 = 0
+//             android.content.ContentResolver r1 = r7.getContentResolver()     // Catch: java.lang.Throwable -> L5c
+//             java.io.InputStream r8 = r1.openInputStream(r8)     // Catch: java.lang.Throwable -> L5c
 //             if (r8 != 0) goto L11
 //             if (r8 == 0) goto L5c
 //         Ld:
-            r8.close()     // Catch: java.lang.Throwable -> L5c
-            return r0
+//             r8.close()     // Catch: java.lang.Throwable -> L5c
+//             return r0
 //         L11:
-            r1 = 16
-            byte[] r1 = new byte[r1]     // Catch: java.lang.Throwable -> L34
-            int r2 = r8.read(r1)     // Catch: java.lang.Throwable -> L34
+//             r1 = 16
+//             byte[] r1 = new byte[r1]     // Catch: java.lang.Throwable -> L34
+//             int r2 = r8.read(r1)     // Catch: java.lang.Throwable -> L34
 //             if (r2 > 0) goto L1c
 //             goto Ld
 //         L1c:
-            r3 = 1
-            r4 = 3
+//             r3 = 1
+//             r4 = 3
 //             if (r2 < r4) goto L36
-            r5 = r1[r0]     // Catch: java.lang.Throwable -> L34
-            r6 = -17
+//             r5 = r1[r0]     // Catch: java.lang.Throwable -> L34
+//             r6 = -17
 //             if (r5 != r6) goto L36
-            r5 = r1[r3]     // Catch: java.lang.Throwable -> L34
-            r6 = -69
+//             r5 = r1[r3]     // Catch: java.lang.Throwable -> L34
+//             r6 = -69
 //             if (r5 != r6) goto L36
-            r5 = 2
-            r5 = r1[r5]     // Catch: java.lang.Throwable -> L34
-            r6 = -65
+//             r5 = 2
+//             r5 = r1[r5]     // Catch: java.lang.Throwable -> L34
+//             r6 = -65
 //             if (r5 != r6) goto L36
 //             goto L37
 //         L34:
-            r1 = move-exception
+//             r1 = move-exception
 //             goto L53
 //         L36:
-            r4 = r0
+//             r4 = r0
 //         L37:
 //             if (r4 >= r2) goto L45
-            r5 = r1[r4]     // Catch: java.lang.Throwable -> L34
-            char r5 = (char) r5     // Catch: java.lang.Throwable -> L34
-            boolean r5 = java.lang.Character.isWhitespace(r5)     // Catch: java.lang.Throwable -> L34
+//             r5 = r1[r4]     // Catch: java.lang.Throwable -> L34
+//             char r5 = (char) r5     // Catch: java.lang.Throwable -> L34
+//             boolean r5 = java.lang.Character.isWhitespace(r5)     // Catch: java.lang.Throwable -> L34
 //             if (r5 == 0) goto L45
-            int r4 = r4 + 1
+//             int r4 = r4 + 1
 //             goto L37
 //         L45:
 //             if (r4 >= r2) goto L4e
-            r1 = r1[r4]     // Catch: java.lang.Throwable -> L34
-            r2 = 123(0x7b, float:1.72E-43)
+//             r1 = r1[r4]     // Catch: java.lang.Throwable -> L34
+//             r2 = 123(0x7b, float:1.72E-43)
 //             if (r1 != r2) goto L4e
 //             goto L4f
 //         L4e:
-            r3 = r0
+//             r3 = r0
 //         L4f:
-            r8.close()     // Catch: java.lang.Throwable -> L5c
-            return r3
+//             r8.close()     // Catch: java.lang.Throwable -> L5c
+//             return r3
 //         L53:
-            r8.close()     // Catch: java.lang.Throwable -> L57
+//             r8.close()     // Catch: java.lang.Throwable -> L57
 //             goto L5b
 //         L57:
-            r8 = move-exception
-            r1.addSuppressed(r8)     // Catch: java.lang.Throwable -> L5c
+//             r8 = move-exception
+//             r1.addSuppressed(r8)     // Catch: java.lang.Throwable -> L5c
 //         L5b:
-            throw r1     // Catch: java.lang.Throwable -> L5c
+//             throw r1     // Catch: java.lang.Throwable -> L5c
 //         L5c:
-            return r0
+//             return r0
 //         */
         throw new UnsupportedOperationException("Not implemented):boolean");
     }

@@ -389,125 +389,125 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
 //     */
     private static java.lang.Object js_escape(java.lang.Object[] r11) {
 //         /*
-            r0 = 0
-            java.lang.String r1 = org.mozilla.javascript.ScriptRuntime.toString(r11, r0)
-            int r2 = r11.length
-            r3 = 1
+//             r0 = 0
+//             java.lang.String r1 = org.mozilla.javascript.ScriptRuntime.toString(r11, r0)
+//             int r2 = r11.length
+//             r3 = 1
 //             if (r2 <= r3) goto L29
-            r11 = r11[r3]
-            double r4 = org.mozilla.javascript.ScriptRuntime.toNumber(r11)
-            boolean r11 = java.lang.Double.isNaN(r4)
+//             r11 = r11[r3]
+//             double r4 = org.mozilla.javascript.ScriptRuntime.toNumber(r11)
+//             boolean r11 = java.lang.Double.isNaN(r4)
 //             if (r11 != 0) goto L20
-            int r11 = (int) r4
-            double r6 = (double) r11
-            int r2 = (r6 > r4 ? 1 : (r6 == r4 ? 0 : -1))
+//             int r11 = (int) r4
+//             double r6 = (double) r11
+//             int r2 = (r6 > r4 ? 1 : (r6 == r4 ? 0 : -1))
 //             if (r2 != 0) goto L20
-            r2 = r11 & (-8)
+//             r2 = r11 & (-8)
 //             if (r2 != 0) goto L20
 //             goto L2a
-        L20:
-            java.lang.String r11 = "msg.bad.esc.mask"
-            java.lang.Object[] r0 = new java.lang.Object[r0]
-            org.mozilla.javascript.EvaluatorException r11 = org.mozilla.javascript.Context.reportRuntimeErrorById(r11, r0)
-            throw r11
-        L29:
-            r11 = 7
-        L2a:
-            int r2 = r1.length()
-            r4 = 0
-        L2f:
+//         L20:
+//             java.lang.String r11 = "msg.bad.esc.mask"
+//             java.lang.Object[] r0 = new java.lang.Object[r0]
+//             org.mozilla.javascript.EvaluatorException r11 = org.mozilla.javascript.Context.reportRuntimeErrorById(r11, r0)
+//             throw r11
+//         L29:
+//             r11 = 7
+//         L2a:
+//             int r2 = r1.length()
+//             r4 = 0
+//         L2f:
 //             if (r0 == r2) goto Lc0
-            char r5 = r1.charAt(r0)
-            r6 = 43
+//             char r5 = r1.charAt(r0)
+//             r6 = 43
 //             if (r11 == 0) goto L76
-            r7 = 48
+//             r7 = 48
 //             if (r5 < r7) goto L41
-            r7 = 57
+//             r7 = 57
 //             if (r5 <= r7) goto L6f
-        L41:
-            r7 = 65
+//         L41:
+//             r7 = 65
 //             if (r5 < r7) goto L49
-            r7 = 90
+//             r7 = 90
 //             if (r5 <= r7) goto L6f
-        L49:
-            r7 = 97
+//         L49:
+//             r7 = 97
 //             if (r5 < r7) goto L51
-            r7 = 122(0x7a, float:1.71E-43)
+//             r7 = 122(0x7a, float:1.71E-43)
 //             if (r5 <= r7) goto L6f
-        L51:
-            r7 = 64
+//         L51:
+//             r7 = 64
 //             if (r5 == r7) goto L6f
-            r7 = 42
+//             r7 = 42
 //             if (r5 == r7) goto L6f
-            r7 = 95
+//             r7 = 95
 //             if (r5 == r7) goto L6f
-            r7 = 45
+//             r7 = 45
 //             if (r5 == r7) goto L6f
-            r7 = 46
+//             r7 = 46
 //             if (r5 == r7) goto L6f
-            r7 = r11 & 4
+//             r7 = r11 & 4
 //             if (r7 == 0) goto L76
-            r7 = 47
+//             r7 = 47
 //             if (r5 == r7) goto L6f
 //             if (r5 != r6) goto L76
-        L6f:
+//         L6f:
 //             if (r4 == 0) goto Lbc
-            char r5 = (char) r5
-            r4.append(r5)
+//             char r5 = (char) r5
+//             r4.append(r5)
 //             goto Lbc
-        L76:
+//         L76:
 //             if (r4 != 0) goto L85
-            java.lang.StringBuilder r4 = new java.lang.StringBuilder
-            int r7 = r2 + 3
-            r4.<init>(r7)
-            r4.append(r1)
-            r4.setLength(r0)
-        L85:
-            r7 = 256(0x100, float:3.59E-43)
-            r8 = 37
-            r9 = 4
+//             java.lang.StringBuilder r4 = new java.lang.StringBuilder
+//             int r7 = r2 + 3
+//             r4.<init>(r7)
+//             r4.append(r1)
+//             r4.setLength(r0)
+//         L85:
+//             r7 = 256(0x100, float:3.59E-43)
+//             r8 = 37
+//             r9 = 4
 //             if (r5 >= r7) goto L9b
-            r7 = 32
-            r10 = 2
+//             r7 = 32
+//             r10 = 2
 //             if (r5 != r7) goto L97
 //             if (r11 != r10) goto L97
-            r4.append(r6)
+//             r4.append(r6)
 //             goto Lbc
-        L97:
-            r4.append(r8)
+//         L97:
+//             r4.append(r8)
 //             goto La4
-        L9b:
-            r4.append(r8)
-            r6 = 117(0x75, float:1.64E-43)
-            r4.append(r6)
-            r10 = r9
-        La4:
-            int r10 = r10 - r3
-            int r10 = r10 * r9
-        La6:
+//         L9b:
+//             r4.append(r8)
+//             r6 = 117(0x75, float:1.64E-43)
+//             r4.append(r6)
+//             r10 = r9
+//         La4:
+//             int r10 = r10 - r3
+//             int r10 = r10 * r9
+//         La6:
 //             if (r10 < 0) goto Lbc
-            int r6 = r5 >> r10
-            r6 = r6 & 15
-            r7 = 10
+//             int r6 = r5 >> r10
+//             r6 = r6 & 15
+//             r7 = 10
 //             if (r6 >= r7) goto Lb3
-            int r6 = r6 + 48
+//             int r6 = r6 + 48
 //             goto Lb5
-        Lb3:
-            int r6 = r6 + 55
-        Lb5:
-            char r6 = (char) r6
-            r4.append(r6)
-            int r10 = r10 + (-4)
+//         Lb3:
+//             int r6 = r6 + 55
+//         Lb5:
+//             char r6 = (char) r6
+//             r4.append(r6)
+//             int r10 = r10 + (-4)
 //             goto La6
-        Lbc:
-            int r0 = r0 + 1
+//         Lbc:
+//             int r0 = r0 + 1
 //             goto L2f
-        Lc0:
+//         Lc0:
 //             if (r4 != 0) goto Lc3
-            return r1
-        Lc3:
-            java.lang.String r11 = r4.toString()
-            return r11
+//             return r1
+//         Lc3:
+//             java.lang.String r11 = r4.toString()
+//             return r11
 //         */
         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
