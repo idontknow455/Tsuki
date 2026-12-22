@@ -220,7 +220,4 @@ final class AutoValue_GestureRecognizer_GestureRecognizerOptions extends Gesture
         return v9PYFr2V.K9OlLG(sb, this.errorListener, "}");
     }
 
-    public /* synthetic */ AutoValue_GestureRecognizer_GestureRecognizerOptions(BaseOptions baseOptions, RunningMode runningMode, Optional optional, Optional optional2, Optional optional3, Optional optional4, Optional optional5, Optional optional6, Optional optional7, Optional optional8) {
-        this(baseOptions, runningMode, optional, optional2, optional3, optional4, optional5, optional6, optional7, optional8);
-    }
 }
