@@ -5,7 +5,6 @@ import android.os.Trace;
 import android.view.KeyEvent;
 import android.view.View;
 import android.view.autofill.AutofillManager;
-import androidx.compose.ui.focus.FocusOwnerImpl$modifier$1;
 import java.util.ArrayList;
 import org.mozilla.javascript.Token;
 import core.WPeoRG;
@@ -17,7 +16,7 @@ public final class tDRM0D implements fFCP1 {
     public final OCoEC5iW ul9uLJUM;
     public final x1Yof7A whjgU;
     public final WQHbpS ezDzCv6 = new WQHbpS(2, 6, null);
-    public final FocusOwnerImpl$modifier$1 l844Z = new pGtTvCWjs() { // from class: androidx.compose.ui.focus.FocusOwnerImpl$modifier$1
+    public final pGtTvCWjs l844Z = new pGtTvCWjs() { // from class: androidx.compose.ui.focus.FocusOwnerImpl$modifier$1
         @Override // core.pGtTvCWjs
         public final /* bridge */ /* synthetic */ void ADIKda(WPeoRG wPeoRG) {
         }
