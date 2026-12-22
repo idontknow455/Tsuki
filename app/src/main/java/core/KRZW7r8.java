@@ -32,7 +32,7 @@ public final class KRZW7r8 {
     public volatile boolean JDp16;
     public final pNzm47Cy K9OlLG;
     public boolean LjzdkTaiR;
-    public final L5mgJ LyrUgTu;
+    public final Runnable LyrUgTu;
     public MediaExtractor Nz1TwXGk;
     public long O6GpiiET;
     public final HandlerThread QVd7WzeM;
@@ -58,7 +58,7 @@ public final class KRZW7r8 {
     public long v1apS;
     public volatile UK0x5 wDcZsq;
     public volatile ibygrU wG8XtF;
-    public final L5mgJ wZgCypW;
+    public final Runnable wZgCypW;
     public final Surface whjgU;
     public final AtomicBoolean yzolvGg;
 
@@ -79,11 +79,11 @@ public final class KRZW7r8 {
         this.QVd7WzeM = handlerThread;
         this.ETXmI = new Handler(handlerThread.getLooper());
         this.yzolvGg = new AtomicBoolean(false);
-        this.LyrUgTu = new Runnable(this) { // from class: L5mgJ
+        this.LyrUgTu = new Runnable() { // from class: L5mgJ
             public final /* synthetic */ KRZW7r8 AAWjF6fH;
 
             {
-                this.AAWjF6fH = this;
+                this.AAWjF6fH = KRZW7r8.this;
             }
 
             @Override // java.lang.Runnable
@@ -158,11 +158,11 @@ public final class KRZW7r8 {
             }
         };
         final int i2 = 1;
-        this.wZgCypW = new Runnable(this) { // from class: L5mgJ
+        this.wZgCypW = new Runnable() { // from class: L5mgJ
             public final /* synthetic */ KRZW7r8 AAWjF6fH;
 
             {
-                this.AAWjF6fH = this;
+                this.AAWjF6fH = KRZW7r8.this;
             }
 
             @Override // java.lang.Runnable
