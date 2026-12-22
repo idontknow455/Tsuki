@@ -11,7 +11,7 @@ package core;
 // 	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
 // 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
 //  */
-public final class yToyNaXI {
+public enum yToyNaXI {
     RECTANGLE("Rectangle"),
     ELLIPSE("Ellipse"),
     TRIANGLE("Triangle"),
@@ -36,24 +36,15 @@ public final class yToyNaXI {
     WAVE("Wave"),
     BLOB("Blob");
 
-    private static final /* synthetic */ Da39ps $ENTRIES;
+    private static final Da39ps $ENTRIES;
     private final String displayName;
 
     static {
-        $ENTRIES = new OymPr(ytoynaxiArr);
+        $ENTRIES = new OymPr(values());
     }
 
-    public yToyNaXI(String str) {
-        super(str, i);
+    private yToyNaXI(String str) {
         this.displayName = str;
-    }
-
-    public static yToyNaXI valueOf(String str) {
-        return (yToyNaXI) Enum.valueOf(yToyNaXI.class, str);
-    }
-
-    public static yToyNaXI[] values() {
-        return (yToyNaXI[]) $VALUES.clone();
     }
 
     public static Da39ps whjgU() {
