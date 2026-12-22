@@ -19,12 +19,7 @@ public final class vMk1WY implements MXY7djyM {
         return vmk1wy.f6rOkeW == this.f6rOkeW && vmk1wy.whjgU == this.whjgU && kpF3wsvz.efpUr(vmk1wy.ezDzCv6, this.ezDzCv6);
     }
 
-    @Override // core.OKFRHO
-    public final hKeKKE8J f6rOkeW(UXKMcjV uXKMcjV) {
-        return new FSKUaP(this.f6rOkeW, this.whjgU, this.ezDzCv6);
-    }
-
-    public final int hashCode() {
+public final int hashCode() {
         return ((this.ezDzCv6.hashCode() + (this.f6rOkeW * 31)) * 31) + this.whjgU;
     }
 
