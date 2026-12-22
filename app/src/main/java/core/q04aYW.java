@@ -1473,8 +1473,8 @@ public final class q04aYW implements AutoCloseable {
             }
         }
 //         ?? r19 = 0;
-         = 0;
-         = 0;
+        // Removed orphaned assignment placeholder from JADX output.
+        // Removed orphaned assignment placeholder from JADX output.
 //         ?? r110 = 0;
         ArrayList arrayList40 = new ArrayList(vughN.nRQYckxJL(arrayList38, 10));
         int i44 = 0;
