@@ -75,7 +75,4 @@ final class AutoValue_ImageProcessingOptions extends ImageProcessingOptions {
         return lwH0w.QVd7WzeM("}", this.rotationDegrees, sb);
     }
 
-    public /* synthetic */ AutoValue_ImageProcessingOptions(Optional optional, int i) {
-        this(optional, i);
-    }
 }
