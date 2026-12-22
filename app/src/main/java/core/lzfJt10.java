@@ -1,13 +1,13 @@
 package core;
 
-jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'STROKE_WIDTH' uses external variables
-	at jadx.core.dex.visitors.EnumVisitor.createEnumFieldByConstructor(EnumVisitor.java:485)
-	at jadx.core.dex.visitors.EnumVisitor.processEnumFieldByRegister(EnumVisitor.java:422)
-	at jadx.core.dex.visitors.EnumVisitor.extractEnumFieldsFromFilledArray(EnumVisitor.java:351)
-	at jadx.core.dex.visitors.EnumVisitor.extractEnumFieldsFromInsn(EnumVisitor.java:284)
-	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:160)
-	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
- */
+// jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'STROKE_WIDTH' uses external variables
+// 	at jadx.core.dex.visitors.EnumVisitor.createEnumFieldByConstructor(EnumVisitor.java:485)
+// 	at jadx.core.dex.visitors.EnumVisitor.processEnumFieldByRegister(EnumVisitor.java:422)
+// 	at jadx.core.dex.visitors.EnumVisitor.extractEnumFieldsFromFilledArray(EnumVisitor.java:351)
+// 	at jadx.core.dex.visitors.EnumVisitor.extractEnumFieldsFromInsn(EnumVisitor.java:284)
+// 	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:160)
+// 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+//  */
 public final class lzfJt10 {
     private static final /* synthetic */ Da39ps $ENTRIES;
     private static final /* synthetic */ lzfJt10[] $VALUES;

@@ -102,7 +102,7 @@ public class NativeArray extends IdScriptableObject implements List {
         final /* synthetic */ Callable val$jsCompareFunction;
         final /* synthetic */ Scriptable val$scope;
 
-        public C07551() {
+        {
             objArr = objArr;
             callable = callable;
             context = context;
@@ -204,7 +204,7 @@ public class NativeArray extends IdScriptableObject implements List {
         final /* synthetic */ int val$fromIndex;
         final /* synthetic */ int val$toIndex;
 
-        public C07573() {
+        {
             i = i;
             i = i;
             this.modCount = NativeArray.this.modCount;
@@ -1214,7 +1214,7 @@ public class NativeArray extends IdScriptableObject implements List {
                     final /* synthetic */ Callable val$jsCompareFunction;
                     final /* synthetic */ Scriptable val$scope;
 
-                    public C07551() {
+                    {
                         objArr = objArr;
                         callable = callable;
                         context = context2;
@@ -2527,7 +2527,7 @@ public class NativeArray extends IdScriptableObject implements List {
                 final /* synthetic */ int val$fromIndex;
                 final /* synthetic */ int val$toIndex;
 
-                public C07573() {
+                {
                     i = i;
                     i = i2;
                     this.modCount = NativeArray.this.modCount;

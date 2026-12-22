@@ -2,17 +2,17 @@ package core;
 
 import java.util.List;
 
-jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r11v5 hdYbi[], still in use, count: 1, list:
+// jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r11v5 hdYbi[], still in use, count: 1, list:
   (r11v5 hdYbi[]) from 0x00b4: CONSTRUCTOR (r11v5 hdYbi[]) A[MD:(java.lang.Enum[]):void (m), WRAPPED] call: OymPr.<init>(java.lang.Enum[]):void type: CONSTRUCTOR
-	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
+// 	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+// 	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+// 	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
 	at java.base/java.util.ArrayList.forEach(Unknown Source)
-	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
-	at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
-	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
-	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
- */
+// 	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
+// 	at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
+// 	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
+// 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+//  */
 public final class hdYbi {
     POS_X(0, "Position X"),
     POS_Y(1, "Position Y"),

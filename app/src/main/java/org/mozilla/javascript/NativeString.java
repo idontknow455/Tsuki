@@ -172,23 +172,23 @@ final class NativeString extends IdScriptableObject {
         return str.lastIndexOf(string, (int) number);
     }
 
-        jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r7v4 java.lang.String, still in use, count: 2, list:
+//         jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r7v4 java.lang.String, still in use, count: 2, list:
           (r7v4 java.lang.String) from 0x002a: INVOKE (r7v4 java.lang.String) VIRTUAL call: java.lang.String.length():int A[MD:():int (c), WRAPPED]
 //           (r7v4 java.lang.String) from 0x0033: PHI (r7 I:??) = (r7v4 java.lang.String) binds: [B:10:0x002e] A[DONT_GENERATE, DONT_INLINE]
-        	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-        	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-        	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
-        	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:133)
-        	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
-        	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
-        	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
-        	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
-        	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
-        */
+//         	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+//         	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+//         	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
+//         	at jadx.core.dex.visitors.regions.TernaryMod.makeTernaryInsn(TernaryMod.java:133)
+//         	at jadx.core.dex.visitors.regions.TernaryMod.processRegion(TernaryMod.java:67)
+//         	at jadx.core.dex.visitors.regions.TernaryMod.enterRegion(TernaryMod.java:50)
+//         	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseInternal(DepthRegionTraversal.java:96)
+//         	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverse(DepthRegionTraversal.java:27)
+//         	at jadx.core.dex.visitors.regions.TernaryMod.process(TernaryMod.java:36)
+//         	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
+//         	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
+//         */
     private static java.lang.String js_pad(org.mozilla.javascript.Context r4, org.mozilla.javascript.Scriptable r5, org.mozilla.javascript.IdFunctionObject r6, java.lang.Object[] r7, boolean r8) {
-        /*
+//         /*
             java.lang.Object r4 = org.mozilla.javascript.ScriptRuntimeES6.requireObjectCoercible(r4, r5, r6)
             java.lang.String r4 = org.mozilla.javascript.ScriptRuntime.toString(r4)
             r5 = 0
@@ -234,7 +234,7 @@ final class NativeString extends IdScriptableObject {
             java.lang.StringBuilder r4 = r0.insert(r5, r4)
             java.lang.String r4 = r4.toString()
             return r4
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented):java.lang.String");
     }
 
@@ -420,17 +420,17 @@ final class NativeString extends IdScriptableObject {
     }
 
 //   0x0251: PHI (r12v7 int) = (r12v1 int), (r12v4 int), (r12v5 int) binds: [B:150:0x024f, B:157:0x025d, B:154:0x0257] A[DONT_GENERATE, DONT_INLINE]] */
-        jadx.core.utils.exceptions.JadxOverflowException: Regions stack size limit reached
-        	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
-        	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
-        	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
-        */
+//         jadx.core.utils.exceptions.JadxOverflowException: Regions stack size limit reached
+//         	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
+//         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
+//         	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
+//         */
     @Override // org.mozilla.javascript.IdScriptableObject, org.mozilla.javascript.IdFunctionCall
     public java.lang.Object execIdCall(org.mozilla.javascript.IdFunctionObject r9, org.mozilla.javascript.Context r10, org.mozilla.javascript.Scriptable r11, org.mozilla.javascript.Scriptable r12, java.lang.Object[] r13) {
-        /*
+//         /*
 //             Method dump skipped, instruction units count: 1332
 //             To view this dump change 'Code comments level' option to 'DEBUG'
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 

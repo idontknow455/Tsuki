@@ -10,7 +10,7 @@ public abstract class SecurityController {
         final /* synthetic */ Callable val$callable;
         final /* synthetic */ Scriptable val$thisObj;
 
-        public C07751() {
+        {
             callable = callable;
             scriptable = scriptable;
             objArr = objArr;
@@ -64,7 +64,7 @@ public abstract class SecurityController {
             final /* synthetic */ Callable val$callable;
             final /* synthetic */ Scriptable val$thisObj;
 
-            public C07751() {
+            {
                 callable = callable;
                 scriptable = scriptable2;
                 objArr = objArr;

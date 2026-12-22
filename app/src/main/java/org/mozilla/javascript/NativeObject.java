@@ -313,17 +313,17 @@ public class NativeObject extends IdScriptableObject implements Map {
 
     
 //         if (r0 != false) goto L111;
-     */
+//      */
     @Override // org.mozilla.javascript.IdScriptableObject, org.mozilla.javascript.IdFunctionCall
-    /*
+//     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
 //         To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
+//     */
     public java.lang.Object execIdCall(org.mozilla.javascript.IdFunctionObject r18, org.mozilla.javascript.Context r19, org.mozilla.javascript.Scriptable r20, org.mozilla.javascript.Scriptable r21, java.lang.Object[] r22) {
-        /*
+//         /*
 //             Method dump skipped, instruction units count: 1740
 //             To view this dump change 'Code comments level' option to 'DEBUG'
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 

@@ -241,33 +241,33 @@ public abstract class QZ1oqTZB {
 
     
 //         if (r6.equals("pole") == false) goto L25;
-     */
+//      */
     
 //         if (r6.equals("rot") == false) goto L25;
-     */
+//      */
     
 //         if (r6.equals("pos") == false) goto L25;
-     */
+//      */
     
         r0 = new java.util.ArrayList(3);
         r2 = 0;
-     */
+//      */
     
 //         if (r2 >= 3) goto L29;
-     */
+//      */
     
         r0.add(r6 + "." + "xyz".charAt(r2));
         r2 = r2 + 1;
-     */
+//      */
     
         return r0;
-     */
-    /*
+//      */
+//     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
 //         To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
+//     */
     public static java.util.List ul9uLJUM(java.lang.String r6) {
-        /*
+//         /*
             r6.getClass()
             int r0 = r6.hashCode()
             switch(r0) {
@@ -337,7 +337,7 @@ public abstract class QZ1oqTZB {
         L71:
             java.util.List r6 = core.xc1.LjzdkTaiR(r0)
             return r6
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented: core.QZ1oqTZB.ul9uLJUM(java.lang.String):java.util.List");
     }
 

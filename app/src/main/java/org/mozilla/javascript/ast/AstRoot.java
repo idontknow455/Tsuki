@@ -9,7 +9,7 @@ public class AstRoot extends ScriptNode {
     private SortedSet<Comment> comments;
 
     public class C07801 implements NodeVisitor {
-        public C07801() {
+        {
         }
 
         @Override // org.mozilla.javascript.ast.NodeVisitor
@@ -41,7 +41,7 @@ public class AstRoot extends ScriptNode {
 
     public void checkParentLinks() {
         visit(new NodeVisitor() { // from class: org.mozilla.javascript.ast.AstRoot.1
-            public C07801() {
+            {
             }
 
             @Override // org.mozilla.javascript.ast.NodeVisitor

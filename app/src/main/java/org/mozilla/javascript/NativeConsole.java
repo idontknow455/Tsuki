@@ -39,7 +39,7 @@ public class NativeConsole extends IdScriptableObject {
     public class C07591 implements Callable {
         final /* synthetic */ Object val$arg;
 
-        public C07591() {
+        {
             obj = obj;
         }
 
@@ -174,7 +174,7 @@ public class NativeConsole extends IdScriptableObject {
                 return ScriptRuntime.toString(NativeJSON.stringify(context, scriptable, obj, new Callable() { // from class: org.mozilla.javascript.NativeConsole.1
                     final /* synthetic */ Object val$arg;
 
-                    public C07591() {
+                    {
                         obj = obj;
                     }
 

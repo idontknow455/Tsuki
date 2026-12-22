@@ -61,7 +61,7 @@ public class SwingGui extends JFrame implements GuiCallback {
     private final Map<String, JFrame> toplevels;
 
     public class C07891 extends FileFilter {
-        public C07891() {
+        {
         }
 
         public boolean accept(File file) {
@@ -79,7 +79,7 @@ public class SwingGui extends JFrame implements GuiCallback {
     }
 
     public class C07902 extends WindowAdapter {
-        public C07902() {
+        {
         }
 
         public void windowClosing(WindowEvent windowEvent) {
@@ -233,7 +233,7 @@ public class SwingGui extends JFrame implements GuiCallback {
         jPanel.add(this.statusBar, "South");
         this.dlg = new JFileChooser();
         this.dlg.addChoosableFileFilter(new FileFilter() { // from class: org.mozilla.javascript.tools.debugger.SwingGui.1
-            public C07891() {
+            {
             }
 
             public boolean accept(File file) {
@@ -250,7 +250,7 @@ public class SwingGui extends JFrame implements GuiCallback {
             }
         });
         addWindowListener(new WindowAdapter() { // from class: org.mozilla.javascript.tools.debugger.SwingGui.2
-            public C07902() {
+            {
             }
 
             public void windowClosing(WindowEvent windowEvent) {

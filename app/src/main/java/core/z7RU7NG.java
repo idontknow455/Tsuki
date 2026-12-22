@@ -1,13 +1,13 @@
 package core;
 
-jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'EF2' uses external variables
-	at jadx.core.dex.visitors.EnumVisitor.createEnumFieldByConstructor(EnumVisitor.java:485)
-	at jadx.core.dex.visitors.EnumVisitor.processEnumFieldByRegister(EnumVisitor.java:422)
-	at jadx.core.dex.visitors.EnumVisitor.extractEnumFieldsFromFilledArray(EnumVisitor.java:351)
-	at jadx.core.dex.visitors.EnumVisitor.extractEnumFieldsFromInsn(EnumVisitor.java:284)
-	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:153)
-	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
- */
+// jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'EF2' uses external variables
+// 	at jadx.core.dex.visitors.EnumVisitor.createEnumFieldByConstructor(EnumVisitor.java:485)
+// 	at jadx.core.dex.visitors.EnumVisitor.processEnumFieldByRegister(EnumVisitor.java:422)
+// 	at jadx.core.dex.visitors.EnumVisitor.extractEnumFieldsFromFilledArray(EnumVisitor.java:351)
+// 	at jadx.core.dex.visitors.EnumVisitor.extractEnumFieldsFromInsn(EnumVisitor.java:284)
+// 	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:153)
+// 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+//  */
 public class z7RU7NG {
     public static final ahnVdDY ETXmI;
     public static final /* synthetic */ z7RU7NG[] LyrUgTu;

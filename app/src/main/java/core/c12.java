@@ -219,7 +219,7 @@ public final class c12 extends vxl0oNhg {
         this.kYyJL6z = z10;
     }
 
-    public c12() {
+    {
         this("interstitial_mb", 0, 0, true, 0, 0, null, false, false, false, false, false, false, false, false, false);
     }
 

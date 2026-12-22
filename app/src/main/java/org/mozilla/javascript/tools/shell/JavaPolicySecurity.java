@@ -27,7 +27,7 @@ public class JavaPolicySecurity extends SecurityProxy {
         final /* synthetic */ String val$filename;
         final /* synthetic */ Scriptable val$scope;
 
-        public C07971() {
+        {
             str = str;
             context = context;
             scriptable = scriptable;
@@ -50,7 +50,7 @@ public class JavaPolicySecurity extends SecurityProxy {
         final /* synthetic */ ProtectionDomain val$domain;
         final /* synthetic */ ClassLoader val$parentLoader;
 
-        public C07982() {
+        {
             classLoader = classLoader;
             protectionDomain = protectionDomain;
         }
@@ -68,7 +68,7 @@ public class JavaPolicySecurity extends SecurityProxy {
         final /* synthetic */ Scriptable val$scope;
         final /* synthetic */ Scriptable val$thisObj;
 
-        public C07993() {
+        {
             callable = callable;
             context = context;
             scriptable = scriptable;
@@ -137,7 +137,7 @@ public class JavaPolicySecurity extends SecurityProxy {
             final /* synthetic */ String val$filename;
             final /* synthetic */ Scriptable val$scope;
 
-            public C07971() {
+            {
                 str = str;
                 context = context;
                 scriptable = scriptable;
@@ -166,7 +166,7 @@ public class JavaPolicySecurity extends SecurityProxy {
             final /* synthetic */ Scriptable val$scope;
             final /* synthetic */ Scriptable val$thisObj;
 
-            public C07993() {
+            {
                 callable = callable;
                 context = context;
                 scriptable = scriptable;
@@ -187,7 +187,7 @@ public class JavaPolicySecurity extends SecurityProxy {
             final /* synthetic */ ProtectionDomain val$domain;
             final /* synthetic */ ClassLoader val$parentLoader;
 
-            public C07982() {
+            {
                 classLoader = classLoader;
                 protectionDomain = protectionDomain;
             }
@@ -229,7 +229,7 @@ public class JavaPolicySecurity extends SecurityProxy {
         @Override // java.security.PermissionCollection
         public Enumeration<Permission> elements() {
             return new Enumeration<Permission>() { // from class: org.mozilla.javascript.tools.shell.JavaPolicySecurity.ContextPermissions.1
-                public C08001() {
+                {
                 }
 
                 @Override // java.util.Enumeration
@@ -263,7 +263,7 @@ public class JavaPolicySecurity extends SecurityProxy {
         }
 
         public class C08001 implements Enumeration<Permission> {
-            public C08001() {
+            {
             }
 
             @Override // java.util.Enumeration

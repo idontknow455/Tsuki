@@ -18,7 +18,7 @@ public class ContextFactory {
     public class C07511 implements PrivilegedAction<DefiningClassLoader> {
         final /* synthetic */ ClassLoader val$parent;
 
-        public C07511() {
+        {
             classLoader = classLoader;
         }
 
@@ -140,7 +140,7 @@ public class ContextFactory {
         return (GeneratedClassLoader) AccessController.doPrivileged(new PrivilegedAction<DefiningClassLoader>() { // from class: org.mozilla.javascript.ContextFactory.1
             final /* synthetic */ ClassLoader val$parent;
 
-            public C07511() {
+            {
                 classLoader = classLoader;
             }
 

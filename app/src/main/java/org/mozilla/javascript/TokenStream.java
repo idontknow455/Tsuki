@@ -1125,16 +1125,16 @@ class TokenStream {
         return this.string;
     }
 
-        jadx.core.utils.exceptions.JadxOverflowException: Regions stack size limit reached
-        	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
-        	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
-        	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
-        */
+//         jadx.core.utils.exceptions.JadxOverflowException: Regions stack size limit reached
+//         	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
+//         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
+//         	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
+//         */
     public final int getToken() {
-        /*
+//         /*
 //             Method dump skipped, instruction units count: 1884
 //             To view this dump change 'Code comments level' option to 'DEBUG'
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented):int");
     }
 

@@ -382,13 +382,13 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
 
     
 //         if ((r11 & (-8)) == 0) goto L14;
-     */
-    /*
+//      */
+//     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
 //         To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
+//     */
     private static java.lang.Object js_escape(java.lang.Object[] r11) {
-        /*
+//         /*
             r0 = 0
             java.lang.String r1 = org.mozilla.javascript.ScriptRuntime.toString(r11, r0)
             int r2 = r11.length
@@ -508,7 +508,7 @@ public class NativeGlobal implements Serializable, IdFunctionCall {
         Lc3:
             java.lang.String r11 = r4.toString()
             return r11
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented):java.lang.Object");
     }
 

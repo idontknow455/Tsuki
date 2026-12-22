@@ -116,7 +116,7 @@ public class Context implements Closeable {
     private static Class<?> interpreterClass = Kit.classOrNull("org.mozilla.javascript.Interpreter");
 
     public class C07501 implements ClassShutterSetter {
-        public C07501() {
+        {
         }
 
         @Override // org.mozilla.javascript.Context.ClassShutterSetter
@@ -693,7 +693,7 @@ public class Context implements Closeable {
         }
         this.hasClassShutter = true;
         return new ClassShutterSetter() { // from class: org.mozilla.javascript.Context.1
-            public C07501() {
+            {
             }
 
             @Override // org.mozilla.javascript.Context.ClassShutterSetter

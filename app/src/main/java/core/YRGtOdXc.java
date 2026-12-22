@@ -343,35 +343,35 @@ public final class YRGtOdXc {
         }
     }
 
-    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r0v39 ??, new type: android.widget.TextView
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.calculateFromBounds(FixTypesVisitor.java:159)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.setBestType(FixTypesVisitor.java:136)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:241)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+//     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r0v39 ??, new type: android.widget.TextView
+//     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+//     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+//     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.calculateFromBounds(FixTypesVisitor.java:159)
+//     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.setBestType(FixTypesVisitor.java:136)
+//     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:241)
+//     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
+//     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
     Caused by: java.lang.NullPointerException
-     */
-    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r0v39 ??, new type: android.widget.TextView
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
+//      */
+//     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r0v39 ??, new type: android.widget.TextView
+//     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+//     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
+//     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)
+//     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.setBestType(TypeInferenceVisitor.java:125)
+//     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.lambda$runTypePropagation$1(TypeInferenceVisitor.java:103)
     	at java.base/java.util.ArrayList.forEach(Unknown Source)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
-    	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
+//     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
+//     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
     Caused by: java.lang.NullPointerException
-     */
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
-    	at jadx.core.dex.visitors.typeinference.TypeUpdate.applyWithWiderIgnSame(TypeUpdate.java:73)
-    	at jadx.core.dex.visitors.typeinference.TypeSearch.applyResolvedVars(TypeSearch.java:100)
-    	at jadx.core.dex.visitors.typeinference.TypeSearch.run(TypeSearch.java:76)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.runMultiVariableSearch(FixTypesVisitor.java:119)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+//      */
+//     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
+//     	at jadx.core.dex.visitors.typeinference.TypeUpdate.applyWithWiderIgnSame(TypeUpdate.java:73)
+//     	at jadx.core.dex.visitors.typeinference.TypeSearch.applyResolvedVars(TypeSearch.java:100)
+//     	at jadx.core.dex.visitors.typeinference.TypeSearch.run(TypeSearch.java:76)
+//     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.runMultiVariableSearch(FixTypesVisitor.java:119)
+//     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
     Caused by: java.lang.NullPointerException
-     */
+//      */
     public static void w0KhwPmH4(final Activity activity, final lavxrMEB lavxrmeb, int i) {
         Bitmap bitmapDecodeStream;
         String str;
@@ -542,7 +542,7 @@ public final class YRGtOdXc {
         layoutParams2.leftMargin = TsukiUiKit.UHRdfFZU(displayMetrics2, 13.0f);
         linearLayout3.setLayoutParams(layoutParams2);
         TextView textView = new TextView(activity);
-        textView.setText("ALLUKA ﾂｷ TsukiX");
+        textView.setText("ALLUKA ・ゑｽｷ TsukiX");
         textView.setTextColor(TsukiUiKit.CGCJaHsiIM);
         textView.setTextSize(2, 10.5f);
         Typeface typeface = Typeface.SANS_SERIF;
@@ -552,7 +552,7 @@ public final class YRGtOdXc {
         if (z3) {
             str = "System Notice";
         } else if (lavxrmeb.rebHBOT7M.length() > 0) {
-            str = "App Update ﾂｷ " + lavxrmeb.rebHBOT7M;
+            str = "App Update ・ゑｽｷ " + lavxrmeb.rebHBOT7M;
         } else {
             str = "App Update";
         }
@@ -630,7 +630,7 @@ public final class YRGtOdXc {
             textView6.setTypeface(typeface2, 0);
             linearLayout4.addView(textView6);
             TextView textView7 = new TextView(activity);
-            textView7.setText("  竊・ ");
+            textView7.setText("  遶翫・ ");
             textView7.setTextColor(-9276814);
             textView7.setTextSize(2, 12.5f);
             linearLayout4.addView(textView7);
@@ -784,35 +784,35 @@ public final class YRGtOdXc {
         layoutParams14.topMargin = TsukiUiKit.UHRdfFZU(displayMetrics, 14.0f);
         linearLayout.addView(textView12, layoutParams14);
         
-            jadx.core.utils.exceptions.CodegenException: Error generate insn: 0x06f0: INVOKE 
+//             jadx.core.utils.exceptions.CodegenException: Error generate insn: 0x06f0: INVOKE 
               (r20v0 ?? I:??[OBJECT, ARRAY])
               (r15v5 'linearLayout' android.widget.LinearLayout)
               (wrap android.widget.FrameLayout$LayoutParams:0x06ed: CONSTRUCTOR (r14v6 'i2' int), (-2 int), (17 int) A[MD:(int, int, int):void (c), WRAPPED] call: android.widget.FrameLayout.LayoutParams.<init>(int, int, int):void type: CONSTRUCTOR)
              VIRTUAL call: android.view.ViewGroup.addView(android.view.View, android.view.ViewGroup$LayoutParams):void A[MD:(android.view.View, android.view.ViewGroup$LayoutParams):void (c)] in method: YRGtOdXc.w0KhwPmH4(android.app.Activity, lavxrMEB, int):void, file: classes3.dex
-            	at jadx.core.codegen.InsnGen.makeInsn(InsnGen.java:310)
-            	at jadx.core.codegen.InsnGen.makeInsn(InsnGen.java:273)
-            	at jadx.core.codegen.RegionGen.makeSimpleBlock(RegionGen.java:94)
-            	at jadx.core.dex.nodes.IBlock.generate(IBlock.java:15)
-            	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
-            	at jadx.core.dex.regions.Region.generate(Region.java:35)
-            	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
-            	at jadx.core.dex.regions.Region.generate(Region.java:35)
-            	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
-            	at jadx.core.dex.regions.Region.generate(Region.java:35)
-            	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
-            	at jadx.core.dex.regions.Region.generate(Region.java:35)
-            	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
-            	at jadx.core.dex.regions.Region.generate(Region.java:35)
-            	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
-            	at jadx.core.dex.regions.Region.generate(Region.java:35)
-            	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
-            	at jadx.core.dex.regions.Region.generate(Region.java:35)
-            	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
-            	at jadx.core.codegen.MethodGen.addRegionInsns(MethodGen.java:291)
-            	at jadx.core.codegen.MethodGen.addInstructions(MethodGen.java:270)
-            	at jadx.core.codegen.ClassGen.addMethodCode(ClassGen.java:420)
-            	at jadx.core.codegen.ClassGen.addMethod(ClassGen.java:345)
-            	at jadx.core.codegen.ClassGen.lambda$addInnerClsAndMethods$2(ClassGen.java:299)
+//             	at jadx.core.codegen.InsnGen.makeInsn(InsnGen.java:310)
+//             	at jadx.core.codegen.InsnGen.makeInsn(InsnGen.java:273)
+//             	at jadx.core.codegen.RegionGen.makeSimpleBlock(RegionGen.java:94)
+//             	at jadx.core.dex.nodes.IBlock.generate(IBlock.java:15)
+//             	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
+//             	at jadx.core.dex.regions.Region.generate(Region.java:35)
+//             	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
+//             	at jadx.core.dex.regions.Region.generate(Region.java:35)
+//             	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
+//             	at jadx.core.dex.regions.Region.generate(Region.java:35)
+//             	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
+//             	at jadx.core.dex.regions.Region.generate(Region.java:35)
+//             	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
+//             	at jadx.core.dex.regions.Region.generate(Region.java:35)
+//             	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
+//             	at jadx.core.dex.regions.Region.generate(Region.java:35)
+//             	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
+//             	at jadx.core.dex.regions.Region.generate(Region.java:35)
+//             	at jadx.core.codegen.RegionGen.makeRegion(RegionGen.java:66)
+//             	at jadx.core.codegen.MethodGen.addRegionInsns(MethodGen.java:291)
+//             	at jadx.core.codegen.MethodGen.addInstructions(MethodGen.java:270)
+//             	at jadx.core.codegen.ClassGen.addMethodCode(ClassGen.java:420)
+//             	at jadx.core.codegen.ClassGen.addMethod(ClassGen.java:345)
+//             	at jadx.core.codegen.ClassGen.lambda$addInnerClsAndMethods$2(ClassGen.java:299)
             	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(Unknown Source)
             	at java.base/java.util.ArrayList.forEach(Unknown Source)
             	at java.base/java.util.stream.SortedOps$RefSortingSink.end(Unknown Source)
@@ -824,26 +824,26 @@ public final class YRGtOdXc {
             	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(Unknown Source)
             	at java.base/java.util.stream.AbstractPipeline.evaluate(Unknown Source)
             	at java.base/java.util.stream.ReferencePipeline.forEach(Unknown Source)
-            	at jadx.core.codegen.ClassGen.addInnerClsAndMethods(ClassGen.java:295)
-            	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:284)
-            	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:268)
-            	at jadx.core.codegen.ClassGen.addClassCode(ClassGen.java:160)
-            	at jadx.core.codegen.ClassGen.makeClass(ClassGen.java:104)
-            	at jadx.core.codegen.CodeGen.wrapCodeGen(CodeGen.java:45)
-            	at jadx.core.codegen.CodeGen.generateJavaCode(CodeGen.java:34)
-            	at jadx.core.codegen.CodeGen.generate(CodeGen.java:22)
-            	at jadx.core.ProcessClass.process(ProcessClass.java:89)
-            	at jadx.core.ProcessClass.generateCode(ProcessClass.java:127)
-            	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:414)
-            	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:402)
-            	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:352)
+//             	at jadx.core.codegen.ClassGen.addInnerClsAndMethods(ClassGen.java:295)
+//             	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:284)
+//             	at jadx.core.codegen.ClassGen.addClassBody(ClassGen.java:268)
+//             	at jadx.core.codegen.ClassGen.addClassCode(ClassGen.java:160)
+//             	at jadx.core.codegen.ClassGen.makeClass(ClassGen.java:104)
+//             	at jadx.core.codegen.CodeGen.wrapCodeGen(CodeGen.java:45)
+//             	at jadx.core.codegen.CodeGen.generateJavaCode(CodeGen.java:34)
+//             	at jadx.core.codegen.CodeGen.generate(CodeGen.java:22)
+//             	at jadx.core.ProcessClass.process(ProcessClass.java:89)
+//             	at jadx.core.ProcessClass.generateCode(ProcessClass.java:127)
+//             	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:414)
+//             	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:402)
+//             	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:352)
             Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r20v0 ??
-            	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
-            */
-        /*
+//             	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
+//             */
+//         /*
 //             Method dump skipped, instruction units count: 1820
 //             To view this dump change 'Code comments level' option to 'DEBUG'
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented: core.YRGtOdXc.w0KhwPmH4(android.app.Activity, lavxrMEB, int):void");
     }
 }

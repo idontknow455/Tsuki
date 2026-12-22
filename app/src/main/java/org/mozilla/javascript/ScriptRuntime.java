@@ -1567,13 +1567,13 @@ public class ScriptRuntime {
 
     
 //         if (r4 <= (r5 != 0 ? 8 : 7)) goto L36;
-     */
-    /*
+//      */
+//     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
 //         To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
+//     */
     public static long indexFromString(java.lang.String r12) {
-        /*
+//         /*
             int r0 = r12.length()
             r1 = -1
 //             if (r0 <= 0) goto L68
@@ -1647,7 +1647,7 @@ public class ScriptRuntime {
             return r0
         L68:
             return r1
-        */
+//         */
         throw new UnsupportedOperationException("Not implemented):long");
     }
 

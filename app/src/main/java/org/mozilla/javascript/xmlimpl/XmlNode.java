@@ -89,7 +89,7 @@ class XmlNode implements Serializable {
         }
 
         public class C08053 extends Filter {
-            public C08053() {
+            {
             }
 
             @Override // org.mozilla.javascript.xmlimpl.XmlNode.Filter
@@ -120,7 +120,7 @@ class XmlNode implements Serializable {
 
         public static Filter PROCESSING_INSTRUCTION(XMLName xMLName) {
             return new Filter() { // from class: org.mozilla.javascript.xmlimpl.XmlNode.Filter.3
-                public C08053() {
+                {
                 }
 
                 @Override // org.mozilla.javascript.xmlimpl.XmlNode.Filter
