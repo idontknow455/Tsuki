@@ -479,39 +479,4 @@ public final /* synthetic */ class wa1 implements pc1, gd1, od1, rc1, id1, il1, 
     public /* synthetic */ wa1(gw1 gw1Var) {
         this.ADIKda = 24;
     }
-
-    @Override // core.od1, core.rc1
-    public Object UgSSdblux(L2rF0s4 l2rF0s4) throws GeneralSecurityException {
-        byte[] bArr;
-        switch (this.ADIKda) {
-            case 9:
-                wd1 wd1Var = (wd1) l2rF0s4;
-                md1 md1Var = xd1.f6rOkeW;
-                if (wd1Var.yzolvGg.f6rOkeW == 32) {
-                    return new kl1(wd1Var);
-                }
-                BvM6dqV.QVd7WzeM("AesCmacKey size wrong, must be 32 bytes");
-                return null;
-            case 13:
-                ij1 ij1Var = (ij1) l2rF0s4;
-                if (m6rBuRHqC.j8bBm6Bc(1)) {
-                    try {
-                        return ok1.f6rOkeW(ij1Var);
-                    } catch (GeneralSecurityException unused) {
-                        byte[] bArrWhjgU = ij1Var.LyrUgTu.whjgU();
-                        byte[] bArrWhjgU2 = ij1Var.wZgCypW.whjgU();
-                        if (ij1Var.yzolvGg.f6rOkeW != w91.rGxYDgGQl) {
-                            bArr = new byte[0];
-                        } else {
-                            bArr = new byte[]{0};
-                        }
-                        return new pk1(bArrWhjgU, bArrWhjgU2, bArr);
-                    }
-                }
-                BvM6dqV.QVd7WzeM("Can not use Ed25519 in FIPS-mode.");
-                return null;
-            default:
-                return ll1.f6rOkeW((rj1) l2rF0s4);
-        }
-    }
 }

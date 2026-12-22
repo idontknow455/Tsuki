@@ -92,12 +92,6 @@ public final class e31 extends h31 implements NavigableMap {
     public final Object higherKey(Object obj) {
         return ((NavigableMap) ((SortedMap) this.QVd7WzeM)).higherKey(obj);
     }
-
-    @Override // core.h31, core.c31, java.util.AbstractMap, java.util.Map
-    public final /* synthetic */ Set keySet() {
-        return (NavigableSet) super.keySet();
-    }
-
     public final AbstractMap.SimpleImmutableEntry l844Z(Iterator it) {
         if (!it.hasNext()) {
             return null;

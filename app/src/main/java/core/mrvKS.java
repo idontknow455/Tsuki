@@ -15,19 +15,6 @@ public final class mrvKS extends SpannableStringBuilder {
         merbN6e.v1apS(cls, "watcherClass cannot be null");
         this.ADIKda = cls;
     }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
-    public final Editable append(CharSequence charSequence) {
-        super.append(charSequence);
-        return this;
-    }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable
-    public final Editable delete(int i, int i2) {
-        super.delete(i, i2);
-        return this;
-    }
-
     public final qXXw4hYJ ezDzCv6(Object obj) {
         int i = 0;
         while (true) {
@@ -94,13 +81,6 @@ public final class mrvKS extends SpannableStringBuilder {
         }
         return objArr;
     }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable
-    public final Editable insert(int i, CharSequence charSequence) {
-        super.insert(i, charSequence);
-        return this;
-    }
-
     public final void l844Z() {
         int i = 0;
         while (true) {
@@ -198,25 +178,6 @@ public final class mrvKS extends SpannableStringBuilder {
         super.insert(i, charSequence);
         return this;
     }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
-    public final Appendable append(CharSequence charSequence) {
-        super.append(charSequence);
-        return this;
-    }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable
-    public final Editable insert(int i, CharSequence charSequence, int i2, int i3) {
-        super.insert(i, charSequence, i2, i3);
-        return this;
-    }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
-    public final Editable append(char c) {
-        super.append(c);
-        return this;
-    }
-
     @Override // android.text.SpannableStringBuilder, android.text.Editable
     public final SpannableStringBuilder insert(int i, CharSequence charSequence, int i2, int i3) {
         super.insert(i, charSequence, i2, i3);
@@ -228,43 +189,11 @@ public final class mrvKS extends SpannableStringBuilder {
         super.append(c);
         return this;
     }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
-    public final Appendable append(char c) {
-        super.append(c);
-        return this;
-    }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
-    public final Editable append(CharSequence charSequence, int i, int i2) {
-        super.append(charSequence, i, i2);
-        return this;
-    }
-
     @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
     public final SpannableStringBuilder append(CharSequence charSequence, int i, int i2) {
         super.append(charSequence, i, i2);
         return this;
     }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable
-    public final /* bridge */ /* synthetic */ Editable replace(int i, int i2, CharSequence charSequence, int i3, int i4) {
-        replace(i, i2, charSequence, i3, i4);
-        return this;
-    }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
-    public final Appendable append(CharSequence charSequence, int i, int i2) {
-        super.append(charSequence, i, i2);
-        return this;
-    }
-
-    @Override // android.text.SpannableStringBuilder, android.text.Editable
-    public final /* bridge */ /* synthetic */ Editable replace(int i, int i2, CharSequence charSequence) {
-        replace(i, i2, charSequence);
-        return this;
-    }
-
     @Override // android.text.SpannableStringBuilder
     public final SpannableStringBuilder append(CharSequence charSequence, Object obj, int i) {
         super.append(charSequence, obj, i);

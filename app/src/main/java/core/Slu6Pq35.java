@@ -4,8 +4,8 @@ import java.util.Date;
 import java.util.HashMap;
 
 public final class Slu6Pq35 implements IlLo4DoSu {
-    public static final uY65ySZ HFMOOd6dn;
-    public static final uY65ySZ UgSSdblux;
+    public static final rfGR9Ip HFMOOd6dn;
+    public static final rfGR9Ip UgSSdblux;
     public static final aHaHSh0H l844Z = new aHaHSh0H(0);
     public static final hi8sHIk pCMOplmOO = new hi8sHIk();
     public final aHaHSh0H ezDzCv6;
@@ -15,7 +15,7 @@ public final class Slu6Pq35 implements IlLo4DoSu {
 
     static {
         final int i = 0;
-        UgSSdblux = new rfGR9Ip() { // from class: uY65ySZ
+        UgSSdblux = new rfGR9Ip() { // from class: rfGR9Ip
             @Override // core.yEYTkR
             public final void f6rOkeW(Object obj, Object obj2) {
                 switch (i) {
@@ -29,7 +29,7 @@ public final class Slu6Pq35 implements IlLo4DoSu {
             }
         };
         final int i2 = 1;
-        HFMOOd6dn = new rfGR9Ip() { // from class: uY65ySZ
+        HFMOOd6dn = new rfGR9Ip() { // from class: rfGR9Ip
             @Override // core.yEYTkR
             public final void f6rOkeW(Object obj, Object obj2) {
                 switch (i2) {

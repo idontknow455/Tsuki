@@ -474,8 +474,5 @@ class XmlProcessor implements Serializable {
             Context.reportWarning(sAXParseException.getMessage());
         }
 
-        public /* synthetic */ RhinoSAXErrorHandler() {
-            this();
-        }
     }
 }

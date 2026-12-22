@@ -7,7 +7,7 @@ import java.util.Iterator;
 import core.hLre3N;
 import core.mTTvNj7V;
 
-public class Hashtable implements Serializable, Iterable<Entry> {
+public class Hashtable implements Serializable, Iterable<Hashtable.Entry> {
     static final /* synthetic */ boolean $assertionsDisabled = false;
     private static final long serialVersionUID = -7151554912419543747L;
     private final HashMap<Object, Entry> map = new HashMap<>();

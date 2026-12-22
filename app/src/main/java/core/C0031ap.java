@@ -272,21 +272,4 @@ public final class C0031ap implements SyYIMECNS, y71, h30, ioOCTPw, zl0, w81, od
         }
         return c9ZOf8Kr8;
     }
-
-    @Override // core.od1, core.rc1
-    public Object UgSSdblux(L2rF0s4 l2rF0s4) {
-        switch (this.ADIKda) {
-            case 26:
-                return el1.f6rOkeW((r91) l2rF0s4);
-            default:
-                ma1 ma1Var = (ma1) l2rF0s4;
-                md1 md1Var = na1.f6rOkeW;
-                try {
-                    qb1.f6rOkeW();
-                    return new qb1(((ol1) ma1Var.LyrUgTu.AAWjF6fH).whjgU(), ma1Var.wZgCypW.whjgU(), qb1.f6rOkeW().getProvider());
-                } catch (GeneralSecurityException unused) {
-                    return new vb1(2, ((ol1) ma1Var.LyrUgTu.AAWjF6fH).whjgU(), ma1Var.wZgCypW.whjgU());
-                }
-        }
-    }
 }

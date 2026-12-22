@@ -11,10 +11,14 @@ if (!jdkUnsupportedJmod.isFile() && jdkHome.parentFile != null) {
     jdkUnsupportedJmod = new File(jdkHome.parentFile, "jmods/jdk.unsupported.jmod")
 }
 def unsafeCompileApiDir = file("$buildDir/compileOnly/unsafe")
+def unsafeCompileApiClassesDir = file("$buildDir/compileOnly/unsafe/classes")
+def unsafeClassFile = file("$buildDir/compileOnly/unsafe/classes/sun/misc/Unsafe.class")
+def legacyPlatformStubSources = file("src/compileOnly/java")
+def legacyPlatformStubOutput = file("$buildDir/compileOnly/platform")
 
 tasks.register("prepareUnsafeCompileApi") {
     inputs.file(jdkUnsupportedJmod)
-    outputs.file(file("$buildDir/compileOnly/unsafe/sun/misc/Unsafe.class"))
+    outputs.file(unsafeClassFile)
     doLast {
         if (!jdkUnsupportedJmod.isFile()) {
             throw new GradleException("The build JDK must provide jmods/jdk.unsupported.jmod for the legacy protobuf runtime.")
@@ -23,20 +27,31 @@ tasks.register("prepareUnsafeCompileApi") {
         copy {
             from(zipTree(jdkUnsupportedJmod)) {
                 include "classes/sun/misc/Unsafe.class"
-                eachFile { details ->
-                    details.path = details.path.substring("classes/".length())
-                }
-                includeEmptyDirs = false
             }
             into(unsafeCompileApiDir)
+        }
+        if (!unsafeClassFile.isFile()) {
+            throw new GradleException("Could not extract the JDK sun.misc.Unsafe compile-only class from $jdkUnsupportedJmod.")
         }
     }
 }
 
-tasks.withType(org.gradle.api.tasks.compile.JavaCompile).configureEach {
-    dependsOn(tasks.named("prepareUnsafeCompileApi"))
+tasks.register("compileLegacyPlatformStubs", org.gradle.api.tasks.compile.JavaCompile) {
+    source fileTree(legacyPlatformStubSources) {
+        include "**/*.java"
+    }
+    classpath = files(android.bootClasspath)
+    destinationDirectory.set(layout.buildDirectory.dir("compileOnly/platform"))
+    options.release.set(8)
 }
 
+tasks.withType(org.gradle.api.tasks.compile.JavaCompile).configureEach {
+    if (name != "compileLegacyPlatformStubs") {
+        dependsOn(tasks.named("prepareUnsafeCompileApi"))
+        dependsOn(tasks.named("compileLegacyPlatformStubs"))
+        classpath += files(unsafeCompileApiClassesDir, legacyPlatformStubOutput)
+    }
+}
 android {
     sourceSets {
         main {
@@ -49,6 +64,7 @@ android {
                 exclude 'org/mozilla/javascript/tools/shell/ConsoleTextArea.java'
                 exclude 'org/mozilla/javascript/tools/shell/ConsoleWriter.java'
                 exclude 'org/mozilla/javascript/tools/shell/JSConsole.java'
+                exclude 'org/mozilla/javascript/tools/shell/ConsoleWrite.java'
             }
         }
     }
@@ -89,6 +105,6 @@ android {
 
 dependencies {
     // Compile against the JDK signature only; never package Unsafe in the APK.
-    compileOnly files(unsafeCompileApiDir)
+    compileOnly files(unsafeCompileApiClassesDir, legacyPlatformStubOutput)
 }
 

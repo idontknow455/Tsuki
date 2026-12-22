@@ -3815,9 +3815,6 @@ public class Parser {
         private ParserException() {
         }
 
-        public /* synthetic */ ParserException() {
-            this();
-        }
     }
 
     public static class ConditionData {
@@ -3832,9 +3829,6 @@ public class Parser {
             this.f142rp = -1;
         }
 
-        public /* synthetic */ ConditionData() {
-            this();
-        }
     }
 
     public Node createName(String str) {

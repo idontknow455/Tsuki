@@ -113,12 +113,6 @@ public final class go1 extends pm1 {
     public final pm1 LyrUgTu(int i, int i2) {
         return wZgCypW(i, i2);
     }
-
-    @Override // core.pm1, java.lang.Iterable
-    public final /* synthetic */ Iterator iterator() {
-        return new eo1(this);
-    }
-
     @Override // core.pm1
     public final int kYyJL6z() {
         return this.wZgCypW;

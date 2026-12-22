@@ -3,13 +3,13 @@ package core;
 import android.os.Build;
 import android.view.WindowInsets;
 import android.view.WindowInsetsAnimation;
-import android.view.WindowInsetsAnimation$Callback;
+import android.view.WindowInsetsAnimation.Callback;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 
-public final class fntoAlj extends WindowInsetsAnimation$Callback {
+public final class fntoAlj extends WindowInsetsAnimation.Callback {
     public ArrayList ezDzCv6;
     public final IkXwYNXjC f6rOkeW;
     public final HashMap ul9uLJUM;

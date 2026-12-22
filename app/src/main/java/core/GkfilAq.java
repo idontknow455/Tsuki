@@ -5,6 +5,7 @@ import android.graphics.Typeface;
 import android.util.DisplayMetrics;
 import android.widget.LinearLayout;
 import android.widget.TextView;
+import android.view.View;
 import com.tsuki.mai.ui.TsukiUiKit;
 
 public final class GkfilAq extends LinearLayout {
@@ -13,7 +14,7 @@ public final class GkfilAq extends LinearLayout {
     public final DisplayMetrics VjuiSz15;
     public boolean gF9zmS4;
 
-    public GkfilAq(Context context, boolean z, String str, gTKrYiORc gtkryiorc) {
+    public GkfilAq(Context context, boolean z, String str, View.OnClickListener gtkryiorc) {
         super(context);
         DisplayMetrics displayMetrics = context.getResources().getDisplayMetrics();
         this.VjuiSz15 = displayMetrics;

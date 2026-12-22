@@ -1,10 +1,10 @@
 package core;
 
-import android.content.p001pm.PackageManager$OnChecksumsReadyListener;
+import android.content.pm.PackageManager.OnChecksumsReadyListener;
 import android.content.pm.ApkChecksum;
 import java.util.List;
 
-public final class PackageManagerOnChecksumsReadyListenerC0653m5 implements PackageManager$OnChecksumsReadyListener {
+public final class PackageManagerOnChecksumsReadyListenerC0653m5 implements OnChecksumsReadyListener {
     public final /* synthetic */ int f6rOkeW;
     public final Object whjgU;
 

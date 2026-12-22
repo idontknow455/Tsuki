@@ -3634,9 +3634,6 @@ public class ScriptRuntime {
             }
         }
 
-        public /* synthetic */ DefaultMessageProvider() {
-            this();
-        }
     }
 
     public static class IdEnumeration implements Serializable {
@@ -3653,9 +3650,6 @@ public class ScriptRuntime {
         private IdEnumeration() {
         }
 
-        public /* synthetic */ IdEnumeration() {
-            this();
-        }
     }
 
     public static final class StringIdOrIndex {

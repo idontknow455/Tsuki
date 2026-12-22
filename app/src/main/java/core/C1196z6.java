@@ -1,8 +1,8 @@
 package core;
 
-import android.app.AppOpsManager$OnOpActiveChangedListener;
+import android.app.AppOpsManager.OnOpActiveChangedListener;
 
-public final class C1196z6 implements AppOpsManager$OnOpActiveChangedListener {
+public final class C1196z6 implements OnOpActiveChangedListener {
     public final /* synthetic */ int f6rOkeW;
     public final /* synthetic */ Object whjgU;
 

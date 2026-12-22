@@ -32,25 +32,11 @@ public final class dm1 extends Writer {
         cm1Var.AAWjF6fH = null;
         this.ADIKda.append((CharSequence) cm1Var, i, i2 + i);
     }
-
-    @Override // java.io.Writer, java.lang.Appendable
-    public final /* bridge */ /* synthetic */ Appendable append(CharSequence charSequence) {
-        append(charSequence);
-        return this;
-    }
-
     @Override // java.io.Writer, java.lang.Appendable
     public final Writer append(CharSequence charSequence, int i, int i2) {
         this.ADIKda.append(charSequence, i, i2);
         return this;
     }
-
-    @Override // java.io.Writer, java.lang.Appendable
-    public final /* bridge */ /* synthetic */ Appendable append(CharSequence charSequence, int i, int i2) {
-        append(charSequence, i, i2);
-        return this;
-    }
-
     @Override // java.io.Writer
     public final void write(int i) {
         this.ADIKda.append((char) i);

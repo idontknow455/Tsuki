@@ -134,7 +134,7 @@ public abstract class StY3WZPBH {
 //         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
 //         	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
 //         */
-    public static final java.lang.Object UgSSdblux(core.IGCTEN r19, long r20, int r22, core.FhU2nho r23, core.NiMjmtpSR r24) {
+    public static final java.lang.Object UgSSdblux(core.IGCTEN r19, long r20, int r22, java.lang.Object r23, core.NiMjmtpSR r24) {
 //         /*
 //             Method dump skipped, instruction units count: 386
 //             To view this dump change 'Code comments level' option to 'DEBUG'

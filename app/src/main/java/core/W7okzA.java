@@ -1,12 +1,12 @@
 package core;
 
 import com.google.android.play.core.assetpacks.C0180bs;
-import com.google.ai.edge.litert.deployment.AiPackModelProvider$download$2$listener$1;
+import com.google.ai.edge.litert.deployment.iuuWtA;
 
 public final class W7okzA implements iuuWtA {
-    public final AiPackModelProvider$download$2$listener$1 f6rOkeW;
+    public final iuuWtA f6rOkeW;
 
-    public W7okzA(AiPackModelProvider$download$2$listener$1 aiPackModelProvider$download$2$listener$1) {
+    public W7okzA(iuuWtA aiPackModelProvider$download$2$listener$1) {
         this.f6rOkeW = aiPackModelProvider$download$2$listener$1;
     }
 

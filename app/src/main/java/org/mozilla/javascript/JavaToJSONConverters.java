@@ -1,9 +1,7 @@
 package org.mozilla.javascript;
 
-import java.beans.BeanInfo;
-import java.beans.IntrospectionException;
-import java.beans.Introspector;
-import java.beans.PropertyDescriptor;
+import java.lang.reflect.Method;
+import java.lang.reflect.Modifier;
 import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.function.UnaryOperator;
@@ -119,24 +117,42 @@ public class JavaToJSONConverters {
 
     public static /* synthetic */ Object lambda$static$4(Object obj) {
         try {
-            BeanInfo beanInfo = Introspector.getBeanInfo(obj.getClass(), Object.class);
-            LinkedHashMap linkedHashMap = new LinkedHashMap();
-            for (PropertyDescriptor propertyDescriptor : beanInfo.getPropertyDescriptors()) {
-                if (propertyDescriptor.getReadMethod() != null) {
-                    try {
-                        linkedHashMap.put(propertyDescriptor.getName(), propertyDescriptor.getReadMethod().invoke(obj, null));
-                    } catch (Exception unused) {
-                    }
+            LinkedHashMap properties = new LinkedHashMap();
+            for (Method method : obj.getClass().getMethods()) {
+                if (Modifier.isStatic(method.getModifiers()) || method.getParameterTypes().length != 0 || method.getReturnType() == Void.TYPE) {
+                    continue;
+                }
+                String methodName = method.getName();
+                String propertyName = null;
+                if (methodName.startsWith("get") && methodName.length() > 3 && !methodName.equals("getClass")) {
+                    propertyName = methodName.substring(3);
+                } else if (methodName.startsWith("is") && methodName.length() > 2 &&
+                        (method.getReturnType() == Boolean.TYPE || method.getReturnType() == Boolean.class)) {
+                    propertyName = methodName.substring(2);
+                }
+                if (propertyName == null) {
+                    continue;
+                }
+                if (propertyName.length() > 1 &&
+                        !(Character.isUpperCase(propertyName.charAt(0)) && Character.isUpperCase(propertyName.charAt(1)))) {
+                    propertyName = Character.toLowerCase(propertyName.charAt(0)) + propertyName.substring(1);
+                } else if (propertyName.length() == 1) {
+                    propertyName = propertyName.toLowerCase(java.util.Locale.ROOT);
+                }
+                try {
+                    properties.put(propertyName, method.invoke(obj));
+                } catch (Exception ignored) {
+                    // A bean may expose getters that are not accessible in this runtime.
                 }
             }
-            if (linkedHashMap.size() == 0) {
+            if (properties.isEmpty()) {
                 return null;
             }
-            LinkedHashMap linkedHashMap2 = new LinkedHashMap();
-            linkedHashMap2.put("beanClass", beanInfo.getBeanDescriptor().getBeanClass().getName());
-            linkedHashMap2.put("properties", linkedHashMap);
-            return linkedHashMap2;
-        } catch (IntrospectionException unused2) {
+            LinkedHashMap bean = new LinkedHashMap();
+            bean.put("beanClass", obj.getClass().getName());
+            bean.put("properties", properties);
+            return bean;
+        } catch (Exception ignored) {
             return null;
         }
     }
