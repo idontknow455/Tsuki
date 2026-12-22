@@ -727,10 +727,7 @@ public class Node implements Iterable<Node> {
         private PropListItem() {
         }
 
-        public /* synthetic */ PropListItem() {
-            this();
-        }
-    }
+}
 
     private void toString(ObjToIntMap objToIntMap, StringBuilder sb) {
     }
