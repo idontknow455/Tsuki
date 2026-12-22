@@ -76,7 +76,4 @@ final class AutoValue_AudioData_AudioDataFormat extends AudioData.AudioDataForma
         return H6OWkXZ5h.v1apS(sb, this.sampleRate, "}");
     }
 
-    public /* synthetic */ AutoValue_AudioData_AudioDataFormat(int i, float f) {
-        this(i, f);
-    }
 }
