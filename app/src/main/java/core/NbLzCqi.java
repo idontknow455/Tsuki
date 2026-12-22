@@ -3,7 +3,6 @@ package core;
 import java.util.ArrayList;
 import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-import sun.misc.Unsafe;
 
 public final class NbLzCqi implements Xty5I {
     public static final /* synthetic */ AtomicReferenceFieldUpdater ETXmI;
