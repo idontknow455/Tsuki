@@ -49,7 +49,6 @@ tasks.withType(org.gradle.api.tasks.compile.JavaCompile).configureEach {
     if (name != "compileLegacyPlatformStubs") {
         dependsOn(tasks.named("prepareUnsafeCompileApi"))
         dependsOn(tasks.named("compileLegacyPlatformStubs"))
-        classpath += files(unsafeCompileApiClassesDir, legacyPlatformStubOutput)
     }
 }
 android {
