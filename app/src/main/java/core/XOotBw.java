@@ -577,7 +577,7 @@ public final class XOotBw {
         Double dValueOf;
         double dDoubleValue;
         int i12;
-        if (!(zoQjxgQI instanceof TzFy9S) || ( = (i12 = (tzFy9S = (TzFy9S) zoQjxgQI).Nz1TwXGk) & Integer.MIN_VALUE) == 0) {
+        if (!(zoQjxgQI instanceof TzFy9S) || (((tzFy9S = (TzFy9S) zoQjxgQI).Nz1TwXGk & Integer.MIN_VALUE) == 0)) {
             tzFy9S = new TzFy9S(this, zoQjxgQI);
         } else {
             tzFy9S.Nz1TwXGk = i12 - Integer.MIN_VALUE;
