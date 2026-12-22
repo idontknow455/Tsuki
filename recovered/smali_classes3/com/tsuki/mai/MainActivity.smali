@@ -1041,7 +1041,7 @@
 
     if-nez v3, :cond_2b
 
-    # invoke-virtual {v1}, Landroid/app/Activity;->finish()V
+    invoke-virtual {v1}, Landroid/app/Activity;->finish()V
 
     return-void
 
@@ -1063,7 +1063,7 @@
 
     if-nez v3, :cond_2d
 
-    # invoke-virtual {v1}, Landroid/app/Activity;->finish()V
+    invoke-virtual {v1}, Landroid/app/Activity;->finish()V
 
     return-void
 
@@ -1250,7 +1250,7 @@
 
     if-nez v1, :cond_1
 
-    # invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
     return-void
 

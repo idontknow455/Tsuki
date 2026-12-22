@@ -855,7 +855,7 @@
 
     invoke-direct {v2, v0, v1}, LrlfZEZGe;-><init>(Landroid/content/Context;Ljava/lang/Thread$UncaughtExceptionHandler;)V
 
-    # invoke-static {v2}, Ljava/lang/Thread;->setDefaultUncaughtExceptionHandler(Ljava/lang/Thread$UncaughtExceptionHandler;)V
+    invoke-static {v2}, Ljava/lang/Thread;->setDefaultUncaughtExceptionHandler(Ljava/lang/Thread$UncaughtExceptionHandler;)V
 
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
