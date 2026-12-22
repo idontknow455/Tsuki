@@ -198,7 +198,4 @@ final class AutoValue_TaskInfo<T extends TaskOptions> extends TaskInfo<T> {
         return x81uH1X.K9OlLG(sb, this.enableFlowLimiting, "}");
     }
 
-    public /* synthetic */ AutoValue_TaskInfo(String str, String str2, String str3, TaskOptions taskOptions, List list, List list2, boolean z) {
-        this(str, str2, str3, taskOptions, list, list2, z);
-    }
 }
