@@ -240,20 +240,20 @@ public abstract class QZ1oqTZB {
     }
 
     
-        if (r6.equals("pole") == false) goto L25;
+//         if (r6.equals("pole") == false) goto L25;
 //      */
     
-        if (r6.equals("rot") == false) goto L25;
+//         if (r6.equals("rot") == false) goto L25;
 //      */
     
-        if (r6.equals("pos") == false) goto L25;
+//         if (r6.equals("pos") == false) goto L25;
 //      */
     
 //         r0 = new java.util.ArrayList(3);
 //         r2 = 0;
 //      */
     
-        if (r2 >= 3) goto L29;
+//         if (r2 >= 3) goto L29;
 //      */
     
 //         r0.add(r6 + "." + "xyz".charAt(r2));
@@ -283,7 +283,7 @@ public abstract class QZ1oqTZB {
 //         Lb:
 //             java.lang.String r0 = "stick"
 //             boolean r6 = r6.equals(r0)
-            if (r6 != 0) goto L14
+//             if (r6 != 0) goto L14
 //             goto L6e
 //         L14:
 //             java.lang.String r6 = "stick.x"
@@ -294,17 +294,17 @@ public abstract class QZ1oqTZB {
 //         L21:
 //             java.lang.String r0 = "pole"
 //             boolean r0 = r6.equals(r0)
-            if (r0 != 0) goto L3c
+//             if (r0 != 0) goto L3c
 //             goto L6e
 //         L2a:
 //             java.lang.String r0 = "rot"
 //             boolean r0 = r6.equals(r0)
-            if (r0 != 0) goto L3c
+//             if (r0 != 0) goto L3c
 //             goto L6e
 //         L33:
 //             java.lang.String r0 = "pos"
 //             boolean r0 = r6.equals(r0)
-            if (r0 != 0) goto L3c
+//             if (r0 != 0) goto L3c
 //             goto L6e
 //         L3c:
 //             java.util.ArrayList r0 = new java.util.ArrayList
@@ -312,7 +312,7 @@ public abstract class QZ1oqTZB {
 //             r0.<init>(r1)
 //             r2 = 0
 //         L43:
-            if (r2 >= r1) goto L65
+//             if (r2 >= r1) goto L65
 //             java.lang.String r3 = "xyz"
 //             char r3 = r3.charAt(r2)
 //             java.lang.StringBuilder r4 = new java.lang.StringBuilder
@@ -330,7 +330,7 @@ public abstract class QZ1oqTZB {
 //         L66:
 //             java.lang.String r0 = "weight"
 //             boolean r6 = r6.equals(r0)
-            if (r6 != 0) goto L71
+//             if (r6 != 0) goto L71
 //         L6e:
 //             iSrlW8ZYG r6 = core.iSrlW8ZYG.ADIKda
 //             return r6

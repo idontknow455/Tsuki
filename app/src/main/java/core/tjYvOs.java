@@ -11,7 +11,7 @@ public final class tjYvOs {
     public final String whjgU;
 
     
-        if (r7.equals("translation") != false) goto L28;
+//         if (r7.equals("translation") != false) goto L28;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
@@ -41,15 +41,15 @@ public final class tjYvOs {
 //             r0 = r11
 //         L2a:
 //             r1 = 0
-            if (r0 >= r8) goto L50
+//             if (r0 >= r8) goto L50
 //             java.lang.Object r2 = r10.get(r0)
 //             int r0 = r0 + 1
 //             int r3 = r11 + 1
-            if (r11 < 0) goto L4c
+//             if (r11 < 0) goto L4c
 //             float[] r2 = (float[]) r2
 //             int r4 = r2.length
 //             int r5 = r6.l844Z
-            if (r4 != r5) goto L46
+//             if (r4 != r5) goto L46
 //             int r11 = r11 * r5
 //             r1 = 12
             core.vgE25n5N.vm8bbaTX(r11, r1, r2, r7)
@@ -78,25 +78,25 @@ public final class tjYvOs {
 //         L5c:
 //             java.lang.String r8 = "weights"
 //             boolean r7 = r7.equals(r8)
-            if (r7 == 0) goto L85
+//             if (r7 == 0) goto L85
 //             r9 = -1
 //             goto L82
 //         L66:
 //             java.lang.String r8 = "scale"
 //             boolean r7 = r7.equals(r8)
-            if (r7 == 0) goto L85
+//             if (r7 == 0) goto L85
 //             r9 = 7
 //             goto L82
 //         L70:
 //             java.lang.String r8 = "rotation"
 //             boolean r7 = r7.equals(r8)
-            if (r7 == 0) goto L85
+//             if (r7 == 0) goto L85
 //             r9 = 3
 //             goto L82
 //         L7a:
 //             java.lang.String r8 = "translation"
 //             boolean r7 = r7.equals(r8)
-            if (r7 == 0) goto L85
+//             if (r7 == 0) goto L85
 //         L82:
             r6.pCMOplmOO = r9
             return

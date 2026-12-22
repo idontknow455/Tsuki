@@ -10,7 +10,7 @@ public final class RbHtkTk {
     }
 
     
-        if (r9 == r6) goto L25;
+//         if (r9 == r6) goto L25;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
@@ -20,13 +20,13 @@ public final class RbHtkTk {
 //         /*
 //             r7 = this;
 //             boolean r0 = r9 instanceof core.irpyqDQ
-            if (r0 == 0) goto L13
+//             if (r0 == 0) goto L13
 //             r0 = r9
 //             irpyqDQ r0 = (core.irpyqDQ) r0
 //             int r1 = r0.yzolvGg
 //             r2 = -2147483648(0xffffffff80000000, float:-0.0)
 //             r3 = r1 & r2
-            if (r3 == 0) goto L13
+//             if (r3 == 0) goto L13
 //             int r1 = r1 - r2
             r0.yzolvGg = r1
 //             goto L18
@@ -41,9 +41,9 @@ public final class RbHtkTk {
 //             r4 = 1
 //             r5 = 0
 //             cHVQD r6 = core.cHVQD.ADIKda
-            if (r1 == 0) goto L3f
-            if (r1 == r4) goto L37
-            if (r1 != r3) goto L31
+//             if (r1 == 0) goto L3f
+//             if (r1 == r4) goto L37
+//             if (r1 != r3) goto L31
 //             kotlinx.coroutines.sync.Mutex r7 = r0.AAWjF6fH
             core.s6jImW7A.rGxYDgGQl(r9)     // Catch: java.lang.Throwable -> L2f
 //             goto L72
@@ -66,7 +66,7 @@ public final class RbHtkTk {
             r0.AAWjF6fH = r7
             r0.yzolvGg = r4
 //             java.lang.Object r9 = r7.l844Z(r0)
-            if (r9 != r6) goto L51
+//             if (r9 != r6) goto L51
 //             goto L71
 //         L51:
             r0.ADIKda = r8     // Catch: java.lang.Throwable -> L2f
@@ -80,7 +80,7 @@ public final class RbHtkTk {
 //             r0.<init>(r8, r9)     // Catch: java.lang.Throwable -> L2f
 //             r2.setValue(r0)     // Catch: java.lang.Throwable -> L2f
 //             java.lang.Object r9 = r9.VqSO4Lt()     // Catch: java.lang.Throwable -> L2f
-            if (r9 != r6) goto L72
+//             if (r9 != r6) goto L72
 //         L71:
 //             return r6
 //         L72:

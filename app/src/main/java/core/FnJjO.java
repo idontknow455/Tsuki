@@ -1079,7 +1079,7 @@ public abstract class FnJjO {
     }
 
     
-        if (r15 == r6) goto L35;
+//         if (r15 == r6) goto L35;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
@@ -1204,13 +1204,13 @@ public abstract class FnJjO {
     public static final java.lang.Object whjgU(core.IGCTEN r6, core.NiMjmtpSR r7) {
 //         /*
 //             boolean r0 = r7 instanceof core.IdAI3
-            if (r0 == 0) goto L13
+//             if (r0 == 0) goto L13
 //             r0 = r7
 //             IdAI3 r0 = (core.IdAI3) r0
 //             int r1 = r0.QVd7WzeM
 //             r2 = -2147483648(0xffffffff80000000, float:-0.0)
 //             r3 = r1 & r2
-            if (r3 == 0) goto L13
+//             if (r3 == 0) goto L13
 //             int r1 = r1 - r2
             r0.QVd7WzeM = r1
 //             goto L18
@@ -1221,8 +1221,8 @@ public abstract class FnJjO {
 //             java.lang.Object r7 = r0.AAWjF6fH
 //             int r1 = r0.QVd7WzeM
 //             r2 = 1
-            if (r1 == 0) goto L2e
-            if (r1 != r2) goto L27
+//             if (r1 == 0) goto L2e
+//             if (r1 != r2) goto L27
 //             IGCTEN r6 = r0.ADIKda
             core.s6jImW7A.rGxYDgGQl(r7)
 //             goto L40
@@ -1239,7 +1239,7 @@ public abstract class FnJjO {
 //             gLc475y7 r7 = core.gLc475y7.AAWjF6fH
 //             java.lang.Object r7 = r6.whjgU(r7, r0)
 //             cHVQD r1 = core.cHVQD.ADIKda
-            if (r7 != r1) goto L40
+//             if (r7 != r1) goto L40
 //             return r1
 //         L40:
 //             X2nRp r7 = (core.X2nRp) r7
@@ -1247,11 +1247,11 @@ public abstract class FnJjO {
 //             int r3 = r1.size()
 //             r4 = 0
 //         L49:
-            if (r4 >= r3) goto L5b
+//             if (r4 >= r3) goto L5b
 //             java.lang.Object r5 = r1.get(r4)
 //             NwW454 r5 = (core.NwW454) r5
 //             boolean r5 = core.AzTh91e.yzolvGg(r5)
-            if (r5 != 0) goto L58
+//             if (r5 != 0) goto L58
 //             goto L31
 //         L58:
 //             int r4 = r4 + 1

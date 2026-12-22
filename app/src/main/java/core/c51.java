@@ -36,7 +36,7 @@ public final /* synthetic */ class c51 implements Runnable {
         return;
 //      */
     
-        if (r6 == false) goto L175;
+//         if (r6 == false) goto L175;
 //      */
     
 //         r6 = r6 | java.lang.Thread.interrupted();

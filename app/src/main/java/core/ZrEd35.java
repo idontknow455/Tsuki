@@ -134,7 +134,7 @@ public final class ZrEd35 {
     }
 
     
-        if (r0 == r7) goto L82;
+//         if (r0 == r7) goto L82;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

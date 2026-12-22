@@ -244,16 +244,16 @@ public abstract class UkhMl {
 //         r1 = 0;
 //      */
     
-        if (r1 >= r3) goto L376;
+//         if (r1 >= r3) goto L376;
 //      */
     
-        if (r5.equals("kd") == false) goto L105;
+//         if (r5.equals("kd") == false) goto L105;
 //      */
     
 //         r2 = "baseColorFactor";
 //      */
     
-        if (r5.equals("ke") == false) goto L108;
+//         if (r5.equals("ke") == false) goto L108;
 //      */
     
 //         r2 = "emissiveFactor";
@@ -266,7 +266,7 @@ public abstract class UkhMl {
 //         r2 = r2 + "." + "rgb".charAt(r1);
 //      */
     
-        if (r0.size() != 1) goto L112;
+//         if (r0.size() != 1) goto L112;
 //      */
     
 //         r8 = 0;
@@ -289,10 +289,10 @@ public abstract class UkhMl {
 //         return r16;
 //      */
     
-        if (r5.equals("d") == false) goto L17;
+//         if (r5.equals("d") == false) goto L17;
 //      */
     
-        if (r7.ADIKda == null) goto L334;
+//         if (r7.ADIKda == null) goto L334;
 //      */
     
 //         r2 = core.BVWVeKmIb.ICM9sxe(r2, 1);
@@ -300,7 +300,7 @@ public abstract class UkhMl {
 //         r2 = r2.iterator();
 //      */
     
-        if (r2.hasNext() == false) goto L371;
+//         if (r2.hasNext() == false) goto L371;
 //      */
     
 //         r6 = r2.next();
@@ -315,13 +315,13 @@ public abstract class UkhMl {
 //         r2 = UgSSdblux(r3);
 //      */
     
-        if (r2 == null) goto L133;
+//         if (r2 == null) goto L133;
 //      */
     
 //         r2 = (java.lang.Float) core.BVWVeKmIb.mGCpGuKJ(r2);
 //      */
     
-        if (r2 == null) goto L133;
+//         if (r2 == null) goto L133;
 //      */
     
 //         r2 = java.lang.Float.valueOf(core.p54LN8d.j8bBm6Bc(r2.floatValue(), 0.0f, 1.0f));
@@ -330,7 +330,7 @@ public abstract class UkhMl {
 //         r2 = r16;
 //      */
     
-        if (r2 != 0) goto L136;
+//         if (r2 != 0) goto L136;
 //      */
     
 //         r4.add(r1);
@@ -339,7 +339,7 @@ public abstract class UkhMl {
 //         r1 = (java.util.Map) r11.ADIKda;
 //      */
     
-        if (r5.equals("tr") == false) goto L139;
+//         if (r5.equals("tr") == false) goto L139;
 //      */
     
 //         r2 = 1.0f - r2.floatValue();
@@ -357,13 +357,13 @@ public abstract class UkhMl {
 //         return r16;
 //      */
     
-        if (r5.equals("") == false) goto L146;
+//         if (r5.equals("") == false) goto L146;
 //      */
     
-        if (r5.equals(r3) == false) goto L18;
+//         if (r5.equals(r3) == false) goto L18;
 //      */
     
-        if (r5.equals("map_bump") == false) goto L17;
+//         if (r5.equals("map_bump") == false) goto L17;
 //      */
     
 //         r10 = r24;
@@ -379,43 +379,43 @@ public abstract class UkhMl {
 //         r25 = r11;
 //      */
     
-        if (r5.equals("map_d") == false) goto L17;
+//         if (r5.equals("map_d") == false) goto L17;
 //      */
     
-        if (r5.equals("norm") == false) goto L17;
+//         if (r5.equals("norm") == false) goto L17;
 //      */
     
-        if (r5.equals("bump") == false) goto L17;
+//         if (r5.equals("bump") == false) goto L17;
 //      */
     
-        if (r5.equals("tr") == false) goto L17;
+//         if (r5.equals("tr") == false) goto L17;
 //      */
     
-        if (r5.equals("ks") == false) goto L17;
+//         if (r5.equals("ks") == false) goto L17;
 //      */
     
-        if (r5.equals("ke") == false) goto L17;
+//         if (r5.equals("ke") == false) goto L17;
 //      */
     
-        if (r5.equals("kd") == false) goto L17;
+//         if (r5.equals("kd") == false) goto L17;
 //      */
     
-        if (r7.ADIKda == null) goto L333;
+//         if (r7.ADIKda == null) goto L333;
 //      */
     
 //         r0 = UgSSdblux(core.BVWVeKmIb.ICM9sxe(r2, 1));
 //      */
     
-        if (r0 == null) goto L114;
+//         if (r0 == null) goto L114;
 //      */
     
-        if (r0.size() == 1) goto L99;
+//         if (r0.size() == 1) goto L99;
 //      */
     
 //         r3 = 3;
 //      */
     
-        if (r0.size() >= 3) goto L100;
+//         if (r0.size() >= 3) goto L100;
 //      */
     
 //         r3 = 3;

@@ -283,10 +283,10 @@ public final class IRFactory {
     }
 
     
-        if (r0 == 1) goto L77;
+//         if (r0 == 1) goto L77;
 //      */
     
-        if (r0 == (-1)) goto L77;
+//         if (r0 == (-1)) goto L77;
 //      */
     
 //         return r9;
