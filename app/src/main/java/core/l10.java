@@ -913,13 +913,7 @@ public final /* synthetic */ class l10 implements h30, y71, InterfaceC1113wy, hm
     public /* synthetic */ Object ETXmI() {
         return (x00) this.AAWjF6fH;
     }
-
-    @Override // core.uw0, core.th1
-    public /* synthetic */ Object UgSSdblux() {
-        return (byte[]) this.AAWjF6fH;
-    }
-
-    public /* synthetic */ l10(int i, Object obj) {
+public /* synthetic */ l10(int i, Object obj) {
         this.ADIKda = i;
         this.AAWjF6fH = obj;
     }
