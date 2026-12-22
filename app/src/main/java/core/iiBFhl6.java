@@ -25,8 +25,8 @@ import org.mozilla.javascript.Token;
 
 public final class iiBFhl6 extends d8JNVniWx {
     public static final qBgseOMd udFZ2CUi;
-    public final pXUHPp2d AAWjF6fH;
-    public final C7jt2PMbR ADIKda;
+    public final AccessibilityManager.TouchExplorationStateChangeListener AAWjF6fH;
+    public final AccessibilityManager.AccessibilityStateChangeListener ADIKda;
     public HofVLF BeCsUfuE;
     public final lLZOWzJQI DeqBrqJkz;
     public final Handler ETXmI;
