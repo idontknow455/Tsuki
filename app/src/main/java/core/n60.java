@@ -7,7 +7,7 @@ import android.widget.FrameLayout;
 import java.lang.ref.WeakReference;
 
 public final class n60 {
-    public m60 ezDzCv6 = null;
+    public Object ezDzCv6 = null;
     public final r80 f6rOkeW;
     public final b80 whjgU;
 
