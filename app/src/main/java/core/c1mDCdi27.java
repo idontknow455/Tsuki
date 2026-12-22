@@ -174,17 +174,17 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
                         f9 = f12;
 //                         ?? arrayList6 = r33;
                         if (str5.charAt(iHFMOOd6dn - 1) != '\n') {
-                            if (r33 == 0) {
+//                             if (r33 == 0) {
                                 arrayList6 = new ArrayList();
                             }
 //                             ?? r14 = arrayList6;
 //                             r14.add(Integer.valueOf(iHFMOOd6dn));
-                            r33 = r14;
+//                             r33 = r14;
                         }
                     }
                     i11++;
                     f12 = f9;
-                    r33 = r33;
+//                     r33 = r33;
                 }
                 f2 = f12;
                 i = 6;
@@ -234,7 +234,7 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
                         fArr7[i18] = f18;
                         fArr8[i18] = f17;
                         zArr[i18] = !ahYTF0COw.nxY6Wnl(cCharAt2) && f18 - f19 >= 0.1f;
-                        if (r47 != 0) {
+//                         if (r47 != 0) {
                             try {
                                 fF6rOkeW = XVlhE5l1x.f6rOkeW(qM13DLl5fRinpGNjq6, k7lr2i.ul9uLJUM(i18));
                             } catch (Exception unused) {
@@ -633,13 +633,13 @@ public final /* synthetic */ class c1mDCdi27 implements GDlMcAC {
             try {
                 List list3 = Nah0nt.wDcZsq(new OEaAD(path)).f6rOkeW;
                 boolean zIsEmpty = list3.isEmpty();
-                r7 = list3;
+//                 r7 = list3;
                 if (zIsEmpty) {
-                    r7 = r22;
+//                     r7 = r22;
                 }
             } catch (Throwable unused4) {
             }
-            if (r7 != 0) {
+//             if (r7 != 0) {
                 float fJ8bBm6Bc = p54LN8d.j8bBm6Bc(f51 / 400.0f, 0.1f, 1.5f);
                 arrayList2 = new ArrayList(vughN.nRQYckxJL(r7, 10));
                 for (TIe1hOChq tIe1hOChqBeCsUfuE : r7) {

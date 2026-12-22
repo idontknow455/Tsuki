@@ -3497,7 +3497,7 @@ public abstract class IbZHUkiv {
 //         if (r2.equals("green") == false) goto L26;
 //      */
     
-        r2 = core.tIm1TTabZ.UhKhm3qDn;
+//         r2 = core.tIm1TTabZ.UhKhm3qDn;
 //      */
     
         return core.tIm1TTabZ.LjzdkTaiR;
@@ -3509,7 +3509,7 @@ public abstract class IbZHUkiv {
 //         if (r2.equals("biru") == false) goto L26;
 //      */
     
-        r2 = core.tIm1TTabZ.UhKhm3qDn;
+//         r2 = core.tIm1TTabZ.UhKhm3qDn;
 //      */
     
         return core.tIm1TTabZ.j8bBm6Bc;
@@ -3518,7 +3518,7 @@ public abstract class IbZHUkiv {
 //         if (r2.equals("red") == false) goto L26;
 //      */
     
-        r2 = core.tIm1TTabZ.UhKhm3qDn;
+//         r2 = core.tIm1TTabZ.UhKhm3qDn;
 //      */
     
         return core.tIm1TTabZ.wG8XtF;
@@ -3535,10 +3535,10 @@ public abstract class IbZHUkiv {
 //     */
     public static final long JDp16(java.lang.String r2) {
 //         /*
-            java.util.Locale r0 = java.util.Locale.ROOT
-            java.lang.String r2 = r2.toLowerCase(r0)
+//             java.util.Locale r0 = java.util.Locale.ROOT
+//             java.lang.String r2 = r2.toLowerCase(r0)
 //             r2.getClass()
-            int r0 = r2.hashCode()
+//             int r0 = r2.hashCode()
             switch(r0) {
 //                 case 112785: goto L48;
 //                 case 3024074: goto L3a;
@@ -3551,49 +3551,49 @@ public abstract class IbZHUkiv {
 //         L10:
 //             goto L50
 //         L11:
-            java.lang.String r0 = "merah"
-            boolean r2 = r2.equals(r0)
+//             java.lang.String r0 = "merah"
+//             boolean r2 = r2.equals(r0)
 //             if (r2 == 0) goto L50
 //             goto L55
 //         L1a:
-            java.lang.String r0 = "hijau"
-            boolean r2 = r2.equals(r0)
+//             java.lang.String r0 = "hijau"
+//             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L2c
 //             goto L50
 //         L23:
-            java.lang.String r0 = "green"
-            boolean r2 = r2.equals(r0)
+//             java.lang.String r0 = "green"
+//             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L2c
 //             goto L50
 //         L2c:
-            int r2 = core.tIm1TTabZ.UhKhm3qDn
-            long r0 = core.tIm1TTabZ.LjzdkTaiR
+//             int r2 = core.tIm1TTabZ.UhKhm3qDn
+//             long r0 = core.tIm1TTabZ.LjzdkTaiR
 //             return r0
 //         L31:
-            java.lang.String r0 = "blue"
-            boolean r2 = r2.equals(r0)
+//             java.lang.String r0 = "blue"
+//             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L43
 //             goto L50
 //         L3a:
-            java.lang.String r0 = "biru"
-            boolean r2 = r2.equals(r0)
+//             java.lang.String r0 = "biru"
+//             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L43
 //             goto L50
 //         L43:
-            int r2 = core.tIm1TTabZ.UhKhm3qDn
-            long r0 = core.tIm1TTabZ.j8bBm6Bc
+//             int r2 = core.tIm1TTabZ.UhKhm3qDn
+//             long r0 = core.tIm1TTabZ.j8bBm6Bc
 //             return r0
 //         L48:
-            java.lang.String r0 = "red"
-            boolean r2 = r2.equals(r0)
+//             java.lang.String r0 = "red"
+//             boolean r2 = r2.equals(r0)
 //             if (r2 != 0) goto L55
 //         L50:
-            V5wTnZ r2 = core.XcKdE5p6S.f6rOkeW
-            long r0 = core.XcKdE5p6S.jFnKp
+//             V5wTnZ r2 = core.XcKdE5p6S.f6rOkeW
+//             long r0 = core.XcKdE5p6S.jFnKp
 //             return r0
 //         L55:
-            int r2 = core.tIm1TTabZ.UhKhm3qDn
-            long r0 = core.tIm1TTabZ.wG8XtF
+//             int r2 = core.tIm1TTabZ.UhKhm3qDn
+//             long r0 = core.tIm1TTabZ.wG8XtF
 //             return r0
 //         */
         throw new UnsupportedOperationException("Not implemented):long");
@@ -6321,9 +6321,9 @@ public abstract class IbZHUkiv {
                             }
                             s6jImW7A.qLct9R1Ik(a9wpCYS, b4nhmkOZi8, xxxbs8HnbcH4);
                             if (((Boolean) bcoboemnl2.getValue()).booleanValue()) {
-                                str = "髫ｨ繝ｻ・ｽ・ｾ ";
+                                str = "鬮ｫ・ｨ郢晢ｽｻ繝ｻ・ｽ繝ｻ・ｾ ";
                             } else {
-                                str = "髫ｨ繝ｻ・ｽ・ｸ ";
+                                str = "鬮ｫ・ｨ郢晢ｽｻ繝ｻ・ｽ繝ｻ・ｸ ";
                             }
                             SOH0xex.whjgU(str.concat(clntcv2m2.hI510bb(str4)), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(10), null, ZSYDwg6.K9OlLG, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 1597824, 0, 262058);
                             a9wpCYS3 = a9wpCYS;
@@ -6532,9 +6532,9 @@ public abstract class IbZHUkiv {
                         }
                         s6jImW7A.qLct9R1Ik(a9wpCYS, b4nhmkOZi12, xxxbs8HnbcH7);
                         if (((Boolean) bcoboemnl2.getValue()).booleanValue()) {
-                            str = "髫ｨ繝ｻ・ｽ・ｾ ";
+                            str = "鬮ｫ・ｨ郢晢ｽｻ繝ｻ・ｽ繝ｻ・ｾ ";
                         } else {
-                            str = "髫ｨ繝ｻ・ｽ・ｸ ";
+                            str = "鬮ｫ・ｨ郢晢ｽｻ繝ｻ・ｽ繝ｻ・ｸ ";
                         }
                         SOH0xex.whjgU(str.concat(clntcv2m2.hI510bb(str4)), null, XcKdE5p6S.nxY6Wnl, swMCD5Wa.kYyJL6z(10), null, ZSYDwg6.K9OlLG, null, 0L, null, 0L, 0, false, 0, 0, null, null, a9wpCYS, 1597824, 0, 262058);
                         a9wpCYS3 = a9wpCYS;
@@ -8981,7 +8981,7 @@ public abstract class IbZHUkiv {
 //                 	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:414)
 //                 	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:402)
 //                 	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:352)
-                Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r21v2 xxxBs8
+//                 Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r21v2 xxxBs8
 //                 	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
 //                 */
 //             /*

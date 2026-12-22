@@ -250,20 +250,20 @@ public abstract class UkhMl {
 //         if (r5.equals("kd") == false) goto L105;
 //      */
     
-        r2 = "baseColorFactor";
+//         r2 = "baseColorFactor";
 //      */
     
 //         if (r5.equals("ke") == false) goto L108;
 //      */
     
-        r2 = "emissiveFactor";
+//         r2 = "emissiveFactor";
 //      */
     
-        r2 = "specularApprox";
+//         r2 = "specularApprox";
 //      */
     
-        r3 = (java.util.Map) r11.ADIKda;
-        r2 = r2 + "." + "rgb".charAt(r1);
+//         r3 = (java.util.Map) r11.ADIKda;
+//         r2 = r2 + "." + "rgb".charAt(r1);
 //      */
     
 //         if (r0.size() != 1) goto L112;
@@ -272,11 +272,11 @@ public abstract class UkhMl {
 //         r8 = 0;
 //      */
     
-        r8 = r1;
+//         r8 = r1;
 //      */
     
 //         r3.put(r2, java.lang.Float.valueOf(core.p54LN8d.j8bBm6Bc(((java.lang.Number) r0.get(r8)).floatValue(), 0.0f, 1.0f)));
-        r1 = r1 + 1;
+//         r1 = r1 + 1;
 //         r3 = 3;
 //      */
     
@@ -295,15 +295,15 @@ public abstract class UkhMl {
 //         if (r7.ADIKda == null) goto L334;
 //      */
     
-        r2 = core.BVWVeKmIb.ICM9sxe(r2, 1);
-        r3 = new java.util.ArrayList();
-        r2 = r2.iterator();
+//         r2 = core.BVWVeKmIb.ICM9sxe(r2, 1);
+//         r3 = new java.util.ArrayList();
+//         r2 = r2.iterator();
 //      */
     
 //         if (r2.hasNext() == false) goto L371;
 //      */
     
-        r6 = r2.next();
+//         r6 = r2.next();
 //      */
     
 //         if (core.kpF3wsvz.efpUr((java.lang.String) r6, "-halo") != false) goto L374;
@@ -312,22 +312,22 @@ public abstract class UkhMl {
 //         r3.add(r6);
 //      */
     
-        r2 = UgSSdblux(r3);
+//         r2 = UgSSdblux(r3);
 //      */
     
 //         if (r2 == null) goto L133;
 //      */
     
-        r2 = (java.lang.Float) core.BVWVeKmIb.mGCpGuKJ(r2);
+//         r2 = (java.lang.Float) core.BVWVeKmIb.mGCpGuKJ(r2);
 //      */
     
 //         if (r2 == null) goto L133;
 //      */
     
-        r2 = java.lang.Float.valueOf(core.p54LN8d.j8bBm6Bc(r2.floatValue(), 0.0f, 1.0f));
+//         r2 = java.lang.Float.valueOf(core.p54LN8d.j8bBm6Bc(r2.floatValue(), 0.0f, 1.0f));
 //      */
     
-        r2 = r16;
+//         r2 = r16;
 //      */
     
 //         if (r2 != 0) goto L136;
@@ -336,7 +336,7 @@ public abstract class UkhMl {
 //         r4.add(r1);
 //      */
     
-        r1 = (java.util.Map) r11.ADIKda;
+//         r1 = (java.util.Map) r11.ADIKda;
 //      */
     
 //         if (r5.equals("tr") == false) goto L139;
@@ -345,7 +345,7 @@ public abstract class UkhMl {
 //         r2 = 1.0f - r2.floatValue();
 //      */
     
-        r2 = r2.floatValue();
+//         r2 = r2.floatValue();
 //      */
     
 //         r1.put("baseColorFactor.a", java.lang.Float.valueOf(r2));
@@ -366,17 +366,17 @@ public abstract class UkhMl {
 //         if (r5.equals("map_bump") == false) goto L17;
 //      */
     
-        r10 = r24;
-        r12 = r25;
-        r13 = r26;
-        r2 = r28;
-        r39 = r29;
-        r3 = "map_ke";
+//         r10 = r24;
+//         r12 = r25;
+//         r13 = r26;
+//         r2 = r28;
+//         r39 = r29;
+//         r3 = "map_ke";
 //         r17 = 1.0f;
 //      */
     
-        r24 = "rgb";
-        r25 = r11;
+//         r24 = "rgb";
+//         r25 = r11;
 //      */
     
 //         if (r5.equals("map_d") == false) goto L17;
@@ -403,7 +403,7 @@ public abstract class UkhMl {
 //         if (r7.ADIKda == null) goto L333;
 //      */
     
-        r0 = UgSSdblux(core.BVWVeKmIb.ICM9sxe(r2, 1));
+//         r0 = UgSSdblux(core.BVWVeKmIb.ICM9sxe(r2, 1));
 //      */
     
 //         if (r0 == null) goto L114;

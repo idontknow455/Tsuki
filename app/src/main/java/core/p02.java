@@ -759,7 +759,7 @@ public final class p02 implements wy1 {
                     this.wG8XtF = i42Var;
                     ul9uLJUM(2, jElapsedRealtime, i42Var, i4);
                 }
-                r8 = i42Var;
+//                 r8 = i42Var;
             }
             i = 4;
             if (!zF6rOkeW2) {
@@ -780,7 +780,7 @@ public final class p02 implements wy1 {
                 this.wG8XtF = i42Var;
                 ul9uLJUM(2, jElapsedRealtime, i42Var, i4);
             }
-            r8 = i42Var;
+//             r8 = i42Var;
         } else {
 //             r8 = 0;
             i = 4;

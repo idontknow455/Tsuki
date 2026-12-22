@@ -319,7 +319,7 @@ public abstract class qaKvrPKX {
                             fileOutputStream2.close();
                             StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskWrites);
                             z = true;
-                            r0 = i2;
+//                             r0 = i2;
                         } catch (IOException e) {
                             e = e;
                             fileOutputStream = fileOutputStream2;
@@ -331,11 +331,11 @@ public abstract class qaKvrPKX {
                                 }
                             }
                             StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskWrites);
-                            r0 = fileOutputStream;
+//                             r0 = fileOutputStream;
                         } catch (Throwable th) {
                             th = th;
-                            r0 = fileOutputStream2;
-                            if (r0 != 0) {
+//                             r0 = fileOutputStream2;
+//                             if (r0 != 0) {
                                 try {
 //                                     r0.close();
                                 } catch (IOException unused3) {

@@ -333,7 +333,7 @@ public final class EAtHAUGGw extends Thread {
                                 z4 = r13 == true ? 1 : 0;
                             }
                             eGLConfig = eGLConfig;
-                            r13 = z4;
+//                             r13 = z4;
                         }
                     } catch (InterruptedException unused11) {
                         eGLContext = eGLContext2;

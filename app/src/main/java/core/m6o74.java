@@ -163,7 +163,7 @@ public abstract class m6o74 {
             }
 //             ?? r2 = isrlw8zyg;
             if (!(qTFpCLH instanceof QTFpCLH)) {
-                r2 = qTFpCLH;
+//                 r2 = qTFpCLH;
             }
             return (List) r2;
         } catch (Throwable th) {

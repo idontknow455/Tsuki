@@ -2520,13 +2520,13 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //         if (r54.equals("hexagon") == false) goto L240;
 //      */
     
-        r19 = "arrow";
-        r6 = r18;
-        r15 = r22;
-        r11 = r25;
-        r10 = r27;
-        r8 = r30;
-        r7 = r31;
+//         r19 = "arrow";
+//         r6 = r18;
+//         r15 = r22;
+//         r11 = r25;
+//         r10 = r27;
+//         r8 = r30;
+//         r7 = r31;
 //      */
     
 //         if (r54.equals("pentagon") == false) goto L240;
@@ -2535,8 +2535,8 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //         if (r54.equals("star6") == false) goto L240;
 //      */
     
-        r6 = r18;
-        r7 = r31;
+//         r6 = r18;
+//         r7 = r31;
 //      */
     
 //         if (r54.equals("star4") == false) goto L240;
@@ -3267,7 +3267,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
         if (czmlhntr != null) {
             int i = czmlhntr.l844Z;
             if (i != czmlhntr.ezDzCv6) {
-                str = " 鬩包ｽｶ驗呻ｽｫ郢晢ｽｻ" + i + " dpi (UI 郢晢ｽｻ郢晢ｽｻ郢晢ｽｻ + String.format(Locale.ROOT, "%.2f", Arrays.copyOf(new Object[]{Float.valueOf(czmlhntr.whjgU)}, 1)) + ")";
+                str = " 鬯ｩ蛹・ｽｽ・ｶ鬩怜遜・ｽ・ｫ驛｢譎｢・ｽ・ｻ" + i + " dpi (UI 驛｢譎｢・ｽ・ｻ驛｢譎｢・ｽ・ｻ驛｢譎｢・ｽ・ｻ + String.format(Locale.ROOT, "%.2f", Arrays.copyOf(new Object[]{Float.valueOf(czmlhntr.whjgU)}, 1)) + ")";
             } else {
                 str = "";
             }
@@ -3571,7 +3571,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v31 ??, new type: java.lang.Float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3581,7 +3581,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:241)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v31 ??, new type: java.lang.Float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3592,7 +3592,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v37 ??, new type: java.lang.Float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3602,7 +3602,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:241)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v37 ??, new type: java.lang.Float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3613,7 +3613,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v38 ??, new type: float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3623,7 +3623,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:241)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v38 ??, new type: float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3634,7 +3634,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v39 ??, new type: float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3645,7 +3645,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v40 ??, new type: float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3656,7 +3656,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v42 ??, new type: float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3667,7 +3667,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v43 ??, new type: java.lang.Float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3678,7 +3678,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r3v29 ??, new type: java.lang.Float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3689,7 +3689,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r3v30 ??, new type: java.lang.Float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3700,7 +3700,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r3v31 ??, new type: float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3711,7 +3711,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r3v32 ??, new type: float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3722,7 +3722,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r3v33 ??, new type: float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3733,7 +3733,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r3v34 ??, new type: float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3744,7 +3744,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r3v35 ??, new type: java.lang.Float
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3755,7 +3755,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //         jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r1v38 ??, new type: float
 //         	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -3764,7 +3764,7 @@ public final class k91 implements eal0ih, Hawi2, l3RCqHWn, uv2HvE, VyuNBw, w3qLG
 //         	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:245)
 //         	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
 //         	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-        Caused by: java.lang.NullPointerException
+//         Caused by: java.lang.NullPointerException
 //         */
     public static float vnhhF08tq(core.wrznDVW r22, float r23, core.yluye r24) {
 //         /*

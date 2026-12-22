@@ -246,12 +246,12 @@ public abstract class kJmvDcAZS {
                 objArr[i3] = iArrTrimStateSet;
                 objArr = (int[][]) objArr;
                 i3 = i8;
-                r4 = r16 == true ? 1 : 0;
+//                 r4 = r16 == true ? 1 : 0;
                 depth2 = depth2;
                 i2 = 0;
             } else {
                 int i9 = depth2;
-                r4 = r4 == true ? 1 : 0;
+//                 r4 = r4 == true ? 1 : 0;
                 depth2 = i9;
                 i2 = 0;
             }

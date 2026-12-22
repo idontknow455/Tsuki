@@ -61,7 +61,7 @@ public class NativeJavaTopPackage extends NativeJavaPackage implements Function,
                         return scriptable2;
                     }
                     i = iIndexOf + 1;
-                    r2 = scriptable2;
+//                     r2 = scriptable2;
                 }
             }
         }

@@ -107,7 +107,7 @@ public abstract class NiMjmtpSR implements Skjdi, zTKH9M, Serializable {
                 skjdi.resumeWith(obj);
                 return;
             }
-            r2 = skjdi;
+//             r2 = skjdi;
         }
     }
 

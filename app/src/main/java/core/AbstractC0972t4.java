@@ -914,7 +914,7 @@ public abstract class AbstractC0972t4 {
             if (iobgjo == null || (str = iobgjo.whjgU) == null) {
                 String str3 = vvbycvmfl.ul9uLJUM;
                 String str4 = vvbycvmfl.l844Z;
-                strETXmI = str3 != null ? v9PYFr2V.ETXmI(str4, " ・ゑｽｷ ", str3) : str4;
+                strETXmI = str3 != null ? v9PYFr2V.ETXmI(str4, " 繝ｻ繧托ｽｽ・ｷ ", str3) : str4;
             } else {
                 strETXmI = str;
             }
@@ -1236,7 +1236,7 @@ public abstract class AbstractC0972t4 {
             return Nah0nt.NypfFTf(j3, r4kx6ubyy);
         }
         r4kX6uByy r4kx6ubyy2 = r4kX6uByy.MILLISECONDS;
-        if (r4kx6ubyy.compareTo(r4kx6ubyy2) >= 0) {
+//         if (r4kx6ubyy.compareTo(r4kx6ubyy2) >= 0) {
             return c7YK6F.UgSSdblux(wZgCypW(j3));
         }
         long j5 = (j / 1000000) - (j2 / 1000000);

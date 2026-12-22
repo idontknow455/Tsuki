@@ -305,13 +305,13 @@ public final class aj514aF {
                                             } catch (Throwable th) {
                                                 th = th;
                                                 lv1Var2 = lv1Var3;
-                                                r11 = eGLSurfaceCreateEglSurface;
+//                                                 r11 = eGLSurfaceCreateEglSurface;
                                                 if (qcmlacwn != null) {
-                                                    r2 = qcmlacwn.CaRhJh1;
+//                                                     r2 = qcmlacwn.CaRhJh1;
                                                 } else {
-                                                    r2 = z3;
+//                                                     r2 = z3;
                                                 }
-                                                if (r2 > 0) {
+//                                                 if (r2 > 0) {
                                                     z3 = true;
                                                 }
                                                 this.AAWjF6fH = z3;
@@ -321,7 +321,7 @@ public final class aj514aF {
                                                     } catch (Throwable unused) {
                                                     }
                                                 }
-                                                if (r11 != 0 && lv1Var2 != null) {
+//                                                 if (r11 != 0 && lv1Var2 != null) {
                                                     try {
                                                         EGL14.eglDestroySurface((EGLDisplay) lv1Var2.AAWjF6fH, r11);
                                                     } catch (Throwable unused2) {
@@ -344,20 +344,20 @@ public final class aj514aF {
                                             th = th2;
                                             z3 = false;
                                             lv1Var2 = lv1Var3;
-                                            r11 = eGLSurfaceCreateEglSurface;
+//                                             r11 = eGLSurfaceCreateEglSurface;
                                             if (qcmlacwn != null) {
-                                                r2 = qcmlacwn.CaRhJh1;
+//                                                 r2 = qcmlacwn.CaRhJh1;
                                             } else {
-                                                r2 = z3;
+//                                                 r2 = z3;
                                             }
-                                            if (r2 > 0) {
+//                                             if (r2 > 0) {
                                                 z3 = true;
                                             }
                                             this.AAWjF6fH = z3;
                                             if (qcmlacwn != null) {
                                                 qcmlacwn.DeqBrqJkz();
                                             }
-                                            if (r11 != 0) {
+//                                             if (r11 != 0) {
                                                 EGL14.eglDestroySurface((EGLDisplay) lv1Var2.AAWjF6fH, r11);
                                             }
                                             if (lv1Var2 != null) {
@@ -449,28 +449,28 @@ public final class aj514aF {
                     z3 = false;
                     this = this;
                     qcmlacwn = null;
-                    r11 = eGLSurfaceCreateEglSurface;
+//                     r11 = eGLSurfaceCreateEglSurface;
                 }
             } catch (Throwable th8) {
                 th = th8;
                 lv1Var = lv1Var4;
                 z3 = false;
                 qcmlacwn = null;
-                r11 = qcmlacwn;
+//                 r11 = qcmlacwn;
                 lv1Var2 = lv1Var;
                 if (qcmlacwn != null) {
-                    r2 = qcmlacwn.CaRhJh1;
+//                     r2 = qcmlacwn.CaRhJh1;
                 } else {
-                    r2 = z3;
+//                     r2 = z3;
                 }
-                if (r2 > 0) {
+//                 if (r2 > 0) {
                     z3 = true;
                 }
                 this.AAWjF6fH = z3;
                 if (qcmlacwn != null) {
                     qcmlacwn.DeqBrqJkz();
                 }
-                if (r11 != 0) {
+//                 if (r11 != 0) {
                     EGL14.eglDestroySurface((EGLDisplay) lv1Var2.AAWjF6fH, r11);
                 }
                 if (lv1Var2 != null) {

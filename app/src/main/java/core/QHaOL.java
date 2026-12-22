@@ -19,10 +19,10 @@ public abstract class QHaOL extends WPeoRG {
                 while (r2 != 0) {
                     i |= r2.QVd7WzeM;
                     r2.QVd7WzeM = i;
-                    if (r2 == wPeoRG2) {
+//                     if (r2 == wPeoRG2) {
                         break;
                     } else {
-                        r2 = r2.yzolvGg;
+//                         r2 = r2.yzolvGg;
                     }
                 }
                 if (z && r2 == wPeoRG2) {

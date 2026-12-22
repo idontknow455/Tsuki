@@ -226,7 +226,7 @@ public final class EckHGY {
                                                         return new ktUO5n5xH(new MMkv7(null, arrayList7, arrayList8, null), isrlw8zyg, (V1flrAY6) null, (lv1) null, isrlw8zyg);
                                                     }
                                                     BwRocq bwRocqUl9uLJUM = uQWw0DwbQ.ul9uLJUM(list);
-                                                    r4 = (List) bwRocqUl9uLJUM.AAWjF6fH;
+//                                                     r4 = (List) bwRocqUl9uLJUM.AAWjF6fH;
                                                     kD6XDyk.rinpGNjq6((ArrayList) bwRocqUl9uLJUM.QVd7WzeM, arrayList7);
                                                     kD6XDyk.rinpGNjq6((ArrayList) bwRocqUl9uLJUM.ETXmI, arrayList8);
                                                     v1flrAY6 = (V1flrAY6) bwRocqUl9uLJUM.ADIKda;
@@ -470,7 +470,7 @@ public final class EckHGY {
                                                             }
                                                             if (arrayList7.isEmpty()) {
                                                                 it3 = r4.iterator();
-                                                                r4 = r4;
+//                                                                 r4 = r4;
                                                                 while (it3.hasNext()) {
                                                                     BoPifn boPifn2 = (BoPifn) it3.next();
                                                                     Set set = J2Rhw.f6rOkeW;
@@ -523,7 +523,7 @@ public final class EckHGY {
                                                                                                                 }
                                                                                                             } catch (Throwable th4) {
                                                                                                                 th = th4;
-                                                                                                                r10 = r4;
+//                                                                                                                 r10 = r4;
                                                                                                                 arrayList5 = arrayList3;
                                                                                                                 message = th.getMessage();
                                                                                                                 if (message == null) {
@@ -552,7 +552,7 @@ public final class EckHGY {
                                                                                                                 }
                                                                                                                 lv1Var.rDKpR1(false);
                                                                                                                 listLjzdkTaiR = arrayList5;
-                                                                                                                r9 = r10;
+//                                                                                                                 r9 = r10;
                                                                                                                 for (rZajfrK rzajfrk2 : listLjzdkTaiR) {
                                                                                                                     Set set2 = J2Rhw.f6rOkeW;
                                                                                                                     rzajfrk2.getClass();
@@ -562,7 +562,7 @@ public final class EckHGY {
                                                                                                                         arrayList8.add(rzajfrk2);
                                                                                                                     }
                                                                                                                 }
-                                                                                                                r4 = r9;
+//                                                                                                                 r4 = r9;
                                                                                                                 it3 = it4;
                                                                                                                 aRK7g = aRK7g;
                                                                                                                 e1xgqsvpp = e1xgqsvpp3;
@@ -570,7 +570,7 @@ public final class EckHGY {
                                                                                                         } catch (Throwable th5) {
                                                                                                             th = th5;
                                                                                                             e1xgqsvpp3 = e1xgqsvpp;
-                                                                                                            r10 = r4;
+//                                                                                                             r10 = r4;
                                                                                                             arrayList5 = arrayList3;
                                                                                                             message = th.getMessage();
                                                                                                             if (message == null) {
@@ -596,7 +596,7 @@ public final class EckHGY {
                                                                                                             }
                                                                                                             lv1Var.rDKpR1(false);
                                                                                                             listLjzdkTaiR = arrayList5;
-                                                                                                            r9 = r10;
+//                                                                                                             r9 = r10;
                                                                                                             while (r0.hasNext()) {
                                                                                                                 Set set3 = J2Rhw.f6rOkeW;
                                                                                                                 rzajfrk2.getClass();
@@ -606,14 +606,14 @@ public final class EckHGY {
                                                                                                                     arrayList8.add(rzajfrk2);
                                                                                                                 }
                                                                                                             }
-                                                                                                            r4 = r9;
+//                                                                                                             r4 = r9;
                                                                                                             it3 = it4;
                                                                                                             aRK7g = aRK7g;
                                                                                                             e1xgqsvpp = e1xgqsvpp3;
                                                                                                         }
                                                                                                     } catch (Throwable th6) {
                                                                                                         th = th6;
-                                                                                                        r10 = r4;
+//                                                                                                         r10 = r4;
                                                                                                         arrayList5 = arrayList3;
                                                                                                         e1xgqsvpp3 = e1xgqsvpp;
                                                                                                         message = th.getMessage();
@@ -640,7 +640,7 @@ public final class EckHGY {
                                                                                                         }
                                                                                                         lv1Var.rDKpR1(false);
                                                                                                         listLjzdkTaiR = arrayList5;
-                                                                                                        r9 = r10;
+//                                                                                                         r9 = r10;
                                                                                                         while (r0.hasNext()) {
                                                                                                             Set set4 = J2Rhw.f6rOkeW;
                                                                                                             rzajfrk2.getClass();
@@ -650,7 +650,7 @@ public final class EckHGY {
                                                                                                                 arrayList8.add(rzajfrk2);
                                                                                                             }
                                                                                                         }
-                                                                                                        r4 = r9;
+//                                                                                                         r4 = r9;
                                                                                                         it3 = it4;
                                                                                                         aRK7g = aRK7g;
                                                                                                         e1xgqsvpp = e1xgqsvpp3;
@@ -671,14 +671,14 @@ public final class EckHGY {
                                                                                                 th = th8;
                                                                                                 aRK7g = aRK7g;
                                                                                             }
-                                                                                            r10 = r4;
+//                                                                                             r10 = r4;
                                                                                             arrayList5 = arrayList3;
                                                                                         } catch (Throwable th9) {
                                                                                             th = th9;
                                                                                             arrayList5 = arrayList3;
                                                                                             aRK7g = aRK7g;
                                                                                             e1xgqsvpp3 = e1xgqsvpp;
-                                                                                            r10 = r4;
+//                                                                                             r10 = r4;
                                                                                         }
                                                                                         try {
                                                                                             message = th.getMessage();
@@ -711,7 +711,7 @@ public final class EckHGY {
                                                                                             } catch (Throwable unused3) {
                                                                                             }
                                                                                             listLjzdkTaiR = arrayList5;
-                                                                                            r9 = r10;
+//                                                                                             r9 = r10;
                                                                                             while (r0.hasNext()) {
                                                                                                 Set set5 = J2Rhw.f6rOkeW;
                                                                                                 rzajfrk2.getClass();
@@ -721,7 +721,7 @@ public final class EckHGY {
                                                                                                     arrayList8.add(rzajfrk2);
                                                                                                 }
                                                                                             }
-                                                                                            r4 = r9;
+//                                                                                             r4 = r9;
                                                                                             it3 = it4;
                                                                                             aRK7g = aRK7g;
                                                                                             e1xgqsvpp = e1xgqsvpp3;
@@ -788,18 +788,18 @@ public final class EckHGY {
                                                                                                 vg0.O6GpiiET(iArr2, arrayList4, obpsH, linkedHashMapHFMOOd6dn, f);
                                                                                                 GLES20.glFinish();
                                                                                                 float[] fArr2 = fArr;
-                                                                                                r11 = r4;
+//                                                                                                 r11 = r4;
                                                                                                 try {
                                                                                                     dMax = Math.max(dMax, (System.nanoTime() - jNanoTime) / 1000000.0d);
                                                                                                     i6++;
-                                                                                                    r4 = r11;
+//                                                                                                     r4 = r11;
                                                                                                     fArr = fArr2;
                                                                                                     i5 = 2;
 //                                                                                                     r11 = 2;
                                                                                                 } catch (Throwable th11) {
                                                                                                     th = th11;
                                                                                                     arrayList5 = arrayList3;
-                                                                                                    r10 = r11;
+//                                                                                                     r10 = r11;
                                                                                                     message = th.getMessage();
                                                                                                     if (message == null) {
                                                                                                         message = DHsPDwe.f6rOkeW(th.getClass()).f6rOkeW();
@@ -824,7 +824,7 @@ public final class EckHGY {
                                                                                                     }
                                                                                                     lv1Var.rDKpR1(false);
                                                                                                     listLjzdkTaiR = arrayList5;
-                                                                                                    r9 = r10;
+//                                                                                                     r9 = r10;
                                                                                                     while (r0.hasNext()) {
                                                                                                         Set set6 = J2Rhw.f6rOkeW;
                                                                                                         rzajfrk2.getClass();
@@ -834,27 +834,27 @@ public final class EckHGY {
                                                                                                             arrayList8.add(rzajfrk2);
                                                                                                         }
                                                                                                     }
-                                                                                                    r4 = r9;
+//                                                                                                     r4 = r9;
                                                                                                     it3 = it4;
                                                                                                     aRK7g = aRK7g;
                                                                                                     e1xgqsvpp = e1xgqsvpp3;
                                                                                                 }
                                                                                             } catch (Throwable th12) {
                                                                                                 th = th12;
-                                                                                                r11 = r4;
+//                                                                                                 r11 = r4;
                                                                                             }
                                                                                         }
-                                                                                        r10 = r4;
+//                                                                                         r10 = r4;
                                                                                         if (GLES20.glGetError() != 1287 || EGL14.eglGetError() == 12302) {
                                                                                             arrayList5 = arrayList3;
                                                                                             arrayList5.add(new rZajfrK("device.context_lost", "the GL context was lost during the test render", 12, (String) null));
                                                                                         } else if (dMax > 500.0d) {
                                                                                             arrayList5 = arrayList3;
                                                                                             try {
-                                                                                                arrayList5.add(new rZajfrK("device.too_slow", "a 1080・・・920 frame took " + ((int) dMax) + " ms (limit 500 ms)", 12, (String) null));
+                                                                                                arrayList5.add(new rZajfrK("device.too_slow", "a 1080繝ｻ繝ｻ繝ｻ920 frame took " + ((int) dMax) + " ms (limit 500 ms)", 12, (String) null));
                                                                                             } catch (Throwable th13) {
                                                                                                 th = th13;
-                                                                                                r10 = r10;
+//                                                                                                 r10 = r10;
                                                                                                 message = th.getMessage();
                                                                                                 if (message == null) {
                                                                                                     message = DHsPDwe.f6rOkeW(th.getClass()).f6rOkeW();
@@ -881,7 +881,7 @@ public final class EckHGY {
                                                                                         } else {
                                                                                             arrayList5 = arrayList3;
                                                                                             if (dMax > 40.0d) {
-                                                                                                arrayList5.add(new rZajfrK("device.slow", "heavy effect: a 1080・・・920 frame took " + ((int) dMax) + " ms", 12, (String) null));
+                                                                                                arrayList5.add(new rZajfrK("device.slow", "heavy effect: a 1080繝ｻ繝ｻ繝ｻ920 frame took " + ((int) dMax) + " ms", 12, (String) null));
                                                                                             }
                                                                                         }
                                                                                         try {
@@ -929,7 +929,7 @@ public final class EckHGY {
                                                                                             lv1Var.rDKpR1(false);
                                                                                         } catch (Throwable unused10) {
                                                                                         }
-                                                                                        r10 = r4;
+//                                                                                         r10 = r4;
                                                                                         arrayList5 = arrayList3;
                                                                                     }
                                                                                 } catch (Throwable th14) {
@@ -942,11 +942,11 @@ public final class EckHGY {
                                                                                 arrayList5 = arrayList3;
                                                                                 aRK7g = aRK7g;
                                                                                 e1xgqsvpp3 = e1xgqsvpp;
-                                                                                r10 = r4;
+//                                                                                 r10 = r4;
                                                                                 eGLSurfaceYzolvGg = null;
                                                                             }
                                                                             listLjzdkTaiR = arrayList5;
-                                                                            r9 = r10;
+//                                                                             r9 = r10;
                                                                         } catch (Throwable th16) {
                                                                             th = th16;
                                                                             it4 = it3;
@@ -956,7 +956,7 @@ public final class EckHGY {
                                                                                 message3 = DHsPDwe.f6rOkeW(th.getClass()).f6rOkeW();
                                                                             }
                                                                             listLjzdkTaiR = xc1.LjzdkTaiR(new rZajfrK("device.unavailable", H6OWkXZ5h.VqSO4Lt("no GL context for the device check (", message3, ")"), 12, (String) null));
-                                                                            r9 = r4;
+//                                                                             r9 = r4;
                                                                         }
                                                                     } catch (Throwable th17) {
                                                                         th = th17;
@@ -970,7 +970,7 @@ public final class EckHGY {
                                                                             arrayList8.add(rzajfrk2);
                                                                         }
                                                                     }
-                                                                    r4 = r9;
+//                                                                     r4 = r9;
                                                                     it3 = it4;
                                                                     aRK7g = aRK7g;
                                                                     e1xgqsvpp = e1xgqsvpp3;
@@ -1071,7 +1071,7 @@ public final class EckHGY {
             return new ktUO5n5xH(new MMkv7(null, arrayList7, arrayList8, null), isrlw8zyg, (V1flrAY6) null, (lv1) null, isrlw8zyg);
         }
         BwRocq bwRocqUl9uLJUM2 = uQWw0DwbQ.ul9uLJUM(list);
-        r4 = (List) bwRocqUl9uLJUM2.AAWjF6fH;
+//         r4 = (List) bwRocqUl9uLJUM2.AAWjF6fH;
         kD6XDyk.rinpGNjq6((ArrayList) bwRocqUl9uLJUM2.QVd7WzeM, arrayList7);
         kD6XDyk.rinpGNjq6((ArrayList) bwRocqUl9uLJUM2.ETXmI, arrayList8);
         v1flrAY6 = (V1flrAY6) bwRocqUl9uLJUM2.ADIKda;
@@ -1230,7 +1230,7 @@ public final class EckHGY {
         }
         if (arrayList7.isEmpty()) {
             it3 = r4.iterator();
-            r4 = r4;
+//             r4 = r4;
             while (it3.hasNext()) {
                 BoPifn boPifn3 = (BoPifn) it3.next();
                 Set set8 = J2Rhw.f6rOkeW;
@@ -1264,7 +1264,7 @@ public final class EckHGY {
                     arrayList2 = arrayList2;
                     e1xgqsvpp = e1xgqsvpp3;
                     th = th3;
-                    r10 = r4;
+//                     r10 = r4;
                     arrayList5 = arrayList3;
                     message = th.getMessage();
                     if (message == null) {
@@ -1290,7 +1290,7 @@ public final class EckHGY {
                     }
                     lv1Var.rDKpR1(false);
                     listLjzdkTaiR = arrayList5;
-                    r9 = r10;
+//                     r9 = r10;
                     while (r0.hasNext()) {
                         Set set9 = J2Rhw.f6rOkeW;
                         rzajfrk2.getClass();
@@ -1300,7 +1300,7 @@ public final class EckHGY {
                             arrayList8.add(rzajfrk2);
                         }
                     }
-                    r4 = r9;
+//                     r4 = r9;
                     it3 = it4;
                     aRK7g = aRK7g;
                     e1xgqsvpp = e1xgqsvpp3;
@@ -1324,7 +1324,7 @@ public final class EckHGY {
                     }
                     EGL14.eglDestroySurface((EGLDisplay) lv1Var.AAWjF6fH, eGLSurfaceYzolvGg);
                     lv1Var.rDKpR1(false);
-                    r10 = r4;
+//                     r10 = r4;
                     arrayList5 = arrayList3;
                 } else {
                     GLES20.glGenTextures(2, iArr2, 0);
@@ -1354,15 +1354,15 @@ public final class EckHGY {
                         vg0.O6GpiiET(iArr2, arrayList4, obpsH, linkedHashMapHFMOOd6dn, f2);
                         GLES20.glFinish();
                         float[] fArr3 = fArr;
-                        r11 = r4;
+//                         r11 = r4;
                         dMax = Math.max(dMax, (System.nanoTime() - jNanoTime2) / 1000000.0d);
                         i6++;
-                        r4 = r11;
+//                         r4 = r11;
                         fArr = fArr3;
                         i5 = 2;
 //                         r11 = 2;
                     }
-                    r10 = r4;
+//                     r10 = r4;
                     if (GLES20.glGetError() != 1287) {
                         arrayList5 = arrayList3;
                         arrayList5.add(new rZajfrK("device.context_lost", "the GL context was lost during the test render", 12, (String) null));
@@ -1388,7 +1388,7 @@ public final class EckHGY {
                     lv1Var.rDKpR1(false);
                 }
                 listLjzdkTaiR = arrayList5;
-                r9 = r10;
+//                 r9 = r10;
                 while (r0.hasNext()) {
                     Set set10 = J2Rhw.f6rOkeW;
                     rzajfrk2.getClass();
@@ -1398,7 +1398,7 @@ public final class EckHGY {
                         arrayList8.add(rzajfrk2);
                     }
                 }
-                r4 = r9;
+//                 r4 = r9;
                 it3 = it4;
                 aRK7g = aRK7g;
                 e1xgqsvpp = e1xgqsvpp3;

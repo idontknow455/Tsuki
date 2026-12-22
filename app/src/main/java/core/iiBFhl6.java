@@ -801,7 +801,7 @@ public final class iiBFhl6 extends d8JNVniWx {
                                                             size = i31;
                                                         }
                                                     }
-                                                    if (r8tzIvSF != null) {
+//                                                     if (r8tzIvSF != null) {
                                                         z4 = false;
                                                     } else {
                                                         r8tzIvSF = new R8tzIvSF(i21, arrayList3);
@@ -955,7 +955,7 @@ public final class iiBFhl6 extends d8JNVniWx {
                                                                                 objHFMOOd6dn7 = null;
                                                                             }
                                                                             r8tzIvSF2.LyrUgTu = (io5tuv) objHFMOOd6dn7;
-                                                                            if (r8tzIvSF2.AAWjF6fH.contains(r8tzIvSF2)) {
+//                                                                             if (r8tzIvSF2.AAWjF6fH.contains(r8tzIvSF2)) {
                                                                                 this.ul9uLJUM.getSnapshotObserver().f6rOkeW(r8tzIvSF2, this.vnhhF08tq, new Ws0Rd(r8tzIvSF2, 1, this));
                                                                             }
                                                                             i7 = 8;

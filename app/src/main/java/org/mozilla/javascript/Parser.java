@@ -1547,7 +1547,7 @@ public class Parser {
                 elementGet.setElement(astNodeExpr);
                 elementGet.setParens(i2, i);
                 elementGet.setLineno(i3);
-                r3 = elementGet;
+//                 r3 = elementGet;
             } else if (iPeekToken != 90) {
                 if (iPeekToken == 112 || iPeekToken == 147) {
                     int i4 = this.f140ts.lineno;
@@ -1573,7 +1573,7 @@ public class Parser {
                     xmlDotQuery.setOperatorPosition(i5);
                     xmlDotQuery.setRp(i - position);
                     xmlDotQuery.setLineno(i6);
-                    r3 = xmlDotQuery;
+//                     r3 = xmlDotQuery;
                 } else if (iPeekToken == 165) {
                     int i7 = this.currentFlaggedToken;
                     peekUntilNonComment(iPeekToken);

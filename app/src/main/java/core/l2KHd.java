@@ -76,7 +76,7 @@ public final class l2KHd extends AbstractC1040uz {
             hLre3N.wZgCypW("Max items must be less or equals MediaStore.getPickImagesMaxLimit()");
             return null;
         }
-        if (r20.j8bBm6Bc(context) != null) {
+//         if (r20.j8bBm6Bc(context) != null) {
             ResolveInfo resolveInfoJ8bBm6Bc = r20.j8bBm6Bc(context);
             if (resolveInfoJ8bBm6Bc == null) {
                 xd5R7wH.UgSSdblux("Required value was null.");
@@ -89,7 +89,7 @@ public final class l2KHd extends AbstractC1040uz {
             intent2.putExtra("androidx.activity.result.contract.extra.PICK_IMAGES_MAX", i2);
             return intent2;
         }
-        if (r20.JDp16(context) == null) {
+//         if (r20.JDp16(context) == null) {
             Intent intent3 = new Intent("android.intent.action.OPEN_DOCUMENT");
             intent3.setType(r20.Nz1TwXGk(umkzn53g0Var.f6rOkeW));
             intent3.putExtra("android.intent.extra.ALLOW_MULTIPLE", true);

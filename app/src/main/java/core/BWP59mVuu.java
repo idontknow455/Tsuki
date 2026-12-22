@@ -39,10 +39,10 @@ public class BWP59mVuu implements jxv3lNbbN {
 //         ?? r1 = lokSU.yzolvGg;
         cHVQD chvqd = cHVQD.ADIKda;
         try {
-            if (r1 != 0) {
-                if (r1 == 1) {
+//             if (r1 != 0) {
+//                 if (r1 == 1) {
                     fileInputStream = lokSU.AAWjF6fH;
-                    r1 = (BWP59mVuu) lokSU.ADIKda;
+//                     r1 = (BWP59mVuu) lokSU.ADIKda;
                     try {
                         s6jImW7A.rGxYDgGQl(obj);
                         ts0.DeqBrqJkz(fileInputStream, null);
@@ -57,7 +57,7 @@ public class BWP59mVuu implements jxv3lNbbN {
                         }
                     }
                 }
-                if (r1 != 2) {
+//                 if (r1 != 2) {
                     xd5R7wH.UgSSdblux("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
@@ -97,7 +97,7 @@ public class BWP59mVuu implements jxv3lNbbN {
                     }
                     return chvqd;
                 } catch (Throwable th7) {
-                    r1 = bWP59mVuu;
+//                     r1 = bWP59mVuu;
                     fileInputStream = fileInputStream2;
                     th2 = th7;
                     throw th2;

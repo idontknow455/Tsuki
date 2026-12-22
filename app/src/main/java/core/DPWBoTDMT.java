@@ -189,13 +189,13 @@ public final class DPWBoTDMT extends Thread {
                     EGLDisplay eGLDisplay4 = EGL14.EGL_NO_DISPLAY;
                     boolean zEfpUr = kpF3wsvz.efpUr(obj3, eGLDisplay4);
                     eGLDisplay = eGLDisplay4;
-                    r4 = obj2;
-                    r1 = eGLDisplay4;
+//                     r4 = obj2;
+//                     r1 = eGLDisplay4;
                     eyVXRY2 = obj2;
                     if (!zEfpUr) {
                         EGL14.eglReleaseThread();
                         EGL14.eglTerminate((EGLDisplay) eyVXRY.ADIKda);
-                        r1 = eGLDisplay;
+//                         r1 = eGLDisplay;
                         eyVXRY2 = r4;
                         eyVXRY3 = r5;
                     }
@@ -231,15 +231,15 @@ public final class DPWBoTDMT extends Thread {
                         EGLDisplay eGLDisplay6 = EGL14.EGL_NO_DISPLAY;
                         boolean zEfpUr2 = kpF3wsvz.efpUr(obj6, eGLDisplay6);
                         eGLDisplay = eGLDisplay6;
-                        r4 = obj5;
-                        r5 = eyVXRY3;
-                        r1 = eGLDisplay6;
+//                         r4 = obj5;
+//                         r5 = eyVXRY3;
+//                         r1 = eGLDisplay6;
                         eyVXRY2 = obj5;
                         eyVXRY3 = eyVXRY3;
                         if (!zEfpUr2) {
                             EGL14.eglReleaseThread();
                             EGL14.eglTerminate((EGLDisplay) eyVXRY.ADIKda);
-                            r1 = eGLDisplay;
+//                             r1 = eGLDisplay;
                             eyVXRY2 = r4;
                             eyVXRY3 = r5;
                         }
@@ -297,8 +297,8 @@ public final class DPWBoTDMT extends Thread {
                                         EGLDisplay eGLDisplay8 = EGL14.EGL_NO_DISPLAY;
                                         boolean zEfpUr3 = kpF3wsvz.efpUr(obj8, eGLDisplay8);
                                         eGLDisplay = eGLDisplay8;
-                                        r5 = eyVXRY3;
-                                        r1 = eGLDisplay8;
+//                                         r5 = eyVXRY3;
+//                                         r1 = eGLDisplay8;
                                         eyVXRY3 = eyVXRY3;
                                         if (!zEfpUr3) {
                                             break;
@@ -419,8 +419,8 @@ public final class DPWBoTDMT extends Thread {
                                     EGLDisplay eGLDisplay11 = EGL14.EGL_NO_DISPLAY;
                                     boolean zEfpUr4 = kpF3wsvz.efpUr(obj12, eGLDisplay11);
                                     eGLDisplay = eGLDisplay11;
-                                    r4 = obj11;
-                                    r1 = eGLDisplay11;
+//                                     r4 = obj11;
+//                                     r1 = eGLDisplay11;
                                     eyVXRY2 = obj11;
                                     if (!zEfpUr4) {
                                         break;
@@ -477,7 +477,7 @@ public final class DPWBoTDMT extends Thread {
                                 EGLDisplay eGLDisplay14 = EGL14.EGL_NO_DISPLAY;
                                 boolean zEfpUr5 = kpF3wsvz.efpUr(obj16, eGLDisplay14);
                                 eGLDisplay = eGLDisplay14;
-                                r4 = obj15;
+//                                 r4 = obj15;
                                 if (zEfpUr5) {
                                     return;
                                 }
@@ -485,7 +485,7 @@ public final class DPWBoTDMT extends Thread {
                         }
                         EGL14.eglReleaseThread();
                         EGL14.eglTerminate((EGLDisplay) eyVXRY.ADIKda);
-                        r1 = eGLDisplay;
+//                         r1 = eGLDisplay;
                         eyVXRY2 = r4;
                         eyVXRY3 = r5;
                     }

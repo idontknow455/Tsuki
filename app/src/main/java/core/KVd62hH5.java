@@ -99,7 +99,7 @@ public final class KVd62hH5 implements j3Y7HY {
                 } else {
                     r7zjn = null;
                 }
-                if (r7zjn != null) {
+//                 if (r7zjn != null) {
                     num = new Integer(r7zjn.f6rOkeW);
                 } else {
                     num = null;

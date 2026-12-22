@@ -38,8 +38,8 @@ public final class kpo2EdRwR implements udNi3OR {
     @Override // core.udNi3OR
     public final uOT3x3828 efpUr(long j) {
         int i = this.ADIKda;
-        Enum r1 = this.QVd7WzeM;
-        Enum r2 = this.ETXmI;
+//         Enum r1 = this.QVd7WzeM;
+//         Enum r2 = this.ETXmI;
         udNi3OR udni3or = this.AAWjF6fH;
         switch (i) {
             case 0:

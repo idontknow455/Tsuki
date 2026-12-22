@@ -674,10 +674,10 @@ public final class lv1 implements zrkgli9, hykPaUvU, aeJj2uU {
                                 Handler handler = new Handler(Looper.getMainLooper());
                                 gSRIzyH7 gsrizyh7 = new gSRIzyH7((Object) gvdxcga4, 23, typefaceLyrUgTu);
                                 handler.post(gsrizyh7);
-                                r14 = gsrizyh7;
+//                                 r14 = gsrizyh7;
                             } else {
                                 gvdxcga4.f6rOkeW(-3);
-                                r14 = gvdxcga4;
+//                                 r14 = gvdxcga4;
                             }
                             typefaceF6rOkeW = typefaceLyrUgTu;
                             gvdxcga4 = r14;
@@ -688,7 +688,7 @@ public final class lv1 implements zrkgli9, hykPaUvU, aeJj2uU {
                         return typefaceF6rOkeW;
                     }
                 } catch (IOException | XmlPullParserException unused2) {
-                    r9 = gvdxcga4;
+//                     r9 = gvdxcga4;
                 }
             }
         }

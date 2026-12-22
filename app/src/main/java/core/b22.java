@@ -685,7 +685,7 @@ public abstract class b22 {
                     v9PYFr2V.rGxYDgGQl(iHashCode, a9wpCYS2, iHashCode, b4nhmkOZi);
                 }
                 s6jImW7A.qLct9R1Ik(a9wpCYS2, aeKBw8qF.ul9uLJUM, xxxbs8HnbcH);
-                SOH0xex.whjgU("窶｢", null, XcKdE5p6S.LjzdkTaiR, swMCD5Wa.kYyJL6z(13), null, null, null, 0L, null, swMCD5Wa.kYyJL6z(19), 0, false, 0, 0, null, null, a9wpCYS, 24966, 48, 260074);
+                SOH0xex.whjgU("遯ｶ・｢", null, XcKdE5p6S.LjzdkTaiR, swMCD5Wa.kYyJL6z(13), null, null, null, 0L, null, swMCD5Wa.kYyJL6z(19), 0, false, 0, 0, null, null, a9wpCYS, 24966, 48, 260074);
                 a9wpCYS2 = a9wpCYS;
                 RG1xsfDXV.l844Z(a9wpCYS2, K1RHrz.rj2oTU(ag92vGOx1, 8.0f));
                 whjgU(((KfXd1l) wsfoeow).f6rOkeW, null, 0L, a9wpCYS2, 0, 6);
@@ -1873,8 +1873,8 @@ public abstract class b22 {
             dqe5KkZ dqe5kkz = (dqe5KkZ) bR5hKZl9;
             float f7 = dqe5kkz.l844Z;
 //             ?? r10 = obj2 instanceof dqe5KkZ ? (dqe5KkZ) obj2 : i3PlEqzb5;
-            if (r10 == 0) {
-                r10 = dqe5kkz;
+//             if (r10 == 0) {
+//                 r10 = dqe5kkz;
             }
             float f8 = r10.l844Z;
             float f9 = r10.UgSSdblux;
@@ -1885,21 +1885,21 @@ public abstract class b22 {
                 isrlw8zyg = isrlw8zyg2;
                 f9 = f9;
                 z = true;
-                r4 = r10;
+//                 r4 = r10;
             } else {
                 float f10 = f8 / 2.0f;
                 float f11 = f9 / 2.0f;
                 float fMin = Math.min(f8, f9);
                 if (f8 == f8 && f9 == f9) {
                     f8 = f8;
-                    r12 = r10;
-                    r3 = r10;
+//                     r12 = r10;
+//                     r3 = r10;
                 } else {
 //                     ?? r27 = r10;
                     dqe5KkZ dqe5kkzF6rOkeW = dqe5KkZ.f6rOkeW(r27, null, 0L, 0L, 0.0f, f8, f9, 0.0f, 0, 0.0f, 0.0f, 0.0f, null, null, 8143);
-                    r12 = r27;
+//                     r12 = r27;
                     f8 = f8;
-                    r3 = dqe5kkzF6rOkeW;
+//                     r3 = dqe5kkzF6rOkeW;
                 }
                 boolean z7 = false;
                 List listUl9uLJUM = MmrCFq.ul9uLJUM(ytoynaxi);
@@ -1922,7 +1922,7 @@ public abstract class b22 {
                     case 1:
 //                         ?? r11 = r12;
                         f8 = f8;
-                        r6 = r11;
+//                         r6 = r11;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         z = true;
@@ -1931,22 +1931,22 @@ public abstract class b22 {
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
                                 try {
-                                    r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                     r2 = (HpA4EkJv) rr7sv.invoke(r5);
                                 } catch (Throwable unused) {
-                                    r2 = i3PlEqzb5;
+//                                     r2 = i3PlEqzb5;
                                 }
-                                if (r2 != 0 && !r2.f6rOkeW.isEmpty()) {
+//                                 if (r2 != 0 && !r2.f6rOkeW.isEmpty()) {
                                     hpA4EkJv = r2;
                                 }
                                 break;
@@ -1969,9 +1969,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f12 = dqe5kkz.l844Z;
@@ -1999,7 +1999,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2013,7 +2013,7 @@ public abstract class b22 {
                     case 3:
 //                         ?? r13 = r12;
                         f8 = f8;
-                        r6 = r13;
+//                         r6 = r13;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         z = true;
@@ -2026,18 +2026,18 @@ public abstract class b22 {
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2062,9 +2062,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f15 = dqe5kkz.l844Z;
@@ -2092,7 +2092,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2105,7 +2105,7 @@ public abstract class b22 {
                     case 4:
 //                         ?? r14 = r12;
                         f8 = f8;
-                        r6 = r14;
+//                         r6 = r14;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         z = true;
@@ -2113,18 +2113,18 @@ public abstract class b22 {
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2149,9 +2149,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f17 = dqe5kkz.l844Z;
@@ -2179,7 +2179,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2192,7 +2192,7 @@ public abstract class b22 {
                     case 5:
 //                         ?? r15 = r12;
                         f8 = f8;
-                        r6 = r15;
+//                         r6 = r15;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         z = true;
@@ -2200,18 +2200,18 @@ public abstract class b22 {
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2236,9 +2236,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f19 = dqe5kkz.l844Z;
@@ -2266,7 +2266,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2279,28 +2279,28 @@ public abstract class b22 {
                     case 6:
 //                         ?? r16 = r12;
                         f8 = f8;
-                        r7 = r16;
+//                         r7 = r16;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         float fUl9uLJUM2 = (BfODZc.ul9uLJUM(linkedHashMap, r3, TjRrM3.TIP) / 100.0f) * f9;
                         BfODZc.HFMOOd6dn(xCDBAfzn, f10, 0.0f, f8, fUl9uLJUM2, f10, f9, 0.0f, fUl9uLJUM2);
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2325,9 +2325,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f111 = dqe5kkz.l844Z;
@@ -2355,7 +2355,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2368,7 +2368,7 @@ public abstract class b22 {
                     case 7:
 //                         ?? r18 = r12;
                         f8 = f8;
-                        r7 = r18;
+//                         r7 = r18;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         int iNz1TwXGk = p54LN8d.Nz1TwXGk((int) BfODZc.ul9uLJUM(linkedHashMap, r3, TjRrM3.POINTS), 3, 64);
@@ -2384,22 +2384,22 @@ public abstract class b22 {
                         }
                         xCDBAfzn.whjgU();
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2424,9 +2424,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f113 = dqe5kkz.l844Z;
@@ -2454,7 +2454,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2467,7 +2467,7 @@ public abstract class b22 {
                     case 8:
 //                         ?? r19 = r12;
                         f8 = f8;
-                        r7 = r19;
+//                         r7 = r19;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         float f20 = f10;
@@ -2491,22 +2491,22 @@ public abstract class b22 {
                         }
                         xCDBAfzn.whjgU();
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2531,9 +2531,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f115 = dqe5kkz.l844Z;
@@ -2561,7 +2561,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2574,28 +2574,28 @@ public abstract class b22 {
                     case 9:
 //                         ?? r20 = r12;
                         f8 = f8;
-                        r7 = r20;
+//                         r7 = r20;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         float f23 = f8 * fJ8bBm6Bc * 0.5f;
                         BfODZc.HFMOOd6dn(xCDBAfzn, f23, 0.0f, f8 - f23, 0.0f, f8, f9, 0.0f, f9);
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2620,9 +2620,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f117 = dqe5kkz.l844Z;
@@ -2650,7 +2650,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2663,28 +2663,28 @@ public abstract class b22 {
                     case 10:
 //                         ?? r21 = r12;
                         f8 = f8;
-                        r7 = r21;
+//                         r7 = r21;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         float f24 = f8 * fJ8bBm6Bc * 0.5f;
                         BfODZc.HFMOOd6dn(xCDBAfzn, f24, 0.0f, f8, 0.0f, f8 - f24, f9, 0.0f, f9);
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2709,9 +2709,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f119 = dqe5kkz.l844Z;
@@ -2739,7 +2739,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2752,7 +2752,7 @@ public abstract class b22 {
                     case 11:
 //                         ?? r22 = r12;
                         f8 = f8;
-                        r7 = r22;
+//                         r7 = r22;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         float f25 = (1.0f - fJ8bBm6Bc) / 2.0f;
@@ -2763,22 +2763,22 @@ public abstract class b22 {
                         float f30 = f9 * f27;
                         BfODZc.HFMOOd6dn(xCDBAfzn, f26, 0.0f, f28, 0.0f, f28, f29, f8, f29, f8, f30, f28, f30, f28, f9, f26, f9, f26, f30, 0.0f, f30, 0.0f, f29, f26, f29);
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2803,9 +2803,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f1111 = dqe5kkz.l844Z;
@@ -2833,7 +2833,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2846,7 +2846,7 @@ public abstract class b22 {
                     case 12:
 //                         ?? r23 = r12;
                         f8 = f8;
-                        r7 = r23;
+//                         r7 = r23;
                         xCDBAfzn = xCDBAfzn2;
                         f9 = f9;
                         float fJ8bBm6Bc2 = f8 - p54LN8d.j8bBm6Bc((BfODZc.ul9uLJUM(linkedHashMap, r3, TjRrM3.HEAD) / 100.0f) * f8, 1.0f > f8 ? f8 : 1.0f, f8);
@@ -2855,22 +2855,22 @@ public abstract class b22 {
                         float f32 = fJ8bBm6Bc3 + f11;
                         BfODZc.HFMOOd6dn(xCDBAfzn, 0.0f, f31, fJ8bBm6Bc2, f31, fJ8bBm6Bc2, 0.0f, f8, f11, fJ8bBm6Bc2, f9, fJ8bBm6Bc2, f32, 0.0f, f32);
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2895,9 +2895,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f1113 = dqe5kkz.l844Z;
@@ -2925,7 +2925,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -2947,29 +2947,29 @@ public abstract class b22 {
                         f9 = f9;
                         float f38 = f8;
                         float f39 = f8;
-                        r7 = r12;
+//                         r7 = r12;
                         xCDBAfzn2.ezDzCv6(f10, f37, f39, f36, f38, f35);
                         f8 = f39;
                         xCDBAfzn2.ezDzCv6(f8, 0.0f, f10 + f34, 0.0f, f10, f33);
                         xCDBAfzn = xCDBAfzn2;
                         xCDBAfzn.whjgU();
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -2994,9 +2994,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f1115 = dqe5kkz.l844Z;
@@ -3024,7 +3024,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -3036,7 +3036,7 @@ public abstract class b22 {
                         break;
                     case 14:
                         xCDBAfzn = xCDBAfzn2;
-                        r62 = r12;
+//                         r62 = r12;
                         float fUl9uLJUM3 = (BfODZc.ul9uLJUM(linkedHashMap, r3, TjRrM3.THICKNESS) / 100.0f) * fMin;
                         float f40 = (fMin / 2.0f) - 0.5f;
                         float f41 = f40 < 0.0f ? 0.0f : f40;
@@ -3047,21 +3047,21 @@ public abstract class b22 {
                         xCDBAfzn.HFMOOd6dn(0.0f, 0.0f, f8, f9);
                         xCDBAfzn.HFMOOd6dn(fUl9uLJUM3, fUl9uLJUM3, f8 - fUl9uLJUM3, f9 - fUl9uLJUM3);
                         etfoia = etfoia2;
-                        r8 = r62;
+//                         r8 = r62;
                         z4 = true;
                         z = true;
-                        r9 = r8;
+//                         r9 = r8;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -3086,9 +3086,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f1117 = dqe5kkz.l844Z;
@@ -3116,7 +3116,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -3133,33 +3133,33 @@ public abstract class b22 {
                         float fUl9uLJUM5 = BfODZc.ul9uLJUM(linkedHashMap, r3, tjRrM3) - 90.0f;
                         if (fUl9uLJUM4 >= 359.9f) {
                             xCDBAfzn.HFMOOd6dn(0.0f, 0.0f, f8, f9);
-                            r63 = r64;
+//                             r63 = r64;
                         } else {
                             xCDBAfzn.UgSSdblux(f10, f11);
                             xCDBAfzn.f6rOkeW(f10, f11, f10, f11, (((double) fUl9uLJUM5) * 3.141592653589793d) / 180.0d, (((double) fUl9uLJUM4) * 3.141592653589793d) / 180.0d, false);
                             xCDBAfzn.whjgU();
-                            r63 = r64;
+//                             r63 = r64;
                         }
                         f8 = f8;
                         f9 = f9;
-                        r7 = r63;
+//                         r7 = r63;
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -3184,9 +3184,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f1119 = dqe5kkz.l844Z;
@@ -3214,7 +3214,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -3241,7 +3241,7 @@ public abstract class b22 {
                             etfoia2 = etFoia.EVEN_ODD;
                             xCDBAfzn.HFMOOd6dn(0.0f, 0.0f, f8, f9);
                             xCDBAfzn.HFMOOd6dn(fUl9uLJUM6, fUl9uLJUM6, f8 - fUl9uLJUM6, f9 - fUl9uLJUM6);
-                            r62 = r65;
+//                             r62 = r65;
                         } else {
                             double d3 = (((double) fUl9uLJUM8) * 3.141592653589793d) / 180.0d;
                             double d4 = (((double) fUl9uLJUM7) * 3.141592653589793d) / 180.0d;
@@ -3249,24 +3249,24 @@ public abstract class b22 {
                             xCDBAfzn.f6rOkeW(f10, f11, f10 - fUl9uLJUM6, f11 - fUl9uLJUM6, d3 + d4, -d4, false);
                             xCDBAfzn = xCDBAfzn;
                             xCDBAfzn.whjgU();
-                            r62 = r65;
+//                             r62 = r65;
                         }
                         etfoia = etfoia2;
-                        r8 = r62;
+//                         r8 = r62;
                         z4 = true;
                         z = true;
-                        r9 = r8;
+//                         r9 = r8;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -3291,9 +3291,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f11111 = dqe5kkz.l844Z;
@@ -3321,7 +3321,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -3374,29 +3374,29 @@ public abstract class b22 {
                         float f49 = f43;
                         xCDBAfzn.whjgU();
                         float fUl9uLJUM9 = (BfODZc.ul9uLJUM(linkedHashMap, r3, TjRrM3.HUB) / 100.0f) * fJ8bBm6Bc4;
-                        r62 = r66;
+//                         r62 = r66;
                         if (fUl9uLJUM9 > 0.01f) {
                             float f50 = f49 * fUl9uLJUM9;
                             float f51 = f48 * fUl9uLJUM9;
                             xCDBAfzn.HFMOOd6dn(f49 - f50, f48 - f51, f50 + f49, f48 + f51);
-                            r62 = r66;
+//                             r62 = r66;
                         }
                         etfoia = etfoia2;
-                        r8 = r62;
+//                         r8 = r62;
                         z4 = true;
                         z = true;
-                        r9 = r8;
+//                         r9 = r8;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -3421,9 +3421,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f11113 = dqe5kkz.l844Z;
@@ -3451,7 +3451,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -3463,7 +3463,7 @@ public abstract class b22 {
                         break;
                     case 18:
                         xCDBAfzn = xCDBAfzn2;
-                        r63 = r12;
+//                         r63 = r12;
                         int iNz1TwXGk4 = p54LN8d.Nz1TwXGk((int) BfODZc.ul9uLJUM(linkedHashMap, r3, TjRrM3.POINTS), 3, 32);
                         double d13 = 6.283185307179586d / ((double) iNz1TwXGk4);
                         float fJ8bBm6Bc5 = p54LN8d.j8bBm6Bc(fJ8bBm6Bc, 0.05f, 0.9f);
@@ -3501,24 +3501,24 @@ public abstract class b22 {
                         xCDBAfzn.whjgU();
                         f8 = f8;
                         f9 = f9;
-                        r7 = r63;
+//                         r7 = r63;
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -3543,9 +3543,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f11115 = dqe5kkz.l844Z;
@@ -3573,7 +3573,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -3585,7 +3585,7 @@ public abstract class b22 {
                         break;
                     case 19:
                         xCDBAfzn = xCDBAfzn2;
-                        r63 = r12;
+//                         r63 = r12;
                         int iNz1TwXGk5 = p54LN8d.Nz1TwXGk((int) BfODZc.ul9uLJUM(linkedHashMap, r3, TjRrM3.POINTS), 3, 48);
                         double d21 = 6.283185307179586d / ((double) iNz1TwXGk5);
                         double d22 = d21 / 2.0d;
@@ -3616,24 +3616,24 @@ public abstract class b22 {
                         xCDBAfzn.whjgU();
                         f8 = f8;
                         f9 = f9;
-                        r7 = r63;
+//                         r7 = r63;
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -3658,9 +3658,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f11117 = dqe5kkz.l844Z;
@@ -3688,7 +3688,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -3751,20 +3751,20 @@ public abstract class b22 {
                         }
                         z4 = z5;
                         etfoia = etfoia2;
-                        r8 = r67;
+//                         r8 = r67;
                         z = true;
-                        r9 = r8;
+//                         r9 = r8;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -3789,9 +3789,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f11119 = dqe5kkz.l844Z;
@@ -3819,7 +3819,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -3831,7 +3831,7 @@ public abstract class b22 {
                         break;
                     case 21:
                         xCDBAfzn = xCDBAfzn2;
-                        r63 = r12;
+//                         r63 = r12;
                         float fUl9uLJUM11 = ((BfODZc.ul9uLJUM(linkedHashMap, r3, TjRrM3.TIP) / 100.0f) - 0.5f) * 0.8f;
                         float[] fArr = {0.55f, 0.0f, 0.16f, 0.56f, 0.44f, 0.56f, 0.34f, 1.0f, 0.86f, 0.42f, 0.56f, 0.42f, 0.8f, 0.0f};
                         float f70 = fArr[0];
@@ -3847,24 +3847,24 @@ public abstract class b22 {
                         xCDBAfzn.whjgU();
                         f8 = f8;
                         f9 = f9;
-                        r7 = r63;
+//                         r7 = r63;
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -3889,9 +3889,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f111111 = dqe5kkz.l844Z;
@@ -3919,7 +3919,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -3949,7 +3949,7 @@ public abstract class b22 {
                         float f79 = f11 + f77;
                         if (fUl9uLJUM12 < 0.001f) {
                             BfODZc.HFMOOd6dn(xCDBAfzn, 0.0f, f78, f8, f78, f8, f79, 0.0f, f79);
-                            r63 = r68;
+//                             r63 = r68;
                         } else {
                             float f80 = f8 / (f75 * 2.0f);
                             int i26 = iNz1TwXGk6 * 2;
@@ -4028,28 +4028,28 @@ public abstract class b22 {
                                 }
                             }
                             xCDBAfzn.whjgU();
-                            r63 = r68;
+//                             r63 = r68;
                         }
                         f8 = f8;
                         f9 = f9;
-                        r7 = r63;
+//                         r7 = r63;
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -4074,9 +4074,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f111113 = dqe5kkz.l844Z;
@@ -4104,7 +4104,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -4155,10 +4155,10 @@ public abstract class b22 {
                             fArr4 = fArr6;
                             fArr3 = fArr7;
                             fJ8bBm6Bc9 = fJ8bBm6Bc9;
-                            r110 = r69;
+//                             r110 = r69;
                         }
                         float[] fArr8 = fArr3;
-                        r63 = r110;
+//                         r63 = r110;
                         float[] fArr9 = fArr4;
                         xCDBAfzn2.UgSSdblux(fArr2[0], fArr8[0]);
                         int i36 = 0;
@@ -4177,24 +4177,24 @@ public abstract class b22 {
                         xCDBAfzn.whjgU();
                         f8 = f8;
                         f9 = f9;
-                        r7 = r63;
+//                         r7 = r63;
                         z = true;
-                        r6 = r7;
+//                         r6 = r7;
                         z7 = false;
                         z4 = z;
                         etfoia = etfoia2;
-                        r9 = r6;
+//                         r9 = r6;
                         xCDBAfzn.ul9uLJUM(z7);
                         listChGta = BVWVeKmIb.ChGta(xCDBAfzn.f6rOkeW);
-                        r4 = r9;
+//                         r4 = r9;
                         if (listChGta.isEmpty()) {
-                            r5 = r9;
+//                             r5 = r9;
                             hpA4EkJv = new HpA4EkJv(listChGta, etfoia, z4, 8);
                         }
                         if (hpA4EkJv != 0) {
                             if (!hpA4EkJv.ezDzCv6) {
-                                r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                                if (r2 != 0) {
+//                                 r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                                 if (r2 != 0) {
                                     hpA4EkJv = r2;
                                 }
                             }
@@ -4219,9 +4219,9 @@ public abstract class b22 {
                                 f3 = f3 >= 2.0f ? f3 : 2.0f;
                             }
                             if (z2) {
-                                r17 = i3PlEqzb5;
+//                                 r17 = i3PlEqzb5;
                             } else {
-                                r17 = dqe5kkz.yzolvGg;
+//                                 r17 = dqe5kkz.yzolvGg;
                             }
                             z3 = z2;
                             float f111115 = dqe5kkz.l844Z;
@@ -4249,7 +4249,7 @@ public abstract class b22 {
                                     arrayList2.add(obj);
                                 }
                             }
-                            if (r17 == 0) {
+//                             if (r17 == 0) {
                                 iterable = m89cWBg3t.f6rOkeW;
                             } else {
                                 iterable = isrlw8zyg;
@@ -4265,11 +4265,11 @@ public abstract class b22 {
                 }
             }
             hpA4EkJv = i3PlEqzb5;
-            r5 = r4;
+//             r5 = r4;
             if (hpA4EkJv != 0) {
                 if (!hpA4EkJv.ezDzCv6) {
-                    r2 = (HpA4EkJv) rr7sv.invoke(r5);
-                    if (r2 != 0) {
+//                     r2 = (HpA4EkJv) rr7sv.invoke(r5);
+//                     if (r2 != 0) {
                         hpA4EkJv = r2;
                     }
                 }
@@ -4294,9 +4294,9 @@ public abstract class b22 {
                     f3 = f3 >= 2.0f ? f3 : 2.0f;
                 }
                 if (z2) {
-                    r17 = i3PlEqzb5;
+//                     r17 = i3PlEqzb5;
                 } else {
-                    r17 = dqe5kkz.yzolvGg;
+//                     r17 = dqe5kkz.yzolvGg;
                 }
                 z3 = z2;
                 float f111117 = dqe5kkz.l844Z;
@@ -4324,7 +4324,7 @@ public abstract class b22 {
                         arrayList2.add(obj);
                     }
                 }
-                if (r17 == 0) {
+//                 if (r17 == 0) {
                     iterable = m89cWBg3t.f6rOkeW;
                 } else {
                     iterable = isrlw8zyg;

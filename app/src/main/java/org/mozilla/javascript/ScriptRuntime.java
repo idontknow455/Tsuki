@@ -1574,17 +1574,17 @@ public class ScriptRuntime {
 //     */
     public static long indexFromString(java.lang.String r12) {
 //         /*
-            int r0 = r12.length()
+//             int r0 = r12.length()
 //             r1 = -1
 //             if (r0 <= 0) goto L68
 //             r3 = 0
-            char r4 = r12.charAt(r3)
+//             char r4 = r12.charAt(r3)
 //             r5 = 45
 //             r6 = 48
 //             r7 = 1
 //             if (r4 != r5) goto L20
 //             if (r0 <= r7) goto L20
-            char r4 = r12.charAt(r7)
+//             char r4 = r12.charAt(r7)
 //             if (r4 != r6) goto L1d
 //             return r1
 //         L1d:
@@ -1596,7 +1596,7 @@ public class ScriptRuntime {
 //             r5 = r3
 //             goto L1e
 //         L22:
-            int r4 = r4 + (-48)
+//             int r4 = r4 + (-48)
 //             if (r4 < 0) goto L68
 //             r9 = 9
 //             if (r4 > r9) goto L68
@@ -1607,18 +1607,18 @@ public class ScriptRuntime {
 //             r10 = 10
 //         L31:
 //             if (r0 > r10) goto L68
-            int r10 = -r4
-            int r8 = r8 + r7
+//             int r10 = -r4
+//             int r8 = r8 + r7
 //             if (r10 == 0) goto L4b
 //         L37:
 //             if (r8 == r0) goto L4b
-            char r4 = r12.charAt(r8)
-            int r4 = r4 - r6
+//             char r4 = r12.charAt(r8)
+//             int r4 = r4 - r6
 //             if (r4 < 0) goto L4b
 //             if (r4 > r9) goto L4b
-            int r3 = r10 * 10
-            int r3 = r3 - r4
-            int r8 = r8 + 1
+//             int r3 = r10 * 10
+//             int r3 = r3 - r4
+//             int r8 = r8 + 1
 //             r11 = r10
 //             r10 = r3
 //             r3 = r11
@@ -1639,11 +1639,11 @@ public class ScriptRuntime {
 //             if (r5 == 0) goto L5f
 //             goto L60
 //         L5f:
-            int r10 = -r10
+//             int r10 = -r10
 //         L60:
-            long r0 = (long) r10
+//             long r0 = (long) r10
 //             r2 = 4294967295(0xffffffff, double:2.1219957905E-314)
-            long r0 = r0 & r2
+//             long r0 = r0 & r2
 //             return r0
 //         L68:
 //             return r1

@@ -461,7 +461,7 @@ public final class yw1 implements Handler.Callback, u52, KO7sLjJW {
                 boolean z2 = !this.vnhhF08tq.ezDzCv6;
                 dy1 dy1Var3 = this.nxY6Wnl;
                 this.nxY6Wnl = w1oFEcp8(dy1Var3.whjgU, j4, dy1Var3.ezDzCv6, j4, z2, 6);
-                r11 = z;
+//                 r11 = z;
             } else {
                 dy1 dy1Var4 = this.nxY6Wnl;
                 long jElapsedRealtime = SystemClock.elapsedRealtime();
@@ -469,7 +469,7 @@ public final class yw1 implements Handler.Callback, u52, KO7sLjJW {
                 dy1Var4.rj2oTU = j4;
                 dy1Var4.rGxYDgGQl = jElapsedRealtime;
                 dy1Var4.O6GpiiET++;
-                r11 = z;
+//                 r11 = z;
             }
         }
         this.nxY6Wnl.VqSO4Lt = kx1Var.QVd7WzeM.ul9uLJUM();
@@ -2089,9 +2089,9 @@ public final class yw1 implements Handler.Callback, u52, KO7sLjJW {
             } catch (Throwable th2) {
                 th = th2;
                 i13 = i7;
-                r16 = abstractC0436g11;
+//                 r16 = abstractC0436g11;
                 w52Var4 = w52Var3;
-                r15 = r16;
+//                 r15 = r16;
                 dy1 dy1Var2 = this.nxY6Wnl;
                 AbstractC0436g8 abstractC0436g15 = dy1Var2.f6rOkeW;
                 w52 w52Var10 = dy1Var2.whjgU;
@@ -2173,7 +2173,7 @@ public final class yw1 implements Handler.Callback, u52, KO7sLjJW {
                             int i17 = i7;
                             z15 = z15;
                             i13 = i17;
-                            r15 = abstractC0436g16;
+//                             r15 = abstractC0436g16;
                             dy1 dy1Var3 = this.nxY6Wnl;
                             AbstractC0436g8 abstractC0436g17 = dy1Var3.f6rOkeW;
                             w52 w52Var11 = dy1Var3.whjgU;
@@ -2265,11 +2265,11 @@ public final class yw1 implements Handler.Callback, u52, KO7sLjJW {
                     }
                 } catch (Throwable th5) {
                     th = th5;
-                    r7 = abstractC0436g19;
+//                     r7 = abstractC0436g19;
                     i13 = i7;
-                    r16 = r7;
+//                     r16 = r7;
                     w52Var4 = w52Var3;
-                    r15 = r16;
+//                     r15 = r16;
                     dy1 dy1Var5 = this.nxY6Wnl;
                     AbstractC0436g8 abstractC0436g110 = dy1Var5.f6rOkeW;
                     w52 w52Var13 = dy1Var5.whjgU;
@@ -2311,7 +2311,7 @@ public final class yw1 implements Handler.Callback, u52, KO7sLjJW {
                 }
             } catch (Throwable th6) {
                 th = th6;
-                r7 = abstractC0436g11;
+//                 r7 = abstractC0436g11;
             }
             w52Var4 = w52Var3;
             dy1 dy1Var6 = this.nxY6Wnl;
@@ -4228,7 +4228,7 @@ public final class yw1 implements Handler.Callback, u52, KO7sLjJW {
             z2 = true;
             while (true) {
                 my1VarArr2 = this.ADIKda;
-                if (r7 >= 2) {
+//                 if (r7 >= 2) {
                     break;
                 }
                 my1 my1Var13 = my1VarArr2[r7];

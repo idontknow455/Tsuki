@@ -213,12 +213,12 @@ public abstract class rFNUJbAal {
                 }
                 i2 = i3;
                 i = 0;
-                r9 = xdn4fnikm5;
+//                 r9 = xdn4fnikm5;
             }
             z2 = zBooleanValue;
-            if (r9 != 0) {
+//             if (r9 != 0) {
                 y1wh2 = new L1iBhssN(r9);
-                r20 = th;
+//                 r20 = th;
             } else {
                 GXIrryl0 gXIrryl0F6rOkeW = qhb1ilmgt.f6rOkeW(qhb1ilmgt.l844Z(jWhjgU));
                 if (gXIrryl0F6rOkeW != null) {
@@ -226,12 +226,12 @@ public abstract class rFNUJbAal {
                     izwHodxG izwhodxgVm8bbaTX = mkhcLAB.vm8bbaTX(list2, Float.intBitsToFloat((int) (j >> 32)), Float.intBitsToFloat((int) (j & 4294967295L)));
                     if (izwhodxgVm8bbaTX == null) {
                         y1wh2 = th;
-                        r20 = th;
+//                         r20 = th;
                     } else if (z2) {
                         izwHodxG izwhodxgA05T2PMh = mkhcLAB.A05T2PMh(izwhodxgVm8bbaTX.f6rOkeW, list2, izwhodxgVm8bbaTX.whjgU);
                         if (GXIrryl0.l844Z(GXIrryl0.HFMOOd6dn(qhb1ilmgt.ul9uLJUM(izwhodxgA05T2PMh.l844Z, izwhodxgA05T2PMh.UgSSdblux), jWhjgU)) <= 4.0f * f3) {
                             y1wh2 = new y1WH2(izwhodxgA05T2PMh, true);
-                            r20 = th;
+//                             r20 = th;
                         } else {
                             f2 = izwhodxgVm8bbaTX.ul9uLJUM;
                             fL844Z = GXIrryl0.l844Z(GXIrryl0.HFMOOd6dn(qhb1ilmgt.ul9uLJUM(1.0f, 0.0f), qhb1ilmgt.ul9uLJUM(0.0f, 0.0f)));
@@ -240,10 +240,10 @@ public abstract class rFNUJbAal {
                             }
                             if (fL844Z * f2 <= f3 * 3.0f) {
                                 y1wh2 = new y1WH2(izwhodxgVm8bbaTX, false);
-                                r20 = th;
+//                                 r20 = th;
                             } else {
                                 y1wh2 = th;
-                                r20 = th;
+//                                 r20 = th;
                             }
                         }
                     } else {
@@ -254,15 +254,15 @@ public abstract class rFNUJbAal {
                         }
                         if (fL844Z * f2 <= f3 * 3.0f) {
                             y1wh2 = new y1WH2(izwhodxgVm8bbaTX, false);
-                            r20 = th;
+//                             r20 = th;
                         } else {
                             y1wh2 = th;
-                            r20 = th;
+//                             r20 = th;
                         }
                     }
                 } else {
                     y1wh2 = th;
-                    r20 = th;
+//                     r20 = th;
                 }
             }
             if (y1wh2 != null) {
@@ -1151,7 +1151,7 @@ public abstract class rFNUJbAal {
 //                         	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:414)
 //                         	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:402)
 //                         	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:352)
-                        Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r3v0 ??
+//                         Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r3v0 ??
 //                         	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
 //                         */
 //                     /*

@@ -5189,7 +5189,7 @@ public final class NnFHqt {
                     str = str2;
                     map = map2;
                     gs0LuPN = gs0LuPN2;
-                    r19 = r4;
+//                     r19 = r4;
                     it = it2;
                     list = list2;
                 } else {
@@ -5222,9 +5222,9 @@ public final class NnFHqt {
                         if (p6am5Ul9uLJUM != null) {
                             gs0LuPN4.v1apS(LyrUgTu(p6am5Ul9uLJUM), "gradient");
                         }
-                        r19 = r4;
+//                         r19 = r4;
                     } else {
-                        r19 = r4;
+//                         r19 = r4;
                         if (bR5hKZl9L844Z instanceof I3SCFW) {
                             gs0LuPN4.v1apS("VECTOR", "kind");
                             gs0LuPN4.v1apS(Float.valueOf(((I3SCFW) bR5hKZl9L844Z).pCMOplmOO()), "width");
@@ -5433,7 +5433,7 @@ public final class NnFHqt {
                 }
 //                 ?? r0 = r19;
 //                 r0.LyrUgTu(gs0LuPN3);
-                r4 = r0;
+//                 r4 = r0;
                 map2 = map;
                 it2 = it;
                 str2 = str;

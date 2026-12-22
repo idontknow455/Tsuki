@@ -37,7 +37,7 @@ public abstract class KAEMSUZDr {
         if (cls.getCanonicalName() != null) {
             ArrayList arrayList = null;
             try {
-                Package r4 = cls.getPackage();
+//                 Package r4 = cls.getPackage();
                 String canonicalName = cls.getCanonicalName();
                 String name = r4 != null ? r4.getName() : "";
                 name.getClass();

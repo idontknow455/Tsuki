@@ -116,7 +116,7 @@ public class NodeTransformer {
                     } else {
                         i = 1;
                     }
-                    if (r0.hasFinally) {
+//                     if (r0.hasFinally) {
                         int size = r0.loops.size() - i;
                         Node node6 = null;
                         while (size >= 0) {
@@ -460,7 +460,7 @@ public class NodeTransformer {
                     scope2 = scope;
                 }
 //                 r0.transformCompilationUnit_r(scriptNode, next, scope2, z, z2);
-                r0 = this;
+//                 r0 = this;
             } else {
                 if (!r0.loopEnds.isEmpty()) {
                     r0.loopEnds.pop();
@@ -472,10 +472,10 @@ public class NodeTransformer {
                     scope2 = scope;
                 }
 //                 r0.transformCompilationUnit_r(scriptNode, next, scope2, z, z2);
-                r0 = this;
+//                 r0 = this;
             }
             map = null;
-            r0 = r0;
+//             r0 = r0;
         }
     }
 

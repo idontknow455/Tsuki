@@ -18,7 +18,7 @@ public final /* synthetic */ class hVmNpvfJju implements Runnable {
 //         	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:245)
 //         	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
 //         	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-        Caused by: java.lang.NullPointerException
+//         Caused by: java.lang.NullPointerException
 //         */
     @Override // java.lang.Runnable
     public final void run() throws java.lang.Throwable {

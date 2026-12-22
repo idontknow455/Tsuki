@@ -112,7 +112,7 @@ public abstract class jTFKwsnk9 {
         KfSuiteUi.refreshList(activity);
         int i13 = 1;
 //         ?? r4 = GNJJJSAf;
-        if (r4 == 0 || activity == null) {
+//         if (r4 == 0 || activity == null) {
             return;
         }
 //         r4.removeAllViews();
@@ -142,7 +142,7 @@ public abstract class jTFKwsnk9 {
                     sb3.append(size8);
                     sb3.append(' ');
                     sb3.append(size8 == 1 ? "suite installed" : "suites installed");
-                    sb3.append("  ﾂｷ  ");
+                    sb3.append("  ・ゑｽｷ  ");
                     sb3.append(size7);
                     sb3.append(' ');
                     sb3.append(size7 == 1 ? "effect" : "effects");
@@ -152,7 +152,7 @@ public abstract class jTFKwsnk9 {
             } else if (size8 == 0) {
                 str23 = "Belum ada suite terpasang";
             } else {
-                str23 = size8 + " suite terpasang  ﾂｷ  " + size7 + " efek aktif";
+                str23 = size8 + " suite terpasang  ・ゑｽｷ  " + size7 + " efek aktif";
             }
             textView.setText(str23);
         }
@@ -526,7 +526,7 @@ public abstract class jTFKwsnk9 {
                                 sb2 = new StringBuilder();
                                 sb2.append(str18);
                                 if (size5 > 0) {
-                                    sb2.append("  ﾂｷ  ");
+                                    sb2.append("  ・ゑｽｷ  ");
                                     sb2.append(size5);
                                     if (z) {
                                         str19 = " param";
@@ -536,7 +536,7 @@ public abstract class jTFKwsnk9 {
                                     sb2.append(str19);
                                 }
                                 if (size6 > 1) {
-                                    sb2.append("  ﾂｷ  ");
+                                    sb2.append("  ・ゑｽｷ  ");
                                     sb2.append(size6);
                                     sb2.append(" pass");
                                 }
@@ -562,7 +562,7 @@ public abstract class jTFKwsnk9 {
                             i9 = i7;
                         }
 //                         r24.addView(linearLayout);
-                        r3 = r24;
+//                         r3 = r24;
                         iUHRdfFZU = i9;
                         lowerCase7 = str14;
                         i14 = i15;
@@ -893,7 +893,7 @@ public abstract class jTFKwsnk9 {
                                     sb2 = new StringBuilder();
                                     sb2.append(str18);
                                     if (size5 > 0) {
-                                        sb2.append("  ﾂｷ  ");
+                                        sb2.append("  ・ゑｽｷ  ");
                                         sb2.append(size5);
                                         if (z) {
                                             str19 = " param";
@@ -903,7 +903,7 @@ public abstract class jTFKwsnk9 {
                                         sb2.append(str19);
                                     }
                                     if (size6 > 1) {
-                                        sb2.append("  ﾂｷ  ");
+                                        sb2.append("  ・ゑｽｷ  ");
                                         sb2.append(size6);
                                         sb2.append(" pass");
                                     }
@@ -929,7 +929,7 @@ public abstract class jTFKwsnk9 {
                                 i9 = i7;
                             }
 //                             r25.addView(linearLayout);
-                            r3 = r25;
+//                             r3 = r25;
                             iUHRdfFZU = i9;
                             lowerCase7 = str14;
                             i14 = i19;
@@ -939,7 +939,7 @@ public abstract class jTFKwsnk9 {
                             size = arrayList.size();
                             i = i13;
                             i2 = 0;
-                            r5 = r5;
+//                             r5 = r5;
                             while (true) {
                                 if (i2 < size) {
                                     Object obj3 = arrayList.get(i2);
@@ -1272,7 +1272,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2 = new StringBuilder();
                                                 sb2.append(str18);
                                                 if (size5 > 0) {
-                                                    sb2.append("  ﾂｷ  ");
+                                                    sb2.append("  ・ゑｽｷ  ");
                                                     sb2.append(size5);
                                                     if (z) {
                                                         str19 = " param";
@@ -1282,7 +1282,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2.append(str19);
                                                 }
                                                 if (size6 > 1) {
-                                                    sb2.append("  ﾂｷ  ");
+                                                    sb2.append("  ・ゑｽｷ  ");
                                                     sb2.append(size6);
                                                     sb2.append(" pass");
                                                 }
@@ -1308,7 +1308,7 @@ public abstract class jTFKwsnk9 {
                                             i9 = i7;
                                         }
 //                                         r26.addView(linearLayout);
-                                        r3 = r26;
+//                                         r3 = r26;
                                         iUHRdfFZU = i9;
                                         lowerCase7 = str14;
                                         i14 = i113;
@@ -1638,7 +1638,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2 = new StringBuilder();
                                                     sb2.append(str18);
                                                     if (size5 > 0) {
-                                                        sb2.append("  ﾂｷ  ");
+                                                        sb2.append("  ・ゑｽｷ  ");
                                                         sb2.append(size5);
                                                         if (z) {
                                                             str19 = " param";
@@ -1648,7 +1648,7 @@ public abstract class jTFKwsnk9 {
                                                         sb2.append(str19);
                                                     }
                                                     if (size6 > 1) {
-                                                        sb2.append("  ﾂｷ  ");
+                                                        sb2.append("  ・ゑｽｷ  ");
                                                         sb2.append(size6);
                                                         sb2.append(" pass");
                                                     }
@@ -1674,7 +1674,7 @@ public abstract class jTFKwsnk9 {
                                                 i9 = i7;
                                             }
 //                                             r27.addView(linearLayout);
-                                            r3 = r27;
+//                                             r3 = r27;
                                             iUHRdfFZU = i9;
                                             lowerCase7 = str14;
                                             i14 = i117;
@@ -1689,7 +1689,7 @@ public abstract class jTFKwsnk9 {
                                     iUHRdfFZU2 = iUHRdfFZU2;
                                     iUHRdfFZU3 = iUHRdfFZU3;
                                     i = 1;
-                                    r5 = r5;
+//                                     r5 = r5;
                                     arrayList = arrayList5;
                                 }
                             }
@@ -1698,7 +1698,7 @@ public abstract class jTFKwsnk9 {
                         z = zGKq38MfC;
                         i4 = iUHRdfFZU2;
                         i5 = iUHRdfFZU3;
-                        r3 = r5;
+//                         r3 = r5;
                         iUHRdfFZU = iUHRdfFZU;
                         lowerCase7 = lowerCase7;
                     }
@@ -2029,7 +2029,7 @@ public abstract class jTFKwsnk9 {
                                 sb2 = new StringBuilder();
                                 sb2.append(str18);
                                 if (size5 > 0) {
-                                    sb2.append("  ﾂｷ  ");
+                                    sb2.append("  ・ゑｽｷ  ");
                                     sb2.append(size5);
                                     if (z) {
                                         str19 = " param";
@@ -2039,7 +2039,7 @@ public abstract class jTFKwsnk9 {
                                     sb2.append(str19);
                                 }
                                 if (size6 > 1) {
-                                    sb2.append("  ﾂｷ  ");
+                                    sb2.append("  ・ゑｽｷ  ");
                                     sb2.append(size6);
                                     sb2.append(" pass");
                                 }
@@ -2065,7 +2065,7 @@ public abstract class jTFKwsnk9 {
                             i9 = i7;
                         }
 //                         r28.addView(linearLayout);
-                        r3 = r28;
+//                         r3 = r28;
                         iUHRdfFZU = i9;
                         lowerCase7 = str14;
                         i14 = i1111;
@@ -2075,7 +2075,7 @@ public abstract class jTFKwsnk9 {
                         size = arrayList.size();
                         i = i13;
                         i2 = 0;
-                        r5 = r5;
+//                         r5 = r5;
                         while (true) {
                             if (i2 < size) {
                                 Object obj7 = arrayList.get(i2);
@@ -2408,7 +2408,7 @@ public abstract class jTFKwsnk9 {
                                             sb2 = new StringBuilder();
                                             sb2.append(str18);
                                             if (size5 > 0) {
-                                                sb2.append("  ﾂｷ  ");
+                                                sb2.append("  ・ゑｽｷ  ");
                                                 sb2.append(size5);
                                                 if (z) {
                                                     str19 = " param";
@@ -2418,7 +2418,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2.append(str19);
                                             }
                                             if (size6 > 1) {
-                                                sb2.append("  ﾂｷ  ");
+                                                sb2.append("  ・ゑｽｷ  ");
                                                 sb2.append(size6);
                                                 sb2.append(" pass");
                                             }
@@ -2444,7 +2444,7 @@ public abstract class jTFKwsnk9 {
                                         i9 = i7;
                                     }
 //                                     r29.addView(linearLayout);
-                                    r3 = r29;
+//                                     r3 = r29;
                                     iUHRdfFZU = i9;
                                     lowerCase7 = str14;
                                     i14 = i1115;
@@ -2774,7 +2774,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2 = new StringBuilder();
                                                 sb2.append(str18);
                                                 if (size5 > 0) {
-                                                    sb2.append("  ﾂｷ  ");
+                                                    sb2.append("  ・ゑｽｷ  ");
                                                     sb2.append(size5);
                                                     if (z) {
                                                         str19 = " param";
@@ -2784,7 +2784,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2.append(str19);
                                                 }
                                                 if (size6 > 1) {
-                                                    sb2.append("  ﾂｷ  ");
+                                                    sb2.append("  ・ゑｽｷ  ");
                                                     sb2.append(size6);
                                                     sb2.append(" pass");
                                                 }
@@ -2810,7 +2810,7 @@ public abstract class jTFKwsnk9 {
                                             i9 = i7;
                                         }
 //                                         r210.addView(linearLayout);
-                                        r3 = r210;
+//                                         r3 = r210;
                                         iUHRdfFZU = i9;
                                         lowerCase7 = str14;
                                         i14 = i1119;
@@ -2825,14 +2825,14 @@ public abstract class jTFKwsnk9 {
                                 iUHRdfFZU2 = iUHRdfFZU2;
                                 iUHRdfFZU3 = iUHRdfFZU3;
                                 i = 1;
-                                r5 = r5;
+//                                 r5 = r5;
                                 arrayList = arrayList9;
                             } else {
                                 it = it3;
                                 z = zGKq38MfC;
                                 i4 = iUHRdfFZU2;
                                 i5 = iUHRdfFZU3;
-                                r3 = r5;
+//                                 r3 = r5;
                                 iUHRdfFZU = iUHRdfFZU;
                                 lowerCase7 = lowerCase7;
                             }
@@ -2841,7 +2841,7 @@ public abstract class jTFKwsnk9 {
                         size = arrayList.size();
                         i = i13;
                         i2 = 0;
-                        r5 = r5;
+//                         r5 = r5;
                         while (true) {
                             if (i2 < size) {
                                 Object obj10 = arrayList.get(i2);
@@ -3174,7 +3174,7 @@ public abstract class jTFKwsnk9 {
                                             sb2 = new StringBuilder();
                                             sb2.append(str18);
                                             if (size5 > 0) {
-                                                sb2.append("  ﾂｷ  ");
+                                                sb2.append("  ・ゑｽｷ  ");
                                                 sb2.append(size5);
                                                 if (z) {
                                                     str19 = " param";
@@ -3184,7 +3184,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2.append(str19);
                                             }
                                             if (size6 > 1) {
-                                                sb2.append("  ﾂｷ  ");
+                                                sb2.append("  ・ゑｽｷ  ");
                                                 sb2.append(size6);
                                                 sb2.append(" pass");
                                             }
@@ -3210,7 +3210,7 @@ public abstract class jTFKwsnk9 {
                                         i9 = i7;
                                     }
 //                                     r211.addView(linearLayout);
-                                    r3 = r211;
+//                                     r3 = r211;
                                     iUHRdfFZU = i9;
                                     lowerCase7 = str14;
                                     i14 = i11113;
@@ -3540,7 +3540,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2 = new StringBuilder();
                                                 sb2.append(str18);
                                                 if (size5 > 0) {
-                                                    sb2.append("  ﾂｷ  ");
+                                                    sb2.append("  ・ゑｽｷ  ");
                                                     sb2.append(size5);
                                                     if (z) {
                                                         str19 = " param";
@@ -3550,7 +3550,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2.append(str19);
                                                 }
                                                 if (size6 > 1) {
-                                                    sb2.append("  ﾂｷ  ");
+                                                    sb2.append("  ・ゑｽｷ  ");
                                                     sb2.append(size6);
                                                     sb2.append(" pass");
                                                 }
@@ -3576,7 +3576,7 @@ public abstract class jTFKwsnk9 {
                                             i9 = i7;
                                         }
 //                                         r212.addView(linearLayout);
-                                        r3 = r212;
+//                                         r3 = r212;
                                         iUHRdfFZU = i9;
                                         lowerCase7 = str14;
                                         i14 = i11117;
@@ -3591,14 +3591,14 @@ public abstract class jTFKwsnk9 {
                                 iUHRdfFZU2 = iUHRdfFZU2;
                                 iUHRdfFZU3 = iUHRdfFZU3;
                                 i = 1;
-                                r5 = r5;
+//                                 r5 = r5;
                                 arrayList = arrayList12;
                             } else {
                                 it = it3;
                                 z = zGKq38MfC;
                                 i4 = iUHRdfFZU2;
                                 i5 = iUHRdfFZU3;
-                                r3 = r5;
+//                                 r3 = r5;
                                 iUHRdfFZU = iUHRdfFZU;
                                 lowerCase7 = lowerCase7;
                             }
@@ -3926,7 +3926,7 @@ public abstract class jTFKwsnk9 {
                         sb2 = new StringBuilder();
                         sb2.append(str18);
                         if (size5 > 0) {
-                            sb2.append("  ﾂｷ  ");
+                            sb2.append("  ・ゑｽｷ  ");
                             sb2.append(size5);
                             if (z) {
                                 str19 = " param";
@@ -3936,7 +3936,7 @@ public abstract class jTFKwsnk9 {
                             sb2.append(str19);
                         }
                         if (size6 > 1) {
-                            sb2.append("  ﾂｷ  ");
+                            sb2.append("  ・ゑｽｷ  ");
                             sb2.append(size6);
                             sb2.append(" pass");
                         }
@@ -3962,7 +3962,7 @@ public abstract class jTFKwsnk9 {
                     i9 = i7;
                 }
 //                 r213.addView(linearLayout);
-                r3 = r213;
+//                 r3 = r213;
                 iUHRdfFZU = i9;
                 lowerCase7 = str14;
                 i14 = i111111;
@@ -3972,7 +3972,7 @@ public abstract class jTFKwsnk9 {
             iUHRdfFZU2 = i4;
             iUHRdfFZU3 = i5;
             i13 = 1;
-            r5 = r3;
+//             r5 = r3;
         }
 //         ?? r1 = r5;
         boolean z4 = zGKq38MfC;

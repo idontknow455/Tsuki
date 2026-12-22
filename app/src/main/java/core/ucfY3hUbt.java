@@ -624,7 +624,7 @@ public final class ucfY3hUbt implements SyYIMECNS {
 //             ?? r2 = arrayList;
             while (i21 < size2) {
                 if (z) {
-                    r25 = r2;
+//                     r25 = r2;
                     i5 = i14;
                     if (i21 < i5) {
                         fValueOf = Float.valueOf(kYyJL6z((jpJVk) arrayList2.get(i21)) ? 0.0f : yzolvGg(uoL0jgaR, list2, f2, i21) * YjE2wtb2((jpJVk) arrayList2.get(i21)));
@@ -640,10 +640,10 @@ public final class ucfY3hUbt implements SyYIMECNS {
                     float fFloatValue3 = fValueOf != null ? fValueOf.floatValue() : fValueOf2 != null ? fValueOf2.floatValue() : 0.0f;
                     arrayList14.add(new GXIrryl0((((long) Float.floatToRawIntBits(((AXn6vn2N) list2.get(i21)).AAWjF6fH)) << 32) | (((long) Float.floatToRawIntBits(fFloatValue3)) & 4294967295L)));
                     arrayList5.add(Float.valueOf(fFloatValue3));
-                    r25 = r25;
-                    r25 = r25;
+//                     r25 = r25;
+//                     r25 = r25;
                     if (fValueOf != null && fValueOf2 != null) {
-                        r25 = r25;
+//                         r25 = r25;
                         if (Math.abs(fValueOf.floatValue() - fValueOf2.floatValue()) > (Math.abs(fValueOf.floatValue()) + 1.0f) * 0.001f) {
                             arrayList15.add(new yluye(new GXIrryl0((((long) Float.floatToRawIntBits(((AXn6vn2N) list2.get(i21)).AAWjF6fH)) << 32) | (((long) Float.floatToRawIntBits(fValueOf2.floatValue())) & 4294967295L)), new GXIrryl0((((long) Float.floatToRawIntBits(fValueOf.floatValue())) & 4294967295L) | (((long) Float.floatToRawIntBits(((AXn6vn2N) list2.get(i21)).AAWjF6fH)) << 32))));
                             arrayList5.add(fValueOf2);
@@ -651,7 +651,7 @@ public final class ucfY3hUbt implements SyYIMECNS {
                     }
                     i21++;
                     arrayList14 = arrayList14;
-                    r2 = r25;
+//                     r2 = r25;
                     f = 0.0f;
                     i14 = i5;
                 } else {
@@ -674,14 +674,14 @@ public final class ucfY3hUbt implements SyYIMECNS {
                             arrayList15.add(new yluye(new GXIrryl0((((long) Float.floatToRawIntBits(((AXn6vn2N) list2.get(i21)).AAWjF6fH)) << 32) | (((long) Float.floatToRawIntBits(fFloatValue4)) & 4294967295L)), new GXIrryl0((((long) Float.floatToRawIntBits(((AXn6vn2N) list2.get(i21)).AAWjF6fH)) << 32) | (((long) Float.floatToRawIntBits(((AXn6vn2N) list2.get(i21)).QVd7WzeM * f2)) & 4294967295L))));
                             size5 = size5;
                             i24 = i24;
-                            r2 = r2;
+//                             r2 = r2;
                         }
                     }
-                    r25 = r2;
+//                     r25 = r2;
                 }
                 i21++;
                 arrayList14 = arrayList14;
-                r2 = r25;
+//                 r2 = r25;
                 f = 0.0f;
                 i14 = i5;
             }
@@ -832,15 +832,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                         xxxBs8 xxxbs8F6rOkeW = xSvDYbMr.f6rOkeW(xxxbs8ResolveInnerCurveCanvasModifier, boolValueOf, (PointerInputEventHandler) s9npim);
                         int i27 = (a9wpCYS.ADIKda(pM1SZWfCC) ? 1 : 0) | (a9wpCYS.ADIKda(r2V4CfB) ? 1 : 0);
                         if ((i6 & 57344) == 16384) {
-                            r15 = z5;
+//                             r15 = z5;
                         } else {
-                            r15 = r12;
+//                             r15 = r12;
                         }
                         int i28 = ((i27 | r15) == true ? 1 : 0) | (a9wpCYS.HFMOOd6dn(bcoboemnl3) ? 1 : 0);
                         if (i4 == 2048) {
-                            r16 = z5;
+//                             r16 = z5;
                         } else {
-                            r16 = r12;
+//                             r16 = r12;
                         }
                         z6 = ((((i28 | r16) == true ? 1 : 0) | (a9wpCYS.ADIKda(uoL0jgaR) ? 1 : 0)) | (a9wpCYS.HFMOOd6dn(vflyhMKYyJL6z) ? 1 : 0) ? 1 : 0) | (a9wpCYS.ADIKda(clntcv2m) ? 1 : 0);
                         objNypfFTf5 = a9wpCYS.NypfFTf();
@@ -1194,15 +1194,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                                 a9wpCYS2.rinpGNjq6(-2020326333);
                                 A9wpCYS a9wpCYS4 = a9wpCYS2;
                                 SOH0xex.whjgU(str, androidx.compose.foundation.layout.X5PRUel.qLct9R1Ik(bJ6if9D7.f6rOkeW(Ag92vGOx1.f6rOkeW, MxOrvpb7.yzolvGg), 0.0f, 11.0f, 8.0f, 0.0f, 9), XcKdE5p6S.vnhhF08tq, swMCD5Wa.kYyJL6z(9), null, null, null, 0L, null, 0L, 0, false, 1, 0, null, null, a9wpCYS4, 24960, 24576, 245736);
-                                r17 = a9wpCYS4;
+//                                 r17 = a9wpCYS4;
                             } else {
                                 a9wpCYS2.rinpGNjq6(-2054736519);
-                                r17 = a9wpCYS2;
+//                                 r17 = a9wpCYS2;
                             }
 //                             r17.VqSO4Lt(r12);
 //                             r17.VqSO4Lt(z5);
                             gDlMcAC2 = gDlMcAC3;
-                            r14 = r17;
+//                             r14 = r17;
                         } else {
                             strV6O74 = clntcv2m.x83PT3c();
                         }
@@ -1211,15 +1211,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                             a9wpCYS2.rinpGNjq6(-2020326333);
                             A9wpCYS a9wpCYS5 = a9wpCYS2;
                             SOH0xex.whjgU(str, androidx.compose.foundation.layout.X5PRUel.qLct9R1Ik(bJ6if9D7.f6rOkeW(Ag92vGOx1.f6rOkeW, MxOrvpb7.yzolvGg), 0.0f, 11.0f, 8.0f, 0.0f, 9), XcKdE5p6S.vnhhF08tq, swMCD5Wa.kYyJL6z(9), null, null, null, 0L, null, 0L, 0, false, 1, 0, null, null, a9wpCYS5, 24960, 24576, 245736);
-                            r17 = a9wpCYS5;
+//                             r17 = a9wpCYS5;
                         } else {
                             a9wpCYS2.rinpGNjq6(-2054736519);
-                            r17 = a9wpCYS2;
+//                             r17 = a9wpCYS2;
                         }
 //                         r17.VqSO4Lt(r12);
 //                         r17.VqSO4Lt(z5);
                         gDlMcAC2 = gDlMcAC3;
-                        r14 = r17;
+//                         r14 = r17;
                     }
                     i4 = i3;
                     z5 = true;
@@ -1230,15 +1230,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                     xxxBs8 xxxbs8F6rOkeW2 = xSvDYbMr.f6rOkeW(xxxbs8ResolveInnerCurveCanvasModifier, boolValueOf, (PointerInputEventHandler) s9npim);
                     int i29 = (a9wpCYS.ADIKda(pM1SZWfCC) ? 1 : 0) | (a9wpCYS.ADIKda(r2V4CfB) ? 1 : 0);
                     if ((i6 & 57344) == 16384) {
-                        r15 = z5;
+//                         r15 = z5;
                     } else {
-                        r15 = r12;
+//                         r15 = r12;
                     }
                     int i210 = ((i29 | r15) == true ? 1 : 0) | (a9wpCYS.HFMOOd6dn(bcoboemnl3) ? 1 : 0);
                     if (i4 == 2048) {
-                        r16 = z5;
+//                         r16 = z5;
                     } else {
-                        r16 = r12;
+//                         r16 = r12;
                     }
                     z6 = ((((i210 | r16) == true ? 1 : 0) | (a9wpCYS.ADIKda(uoL0jgaR) ? 1 : 0)) | (a9wpCYS.HFMOOd6dn(vflyhMKYyJL6z) ? 1 : 0) ? 1 : 0) | (a9wpCYS.ADIKda(clntcv2m) ? 1 : 0);
                     objNypfFTf5 = a9wpCYS.NypfFTf();
@@ -1926,15 +1926,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                         a9wpCYS2.rinpGNjq6(-2020326333);
                         A9wpCYS a9wpCYS8 = a9wpCYS2;
                         SOH0xex.whjgU(str, androidx.compose.foundation.layout.X5PRUel.qLct9R1Ik(bJ6if9D7.f6rOkeW(Ag92vGOx1.f6rOkeW, MxOrvpb7.yzolvGg), 0.0f, 11.0f, 8.0f, 0.0f, 9), XcKdE5p6S.vnhhF08tq, swMCD5Wa.kYyJL6z(9), null, null, null, 0L, null, 0L, 0, false, 1, 0, null, null, a9wpCYS8, 24960, 24576, 245736);
-                        r17 = a9wpCYS8;
+//                         r17 = a9wpCYS8;
                     } else {
                         a9wpCYS2.rinpGNjq6(-2054736519);
-                        r17 = a9wpCYS2;
+//                         r17 = a9wpCYS2;
                     }
 //                     r17.VqSO4Lt(r12);
 //                     r17.VqSO4Lt(z5);
                     gDlMcAC2 = gDlMcAC4;
-                    r14 = r17;
+//                     r14 = r17;
                 }
                 list = list2;
                 z2 = true;
@@ -2073,15 +2073,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                     xxxBs8 xxxbs8F6rOkeW3 = xSvDYbMr.f6rOkeW(xxxbs8ResolveInnerCurveCanvasModifier2, boolValueOf2, (PointerInputEventHandler) s9npim);
                     int i211 = (a9wpCYS.ADIKda(pM1SZWfCC) ? 1 : 0) | (a9wpCYS.ADIKda(r2V4CfB) ? 1 : 0);
                     if ((i6 & 57344) == 16384) {
-                        r15 = z5;
+//                         r15 = z5;
                     } else {
-                        r15 = r12;
+//                         r15 = r12;
                     }
                     int i212 = ((i211 | r15) == true ? 1 : 0) | (a9wpCYS.HFMOOd6dn(bcoboemnl3) ? 1 : 0);
                     if (i4 == 2048) {
-                        r16 = z5;
+//                         r16 = z5;
                     } else {
-                        r16 = r12;
+//                         r16 = r12;
                     }
                     z6 = ((((i212 | r16) == true ? 1 : 0) | (a9wpCYS.ADIKda(uoL0jgaR) ? 1 : 0)) | (a9wpCYS.HFMOOd6dn(vflyhMKYyJL6z) ? 1 : 0) ? 1 : 0) | (a9wpCYS.ADIKda(clntcv2m) ? 1 : 0);
                     objNypfFTf5 = a9wpCYS.NypfFTf();
@@ -2769,15 +2769,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                         a9wpCYS2.rinpGNjq6(-2020326333);
                         A9wpCYS a9wpCYS11 = a9wpCYS2;
                         SOH0xex.whjgU(str, androidx.compose.foundation.layout.X5PRUel.qLct9R1Ik(bJ6if9D7.f6rOkeW(Ag92vGOx1.f6rOkeW, MxOrvpb7.yzolvGg), 0.0f, 11.0f, 8.0f, 0.0f, 9), XcKdE5p6S.vnhhF08tq, swMCD5Wa.kYyJL6z(9), null, null, null, 0L, null, 0L, 0, false, 1, 0, null, null, a9wpCYS11, 24960, 24576, 245736);
-                        r17 = a9wpCYS11;
+//                         r17 = a9wpCYS11;
                     } else {
                         a9wpCYS2.rinpGNjq6(-2054736519);
-                        r17 = a9wpCYS2;
+//                         r17 = a9wpCYS2;
                     }
 //                     r17.VqSO4Lt(r12);
 //                     r17.VqSO4Lt(z5);
                     gDlMcAC2 = gDlMcAC5;
-                    r14 = r17;
+//                     r14 = r17;
                 } else {
                     ss1Var2 = ss1Var;
                 }
@@ -2790,15 +2790,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                 xxxBs8 xxxbs8F6rOkeW4 = xSvDYbMr.f6rOkeW(xxxbs8ResolveInnerCurveCanvasModifier2, boolValueOf2, (PointerInputEventHandler) s9npim);
                 int i213 = (a9wpCYS.ADIKda(pM1SZWfCC) ? 1 : 0) | (a9wpCYS.ADIKda(r2V4CfB) ? 1 : 0);
                 if ((i6 & 57344) == 16384) {
-                    r15 = z5;
+//                     r15 = z5;
                 } else {
-                    r15 = r12;
+//                     r15 = r12;
                 }
                 int i214 = ((i213 | r15) == true ? 1 : 0) | (a9wpCYS.HFMOOd6dn(bcoboemnl3) ? 1 : 0);
                 if (i4 == 2048) {
-                    r16 = z5;
+//                     r16 = z5;
                 } else {
-                    r16 = r12;
+//                     r16 = r12;
                 }
                 z6 = ((((i214 | r16) == true ? 1 : 0) | (a9wpCYS.ADIKda(uoL0jgaR) ? 1 : 0)) | (a9wpCYS.HFMOOd6dn(vflyhMKYyJL6z) ? 1 : 0) ? 1 : 0) | (a9wpCYS.ADIKda(clntcv2m) ? 1 : 0);
                 objNypfFTf5 = a9wpCYS.NypfFTf();
@@ -3486,15 +3486,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                     a9wpCYS2.rinpGNjq6(-2020326333);
                     A9wpCYS a9wpCYS14 = a9wpCYS2;
                     SOH0xex.whjgU(str, androidx.compose.foundation.layout.X5PRUel.qLct9R1Ik(bJ6if9D7.f6rOkeW(Ag92vGOx1.f6rOkeW, MxOrvpb7.yzolvGg), 0.0f, 11.0f, 8.0f, 0.0f, 9), XcKdE5p6S.vnhhF08tq, swMCD5Wa.kYyJL6z(9), null, null, null, 0L, null, 0L, 0, false, 1, 0, null, null, a9wpCYS14, 24960, 24576, 245736);
-                    r17 = a9wpCYS14;
+//                     r17 = a9wpCYS14;
                 } else {
                     a9wpCYS2.rinpGNjq6(-2054736519);
-                    r17 = a9wpCYS2;
+//                     r17 = a9wpCYS2;
                 }
 //                 r17.VqSO4Lt(r12);
 //                 r17.VqSO4Lt(z5);
                 gDlMcAC2 = gDlMcAC6;
-                r14 = r17;
+//                 r14 = r17;
             } else {
                 if (jpjvk instanceof oXd3UsLWG) {
                     float f9 = ((AXn6vn2N) list2.get(i13)).AAWjF6fH;
@@ -3657,15 +3657,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                 xxxBs8 xxxbs8F6rOkeW5 = xSvDYbMr.f6rOkeW(xxxbs8ResolveInnerCurveCanvasModifier3, boolValueOf3, (PointerInputEventHandler) s9npim);
                 int i215 = (a9wpCYS.ADIKda(pM1SZWfCC) ? 1 : 0) | (a9wpCYS.ADIKda(r2V4CfB) ? 1 : 0);
                 if ((i6 & 57344) == 16384) {
-                    r15 = z5;
+//                     r15 = z5;
                 } else {
-                    r15 = r12;
+//                     r15 = r12;
                 }
                 int i216 = ((i215 | r15) == true ? 1 : 0) | (a9wpCYS.HFMOOd6dn(bcoboemnl3) ? 1 : 0);
                 if (i4 == 2048) {
-                    r16 = z5;
+//                     r16 = z5;
                 } else {
-                    r16 = r12;
+//                     r16 = r12;
                 }
                 z6 = ((((i216 | r16) == true ? 1 : 0) | (a9wpCYS.ADIKda(uoL0jgaR) ? 1 : 0)) | (a9wpCYS.HFMOOd6dn(vflyhMKYyJL6z) ? 1 : 0) ? 1 : 0) | (a9wpCYS.ADIKda(clntcv2m) ? 1 : 0);
                 objNypfFTf5 = a9wpCYS.NypfFTf();
@@ -4353,15 +4353,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
                     a9wpCYS2.rinpGNjq6(-2020326333);
                     A9wpCYS a9wpCYS17 = a9wpCYS2;
                     SOH0xex.whjgU(str, androidx.compose.foundation.layout.X5PRUel.qLct9R1Ik(bJ6if9D7.f6rOkeW(Ag92vGOx1.f6rOkeW, MxOrvpb7.yzolvGg), 0.0f, 11.0f, 8.0f, 0.0f, 9), XcKdE5p6S.vnhhF08tq, swMCD5Wa.kYyJL6z(9), null, null, null, 0L, null, 0L, 0, false, 1, 0, null, null, a9wpCYS17, 24960, 24576, 245736);
-                    r17 = a9wpCYS17;
+//                     r17 = a9wpCYS17;
                 } else {
                     a9wpCYS2.rinpGNjq6(-2054736519);
-                    r17 = a9wpCYS2;
+//                     r17 = a9wpCYS2;
                 }
 //                 r17.VqSO4Lt(r12);
 //                 r17.VqSO4Lt(z5);
                 gDlMcAC2 = gDlMcAC7;
-                r14 = r17;
+//                 r14 = r17;
             } else {
                 ss1Var2 = ss1Var;
             }
@@ -4374,15 +4374,15 @@ public final class ucfY3hUbt implements SyYIMECNS {
             xxxBs8 xxxbs8F6rOkeW6 = xSvDYbMr.f6rOkeW(xxxbs8ResolveInnerCurveCanvasModifier3, boolValueOf3, (PointerInputEventHandler) s9npim);
             int i217 = (a9wpCYS.ADIKda(pM1SZWfCC) ? 1 : 0) | (a9wpCYS.ADIKda(r2V4CfB) ? 1 : 0);
             if ((i6 & 57344) == 16384) {
-                r15 = z5;
+//                 r15 = z5;
             } else {
-                r15 = r12;
+//                 r15 = r12;
             }
             int i218 = ((i217 | r15) == true ? 1 : 0) | (a9wpCYS.HFMOOd6dn(bcoboemnl3) ? 1 : 0);
             if (i4 == 2048) {
-                r16 = z5;
+//                 r16 = z5;
             } else {
-                r16 = r12;
+//                 r16 = r12;
             }
             z6 = ((((i218 | r16) == true ? 1 : 0) | (a9wpCYS.ADIKda(uoL0jgaR) ? 1 : 0)) | (a9wpCYS.HFMOOd6dn(vflyhMKYyJL6z) ? 1 : 0) ? 1 : 0) | (a9wpCYS.ADIKda(clntcv2m) ? 1 : 0);
             objNypfFTf5 = a9wpCYS.NypfFTf();
@@ -5070,20 +5070,20 @@ public final class ucfY3hUbt implements SyYIMECNS {
                 a9wpCYS2.rinpGNjq6(-2020326333);
                 A9wpCYS a9wpCYS110 = a9wpCYS2;
                 SOH0xex.whjgU(str, androidx.compose.foundation.layout.X5PRUel.qLct9R1Ik(bJ6if9D7.f6rOkeW(Ag92vGOx1.f6rOkeW, MxOrvpb7.yzolvGg), 0.0f, 11.0f, 8.0f, 0.0f, 9), XcKdE5p6S.vnhhF08tq, swMCD5Wa.kYyJL6z(9), null, null, null, 0L, null, 0L, 0, false, 1, 0, null, null, a9wpCYS110, 24960, 24576, 245736);
-                r17 = a9wpCYS110;
+//                 r17 = a9wpCYS110;
             } else {
                 a9wpCYS2.rinpGNjq6(-2054736519);
-                r17 = a9wpCYS2;
+//                 r17 = a9wpCYS2;
             }
 //             r17.VqSO4Lt(r12);
 //             r17.VqSO4Lt(z5);
             gDlMcAC2 = gDlMcAC8;
-            r14 = r17;
+//             r14 = r17;
         } else {
             A9wpCYS a9wpCYS20 = a9wpCYS;
             gDlMcAC2 = gDlMcAC;
             a9wpCYS20.VIhQS3();
-            r14 = a9wpCYS20;
+//             r14 = a9wpCYS20;
         }
         d1j8kzvbl d1j8kzvblVarV1apS = r14.v1apS();
         if (d1j8kzvblVarV1apS != null) {

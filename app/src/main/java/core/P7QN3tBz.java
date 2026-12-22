@@ -476,7 +476,7 @@ public abstract class P7QN3tBz {
         long jHyZdy = HyZdy(i2) * 360;
         long j = i;
         int i3 = (int) (j % jHyZdy);
-        return (j / jHyZdy) + "x" + (i3 >= 0 ? "+" : "") + rGxYDgGQl(i3, i2) + "繝ｻ繧托ｽｽ・ｰ";
+        return (j / jHyZdy) + "x" + (i3 >= 0 ? "+" : "") + rGxYDgGQl(i3, i2) + "郢晢ｽｻ郢ｧ謇假ｽｽ・ｽ繝ｻ・ｰ";
     }
 
     public static final H2ruV QVd7WzeM(float f, float f2, float f3) {
@@ -2107,7 +2107,7 @@ public abstract class P7QN3tBz {
             }
             i10++;
             rqxaqq2 = rqxaqq;
-            r9 = r9;
+//             r9 = r9;
         }
         hLre3N.wZgCypW("PLY header has no end_header");
         return null;
@@ -2716,7 +2716,7 @@ public abstract class P7QN3tBz {
 //                         	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:414)
 //                         	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:402)
 //                         	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:352)
-                        Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r2v0 java.lang.Object
+//                         Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r2v0 java.lang.Object
 //                         	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
 //                         */
 //                     /*

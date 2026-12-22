@@ -229,9 +229,9 @@ public final class skFP3 {
                 map2 = map5;
                 bTOPMZH btopmzh7 = btopmzh;
                 btopmzh7.K9OlLG(f19, fFloatValue3, 0.0f, 0.0f, iIntValue6);
-                r3 = btopmzh7;
+//                 r3 = btopmzh7;
             } else {
-                r3 = btopmzh;
+//                 r3 = btopmzh;
                 kwxopVar = kwxopVar3;
                 map2 = map5;
             }
@@ -306,7 +306,7 @@ public final class skFP3 {
                     fArr7 = fArr9;
                     str21 = str21;
                     str22 = str22;
-                    r5 = btopmzh6;
+//                     r5 = btopmzh6;
                 }
                 fArr4 = fArr7;
                 i = i25;
@@ -326,7 +326,7 @@ public final class skFP3 {
 //                 r5.QVd7WzeM(ezDzCv6(edw6u7, "uMatcap"), 5, str4);
                 yCftPInf ycftpinf = jPznM1.l844Z;
                 Integer num13 = (Integer) linkedHashMap.get("uEnvironment");
-                r3 = r5;
+//                 r3 = r5;
                 if (num13 != null) {
 //                     r5.QVd7WzeM(num13.intValue(), 7, str4);
                     Integer num14 = (Integer) linkedHashMap.get("uEnvironmentMap");
@@ -344,14 +344,14 @@ public final class skFP3 {
                         if (ycftpinf == null) {
                             bTOPMZH btopmzh8 = btopmzh;
                             btopmzh8.K9OlLG(0.0f, 0.0f, 0.0f, 0.0f, iIntValue10);
-                            r3 = btopmzh8;
+//                             r3 = btopmzh8;
                         } else {
                             bTOPMZH btopmzh9 = btopmzh;
                             btopmzh9.K9OlLG(ycftpinf.l844Z, ycftpinf.UgSSdblux, ycftpinf.HFMOOd6dn, ycftpinf.pCMOplmOO, iIntValue10);
-                            r3 = btopmzh9;
+//                             r3 = btopmzh9;
                         }
                     } else {
-                        r3 = btopmzh;
+//                         r3 = btopmzh;
                     }
                 }
                 if (nt31MBi != null) {
@@ -600,7 +600,7 @@ public final class skFP3 {
                     }
                     str12 = str8;
 //                     r3.AAWjF6fH(i12, str12);
-                    r4 = z6;
+//                     r4 = z6;
                 } else {
                     z5 = z3;
                 }
@@ -608,9 +608,9 @@ public final class skFP3 {
                 z6 = z5;
                 str12 = str8;
 //                 r3.AAWjF6fH(i12, str12);
-                r4 = z6;
+//                 r4 = z6;
             } else {
-                r4 = z3;
+//                 r4 = z3;
                 fdpW8 = fdpW10;
                 str12 = str8;
             }
@@ -842,9 +842,9 @@ public final class skFP3 {
             map2 = map5;
             bTOPMZH btopmzh11 = btopmzh;
             btopmzh11.K9OlLG(f19, fFloatValue3, 0.0f, 0.0f, iIntValue16);
-            r3 = btopmzh11;
+//             r3 = btopmzh11;
         } else {
-            r3 = btopmzh;
+//             r3 = btopmzh;
             kwxopVar = kwxopVar3;
             map2 = map5;
         }
@@ -1087,11 +1087,11 @@ public final class skFP3 {
             str11 = "enable";
         }
         if (ibo9fsvb == null) {
-            r4 = z3;
+//             r4 = z3;
             fdpW8 = fdpW10;
             str12 = str8;
         } else {
-            r4 = z3;
+//             r4 = z3;
             fdpW8 = fdpW10;
             str12 = str8;
         }

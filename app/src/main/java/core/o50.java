@@ -201,7 +201,7 @@ public final class o50 extends AbstractC1150xy {
                         }
                     }
                 }
-                if (r60Var.ezDzCv6() != null) {
+//                 if (r60Var.ezDzCv6() != null) {
                     ViewOnAttachStateChangeListenerC1161y8 viewOnAttachStateChangeListenerC1161y8EzDzCv6 = r60Var.ezDzCv6();
                     viewOnAttachStateChangeListenerC1161y8EzDzCv6.rGxYDgGQl.add(this.wG8XtF);
                     viewOnAttachStateChangeListenerC1161y8EzDzCv6.ul9uLJUM(3);
@@ -234,7 +234,7 @@ public final class o50 extends AbstractC1150xy {
 
     public final synchronized ImageView.ScaleType QVd7WzeM() {
         r60 r60Var = this.LjzdkTaiR;
-        if (r60Var == null) {
+//         if (r60Var == null) {
             int i = s90.whjgU;
             s90.ezDzCv6("Ad should be associated with an ad view before calling getMediaviewScaleType()");
             return null;
@@ -274,7 +274,7 @@ public final class o50 extends AbstractC1150xy {
     public final synchronized void ezDzCv6(View view, int i) {
         if (((Boolean) C0433g5.l844Z.ezDzCv6.f6rOkeW(AbstractC0980tc.B5Ls0)).booleanValue()) {
             r60 r60Var = this.LjzdkTaiR;
-            if (r60Var != null) {
+//             if (r60Var != null) {
                 this.ETXmI.execute(new ns5W4r(this, view, r60Var instanceof a60, i));
             } else {
                 int i2 = s90.whjgU;
@@ -418,11 +418,11 @@ public final class o50 extends AbstractC1150xy {
         View viewVyNX2 = r60Var.VyNX2();
         r60Var.HFMOOd6dn();
         this.LyrUgTu.AAWjF6fH(viewVyNX2);
-        if (r60Var.Q6NpCu() != null) {
+//         if (r60Var.Q6NpCu() != null) {
             r60Var.Q6NpCu().setClickable(false);
             r60Var.Q6NpCu().removeAllViews();
         }
-        if (r60Var.ezDzCv6() != null) {
+//         if (r60Var.ezDzCv6() != null) {
             ViewOnAttachStateChangeListenerC1161y8 viewOnAttachStateChangeListenerC1161y8EzDzCv6 = r60Var.ezDzCv6();
             viewOnAttachStateChangeListenerC1161y8EzDzCv6.rGxYDgGQl.remove(this.wG8XtF);
         }
@@ -489,7 +489,7 @@ public final class o50 extends AbstractC1150xy {
         k60 k60Var;
         d60 d60Var = this.wZgCypW;
         r60 r60Var = this.LjzdkTaiR;
-        if (r60Var == null || (k60Var = d60Var.l844Z) == null || r60Var.Q6NpCu() == null || !d60Var.ezDzCv6.f6rOkeW()) {
+//         if (r60Var == null || (k60Var = d60Var.l844Z) == null || r60Var.Q6NpCu() == null || !d60Var.ezDzCv6.f6rOkeW()) {
             this.LyrUgTu.pCMOplmOO(view, view2, map, map2, z, QVd7WzeM());
             if (this.efpUr) {
                 u50Var = this.yzolvGg;

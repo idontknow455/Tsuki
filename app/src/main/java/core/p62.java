@@ -551,15 +551,15 @@ public final class p62 implements v52, eDfWaj {
                 break;
             }
 //             ?? r14 = u62VarArr[i11];
-            if (r14 != 0) {
+//             if (r14 != 0) {
                 if (lyWrbTPVjArr2[i11] == null || !zArr[i11]) {
                     obj2 = null;
                 } else if (z) {
                     obj2 = null;
-                    if (r14 instanceof i62) {
+//                     if (r14 instanceof i62) {
                     }
                 }
-                if (r14 instanceof i62) {
+//                 if (r14 instanceof i62) {
                     i62 i62Var = (i62) r14;
                     arrayList.remove(i62Var);
                     int i12 = i62Var.f6rOkeW.f6rOkeW;
@@ -743,10 +743,10 @@ public final class p62 implements v52, eDfWaj {
             } else if (z10) {
                 long jAAWjF6fH = AAWjF6fH(j);
                 for (i4 = 0; i4 < u62VarArr.length; i4++) {
-                    r4 = u62VarArr[i4];
-                    if (r4 != 0) {
+//                     r4 = u62VarArr[i4];
+//                     if (r4 != 0) {
                         zArr2[i4] = true;
-                        if (r4 instanceof i62) {
+//                         if (r4 instanceof i62) {
                             i62 i62Var3 = (i62) r4;
                             i62Var3.l844Z.clear();
                             i62Var3.HFMOOd6dn = null;
@@ -817,10 +817,10 @@ public final class p62 implements v52, eDfWaj {
         } else if (z10) {
             long jAAWjF6fH2 = AAWjF6fH(j);
             while (i4 < u62VarArr.length) {
-                r4 = u62VarArr[i4];
-                if (r4 != 0) {
+//                 r4 = u62VarArr[i4];
+//                 if (r4 != 0) {
                     zArr2[i4] = true;
-                    if (r4 instanceof i62) {
+//                     if (r4 instanceof i62) {
                         i62 i62Var4 = (i62) r4;
                         i62Var4.l844Z.clear();
                         i62Var4.HFMOOd6dn = null;

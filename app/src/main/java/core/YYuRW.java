@@ -324,17 +324,17 @@ public abstract class YYuRW {
                             while (it2.hasNext()) {
                                 length7 += ((F8KzipiH) it2.next()).whjgU.length;
                             }
-                            r6 = r7;
+//                             r6 = r7;
                             if (length7 <= 65536) {
                                 break;
                             }
                         } else {
-                            r6 = r20;
+//                             r6 = r20;
                         }
                         Set setKeySet = linkedHashMap.keySet();
                         setKeySet.getClass();
                         linkedHashMap.remove(BVWVeKmIb.vMWSEP5G(setKeySet));
-                        r20 = r6;
+//                         r20 = r6;
                     }
                 }
                 return f8KzipiHEzDzCv6;

@@ -103,14 +103,14 @@ public final class r51 implements Map, Serializable {
                 z = z5;
                 i2 = i5;
                 if (i8 == i4) {
-                    r5 = bArr;
+//                     r5 = bArr;
                     z4 = z;
                 } else {
                     sArr = new Object[3];
                     sArr[z ? 1 : 0] = bArr;
                     sArr[i2] = Integer.valueOf(i8);
                     sArr[2] = i41Var3;
-                    r5 = sArr;
+//                     r5 = sArr;
                     z4 = z;
                 }
             } else {
@@ -153,10 +153,10 @@ public final class r51 implements Map, Serializable {
                         }
                     }
                     if (i14 == i4) {
-                        r5 = sArr;
+//                         r5 = sArr;
                         z4 = z;
                     } else {
-                        r5 = new Object[]{sArr, Integer.valueOf(i14), i41Var4};
+//                         r5 = new Object[]{sArr, Integer.valueOf(i14), i41Var4};
                         z4 = z;
                     }
                 } else {
@@ -203,20 +203,20 @@ public final class r51 implements Map, Serializable {
                     }
                     c = c3;
                     if (i21 == i4) {
-                        r3 = iArr;
-                        r16 = z;
+//                         r3 = iArr;
+//                         r16 = z;
                     } else {
                         Object[] objArr3 = new Object[3];
                         objArr3[0] = iArr;
                         objArr3[1] = Integer.valueOf(i21);
                         objArr3[c] = i41Var2;
-                        r3 = objArr3;
-                        r16 = z;
+//                         r3 = objArr3;
+//                         r16 = z;
                     }
                 }
             }
             z3 = r3 instanceof Object[];
-            r4 = r3;
+//             r4 = r3;
             if (z3) {
                 objArr2 = (Object[]) r3;
                 i41Var = (i41) objArr2[c];
@@ -227,7 +227,7 @@ public final class r51 implements Map, Serializable {
                 Object obj10 = objArr2[r16];
                 int iIntValue = ((Integer) objArr2[i2]).intValue();
                 objArrCopyOf = Arrays.copyOf(objArrCopyOf, iIntValue + iIntValue);
-                r4 = obj10;
+//                 r4 = obj10;
                 i4 = iIntValue;
             }
             return new r51(i4, r4, objArrCopyOf);
@@ -238,10 +238,10 @@ public final class r51 implements Map, Serializable {
         i4 = 1;
         i2 = 1;
         c = 2;
-        r3 = r5;
-        r16 = z4;
+//         r3 = r5;
+//         r16 = z4;
         z3 = r3 instanceof Object[];
-        r4 = r3;
+//         r4 = r3;
         if (z3) {
             objArr2 = (Object[]) r3;
             i41Var = (i41) objArr2[c];
@@ -252,7 +252,7 @@ public final class r51 implements Map, Serializable {
             Object obj11 = objArr2[r16];
             int iIntValue2 = ((Integer) objArr2[i2]).intValue();
             objArrCopyOf = Arrays.copyOf(objArrCopyOf, iIntValue2 + iIntValue2);
-            r4 = obj11;
+//             r4 = obj11;
             i4 = iIntValue2;
         }
         return new r51(i4, r4, objArrCopyOf);

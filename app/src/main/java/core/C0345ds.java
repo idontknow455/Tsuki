@@ -177,7 +177,7 @@ public final class C0345ds extends AbstractC0309cs {
                                                 str4 = "badUrl";
                                                 str6 = str12;
                                                 fileOutputStream = null;
-                                                r8 = str6;
+//                                                 r8 = str6;
                                                 if (e instanceof RuntimeException) {
                                                     h32.YjE2wtb2.pCMOplmOO.ul9uLJUM("VideoStreamFullFileCache.preload", e);
                                                 }
@@ -205,7 +205,7 @@ public final class C0345ds extends AbstractC0309cs {
                                             string = null;
                                             str6 = str5;
                                             fileOutputStream = null;
-                                            r8 = str6;
+//                                             r8 = str6;
                                             if (e instanceof RuntimeException) {
                                                 h32.YjE2wtb2.pCMOplmOO.ul9uLJUM("VideoStreamFullFileCache.preload", e);
                                             }
@@ -297,7 +297,7 @@ public final class C0345ds extends AbstractC0309cs {
                                                             byteBufferAllocate.clear();
                                                             try {
                                                                 if (System.currentTimeMillis() - jCurrentTimeMillis > 1000 * jLongValue2) {
-                                                                    r10 = strConcat;
+//                                                                     r10 = strConcat;
                                                                     i2 = 5;
                                                                     str4 = "downloadTimeout";
                                                                     String string7 = Long.toString(jLongValue2);
@@ -386,8 +386,8 @@ public final class C0345ds extends AbstractC0309cs {
                                                             } catch (IOException | RuntimeException e9) {
                                                                 e = e9;
                                                                 string = null;
-                                                                r9 = i21;
-                                                                r10 = r9;
+//                                                                 r9 = i21;
+//                                                                 r10 = r9;
                                                             }
                                                         } catch (IOException | RuntimeException e10) {
                                                             e = e10;
@@ -410,7 +410,7 @@ public final class C0345ds extends AbstractC0309cs {
                                                                 e = e11;
                                                                 str4 = "sizeExceeded";
                                                                 string = string10;
-                                                                r9 = str15;
+//                                                                 r9 = str15;
                                                             }
                                                         } catch (IOException | RuntimeException e12) {
                                                             e = e12;
@@ -418,12 +418,12 @@ public final class C0345ds extends AbstractC0309cs {
                                                             fileOutputStream = fileOutputStream2;
                                                             string = null;
                                                             this = this;
-                                                            r8 = str15;
+//                                                             r8 = str15;
                                                         }
                                                     }
-                                                    r10 = r9;
+//                                                     r10 = r9;
                                                     fileOutputStream = fileOutputStream2;
-                                                    r8 = r10;
+//                                                     r8 = r10;
                                                     if (e instanceof RuntimeException) {
                                                         h32.YjE2wtb2.pCMOplmOO.ul9uLJUM("VideoStreamFullFileCache.preload", e);
                                                     }
@@ -481,7 +481,7 @@ public final class C0345ds extends AbstractC0309cs {
                                             fileOutputStream = fileOutputStream2;
                                             str4 = str2;
                                             string = null;
-                                            r8 = str7;
+//                                             r8 = str7;
                                             if (e instanceof RuntimeException) {
                                                 h32.YjE2wtb2.pCMOplmOO.ul9uLJUM("VideoStreamFullFileCache.preload", e);
                                             }
@@ -515,7 +515,7 @@ public final class C0345ds extends AbstractC0309cs {
                                     string = null;
                                     str6 = str5;
                                     fileOutputStream = null;
-                                    r8 = str6;
+//                                     r8 = str6;
                                     if (e instanceof RuntimeException) {
                                         h32.YjE2wtb2.pCMOplmOO.ul9uLJUM("VideoStreamFullFileCache.preload", e);
                                     }
@@ -545,7 +545,7 @@ public final class C0345ds extends AbstractC0309cs {
                                 string = null;
                                 str6 = str5;
                                 fileOutputStream = null;
-                                r8 = str6;
+//                                 r8 = str6;
                                 if (e instanceof RuntimeException) {
                                     h32.YjE2wtb2.pCMOplmOO.ul9uLJUM("VideoStreamFullFileCache.preload", e);
                                 }
@@ -574,7 +574,7 @@ public final class C0345ds extends AbstractC0309cs {
                                 string = null;
                                 str6 = str5;
                                 fileOutputStream = null;
-                                r8 = str6;
+//                                 r8 = str6;
                                 if (e instanceof RuntimeException) {
                                     h32.YjE2wtb2.pCMOplmOO.ul9uLJUM("VideoStreamFullFileCache.preload", e);
                                 }

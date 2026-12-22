@@ -220,8 +220,8 @@ public final class C1138xm implements xN5HsWy5r, b5dEjDG7, aeJj2uU, Ko0TMs, INDk
     }
 
     public Enum K9OlLG(Object obj) throws GeneralSecurityException {
-        Enum r1 = (Enum) ((Map) this.QVd7WzeM).get(obj);
-        if (r1 != null) {
+//         Enum r1 = (Enum) ((Map) this.QVd7WzeM).get(obj);
+//         if (r1 != null) {
 //             return r1;
         }
         throw new GeneralSecurityException("Unable to convert object enum: ".concat(String.valueOf(obj)));

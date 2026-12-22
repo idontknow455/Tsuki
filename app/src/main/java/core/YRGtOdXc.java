@@ -351,7 +351,7 @@ public final class YRGtOdXc {
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.deduceType(FixTypesVisitor.java:241)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryDeduceTypes(FixTypesVisitor.java:224)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r0v39 ??, new type: android.widget.TextView
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
@@ -362,7 +362,7 @@ public final class YRGtOdXc {
 //     	at java.base/java.util.ArrayList.forEach(Unknown Source)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.runTypePropagation(TypeInferenceVisitor.java:103)
 //     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:75)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
 //     	at jadx.core.dex.visitors.typeinference.TypeUpdate.applyWithWiderIgnSame(TypeUpdate.java:73)
@@ -370,7 +370,7 @@ public final class YRGtOdXc {
 //     	at jadx.core.dex.visitors.typeinference.TypeSearch.run(TypeSearch.java:76)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.runMultiVariableSearch(FixTypesVisitor.java:119)
 //     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-    Caused by: java.lang.NullPointerException
+//     Caused by: java.lang.NullPointerException
 //      */
     public static void w0KhwPmH4(final Activity activity, final lavxrMEB lavxrmeb, int i) {
         Bitmap bitmapDecodeStream;
@@ -542,7 +542,7 @@ public final class YRGtOdXc {
         layoutParams2.leftMargin = TsukiUiKit.UHRdfFZU(displayMetrics2, 13.0f);
         linearLayout3.setLayoutParams(layoutParams2);
         TextView textView = new TextView(activity);
-        textView.setText("ALLUKA 繝ｻ繧托ｽｽ・ｷ TsukiX");
+        textView.setText("ALLUKA 郢晢ｽｻ郢ｧ謇假ｽｽ・ｽ繝ｻ・ｷ TsukiX");
         textView.setTextColor(TsukiUiKit.CGCJaHsiIM);
         textView.setTextSize(2, 10.5f);
         Typeface typeface = Typeface.SANS_SERIF;
@@ -552,7 +552,7 @@ public final class YRGtOdXc {
         if (z3) {
             str = "System Notice";
         } else if (lavxrmeb.rebHBOT7M.length() > 0) {
-            str = "App Update 繝ｻ繧托ｽｽ・ｷ " + lavxrmeb.rebHBOT7M;
+            str = "App Update 郢晢ｽｻ郢ｧ謇假ｽｽ・ｽ繝ｻ・ｷ " + lavxrmeb.rebHBOT7M;
         } else {
             str = "App Update";
         }
@@ -630,7 +630,7 @@ public final class YRGtOdXc {
             textView6.setTypeface(typeface2, 0);
             linearLayout4.addView(textView6);
             TextView textView7 = new TextView(activity);
-            textView7.setText("  驕ｶ鄙ｫ繝ｻ ");
+            textView7.setText("  鬩包ｽｶ驗呻ｽｫ郢晢ｽｻ ");
             textView7.setTextColor(-9276814);
             textView7.setTextSize(2, 12.5f);
             linearLayout4.addView(textView7);
@@ -837,7 +837,7 @@ public final class YRGtOdXc {
 //             	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:414)
 //             	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:402)
 //             	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:352)
-            Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r20v0 ??
+//             Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r20v0 ??
 //             	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
 //             */
 //         /*

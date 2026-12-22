@@ -242,18 +242,18 @@ public final /* synthetic */ class yniGfN6 implements Function {
                             }
                             z = z4;
                             c = 2;
-                            r6 = bArr;
+//                             r6 = bArr;
                             z2 = z;
                             if (i8 == iIntValue) {
-                                r2 = r6;
-                                r16 = z2;
+//                                 r2 = r6;
+//                                 r16 = z2;
                             } else {
                                 sArr = new Object[3];
                                 sArr[z ? 1 : 0] = bArr;
                                 sArr[1] = Integer.valueOf(i8);
                                 sArr[2] = vZec3yRV2;
-                                r2 = sArr;
-                                r16 = z;
+//                                 r2 = sArr;
+//                                 r16 = z;
                             }
                         } else {
                             z = false;
@@ -295,13 +295,13 @@ public final /* synthetic */ class yniGfN6 implements Function {
                                     }
                                 }
                                 if (i14 == iIntValue) {
-                                    r2 = sArr;
-                                    r16 = z;
+//                                     r2 = sArr;
+//                                     r16 = z;
                                 } else {
-                                    r6 = new Object[]{sArr, Integer.valueOf(i14), vZec3yRV3};
+//                                     r6 = new Object[]{sArr, Integer.valueOf(i14), vZec3yRV3};
                                     z2 = z;
-                                    r2 = r6;
-                                    r16 = z2;
+//                                     r2 = r6;
+//                                     r16 = z2;
                                 }
                             } else {
                                 sArr = new int[iRGxYDgGQl];
@@ -319,7 +319,7 @@ public final /* synthetic */ class yniGfN6 implements Function {
                                     while (true) {
                                         int i24 = iF6rOkeW7 & i6;
 //                                         ?? r15 = sArr[i24];
-                                        if (r15 == b) {
+//                                         if (r15 == b) {
                                             sArr[i24] = i22;
                                             if (i21 < i20) {
                                                 objArrCopyOf2[i22] = obj9;
@@ -344,13 +344,13 @@ public final /* synthetic */ class yniGfN6 implements Function {
                                     b = -1;
                                 }
                                 if (i21 == iIntValue) {
-                                    r2 = sArr;
-                                    r16 = z;
+//                                     r2 = sArr;
+//                                     r16 = z;
                                 } else {
-                                    r6 = new Object[]{sArr, Integer.valueOf(i21), vZec3yRV};
+//                                     r6 = new Object[]{sArr, Integer.valueOf(i21), vZec3yRV};
                                     z2 = z;
-                                    r2 = r6;
-                                    r16 = z2;
+//                                     r2 = r6;
+//                                     r16 = z2;
                                 }
                             }
                         }
@@ -363,7 +363,7 @@ public final /* synthetic */ class yniGfN6 implements Function {
                         Object obj12 = objArr2[r16];
                         iIntValue = ((Integer) objArr2[1]).intValue();
                         objArrCopyOf2 = Arrays.copyOf(objArrCopyOf2, iIntValue + iIntValue);
-                        r3 = obj12;
+//                         r3 = obj12;
                     }
                     kOhSKqo = new KOhSKqo(iIntValue, r3, objArrCopyOf2);
                 }

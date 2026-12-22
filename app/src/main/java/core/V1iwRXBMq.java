@@ -139,7 +139,7 @@ public final class V1iwRXBMq {
                     CharSequence charSequenceSubSequence2 = charSequence3.subSequence(ellipsisCount, charSequence3.length());
                     CharSequence[] charSequenceArr = new CharSequence[3];
                     charSequenceArr[0] = charSequenceSubSequence;
-                    charSequenceArr[i13] = "…";
+                    charSequenceArr[i13] = "窶ｦ";
                     i9 = 2;
                     charSequenceArr[2] = charSequenceSubSequence2;
                     CharSequence charSequenceConcat = TextUtils.concat(charSequenceArr);
@@ -154,7 +154,7 @@ public final class V1iwRXBMq {
                 } else {
                     int iHFMOOd6dn = uj7tU9.HFMOOd6dn(j);
                     for (int i23 = 0; i23 < i22; i23++) {
-                        if (r6KShBp3F6rOkeW.l844Z(i23) > iHFMOOd6dn) {
+//                         if (r6KShBp3F6rOkeW.l844Z(i23) > iHFMOOd6dn) {
                             i22 = i23;
                             break;
                         }
@@ -628,7 +628,7 @@ public final class V1iwRXBMq {
     public final void l844Z(aj7olK aj7olk) {
         Canvas canvasF6rOkeW = Huh3c.f6rOkeW(aj7olk);
         R6KShBp3 r6KShBp3 = this.ul9uLJUM;
-        if (r6KShBp3.ul9uLJUM) {
+//         if (r6KShBp3.ul9uLJUM) {
             canvasF6rOkeW.save();
             canvasF6rOkeW.clipRect(0.0f, 0.0f, ul9uLJUM(), whjgU());
         }
@@ -644,7 +644,7 @@ public final class V1iwRXBMq {
                 canvasF6rOkeW.translate(0.0f, (-1.0f) * i);
             }
         }
-        if (r6KShBp3.ul9uLJUM) {
+//         if (r6KShBp3.ul9uLJUM) {
             canvasF6rOkeW.restore();
         }
     }

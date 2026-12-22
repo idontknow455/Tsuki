@@ -63,7 +63,7 @@ public final /* synthetic */ class tvhOt implements OeH2scV0n {
                             iSrlW8ZYG isrlw8zyg = iSrlW8ZYG.ADIKda;
 //                             ?? r9 = obj6;
                             if (obj6 == null) {
-                                r9 = isrlw8zyg;
+//                                 r9 = isrlw8zyg;
                             }
                             ArrayList arrayList2 = new ArrayList();
                             for (kQodHQ kqodhq : r9) {

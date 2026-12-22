@@ -230,8 +230,8 @@ public final class bkAoTYPI extends ml5g8EE implements HZG6iE9 {
                                     }
                                 } catch (Exception e2) {
                                     e = e2;
-                                    r12 = umloksz7;
-                                    r13 = mqzS0vao3;
+//                                     r12 = umloksz7;
+//                                     r13 = mqzS0vao3;
                                     list.getClass();
                                     if (!(e instanceof UbWvtI5)) {
                                         if (ExportCodecCompatHelper.isEncoderOrMediaException(e)) {
@@ -274,7 +274,7 @@ public final class bkAoTYPI extends ml5g8EE implements HZG6iE9 {
                                                     if (jFloor > j5) {
                                                         jFloor = j5;
                                                     }
-                                                    if (r13.ezDzCv6.contains(Integer.valueOf(i4))) {
+//                                                     if (r13.ezDzCv6.contains(Integer.valueOf(i4))) {
                                                         j = jFloor;
                                                         cIEeezFy2 = cIEeezFy3;
                                                         xiow1c = xiow1c2;
@@ -327,8 +327,8 @@ public final class bkAoTYPI extends ml5g8EE implements HZG6iE9 {
                                 umloksz2 = umloksz7;
                                 mqzS0vao = mqzS0vao3;
                                 qMBjA = qMBjA2;
-                                r12 = sg9pt;
-                                r13 = qMBjA;
+//                                 r12 = sg9pt;
+//                                 r13 = qMBjA;
                                 list.getClass();
                                 if (!(e instanceof UbWvtI5)) {
                                     if (ExportCodecCompatHelper.isEncoderOrMediaException(e)) {
@@ -352,8 +352,8 @@ public final class bkAoTYPI extends ml5g8EE implements HZG6iE9 {
                             qMBjA = qMBjA2;
                             umloksz2 = umloksz;
                             mqzS0vao = mqzS0vao3;
-                            r12 = sg9pt;
-                            r13 = qMBjA;
+//                             r12 = sg9pt;
+//                             r13 = qMBjA;
                             list.getClass();
                             if (!(e instanceof UbWvtI5)) {
                                 if (ExportCodecCompatHelper.isEncoderOrMediaException(e)) {

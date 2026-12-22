@@ -51,7 +51,7 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
             c0922rs.getClass();
             c0922rs.O6GpiiET(uriArr, ByteBuffer.allocate(0), false);
 //             ?? r0 = (InterfaceC1218zs) r4.QVd7WzeM.get();
-            if (r0 != 0) {
+//             if (r0 != 0) {
 //                 r0.kpJ6UDC(RGxYDgGQl, r4);
             }
             h32.YjE2wtb2.QVd7WzeM.getClass();
@@ -63,8 +63,8 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
             long jIntValue = ((Integer) c0433g5.ezDzCv6.f6rOkeW(AbstractC0980tc.efpUr)).intValue();
             boolean zBooleanValue = ((Boolean) c0433g5.ezDzCv6.f6rOkeW(AbstractC0980tc.WNWt17i)).booleanValue();
             long j3 = -1;
-            r4 = r4;
-            r5 = r5;
+//             r4 = r4;
+//             r5 = r5;
             RGxYDgGQl = RGxYDgGQl;
             while (true) {
                 synchronized (this) {
@@ -78,10 +78,10 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                             sb.append(str2);
                             throw new IOException(sb.toString());
                         }
-                        if (r4.LyrUgTu) {
+//                         if (r4.LyrUgTu) {
                             throw new IOException("Abort requested before buffering finished. ");
                         }
-                        if (r4.wZgCypW) {
+//                         if (r4.wZgCypW) {
                             return true;
                         }
                         ry1 ry1Var = r4.ETXmI.wZgCypW;
@@ -100,8 +100,8 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                                     } catch (Throwable th) {
                                         th = th;
                                         z = false;
-                                        r1 = r4;
-                                        r3 = r5;
+//                                         r1 = r4;
+//                                         r3 = r5;
                                     }
                                 } else {
                                     j2 = -1;
@@ -122,7 +122,7 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                                         j3 = j;
                                     } catch (Throwable th2) {
                                         th = th2;
-                                        r2 = this;
+//                                         r2 = this;
                                         RGxYDgGQl = RGxYDgGQl;
                                         RGxYDgGQl = str;
                                         throw th;
@@ -130,7 +130,7 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                                 } catch (Throwable th3) {
                                     th = th3;
                                     z = false;
-                                    r2 = this;
+//                                     r2 = this;
                                     RGxYDgGQl = RGxYDgGQl;
                                     RGxYDgGQl = str;
                                     throw th;
@@ -140,8 +140,8 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                                 RGxYDgGQl = jA18VK;
                                 j = jISKYepzJ;
                             }
-                            r2 = (j > RGxYDgGQl ? 1 : (j == RGxYDgGQl ? 0 : -1));
-                            if (r2 >= 0) {
+//                             r2 = (j > RGxYDgGQl ? 1 : (j == RGxYDgGQl ? 0 : -1));
+//                             if (r2 >= 0) {
                                 C0456gs c0456gs = this;
                                 String str5 = str;
                                 try {
@@ -149,8 +149,8 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                                     return true;
                                 } catch (Throwable th4) {
                                     th = th4;
-                                    r1 = c0456gs;
-                                    r3 = str5;
+//                                     r1 = c0456gs;
+//                                     r3 = str5;
                                 }
                             } else {
                                 try {
@@ -159,7 +159,7 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                                     if (c0456gs2.ETXmI.rj2oTU >= jIntValue && j > 0) {
                                         return true;
                                     }
-                                    r2 = c0456gs2;
+//                                     r2 = c0456gs2;
                                 } catch (Throwable th5) {
                                     th = th5;
                                 }
@@ -171,7 +171,7 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                             jLongValue2 = jLongValue2;
                             jIntValue = jIntValue;
                             RGxYDgGQl = r5;
-                            r2 = r4;
+//                             r2 = r4;
                         }
                         try {
 //                             r2.wait(jLongValue);
@@ -181,11 +181,11 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                     } catch (Throwable th6) {
                         th = th6;
                         z = z2;
-                        r1 = r4;
-                        r3 = r5;
+//                         r1 = r4;
+//                         r3 = r5;
                     }
                     RGxYDgGQl = r3;
-                    r2 = r1;
+//                     r2 = r1;
                 }
                 try {
                     throw th;
@@ -201,8 +201,8 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
                     return z;
                 }
                 jLongValue = jLongValue;
-                r4 = r2;
-                r5 = RGxYDgGQl;
+//                 r4 = r2;
+//                 r5 = RGxYDgGQl;
                 RGxYDgGQl = RGxYDgGQl;
                 jLongValue2 = jLongValue2;
                 jIntValue = jIntValue;
@@ -215,7 +215,7 @@ public final class C0456gs extends AbstractC0309cs implements InterfaceC0344dr {
             RGxYDgGQl = RGxYDgGQl;
             z = z2;
             RGxYDgGQl = r5;
-            r2 = r4;
+//             r2 = r4;
         }
     }
 

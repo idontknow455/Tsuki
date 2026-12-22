@@ -1991,7 +1991,7 @@ public final class gl4grg extends z42 {
         this.eV98xC0 = false;
         int i = this.K9OlLG;
         r42 r42Var = this.EdgpIq;
-        if (r42Var != null) {
+//         if (r42Var != null) {
             if (this.GzHHoVv == null) {
                 u42 u42Var = this.QsFrG;
                 u42Var.getClass();
@@ -2294,7 +2294,7 @@ public final class gl4grg extends z42 {
             int iIntValue2 = ((Integer) obj).intValue();
             this.Dvw0y = iIntValue2;
             r42 r42Var = this.EdgpIq;
-            if (r42Var != null) {
+//             if (r42Var != null) {
                 r42Var.LyrUgTu(iIntValue2);
                 return;
             }
@@ -2357,7 +2357,7 @@ public final class gl4grg extends z42 {
                 obj.getClass();
                 this.uvZhFkX = ((Integer) obj).intValue();
                 r42 r42Var2 = this.EdgpIq;
-                if (r42Var2 != null && Build.VERSION.SDK_INT >= 35) {
+//                 if (r42Var2 != null && Build.VERSION.SDK_INT >= 35) {
                     Bundle bundle = new Bundle();
                     bundle.putInt("importance", Math.max(0, -this.uvZhFkX));
                     r42Var2.UgSSdblux(bundle);
@@ -2580,7 +2580,7 @@ public final class gl4grg extends z42 {
     @Override // core.z42
     public final void nRQYckxJL(i42 i42Var, MediaFormat mediaFormat) {
         r42 r42Var = this.EdgpIq;
-        if (r42Var != null) {
+//         if (r42Var != null) {
             r42Var.LyrUgTu(this.Dvw0y);
         }
         mediaFormat.getClass();

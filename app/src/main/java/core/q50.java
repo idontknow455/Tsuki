@@ -248,31 +248,31 @@ public abstract class q50 {
 //         if (r0.equals("07") != true) goto L810;
 //      */
     
-        r2 = null;
+//         r2 = null;
 //      */
     
-        r2 = null;
+//         r2 = null;
 //      */
     
-        r2 = null;
+//         r2 = null;
 //      */
     
-        r2 = null;
+//         r2 = null;
 //      */
     
-        r2 = null;
+//         r2 = null;
 //      */
     
-        r2 = null;
+//         r2 = null;
 //      */
     
-        r2 = null;
+//         r2 = null;
 //      */
     
-        r2 = null;
+//         r2 = null;
 //      */
     
-        r2 = null;
+//         r2 = null;
 //      */
     
 //         if (r0.equals("06") != true) goto L811;

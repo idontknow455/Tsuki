@@ -15,7 +15,7 @@ public final class OymPr extends aPndiDPVp implements Da39ps, Serializable {
         if (!(obj instanceof Enum)) {
             return false;
         }
-        Enum r3 = (Enum) obj;
+//         Enum r3 = (Enum) obj;
         return ((Enum) vgE25n5N.K54fJgGL(r3.ordinal(), this.ADIKda)) == r3;
     }
 
@@ -35,7 +35,7 @@ public final class OymPr extends aPndiDPVp implements Da39ps, Serializable {
         if (!(obj instanceof Enum)) {
             return -1;
         }
-        Enum r3 = (Enum) obj;
+//         Enum r3 = (Enum) obj;
         int iOrdinal = r3.ordinal();
         if (((Enum) vgE25n5N.K54fJgGL(iOrdinal, this.ADIKda)) == r3) {
             return iOrdinal;
@@ -53,7 +53,7 @@ public final class OymPr extends aPndiDPVp implements Da39ps, Serializable {
         if (!(obj instanceof Enum)) {
             return -1;
         }
-        Enum r3 = (Enum) obj;
+//         Enum r3 = (Enum) obj;
         int iOrdinal = r3.ordinal();
         if (((Enum) vgE25n5N.K54fJgGL(iOrdinal, this.ADIKda)) == r3) {
             return iOrdinal;

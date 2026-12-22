@@ -9,7 +9,7 @@ public final class v32 extends FrameLayout implements View.OnClickListener {
     public final ImageButton ADIKda;
 
     
-        r0 = null;
+//         r0 = null;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

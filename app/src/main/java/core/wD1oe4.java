@@ -302,7 +302,7 @@ public final /* synthetic */ class wD1oe4 implements dLG4I {
 //                                 	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:414)
 //                                 	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:402)
 //                                 	at jadx.core.dex.nodes.ClassNode.getCode(ClassNode.java:352)
-                                Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r6v12 long
+//                                 Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r6v12 long
 //                                 	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
 //                                 */
 //                             /*

@@ -28,7 +28,7 @@ public class igZqu extends KEnXnDQ4 implements Dnch79Iri, QfjWaFuW1, EevsR {
             this.ADIKda = this;
             this = this;
         } else {
-            r2 = qfjWaFuW1;
+//             r2 = qfjWaFuW1;
         }
         return obj.equals(r2);
     }

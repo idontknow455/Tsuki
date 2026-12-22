@@ -6239,7 +6239,7 @@ public final class v12 implements h22 {
             if (i >= iArr.length) {
                 this.UgSSdblux.getClass();
                 r22 r22Var = ((q02) obj).zzc;
-                if (r22Var.ul9uLJUM) {
+//                 if (r22Var.ul9uLJUM) {
                     r22Var.ul9uLJUM = false;
                     return;
                 }

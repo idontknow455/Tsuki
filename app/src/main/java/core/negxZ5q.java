@@ -100,7 +100,7 @@ public final class negxZ5q {
                     }
                     z = false;
                     f3 = 0.0f;
-                    r1 = path4;
+//                     r1 = path4;
                 } else {
                     if (lpDEzQ097.w1oFEcp8(i3scfw) <= 0.0f) {
                         return null;
@@ -170,16 +170,16 @@ public final class negxZ5q {
                         path = new Path();
                         paint.getFillPath(path5, path);
                     }
-                    r1 = path;
+//                     r1 = path;
                 }
 //                 ?? path6 = new Path();
                 zOp = path6.op(r1, new Path(), Path.Op.UNION);
-                r0 = path6;
+//                 r0 = path6;
                 if (!zOp) {
-                    r0 = vima6;
+//                     r0 = vima6;
                 }
-                if (r0 != 0) {
-                    r1 = r0;
+//                 if (r0 != 0) {
+//                     r1 = r0;
                 }
                 z2 = z;
                 pathMeasure = new PathMeasure(r1, z2);
@@ -214,7 +214,7 @@ public final class negxZ5q {
                         if (arrayList.isEmpty()) {
                             return vima6;
                         }
-                        if (r1.getFillType() == Path.FillType.EVEN_ODD) {
+//                         if (r1.getFillType() == Path.FillType.EVEN_ODD) {
                             jVpAf = JVpAf.AAWjF6fH;
                         } else {
                             jVpAf = JVpAf.ADIKda;
@@ -261,7 +261,7 @@ public final class negxZ5q {
                 z = false;
                 f3 = 0.0f;
                 vima6 = null;
-                r1 = path3;
+//                 r1 = path3;
             }
             return null;
         }
@@ -284,17 +284,17 @@ public final class negxZ5q {
             z = false;
             f3 = 0.0f;
             vima6 = null;
-            r1 = path3;
+//             r1 = path3;
         }
         return null;
 //         ?? path11 = new Path();
         zOp = path11.op(r1, new Path(), Path.Op.UNION);
-        r0 = path11;
+//         r0 = path11;
         if (!zOp) {
-            r0 = vima6;
+//             r0 = vima6;
         }
-        if (r0 != 0) {
-            r1 = r0;
+//         if (r0 != 0) {
+//             r1 = r0;
         }
         z2 = z;
         pathMeasure = new PathMeasure(r1, z2);
@@ -329,7 +329,7 @@ public final class negxZ5q {
                 if (arrayList.isEmpty()) {
                     return vima6;
                 }
-                if (r1.getFillType() == Path.FillType.EVEN_ODD) {
+//                 if (r1.getFillType() == Path.FillType.EVEN_ODD) {
                     jVpAf = JVpAf.AAWjF6fH;
                 } else {
                     jVpAf = JVpAf.ADIKda;

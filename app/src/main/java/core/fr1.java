@@ -208,7 +208,7 @@ public final class fr1 {
                 z = z;
             }
             i = i2;
-            r18 = z;
+//             r18 = z;
         } else {
             i = 0;
 //             r18 = 1;

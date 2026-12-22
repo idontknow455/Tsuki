@@ -307,11 +307,11 @@ public final class uJAF4F implements INDktqpx {
             fSqrt = ((float) Math.sqrt(UIZMtGUH.whjgU(h2ruVEzDzCv11, h2ruVEzDzCv11))) * 0.15f;
             Float fValueOf2 = Float.valueOf(fSqrt);
             if (Math.abs(fSqrt) <= Float.MAX_VALUE || fSqrt <= 1.0E-5f) {
-                r8 = h2ruV2;
+//                 r8 = h2ruV2;
             } else {
-                r8 = fValueOf2;
+//                 r8 = fValueOf2;
             }
-            if (r8 != 0) {
+//             if (r8 != 0) {
                 fFloatValue = r8.floatValue();
             } else {
                 fFloatValue = 1.0f;
@@ -322,14 +322,14 @@ public final class uJAF4F implements INDktqpx {
             float fSqrt4 = ((float) Math.sqrt(UIZMtGUH.whjgU(h2ruVEzDzCv12, h2ruVEzDzCv12))) * 3.0f;
             Float fValueOf3 = Float.valueOf(fSqrt4);
             if (Math.abs(fSqrt4) <= Float.MAX_VALUE) {
-                r4 = fValueOf3;
+//                 r4 = fValueOf3;
                 if (fSqrt4 <= 1.0E-5f) {
-                    r4 = h2ruV2;
+//                     r4 = h2ruV2;
                 }
             } else {
-                r4 = h2ruV2;
+//                 r4 = h2ruV2;
             }
-            if (r4 != 0) {
+//             if (r4 != 0) {
                 fFloatValue = r4.floatValue();
             } else {
                 eQlr9C eqlr9c9 = UIZMtGUH.f6rOkeW;
@@ -338,11 +338,11 @@ public final class uJAF4F implements INDktqpx {
                 fSqrt = ((float) Math.sqrt(UIZMtGUH.whjgU(h2ruVEzDzCv13, h2ruVEzDzCv13))) * 0.15f;
                 Float fValueOf4 = Float.valueOf(fSqrt);
                 if (Math.abs(fSqrt) <= Float.MAX_VALUE) {
-                    r8 = h2ruV2;
+//                     r8 = h2ruV2;
                 } else {
-                    r8 = h2ruV2;
+//                     r8 = h2ruV2;
                 }
-                if (r8 != 0) {
+//                 if (r8 != 0) {
                     fFloatValue = r8.floatValue();
                 } else {
                     fFloatValue = 1.0f;

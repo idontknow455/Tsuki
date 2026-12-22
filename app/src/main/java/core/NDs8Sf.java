@@ -784,7 +784,7 @@ public abstract class NDs8Sf {
 //                     	at jadx.core.dex.nodes.ClassNode.generateClassCode(ClassNode.java:414)
 //                     	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:402)
 //                     	at jadx.core.dex.nodes.ClassNode.decompile(ClassNode.java:320)
-                    Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r20v0 java.lang.String
+//                     Caused by: jadx.core.utils.exceptions.JadxRuntimeException: Code variable not set in r20v0 java.lang.String
 //                     	at jadx.core.dex.instructions.args.SSAVar.getCodeVar(SSAVar.java:236)
 //                     */
 //                 /*

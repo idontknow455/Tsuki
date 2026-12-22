@@ -72,13 +72,13 @@ public final class NRj9U {
 //         if (r2 == 0) goto L169;
 //      */
     
-        r22 = r15;
+//         r22 = r15;
 //      */
     
-        r9 = r1;
-        r1 = r2;
-        r2 = null;
-        r22 = r15;
+//         r9 = r1;
+//         r1 = r2;
+//         r2 = null;
+//         r22 = r15;
 //      */
     
 //         if (r2 == 0) goto L169;

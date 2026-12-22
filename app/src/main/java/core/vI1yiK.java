@@ -23,7 +23,7 @@ public final class vI1yiK extends VpuE4n implements dLG4I {
                 return Boolean.valueOf(view.getParent().requestSendAccessibilityEvent(view, (AccessibilityEvent) obj));
             default:
                 R8tzIvSF r8tzIvSF = (R8tzIvSF) obj;
-                if (r8tzIvSF.AAWjF6fH.contains(r8tzIvSF)) {
+//                 if (r8tzIvSF.AAWjF6fH.contains(r8tzIvSF)) {
                     iibfhl6.ul9uLJUM.getSnapshotObserver().f6rOkeW(r8tzIvSF, iibfhl6.vnhhF08tq, new Ws0Rd(r8tzIvSF, 1, iibfhl6));
                 }
                 return RHta768t.f6rOkeW;

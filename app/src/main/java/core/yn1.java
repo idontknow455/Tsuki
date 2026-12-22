@@ -2769,7 +2769,7 @@ public final class yn1 implements ho1 {
 //         if (VqSO4Lt(r1, r2, r3, r4, r5) != false) goto L229;
 //      */
     
-        r0 = r12 << 3;
+//         r0 = r12 << 3;
 //      */
     
 //         if (VqSO4Lt(r1, r2, r3, r4, r5) != false) goto L229;

@@ -76,40 +76,40 @@ public abstract /* synthetic */ class lw0 {
 //             if (r5 == 0) goto L6
 //             return r0
 //         L6:
-            int r4 = r4 - r3
+//             int r4 = r4 - r3
 //             return r4
 //         L8:
 //             if (r5 != 0) goto Ld
 //             if (r3 > r2) goto L16
 //             goto L11
 //         Ld:
-            int r1 = r4 - r3
+//             int r1 = r4 - r3
 //             if (r1 <= r2) goto L16
 //         L11:
 //             if (r5 == 0) goto L14
 //             goto L21
 //         L14:
-            int r2 = r2 - r3
+//             int r2 = r2 - r3
 //             return r2
 //         L16:
 //             if (r5 == 0) goto L1b
 //             if (r3 > r2) goto L24
 //             goto L1f
 //         L1b:
-            int r1 = r4 - r3
+//             int r1 = r4 - r3
 //             if (r1 <= r2) goto L24
 //         L1f:
 //             if (r5 != 0) goto L22
 //         L21:
 //             return r2
 //         L22:
-            int r2 = r2 - r3
+//             int r2 = r2 - r3
 //             return r2
 //         L24:
 //             if (r5 != 0) goto L27
 //             return r0
 //         L27:
-            int r4 = r4 - r3
+//             int r4 = r4 - r3
 //             return r4
 //         */
         throw new UnsupportedOperationException("Not implemented):int");
@@ -187,7 +187,7 @@ public abstract /* synthetic */ class lw0 {
                 linkedHashMap = linkedHashMap3;
                 r7zjn = null;
             }
-            if (r7zjn != null) {
+//             if (r7zjn != null) {
                 iIntValue = r7zjn.f6rOkeW;
             } else {
                 Integer num2 = guo9vfan.LyrUgTu.f6rOkeW;
@@ -222,7 +222,7 @@ public abstract /* synthetic */ class lw0 {
             } else {
                 r7zjn2 = null;
             }
-            if (r7zjn2 != null) {
+//             if (r7zjn2 != null) {
                 z3 = false;
             }
         } else {
@@ -1226,7 +1226,7 @@ public abstract /* synthetic */ class lw0 {
         if (chValueOf == null) {
             String lowerCase6 = str.toLowerCase(Locale.ROOT);
             lowerCase6.getClass();
-            for (yluye yluyeVar : oq9Xze3p.w1oFEcp8(new yluye("left", 'l'), new yluye("right", 'r'), new yluye("髯晢ｽｾ繝ｻ・ｦ", 'l'), new yluye("髯ｷ・ｿ繝ｻ・ｳ", 'r'))) {
+            for (yluye yluyeVar : oq9Xze3p.w1oFEcp8(new yluye("left", 'l'), new yluye("right", 'r'), new yluye("鬮ｯ譎｢・ｽ・ｾ郢晢ｽｻ繝ｻ・ｦ", 'l'), new yluye("鬮ｯ・ｷ繝ｻ・ｿ郢晢ｽｻ繝ｻ・ｳ", 'r'))) {
                 String str5 = (String) yluyeVar.ADIKda;
                 Character ch = (Character) yluyeVar.AAWjF6fH;
                 ch.getClass();
@@ -3378,7 +3378,7 @@ public abstract /* synthetic */ class lw0 {
                 obj2 = th;
                 listRj2oTU = arrayList6;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -3560,7 +3560,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -3631,7 +3631,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -3642,7 +3642,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -3650,13 +3650,13 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity") && (list5 = (List) linkedHashMap.get(Integer.valueOf(i10))) != null) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                             }
                             obj6 = obj8;
                             i15 = i21;
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -3666,7 +3666,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -3754,7 +3754,7 @@ public abstract /* synthetic */ class lw0 {
                 tXEfk3 = tXEfk7;
                 listRj2oTU = arrayList7;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -3980,7 +3980,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -4051,7 +4051,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -4062,7 +4062,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -4070,14 +4070,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -4087,7 +4087,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -4163,7 +4163,7 @@ public abstract /* synthetic */ class lw0 {
                 tXEfk3 = tXEfk6;
                 listRj2oTU = arrayList8;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -4389,7 +4389,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -4460,7 +4460,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -4471,7 +4471,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -4479,14 +4479,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -4496,7 +4496,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -4527,7 +4527,7 @@ public abstract /* synthetic */ class lw0 {
                 tXEfk3 = tXEfk4;
                 obj2 = th;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -4753,7 +4753,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -4824,7 +4824,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -4835,7 +4835,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -4843,14 +4843,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -4860,7 +4860,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -4909,7 +4909,7 @@ public abstract /* synthetic */ class lw0 {
                     f26 = f30;
                     fUhKhm3qDn20 = f29;
                 }
-                r24 = th;
+//                 r24 = th;
                 map5 = map5;
                 listRj2oTU = arrayList9;
                 tXEfk3 = tXEfk6;
@@ -5140,7 +5140,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -5211,7 +5211,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -5222,7 +5222,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -5230,14 +5230,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -5247,7 +5247,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -5289,7 +5289,7 @@ public abstract /* synthetic */ class lw0 {
                 tXEfk3 = tXEfk4;
                 obj2 = th;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -5515,7 +5515,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -5586,7 +5586,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -5597,7 +5597,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -5605,14 +5605,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -5622,7 +5622,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -5661,7 +5661,7 @@ public abstract /* synthetic */ class lw0 {
                     int i39 = 0;
 //                     ?? r7 = smr4hn;
                     while (i39 < iK9OlLG6) {
-                        if (r7.f6rOkeW) {
+//                         if (r7.f6rOkeW) {
                             float f32 = (i39 / iK9OlLG6) + fETXmI;
                             yluyeVar2 = new yluye(Float.valueOf(f32 - ((float) Math.floor(f32))), Float.valueOf(1.0f));
                         } else {
@@ -5684,7 +5684,7 @@ public abstract /* synthetic */ class lw0 {
                         if (awtywvbeAAWjF6fH == null) {
                             r5si7mvn19.LyrUgTu = 0.0f;
                             f4 = fETXmI;
-                            r23 = r7;
+//                             r23 = r7;
                             f6 = fUgSSdblux2;
                             f5 = f3;
                         } else {
@@ -5692,10 +5692,10 @@ public abstract /* synthetic */ class lw0 {
                                 f4 = fETXmI;
 //                                 ?? r25 = r7;
                                 awtYwvbE awtywvbeAAWjF6fH2 = naqqfti9.AAWjF6fH((((float) Math.cos(fArrF6rOkeW[2])) * 4.0f) + fArrF6rOkeW[0], (((float) Math.sin(fArrF6rOkeW[2])) * 4.0f) + fArrF6rOkeW[1]);
-                                r22 = r25;
+//                                 r22 = r25;
                                 if (awtywvbeAAWjF6fH2 != null) {
                                     fAtan2 = ((float) Math.atan2(awtywvbeAAWjF6fH2.whjgU - awtywvbeAAWjF6fH.whjgU, awtywvbeAAWjF6fH2.f6rOkeW - awtywvbeAAWjF6fH.f6rOkeW)) / 0.017453292f;
-                                    r23 = r25;
+//                                     r23 = r25;
                                 }
                                 float f33 = f3;
                                 float f34 = fUgSSdblux2;
@@ -5705,10 +5705,10 @@ public abstract /* synthetic */ class lw0 {
                                 f6 = f34;
                             } else {
                                 f4 = fETXmI;
-                                r22 = r7;
+//                                 r22 = r7;
                             }
                             fAtan2 = 0.0f;
-                            r23 = r22;
+//                             r23 = r22;
                             float f35 = f3;
                             float f36 = fUgSSdblux2;
                             r5si7mvn19 = r5si7mvn19;
@@ -5722,7 +5722,7 @@ public abstract /* synthetic */ class lw0 {
                         str3 = str3;
                         f3 = f5;
                         fUgSSdblux2 = f6;
-                        r7 = r23;
+//                         r7 = r23;
                         fETXmI = f4;
                     }
                     str3 = str3;
@@ -5733,7 +5733,7 @@ public abstract /* synthetic */ class lw0 {
                 fWhjgU2 = f3;
                 obj2 = th;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -5959,7 +5959,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -6030,7 +6030,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -6041,7 +6041,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -6049,14 +6049,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -6066,7 +6066,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -6152,7 +6152,7 @@ public abstract /* synthetic */ class lw0 {
                                         Object obj13 = yluyeVarLyrUgTu4.AAWjF6fH;
                                         Number number = (Number) obj12;
                                         Number number2 = (Number) yluyeVarLyrUgTu4.ADIKda;
-                                        r16 = r1;
+//                                         r16 = r1;
                                         Number number3 = (Number) obj11;
                                         Number number4 = (Number) obj13;
                                         fArr = fArrWZgCypW;
@@ -6165,18 +6165,18 @@ public abstract /* synthetic */ class lw0 {
                                 arrayList12.add(r5si7mvn20);
                                 i40++;
                                 iK9OlLG7 = i3;
-                                r1 = r16;
+//                                 r1 = r16;
                                 fWhjgU2 = f7;
                                 fArrWZgCypW = fArr;
                             }
                             i3 = iK9OlLG7;
-                            r16 = r1;
+//                             r16 = r1;
                             fArr = fArrWZgCypW;
                             f7 = fWhjgU2;
                             arrayList12.add(r5si7mvn20);
                             i40++;
                             iK9OlLG7 = i3;
-                            r1 = r16;
+//                             r1 = r16;
                             fWhjgU2 = f7;
                             fArrWZgCypW = fArr;
                         }
@@ -6189,7 +6189,7 @@ public abstract /* synthetic */ class lw0 {
                     fWhjgU2 = f3;
                     obj2 = th;
                     f2 = 0.5f;
-                    r24 = obj2;
+//                     r24 = obj2;
                     it = listRj2oTU.iterator();
                     while (it.hasNext()) {
                         ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -6415,7 +6415,7 @@ public abstract /* synthetic */ class lw0 {
                     }
                     arrayList2 = arrayList5;
                     size3 = arrayList2.size();
-                    r5 = th;
+//                     r5 = th;
                     i10 = 0;
                     i11 = 0;
                     while (i11 < size3) {
@@ -6486,7 +6486,7 @@ public abstract /* synthetic */ class lw0 {
                                         obj6 = obj8;
                                     }
                                 }
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
@@ -6497,7 +6497,7 @@ public abstract /* synthetic */ class lw0 {
                                     rinpGNjq6(list4, map4, naqqfti10);
                                     CaRhJh1 = r5;
                                 }
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
@@ -6505,14 +6505,14 @@ public abstract /* synthetic */ class lw0 {
                                 if (str.equals("repeater_proximity")) {
                                     list4 = list2;
                                     CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                    r5 = CaRhJh1;
+//                                     r5 = CaRhJh1;
                                     obj6 = obj8;
                                     i15 = i21;
                                     break;
                                 }
                             default:
                                 list4 = list2;
-                                r5 = r5;
+//                                 r5 = r5;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
@@ -6522,7 +6522,7 @@ public abstract /* synthetic */ class lw0 {
                         i6 = i6;
                         list2 = list4;
                         obj8 = obj6;
-                        r5 = r5;
+//                         r5 = r5;
                     }
                     list3 = list2;
                     map3 = map2;
@@ -6552,7 +6552,7 @@ public abstract /* synthetic */ class lw0 {
                 fWhjgU2 = f3;
                 obj2 = th;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -6778,7 +6778,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -6849,7 +6849,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -6860,7 +6860,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -6868,14 +6868,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -6885,7 +6885,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -6954,7 +6954,7 @@ public abstract /* synthetic */ class lw0 {
                 str3 = str3;
                 obj2 = obj4;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -7180,7 +7180,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -7251,7 +7251,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -7262,7 +7262,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -7270,14 +7270,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -7287,7 +7287,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -7341,7 +7341,7 @@ public abstract /* synthetic */ class lw0 {
                 str3 = str3;
                 obj2 = obj4;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -7567,7 +7567,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -7638,7 +7638,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -7649,7 +7649,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -7657,14 +7657,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -7674,7 +7674,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -7725,7 +7725,7 @@ public abstract /* synthetic */ class lw0 {
                 str3 = str3;
                 obj2 = obj4;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -7951,7 +7951,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -8022,7 +8022,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -8033,7 +8033,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -8041,14 +8041,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -8058,7 +8058,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -8127,7 +8127,7 @@ public abstract /* synthetic */ class lw0 {
                 str3 = str3;
                 obj2 = obj4;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -8353,7 +8353,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -8424,7 +8424,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -8435,7 +8435,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -8443,14 +8443,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -8460,7 +8460,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -8489,7 +8489,7 @@ public abstract /* synthetic */ class lw0 {
                 str3 = str3;
                 obj2 = obj4;
                 f2 = 0.5f;
-                r24 = obj2;
+//                 r24 = obj2;
                 it = listRj2oTU.iterator();
                 while (it.hasNext()) {
                     ((r5si7mVN) it.next()).f6rOkeW(fWhjgU2, fUgSSdblux2);
@@ -8715,7 +8715,7 @@ public abstract /* synthetic */ class lw0 {
                 }
                 arrayList2 = arrayList5;
                 size3 = arrayList2.size();
-                r5 = th;
+//                 r5 = th;
                 i10 = 0;
                 i11 = 0;
                 while (i11 < size3) {
@@ -8786,7 +8786,7 @@ public abstract /* synthetic */ class lw0 {
                                     obj6 = obj8;
                                 }
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -8797,7 +8797,7 @@ public abstract /* synthetic */ class lw0 {
                                 rinpGNjq6(list4, map4, naqqfti10);
                                 CaRhJh1 = r5;
                             }
-                            r5 = CaRhJh1;
+//                             r5 = CaRhJh1;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -8805,14 +8805,14 @@ public abstract /* synthetic */ class lw0 {
                             if (str.equals("repeater_proximity")) {
                                 list4 = list2;
                                 CaRhJh1 = CaRhJh1(list4, xke4AdRM, list5, naqqfti10);
-                                r5 = CaRhJh1;
+//                                 r5 = CaRhJh1;
                                 obj6 = obj8;
                                 i15 = i21;
                                 break;
                             }
                         default:
                             list4 = list2;
-                            r5 = r5;
+//                             r5 = r5;
                             obj6 = obj8;
                             i15 = i21;
                             break;
@@ -8822,7 +8822,7 @@ public abstract /* synthetic */ class lw0 {
                     i6 = i6;
                     list2 = list4;
                     obj8 = obj6;
-                    r5 = r5;
+//                     r5 = r5;
                 }
                 list3 = list2;
                 map3 = map2;
@@ -9630,7 +9630,7 @@ public abstract /* synthetic */ class lw0 {
         Iterator it2 = list.iterator();
         while (it2.hasNext()) {
             r5si7mVN r5si7mvn2 = (r5si7mVN) it2.next();
-            if (r5si7mvn2.f6rOkeW + i11 >= arrayList4.size()) {
+//             if (r5si7mvn2.f6rOkeW + i11 >= arrayList4.size()) {
                 r5si7mvn2.LyrUgTu = 0.0f;
             }
         }
