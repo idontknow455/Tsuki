@@ -178,7 +178,7 @@ public final class u44R7 implements VNma8S, qrBxFI {
                             }
                             stackTraceElementArr = new StackTraceElement[i6];
                             stackTraceElementArr[0] = stackTraceElementO6GpiiET;
-                            for (?? r6 = z; r6 < i6; r6++) {
+                            for (int r6 = 1; r6 < i6; r6++) {
                                 stackTraceElementArr[r6] = lv1Var != null ? lv1Var.O6GpiiET(i7 + r6, th2) : stackTrace[i7 + r6];
                             }
                             break;
