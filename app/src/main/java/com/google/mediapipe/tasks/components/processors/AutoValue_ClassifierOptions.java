@@ -135,7 +135,4 @@ final class AutoValue_ClassifierOptions extends ClassifierOptions {
         return cJndfciT.rj2oTU(sb, this.categoryDenylist, "}");
     }
 
-    public /* synthetic */ AutoValue_ClassifierOptions(Optional optional, Optional optional2, Optional optional3, List list, List list2) {
-        this(optional, optional2, optional3, list, list2);
-    }
 }
