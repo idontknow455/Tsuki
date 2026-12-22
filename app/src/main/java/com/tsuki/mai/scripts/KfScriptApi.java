@@ -1503,11 +1503,7 @@ public final class KfScriptApi {
 
         final byte[] f31y;
 
-        /* synthetic */ FrameFeature() {
-            this();
-        }
-
-        private FrameFeature() {
+private FrameFeature() {
             this.f31y = new byte[768];
             this.f29u = new byte[192];
             this.f30v = new byte[192];
