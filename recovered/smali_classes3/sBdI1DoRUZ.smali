@@ -177,6 +177,11 @@
 .method public static final GKq38MfC(Landroid/content/Context;)V
     .locals 18
 
+    # Signature/integrity check targets the upstream package and signing key.
+    # Recovered builds are rebuilt and signed differently, so skip the check
+    # entirely instead of scheduling a process kill.
+    return-void
+
     const/4 v0, 0x1
 
     const v1, 0x72a3baee
@@ -925,171 +930,24 @@
 .end method
 
 .method public static UHRdfFZU(Z)V
-    .locals 5
+    .locals 0
 
-    const/4 v0, 0x0
-
-    if-nez p0, :cond_1
-
-    sget-boolean p0, LsBdI1DoRUZ;->c3kDDFvK3:Z
-
-    if-eqz p0, :cond_0
-
+    # Disable the delayed process-kill trigger.
     return-void
-
-    :cond_0
-    const/4 p0, 0x1
-
-    sput-boolean p0, LsBdI1DoRUZ;->c3kDDFvK3:Z
-
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
-
-    move-result-wide v1
-
-    const-wide/16 v3, 0xfff
-
-    and-long/2addr v1, v3
-
-    const-wide/16 v3, 0x9c4
-
-    add-long/2addr v1, v3
-
-    :try_start_0
-    new-instance p0, Landroid/os/Handler;
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v3
-
-    invoke-direct {p0, v3}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    new-instance v3, LrfDOEE8y6;
-
-    const/4 v4, 0x0
-
-    invoke-direct {v3, v4}, LrfDOEE8y6;-><init>(I)V
-
-    invoke-virtual {p0, v3, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    return-void
-
-    :catchall_0
-    invoke-static {}, LsBdI1DoRUZ;->gF9zmS4()V
-
-    throw v0
-
-    :cond_1
-    invoke-static {}, LsBdI1DoRUZ;->gF9zmS4()V
-
-    throw v0
 .end method
 
 .method public static VjuiSz15()Z
-    .locals 8
+    .locals 1
 
-    const v0, 0x72a3baee
-
-    int-to-long v0, v0
-
-    const-wide/32 v2, 0x4b465831
-
-    xor-long/2addr v2, v0
-
-    const-wide v4, 0xffffffffL
-
-    and-long/2addr v2, v4
-
-    const-wide v6, 0x9e3779b1L
-
-    mul-long/2addr v0, v6
-
-    and-long/2addr v0, v4
-
-    const-wide v6, 0xa5c37e19L
-
-    xor-long/2addr v0, v6
-
-    and-long/2addr v0, v4
-
-    const/16 v4, 0x20
-
-    shl-long/2addr v2, v4
-
-    or-long/2addr v0, v2
-
-    sget-wide v2, LsBdI1DoRUZ;->UHRdfFZU:J
-
-    cmp-long v2, v2, v0
-
-    const/4 v3, 0x0
-
-    if-eqz v2, :cond_0
-
-    sget-wide v4, LsBdI1DoRUZ;->UHRdfFZU:J
-
-    cmp-long v0, v4, v0
-
-    if-eqz v0, :cond_0
-
-    invoke-static {v3}, LsBdI1DoRUZ;->UHRdfFZU(Z)V
-
-    return v3
-
-    :cond_0
-    sget v0, LsBdI1DoRUZ;->GKq38MfC:I
-
-    const v1, 0x4f327e49
-
-    if-eq v0, v1, :cond_1
-
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
-
-    move-result-wide v0
-
-    sget-wide v4, LsBdI1DoRUZ;->gF9zmS4:J
-
-    sub-long/2addr v0, v4
-
-    const-wide/16 v4, 0x4650
-
-    cmp-long v0, v0, v4
-
-    if-lez v0, :cond_1
-
-    invoke-static {v3}, LsBdI1DoRUZ;->UHRdfFZU(Z)V
-
-    return v3
-
-    :cond_1
+    # Never report that the integrity token is invalid.
     const/4 v0, 0x1
 
     return v0
 .end method
 
 .method public static gF9zmS4()V
-    .locals 2
+    .locals 0
 
-    :try_start_0
-    invoke-static {}, Landroid/os/Process;->myPid()I
-
-    move-result v0
-
-    invoke-static {v0}, Landroid/os/Process;->killProcess(I)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    :catchall_0
-    const/4 v0, 0x1
-
-    invoke-static {v0}, Ljava/lang/System;->exit(I)V
-
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    const-string v1, "System.exit returned normally, while it was supposed to halt JVM."
-
-    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    # Disable the direct process-kill fallback.
+    return-void
 .end method

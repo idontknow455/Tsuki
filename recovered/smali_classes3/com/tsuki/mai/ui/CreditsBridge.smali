@@ -22,12 +22,10 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 0
 
-    const-string v0, "tsuki_guard"
-
-    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
-
+    # Native tsuki_guard registration still targets the old package name.
+    # Do not load it here or class initialization throws UnsatisfiedLinkError.
     return-void
 .end method
 
@@ -81,10 +79,14 @@
     .locals 1
 
     # Recovered builds are signed with a different key than the upstream
-    # native guard expects. The guard rejects them and MainActivity finishes
-    # before setContentView, leaving only the gray theme background.
-    # Keep the native library loaded and its method table intact, but do not
-    # let the native signature gate decide whether the editor can open.
+    # native guard expects. The guard rejects them, so install the root
+    # composable on the ComposeView directly and let the editor open.
+    check-cast p1, LYNwxC7nU;
+
+    check-cast p2, LHZG6iE9;
+
+    invoke-virtual {p1, p2}, LYNwxC7nU;->setContent(LHZG6iE9;)V
+
     const/4 v0, 0x1
 
     return v0

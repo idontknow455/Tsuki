@@ -4022,30 +4022,10 @@
 .end method
 
 .method public static showOrUpdate(Landroid/app/Activity;Lcom/tsuki/mai/auth/AccountPolicyManager;)V
-    .locals 1
+    .locals 0
 
-    .line 48
-    :try_start_0
-    invoke-static {p0, p1}, Lcom/tsuki/mai/auth/TelegramGateOverlay;->showOrUpdateInternal(Landroid/app/Activity;Lcom/tsuki/mai/auth/AccountPolicyManager;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 51
-    goto :goto_0
-
-    .line 49
-    :catchall_0
-    move-exception p0
-
-    .line 50
-    const-string p1, "TsukiGate"
-
-    const-string v0, "showOrUpdate failed"
-
-    invoke-static {p1, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    .line 52
-    :goto_0
+    # Account verification overlay is not needed for local/offline use and
+    # otherwise covers the Compose UI at launch with an opaque full-screen view.
     return-void
 .end method
 
