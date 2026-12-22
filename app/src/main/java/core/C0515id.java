@@ -92,7 +92,7 @@ public final class C0515id {
 //             if (r0 != 0) goto Lc
 //             int r7 = core.s90.whjgU
 //             java.lang.String r7 = "PACT callback is not present, please initialize the PawCustomTabsImpl."
-            core.s90.ul9uLJUM(r7)
+//             core.s90.ul9uLJUM(r7)
             return
 //         Lc:
 //             java.util.concurrent.atomic.AtomicBoolean r0 = r0.f6rOkeW
@@ -166,7 +166,7 @@ public final class C0515id {
             return
 //         L9a:
 //             java.lang.String r7 = "PACT max retry connection duration timed out"
-            core.s90.f6rOkeW(r7)
+//             core.s90.f6rOkeW(r7)
             return
 //         */
         throw new UnsupportedOperationException("Not implemented):void");

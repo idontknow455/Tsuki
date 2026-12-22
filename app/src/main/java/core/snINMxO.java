@@ -64,7 +64,7 @@ public final class snINMxO implements InputFilter {
 //             if (r6 != 0) goto L58
 //             tS70NomW r6 = new tS70NomW
 //             r6.<init>(r0, r3)
-            r3.whjgU = r6
+//             r3.whjgU = r6
 //         L58:
 //             tS70NomW r3 = r3.whjgU
 //             r5.pCMOplmOO(r3)
