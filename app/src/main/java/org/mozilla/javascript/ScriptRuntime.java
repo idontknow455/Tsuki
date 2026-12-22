@@ -1566,7 +1566,7 @@ public class ScriptRuntime {
     }
 
     
-//         if (r4 <= (r5 != 0 ? 8 : 7)) goto L36;
+        if (r4 <= (r5 != 0 ? 8 : 7)) goto L36;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
@@ -1576,16 +1576,16 @@ public class ScriptRuntime {
 //         /*
 //             int r0 = r12.length()
 //             r1 = -1
-//             if (r0 <= 0) goto L68
+            if (r0 <= 0) goto L68
 //             r3 = 0
 //             char r4 = r12.charAt(r3)
 //             r5 = 45
 //             r6 = 48
 //             r7 = 1
-//             if (r4 != r5) goto L20
-//             if (r0 <= r7) goto L20
+            if (r4 != r5) goto L20
+            if (r0 <= r7) goto L20
 //             char r4 = r12.charAt(r7)
-//             if (r4 != r6) goto L1d
+            if (r4 != r6) goto L1d
 //             return r1
 //         L1d:
 //             r5 = r7
@@ -1597,25 +1597,25 @@ public class ScriptRuntime {
 //             goto L1e
 //         L22:
 //             int r4 = r4 + (-48)
-//             if (r4 < 0) goto L68
+            if (r4 < 0) goto L68
 //             r9 = 9
-//             if (r4 > r9) goto L68
-//             if (r5 == 0) goto L2f
+            if (r4 > r9) goto L68
+            if (r5 == 0) goto L2f
 //             r10 = 11
 //             goto L31
 //         L2f:
 //             r10 = 10
 //         L31:
-//             if (r0 > r10) goto L68
+            if (r0 > r10) goto L68
 //             int r10 = -r4
 //             int r8 = r8 + r7
-//             if (r10 == 0) goto L4b
+            if (r10 == 0) goto L4b
 //         L37:
-//             if (r8 == r0) goto L4b
+            if (r8 == r0) goto L4b
 //             char r4 = r12.charAt(r8)
 //             int r4 = r4 - r6
-//             if (r4 < 0) goto L4b
-//             if (r4 > r9) goto L4b
+            if (r4 < 0) goto L4b
+            if (r4 > r9) goto L4b
 //             int r3 = r10 * 10
 //             int r3 = r3 - r4
 //             int r8 = r8 + 1
@@ -1624,19 +1624,19 @@ public class ScriptRuntime {
 //             r3 = r11
 //             goto L37
 //         L4b:
-//             if (r8 != r0) goto L68
+            if (r8 != r0) goto L68
 //             r12 = -214748364(0xfffffffff3333334, float:-1.4197688E31)
-//             if (r3 > r12) goto L5c
-//             if (r3 != r12) goto L68
-//             if (r5 == 0) goto L59
+            if (r3 > r12) goto L5c
+            if (r3 != r12) goto L68
+            if (r5 == 0) goto L59
 //             r12 = 8
 //             goto L5a
 //         L59:
 //             r12 = 7
 //         L5a:
-//             if (r4 > r12) goto L68
+            if (r4 > r12) goto L68
 //         L5c:
-//             if (r5 == 0) goto L5f
+            if (r5 == 0) goto L5f
 //             goto L60
 //         L5f:
 //             int r10 = -r10

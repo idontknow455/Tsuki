@@ -216,7 +216,7 @@ public final class C1081w2 {
     }
 
     
-//         if (r18.equals(java.lang.Object.class) != false) goto L150;
+        if (r18.equals(java.lang.Object.class) != false) goto L150;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

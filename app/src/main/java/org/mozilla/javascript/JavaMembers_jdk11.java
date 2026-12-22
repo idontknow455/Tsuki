@@ -41,7 +41,7 @@ class JavaMembers_jdk11 extends JavaMembers {
     private static boolean isExportedClass(Class<?> cls) {
         String name;
 //         Package r0 = cls.getPackage();
-//         if (r0 != null) {
+        if (r0 != null) {
             name = r0.getName();
         } else {
             if (!Proxy.isProxyClass(cls)) {

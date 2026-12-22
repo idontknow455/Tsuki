@@ -3603,10 +3603,10 @@ public final class Yh9SB1 {
 //   0x03f2: PHI (r41v2 java.util.ArrayList) = (r41v0 java.util.ArrayList), (r41v5 java.util.ArrayList) binds: [B:166:0x0383, B:186:0x03e8] A[DONT_GENERATE, DONT_INLINE]
 //   0x03f2: PHI (r42v5 int) = (r42v3 int), (r42v7 int) binds: [B:166:0x0383, B:186:0x03e8] A[DONT_GENERATE, DONT_INLINE]] */
     
-//         if (r0 > 0) goto L54;
+        if (r0 > 0) goto L54;
 //      */
     
-//         if (r0 > r3) goto L54;
+        if (r0 > r3) goto L54;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
@@ -3841,7 +3841,7 @@ public final class Yh9SB1 {
         qcmlacwn.l844Z.clear();
         qcmlacwn.UgSSdblux.clear();
         boolean z2 = false;
-//         if (r2.nxY6Wnl) {
+        if (r2.nxY6Wnl) {
             r2.nxY6Wnl = false;
             qcMlACWN qcmlacwn2 = (qcMlACWN) r2.efpUr().ADIKda;
             qcmlacwn2.ETXmI.getClass();
@@ -4086,14 +4086,14 @@ public final class Yh9SB1 {
 //                     r2.nccOKIk2y().O6GpiiET();
                 }
             }
-//             if (r2.UhKhm3qDn != null) {
+            if (r2.UhKhm3qDn != null) {
                 r2.A05T2PMh.size();
                 rji1agq3u3.toString();
             }
         } else {
             v52WZf = v52WZf3;
         }
-//         if (r2.wDcZsq && r2.vnhhF08tq == null) {
+        if (r2.wDcZsq && r2.vnhhF08tq == null) {
 //             r2.ABtCvv();
 //             r2.JDp16().ETXmI();
             r2.f6rOkeW.getClass();
@@ -4130,7 +4130,7 @@ public final class Yh9SB1 {
             r2.jaf6vzc1U = null;
 //             r2.ABtCvv();
         }
-//         if (r2.DVehOvVpO == 0) {
+        if (r2.DVehOvVpO == 0) {
             r2.DVehOvVpO = jUptimeMillis;
         }
         xIoW1C xiow1c = r2.whjgU.f6rOkeW;
@@ -4225,7 +4225,7 @@ public final class Yh9SB1 {
                 r2.rhcemTaC = jHyZdy;
                 r2.qKXwb9 = jUptimeMillis;
 //                 r2.DeqBrqJkz(jHyZdy, V52WZf.ADIKda, r10);
-//                 if (r2.BeCsUfuE(jHyZdy)) {
+                if (r2.BeCsUfuE(jHyZdy)) {
                     if (!r2.whjgU.tGbU5au || jHyZdy >= r2.rGxYDgGQl) {
                         return;
                     }
@@ -4235,7 +4235,7 @@ public final class Yh9SB1 {
                 HashSet hashSet5 = null;
                 for (wrznDVW wrzndvw2 : list3) {
                     if (wrzndvw2.ul9uLJUM instanceof FLGIkr) {
-//                         if (r2.whjgU.VIhQS3.contains(wrzndvw2.f6rOkeW) && wrzndvw2.K9OlLG(jHyZdy, j15)) {
+                        if (r2.whjgU.VIhQS3.contains(wrzndvw2.f6rOkeW) && wrzndvw2.K9OlLG(jHyZdy, j15)) {
                             if (hashSet5 == null) {
                                 hashSet2 = new HashSet(4);
                                 hashSet5 = hashSet2;

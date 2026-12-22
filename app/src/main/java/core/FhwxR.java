@@ -30,8 +30,8 @@ public final class FhwxR extends XKP1i implements HZG6iE9 {
 //             IGCTEN r0 = (core.IGCTEN) r0
 //             int r1 = r5.AAWjF6fH
 //             r2 = 1
-//             if (r1 == 0) goto L16
-//             if (r1 != r2) goto Lf
+            if (r1 == 0) goto L16
+            if (r1 != r2) goto Lf
             core.s6jImW7A.rGxYDgGQl(r6)
 //             goto L28
 //         Lf:
@@ -47,7 +47,7 @@ public final class FhwxR extends XKP1i implements HZG6iE9 {
 //             gLc475y7 r6 = core.gLc475y7.AAWjF6fH
 //             java.lang.Object r6 = r0.whjgU(r6, r5)
 //             cHVQD r1 = core.cHVQD.ADIKda
-//             if (r6 != r1) goto L28
+            if (r6 != r1) goto L28
 //             return r1
 //         L28:
 //             X2nRp r6 = (core.X2nRp) r6
@@ -55,12 +55,12 @@ public final class FhwxR extends XKP1i implements HZG6iE9 {
 //             java.util.Iterator r6 = r6.iterator()
 //         L30:
 //             boolean r1 = r6.hasNext()
-//             if (r1 == 0) goto L19
+            if (r1 == 0) goto L19
 //             java.lang.Object r1 = r6.next()
 //             NwW454 r1 = (core.NwW454) r1
 //             boolean r3 = r1.ul9uLJUM
 //             boolean r4 = r1.pCMOplmOO
-//             if (r3 == r4) goto L30
+            if (r3 == r4) goto L30
 //             r1.f6rOkeW()
 //             goto L30
 //         */

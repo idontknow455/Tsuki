@@ -271,7 +271,7 @@ public final class oEHRlpc {
         Skjdi skjdi = null;
         cHVQD chvqd = cHVQD.ADIKda;
         try {
-//             if (r16 == 0) {
+            if (r16 == 0) {
                 s6jImW7A.rGxYDgGQl(obj);
                 if (l844Z) {
                     return rHta768t;
@@ -287,7 +287,7 @@ public final class oEHRlpc {
                 }
                 return chvqd;
             }
-//             if (r16 == 1) {
+            if (r16 == 1) {
                 int i7 = wuppe.ETXmI;
                 Mutex mutex5 = wuppe.AAWjF6fH;
                 Context context3 = wuppe.ADIKda;
@@ -296,7 +296,7 @@ public final class oEHRlpc {
                 context = context3;
                 mutex = mutex5;
             } else {
-//                 if (r16 == 2) {
+                if (r16 == 2) {
                     i3 = wuppe.yzolvGg;
                     int i8 = wuppe.ETXmI;
                     Mutex mutex6 = wuppe.AAWjF6fH;
@@ -345,7 +345,7 @@ public final class oEHRlpc {
                         throw th;
                     }
                 }
-//                 if (r16 != 3) {
+                if (r16 != 3) {
                     xd5R7wH.UgSSdblux("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }

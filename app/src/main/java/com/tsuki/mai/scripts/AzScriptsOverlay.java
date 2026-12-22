@@ -1468,7 +1468,7 @@ public final class AzScriptsOverlay {
         this.feedContent.removeAllViews();
         LinearLayout linearLayoutBuildM3Card = buildM3Card(activity, this.f25dm, this.theme, "Trust Script");
         TextView textView = new TextView(activity);
-        textView.setText("By " + scriptInfo.author + " 繝ｻ繧托ｽｽ・ｷ v" + scriptInfo.version + "\nRuns in sandbox with 1-tap undo.");
+        textView.setText("By " + scriptInfo.author + " 郢晢ｽｻ郢ｧ謇假ｽｽ・ｽ繝ｻ・ｷ v" + scriptInfo.version + "\nRuns in sandbox with 1-tap undo.");
         textView.setTextColor(this.theme.onSurfaceVariant);
         textView.setTextSize(2, 10.5f);
         linearLayoutBuildM3Card.addView(textView);
@@ -1740,7 +1740,7 @@ public final class AzScriptsOverlay {
             azMarqueeTextView.setTypeface(Typeface.SANS_SERIF, r5);
             boolean z2 = z;
             linearLayout4.addView(azMarqueeTextView, new LinearLayout.LayoutParams(0, -2, 1.0f));
-//             if (r5 != 0) {
+            if (r5 != 0) {
                 linearLayout4.addView(new AzIconView(activity, 6, this.theme.onPrimaryContainer, 2.8f), new LinearLayout.LayoutParams(m13dp(this.f25dm, 13.0f), m13dp(this.f25dm, 13.0f)));
             }
             final int i4 = i3;

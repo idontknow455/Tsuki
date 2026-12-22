@@ -109,7 +109,7 @@ public final class ModelSelector {
 //   (r13v13 com.google.ai.edge.litert.ModelProvider)
 //  binds: [B:59:0x00e0, B:61:0x00e8, B:72:0x010d] A[DONT_GENERATE, DONT_INLINE]] */
     
-//         if (r13.download(r0) == r6) goto L92;
+        if (r13.download(r0) == r6) goto L92;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

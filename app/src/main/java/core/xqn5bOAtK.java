@@ -60,10 +60,10 @@ public abstract class xqn5bOAtK {
     }
 
     
-//         if (r20.equals("feedback") == false) goto L49;
+        if (r20.equals("feedback") == false) goto L49;
 //      */
     
-//         if (r20.equals("feedback_bubble") == false) goto L49;
+        if (r20.equals("feedback_bubble") == false) goto L49;
 //      */
     
 //         r0 = (int) l844Z(r26, "maxSteps", 15.0f, 2.0f, 32.0f);
@@ -71,7 +71,7 @@ public abstract class xqn5bOAtK {
 //         r10 = r8 * 1000.0d;
 //      */
     
-//         if (r6 >= 1) goto L54;
+        if (r6 >= 1) goto L54;
 //      */
     
 //         r5 = 1;
@@ -91,13 +91,13 @@ public abstract class xqn5bOAtK {
 //         r2 = (core.vga4y9f) r0;
 //      */
     
-//         if (r2.QVd7WzeM == false) goto L83;
+        if (r2.QVd7WzeM == false) goto L83;
 //      */
     
 //         r10 = (r8 - ((long) r2.nextInt())) * 1000.0d;
 //      */
     
-//         if (r6 >= 1) goto L63;
+        if (r6 >= 1) goto L63;
 //      */
     
 //         r2 = 1;
@@ -113,7 +113,7 @@ public abstract class xqn5bOAtK {
 //         r2 = r1.size();
 //      */
     
-//         if (r15 >= r2) goto L86;
+        if (r15 >= r2) goto L86;
 //      */
     
 //         r5 = r1.get(r15);
@@ -137,7 +137,7 @@ public abstract class xqn5bOAtK {
 //         r7 = (core.vga4y9f) r0;
 //      */
     
-//         if (r7.QVd7WzeM == false) goto L91;
+        if (r7.QVd7WzeM == false) goto L91;
 //      */
     
 //         r5.add(java.lang.Long.valueOf(r21 - core.QJYaQJypl.RJNeFuOXC((((double) r7.nextInt()) * 1000.0d) / ((double) r6))));
@@ -147,7 +147,7 @@ public abstract class xqn5bOAtK {
 //         r1 = r5.size();
 //      */
     
-//         if (r15 >= r1) goto L92;
+        if (r15 >= r1) goto L92;
 //      */
     
 //         r2 = r5.get(r15);

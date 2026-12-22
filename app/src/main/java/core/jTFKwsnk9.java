@@ -112,7 +112,7 @@ public abstract class jTFKwsnk9 {
         KfSuiteUi.refreshList(activity);
         int i13 = 1;
 //         ?? r4 = GNJJJSAf;
-//         if (r4 == 0 || activity == null) {
+        if (r4 == 0 || activity == null) {
             return;
         }
 //         r4.removeAllViews();
@@ -142,7 +142,7 @@ public abstract class jTFKwsnk9 {
                     sb3.append(size8);
                     sb3.append(' ');
                     sb3.append(size8 == 1 ? "suite installed" : "suites installed");
-                    sb3.append("  ・ゑｽｷ  ");
+                    sb3.append("  繝ｻ繧托ｽｽ・ｷ  ");
                     sb3.append(size7);
                     sb3.append(' ');
                     sb3.append(size7 == 1 ? "effect" : "effects");
@@ -152,7 +152,7 @@ public abstract class jTFKwsnk9 {
             } else if (size8 == 0) {
                 str23 = "Belum ada suite terpasang";
             } else {
-                str23 = size8 + " suite terpasang  ・ゑｽｷ  " + size7 + " efek aktif";
+                str23 = size8 + " suite terpasang  繝ｻ繧托ｽｽ・ｷ  " + size7 + " efek aktif";
             }
             textView.setText(str23);
         }
@@ -526,7 +526,7 @@ public abstract class jTFKwsnk9 {
                                 sb2 = new StringBuilder();
                                 sb2.append(str18);
                                 if (size5 > 0) {
-                                    sb2.append("  ・ゑｽｷ  ");
+                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                     sb2.append(size5);
                                     if (z) {
                                         str19 = " param";
@@ -536,7 +536,7 @@ public abstract class jTFKwsnk9 {
                                     sb2.append(str19);
                                 }
                                 if (size6 > 1) {
-                                    sb2.append("  ・ゑｽｷ  ");
+                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                     sb2.append(size6);
                                     sb2.append(" pass");
                                 }
@@ -893,7 +893,7 @@ public abstract class jTFKwsnk9 {
                                     sb2 = new StringBuilder();
                                     sb2.append(str18);
                                     if (size5 > 0) {
-                                        sb2.append("  ・ゑｽｷ  ");
+                                        sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                         sb2.append(size5);
                                         if (z) {
                                             str19 = " param";
@@ -903,7 +903,7 @@ public abstract class jTFKwsnk9 {
                                         sb2.append(str19);
                                     }
                                     if (size6 > 1) {
-                                        sb2.append("  ・ゑｽｷ  ");
+                                        sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                         sb2.append(size6);
                                         sb2.append(" pass");
                                     }
@@ -1272,7 +1272,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2 = new StringBuilder();
                                                 sb2.append(str18);
                                                 if (size5 > 0) {
-                                                    sb2.append("  ・ゑｽｷ  ");
+                                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                     sb2.append(size5);
                                                     if (z) {
                                                         str19 = " param";
@@ -1282,7 +1282,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2.append(str19);
                                                 }
                                                 if (size6 > 1) {
-                                                    sb2.append("  ・ゑｽｷ  ");
+                                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                     sb2.append(size6);
                                                     sb2.append(" pass");
                                                 }
@@ -1638,7 +1638,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2 = new StringBuilder();
                                                     sb2.append(str18);
                                                     if (size5 > 0) {
-                                                        sb2.append("  ・ゑｽｷ  ");
+                                                        sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                         sb2.append(size5);
                                                         if (z) {
                                                             str19 = " param";
@@ -1648,7 +1648,7 @@ public abstract class jTFKwsnk9 {
                                                         sb2.append(str19);
                                                     }
                                                     if (size6 > 1) {
-                                                        sb2.append("  ・ゑｽｷ  ");
+                                                        sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                         sb2.append(size6);
                                                         sb2.append(" pass");
                                                     }
@@ -2029,7 +2029,7 @@ public abstract class jTFKwsnk9 {
                                 sb2 = new StringBuilder();
                                 sb2.append(str18);
                                 if (size5 > 0) {
-                                    sb2.append("  ・ゑｽｷ  ");
+                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                     sb2.append(size5);
                                     if (z) {
                                         str19 = " param";
@@ -2039,7 +2039,7 @@ public abstract class jTFKwsnk9 {
                                     sb2.append(str19);
                                 }
                                 if (size6 > 1) {
-                                    sb2.append("  ・ゑｽｷ  ");
+                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                     sb2.append(size6);
                                     sb2.append(" pass");
                                 }
@@ -2408,7 +2408,7 @@ public abstract class jTFKwsnk9 {
                                             sb2 = new StringBuilder();
                                             sb2.append(str18);
                                             if (size5 > 0) {
-                                                sb2.append("  ・ゑｽｷ  ");
+                                                sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                 sb2.append(size5);
                                                 if (z) {
                                                     str19 = " param";
@@ -2418,7 +2418,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2.append(str19);
                                             }
                                             if (size6 > 1) {
-                                                sb2.append("  ・ゑｽｷ  ");
+                                                sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                 sb2.append(size6);
                                                 sb2.append(" pass");
                                             }
@@ -2774,7 +2774,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2 = new StringBuilder();
                                                 sb2.append(str18);
                                                 if (size5 > 0) {
-                                                    sb2.append("  ・ゑｽｷ  ");
+                                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                     sb2.append(size5);
                                                     if (z) {
                                                         str19 = " param";
@@ -2784,7 +2784,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2.append(str19);
                                                 }
                                                 if (size6 > 1) {
-                                                    sb2.append("  ・ゑｽｷ  ");
+                                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                     sb2.append(size6);
                                                     sb2.append(" pass");
                                                 }
@@ -3174,7 +3174,7 @@ public abstract class jTFKwsnk9 {
                                             sb2 = new StringBuilder();
                                             sb2.append(str18);
                                             if (size5 > 0) {
-                                                sb2.append("  ・ゑｽｷ  ");
+                                                sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                 sb2.append(size5);
                                                 if (z) {
                                                     str19 = " param";
@@ -3184,7 +3184,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2.append(str19);
                                             }
                                             if (size6 > 1) {
-                                                sb2.append("  ・ゑｽｷ  ");
+                                                sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                 sb2.append(size6);
                                                 sb2.append(" pass");
                                             }
@@ -3540,7 +3540,7 @@ public abstract class jTFKwsnk9 {
                                                 sb2 = new StringBuilder();
                                                 sb2.append(str18);
                                                 if (size5 > 0) {
-                                                    sb2.append("  ・ゑｽｷ  ");
+                                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                     sb2.append(size5);
                                                     if (z) {
                                                         str19 = " param";
@@ -3550,7 +3550,7 @@ public abstract class jTFKwsnk9 {
                                                     sb2.append(str19);
                                                 }
                                                 if (size6 > 1) {
-                                                    sb2.append("  ・ゑｽｷ  ");
+                                                    sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                                                     sb2.append(size6);
                                                     sb2.append(" pass");
                                                 }
@@ -3926,7 +3926,7 @@ public abstract class jTFKwsnk9 {
                         sb2 = new StringBuilder();
                         sb2.append(str18);
                         if (size5 > 0) {
-                            sb2.append("  ・ゑｽｷ  ");
+                            sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                             sb2.append(size5);
                             if (z) {
                                 str19 = " param";
@@ -3936,7 +3936,7 @@ public abstract class jTFKwsnk9 {
                             sb2.append(str19);
                         }
                         if (size6 > 1) {
-                            sb2.append("  ・ゑｽｷ  ");
+                            sb2.append("  繝ｻ繧托ｽｽ・ｷ  ");
                             sb2.append(size6);
                             sb2.append(" pass");
                         }

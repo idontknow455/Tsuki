@@ -312,7 +312,7 @@ public class NativeObject extends IdScriptableObject implements Map {
     }
 
     
-//         if (r0 != false) goto L111;
+        if (r0 != false) goto L111;
 //      */
     @Override // org.mozilla.javascript.IdScriptableObject, org.mozilla.javascript.IdFunctionCall
 //     /*

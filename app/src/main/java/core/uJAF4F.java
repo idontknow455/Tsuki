@@ -311,7 +311,7 @@ public final class uJAF4F implements INDktqpx {
             } else {
 //                 r8 = fValueOf2;
             }
-//             if (r8 != 0) {
+            if (r8 != 0) {
                 fFloatValue = r8.floatValue();
             } else {
                 fFloatValue = 1.0f;
@@ -329,7 +329,7 @@ public final class uJAF4F implements INDktqpx {
             } else {
 //                 r4 = h2ruV2;
             }
-//             if (r4 != 0) {
+            if (r4 != 0) {
                 fFloatValue = r4.floatValue();
             } else {
                 eQlr9C eqlr9c9 = UIZMtGUH.f6rOkeW;
@@ -342,7 +342,7 @@ public final class uJAF4F implements INDktqpx {
                 } else {
 //                     r8 = h2ruV2;
                 }
-//                 if (r8 != 0) {
+                if (r8 != 0) {
                     fFloatValue = r8.floatValue();
                 } else {
                     fFloatValue = 1.0f;

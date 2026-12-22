@@ -208,7 +208,7 @@ public final class JnfqfOBx extends AbstractC1040uz {
                     intent2.setType(r20.Nz1TwXGk(umkzn53g0Var.f6rOkeW));
                     return intent2;
                 }
-//                 if (r20.j8bBm6Bc(context) != null) {
+                if (r20.j8bBm6Bc(context) != null) {
                     ResolveInfo resolveInfoJ8bBm6Bc = r20.j8bBm6Bc(context);
                     if (resolveInfoJ8bBm6Bc == null) {
                         xd5R7wH.UgSSdblux("Required value was null.");
@@ -220,7 +220,7 @@ public final class JnfqfOBx extends AbstractC1040uz {
                     intent.setType(r20.Nz1TwXGk(umkzn53g0Var.f6rOkeW));
                     return intent;
                 }
-//                 if (r20.JDp16(context) == null) {
+                if (r20.JDp16(context) == null) {
                     Intent intent3 = new Intent("android.intent.action.OPEN_DOCUMENT");
                     intent3.setType(r20.Nz1TwXGk(umkzn53g0Var.f6rOkeW));
                     if (intent3.getType() != null) {

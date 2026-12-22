@@ -81,7 +81,7 @@ public abstract class EO2tkl3KA {
     }
 
     
-//         if (r7.equals("start") != false) goto L33;
+        if (r7.equals("start") != false) goto L33;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

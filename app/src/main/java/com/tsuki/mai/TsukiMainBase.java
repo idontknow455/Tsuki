@@ -74,7 +74,7 @@ public class TsukiMainBase extends tFO73nW {
     }
 
     
-//         if (r8 != null) goto L6;
+        if (r8 != null) goto L6;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.
@@ -86,8 +86,8 @@ public class TsukiMainBase extends tFO73nW {
 //             r0 = 0
 //             android.content.ContentResolver r1 = r7.getContentResolver()     // Catch: java.lang.Throwable -> L5c
 //             java.io.InputStream r8 = r1.openInputStream(r8)     // Catch: java.lang.Throwable -> L5c
-//             if (r8 != 0) goto L11
-//             if (r8 == 0) goto L5c
+            if (r8 != 0) goto L11
+            if (r8 == 0) goto L5c
 //         Ld:
 //             r8.close()     // Catch: java.lang.Throwable -> L5c
 //             return r0
@@ -95,22 +95,22 @@ public class TsukiMainBase extends tFO73nW {
 //             r1 = 16
 //             byte[] r1 = new byte[r1]     // Catch: java.lang.Throwable -> L34
 //             int r2 = r8.read(r1)     // Catch: java.lang.Throwable -> L34
-//             if (r2 > 0) goto L1c
+            if (r2 > 0) goto L1c
 //             goto Ld
 //         L1c:
 //             r3 = 1
 //             r4 = 3
-//             if (r2 < r4) goto L36
+            if (r2 < r4) goto L36
 //             r5 = r1[r0]     // Catch: java.lang.Throwable -> L34
 //             r6 = -17
-//             if (r5 != r6) goto L36
+            if (r5 != r6) goto L36
 //             r5 = r1[r3]     // Catch: java.lang.Throwable -> L34
 //             r6 = -69
-//             if (r5 != r6) goto L36
+            if (r5 != r6) goto L36
 //             r5 = 2
 //             r5 = r1[r5]     // Catch: java.lang.Throwable -> L34
 //             r6 = -65
-//             if (r5 != r6) goto L36
+            if (r5 != r6) goto L36
 //             goto L37
 //         L34:
 //             r1 = move-exception
@@ -118,18 +118,18 @@ public class TsukiMainBase extends tFO73nW {
 //         L36:
 //             r4 = r0
 //         L37:
-//             if (r4 >= r2) goto L45
+            if (r4 >= r2) goto L45
 //             r5 = r1[r4]     // Catch: java.lang.Throwable -> L34
 //             char r5 = (char) r5     // Catch: java.lang.Throwable -> L34
 //             boolean r5 = java.lang.Character.isWhitespace(r5)     // Catch: java.lang.Throwable -> L34
-//             if (r5 == 0) goto L45
+            if (r5 == 0) goto L45
 //             int r4 = r4 + 1
 //             goto L37
 //         L45:
-//             if (r4 >= r2) goto L4e
+            if (r4 >= r2) goto L4e
 //             r1 = r1[r4]     // Catch: java.lang.Throwable -> L34
 //             r2 = 123(0x7b, float:1.72E-43)
-//             if (r1 != r2) goto L4e
+            if (r1 != r2) goto L4e
 //             goto L4f
 //         L4e:
 //             r3 = r0

@@ -319,7 +319,7 @@ public final /* synthetic */ class yniGfN6 implements Function {
                                     while (true) {
                                         int i24 = iF6rOkeW7 & i6;
 //                                         ?? r15 = sArr[i24];
-//                                         if (r15 == b) {
+                                        if (r15 == b) {
                                             sArr[i24] = i22;
                                             if (i21 < i20) {
                                                 objArrCopyOf2[i22] = obj9;

@@ -354,7 +354,7 @@ public final /* synthetic */ class v01 implements Ko0TMs, aeJj2uU, ioOCTPw, F9al
                                 int i15 = xi0Var2.whjgU;
                                 strWhjgU2 = Yk7ffMD.whjgU(xi0Var2, sb);
 //                                 ?? r15 = (strWhjgU2 == null || "}".equals(strWhjgU2)) ? i3 : z2;
-//                                 if (r15 == 0) {
+                                if (r15 == 0) {
                                     xi0Var2.JDp16(i15);
                                     Yk7ffMD.f6rOkeW(xi0Var2);
                                     String strEzDzCv6 = Yk7ffMD.ezDzCv6(xi0Var2, sb);

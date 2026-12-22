@@ -257,7 +257,7 @@ public final class C0602ks extends hc1 {
                         h32.YjE2wtb2.QVd7WzeM.getClass();
                         long jElapsedRealtime5 = SystemClock.elapsedRealtime() - jElapsedRealtime2;
 //                         ?? r2 = ((C0922rs) this.wZgCypW.AAWjF6fH).qLct9R1Ik;
-//                         if (r2 != 0) {
+                        if (r2 != 0) {
 //                             r2.whjgU(jElapsedRealtime5, r5);
                         }
                         this.kYyJL6z = r5;

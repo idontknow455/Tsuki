@@ -583,7 +583,7 @@ public class Global extends ImporterTopLevel {
         for (int i2 = 0; i2 != length; i2++) {
             strArr4[i2] = ScriptRuntime.toString(objArr[i2]);
         }
-//         if (r2 != 0) {
+        if (r2 != 0) {
             for (int i3 = 0; i3 != r2.length; i3++) {
                 strArr4[length + i3] = ScriptRuntime.toString((Object) r2[i3]);
             }
@@ -591,10 +591,10 @@ public class Global extends ImporterTopLevel {
 //         ?? r12 = out;
         Scriptable scriptable5 = scriptable2;
         int iRunProcess = runProcess(strArr4, strArr, file, inputStream, r12, outputStream3);
-//         if (r3 != 0) {
+        if (r3 != 0) {
             ScriptableObject.putProperty(scriptable5, "output", ScriptRuntime.toString(obj) + r3.toString());
         }
-//         if (r16 != 0) {
+        if (r16 != 0) {
             ScriptableObject.putProperty(scriptable5, "err", ScriptRuntime.toString(property) + r16.toString());
         }
         return Integer.valueOf(iRunProcess);

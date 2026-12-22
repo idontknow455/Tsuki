@@ -860,7 +860,7 @@ public final class JSgGb7 {
                 wrznDVW wrzndvw = (wrznDVW) it.next();
                 String str = wrzndvw.f6rOkeW;
                 str.getClass();
-                String strSubstring = str.startsWith("鬩包ｽｲ繝ｻ・ｴ髯懈ｻゑｽｽ・ｶlip:") ? str.substring(6) : null;
+                String strSubstring = str.startsWith("鬯ｩ蛹・ｽｽ・ｲ郢晢ｽｻ繝ｻ・ｴ鬮ｯ諛茨ｽｻ繧托ｽｽ・ｽ繝ｻ・ｶlip:") ? str.substring(6) : null;
                 if (strSubstring != null && (dSuqhX = (DSuqhX) map.get(strSubstring)) != null) {
                     if (map2 == null) {
                         map2 = new HashMap(map);
@@ -3343,7 +3343,7 @@ public final class JSgGb7 {
                                         }
                                         wrznDVW wrzndvw = (wrznDVW) obj5;
 //                                         ?? r7 = wrzndvw.ETXmI ? (Uyu850x6) hZG6iE11.invoke(wrzndvw, Integer.valueOf(i2)) : r22;
-//                                         if (r7 != 0) {
+                                        if (r7 != 0) {
                                             arrayList7.add(new yluye(wrzndvw, r7));
                                             fArr2 = fArr4;
 //                                             r11 = r22;

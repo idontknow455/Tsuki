@@ -1653,7 +1653,7 @@ public final class XOotBw {
 //         if (core.s6jImW7A.O6GpiiET(10000, r11, r0) == r7) goto L35;
 //      */
     
-//         if (r11 == r7) goto L35;
+        if (r11 == r7) goto L35;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

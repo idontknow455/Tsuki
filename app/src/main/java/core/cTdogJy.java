@@ -26,13 +26,13 @@ public class cTdogJy extends xAhCtUKWB implements Y5jj7, nioH8zx, AFxkXTn2 {
     public static void QVd7WzeM(core.cTdogJy r8, core.YwNa7r r9, core.Skjdi r10) throws java.lang.Throwable {
 //         /*
 //             boolean r0 = r10 instanceof core.vJHx8tnMl
-//             if (r0 == 0) goto L13
+            if (r0 == 0) goto L13
 //             r0 = r10
 //             vJHx8tnMl r0 = (core.vJHx8tnMl) r0
 //             int r1 = r0.wZgCypW
 //             r2 = -2147483648(0xffffffff80000000, float:-0.0)
 //             r3 = r1 & r2
-//             if (r3 == 0) goto L13
+            if (r3 == 0) goto L13
 //             int r1 = r1 - r2
             r0.wZgCypW = r1
 //             goto L18
@@ -44,11 +44,11 @@ public class cTdogJy extends xAhCtUKWB implements Y5jj7, nioH8zx, AFxkXTn2 {
 //             int r1 = r0.wZgCypW
 //             r2 = 3
 //             r3 = 2
-//             if (r1 == 0) goto L5a
+            if (r1 == 0) goto L5a
 //             r8 = 1
-//             if (r1 == r8) goto L4b
-//             if (r1 == r3) goto L3f
-//             if (r1 != r2) goto L39
+            if (r1 == r8) goto L4b
+            if (r1 == r3) goto L3f
+            if (r1 != r2) goto L39
 //             lbPc7RGt0 r8 = r0.ETXmI
 //             W1xWW9W4l r9 = r0.QVd7WzeM
 //             YwNa7r r1 = r0.AAWjF6fH
@@ -105,17 +105,17 @@ public class cTdogJy extends xAhCtUKWB implements Y5jj7, nioH8zx, AFxkXTn2 {
 //             java.lang.Object r10 = r4.rGxYDgGQl(r9)     // Catch: java.lang.Throwable -> L36
 //             ba1 r5 = core.kg2B870dM.ul9uLJUM     // Catch: java.lang.Throwable -> L36
 //             cHVQD r6 = core.cHVQD.ADIKda
-//             if (r10 != r5) goto L90
+            if (r10 != r5) goto L90
             r0.ADIKda = r4     // Catch: java.lang.Throwable -> L36
             r0.AAWjF6fH = r1     // Catch: java.lang.Throwable -> L36
             r0.QVd7WzeM = r9     // Catch: java.lang.Throwable -> L36
             r0.ETXmI = r8     // Catch: java.lang.Throwable -> L36
             r0.wZgCypW = r3     // Catch: java.lang.Throwable -> L36
 //             java.lang.Object r10 = r4.ADIKda(r9, r0)     // Catch: java.lang.Throwable -> L36
-//             if (r10 != r6) goto L75
+            if (r10 != r6) goto L75
 //             goto La5
 //         L90:
-//             if (r8 == 0) goto L95
+            if (r8 == 0) goto L95
             core.gFtJR2g0.nxY6Wnl(r8)     // Catch: java.lang.Throwable -> L36
 //         L95:
             r0.ADIKda = r4     // Catch: java.lang.Throwable -> L36
@@ -124,7 +124,7 @@ public class cTdogJy extends xAhCtUKWB implements Y5jj7, nioH8zx, AFxkXTn2 {
             r0.ETXmI = r8     // Catch: java.lang.Throwable -> L36
             r0.wZgCypW = r2     // Catch: java.lang.Throwable -> L36
 //             java.lang.Object r10 = r1.ul9uLJUM(r10, r0)     // Catch: java.lang.Throwable -> L36
-//             if (r10 != r6) goto L32
+            if (r10 != r6) goto L32
 //         La5:
             return
 //         La6:

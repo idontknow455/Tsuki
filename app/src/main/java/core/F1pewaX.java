@@ -48,10 +48,10 @@ public final class F1pewaX extends XKP1i implements HZG6iE9 {
 //             r18 = 1
 //             r10 = 1
 //             cHVQD r11 = core.cHVQD.ADIKda
-//             if (r8 == 0) goto L4b
-//             if (r8 == r10) goto L3c
-//             if (r8 == r14) goto L32
-//             if (r8 != r13) goto L2c
+            if (r8 == 0) goto L4b
+            if (r8 == r10) goto L3c
+            if (r8 == r14) goto L32
+            if (r8 != r13) goto L2c
 //             int r1 = r0.QVd7WzeM
 //             java.lang.Object r6 = r0.LyrUgTu
 //             ju7kUcQ r6 = (core.ju7kUcQ) r6
@@ -83,11 +83,11 @@ public final class F1pewaX extends XKP1i implements HZG6iE9 {
 //             r13 = r8
 //             ju7kUcQ r13 = (core.ju7kUcQ) r13
 //             long[] r15 = r1.ETXmI
-//             if (r15 == 0) goto L70
+            if (r15 == 0) goto L70
 //             int r1 = r15.length
 //             r8 = 0
 //         L59:
-//             if (r8 >= r1) goto L70
+            if (r8 >= r1) goto L70
 //             r2 = r15[r8]
 //             java.lang.Long r4 = new java.lang.Long
 //             r4.<init>(r2)
@@ -100,15 +100,15 @@ public final class F1pewaX extends XKP1i implements HZG6iE9 {
 //             return r11
 //         L70:
 //             int r1 = (r6 > r16 ? 1 : (r6 == r16 ? 0 : -1))
-//             if (r1 == 0) goto L96
+            if (r1 == 0) goto L96
 //             r8 = r13
 //             r1 = 0
 //         L76:
-//             if (r1 >= r12) goto L95
+            if (r1 >= r12) goto L95
 //             long r20 = r18 << r1
 //             long r20 = r6 & r20
 //             int r13 = (r20 > r16 ? 1 : (r20 == r16 ? 0 : -1))
-//             if (r13 == 0) goto L93
+            if (r13 == 0) goto L93
 //             long r2 = (long) r1
 //             long r4 = r4 + r2
 //             java.lang.Long r2 = new java.lang.Long
@@ -126,15 +126,15 @@ public final class F1pewaX extends XKP1i implements HZG6iE9 {
 //             r13 = r8
 //         L96:
 //             int r1 = (r2 > r16 ? 1 : (r2 == r16 ? 0 : -1))
-//             if (r1 == 0) goto Lc1
+            if (r1 == 0) goto Lc1
 //             r6 = r13
 //             r15 = 0
 //         L9c:
-//             if (r15 >= r12) goto Lc1
+            if (r15 >= r12) goto Lc1
 //             long r7 = r18 << r15
 //             long r7 = r7 & r2
 //             int r1 = (r7 > r16 ? 1 : (r7 == r16 ? 0 : -1))
-//             if (r1 == 0) goto Lbc
+            if (r1 == 0) goto Lbc
 //             long r1 = (long) r15
 //             long r4 = r4 + r1
 //             r1 = 64

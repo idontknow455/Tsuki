@@ -1800,7 +1800,7 @@ public final class C0050b7 {
                             }
                             xxxBs8 xxxbs8KYyJL6z = AbstractC0349dw.kYyJL6z(new LayoutWeightElement(f, r13), kw71SC.whjgU(6.0f));
                             V5wTnZ v5wTnZ2 = XcKdE5p6S.f6rOkeW;
-//                             if (r6 != 0) {
+                            if (r6 != 0) {
                                 j3 = XcKdE5p6S.LjzdkTaiR;
                             } else {
                                 j3 = XcKdE5p6S.qLct9R1Ik;
@@ -1843,7 +1843,7 @@ public final class C0050b7 {
                                     v9PYFr2V.rGxYDgGQl(iHashCode6, a9wpCYS, iHashCode6, b4nhmkOZi3);
                                 }
                                 s6jImW7A.qLct9R1Ik(a9wpCYS, aeKBw8qF.ul9uLJUM, xxxbs8HnbcH3);
-//                                 if (r18 != 0) {
+                                if (r18 != 0) {
                                     int i17 = FLGa5.LyrUgTu;
                                     onAccentComposeColor = ThemeColorManager.getOnAccentComposeColor();
                                 } else {
@@ -1851,7 +1851,7 @@ public final class C0050b7 {
                                     onAccentComposeColor = XcKdE5p6S.nxY6Wnl;
                                 }
                                 long jKYyJL6z = swMCD5Wa.kYyJL6z(i13);
-//                                 if (r18 != 0) {
+                                if (r18 != 0) {
                                     zSYDwg6 = ZSYDwg6.K9OlLG;
                                 } else {
                                     zSYDwg6 = ZSYDwg6.yzolvGg;
@@ -1896,7 +1896,7 @@ public final class C0050b7 {
                                 v9PYFr2V.rGxYDgGQl(iHashCode6, a9wpCYS, iHashCode6, b4nhmkOZi3);
                             }
                             s6jImW7A.qLct9R1Ik(a9wpCYS, aeKBw8qF.ul9uLJUM, xxxbs8HnbcH4);
-//                             if (r18 != 0) {
+                            if (r18 != 0) {
                                 int i18 = FLGa5.LyrUgTu;
                                 onAccentComposeColor = ThemeColorManager.getOnAccentComposeColor();
                             } else {
@@ -1904,7 +1904,7 @@ public final class C0050b7 {
                                 onAccentComposeColor = XcKdE5p6S.nxY6Wnl;
                             }
                             long jKYyJL6z2 = swMCD5Wa.kYyJL6z(i13);
-//                             if (r18 != 0) {
+                            if (r18 != 0) {
                                 zSYDwg6 = ZSYDwg6.K9OlLG;
                             } else {
                                 zSYDwg6 = ZSYDwg6.yzolvGg;
@@ -2170,7 +2170,7 @@ public final class C0050b7 {
                         }
                         xxxBs8 xxxbs8KYyJL6z2 = AbstractC0349dw.kYyJL6z(new LayoutWeightElement(f, r13), kw71SC.whjgU(6.0f));
                         V5wTnZ v5wTnZ7 = XcKdE5p6S.f6rOkeW;
-//                         if (r6 != 0) {
+                        if (r6 != 0) {
                             j3 = XcKdE5p6S.LjzdkTaiR;
                         } else {
                             j3 = XcKdE5p6S.qLct9R1Ik;
@@ -2215,7 +2215,7 @@ public final class C0050b7 {
                                 v9PYFr2V.rGxYDgGQl(iHashCode6, a9wpCYS, iHashCode6, b4nhmkOZi3);
                             }
                             s6jImW7A.qLct9R1Ik(a9wpCYS, aeKBw8qF.ul9uLJUM, xxxbs8HnbcH10);
-//                             if (r18 != 0) {
+                            if (r18 != 0) {
                                 int i110 = FLGa5.LyrUgTu;
                                 onAccentComposeColor = ThemeColorManager.getOnAccentComposeColor();
                             } else {
@@ -2223,7 +2223,7 @@ public final class C0050b7 {
                                 onAccentComposeColor = XcKdE5p6S.nxY6Wnl;
                             }
                             long jKYyJL6z3 = swMCD5Wa.kYyJL6z(i13);
-//                             if (r18 != 0) {
+                            if (r18 != 0) {
                                 zSYDwg6 = ZSYDwg6.K9OlLG;
                             } else {
                                 zSYDwg6 = ZSYDwg6.yzolvGg;
@@ -2268,7 +2268,7 @@ public final class C0050b7 {
                             v9PYFr2V.rGxYDgGQl(iHashCode6, a9wpCYS, iHashCode6, b4nhmkOZi3);
                         }
                         s6jImW7A.qLct9R1Ik(a9wpCYS, aeKBw8qF.ul9uLJUM, xxxbs8HnbcH11);
-//                         if (r18 != 0) {
+                        if (r18 != 0) {
                             int i111 = FLGa5.LyrUgTu;
                             onAccentComposeColor = ThemeColorManager.getOnAccentComposeColor();
                         } else {
@@ -2276,7 +2276,7 @@ public final class C0050b7 {
                             onAccentComposeColor = XcKdE5p6S.nxY6Wnl;
                         }
                         long jKYyJL6z4 = swMCD5Wa.kYyJL6z(i13);
-//                         if (r18 != 0) {
+                        if (r18 != 0) {
                             zSYDwg6 = ZSYDwg6.K9OlLG;
                         } else {
                             zSYDwg6 = ZSYDwg6.yzolvGg;

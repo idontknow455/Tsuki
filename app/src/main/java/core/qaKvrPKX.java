@@ -335,7 +335,7 @@ public abstract class qaKvrPKX {
                         } catch (Throwable th) {
                             th = th;
 //                             r0 = fileOutputStream2;
-//                             if (r0 != 0) {
+                            if (r0 != 0) {
                                 try {
 //                                     r0.close();
                                 } catch (IOException unused3) {

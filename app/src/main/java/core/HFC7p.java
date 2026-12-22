@@ -619,7 +619,7 @@ public final /* synthetic */ class HFC7p implements dLG4I {
                             }
 //                             r0 = 0;
                             z = true;
-//                             if (r0 != 0) {
+                            if (r0 != 0) {
                                 arrayList.add(r0);
                             }
                             it2 = it;
@@ -679,7 +679,7 @@ public final /* synthetic */ class HFC7p implements dLG4I {
                                 z = true;
 //                                 r0 = kqodhqF6rOkeW;
                             }
-//                             if (r0 != 0) {
+                            if (r0 != 0) {
                                 arrayList.add(r0);
                             }
                             it2 = it;
@@ -687,7 +687,7 @@ public final /* synthetic */ class HFC7p implements dLG4I {
                             ecd0vo1oF6rOkeW = null;
                             i = 1;
                         }
-//                         if (r0 != kqodhq) {
+                        if (r0 != kqodhq) {
                             List list7 = r0.UgSSdblux;
                             if (list7.isEmpty()) {
 //                                 r0 = 0;
@@ -700,7 +700,7 @@ public final /* synthetic */ class HFC7p implements dLG4I {
                                 } while (((fHqyRIS) it3.next()).whjgU());
                             }
                         }
-//                         if (r0 != 0) {
+                        if (r0 != 0) {
                             arrayList.add(r0);
                         }
                         it2 = it;

@@ -204,7 +204,7 @@ public final class xKK5J implements Set, ruJt8t {
 //             r3 = r0
 //             U10BZj5mp r3 = (core.U10BZj5mp) r3
 //             boolean r3 = r3.hasNext()
-//             if (r3 == 0) goto L2d
+            if (r3 == 0) goto L2d
 //             r3 = r0
 //             U10BZj5mp r3 = (core.U10BZj5mp) r3
 //             java.lang.Object r3 = r3.next()
@@ -212,13 +212,13 @@ public final class xKK5J implements Set, ruJt8t {
 //             java.util.Map$Entry r4 = (java.util.Map.Entry) r4
 //             java.lang.Object r4 = r4.getValue()
 //             boolean r4 = core.kpF3wsvz.efpUr(r4, r6)
-//             if (r4 == 0) goto Lf
+            if (r4 == 0) goto Lf
 //             goto L2e
 //         L2d:
 //             r3 = 0
 //         L2e:
 //             java.util.Map$Entry r3 = (java.util.Map.Entry) r3
-//             if (r3 == 0) goto L3a
+            if (r3 == 0) goto L3a
 //             java.lang.Object r6 = r3.getKey()
 //             r5.remove(r6)
 //             r1 = r2
@@ -226,22 +226,22 @@ public final class xKK5J implements Set, ruJt8t {
 //             return r1
 //         L3b:
 //             java.lang.Object r5 = r5.remove(r6)
-//             if (r5 == 0) goto L42
+            if (r5 == 0) goto L42
 //             r1 = r2
 //         L42:
 //             return r1
 //         L43:
 //             boolean r0 = r6 instanceof java.util.Map.Entry
-//             if (r0 == 0) goto L5c
+            if (r0 == 0) goto L5c
 //             boolean r0 = r6 instanceof core.ySPXLQfd
-//             if (r0 == 0) goto L4f
+            if (r0 == 0) goto L4f
 //             boolean r0 = r6 instanceof core.Tstc3kS
-//             if (r0 == 0) goto L5c
+            if (r0 == 0) goto L5c
 //         L4f:
 //             java.util.Map$Entry r6 = (java.util.Map.Entry) r6
 //             java.lang.Object r6 = r6.getKey()
 //             java.lang.Object r5 = r5.remove(r6)
-//             if (r5 == 0) goto L5c
+            if (r5 == 0) goto L5c
 //             r1 = r2
 //         L5c:
 //             return r1

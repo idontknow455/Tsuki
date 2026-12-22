@@ -178,7 +178,7 @@ public final class negxZ5q {
                 if (!zOp) {
 //                     r0 = vima6;
                 }
-//                 if (r0 != 0) {
+                if (r0 != 0) {
 //                     r1 = r0;
                 }
                 z2 = z;
@@ -214,7 +214,7 @@ public final class negxZ5q {
                         if (arrayList.isEmpty()) {
                             return vima6;
                         }
-//                         if (r1.getFillType() == Path.FillType.EVEN_ODD) {
+                        if (r1.getFillType() == Path.FillType.EVEN_ODD) {
                             jVpAf = JVpAf.AAWjF6fH;
                         } else {
                             jVpAf = JVpAf.ADIKda;
@@ -293,7 +293,7 @@ public final class negxZ5q {
         if (!zOp) {
 //             r0 = vima6;
         }
-//         if (r0 != 0) {
+        if (r0 != 0) {
 //             r1 = r0;
         }
         z2 = z;
@@ -329,7 +329,7 @@ public final class negxZ5q {
                 if (arrayList.isEmpty()) {
                     return vima6;
                 }
-//                 if (r1.getFillType() == Path.FillType.EVEN_ODD) {
+                if (r1.getFillType() == Path.FillType.EVEN_ODD) {
                     jVpAf = JVpAf.AAWjF6fH;
                 } else {
                     jVpAf = JVpAf.ADIKda;

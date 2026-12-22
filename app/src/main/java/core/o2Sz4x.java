@@ -188,7 +188,7 @@ public final class o2Sz4x {
         if (fileEzDzCv6.exists()) {
 //             ?? r8 = (fileEzDzCv6.length() > 0L ? 1 : (fileEzDzCv6.length() == 0L ? 0 : -1));
             try {
-//                 if (r8 != 0) {
+                if (r8 != 0) {
                     try {
                         fileInputStream = new FileInputStream(fileEzDzCv6);
                         try {

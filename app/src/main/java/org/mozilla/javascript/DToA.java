@@ -33,7 +33,7 @@ class DToA {
     }
 
     
-//         if (r8 > 0) goto L78;
+        if (r8 > 0) goto L78;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

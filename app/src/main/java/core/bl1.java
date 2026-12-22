@@ -6,7 +6,7 @@ public abstract class bl1 {
     public static final Charset f6rOkeW = Charset.forName("UTF-8");
 
     
-//         if (r8 != 4) goto L59;
+        if (r8 != 4) goto L59;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

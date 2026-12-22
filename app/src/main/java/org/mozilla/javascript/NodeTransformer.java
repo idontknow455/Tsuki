@@ -116,7 +116,7 @@ public class NodeTransformer {
                     } else {
                         i = 1;
                     }
-//                     if (r0.hasFinally) {
+                    if (r0.hasFinally) {
                         int size = r0.loops.size() - i;
                         Node node6 = null;
                         while (size >= 0) {

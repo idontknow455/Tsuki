@@ -43,18 +43,18 @@ public final class yb2j2 extends VpuE4n implements OeH2scV0n {
 //         Ld:
 //             wDQQLPb r0 = r5.ezDzCv6
 //             r2 = 0
-//             if (r0 != 0) goto L32
+            if (r0 != 0) goto L32
 //             JAvXTOIr7 r0 = r5.whjgU
 //             int r3 = r0.l844Z()
 //             java.util.ListIterator r0 = r0.listIterator(r3)
 //         L1c:
 //             boolean r3 = r0.hasPrevious()
-//             if (r3 == 0) goto L2e
+            if (r3 == 0) goto L2e
 //             java.lang.Object r3 = r0.previous()
 //             r4 = r3
 //             wDQQLPb r4 = (core.wDQQLPb) r4
 //             boolean r4 = r4.f6rOkeW
-//             if (r4 == 0) goto L1c
+            if (r4 == 0) goto L1c
 //             goto L2f
 //         L2e:
 //             r3 = r2
@@ -63,7 +63,7 @@ public final class yb2j2 extends VpuE4n implements OeH2scV0n {
 //             wDQQLPb r0 = (core.wDQQLPb) r0
 //         L32:
             r5.ezDzCv6 = r2
-//             if (r0 == 0) goto L39
+            if (r0 == 0) goto L39
 //             r0.f6rOkeW()
 //         L39:
 //             return r1

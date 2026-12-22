@@ -677,15 +677,15 @@ public final class KfScriptApi {
 //             r1 = 0
 //             java.lang.String r6 = com.tsuki.mai.scripts.KfScriptHost.asString(r6, r1, r0)
 //             r0 = 0
-//             if (r3 == 0) goto L25
+            if (r3 == 0) goto L25
 //             boolean r2 = r6.isEmpty()
-//             if (r2 == 0) goto L11
+            if (r2 == 0) goto L11
 //             goto L25
 //         L11:
 //             java.lang.String r2 = "Tsukix_script_storage"
 //             android.content.SharedPreferences r3 = r3.getSharedPreferences(r2, r1)
 //             java.lang.String r3 = r3.getString(r6, r0)
-//             if (r3 != 0) goto L1e
+            if (r3 != 0) goto L1e
 //             return r0
 //         L1e:
 //             java.lang.Object r3 = org.mozilla.javascript.NativeJSON.parse(r4, r5, r3, r0)     // Catch: java.lang.Throwable -> L23

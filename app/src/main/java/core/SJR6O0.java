@@ -220,7 +220,7 @@ public final class SJR6O0 implements BjKJWH {
     }
 
     
-//         if (r6.pCMOplmOO.ul9uLJUM(r7, r8, r0) == r5) goto L21;
+        if (r6.pCMOplmOO.ul9uLJUM(r7, r8, r0) == r5) goto L21;
 //      */
 //     java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
 //     	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
@@ -240,13 +240,13 @@ public final class SJR6O0 implements BjKJWH {
 //         /*
 //             r6 = this;
 //             boolean r0 = r9 instanceof core.jbSJ1HuKC
-//             if (r0 == 0) goto L13
+            if (r0 == 0) goto L13
 //             r0 = r9
 //             jbSJ1HuKC r0 = (core.jbSJ1HuKC) r0
 //             int r1 = r0.yzolvGg
 //             r2 = -2147483648(0xffffffff80000000, float:-0.0)
 //             r3 = r1 & r2
-//             if (r3 == 0) goto L13
+            if (r3 == 0) goto L13
 //             int r1 = r1 - r2
             r0.yzolvGg = r1
 //             goto L18
@@ -260,9 +260,9 @@ public final class SJR6O0 implements BjKJWH {
 //             r3 = 2
 //             r4 = 1
 //             cHVQD r5 = core.cHVQD.ADIKda
-//             if (r1 == 0) goto L3c
-//             if (r1 == r4) goto L31
-//             if (r1 != r3) goto L2b
+            if (r1 == 0) goto L3c
+            if (r1 == r4) goto L31
+            if (r1 != r3) goto L2b
             core.s6jImW7A.rGxYDgGQl(r9)
 //             goto L60
 //         L2b:
@@ -285,7 +285,7 @@ public final class SJR6O0 implements BjKJWH {
             r0.yzolvGg = r4
 //             jibbSHc83 r9 = r6.ETXmI
 //             java.lang.Object r9 = r9.pCMOplmOO(r0)
-//             if (r9 != r5) goto L51
+            if (r9 != r5) goto L51
 //             goto L5f
 //         L51:
             r0.ADIKda = r2
@@ -293,7 +293,7 @@ public final class SJR6O0 implements BjKJWH {
             r0.yzolvGg = r3
 //             R7rNW r6 = r6.pCMOplmOO
 //             java.lang.Object r6 = r6.ul9uLJUM(r7, r8, r0)
-//             if (r6 != r5) goto L60
+            if (r6 != r5) goto L60
 //         L5f:
 //             return r5
 //         L60:

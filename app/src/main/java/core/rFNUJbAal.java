@@ -216,7 +216,7 @@ public abstract class rFNUJbAal {
 //                 r9 = xdn4fnikm5;
             }
             z2 = zBooleanValue;
-//             if (r9 != 0) {
+            if (r9 != 0) {
                 y1wh2 = new L1iBhssN(r9);
 //                 r20 = th;
             } else {

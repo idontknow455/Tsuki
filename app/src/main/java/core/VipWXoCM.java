@@ -187,7 +187,7 @@ public final class VipWXoCM {
     }
 
     
-//         if (r4 == r6) goto L51;
+        if (r4 == r6) goto L51;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

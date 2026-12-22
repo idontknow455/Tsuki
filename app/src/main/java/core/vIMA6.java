@@ -31,7 +31,7 @@ public final class vIMA6 {
     public final float yzolvGg;
 
     
-//         if (r2 <= r1) goto L42;
+        if (r2 <= r1) goto L42;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

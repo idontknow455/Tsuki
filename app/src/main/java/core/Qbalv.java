@@ -313,7 +313,7 @@ public final class Qbalv extends o8cH9EtO {
                     int size4 = r4.size();
 //                     ?? r5 = z2;
                     while (true) {
-//                         if (r5 >= size4) {
+                        if (r5 >= size4) {
                             z3 = z2;
                             break;
                         }

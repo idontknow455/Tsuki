@@ -196,7 +196,7 @@ public final class MainActivity extends TsukiMainBase {
         xc1.QVd7WzeM = "2026-12-12";
         Thread.setDefaultUncaughtExceptionHandler(new rlfZEZGe(applicationContext, Thread.getDefaultUncaughtExceptionHandler()));
         r20.wZgCypW = applicationContext;
-//         if (r20.K9OlLG == null) {
+        if (r20.K9OlLG == null) {
             SharedPreferences sharedPreferences = applicationContext.getSharedPreferences("tsuki_settings", 0);
             String string = sharedPreferences.getString("gpuRenderer", null);
             if (string == null || FrFCZD.M2b6zB(string)) {

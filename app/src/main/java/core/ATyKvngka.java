@@ -3540,10 +3540,10 @@ public final class ATyKvngka implements A0HM74MYr {
     }
 
     
-//         if (r2.equals("S_TEXT/SSA") != false) goto L34;
+        if (r2.equals("S_TEXT/SSA") != false) goto L34;
 //      */
     
-//         if (r2.equals("S_TEXT/ASS") != false) goto L34;
+        if (r2.equals("S_TEXT/ASS") != false) goto L34;
 //      */
     
 //         r2 = rj2oTU(r10, 10000, "%01d:%02d:%02d:%02d");

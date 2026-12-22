@@ -196,20 +196,20 @@ final class NativeString extends IdScriptableObject {
 //             int r6 = r4.length()
 //             long r2 = (long) r6
 //             int r6 = (r0 > r2 ? 1 : (r0 == r2 ? 0 : -1))
-//             if (r6 > 0) goto L17
+            if (r6 > 0) goto L17
 //             goto L30
 //         L17:
 //             int r6 = r7.length
 //             r2 = 2
-//             if (r6 < r2) goto L31
+            if (r6 < r2) goto L31
 //             r6 = 1
 //             r2 = r7[r6]
 //             boolean r2 = org.mozilla.javascript.Undefined.isUndefined(r2)
-//             if (r2 != 0) goto L31
+            if (r2 != 0) goto L31
 //             r7 = r7[r6]
 //             java.lang.String r7 = org.mozilla.javascript.ScriptRuntime.toString(r7)
 //             int r2 = r7.length()
-//             if (r2 >= r6) goto L33
+            if (r2 >= r6) goto L33
 //         L30:
 //             return r4
 //         L31:
@@ -224,9 +224,9 @@ final class NativeString extends IdScriptableObject {
 //         L3f:
 //             r0.append(r7)
 //             int r1 = r0.length()
-//             if (r1 < r6) goto L3f
+            if (r1 < r6) goto L3f
 //             r0.setLength(r6)
-//             if (r8 == 0) goto L55
+            if (r8 == 0) goto L55
 //             r0.append(r4)
 //             java.lang.String r4 = r0.toString()
 //             return r4

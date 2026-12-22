@@ -4228,7 +4228,7 @@ public final class yw1 implements Handler.Callback, u52, KO7sLjJW {
             z2 = true;
             while (true) {
                 my1VarArr2 = this.ADIKda;
-//                 if (r7 >= 2) {
+                if (r7 >= 2) {
                     break;
                 }
                 my1 my1Var13 = my1VarArr2[r7];

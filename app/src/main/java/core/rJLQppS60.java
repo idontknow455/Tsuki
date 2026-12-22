@@ -46,7 +46,7 @@ public final class rJLQppS60 extends XKP1i implements HZG6iE9 {
 //   0x0234: PHI (r22v7 dLG4I) = (r12v0 dLG4I), (r22v8 dLG4I) binds: [B:73:0x0231, B:7:0x0032] A[DONT_GENERATE, DONT_INLINE]
 //   0x0234: PHI (r23v3 xscAxguJ) = (r13v0 xscAxguJ), (r23v4 xscAxguJ) binds: [B:73:0x0231, B:7:0x0032] A[DONT_GENERATE, DONT_INLINE]] */
     
-//         if (r0 == r5) goto L79;
+        if (r0 == r5) goto L79;
 //      */
     @Override // core.NiMjmtpSR
 //     /*

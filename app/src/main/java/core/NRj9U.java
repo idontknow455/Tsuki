@@ -69,7 +69,7 @@ public final class NRj9U {
 //   0x0663: PHI (r15v44 int) = (r15v43 int), (r15v46 int), (r15v47 int) binds: [B:313:0x064e, B:322:0x0666, B:320:0x065f] A[DONT_GENERATE, DONT_INLINE]] */
 //   0x0676: PHI (r7v45 int) = (r7v44 int), (r7v99 int) binds: [B:323:0x066d, B:325:0x0671] A[DONT_GENERATE, DONT_INLINE]] */
     
-//         if (r2 == 0) goto L169;
+        if (r2 == 0) goto L169;
 //      */
     
 //         r22 = r15;
@@ -81,7 +81,7 @@ public final class NRj9U {
 //         r22 = r15;
 //      */
     
-//         if (r2 == 0) goto L169;
+        if (r2 == 0) goto L169;
 //      */
 //     /*
 //         Code decompiled incorrectly, please refer to instructions dump.

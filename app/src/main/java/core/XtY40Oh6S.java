@@ -634,7 +634,7 @@ public final /* synthetic */ class XtY40Oh6S implements dLG4I {
                 NjTMcn njTMcn = new NjTMcn(umloksz, 19, new QlyeMVX8a(ffwSpBk2, null, 1));
                 Resources resources = context.getResources();
                 mpl9R mpl9r = new mpl9R(njTMcn, null, 1);
-//                 if (r10 != false) {
+                if (r10 != false) {
                     v4v3QFHZ2.f6rOkeW(new IBgmF(AbstractC0972t4.UgSSdblux, resources.getString(R.string.cut), R.attr.actionModeCutDrawable, mpl9r));
                 }
                 GsFVlkG[] gsFVlkGArr2 = GsFVlkG.AAWjF6fH;
@@ -650,7 +650,7 @@ public final /* synthetic */ class XtY40Oh6S implements dLG4I {
                 NjTMcn njTMcn3 = new NjTMcn(umloksz, 19, new QlyeMVX8a(ffwSpBk2, null, 3));
                 Resources resources3 = context.getResources();
                 mpl9R mpl9r3 = new mpl9R(njTMcn3, null, 1);
-//                 if (r11 != false) {
+                if (r11 != false) {
                     v4v3QFHZ2.f6rOkeW(new IBgmF(AbstractC0972t4.pCMOplmOO, resources3.getString(R.string.paste), R.attr.actionModePasteDrawable, mpl9r3));
                 }
                 GsFVlkG[] gsFVlkGArr4 = GsFVlkG.AAWjF6fH;
@@ -709,7 +709,7 @@ public final /* synthetic */ class XtY40Oh6S implements dLG4I {
                 };
                 Resources resources4 = context.getResources();
                 mpl9R mpl9r4 = new mpl9R(oeH2scV0n2, oeH2scV0n, 1);
-//                 if (r2 != false) {
+                if (r2 != false) {
                     v4v3QFHZ2.f6rOkeW(new IBgmF(AbstractC0972t4.ADIKda, resources4.getString(R.string.selectAll), R.attr.actionModeSelectAllDrawable, mpl9r4));
                 }
                 GsFVlkG[] gsFVlkGArr5 = GsFVlkG.AAWjF6fH;
@@ -742,7 +742,7 @@ public final /* synthetic */ class XtY40Oh6S implements dLG4I {
                 };
                 Resources resources5 = context.getResources();
                 mpl9R mpl9r5 = new mpl9R(oeH2scV0n3, null, 1);
-//                 if (r3 != false) {
+                if (r3 != false) {
                     v4v3QFHZ2.f6rOkeW(new IBgmF(AbstractC0972t4.AAWjF6fH, resources5.getString(R.string.autofill), 0, mpl9r5));
                 }
                 v4v3QFHZ2.f6rOkeW(pf8d9x7);

@@ -869,7 +869,7 @@ public final class pv0 {
 //         ?? r3 = mv0Var.ETXmI;
         cHVQD chvqd = cHVQD.ADIKda;
         try {
-//             if (r3 == 0) {
+            if (r3 == 0) {
                 s6jImW7A.rGxYDgGQl(objDeqBrqJkz);
                 IIKfq5vsI iIKfq5vsI = pv0Var.l844Z;
                 mv0Var.ADIKda = iIKfq5vsI;
@@ -878,13 +878,13 @@ public final class pv0 {
                     mutex = iIKfq5vsI;
                 }
             }
-//             if (r3 == 1) {
+            if (r3 == 1) {
                 Mutex mutex2 = mv0Var.ADIKda;
                 s6jImW7A.rGxYDgGQl(objDeqBrqJkz);
                 mutex = mutex2;
             } else {
-//                 if (r3 != 2) {
-//                     if (r3 == 3) {
+                if (r3 != 2) {
+                    if (r3 == 3) {
                         s6jImW7A.rGxYDgGQl(objDeqBrqJkz);
                         return objDeqBrqJkz;
                     }
