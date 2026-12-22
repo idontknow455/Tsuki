@@ -783,12 +783,13 @@ public final class YRGtOdXc {
         LinearLayout.LayoutParams layoutParams14 = new LinearLayout.LayoutParams(-1, -2);
         layoutParams14.topMargin = TsukiUiKit.UHRdfFZU(displayMetrics, 14.0f);
         linearLayout.addView(textView12, layoutParams14);
+        viewGroup2.addView(linearLayout, new FrameLayout.LayoutParams(i2, -2, 17));
         
 //             jadx.core.utils.exceptions.CodegenException: Error generate insn: 0x06f0: INVOKE 
 //               (r20v0 ?? I:??[OBJECT, ARRAY])
 //               (r15v5 'linearLayout' android.widget.LinearLayout)
-              (wrap android.widget.FrameLayout$LayoutParams:0x06ed: CONSTRUCTOR (r14v6 'i2' int), (-2 int), (17 int) A[MD:(int, int, int):void (c), WRAPPED] call: android.widget.FrameLayout.LayoutParams.<init>(int, int, int):void type: CONSTRUCTOR)
-             VIRTUAL call: android.view.ViewGroup.addView(android.view.View, android.view.ViewGroup$LayoutParams):void A[MD:(android.view.View, android.view.ViewGroup$LayoutParams):void (c)] in method: YRGtOdXc.w0KhwPmH4(android.app.Activity, lavxrMEB, int):void, file: classes3.dex
+// (wrap android.widget.FrameLayout$LayoutParams:0x06ed: CONSTRUCTOR (r14v6 'i2' int), (-2 int), (17 int) A[MD:(int, int, int):void (c), WRAPPED] call: android.widget.FrameLayout.LayoutParams.<init>(int, int, int):void type: CONSTRUCTOR)
+// VIRTUAL call: android.view.ViewGroup.addView(android.view.View, android.view.ViewGroup$LayoutParams):void A[MD:(android.view.View, android.view.ViewGroup$LayoutParams):void (c)] in method: YRGtOdXc.w0KhwPmH4(android.app.Activity, lavxrMEB, int):void, file: classes3.dex
 //             	at jadx.core.codegen.InsnGen.makeInsn(InsnGen.java:310)
 //             	at jadx.core.codegen.InsnGen.makeInsn(InsnGen.java:273)
 //             	at jadx.core.codegen.RegionGen.makeSimpleBlock(RegionGen.java:94)
