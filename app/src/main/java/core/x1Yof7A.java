@@ -72,7 +72,7 @@ public final class x1Yof7A extends ViewGroup implements G03L4g, t7sQCn, bJTeW, t
     public final LjrgW IexGxNR;
     public final AtomicReference IlzY9q;
     public final eAGTSyYYC JDp16;
-    public final SQw1hJ JYycKj;
+    public final ViewTreeObserver.OnTouchModeChangeListener JYycKj;
     public final int[] Je7HgT;
     public final J38UB Jtx7w0m;
     public final tGLTPiILI K54fJgGL;
@@ -87,7 +87,7 @@ public final class x1Yof7A extends ViewGroup implements G03L4g, t7sQCn, bJTeW, t
     public boolean Nz1TwXGk;
     public final vIwlDUz O6GpiiET;
     public final EQaDQVJj4 OOSfM96gc;
-    public final ajJnF OR3ZV9Ue;
+    public final ViewTreeObserver.OnScrollChangedListener OR3ZV9Ue;
     public final T77YT68 QVd7WzeM;
     public final float[] QsFrG;
     public final khwFzL RB9Whqf;
@@ -110,7 +110,7 @@ public final class x1Yof7A extends ViewGroup implements G03L4g, t7sQCn, bJTeW, t
     public final UCXDF kYyJL6z;
     public final cpHdmv krCyMP;
     public ArrayList lfEweIeJ;
-    public final HNSDeINTm nATouEU;
+    public final ViewTreeObserver.OnGlobalLayoutListener nATouEU;
     public final float[] nRQYckxJL;
     public final blDKN nccOKIk2y;
     public boolean nxY6Wnl;
