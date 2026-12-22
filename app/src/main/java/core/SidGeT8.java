@@ -397,15 +397,4 @@ public class SidGeT8 implements e7PLrfMc0, i21ic6U, Lavgh, BGai3, B1IL0ID, u0Vq0
     public int yzolvGg(int i) {
         return i;
     }
-
-    @Override // core.t21
-    public /* synthetic */ Object mo471f6rOkeW() {
-        int i = xpYz2u.f6rOkeW;
-        try {
-            return Class.forName("androidx.media3.effect.DefaultVideoFrameProcessor$Factory$Builder");
-        } catch (Exception e) {
-            BvM6dqV.ADIKda(e);
-            return null;
-        }
-    }
 }
