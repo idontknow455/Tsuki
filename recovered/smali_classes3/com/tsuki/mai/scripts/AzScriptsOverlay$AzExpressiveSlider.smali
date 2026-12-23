@@ -27,6 +27,12 @@
 
 .field private final paint:Landroid/graphics/Paint;
 
+.field private final path:Landroid/graphics/Path;
+
+.field private final radiiL:[F
+
+.field private final radiiR:[F
+
 .field private final rect:Landroid/graphics/RectF;
 
 .field private final step:D
@@ -92,7 +98,56 @@
     .line 2025
     iput-object p12, p0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->onChange:Lcom/tsuki/mai/scripts/AzScriptsOverlay$DoubleCallback;
 
-    .line 2026
+    iget-object p1, p0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->dm:Landroid/util/DisplayMetrics;
+    const/high16 p3, 0x40c00000    # 6.0f
+    invoke-static {p1, p3}, Lcom/tsuki/mai/scripts/AzScriptsOverlay;->dpF(Landroid/util/DisplayMetrics;F)F
+    move-result p1
+    iget-object p2, p0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->dm:Landroid/util/DisplayMetrics;
+    const/high16 p3, 0x40200000    # 2.5f
+    invoke-static {p2, p3}, Lcom/tsuki/mai/scripts/AzScriptsOverlay;->dpF(Landroid/util/DisplayMetrics;F)F
+    move-result p2
+    new-instance p3, Landroid/graphics/Path;
+    invoke-direct {p3}, Landroid/graphics/Path;-><init>()V
+    iput-object p3, p0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->path:Landroid/graphics/Path;
+    const/16 p3, 0x8
+    new-array v0, p3, [F
+    iput-object v0, p0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->radiiL:[F
+    const/4 p3, 0x0
+    aput p1, v0, p3
+    const/4 p3, 0x1
+    aput p1, v0, p3
+    const/4 p3, 0x2
+    aput p2, v0, p3
+    const/4 p3, 0x3
+    aput p2, v0, p3
+    const/4 p3, 0x4
+    aput p2, v0, p3
+    const/4 p3, 0x5
+    aput p2, v0, p3
+    const/4 p3, 0x6
+    aput p1, v0, p3
+    const/4 p3, 0x7
+    aput p1, v0, p3
+    const/16 p3, 0x8
+    new-array v0, p3, [F
+    iput-object v0, p0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->radiiR:[F
+    const/4 p3, 0x0
+    aput p2, v0, p3
+    const/4 p3, 0x1
+    aput p2, v0, p3
+    const/4 p3, 0x2
+    aput p1, v0, p3
+    const/4 p3, 0x3
+    aput p1, v0, p3
+    const/4 p3, 0x4
+    aput p1, v0, p3
+    const/4 p3, 0x5
+    aput p1, v0, p3
+    const/4 p3, 0x6
+    aput p2, v0, p3
+    const/4 p3, 0x7
+    aput p2, v0, p3
+    const/4 v0, 0x1
     invoke-virtual {p0, v0}, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->setClickable(Z)V
 
     .line 2027
@@ -464,33 +519,13 @@
 
     invoke-virtual {v3, v5, v7, v14, v4}, Landroid/graphics/RectF;->set(FFFF)V
 
-    .line 2070
-    new-instance v3, Landroid/graphics/Path;
+    iget-object v3, v0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->path:Landroid/graphics/Path;
 
-    invoke-direct {v3}, Landroid/graphics/Path;-><init>()V
+    invoke-virtual {v3}, Landroid/graphics/Path;->reset()V
 
-    .line 2071
     iget-object v4, v0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->rect:Landroid/graphics/RectF;
 
-    const/16 v5, 0x8
-
-    new-array v14, v5, [F
-
-    aput v19, v14, v27
-
-    aput v19, v14, v26
-
-    aput v28, v14, v25
-
-    aput v28, v14, v24
-
-    aput v28, v14, v23
-
-    aput v28, v14, v22
-
-    aput v19, v14, v21
-
-    aput v19, v14, v20
+    iget-object v14, v0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->radiiL:[F
 
     sget-object v5, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
@@ -554,33 +589,13 @@
 
     invoke-virtual {v3, v9, v7, v2, v6}, Landroid/graphics/RectF;->set(FFFF)V
 
-    .line 2084
-    new-instance v3, Landroid/graphics/Path;
+    iget-object v3, v0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->path:Landroid/graphics/Path;
 
-    invoke-direct {v3}, Landroid/graphics/Path;-><init>()V
+    invoke-virtual {v3}, Landroid/graphics/Path;->reset()V
 
-    .line 2085
     iget-object v4, v0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->rect:Landroid/graphics/RectF;
 
-    const/16 v5, 0x8
-
-    new-array v5, v5, [F
-
-    aput v28, v5, v27
-
-    aput v28, v5, v26
-
-    aput v19, v5, v25
-
-    aput v19, v5, v24
-
-    aput v19, v5, v23
-
-    aput v19, v5, v22
-
-    aput v28, v5, v21
-
-    aput v28, v5, v20
+    iget-object v5, v0, Lcom/tsuki/mai/scripts/AzScriptsOverlay$AzExpressiveSlider;->radiiR:[F
 
     sget-object v6, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 

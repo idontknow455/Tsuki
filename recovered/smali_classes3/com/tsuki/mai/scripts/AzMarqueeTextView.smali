@@ -26,6 +26,12 @@
 
 .field private final density:F
 
+.field private final fadeColors:[I
+
+.field private final fadePositions:[F
+
+.field private final fontMetrics:Landroid/graphics/Paint$FontMetrics;
+
 .field private holdElapsedSec:F
 
 .field private lastFrameMs:J
@@ -239,6 +245,22 @@
 
     .line 83
     invoke-virtual {p0, v0}, Lcom/tsuki/mai/scripts/AzMarqueeTextView;->setHorizontallyScrolling(Z)V
+
+    new-instance v1, Landroid/graphics/Paint$FontMetrics;
+
+    invoke-direct {v1}, Landroid/graphics/Paint$FontMetrics;-><init>()V
+
+    iput-object v1, p0, Lcom/tsuki/mai/scripts/AzMarqueeTextView;->fontMetrics:Landroid/graphics/Paint$FontMetrics;
+
+    const/4 v1, 0x4
+
+    new-array v2, v1, [I
+
+    iput-object v2, p0, Lcom/tsuki/mai/scripts/AzMarqueeTextView;->fadeColors:[I
+
+    new-array v2, v1, [F
+
+    iput-object v2, p0, Lcom/tsuki/mai/scripts/AzMarqueeTextView;->fadePositions:[F
 
     .line 84
     return-void
@@ -867,9 +889,9 @@
     iput-object v10, v9, Landroid/text/TextPaint;->drawableState:[I
 
     .line 239
-    invoke-virtual {v9}, Landroid/text/TextPaint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
+    iget-object v10, v0, Lcom/tsuki/mai/scripts/AzMarqueeTextView;->fontMetrics:Landroid/graphics/Paint$FontMetrics;
 
-    move-result-object v10
+    invoke-virtual {v9, v10}, Landroid/graphics/Paint;->getFontMetrics(Landroid/graphics/Paint$FontMetrics;)F
 
     .line 240
     sub-int v11, v2, v6
@@ -1000,19 +1022,31 @@
 
     move/from16 v16, v10
 
+    iget-object v10, v0, Lcom/tsuki/mai/scripts/AzMarqueeTextView;->fadeColors:[I
+
+    aput v11, v10, v12
+
+    const/4 v11, 0x1
+
+    aput v8, v10, v11
+
+    const/4 v11, 0x2
+
+    aput v8, v10, v11
+
+    const/4 v11, 0x3
+
+    aput v13, v10, v11
+
+    move-object/from16 v19, v10
+
     sub-int v10, v1, v5
 
     int-to-float v10, v10
 
-    filled-new-array {v11, v8, v8, v13}, [I
-
-    move-result-object v19
-
     sub-float v8, v16, v6
 
-    const/4 v11, 0x4
-
-    new-array v11, v11, [F
+    iget-object v11, v0, Lcom/tsuki/mai/scripts/AzMarqueeTextView;->fadePositions:[F
 
     const/4 v13, 0x0
 

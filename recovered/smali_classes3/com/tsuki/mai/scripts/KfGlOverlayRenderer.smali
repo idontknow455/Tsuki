@@ -1721,58 +1721,46 @@
     .end annotation
 
     .line 643
+    :try_start_0
     move-object/from16 v0, p0
 
-    const/4 v1, 0x0
+    iget-object v1, v0, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->kfTracks:Ljava/util/Map;
 
-    :try_start_0
-    sget-object v2, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->mComputeBounds:Ljava/lang/reflect/Method;
+    move-object/from16 v2, p1
 
-    iget-object v3, v0, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->kfTracks:Ljava/util/Map;
+    move-object/from16 v3, p1
 
-    iget-object v8, v0, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->nullLayers:Ljava/util/List;
+    move-object/from16 v4, p2
 
-    iget-boolean v4, v0, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->is3d:Z
+    check-cast v4, LxIoW1C;
 
-    .line 652
-    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    move-object/from16 v5, p3
 
-    move-result-object v10
+    check-cast v5, LixiNe;
 
-    iget-object v11, v0, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->visibilityMap:Ljava/lang/Object;
+    iget-object v6, v0, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->nullLayers:Ljava/util/List;
 
-    .line 654
-    invoke-static/range {p5 .. p6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    move-object/from16 v7, p4
 
-    move-result-object v12
+    iget-boolean v8, v0, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->is3d:Z
 
-    .line 655
-    invoke-static/range {p7 .. p8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    iget-object v9, v0, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->visibilityMap:Ljava/lang/Object;
 
-    move-result-object v13
+    check-cast v9, Ljava/util/Map;
+
+    move-wide/from16 v10, p5
+
+    move-wide/from16 v12, p7
 
     iget-object v14, v0, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->exprMap:Ljava/util/Map;
 
-    sget-object v16, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    move-object/from16 v5, p1
-
-    move-object/from16 v4, p1
-
-    move-object/from16 v6, p2
-
-    move-object/from16 v7, p3
-
-    move-object/from16 v9, p4
-
     move-object/from16 v15, p9
 
-    filled-new-array/range {v3 .. v16}, [Ljava/lang/Object;
+    check-cast v15, LwrznDVW;
 
-    move-result-object v0
+    const/16 v16, 0x1
 
-    .line 643
-    invoke-virtual {v2, v1, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static/range {v1 .. v16}, LkpF3wsvz;->rj2oTU(Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;LxIoW1C;LixiNe;Ljava/util/List;Ljava/util/List;ZLjava/util/Map;JJLjava/util/Map;LwrznDVW;Z)LW6rmK8c;
 
     move-result-object v0
     :try_end_0
@@ -1782,10 +1770,10 @@
 
     .line 659
     :catchall_0
-    move-exception v0
+    const/4 v0, 0x0
 
     .line 660
-    return-object v1
+    return-object v0
 .end method
 
 .method private static drawCenterDotGl(IIFFFZ)V
@@ -2528,8 +2516,24 @@
     return-void
 .end method
 
+.method private static getDurationMs(LxuhRWx0Hg;)J
+    .locals 1
+
+    iget-wide v0, p0, LxuhRWx0Hg;->oi1me3gJ:J
+
+    return-wide v0
+.end method
+
+.method private static getOffsetPacked(LGXIrryl0;)J
+    .locals 1
+
+    iget-wide v0, p0, LGXIrryl0;->f6rOkeW:J
+
+    return-wide v0
+.end method
+
 .method public static drawFrameOverlay(Ljava/lang/Object;)V
-    .locals 53
+    .locals 60
 
     .line 337
     move-object/from16 v0, p0
@@ -2566,6 +2570,8 @@
     .line 345
     :cond_1
     :try_start_0
+    check-cast v0, LYh9SB1;
+
     invoke-static {}, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper;->getGlOverlaySnapshot()Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;
 
     move-result-object v3
@@ -2581,11 +2587,7 @@
     move-result v13
 
     .line 349
-    sget-object v4, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fYhState:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v4, v0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v4
+    iget-object v4, v0, LYh9SB1;->whjgU:LxuhRWx0Hg;
 
     .line 350
     if-nez v4, :cond_2
@@ -2638,11 +2640,7 @@
 
     .line 363
     :cond_4
-    sget-object v6, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->mYhGetCanvas:Ljava/lang/reflect/Method;
-
-    new-array v7, v2, [Ljava/lang/Object;
-
-    invoke-virtual {v6, v0, v7}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0}, LYh9SB1;->LjzdkTaiR()LGX4rmNf;
 
     move-result-object v0
 
@@ -2657,18 +2655,10 @@
 
     .line 368
     :cond_5
-    sget-object v6, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fGxWidth:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v6, v0}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
-
-    move-result v15
+    iget v15, v0, LGX4rmNf;->QVd7WzeM:I
 
     .line 369
-    sget-object v6, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fGxHeight:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v6, v0}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
-
-    move-result v6
+    iget v6, v0, LGX4rmNf;->ETXmI:I
 
     .line 370
     if-lez v15, :cond_49
@@ -2705,11 +2695,7 @@
 
     .line 384
     :cond_8
-    sget-object v7, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fStateComp:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v7, v4}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v7
+    iget-object v7, v4, LxuhRWx0Hg;->f6rOkeW:LxIoW1C;
 
     .line 385
     if-nez v7, :cond_9
@@ -2730,11 +2716,9 @@
 
     .line 390
     :cond_a
-    sget-object v8, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fCompW:Ljava/lang/reflect/Field;
+    check-cast v7, LxIoW1C;
 
-    invoke-virtual {v8, v7}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
-
-    move-result v8
+    iget v8, v7, LxIoW1C;->f6rOkeW:I
 
     int-to-float v8, v8
 
@@ -2745,11 +2729,7 @@
     move-result v8
 
     .line 391
-    sget-object v10, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fCompH:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v10, v7}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
-
-    move-result v10
+    iget v10, v7, LxIoW1C;->whjgU:I
 
     int-to-float v10, v10
 
@@ -2801,11 +2781,7 @@
     :goto_1
     move/from16 v30, v2
 
-    sget-object v2, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fGxZoom:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v2, v0}, Ljava/lang/reflect/Field;->getFloat(Ljava/lang/Object;)F
-
-    move-result v2
+    iget v2, v0, LGX4rmNf;->UgSSdblux:F
 
     .line 406
     const v16, 0x38d1b717    # 1.0E-4f
@@ -2832,18 +2808,10 @@
     div-float v2, v8, v10
 
     .line 409
-    sget-object v8, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fGxPanX:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v8, v0}, Ljava/lang/reflect/Field;->getFloat(Ljava/lang/Object;)F
-
-    move-result v8
+    iget v8, v0, LGX4rmNf;->HFMOOd6dn:F
 
     .line 410
-    sget-object v9, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fGxPanY:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v9, v0}, Ljava/lang/reflect/Field;->getFloat(Ljava/lang/Object;)F
-
-    move-result v0
+    iget v0, v0, LGX4rmNf;->pCMOplmOO:F
 
     .line 411
     const/high16 v32, 0x3f000000    # 0.5f
@@ -2875,35 +2843,21 @@
     if-nez v10, :cond_10
 
     .line 420
-    sget-object v11, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fStateEvalLambda:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v11, v4}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v11
+    iget-object v11, v4, LxuhRWx0Hg;->LyrUgTu:LdLG4I;
 
     .line 421
     if-eqz v11, :cond_d
 
-    sget-object v17, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->mLambdaInvoke:Ljava/lang/reflect/Method;
-
-    if-eqz v17, :cond_d
-
     .line 422
     move/from16 p0, v0
 
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->mLambdaInvoke:Ljava/lang/reflect/Method;
+    move/from16 v34, v1
 
     invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v17
-
-    move/from16 v34, v1
-
-    filled-new-array/range {v17 .. v17}, [Ljava/lang/Object;
-
     move-result-object v1
 
-    invoke-virtual {v0, v11, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v11, v1}, LdLG4I;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -2930,11 +2884,7 @@
     if-nez v10, :cond_f
 
     .line 426
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fStateTransforms:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v0, v4}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
+    iget-object v0, v4, LxuhRWx0Hg;->vm8bbaTX:Ljava/util/Map;
 
     .line 427
     instance-of v1, v0, Ljava/util/Map;
@@ -2968,34 +2918,12 @@
     nop
 
     .line 436
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fStateCamera:Ljava/lang/reflect/Field;
-
-    if-eqz v0, :cond_12
-
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fStateCamera:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v0, v4}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    goto :goto_4
-
-    :cond_12
-    const/4 v0, 0x0
+    iget-object v0, v4, LxuhRWx0Hg;->M2b6zB:LixiNe;
 
     .line 437
-    :goto_4
     if-nez v0, :cond_13
 
-    sget-object v11, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fStateCameraFallback:Ljava/lang/reflect/Field;
-
-    if-eqz v11, :cond_13
-
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fStateCameraFallback:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v0, v4}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
+    iget-object v0, v4, LxuhRWx0Hg;->whjgU:LixiNe;
 
     .line 438
     :cond_13
@@ -3007,9 +2935,7 @@
 
     .line 440
     :cond_14
-    sget-object v11, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fStateDurationMs:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v11, v4}, Ljava/lang/reflect/Field;->getLong(Ljava/lang/Object;)J
+    invoke-static {v4}, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->getDurationMs(LxuhRWx0Hg;)J
 
     move-result-wide v17
 
@@ -3035,13 +2961,7 @@
 
     .line 443
     :goto_5
-    sget-object v1, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fStateLayers:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v1, v4}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/util/List;
+    iget-object v1, v4, LxuhRWx0Hg;->K9OlLG:Ljava/util/List;
 
     .line 444
     if-eqz v1, :cond_16
@@ -3218,13 +3138,9 @@
 
     .line 473
     :cond_18
-    sget-object v4, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fLayerId:Ljava/lang/reflect/Field;
+    check-cast v12, LwrznDVW;
 
-    invoke-virtual {v4, v12}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Ljava/lang/String;
+    iget-object v4, v12, LwrznDVW;->f6rOkeW:Ljava/lang/String;
 
     .line 474
     if-eqz v4, :cond_3a
@@ -3279,26 +3195,14 @@
     :cond_19
     move/from16 v41, v0
 
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fLayerContent:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v0, v12}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
+    iget-object v0, v12, LwrznDVW;->ul9uLJUM:LBR5hKZl9;
 
     .line 477
     if-eqz v0, :cond_1a
 
-    sget-object v22, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->cCameraContent:Ljava/lang/Class;
-
-    if-eqz v22, :cond_1a
-
     move/from16 v42, v2
 
-    sget-object v2, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->cCameraContent:Ljava/lang/Class;
-
-    invoke-virtual {v2, v0}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
-
-    move-result v2
+    instance-of v2, v0, LQcmk62;
 
     if-eqz v2, :cond_1b
 
@@ -3347,15 +3251,7 @@
     :cond_1b
     if-eqz v0, :cond_1c
 
-    sget-object v2, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->cNullContent:Ljava/lang/Class;
-
-    if-eqz v2, :cond_1c
-
-    sget-object v2, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->cNullContent:Ljava/lang/Class;
-
-    invoke-virtual {v2, v0}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
-
-    move-result v0
+    instance-of v0, v0, LxnXlp;
 
     if-eqz v0, :cond_1c
 
@@ -3396,33 +3292,19 @@
     if-eqz v0, :cond_1f
 
     .line 484
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->mLayerVisible:Ljava/lang/reflect/Method;
-
     move/from16 v43, v2
 
     iget-object v2, v3, Lcom/tsuki/mai/scripts/KfTransformOverlayHelper$GlOverlaySnapshot;->visibilityMap:Ljava/lang/Object;
 
-    filled-new-array {v1, v12, v2}, [Ljava/lang/Object;
-
-    move-result-object v2
-
     move-object/from16 v23, v3
 
-    const/4 v3, 0x0
+    check-cast v2, LjAL4kp1Rj;
 
-    invoke-virtual {v0, v3, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Boolean;
-
-    .line 485
-    if-eqz v0, :cond_1e
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {v1, v12, v2}, LpE6DD;->qLct9R1Ik(Ljava/util/List;LwrznDVW;LjAL4kp1Rj;)Z
 
     move-result v0
 
+    .line 485
     if-nez v0, :cond_20
 
     :cond_1e
@@ -3474,54 +3356,33 @@
     :cond_20
     if-eqz v22, :cond_24
 
-    .line 488
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->mNullActiveAt:Ljava/lang/reflect/Method;
-
-    if-eqz v0, :cond_23
-
     .line 489
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->mNullActiveAt:Ljava/lang/reflect/Method;
-
-    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v2
-
-    invoke-static/range {v17 .. v18}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v3
-
     move/from16 v44, v13
 
     const/4 v13, 0x0
 
-    filled-new-array {v1, v12, v2, v3, v13}, [Ljava/lang/Object;
+    move-object/from16 v53, v1
 
-    move-result-object v2
+    move-object/from16 v54, v12
 
-    invoke-virtual {v0, v13, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    move-wide/from16 v55, v8
 
-    move-result-object v0
+    move-wide/from16 v57, v17
 
-    check-cast v0, Ljava/lang/Boolean;
+    const/16 v59, 0x0
+
+    invoke-static/range {v53 .. v59}, LpE6DD;->wZgCypW(Ljava/util/List;LwrznDVW;JJLjava/lang/String;)Z
+
+    move-result v0
 
     .line 490
     if-eqz v0, :cond_22
 
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v0
-
-    if-nez v0, :cond_21
-
-    goto :goto_9
-
     .line 491
-    :cond_21
     goto/16 :goto_a
 
     .line 490
     :cond_22
-    :goto_9
     move-object v4, v1
 
     move-object v2, v5
@@ -3558,47 +3419,23 @@
 
     goto/16 :goto_13
 
-    .line 488
-    :cond_23
-    move/from16 v44, v13
-
-    const/4 v13, 0x0
-
-    goto :goto_a
-
     .line 493
     :cond_24
     move/from16 v44, v13
 
     const/4 v13, 0x0
 
-    sget-object v0, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->mLayerActiveAt:Ljava/lang/reflect/Method;
+    move-object/from16 v53, v12
 
-    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    move-wide/from16 v54, v8
 
-    move-result-object v2
+    move-wide/from16 v56, v17
 
-    invoke-static/range {v17 .. v18}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v3
-
-    filled-new-array {v2, v3}, [Ljava/lang/Object;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v12, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Boolean;
-
-    .line 494
-    if-eqz v0, :cond_39
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual/range {v53 .. v57}, LwrznDVW;->K9OlLG(JJ)Z
 
     move-result v0
 
+    .line 494
     if-nez v0, :cond_25
 
     move-object v4, v1
@@ -3697,11 +3534,9 @@
 
     .line 500
     :cond_26
-    sget-object v7, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fBoundsAnchor:Ljava/lang/reflect/Field;
+    check-cast v1, LW6rmK8c;
 
-    invoke-virtual {v7, v1}, Ljava/lang/reflect/Field;->getLong(Ljava/lang/Object;)J
-
-    move-result-wide v7
+    iget-wide v7, v1, LW6rmK8c;->whjgU:J
 
     .line 501
     const/16 v9, 0x20
@@ -3805,13 +3640,7 @@
 
     move v0, v7
 
-    sget-object v7, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fBoundsCorners:Ljava/lang/reflect/Field;
-
-    invoke-virtual {v7, v1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/util/List;
+    iget-object v1, v1, LW6rmK8c;->f6rOkeW:Ljava/util/List;
 
     .line 521
     if-eqz v1, :cond_38
@@ -3861,9 +3690,9 @@
     :cond_2b
     move/from16 v19, v9
 
-    sget-object v9, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->fOffsetPacked:Ljava/lang/reflect/Field;
+    check-cast v13, LGXIrryl0;
 
-    invoke-virtual {v9, v13}, Ljava/lang/reflect/Field;->getLong(Ljava/lang/Object;)J
+    invoke-static {v13}, Lcom/tsuki/mai/scripts/KfGlOverlayRenderer;->getOffsetPacked(LGXIrryl0;)J
 
     move-result-wide v20
 

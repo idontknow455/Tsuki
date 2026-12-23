@@ -20,6 +20,12 @@
 
 .field public static volatile sJLpDVHI:LdHa60aAs;
 
+.field private static volatile sLayerShutterHashCache:I
+
+.field private static volatile sLayerShutterHashValid:Z
+
+.field private static volatile sLayerShutterHashVersion:I
+
 
 # direct methods
 .method static constructor <clinit>()V
@@ -1507,6 +1513,8 @@
     invoke-virtual {v0, p0, p1}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :goto_0
+    invoke-static {}, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->invalidateLayerShutterHash()V
+
     const/4 p0, 0x1
 
     return p0
@@ -1516,6 +1524,22 @@
     const/4 p0, 0x0
 
     return p0
+.end method
+
+.method private static invalidateLayerShutterHash()V
+    .locals 2
+
+    sget v0, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashVersion:I
+
+    add-int/lit8 v0, v0, 0x1
+
+    sput v0, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashVersion:I
+
+    const/4 v0, 0x0
+
+    sput-boolean v0, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashValid:Z
+
+    return-void
 .end method
 
 .method public static final Zzys6L4(F)V
@@ -3998,7 +4022,18 @@
 .end method
 
 .method public static final getLayerShutterConfigHash()I
-    .locals 4
+    .locals 5
+
+    sget-boolean v0, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashValid:Z
+
+    if-eqz v0, :cond_compute
+
+    sget v0, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashCache:I
+
+    return v0
+
+    :cond_compute
+    sget v4, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashVersion:I
 
     sget-object v0, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->UHRdfFZU:Ljava/util/concurrent/ConcurrentHashMap;
 
@@ -4010,6 +4045,17 @@
 
     const/4 v0, 0x0
 
+    sget v1, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashVersion:I
+
+    if-ne v1, v4, :cond_empty_ret
+
+    sput v0, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashCache:I
+
+    const/4 v1, 0x1
+
+    sput-boolean v1, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashValid:Z
+
+    :cond_empty_ret
     return v0
 
     :cond_0
@@ -4069,6 +4115,17 @@
     goto :goto_0
 
     :cond_1
+    sget v0, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashVersion:I
+
+    if-ne v0, v4, :cond_nocache
+
+    sput v1, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashCache:I
+
+    const/4 v0, 0x1
+
+    sput-boolean v0, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->sLayerShutterHashValid:Z
+
+    :cond_nocache
     return v1
 .end method
 
@@ -4289,6 +4346,8 @@
 
     invoke-virtual {v0}, Ljava/util/concurrent/ConcurrentHashMap;->clear()V
 
+    invoke-static {}, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->invalidateLayerShutterHash()V
+
     if-nez p0, :cond_0
 
     goto/16 :goto_2
@@ -4429,6 +4488,8 @@
     :catchall_0
     :cond_6
     :goto_2
+    invoke-static {}, Lcom/tsuki/mai/playback/MotionBlurLayerManager;->invalidateLayerShutterHash()V
+
     return-void
 .end method
 
