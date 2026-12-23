@@ -312,7 +312,7 @@
 .end method
 
 .method public static final VjuiSz15(Lcom/tsuki/mai/MainActivity;)V
-    .locals 3
+    .locals 4
 
     invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
 
@@ -349,7 +349,10 @@
 
     invoke-direct {v1, v2, p0}, LLNEFTzcq1G;-><init>(ILjava/lang/Object;)V
 
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    # Defer hidden JOG/font overlay construction until after the first frame.
+    const-wide/16 v2, 0x96
+
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
     return-void
 .end method

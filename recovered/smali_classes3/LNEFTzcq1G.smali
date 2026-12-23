@@ -355,6 +355,12 @@
 
     if-nez v7, :cond_e
 
+    invoke-virtual {v8}, Landroid/app/Activity;->isDestroyed()Z
+
+    move-result v7
+
+    if-nez v7, :cond_e
+
     invoke-virtual {v8}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
 
     move-result-object v7

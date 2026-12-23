@@ -78,8 +78,6 @@
 
     sput-boolean v2, Lf3UpLYpsfx;->be1UVu8:Z
 
-    sput-boolean v2, Lf3UpLYpsfx;->be1UVu8:Z
-
     new-instance v4, Lv459UqRFrH;
 
     invoke-direct {v4, v0, v2}, Lv459UqRFrH;-><init>(Landroid/app/Activity;Z)V
