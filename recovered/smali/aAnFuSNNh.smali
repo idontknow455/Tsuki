@@ -448,26 +448,6 @@
 
     invoke-static {v12, v0, v1, v3, v4}, LsmRyB1C;->ul9uLJUM(ILI5TUgJER;LA9wpCYS;LOeH2scV0n;Ljava/lang/String;)V
 
-    new-instance v8, LGn777sNFu;
-
-    const/16 v9, 0xb
-
-    invoke-direct {v8, v9, v13}, LGn777sNFu;-><init>(ILclnTCv2M;)V
-
-    const v9, 0x5f3b21d7
-
-    invoke-static {v9, v8, v1}, LahYTF0COw;->ABtCvv(ILEevsR;LA9wpCYS;)LI5TUgJER;
-
-    move-result-object v8
-
-    invoke-static {}, LLuminarToolsClick;->create()LOeH2scV0n;
-
-    move-result-object v7
-
-    const-string v5, "Tools"
-
-    invoke-static {v12, v8, v1, v7, v5}, LsmRyB1C;->ul9uLJUM(ILI5TUgJER;LA9wpCYS;LOeH2scV0n;Ljava/lang/String;)V
-
     goto :goto_1
 
     :cond_1

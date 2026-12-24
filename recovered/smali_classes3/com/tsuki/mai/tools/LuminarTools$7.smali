@@ -3,12 +3,12 @@
 .source "LuminarTools.java"
 
 # interfaces
-.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
+.implements Landroid/widget/SeekBar$OnSeekBarChangeListener;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/tsuki/mai/tools/LuminarTools;->showToolDetail(Landroid/app/Activity;Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;)V
+    value = Lcom/tsuki/mai/tools/LuminarTools;->renderModule(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/io/File;Lorg/json/JSONObject;Landroid/content/SharedPreferences;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,32 +18,56 @@
 
 
 # instance fields
+.field final synthetic val$decimals:I
+
+.field final synthetic val$displayScale:F
+
+.field final synthetic val$max:F
+
+.field final synthetic val$min:F
+
 .field final synthetic val$pid:Ljava/lang/String;
 
 .field final synthetic val$prefKey:Ljava/lang/String;
 
 .field final synthetic val$prefs:Landroid/content/SharedPreferences;
 
+.field final synthetic val$turns:Z
+
+.field final synthetic val$valTv:Landroid/widget/TextView;
+
 .field final synthetic val$values:Ljava/util/Map;
 
 
 # direct methods
-.method constructor <init>(Ljava/util/Map;Ljava/lang/String;Landroid/content/SharedPreferences;Ljava/lang/String;)V
-    .registers 5
+.method constructor <init>(FFFILjava/util/Map;Ljava/lang/String;Landroid/content/SharedPreferences;Ljava/lang/String;Landroid/widget/TextView;Z)V
+    .registers 11
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()V"
         }
     .end annotation
 
-    .line 609
-    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$values:Ljava/util/Map;
+    .line 832
+    iput p1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$min:F
 
-    iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$pid:Ljava/lang/String;
+    iput p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$max:F
 
-    iput-object p3, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefs:Landroid/content/SharedPreferences;
+    iput p3, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$displayScale:F
 
-    iput-object p4, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefKey:Ljava/lang/String;
+    iput p4, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$decimals:I
+
+    iput-object p5, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$values:Ljava/util/Map;
+
+    iput-object p6, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$pid:Ljava/lang/String;
+
+    iput-object p7, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefs:Landroid/content/SharedPreferences;
+
+    iput-object p8, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefKey:Ljava/lang/String;
+
+    iput-object p9, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$valTv:Landroid/widget/TextView;
+
+    iput-boolean p10, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$turns:Z
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -52,45 +76,98 @@
 
 
 # virtual methods
-.method public onCheckedChanged(Landroid/widget/CompoundButton;Z)V
-    .registers 5
+.method public onProgressChanged(Landroid/widget/SeekBar;IZ)V
+    .registers 6
 
-    .line 611
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$values:Ljava/util/Map;
+    .line 834
+    iget p1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$min:F
 
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$pid:Ljava/lang/String;
+    iget p3, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$max:F
 
-    if-eqz p2, :cond_9
+    iget v0, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$min:F
 
-    const/high16 v1, 0x3f800000    # 1.0f
+    sub-float/2addr p3, v0
 
-    goto :goto_a
+    int-to-float p2, p2
 
-    :cond_9
-    const/4 v1, 0x0
+    const/high16 v0, 0x447a0000    # 1000.0f
 
-    :goto_a
-    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    div-float/2addr p2, v0
 
-    move-result-object v1
+    mul-float/2addr p3, p2
 
-    invoke-interface {p1, v0, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    add-float/2addr p1, p3
 
-    .line 612
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefs:Landroid/content/SharedPreferences;
+    .line 835
+    iget p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$min:F
 
-    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+    iget p3, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$max:F
+
+    iget v0, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$displayScale:F
+
+    iget v1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$decimals:I
+
+    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->snap(FFFFI)F
+    invoke-static {p1, p2, p3, v0, v1}, Lcom/tsuki/mai/tools/LuminarTools;->access$500(FFFFI)F
+
+    move-result p1
+
+    .line 836
+    iget-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$values:Ljava/util/Map;
+
+    iget-object p3, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$pid:Ljava/lang/String;
+
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v0
+
+    invoke-interface {p2, p3, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 837
+    iget-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefs:Landroid/content/SharedPreferences;
+
+    invoke-interface {p2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p2
+
+    iget-object p3, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefKey:Ljava/lang/String;
+
+    invoke-interface {p2, p3, p1}, Landroid/content/SharedPreferences$Editor;->putFloat(Ljava/lang/String;F)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p2
+
+    invoke-interface {p2}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 838
+    iget-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$valTv:Landroid/widget/TextView;
+
+    iget p3, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$decimals:I
+
+    iget v0, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$displayScale:F
+
+    iget-boolean v1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$turns:Z
+
+    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->formatValue(FIFZ)Ljava/lang/String;
+    invoke-static {p1, p3, v0, v1}, Lcom/tsuki/mai/tools/LuminarTools;->access$600(FIFZ)Ljava/lang/String;
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefKey:Ljava/lang/String;
+    invoke-virtual {p2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    invoke-interface {p1, v0, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+    .line 839
+    return-void
+.end method
 
-    move-result-object p1
+.method public onStartTrackingTouch(Landroid/widget/SeekBar;)V
+    .registers 2
 
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+    .line 842
+    return-void
+.end method
 
-    .line 613
+.method public onStopTrackingTouch(Landroid/widget/SeekBar;)V
+    .registers 2
+
+    .line 845
     return-void
 .end method

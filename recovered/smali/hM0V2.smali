@@ -1542,6 +1542,40 @@
     goto :goto_17
 
     :goto_18
+    move-object/from16 v0, p0
+
+    iget-object v0, v0, LhM0V2;->AAWjF6fH:LclnTCv2M;
+
+    new-instance v1, LzImCFC;
+
+    const/16 v2, 0x14
+
+    invoke-direct {v1, v2, v0}, LzImCFC;-><init>(ILclnTCv2M;)V
+
+    const v2, 0x5f3b21d7
+
+    invoke-static {v2, v1, v7}, LahYTF0COw;->ABtCvv(ILEevsR;LA9wpCYS;)LI5TUgJER;
+
+    move-result-object v1
+
+    const-string v2, "Tools"
+
+    new-instance v3, LLuminarToolsClick;
+
+    invoke-direct {v3}, LLuminarToolsClick;-><init>()V
+
+    const/4 v4, 0x0
+
+    const-wide/16 v5, 0x0
+
+    const/16 v8, 0x6
+
+    const/16 v9, 0x18
+
+    invoke-static/range {v1 .. v9}, LsmRyB1C;->pCMOplmOO(LI5TUgJER;Ljava/lang/String;LOeH2scV0n;LxxxBs8;JLA9wpCYS;II)V
+
+    const/high16 v5, 0x41000000    # 8.0f
+
     invoke-static {v15, v5}, Landroidx/compose/foundation/layout/K1RHrz;->rj2oTU(LxxxBs8;F)LxxxBs8;
 
     move-result-object v0

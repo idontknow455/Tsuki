@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/tsuki/mai/tools/LuminarTools;->showToolDetail(Landroid/app/Activity;Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;)V
+    value = Lcom/tsuki/mai/tools/LuminarTools;->showToolDetail(Landroid/app/Activity;Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -17,22 +17,11 @@
 .end annotation
 
 
-# instance fields
-.field final synthetic val$activity:Landroid/app/Activity;
-
-
 # direct methods
-.method constructor <init>(Landroid/app/Activity;)V
-    .registers 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
+.method constructor <init>()V
+    .registers 1
 
-    .line 481
-    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$activity:Landroid/app/Activity;
-
+    .line 626
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -43,12 +32,22 @@
 .method public onClick(Landroid/view/View;)V
     .registers 2
 
-    .line 483
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$activity:Landroid/app/Activity;
+    .line 628
+    # getter for: Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
+    invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->access$100()Landroid/app/Dialog;
 
-    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->showToolsList(Landroid/app/Activity;)V
-    invoke-static {p1}, Lcom/tsuki/mai/tools/LuminarTools;->access$300(Landroid/app/Activity;)V
+    move-result-object p1
 
-    .line 484
+    if-eqz p1, :cond_d
+
+    # getter for: Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
+    invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->access$100()Landroid/app/Dialog;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
+
+    .line 629
+    :cond_d
     return-void
 .end method

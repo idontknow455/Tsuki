@@ -40,38 +40,38 @@
 .method private constructor <init>()V
     .registers 2
 
-    .line 218
+    .line 243
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 219
+    .line 244
     const-string v0, ""
 
     iput-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->id:Ljava/lang/String;
 
-    .line 220
+    .line 245
     iput-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->name:Ljava/lang/String;
 
-    .line 221
+    .line 246
     iput-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->version:Ljava/lang/String;
 
-    .line 222
+    .line 247
     iput-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->author:Ljava/lang/String;
 
-    .line 223
+    .line 248
     iput-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->description:Ljava/lang/String;
 
-    .line 224
+    .line 249
     iput-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->badge:Ljava/lang/String;
 
-    .line 225
+    .line 250
     iput-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->packId:Ljava/lang/String;
 
-    .line 226
+    .line 251
     const-string v0, "pack"
 
     iput-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->packRel:Ljava/lang/String;
 
-    .line 228
+    .line 253
     new-instance v0, Lorg/json/JSONArray;
 
     invoke-direct {v0}, Lorg/json/JSONArray;-><init>()V
@@ -84,7 +84,7 @@
 .method synthetic constructor <init>(Lcom/tsuki/mai/tools/LuminarTools$1;)V
     .registers 2
 
-    .line 218
+    .line 243
     invoke-direct {p0}, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;-><init>()V
 
     return-void
