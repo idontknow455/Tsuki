@@ -3318,158 +3318,34 @@
 
     .line 763
     :cond_49
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-object v0, p1
 
-    move-result-object v2
+    move v2, v5
 
-    const-string v8, "getLayerMediaPath"
+    move v5, v7
 
-    const/4 v9, 0x1
+    move v7, v4
 
-    new-array v10, v9, [Ljava/lang/Class;
+    move v4, v6
 
-    const-class v11, Ljava/lang/String;
+    move v6, v7
 
-    aput-object v11, v10, v0
+    move-object v7, p2
 
-    invoke-virtual {v2, v8, v10}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-static/range {v0 .. v7}, Lcom/tsuki/mai/tools/LuminarCutFix;->start(Ljava/lang/Object;Ljava/lang/String;IFZZFLandroid/widget/TextView;)V
+    :try_end_cut
+    .catchall {:try_start_36 .. :try_end_cut} :catch_cut
 
-    move-result-object v2
+    goto :done_cut
 
-    filled-new-array {v1}, [Ljava/lang/Object;
-
-    move-result-object v8
-
-    invoke-virtual {v2, p1, v8}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    .line 764
-    instance-of v8, v2, Ljava/lang/String;
-
-    if-eqz v8, :cond_69
-
-    check-cast v2, Ljava/lang/String;
-
-    goto :goto_6a
-
-    :cond_69
-    const/4 v2, 0x0
-
-    .line 765
-    :goto_6a
-    nop
-
-    .line 766
-    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v8
-
-    if-eqz v8, :cond_7d
-
-    .line 767
-    invoke-static {p1, v1}, Lcom/tsuki/mai/tools/LuminarTools;->findMediaChild(Ljava/lang/Object;Ljava/lang/String;)[Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 768
-    if-eqz p1, :cond_7d
-
-    .line 769
-    aget-object v1, p1, v0
-
-    .line 770
-    aget-object v2, p1, v9
-    :try_end_7b
-    .catchall {:try_start_36 .. :try_end_7b} :catchall_ad
-
-    move-object v8, v1
-
-    goto :goto_7e
-
-    .line 773
-    :cond_7d
-    move-object v8, v1
-
-    :goto_7e
-    nop
-
-    .line 774
-    nop
-
-    .line 779
-    nop
-
-    .line 780
-    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_a3
-
-    new-instance p1, Ljava/io/File;
-
-    invoke-direct {p1, v2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p1}, Ljava/io/File;->exists()Z
-
-    move-result p1
-
-    if-nez p1, :cond_94
-
-    move-object v9, p2
-
-    goto :goto_a4
-
-    .line 785
-    :cond_94
-    new-instance p0, Ljava/lang/Thread;
-
-    new-instance v1, Lcom/tsuki/mai/tools/LuminarTools$15;
-
-    move-object v9, p2
-
-    invoke-direct/range {v1 .. v9}, Lcom/tsuki/mai/tools/LuminarTools$15;-><init>(Ljava/lang/String;FFIZZLjava/lang/String;Landroid/widget/TextView;)V
-
-    invoke-direct {p0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
-
-    .line 905
-    invoke-virtual {p0}, Ljava/lang/Thread;->start()V
-
-    .line 906
-    return-void
-
-    .line 780
-    :cond_a3
-    move-object v9, p2
-
-    .line 781
-    :goto_a4
-    const-string p1, "Selected layer has no video media file"
-
-    invoke-virtual {v9, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 782
-    invoke-virtual {v9, p0}, Landroid/widget/TextView;->setTextColor(I)V
-
-    .line 783
-    return-void
-
-    .line 775
-    :catchall_ad
+    :catch_cut
     move-exception v0
 
-    move-object v9, p2
+    const-string v0, "Could not read layer media"
 
-    .line 776
-    const-string p1, "Could not read layer media"
+    invoke-virtual {p2, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    invoke-virtual {v9, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 777
-    invoke-virtual {v9, p0}, Landroid/widget/TextView;->setTextColor(I)V
-
-    .line 778
+    :done_cut
     return-void
 .end method
 
