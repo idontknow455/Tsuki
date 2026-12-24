@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 605
+    .line 665
     iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$groupBody:Landroid/widget/LinearLayout;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$arrow:Landroid/widget/TextView;
@@ -47,7 +47,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 4
 
-    .line 607
+    .line 667
     iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$groupBody:Landroid/widget/LinearLayout;
 
     invoke-virtual {p1}, Landroid/widget/LinearLayout;->getVisibility()I
@@ -65,7 +65,7 @@
     :cond_b
     move p1, v0
 
-    .line 608
+    .line 668
     :goto_c
     iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$groupBody:Landroid/widget/LinearLayout;
 
@@ -76,7 +76,7 @@
     :cond_12
     invoke-virtual {v1, v0}, Landroid/widget/LinearLayout;->setVisibility(I)V
 
-    .line 609
+    .line 669
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$arrow:Landroid/widget/TextView;
 
     if-eqz p1, :cond_1c
@@ -91,6 +91,6 @@
     :goto_1e
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 610
+    .line 670
     return-void
 .end method

@@ -42,7 +42,7 @@
         }
     .end annotation
 
-    .line 366
+    .line 426
     iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$a:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$key:Ljava/lang/String;
@@ -67,7 +67,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 5
 
-    .line 368
+    .line 428
     new-instance p1, Landroid/app/AlertDialog$Builder;
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$a:Landroid/app/Activity;
@@ -76,7 +76,7 @@
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$key:Ljava/lang/String;
 
-    .line 369
+    .line 429
     # invokes: Lcom/tsuki/mai/tools/LuminarTools;->keyToTitle(Ljava/lang/String;)Ljava/lang/String;
     invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->access$200(Ljava/lang/String;)Ljava/lang/String;
 
@@ -98,14 +98,14 @@
 
     invoke-direct {v2, p0}, Lcom/tsuki/mai/tools/LuminarTools$5$1;-><init>(Lcom/tsuki/mai/tools/LuminarTools$5;)V
 
-    .line 370
+    .line 430
     invoke-virtual {p1, v0, v1, v2}, Landroid/app/AlertDialog$Builder;->setSingleChoiceItems([Ljava/lang/CharSequence;ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
     move-result-object p1
 
-    .line 379
+    .line 439
     invoke-virtual {p1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
 
-    .line 380
+    .line 440
     return-void
 .end method

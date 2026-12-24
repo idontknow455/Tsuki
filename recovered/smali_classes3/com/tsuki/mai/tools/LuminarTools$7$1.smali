@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 436
+    .line 496
     iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$7;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->val$et:Landroid/widget/EditText;
@@ -58,7 +58,7 @@
 .method public onClick(Landroid/content/DialogInterface;I)V
     .registers 5
 
-    .line 440
+    .line 500
     :try_start_0
     iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->val$et:Landroid/widget/EditText;
 
@@ -88,10 +88,10 @@
     :try_end_1a
     .catchall {:try_start_0 .. :try_end_1a} :catchall_8c
 
-    .line 443
+    .line 503
     nop
 
-    .line 444
+    .line 504
     iget-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$7;
 
     iget p2, p2, Lcom/tsuki/mai/tools/LuminarTools$7;->val$min:F
@@ -104,7 +104,7 @@
 
     iget p1, p1, Lcom/tsuki/mai/tools/LuminarTools$7;->val$min:F
 
-    .line 445
+    .line 505
     :cond_27
     iget-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$7;
 
@@ -118,7 +118,7 @@
 
     iget p1, p1, Lcom/tsuki/mai/tools/LuminarTools$7;->val$max:F
 
-    .line 446
+    .line 506
     :cond_33
     iget-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$7;
 
@@ -128,7 +128,7 @@
 
     aput p1, p2, v0
 
-    .line 447
+    .line 507
     iget-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$7;
 
     iget-object p2, p2, Lcom/tsuki/mai/tools/LuminarTools$7;->val$key:Ljava/lang/String;
@@ -139,10 +139,10 @@
 
     move-result p2
 
-    .line 448
+    .line 508
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$7;
 
-    .line 447
+    .line 507
     if-eqz p2, :cond_5e
 
     iget-object p2, v0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefs:Landroid/content/SharedPreferences;
@@ -167,7 +167,7 @@
 
     goto :goto_6f
 
-    .line 448
+    .line 508
     :cond_5e
     iget-object p2, v0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$prefs:Landroid/content/SharedPreferences;
 
@@ -185,7 +185,7 @@
 
     invoke-interface {p2}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 449
+    .line 509
     :goto_6f
     iget-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$7;
 
@@ -202,7 +202,7 @@
 
     invoke-virtual {p2, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 450
+    .line 510
     iget-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$7;
 
     iget-object p2, p2, Lcom/tsuki/mai/tools/LuminarTools$7;->val$apply:Lcom/tsuki/mai/tools/LuminarTools$NumApply;
@@ -215,14 +215,14 @@
 
     invoke-interface {p2, p1}, Lcom/tsuki/mai/tools/LuminarTools$NumApply;->onValue(F)V
 
-    .line 451
+    .line 511
     :cond_8b
     return-void
 
-    .line 441
+    .line 501
     :catchall_8c
     move-exception p1
 
-    .line 442
+    .line 502
     return-void
 .end method

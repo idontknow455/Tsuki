@@ -51,7 +51,7 @@
         }
     .end annotation
 
-    .line 958
+    .line 1028
     iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$16;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->val$fmsg:Ljava/lang/String;
@@ -70,7 +70,7 @@
 .method public run()V
     .registers 4
 
-    .line 961
+    .line 1031
     :try_start_0
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$16;
 
@@ -80,7 +80,7 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 962
+    .line 1032
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$16;
 
     iget-object v0, v0, Lcom/tsuki/mai/tools/LuminarTools$16;->val$status:Landroid/widget/TextView;
@@ -89,7 +89,7 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 963
+    .line 1033
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$16;
 
     iget-object v0, v0, Lcom/tsuki/mai/tools/LuminarTools$16;->val$status:Landroid/widget/TextView;
@@ -98,12 +98,12 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setVisibility(I)V
 
-    .line 964
+    .line 1034
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->val$fresult:Landroid/graphics/Bitmap;
 
     if-eqz v0, :cond_5a
 
-    .line 965
+    .line 1035
     new-instance v0, Landroid/widget/ImageView;
 
     iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$16;
@@ -112,17 +112,17 @@
 
     invoke-direct {v0, v1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
 
-    .line 966
+    .line 1036
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setAdjustViewBounds(Z)V
 
-    .line 967
+    .line 1037
     iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->val$fresult:Landroid/graphics/Bitmap;
 
     invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
 
-    .line 968
+    .line 1038
     iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$16;
 
     iget-object v1, v1, Lcom/tsuki/mai/tools/LuminarTools$16;->val$a:Landroid/app/Activity;
@@ -134,10 +134,10 @@
 
     move-result v1
 
-    .line 969
+    .line 1039
     invoke-virtual {v0, v1, v1, v1, v1}, Landroid/widget/ImageView;->setPadding(IIII)V
 
-    .line 970
+    .line 1040
     new-instance v1, Landroid/app/AlertDialog$Builder;
 
     iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$16$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$16;
@@ -148,39 +148,39 @@
 
     const-string v2, "IFNet preview \u00b7 t = 0.50"
 
-    .line 971
+    .line 1041
     invoke-virtual {v1, v2}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
 
     move-result-object v1
 
-    .line 972
+    .line 1042
     invoke-virtual {v1, v0}, Landroid/app/AlertDialog$Builder;->setView(Landroid/view/View;)Landroid/app/AlertDialog$Builder;
 
     move-result-object v0
 
     const-string v1, "Close"
 
-    .line 973
+    .line 1043
     const/4 v2, 0x0
 
     invoke-virtual {v0, v1, v2}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
     move-result-object v0
 
-    .line 974
+    .line 1044
     invoke-virtual {v0}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
     :try_end_5a
     .catchall {:try_start_0 .. :try_end_5a} :catchall_5b
 
-    .line 977
+    .line 1047
     :cond_5a
     goto :goto_5c
 
-    .line 976
+    .line 1046
     :catchall_5b
     move-exception v0
 
-    .line 978
+    .line 1048
     :goto_5c
     return-void
 .end method

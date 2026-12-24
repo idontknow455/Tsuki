@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 250
+    .line 310
     iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$a:Landroid/app/Activity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,11 +43,11 @@
 .method public onClick(Landroid/view/View;)V
     .registers 2
 
-    .line 252
+    .line 312
     iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$a:Landroid/app/Activity;
 
     invoke-static {p1}, Lcom/tsuki/mai/tools/NewtonTool;->open(Landroid/app/Activity;)V
 
-    .line 253
+    .line 313
     return-void
 .end method
