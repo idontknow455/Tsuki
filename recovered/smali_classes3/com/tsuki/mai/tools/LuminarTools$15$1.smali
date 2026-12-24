@@ -63,7 +63,7 @@
         }
     .end annotation
 
-    .line 881
+    .line 882
     iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$finalMsg:Ljava/lang/String;
@@ -88,17 +88,17 @@
 .method public run()V
     .registers 8
 
-    .line 884
+    .line 885
     :try_start_0
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$finalMsg:Ljava/lang/String;
 
-    .line 885
+    .line 886
     iget v1, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fcolor:I
 
-    .line 886
+    .line 887
     nop
 
-    .line 887
+    .line 888
     iget v2, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fFreezeCount:I
 
     if-lez v2, :cond_5f
@@ -109,7 +109,7 @@
 
     if-eqz v2, :cond_5f
 
-    .line 888
+    .line 889
     iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
     iget-object v2, v2, Lcom/tsuki/mai/tools/LuminarTools$15;->val$layerId:Ljava/lang/String;
@@ -125,10 +125,10 @@
 
     move-result v2
 
-    .line 889
+    .line 890
     if-lez v2, :cond_4c
 
-    .line 890
+    .line 891
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -173,12 +173,12 @@
 
     move-result-object v0
 
-    .line 891
+    .line 892
     const v1, -0xa8265d
 
     goto :goto_5f
 
-    .line 893
+    .line 894
     :cond_4c
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -198,7 +198,7 @@
 
     move-result-object v0
 
-    .line 896
+    .line 897
     :cond_5f
     :goto_5f
     iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
@@ -207,14 +207,14 @@
 
     invoke-virtual {v2, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 897
+    .line 898
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
     iget-object v0, v0, Lcom/tsuki/mai/tools/LuminarTools$15;->val$status:Landroid/widget/TextView;
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 898
+    .line 899
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
     iget-object v0, v0, Lcom/tsuki/mai/tools/LuminarTools$15;->val$status:Landroid/widget/TextView;
@@ -225,14 +225,14 @@
     :try_end_75
     .catchall {:try_start_0 .. :try_end_75} :catchall_76
 
-    .line 900
+    .line 901
     goto :goto_77
 
-    .line 899
+    .line 900
     :catchall_76
     move-exception v0
 
-    .line 901
+    .line 902
     :goto_77
     return-void
 .end method

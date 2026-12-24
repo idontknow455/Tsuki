@@ -21,7 +21,7 @@
 .method constructor <init>()V
     .registers 1
 
-    .line 555
+    .line 556
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -32,7 +32,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 2
 
-    .line 557
+    .line 558
     # getter for: Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
     invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->access$000()Landroid/app/Dialog;
 
@@ -47,7 +47,7 @@
 
     invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
 
-    .line 558
+    .line 559
     :cond_d
     return-void
 .end method

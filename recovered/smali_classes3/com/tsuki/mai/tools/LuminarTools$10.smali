@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 581
+    .line 582
     iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$10;->val$status:Landroid/widget/TextView;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$10;->val$a:Landroid/app/Activity;
@@ -47,7 +47,7 @@
 .method public onValue(F)V
     .registers 4
 
-    .line 583
+    .line 584
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$10;->val$status:Landroid/widget/TextView;
 
     iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$10;->val$a:Landroid/app/Activity;
@@ -59,20 +59,20 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 584
+    .line 585
     iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$10;->val$status:Landroid/widget/TextView;
 
     const v0, -0x855d09
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 585
+    .line 586
     iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$10;->val$status:Landroid/widget/TextView;
 
     const/4 v0, 0x0
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setVisibility(I)V
 
-    .line 586
+    .line 587
     return-void
 .end method

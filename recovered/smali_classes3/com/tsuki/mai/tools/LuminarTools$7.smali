@@ -46,7 +46,7 @@
         }
     .end annotation
 
-    .line 485
+    .line 486
     iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$a:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$cur:[F
@@ -75,19 +75,19 @@
 .method public onClick(Landroid/view/View;)V
     .registers 4
 
-    .line 487
+    .line 488
     new-instance p1, Landroid/widget/EditText;
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$a:Landroid/app/Activity;
 
     invoke-direct {p1, v0}, Landroid/widget/EditText;-><init>(Landroid/content/Context;)V
 
-    .line 488
+    .line 489
     const/16 v0, 0x3002
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setInputType(I)V
 
-    .line 489
+    .line 490
     iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$cur:[F
 
     const/4 v1, 0x0
@@ -103,22 +103,22 @@
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setText(Ljava/lang/CharSequence;)V
 
-    .line 490
+    .line 491
     const/4 v0, 0x1
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setSelectAllOnFocus(Z)V
 
-    .line 491
+    .line 492
     const v0, -0x13100c
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setTextColor(I)V
 
-    .line 492
+    .line 493
     const v0, -0x807768
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setHintTextColor(I)V
 
-    .line 493
+    .line 494
     new-instance v0, Landroid/app/AlertDialog$Builder;
 
     iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$a:Landroid/app/Activity;
@@ -127,7 +127,7 @@
 
     iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$7;->val$key:Ljava/lang/String;
 
-    .line 494
+    .line 495
     # invokes: Lcom/tsuki/mai/tools/LuminarTools;->keyToTitle(Ljava/lang/String;)Ljava/lang/String;
     invoke-static {v1}, Lcom/tsuki/mai/tools/LuminarTools;->access$200(Ljava/lang/String;)Ljava/lang/String;
 
@@ -137,7 +137,7 @@
 
     move-result-object v0
 
-    .line 495
+    .line 496
     invoke-virtual {v0, p1}, Landroid/app/AlertDialog$Builder;->setView(Landroid/view/View;)Landroid/app/AlertDialog$Builder;
 
     move-result-object v0
@@ -146,14 +146,14 @@
 
     invoke-direct {v1, p0, p1}, Lcom/tsuki/mai/tools/LuminarTools$7$1;-><init>(Lcom/tsuki/mai/tools/LuminarTools$7;Landroid/widget/EditText;)V
 
-    .line 496
+    .line 497
     const-string p1, "OK"
 
     invoke-virtual {v0, p1, v1}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
     move-result-object p1
 
-    .line 513
+    .line 514
     const-string v0, "Cancel"
 
     const/4 v1, 0x0
@@ -162,9 +162,9 @@
 
     move-result-object p1
 
-    .line 514
+    .line 515
     invoke-virtual {p1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
 
-    .line 515
+    .line 516
     return-void
 .end method
