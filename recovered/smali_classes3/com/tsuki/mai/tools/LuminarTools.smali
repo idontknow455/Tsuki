@@ -14,23 +14,23 @@
 # static fields
 .field private static final ACTION_OPTS:[Ljava/lang/String;
 
-.field private static final C_BG:I = -0xeeece9
+.field private static final C_BG:I = -0xf1efec
 
-.field private static final C_BLUE:I = -0x905701
+.field private static final C_BLUE:I = -0x855d09
 
-.field private static final C_FIELD:I = -0xe4dfd8
+.field private static final C_FIELD:I = -0xe9e4dd
 
-.field private static final C_FIELD_STROKE:I = -0xd3cbbe
+.field private static final C_FIELD_STROKE:I = -0xd6cec2
 
-.field private static final C_GREEN:I = -0xa41b65
+.field private static final C_GREEN:I = -0xa8265d
 
-.field private static final C_MUTED:I = -0x797267
+.field private static final C_MUTED:I = -0x807768
 
-.field private static final C_RED:I = -0x8586
+.field private static final C_RED:I = -0x9495
 
-.field private static final C_ROW_LINE:I = -0xdcd8d1
+.field private static final C_ROW_LINE:I = -0xe1dcd4
 
-.field private static final C_TEXT:I = -0x221e18
+.field private static final C_TEXT:I = -0x13100c
 
 .field private static final DETECT_OPTS:[Ljava/lang/String;
 
@@ -134,16 +134,7 @@
     return-void
 .end method
 
-.method static synthetic access$000(Landroid/app/Activity;)V
-    .registers 1
-
-    .line 65
-    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->showPanel(Landroid/app/Activity;)V
-
-    return-void
-.end method
-
-.method static synthetic access$100()Landroid/app/Dialog;
+.method static synthetic access$000()Landroid/app/Dialog;
     .registers 1
 
     .line 65
@@ -152,38 +143,16 @@
     return-object v0
 .end method
 
-.method static synthetic access$200(Landroid/app/Activity;F)Ljava/lang/String;
-    .registers 2
+.method static synthetic access$100(Landroid/app/Activity;)V
+    .registers 1
 
     .line 65
-    invoke-static {p0, p1}, Lcom/tsuki/mai/tools/LuminarTools;->applySpeed(Landroid/app/Activity;F)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method static synthetic access$300(Landroid/app/Activity;F)Ljava/lang/String;
-    .registers 2
-
-    .line 65
-    invoke-static {p0, p1}, Lcom/tsuki/mai/tools/LuminarTools;->applyMotionBlur(Landroid/app/Activity;F)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method static synthetic access$400(Landroid/app/Activity;Landroid/content/SharedPreferences;Landroid/widget/TextView;)V
-    .registers 3
-
-    .line 65
-    invoke-static {p0, p1, p2}, Lcom/tsuki/mai/tools/LuminarTools;->runCadence(Landroid/app/Activity;Landroid/content/SharedPreferences;Landroid/widget/TextView;)V
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->showPanel(Landroid/app/Activity;)V
 
     return-void
 .end method
 
-.method static synthetic access$500(Ljava/lang/String;)Ljava/lang/String;
+.method static synthetic access$200(Ljava/lang/String;)Ljava/lang/String;
     .registers 1
 
     .line 65
@@ -194,7 +163,7 @@
     return-object p0
 .end method
 
-.method static synthetic access$600(FI)Ljava/lang/String;
+.method static synthetic access$300(FI)Ljava/lang/String;
     .registers 2
 
     .line 65
@@ -203,6 +172,37 @@
     move-result-object p0
 
     return-object p0
+.end method
+
+.method static synthetic access$400(Landroid/app/Activity;F)Ljava/lang/String;
+    .registers 2
+
+    .line 65
+    invoke-static {p0, p1}, Lcom/tsuki/mai/tools/LuminarTools;->applySpeed(Landroid/app/Activity;F)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$500(Landroid/app/Activity;F)Ljava/lang/String;
+    .registers 2
+
+    .line 65
+    invoke-static {p0, p1}, Lcom/tsuki/mai/tools/LuminarTools;->applyMotionBlur(Landroid/app/Activity;F)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$600(Landroid/app/Activity;Landroid/content/SharedPreferences;Landroid/widget/TextView;)V
+    .registers 3
+
+    .line 65
+    invoke-static {p0, p1, p2}, Lcom/tsuki/mai/tools/LuminarTools;->runCadence(Landroid/app/Activity;Landroid/content/SharedPreferences;Landroid/widget/TextView;)V
+
+    return-void
 .end method
 
 .method static synthetic access$700(Landroid/graphics/Bitmap;)[I
@@ -241,19 +241,19 @@
 .method private static addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
     .registers 9
 
-    .line 440
+    .line 609
     invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->row(Landroid/content/Context;)Landroid/widget/LinearLayout;
 
     move-result-object v0
 
-    .line 441
-    const/high16 v1, 0x41600000    # 14.0f
+    .line 610
+    const/high16 v1, 0x41400000    # 12.0f
 
     invoke-static {p0, v1}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v2
 
-    const/high16 v3, 0x41000000    # 8.0f
+    const/high16 v3, 0x40e00000    # 7.0f
 
     invoke-static {p0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
@@ -269,10 +269,10 @@
 
     invoke-virtual {v0, v2, v4, v1, v3}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 442
-    const/high16 v1, 0x41500000    # 13.0f
+    .line 611
+    const/high16 v1, 0x41480000    # 12.5f
 
-    const v2, -0x221e18
+    const v2, -0x13100c
 
     const/4 v3, 0x0
 
@@ -280,7 +280,7 @@
 
     move-result-object p2
 
-    .line 443
+    .line 612
     new-instance v1, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v2, -0x2
@@ -291,20 +291,20 @@
 
     invoke-virtual {v0, p2, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 444
+    .line 613
     invoke-virtual {v0, p3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 445
+    .line 614
     invoke-virtual {p1, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 446
+    .line 615
     invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->hairline(Landroid/content/Context;)Landroid/view/View;
 
     move-result-object p0
 
     invoke-virtual {p1, p0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 447
+    .line 616
     return-void
 .end method
 
@@ -611,7 +611,7 @@
 .method private static blockMad([I[III)F
     .registers 20
 
-    .line 563
+    .line 628
     div-int/lit8 v0, p3, 0x8
 
     const/4 v1, 0x1
@@ -620,17 +620,17 @@
 
     move-result v0
 
-    .line 564
+    .line 629
     div-int/lit8 v2, p2, 0x8
 
     invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
 
     move-result v1
 
-    .line 565
+    .line 630
     nop
 
-    .line 566
+    .line 631
     const/4 v2, 0x0
 
     const/4 v3, 0x0
@@ -642,7 +642,7 @@
 
     if-gt v4, v5, :cond_68
 
-    .line 567
+    .line 632
     move v5, v3
 
     :goto_16
@@ -650,13 +650,13 @@
 
     if-gt v5, v6, :cond_66
 
-    .line 568
+    .line 633
     nop
 
-    .line 569
+    .line 634
     nop
 
-    .line 570
+    .line 635
     const-wide/16 v6, 0x0
 
     move v9, v3
@@ -668,12 +668,12 @@
 
     if-ge v8, v10, :cond_5b
 
-    .line 571
+    .line 636
     mul-int v10, v8, p2
 
     mul-int/lit8 v10, v10, 0x3
 
-    .line 572
+    .line 637
     move v11, v5
 
     :goto_29
@@ -681,12 +681,12 @@
 
     if-ge v11, v12, :cond_58
 
-    .line 573
+    .line 638
     mul-int/lit8 v12, v11, 0x3
 
     add-int/2addr v12, v10
 
-    .line 574
+    .line 639
     aget v13, p0, v12
 
     aget v14, p1, v12
@@ -729,21 +729,21 @@
 
     add-long/2addr v6, v12
 
-    .line 575
+    .line 640
     add-int/lit8 v9, v9, 0x3
 
-    .line 572
+    .line 637
     add-int/lit8 v11, v11, 0x1
 
     goto :goto_29
 
-    .line 570
+    .line 635
     :cond_58
     add-int/lit8 v8, v8, 0x1
 
     goto :goto_20
 
-    .line 578
+    .line 643
     :cond_5b
     long-to-double v6, v6
 
@@ -753,26 +753,26 @@
 
     double-to-float v6, v6
 
-    .line 579
+    .line 644
     cmpl-float v7, v6, v2
 
     if-lez v7, :cond_64
 
     move v2, v6
 
-    .line 567
+    .line 632
     :cond_64
     add-int/2addr v5, v1
 
     goto :goto_16
 
-    .line 566
+    .line 631
     :cond_66
     add-int/2addr v4, v0
 
     goto :goto_11
 
-    .line 582
+    .line 647
     :cond_68
     return v2
 .end method
@@ -817,7 +817,7 @@
 .method private static checkbox(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;ZLjava/lang/Runnable;)Landroid/widget/TextView;
     .registers 12
 
-    .line 488
+    .line 393
     invoke-interface {p1, p2, p3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result p3
@@ -830,7 +830,7 @@
 
     aput-boolean p3, v2, v1
 
-    .line 489
+    .line 394
     aget-boolean p3, v2, v1
 
     if-eqz p3, :cond_11
@@ -847,33 +847,33 @@
 
     if-eqz v3, :cond_1b
 
-    const v3, -0x905701
+    const v3, -0x855d09
 
     goto :goto_1e
 
     :cond_1b
-    const v3, -0x797267
+    const v3, -0x807768
 
     :goto_1e
-    const/high16 v4, 0x41880000    # 17.0f
+    const/high16 v4, 0x41700000    # 15.0f
 
     invoke-static {p0, p3, v4, v3, v1}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v5
 
-    .line 490
+    .line 395
     const/16 p3, 0x11
 
     invoke-virtual {v5, p3}, Landroid/widget/TextView;->setGravity(I)V
 
-    .line 491
-    const/high16 p3, 0x40c00000    # 6.0f
+    .line 396
+    const/high16 p3, 0x40800000    # 4.0f
 
     invoke-static {p0, p3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v1
 
-    const/high16 v3, 0x40000000    # 2.0f
+    const/high16 v3, 0x3f800000    # 1.0f
 
     invoke-static {p0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
@@ -889,11 +889,11 @@
 
     invoke-virtual {v5, v1, v4, p3, p0}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 492
+    .line 397
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setClickable(Z)V
 
-    .line 493
-    new-instance v1, Lcom/tsuki/mai/tools/LuminarTools$9;
+    .line 398
+    new-instance v1, Lcom/tsuki/mai/tools/LuminarTools$6;
 
     move-object v3, p1
 
@@ -901,28 +901,28 @@
 
     move-object v6, p4
 
-    invoke-direct/range {v1 .. v6}, Lcom/tsuki/mai/tools/LuminarTools$9;-><init>([ZLandroid/content/SharedPreferences;Ljava/lang/String;Landroid/widget/TextView;Ljava/lang/Runnable;)V
+    invoke-direct/range {v1 .. v6}, Lcom/tsuki/mai/tools/LuminarTools$6;-><init>([ZLandroid/content/SharedPreferences;Ljava/lang/String;Landroid/widget/TextView;Ljava/lang/Runnable;)V
 
     invoke-virtual {v5, v1}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 502
+    .line 407
     return-object v5
 .end method
 
 .method private static column(Landroid/content/Context;)Landroid/widget/LinearLayout;
     .registers 2
 
-    .line 238
+    .line 303
     new-instance v0, Landroid/widget/LinearLayout;
 
     invoke-direct {v0, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 239
+    .line 304
     const/4 p0, 0x1
 
     invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 240
+    .line 305
     return-object v0
 .end method
 
@@ -987,7 +987,7 @@
 .method private static dp(Landroid/content/Context;F)I
     .registers 3
 
-    .line 217
+    .line 282
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p0
@@ -1010,12 +1010,12 @@
 .method private static dropdown(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;[Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
     .registers 14
 
-    .line 451
+    .line 356
     invoke-interface {p1, p2, p4}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
 
     move-result v0
 
-    .line 452
+    .line 357
     if-ltz v0, :cond_b
 
     array-length v1, p3
@@ -1027,14 +1027,14 @@
     :cond_a
     move p4, v0
 
-    .line 453
+    .line 358
     :cond_b
     :goto_b
     filled-new-array {p4}, [I
 
     move-result-object v4
 
-    .line 454
+    .line 359
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1055,29 +1055,29 @@
 
     move-result-object p4
 
-    const v0, -0x221e18
+    const v0, -0x13100c
 
     const/4 v1, 0x0
 
-    const/high16 v2, 0x41400000    # 12.0f
+    const/high16 v2, 0x41380000    # 11.5f
 
     invoke-static {p0, p4, v2, v0, v1}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v6
 
-    .line 455
+    .line 360
     const/16 p4, 0x11
 
     invoke-virtual {v6, p4}, Landroid/widget/TextView;->setGravity(I)V
 
-    .line 456
-    const/high16 p4, 0x41200000    # 10.0f
+    .line 361
+    const/high16 p4, 0x41100000    # 9.0f
 
     invoke-static {p0, p4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v0
 
-    const/high16 v1, 0x40a00000    # 5.0f
+    const/high16 v1, 0x40800000    # 4.0f
 
     invoke-static {p0, v1}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
@@ -1089,28 +1089,30 @@
 
     invoke-static {p0, v1}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
-    move-result v3
+    move-result v1
 
-    invoke-virtual {v6, v0, v2, p4, v3}, Landroid/widget/TextView;->setPadding(IIII)V
+    invoke-virtual {v6, v0, v2, p4, v1}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 457
-    const p4, -0xe4dfd8
+    .line 362
+    const p4, -0xd6cec2
 
-    const v0, -0xd3cbbe
+    const/high16 v0, 0x40a00000    # 5.0f
 
-    invoke-static {p4, v0, v1, p0}, Lcom/tsuki/mai/tools/LuminarTools;->roundRect(IIFLandroid/content/Context;)Landroid/graphics/drawable/GradientDrawable;
+    const v1, -0xe9e4dd
+
+    invoke-static {v1, p4, v0, p0}, Lcom/tsuki/mai/tools/LuminarTools;->roundRect(IIFLandroid/content/Context;)Landroid/graphics/drawable/GradientDrawable;
 
     move-result-object p4
 
     invoke-virtual {v6, p4}, Landroid/widget/TextView;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 458
+    .line 363
     const/4 p4, 0x1
 
     invoke-virtual {v6, p4}, Landroid/widget/TextView;->setClickable(Z)V
 
-    .line 459
-    new-instance v0, Lcom/tsuki/mai/tools/LuminarTools$8;
+    .line 364
+    new-instance v0, Lcom/tsuki/mai/tools/LuminarTools$5;
 
     move-object v1, p0
 
@@ -1122,11 +1124,11 @@
 
     move-object v7, p5
 
-    invoke-direct/range {v0 .. v7}, Lcom/tsuki/mai/tools/LuminarTools$8;-><init>(Landroid/app/Activity;Ljava/lang/String;[Ljava/lang/String;[ILandroid/content/SharedPreferences;Landroid/widget/TextView;Ljava/lang/Runnable;)V
+    invoke-direct/range {v0 .. v7}, Lcom/tsuki/mai/tools/LuminarTools$5;-><init>(Landroid/app/Activity;Ljava/lang/String;[Ljava/lang/String;[ILandroid/content/SharedPreferences;Landroid/widget/TextView;Ljava/lang/Runnable;)V
 
     invoke-virtual {v6, v0}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 475
+    .line 380
     return-object v6
 .end method
 
@@ -1206,7 +1208,7 @@
 .method private static fmt(FI)Ljava/lang/String;
     .registers 5
 
-    .line 506
+    .line 411
     if-gtz p1, :cond_b
 
     invoke-static {p0}, Ljava/lang/Math;->round(F)I
@@ -1219,7 +1221,7 @@
 
     return-object p0
 
-    .line 507
+    .line 412
     :cond_b
     sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
@@ -1265,17 +1267,17 @@
 .method private static hairline(Landroid/content/Context;)Landroid/view/View;
     .registers 4
 
-    .line 251
+    .line 316
     new-instance v0, Landroid/view/View;
 
     invoke-direct {v0, p0}, Landroid/view/View;-><init>(Landroid/content/Context;)V
 
-    .line 252
-    const v1, -0xdcd8d1
+    .line 317
+    const v1, -0xe1dcd4
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundColor(I)V
 
-    .line 253
+    .line 318
     new-instance v1, Landroid/widget/LinearLayout$LayoutParams;
 
     const/high16 v2, 0x3f800000    # 1.0f
@@ -1296,14 +1298,14 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 254
+    .line 319
     return-object v0
 .end method
 
 .method private static keyToTitle(Ljava/lang/String;)Ljava/lang/String;
     .registers 2
 
-    .line 479
+    .line 384
     const-string v0, "engine"
 
     invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -1316,7 +1318,7 @@
 
     return-object p0
 
-    .line 480
+    .line 385
     :cond_b
     const-string v0, "time_mode"
 
@@ -1330,7 +1332,7 @@
 
     return-object p0
 
-    .line 481
+    .line 386
     :cond_16
     const-string v0, "ff_detect"
 
@@ -1344,7 +1346,7 @@
 
     return-object p0
 
-    .line 482
+    .line 387
     :cond_21
     const-string v0, "ff_action"
 
@@ -1358,7 +1360,7 @@
 
     return-object p0
 
-    .line 483
+    .line 388
     :cond_2c
     return-object p0
 .end method
@@ -1366,13 +1368,13 @@
 .method private static mad([I[I)F
     .registers 8
 
-    .line 556
+    .line 621
     nop
 
-    .line 557
+    .line 622
     array-length v0, p0
 
-    .line 558
+    .line 623
     const-wide/16 v1, 0x0
 
     const/4 v3, 0x0
@@ -1398,7 +1400,7 @@
 
     goto :goto_5
 
-    .line 559
+    .line 624
     :cond_15
     long-to-double p0, v1
 
@@ -1414,7 +1416,7 @@
 .method private static numeric(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;FIFFLandroid/widget/TextView;Lcom/tsuki/mai/tools/LuminarTools$NumApply;)Landroid/widget/TextView;
     .registers 19
 
-    .line 513
+    .line 418
     const/4 v0, 0x1
 
     new-array v2, v0, [F
@@ -1423,32 +1425,32 @@
 
     aput p3, v2, v3
 
-    .line 514
+    .line 419
     invoke-static/range {p3 .. p4}, Lcom/tsuki/mai/tools/LuminarTools;->fmt(FI)Ljava/lang/String;
 
     move-result-object v3
 
-    const/high16 v4, 0x41480000    # 12.5f
+    const/high16 v4, 0x41400000    # 12.0f
 
-    const v5, -0x905701
+    const v5, -0x855d09
 
     invoke-static {p0, v3, v4, v5, v0}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v8
 
-    .line 515
+    .line 420
     const/16 v3, 0x11
 
     invoke-virtual {v8, v3}, Landroid/widget/TextView;->setGravity(I)V
 
-    .line 516
-    const/high16 v3, 0x41000000    # 8.0f
+    .line 421
+    const/high16 v3, 0x40c00000    # 6.0f
 
     invoke-static {p0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v4
 
-    const/high16 v5, 0x40800000    # 4.0f
+    const/high16 v5, 0x40400000    # 3.0f
 
     invoke-static {p0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
@@ -1464,11 +1466,11 @@
 
     invoke-virtual {v8, v4, v6, v3, v5}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 517
+    .line 422
     invoke-virtual {v8, v0}, Landroid/widget/TextView;->setClickable(Z)V
 
-    .line 518
-    new-instance v0, Lcom/tsuki/mai/tools/LuminarTools$10;
+    .line 423
+    new-instance v0, Lcom/tsuki/mai/tools/LuminarTools$7;
 
     move-object v1, p0
 
@@ -1484,11 +1486,11 @@
 
     move-object/from16 v9, p8
 
-    invoke-direct/range {v0 .. v9}, Lcom/tsuki/mai/tools/LuminarTools$10;-><init>(Landroid/app/Activity;[FILjava/lang/String;FFLandroid/content/SharedPreferences;Landroid/widget/TextView;Lcom/tsuki/mai/tools/LuminarTools$NumApply;)V
+    invoke-direct/range {v0 .. v9}, Lcom/tsuki/mai/tools/LuminarTools$7;-><init>(Landroid/app/Activity;[FILjava/lang/String;FFLandroid/content/SharedPreferences;Landroid/widget/TextView;Lcom/tsuki/mai/tools/LuminarTools$NumApply;)V
 
     invoke-virtual {v8, v0}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 550
+    .line 455
     return-object v8
 .end method
 
@@ -1541,7 +1543,7 @@
     invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->ensureInstalled(Landroid/content/Context;)V
 
     .line 208
-    invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->showPanel(Landroid/app/Activity;)V
+    invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->showToolsList(Landroid/app/Activity;)V
     :try_end_29
     .catchall {:try_start_23 .. :try_end_29} :catchall_2a
 
@@ -1695,15 +1697,15 @@
 .method private static roundRect(IIFLandroid/content/Context;)Landroid/graphics/drawable/GradientDrawable;
     .registers 5
 
-    .line 221
+    .line 286
     new-instance v0, Landroid/graphics/drawable/GradientDrawable;
 
     invoke-direct {v0}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    .line 222
+    .line 287
     invoke-virtual {v0, p0}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
 
-    .line 223
+    .line 288
     invoke-static {p3, p2}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result p0
@@ -1712,7 +1714,7 @@
 
     invoke-virtual {v0, p0}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
 
-    .line 224
+    .line 289
     if-eqz p1, :cond_20
 
     const/high16 p0, 0x3f800000    # 1.0f
@@ -1729,7 +1731,7 @@
 
     invoke-virtual {v0, p0, p1}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
 
-    .line 225
+    .line 290
     :cond_20
     return-object v0
 .end method
@@ -1737,29 +1739,29 @@
 .method private static row(Landroid/content/Context;)Landroid/widget/LinearLayout;
     .registers 2
 
-    .line 244
+    .line 309
     new-instance v0, Landroid/widget/LinearLayout;
 
     invoke-direct {v0, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 245
+    .line 310
     const/4 p0, 0x0
 
     invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 246
+    .line 311
     const/16 p0, 0x10
 
     invoke-virtual {v0, p0}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    .line 247
+    .line 312
     return-object v0
 .end method
 
 .method private static runCadence(Landroid/app/Activity;Landroid/content/SharedPreferences;Landroid/widget/TextView;)V
     .registers 14
 
-    .line 601
+    .line 666
     const-string p0, "ff_detect"
 
     const/4 v0, 0x0
@@ -1768,7 +1770,7 @@
 
     move-result v5
 
-    .line 602
+    .line 667
     const-string p0, "ff_sens"
 
     const/high16 v1, 0x3f800000    # 1.0f
@@ -1777,21 +1779,21 @@
 
     move-result v3
 
-    .line 603
+    .line 668
     const-string p0, "ff_rescue"
 
     invoke-interface {p1, p0, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v6
 
-    .line 604
+    .line 669
     const-string p0, "ff_guard"
 
     invoke-interface {p1, p0, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v7
 
-    .line 605
+    .line 670
     const-string p0, "ff_thresh"
 
     const/high16 v1, 0x42180000    # 38.0f
@@ -1800,53 +1802,53 @@
 
     move-result v4
 
-    .line 606
+    .line 671
     if-nez v5, :cond_33
 
     if-nez v7, :cond_33
 
-    .line 607
+    .line 672
     const-string p0, "Freeze-Frame Detection is Off (enable it or Auto Scene-Cut Guard)"
 
     invoke-virtual {p2, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 608
-    const p0, -0x797267
+    .line 673
+    const p0, -0x807768
 
     invoke-virtual {p2, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 609
+    .line 674
     return-void
 
-    .line 614
+    .line 679
     :cond_33
-    const p0, -0x8586
+    const p0, -0x9495
 
     :try_start_36
     invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->bridge()Ljava/lang/Object;
 
     move-result-object p1
 
-    .line 615
+    .line 680
     invoke-static {p1}, Lcom/tsuki/mai/tools/LuminarTools;->selectedLayer(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 616
+    .line 681
     if-nez v1, :cond_49
 
-    .line 617
+    .line 682
     const-string p1, "Select a layer in the timeline first"
 
     invoke-virtual {p2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 618
+    .line 683
     invoke-virtual {p2, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 619
+    .line 684
     return-void
 
-    .line 621
+    .line 686
     :cond_49
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1874,7 +1876,7 @@
 
     move-result-object p1
 
-    .line 622
+    .line 687
     instance-of v0, p1, Ljava/lang/String;
 
     if-eqz v0, :cond_69
@@ -1891,10 +1893,10 @@
     :goto_6a
     move-object v2, p1
 
-    .line 627
+    .line 692
     nop
 
-    .line 628
+    .line 693
     invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result p1
@@ -1915,55 +1917,55 @@
 
     goto :goto_8f
 
-    .line 633
+    .line 698
     :cond_7f
     new-instance p0, Ljava/lang/Thread;
 
-    new-instance v1, Lcom/tsuki/mai/tools/LuminarTools$11;
+    new-instance v1, Lcom/tsuki/mai/tools/LuminarTools$14;
 
     move-object v8, p2
 
-    invoke-direct/range {v1 .. v8}, Lcom/tsuki/mai/tools/LuminarTools$11;-><init>(Ljava/lang/String;FFIZZLandroid/widget/TextView;)V
+    invoke-direct/range {v1 .. v8}, Lcom/tsuki/mai/tools/LuminarTools$14;-><init>(Ljava/lang/String;FFIZZLandroid/widget/TextView;)V
 
     invoke-direct {p0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    .line 726
+    .line 791
     invoke-virtual {p0}, Ljava/lang/Thread;->start()V
 
-    .line 727
+    .line 792
     return-void
 
-    .line 628
+    .line 693
     :cond_8e
     move-object v8, p2
 
-    .line 629
+    .line 694
     :goto_8f
     const-string p1, "Selected layer has no video media file"
 
     invoke-virtual {v8, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 630
+    .line 695
     invoke-virtual {v8, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 631
+    .line 696
     return-void
 
-    .line 623
+    .line 688
     :catchall_98
     move-exception v0
 
     move-object v8, p2
 
-    .line 624
+    .line 689
     const-string p1, "Could not read layer media"
 
     invoke-virtual {v8, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 625
+    .line 690
     invoke-virtual {v8, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 626
+    .line 691
     return-void
 .end method
 
@@ -2036,12 +2038,12 @@
 .method private static showFullScreen(Landroid/app/Activity;Landroid/view/View;)V
     .registers 4
 
-    .line 265
+    .line 330
     sget-object v0, Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
 
     if-eqz v0, :cond_b
 
-    .line 267
+    .line 332
     :try_start_4
     sget-object v0, Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
 
@@ -2049,75 +2051,75 @@
     :try_end_9
     .catchall {:try_start_4 .. :try_end_9} :catchall_a
 
-    .line 269
+    .line 334
     goto :goto_b
 
-    .line 268
+    .line 333
     :catchall_a
     move-exception v0
 
-    .line 271
+    .line 336
     :cond_b
     :goto_b
     new-instance v0, Landroid/app/Dialog;
 
     invoke-direct {v0, p0}, Landroid/app/Dialog;-><init>(Landroid/content/Context;)V
 
-    .line 272
+    .line 337
     const/4 p0, 0x1
 
     invoke-virtual {v0, p0}, Landroid/app/Dialog;->requestWindowFeature(I)Z
 
-    .line 273
+    .line 338
     invoke-virtual {v0, p1}, Landroid/app/Dialog;->setContentView(Landroid/view/View;)V
 
-    .line 274
+    .line 339
     const/4 p0, 0x0
 
     invoke-virtual {v0, p0}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
 
-    .line 275
+    .line 340
     invoke-virtual {v0}, Landroid/app/Dialog;->show()V
 
-    .line 276
+    .line 341
     invoke-virtual {v0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
 
     move-result-object p0
 
-    .line 277
+    .line 342
     if-eqz p0, :cond_38
 
-    .line 278
+    .line 343
     new-instance p1, Landroid/graphics/drawable/ColorDrawable;
 
-    const v1, -0xeeece9
+    const v1, -0xf1efec
 
     invoke-direct {p1, v1}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
 
     invoke-virtual {p0, p1}, Landroid/view/Window;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    .line 279
+    .line 344
     const/4 p1, -0x1
 
     invoke-virtual {p0, p1, p1}, Landroid/view/Window;->setLayout(II)V
 
-    .line 280
+    .line 345
     const/16 p1, 0x11
 
     invoke-virtual {p0, p1}, Landroid/view/Window;->setGravity(I)V
 
-    .line 282
+    .line 347
     :cond_38
     sput-object v0, Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
 
-    .line 283
+    .line 348
     return-void
 .end method
 
 .method private static showPanel(Landroid/app/Activity;)V
-    .registers 24
+    .registers 22
 
-    .line 292
+    .line 461
     move-object/from16 v0, p0
 
     const-string v1, "luminar_speed_v5"
@@ -2128,7 +2130,7 @@
 
     move-result-object v1
 
-    .line 293
+    .line 462
     const-string v2, "speed"
 
     const/high16 v3, 0x42c80000    # 100.0f
@@ -2143,7 +2145,7 @@
 
     aput v2, v6, v9
 
-    .line 294
+    .line 463
     const-string v2, "manual_frame"
 
     const/4 v3, 0x0
@@ -2156,7 +2158,7 @@
 
     aput v2, v11, v9
 
-    .line 295
+    .line 464
     const-string v2, "motion_blur"
 
     invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
@@ -2167,7 +2169,7 @@
 
     aput v2, v12, v9
 
-    .line 296
+    .line 465
     const-string v2, "ff_sens"
 
     const/high16 v13, 0x3f800000    # 1.0f
@@ -2180,7 +2182,7 @@
 
     aput v2, v14, v9
 
-    .line 297
+    .line 466
     const-string v2, "ff_thresh"
 
     const/high16 v3, 0x42180000    # 38.0f
@@ -2193,7 +2195,7 @@
 
     aput v2, v15, v9
 
-    .line 298
+    .line 467
     const-string v2, "ff_range"
 
     invoke-interface {v1, v2, v9}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
@@ -2204,219 +2206,223 @@
 
     move-result-object v16
 
-    .line 300
+    .line 469
     invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->column(Landroid/content/Context;)Landroid/widget/LinearLayout;
 
     move-result-object v7
 
-    .line 301
-    const v2, -0xeeece9
+    .line 470
+    const v2, -0xf1efec
 
     invoke-virtual {v7, v2}, Landroid/widget/LinearLayout;->setBackgroundColor(I)V
 
-    .line 304
+    .line 473
     invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->row(Landroid/content/Context;)Landroid/widget/LinearLayout;
 
     move-result-object v2
 
-    .line 305
-    const/high16 v8, 0x41600000    # 14.0f
+    .line 474
+    const/high16 v8, 0x41400000    # 12.0f
 
     invoke-static {v0, v8}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v3
 
-    const/high16 v4, 0x41500000    # 13.0f
+    const/high16 v4, 0x41200000    # 10.0f
 
     invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v5
 
-    move-object/from16 v17, v6
+    const/high16 v4, 0x41000000    # 8.0f
 
-    const/high16 v6, 0x41200000    # 10.0f
-
-    invoke-static {v0, v6}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
-    move-result v8
-
-    const/high16 v6, 0x41400000    # 12.0f
-
-    invoke-static {v0, v6}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+    invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v13
 
-    invoke-virtual {v2, v3, v5, v8, v13}, Landroid/widget/LinearLayout;->setPadding(IIII)V
+    move-object/from16 v17, v6
 
-    .line 306
+    const/high16 v6, 0x41100000    # 9.0f
+
+    invoke-static {v0, v6}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v10
+
+    invoke-virtual {v2, v3, v5, v13, v10}, Landroid/widget/LinearLayout;->setPadding(IIII)V
+
+    .line 475
     const-string v3, "fx"
 
-    const v13, -0x797267
+    const v10, -0x807768
 
-    invoke-static {v0, v3, v4, v13, v9}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+    invoke-static {v0, v3, v8, v10, v9}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v3
 
-    .line 307
-    sget-object v4, Landroid/graphics/Typeface;->SERIF:Landroid/graphics/Typeface;
+    .line 476
+    sget-object v5, Landroid/graphics/Typeface;->SERIF:Landroid/graphics/Typeface;
 
-    const/4 v5, 0x2
+    const/4 v13, 0x2
 
-    invoke-static {v4, v5}, Landroid/graphics/Typeface;->create(Landroid/graphics/Typeface;I)Landroid/graphics/Typeface;
+    invoke-static {v5, v13}, Landroid/graphics/Typeface;->create(Landroid/graphics/Typeface;I)Landroid/graphics/Typeface;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+    invoke-virtual {v3, v5}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 308
-    new-instance v4, Landroid/widget/LinearLayout$LayoutParams;
+    .line 477
+    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;
 
-    const/4 v8, -0x2
+    const/4 v13, -0x2
 
-    invoke-direct {v4, v8, v8}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+    invoke-direct {v5, v13, v13}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 309
-    const/high16 v5, 0x41000000    # 8.0f
-
-    invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+    .line 478
+    invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v6
 
-    iput v6, v4, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+    iput v6, v5, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    .line 310
-    invoke-virtual {v2, v3, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    .line 479
+    invoke-virtual {v2, v3, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 311
+    .line 480
     const-string v3, "Luminar Speed"
 
-    const/high16 v4, 0x41900000    # 18.0f
+    const/high16 v5, 0x41800000    # 16.0f
 
-    const v6, -0x221e18
+    const v6, -0x13100c
 
-    invoke-static {v0, v3, v4, v6, v10}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+    const/4 v8, 0x1
+
+    invoke-static {v0, v3, v5, v6, v8}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v3
 
-    new-instance v4, Landroid/widget/LinearLayout$LayoutParams;
+    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;
 
-    const/high16 v13, 0x3f800000    # 1.0f
+    const/high16 v10, 0x3f800000    # 1.0f
 
-    invoke-direct {v4, v9, v8, v13}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+    invoke-direct {v5, v9, v13, v10}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
 
-    invoke-virtual {v2, v3, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v2, v3, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 312
+    .line 481
     const-string v3, "Reset"
 
-    const v13, -0x905701
+    const/high16 v10, 0x41480000    # 12.5f
 
-    const/high16 v4, 0x41600000    # 14.0f
+    const v5, -0x855d09
 
-    invoke-static {v0, v3, v4, v13, v10}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+    invoke-static {v0, v3, v10, v5, v8}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v3
 
-    .line 313
-    const/high16 v4, 0x41200000    # 10.0f
-
+    .line 482
     invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v8
 
-    invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+    const/high16 v10, 0x40c00000    # 6.0f
 
-    move-result v13
+    invoke-static {v0, v10}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v5
 
     invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
+    move-result v13
+
+    invoke-static {v0, v10}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
     move-result v9
 
-    invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+    invoke-virtual {v3, v8, v5, v13, v9}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    move-result v4
+    .line 483
+    new-instance v5, Lcom/tsuki/mai/tools/LuminarTools$8;
 
-    invoke-virtual {v3, v8, v13, v9, v4}, Landroid/widget/TextView;->setPadding(IIII)V
+    invoke-direct {v5, v1, v0}, Lcom/tsuki/mai/tools/LuminarTools$8;-><init>(Landroid/content/SharedPreferences;Landroid/app/Activity;)V
 
-    .line 314
-    new-instance v4, Lcom/tsuki/mai/tools/LuminarTools$2;
+    invoke-virtual {v3, v5}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-direct {v4, v1, v0}, Lcom/tsuki/mai/tools/LuminarTools$2;-><init>(Landroid/content/SharedPreferences;Landroid/app/Activity;)V
-
-    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 320
+    .line 489
     invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 321
+    .line 490
     const-string v3, "\u2715"
 
-    const/high16 v4, 0x41700000    # 15.0f
+    const/high16 v5, 0x41700000    # 15.0f
 
-    invoke-static {v0, v3, v4, v6, v10}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+    const/4 v8, 0x1
+
+    invoke-static {v0, v3, v5, v6, v8}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v3
 
-    .line 322
+    .line 491
     const/16 v9, 0x11
 
     invoke-virtual {v3, v9}, Landroid/widget/TextView;->setGravity(I)V
 
-    .line 323
-    const/high16 v8, 0x41200000    # 10.0f
-
-    invoke-static {v0, v8}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
-    move-result v4
-
-    invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
-    move-result v13
-
-    invoke-static {v0, v8}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
-    move-result v6
+    .line 492
+    const/high16 v5, 0x41200000    # 10.0f
 
     invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v8
 
-    invoke-virtual {v3, v4, v13, v6, v8}, Landroid/widget/TextView;->setPadding(IIII)V
+    invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
-    .line 324
-    new-instance v4, Lcom/tsuki/mai/tools/LuminarTools$3;
+    move-result v13
 
-    invoke-direct {v4}, Lcom/tsuki/mai/tools/LuminarTools$3;-><init>()V
+    invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
-    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    move-result v6
 
-    .line 329
+    invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v5
+
+    invoke-virtual {v3, v8, v13, v6, v5}, Landroid/widget/TextView;->setPadding(IIII)V
+
+    .line 493
+    new-instance v5, Lcom/tsuki/mai/tools/LuminarTools$9;
+
+    invoke-direct {v5}, Lcom/tsuki/mai/tools/LuminarTools$9;-><init>()V
+
+    invoke-virtual {v3, v5}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 498
     invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 330
+    .line 499
     invoke-virtual {v7, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 331
+    .line 500
     invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->hairline(Landroid/content/Context;)Landroid/view/View;
 
     move-result-object v2
 
     invoke-virtual {v7, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 333
+    .line 502
     new-instance v13, Landroid/widget/ScrollView;
 
     invoke-direct {v13, v0}, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
 
-    .line 334
-    invoke-virtual {v13, v10}, Landroid/widget/ScrollView;->setFillViewport(Z)V
+    .line 503
+    const/4 v8, 0x1
 
-    .line 335
+    invoke-virtual {v13, v8}, Landroid/widget/ScrollView;->setFillViewport(Z)V
+
+    .line 504
     invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->column(Landroid/content/Context;)Landroid/widget/LinearLayout;
 
     move-result-object v6
 
-    .line 336
+    .line 505
     const/high16 v2, 0x40000000    # 2.0f
 
     invoke-static {v0, v2}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
@@ -2429,53 +2435,51 @@
 
     move-result v3
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    invoke-virtual {v6, v4, v2, v4, v3}, Landroid/widget/LinearLayout;->setPadding(IIII)V
+    invoke-virtual {v6, v5, v2, v5, v3}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 338
+    .line 507
     const-string v2, ""
 
     const/high16 v8, 0x41380000    # 11.5f
 
-    const v3, -0x797267
+    const v3, -0x807768
 
-    invoke-static {v0, v2, v8, v3, v4}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+    invoke-static {v0, v2, v8, v3, v5}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 339
+    .line 508
     const/high16 v3, 0x41600000    # 14.0f
 
     invoke-static {v0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
-    move-result v4
-
-    invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
     move-result v5
+
+    invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v4
 
     invoke-static {v0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v8
 
-    const/high16 v9, 0x40c00000    # 6.0f
-
-    invoke-static {v0, v9}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+    invoke-static {v0, v10}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v3
 
-    invoke-virtual {v2, v4, v5, v8, v3}, Landroid/widget/TextView;->setPadding(IIII)V
+    invoke-virtual {v2, v5, v4, v8, v3}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 340
+    .line 509
     const/16 v3, 0x8
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setVisibility(I)V
 
-    .line 343
+    .line 512
     sget-object v3, Lcom/tsuki/mai/tools/LuminarTools;->ENGINE_OPTS:[Ljava/lang/String;
 
-    .line 344
+    .line 513
     move-object v4, v2
 
     const-string v2, "engine"
@@ -2488,42 +2492,44 @@
 
     const/4 v5, 0x0
 
-    const/high16 v19, 0x41600000    # 14.0f
+    const v9, -0x855d09
+
+    const/high16 v10, 0x41200000    # 10.0f
 
     invoke-static/range {v0 .. v5}, Lcom/tsuki/mai/tools/LuminarTools;->dropdown(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;[Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 343
+    .line 512
     const-string v3, "GPU Interpolation Engine"
 
     invoke-static {v0, v6, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 346
+    .line 515
     sget-object v3, Lcom/tsuki/mai/tools/LuminarTools;->TIME_MODE_OPTS:[Ljava/lang/String;
 
-    .line 347
+    .line 516
     const-string v2, "time_mode"
 
     invoke-static/range {v0 .. v5}, Lcom/tsuki/mai/tools/LuminarTools;->dropdown(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;[Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 346
+    .line 515
     const-string v3, "Time Control Mode"
 
     invoke-static {v0, v6, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 349
+    .line 518
     const/16 v18, 0x0
 
     aget v3, v17, v18
 
-    new-instance v2, Lcom/tsuki/mai/tools/LuminarTools$4;
+    new-instance v2, Lcom/tsuki/mai/tools/LuminarTools$10;
 
-    invoke-direct {v2, v8, v0}, Lcom/tsuki/mai/tools/LuminarTools$4;-><init>(Landroid/widget/TextView;Landroid/app/Activity;)V
+    invoke-direct {v2, v8, v0}, Lcom/tsuki/mai/tools/LuminarTools$10;-><init>(Landroid/widget/TextView;Landroid/app/Activity;)V
 
-    .line 350
+    .line 519
     move-object v4, v8
 
     move-object v8, v2
@@ -2540,31 +2546,29 @@
 
     const/high16 v5, 0x3f800000    # 1.0f
 
-    move-object/from16 v20, v6
+    move-object/from16 v19, v6
 
     const/high16 v6, 0x447a0000    # 1000.0f
 
-    move-object/from16 v21, v17
+    move-object/from16 v20, v17
 
-    move-object/from16 v9, v20
-
-    const/high16 v10, 0x41400000    # 12.0f
+    move-object/from16 v9, v19
 
     invoke-static/range {v0 .. v8}, Lcom/tsuki/mai/tools/LuminarTools;->numeric(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;FIFFLandroid/widget/TextView;Lcom/tsuki/mai/tools/LuminarTools$NumApply;)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 349
+    .line 518
     const-string v3, "Speed % (Stretch Mode)"
 
     invoke-static {v0, v9, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 358
+    .line 527
     const/16 v18, 0x0
 
     aget v3, v11, v18
 
-    .line 359
+    .line 528
     const-string v2, "manual_frame"
 
     const/4 v4, 0x2
@@ -2579,125 +2583,131 @@
 
     move-result-object v2
 
-    .line 358
+    .line 527
     const-string v3, "Manual Source Frame"
 
     invoke-static {v0, v9, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 361
+    .line 530
     const/16 v18, 0x0
 
     aget v3, v12, v18
 
-    new-instance v8, Lcom/tsuki/mai/tools/LuminarTools$5;
+    new-instance v8, Lcom/tsuki/mai/tools/LuminarTools$11;
 
-    invoke-direct {v8, v7, v0}, Lcom/tsuki/mai/tools/LuminarTools$5;-><init>(Landroid/widget/TextView;Landroid/app/Activity;)V
+    invoke-direct {v8, v7, v0}, Lcom/tsuki/mai/tools/LuminarTools$11;-><init>(Landroid/widget/TextView;Landroid/app/Activity;)V
 
-    .line 362
+    .line 531
     const-string v2, "motion_blur"
 
     invoke-static/range {v0 .. v8}, Lcom/tsuki/mai/tools/LuminarTools;->numeric(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;FIFFLandroid/widget/TextView;Lcom/tsuki/mai/tools/LuminarTools$NumApply;)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 361
+    .line 530
     const-string v3, "Motion Blur (RSMB)"
 
     invoke-static {v0, v9, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 371
+    .line 540
     invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->column(Landroid/content/Context;)Landroid/widget/LinearLayout;
 
     move-result-object v11
 
-    .line 372
+    .line 541
     invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->row(Landroid/content/Context;)Landroid/widget/LinearLayout;
 
     move-result-object v12
 
-    .line 373
+    .line 542
     invoke-static {v0, v10}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v2
 
-    const/high16 v3, 0x41300000    # 11.0f
+    const/high16 v6, 0x41100000    # 9.0f
 
-    invoke-static {v0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
-    move-result v4
-
-    const/high16 v5, 0x41600000    # 14.0f
-
-    invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
-    move-result v6
-
-    invoke-static {v0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
-    move-result v5
-
-    invoke-virtual {v12, v2, v4, v6, v5}, Landroid/widget/LinearLayout;->setPadding(IIII)V
-
-    .line 374
-    const-string v2, "\u25be"
-
-    const/4 v4, 0x1
-
-    const v5, -0x797267
-
-    invoke-static {v0, v2, v3, v5, v4}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
-
-    move-result-object v6
-
-    .line 375
-    new-instance v2, Landroid/widget/LinearLayout$LayoutParams;
-
-    const/4 v8, -0x2
-
-    invoke-direct {v2, v8, v8}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
-
-    .line 376
-    const/high16 v3, 0x40e00000    # 7.0f
-
-    invoke-static {v0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+    invoke-static {v0, v6}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v3
 
-    iput v3, v2, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+    const/high16 v8, 0x41400000    # 12.0f
 
-    .line 377
-    invoke-virtual {v12, v6, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-static {v0, v8}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
-    .line 378
-    const-string v2, "Freeze Frame & Cuts"
+    move-result v4
 
-    const/high16 v3, 0x41580000    # 13.5f
+    invoke-static {v0, v6}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
-    const/4 v4, 0x1
+    move-result v5
 
-    const v5, -0x221e18
+    invoke-virtual {v12, v2, v3, v4, v5}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    invoke-static {v0, v2, v3, v5, v4}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+    .line 543
+    const-string v2, "\u25be"
+
+    const/4 v3, 0x1
+
+    const v4, -0x807768
+
+    invoke-static {v0, v2, v10, v4, v3}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v2
 
+    .line 544
     new-instance v3, Landroid/widget/LinearLayout$LayoutParams;
 
-    const/4 v4, 0x0
+    const/4 v4, -0x2
 
-    const/high16 v5, 0x3f800000    # 1.0f
+    invoke-direct {v3, v4, v4}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    invoke-direct {v3, v4, v8, v5}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+    .line 545
+    const/high16 v5, 0x40e00000    # 7.0f
 
+    invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v5
+
+    iput v5, v3, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    .line 546
     invoke-virtual {v12, v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 380
+    .line 547
+    const-string v3, "Freeze Frame & Cuts"
+
+    const/4 v5, 0x1
+
+    const v6, -0x13100c
+
+    const/high16 v8, 0x41480000    # 12.5f
+
+    invoke-static {v0, v3, v8, v6, v5}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+
+    move-result-object v3
+
+    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v6, 0x0
+
+    const/high16 v8, 0x3f800000    # 1.0f
+
+    invoke-direct {v5, v6, v4, v8}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+
+    invoke-virtual {v12, v3, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 549
     sget-object v3, Lcom/tsuki/mai/tools/LuminarTools;->DETECT_OPTS:[Ljava/lang/String;
 
-    .line 381
+    .line 550
+    move-object v4, v2
+
     const-string v2, "ff_detect"
 
+    move-object v5, v4
+
     const/4 v4, 0x0
+
+    move-object v6, v5
 
     const/4 v5, 0x0
 
@@ -2705,48 +2715,50 @@
 
     move-result-object v2
 
-    .line 380
+    .line 549
     const-string v3, "Freeze-Frame Detection"
 
     invoke-static {v0, v11, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 383
+    .line 552
     const/16 v18, 0x0
 
     aget v3, v14, v18
 
-    .line 384
+    .line 553
     const-string v2, "ff_sens"
 
     const/4 v4, 0x2
 
     const/4 v5, 0x0
 
-    move-object v14, v6
+    move-object v8, v6
 
     const/high16 v6, 0x3f800000    # 1.0f
 
-    move/from16 v22, v8
+    move-object v14, v8
 
     const/4 v8, 0x0
+
+    const/high16 v10, 0x41400000    # 12.0f
 
     invoke-static/range {v0 .. v8}, Lcom/tsuki/mai/tools/LuminarTools;->numeric(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;FIFFLandroid/widget/TextView;Lcom/tsuki/mai/tools/LuminarTools$NumApply;)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 383
+    .line 552
     const-string v3, "Detection Sensitivity"
 
     invoke-static {v0, v11, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 386
+    .line 555
     const/16 v18, 0x0
 
     aget v2, v16, v18
 
     int-to-float v3, v2
 
-    .line 387
+    .line 556
     const-string v2, "ff_range"
 
     const/4 v4, 0x0
@@ -2757,49 +2769,49 @@
 
     move-result-object v2
 
-    .line 386
+    .line 555
     const-string v3, "Search Range (0=Auto)"
 
     invoke-static {v0, v11, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 389
+    .line 558
     nop
 
-    .line 390
+    .line 559
     const-string v2, "ff_rescue"
 
     const/4 v3, 0x0
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    invoke-static {v0, v1, v2, v4, v3}, Lcom/tsuki/mai/tools/LuminarTools;->checkbox(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;ZLjava/lang/Runnable;)Landroid/widget/TextView;
+    invoke-static {v0, v1, v2, v5, v3}, Lcom/tsuki/mai/tools/LuminarTools;->checkbox(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;ZLjava/lang/Runnable;)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 389
-    const-string v5, "Particle 1s Rescue"
+    .line 558
+    const-string v4, "Particle 1s Rescue"
 
-    invoke-static {v0, v11, v5, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {v0, v11, v4, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 392
+    .line 561
     nop
 
-    .line 393
+    .line 562
     const-string v2, "ff_guard"
 
-    invoke-static {v0, v1, v2, v4, v3}, Lcom/tsuki/mai/tools/LuminarTools;->checkbox(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;ZLjava/lang/Runnable;)Landroid/widget/TextView;
+    invoke-static {v0, v1, v2, v5, v3}, Lcom/tsuki/mai/tools/LuminarTools;->checkbox(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;ZLjava/lang/Runnable;)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 392
+    .line 561
     const-string v3, "Auto Scene-Cut Guard"
 
     invoke-static {v0, v11, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 395
-    aget v3, v15, v4
+    .line 564
+    aget v3, v15, v5
 
-    .line 396
+    .line 565
     const-string v2, "ff_thresh"
 
     const/4 v4, 0x1
@@ -2812,15 +2824,15 @@
 
     move-result-object v2
 
-    .line 395
+    .line 564
     const-string v3, "Scene-Cut Threshold"
 
     invoke-static {v0, v11, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 398
+    .line 567
     sget-object v3, Lcom/tsuki/mai/tools/LuminarTools;->ACTION_OPTS:[Ljava/lang/String;
 
-    .line 399
+    .line 568
     const-string v2, "ff_action"
 
     const/4 v4, 0x0
@@ -2831,54 +2843,54 @@
 
     move-result-object v2
 
-    .line 398
+    .line 567
     const-string v3, "On Scene Cut Action"
 
     invoke-static {v0, v11, v3, v2}, Lcom/tsuki/mai/tools/LuminarTools;->addRow(Landroid/app/Activity;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/view/View;)V
 
-    .line 401
+    .line 570
     const-string v2, "Detect Freeze Frames & Scene Cuts on Selected Layer"
 
-    const v3, -0x905701
+    const v3, -0x855d09
 
-    const/4 v4, 0x1
+    const/high16 v4, 0x41380000    # 11.5f
 
-    const/high16 v5, 0x41380000    # 11.5f
+    const/4 v8, 0x1
 
-    invoke-static {v0, v2, v5, v3, v4}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+    invoke-static {v0, v2, v4, v3, v8}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 402
+    .line 571
     const/16 v3, 0x11
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setGravity(I)V
 
-    .line 403
+    .line 572
     invoke-static {v0, v10}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v3
 
-    const/high16 v4, 0x41100000    # 9.0f
+    const/high16 v6, 0x41100000    # 9.0f
 
-    invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
-    move-result v5
-
-    invoke-static {v0, v10}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
-
-    move-result v6
-
-    invoke-static {v0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+    invoke-static {v0, v6}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v4
 
-    invoke-virtual {v2, v3, v5, v6, v4}, Landroid/widget/TextView;->setPadding(IIII)V
+    invoke-static {v0, v10}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
-    .line 404
-    const v3, -0xe4dfd8
+    move-result v5
 
-    const v4, -0xd3cbbe
+    invoke-static {v0, v6}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v6
+
+    invoke-virtual {v2, v3, v4, v5, v6}, Landroid/widget/TextView;->setPadding(IIII)V
+
+    .line 573
+    const v3, -0xe9e4dd
+
+    const v4, -0xd6cec2
 
     const/high16 v5, 0x40c00000    # 6.0f
 
@@ -2888,16 +2900,16 @@
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 405
+    .line 574
     new-instance v3, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v4, -0x1
 
-    const/4 v8, -0x2
+    const/4 v5, -0x2
 
-    invoke-direct {v3, v4, v8}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+    invoke-direct {v3, v4, v5}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 406
+    .line 575
     const/high16 v5, 0x41600000    # 14.0f
 
     invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
@@ -2906,14 +2918,14 @@
 
     iput v6, v3, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    .line 407
+    .line 576
     invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
 
     move-result v5
 
     iput v5, v3, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    .line 408
+    .line 577
     const/high16 v5, 0x41200000    # 10.0f
 
     invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
@@ -2922,7 +2934,7 @@
 
     iput v5, v3, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    .line 409
+    .line 578
     const/high16 v5, 0x40c00000    # 6.0f
 
     invoke-static {v0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
@@ -2931,97 +2943,332 @@
 
     iput v5, v3, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
 
-    .line 410
-    new-instance v5, Lcom/tsuki/mai/tools/LuminarTools$6;
+    .line 579
+    new-instance v5, Lcom/tsuki/mai/tools/LuminarTools$12;
 
-    invoke-direct {v5, v7, v0, v1}, Lcom/tsuki/mai/tools/LuminarTools$6;-><init>(Landroid/widget/TextView;Landroid/app/Activity;Landroid/content/SharedPreferences;)V
+    invoke-direct {v5, v7, v0, v1}, Lcom/tsuki/mai/tools/LuminarTools$12;-><init>(Landroid/widget/TextView;Landroid/app/Activity;Landroid/content/SharedPreferences;)V
 
     invoke-virtual {v2, v5}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 418
+    .line 587
     invoke-virtual {v11, v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 420
-    new-instance v1, Lcom/tsuki/mai/tools/LuminarTools$7;
+    .line 589
+    new-instance v1, Lcom/tsuki/mai/tools/LuminarTools$13;
 
-    invoke-direct {v1, v11, v14}, Lcom/tsuki/mai/tools/LuminarTools$7;-><init>(Landroid/widget/LinearLayout;Landroid/widget/TextView;)V
+    invoke-direct {v1, v11, v14}, Lcom/tsuki/mai/tools/LuminarTools$13;-><init>(Landroid/widget/LinearLayout;Landroid/widget/TextView;)V
 
     invoke-virtual {v12, v1}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 427
+    .line 596
     invoke-virtual {v9, v12}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 428
+    .line 597
     invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->hairline(Landroid/content/Context;)Landroid/view/View;
 
     move-result-object v1
 
     invoke-virtual {v9, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 429
+    .line 598
     invoke-virtual {v9, v11}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 431
+    .line 600
     new-instance v1, Landroid/widget/LinearLayout$LayoutParams;
 
-    invoke-direct {v1, v4, v8}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+    const/4 v5, -0x2
+
+    invoke-direct {v1, v4, v5}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
     invoke-virtual {v9, v7, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 433
+    .line 602
     new-instance v1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-direct {v1, v4, v8}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+    invoke-direct {v1, v4, v5}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
     invoke-virtual {v13, v9, v1}, Landroid/widget/ScrollView;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 434
+    .line 603
     new-instance v1, Landroid/widget/LinearLayout$LayoutParams;
 
-    const/4 v2, 0x0
+    const/4 v5, 0x0
 
-    const/high16 v5, 0x3f800000    # 1.0f
+    const/high16 v8, 0x3f800000    # 1.0f
 
-    invoke-direct {v1, v4, v2, v5}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+    invoke-direct {v1, v4, v5, v8}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
 
-    move-object/from16 v2, v21
+    move-object/from16 v2, v20
 
     invoke-virtual {v2, v13, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 435
+    .line 604
     invoke-static {v0, v2}, Lcom/tsuki/mai/tools/LuminarTools;->showFullScreen(Landroid/app/Activity;Landroid/view/View;)V
 
-    .line 436
+    .line 605
+    return-void
+.end method
+
+.method public static showToolsList(Landroid/app/Activity;)V
+    .registers 14
+
+    .line 216
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->column(Landroid/content/Context;)Landroid/widget/LinearLayout;
+
+    move-result-object v0
+
+    .line 217
+    const v1, -0xf1efec
+
+    invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->setBackgroundColor(I)V
+
+    .line 219
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->row(Landroid/content/Context;)Landroid/widget/LinearLayout;
+
+    move-result-object v1
+
+    .line 220
+    const/high16 v2, 0x41600000    # 14.0f
+
+    invoke-static {p0, v2}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v2
+
+    const/high16 v3, 0x41400000    # 12.0f
+
+    invoke-static {p0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v4
+
+    const/high16 v5, 0x41000000    # 8.0f
+
+    invoke-static {p0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v6
+
+    const/high16 v7, 0x41200000    # 10.0f
+
+    invoke-static {p0, v7}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v8
+
+    invoke-virtual {v1, v2, v4, v6, v8}, Landroid/widget/LinearLayout;->setPadding(IIII)V
+
+    .line 221
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->column(Landroid/content/Context;)Landroid/widget/LinearLayout;
+
+    move-result-object v2
+
+    .line 222
+    const-string v4, "Tools"
+
+    const/high16 v6, 0x41980000    # 19.0f
+
+    const v8, -0x13100c
+
+    const/4 v9, 0x1
+
+    invoke-static {p0, v4, v6, v8, v9}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+
+    move-result-object v4
+
+    invoke-virtual {v2, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 223
+    const-string v4, "Editor tools"
+
+    const/high16 v6, 0x41300000    # 11.0f
+
+    const v8, -0x807768
+
+    const/4 v10, 0x0
+
+    invoke-static {p0, v4, v6, v8, v10}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+
+    move-result-object v4
+
+    invoke-virtual {v2, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 224
+    new-instance v4, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v6, -0x2
+
+    const/high16 v11, 0x3f800000    # 1.0f
+
+    invoke-direct {v4, v10, v6, v11}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+
+    invoke-virtual {v1, v2, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 225
+    const-string v2, "\u2715"
+
+    const/high16 v4, 0x41500000    # 13.0f
+
+    invoke-static {p0, v2, v4, v8, v9}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+
+    move-result-object v2
+
+    .line 226
+    const/16 v4, 0x11
+
+    invoke-virtual {v2, v4}, Landroid/widget/TextView;->setGravity(I)V
+
+    .line 227
+    invoke-static {p0, v7}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v4
+
+    invoke-static {p0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v8
+
+    invoke-static {p0, v7}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v12
+
+    invoke-static {p0, v5}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v5
+
+    invoke-virtual {v2, v4, v8, v12, v5}, Landroid/widget/TextView;->setPadding(IIII)V
+
+    .line 228
+    new-instance v4, Lcom/tsuki/mai/tools/LuminarTools$2;
+
+    invoke-direct {v4}, Lcom/tsuki/mai/tools/LuminarTools$2;-><init>()V
+
+    invoke-virtual {v2, v4}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 233
+    invoke-virtual {v1, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 234
+    invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 235
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->hairline(Landroid/content/Context;)Landroid/view/View;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 237
+    new-instance v1, Landroid/widget/ScrollView;
+
+    invoke-direct {v1, p0}, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
+
+    .line 238
+    invoke-virtual {v1, v9}, Landroid/widget/ScrollView;->setFillViewport(Z)V
+
+    .line 239
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->column(Landroid/content/Context;)Landroid/widget/LinearLayout;
+
+    move-result-object v2
+
+    .line 240
+    invoke-static {p0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v4
+
+    invoke-static {p0, v7}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v5
+
+    invoke-static {p0, v3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v3
+
+    const/high16 v7, 0x41c00000    # 24.0f
+
+    invoke-static {p0, v7}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v7
+
+    invoke-virtual {v2, v4, v5, v3, v7}, Landroid/widget/LinearLayout;->setPadding(IIII)V
+
+    .line 243
+    new-instance v3, Lcom/tsuki/mai/tools/LuminarTools$3;
+
+    invoke-direct {v3, p0}, Lcom/tsuki/mai/tools/LuminarTools$3;-><init>(Landroid/app/Activity;)V
+
+    const-string v4, "Luminar Speed"
+
+    const-string v5, "Frame interpolation \u00b7 motion blur \u00b7 cadence"
+
+    invoke-static {p0, v9, v4, v5, v3}, Lcom/tsuki/mai/tools/LuminarTools;->toolRow(Landroid/app/Activity;ILjava/lang/String;Ljava/lang/String;Landroid/view/View$OnClickListener;)Landroid/view/View;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 248
+    new-instance v3, Lcom/tsuki/mai/tools/LuminarTools$4;
+
+    invoke-direct {v3, p0}, Lcom/tsuki/mai/tools/LuminarTools$4;-><init>(Landroid/app/Activity;)V
+
+    const/4 v4, 0x2
+
+    const-string v5, "Newton"
+
+    const-string v7, "2D rigid-body physics \u00b7 joints \u00b7 undo/redo"
+
+    invoke-static {p0, v4, v5, v7, v3}, Lcom/tsuki/mai/tools/LuminarTools;->toolRow(Landroid/app/Activity;ILjava/lang/String;Ljava/lang/String;Landroid/view/View$OnClickListener;)Landroid/view/View;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 254
+    new-instance v3, Landroid/widget/FrameLayout$LayoutParams;
+
+    const/4 v4, -0x1
+
+    invoke-direct {v3, v4, v6}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    invoke-virtual {v1, v2, v3}, Landroid/widget/ScrollView;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 255
+    new-instance v2, Landroid/widget/LinearLayout$LayoutParams;
+
+    invoke-direct {v2, v4, v10, v11}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+
+    invoke-virtual {v0, v1, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 256
+    invoke-static {p0, v0}, Lcom/tsuki/mai/tools/LuminarTools;->showFullScreen(Landroid/app/Activity;Landroid/view/View;)V
+
+    .line 257
     return-void
 .end method
 
 .method private static text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
     .registers 6
 
-    .line 229
+    .line 294
     new-instance v0, Landroid/widget/TextView;
 
     invoke-direct {v0, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 230
+    .line 295
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 231
+    .line 296
     const/4 p0, 0x2
 
     invoke-virtual {v0, p0, p2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 232
+    .line 297
     invoke-virtual {v0, p3}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 233
+    .line 298
     if-eqz p4, :cond_16
 
     sget-object p0, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {v0, p0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 234
+    .line 299
     :cond_16
     return-object v0
 .end method
@@ -3029,22 +3276,22 @@
 .method private static toRgb(Landroid/graphics/Bitmap;)[I
     .registers 10
 
-    .line 586
+    .line 651
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v3
 
-    .line 587
+    .line 652
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v7
 
-    .line 588
+    .line 653
     mul-int v8, v3, v7
 
     new-array v1, v8, [I
 
-    .line 589
+    .line 654
     const/4 v4, 0x0
 
     const/4 v5, 0x0
@@ -3057,21 +3304,21 @@
 
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
-    .line 590
+    .line 655
     mul-int/lit8 p0, v8, 0x3
 
     new-array p0, p0, [I
 
-    .line 591
+    .line 656
     const/4 v0, 0x0
 
     :goto_19
     if-ge v0, v8, :cond_36
 
-    .line 592
+    .line 657
     aget v2, v1, v0
 
-    .line 593
+    .line 658
     mul-int/lit8 v3, v0, 0x3
 
     shr-int/lit8 v4, v2, 0x10
@@ -3080,7 +3327,7 @@
 
     aput v4, p0, v3
 
-    .line 594
+    .line 659
     add-int/lit8 v4, v3, 0x1
 
     shr-int/lit8 v5, v2, 0x8
@@ -3089,19 +3336,19 @@
 
     aput v5, p0, v4
 
-    .line 595
+    .line 660
     add-int/lit8 v3, v3, 0x2
 
     and-int/lit16 v2, v2, 0xff
 
     aput v2, p0, v3
 
-    .line 591
+    .line 656
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_19
 
-    .line 597
+    .line 662
     :cond_36
     return-object p0
 .end method
@@ -3109,7 +3356,7 @@
 .method private static toast(Landroid/content/Context;Ljava/lang/String;)V
     .registers 3
 
-    .line 259
+    .line 324
     const/4 v0, 0x0
 
     :try_start_1
@@ -3121,14 +3368,175 @@
     :try_end_8
     .catchall {:try_start_1 .. :try_end_8} :catchall_9
 
-    .line 261
+    .line 326
     goto :goto_a
 
-    .line 260
+    .line 325
     :catchall_9
     move-exception p0
 
-    .line 262
+    .line 327
     :goto_a
     return-void
+.end method
+
+.method private static toolRow(Landroid/app/Activity;ILjava/lang/String;Ljava/lang/String;Landroid/view/View$OnClickListener;)Landroid/view/View;
+    .registers 10
+
+    .line 260
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->row(Landroid/content/Context;)Landroid/widget/LinearLayout;
+
+    move-result-object v0
+
+    .line 261
+    const/high16 v1, 0x41200000    # 10.0f
+
+    invoke-static {p0, v1}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v1
+
+    const/high16 v2, 0x41100000    # 9.0f
+
+    invoke-static {p0, v2}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v3
+
+    const/high16 v4, 0x41000000    # 8.0f
+
+    invoke-static {p0, v4}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v4
+
+    invoke-static {p0, v2}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v2
+
+    invoke-virtual {v0, v1, v3, v4, v2}, Landroid/widget/LinearLayout;->setPadding(IIII)V
+
+    .line 262
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->setClickable(Z)V
+
+    .line 263
+    invoke-virtual {v0, p4}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 264
+    const/16 p4, 0x26
+
+    invoke-static {p0, p1, p4}, Lcom/tsuki/mai/tools/ToolIcons;->tile(Landroid/content/Context;II)Landroid/view/View;
+
+    move-result-object p1
+
+    .line 265
+    new-instance p4, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/high16 v2, 0x42180000    # 38.0f
+
+    invoke-static {p0, v2}, Lcom/tsuki/mai/tools/ToolIcons;->dp(Landroid/content/Context;F)I
+
+    move-result v3
+
+    invoke-static {p0, v2}, Lcom/tsuki/mai/tools/ToolIcons;->dp(Landroid/content/Context;F)I
+
+    move-result v2
+
+    invoke-direct {p4, v3, v2}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    .line 266
+    const/high16 v2, 0x41400000    # 12.0f
+
+    invoke-static {p0, v2}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result v2
+
+    iput v2, p4, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    .line 267
+    invoke-virtual {v0, p1, p4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 268
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->column(Landroid/content/Context;)Landroid/widget/LinearLayout;
+
+    move-result-object p1
+
+    .line 269
+    const/high16 p4, 0x41680000    # 14.5f
+
+    const v2, -0x13100c
+
+    invoke-static {p0, p2, p4, v2, v1}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 270
+    const/high16 p2, 0x41300000    # 11.0f
+
+    const p4, -0x807768
+
+    const/4 v2, 0x0
+
+    invoke-static {p0, p3, p2, p4, v2}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 271
+    new-instance p2, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 p3, -0x2
+
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    invoke-direct {p2, v2, p3, v3}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+
+    invoke-virtual {v0, p1, p2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 272
+    const-string p1, "\u203a"
+
+    const/high16 p2, 0x41900000    # 18.0f
+
+    invoke-static {p0, p1, p2, p4, v1}, Lcom/tsuki/mai/tools/LuminarTools;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+
+    move-result-object p1
+
+    .line 273
+    const/high16 p2, 0x40c00000    # 6.0f
+
+    invoke-static {p0, p2}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result p2
+
+    const/high16 p3, 0x40800000    # 4.0f
+
+    invoke-static {p0, p3}, Lcom/tsuki/mai/tools/LuminarTools;->dp(Landroid/content/Context;F)I
+
+    move-result p3
+
+    invoke-virtual {p1, p2, v2, p3, v2}, Landroid/widget/TextView;->setPadding(IIII)V
+
+    .line 274
+    invoke-virtual {v0, p1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 275
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->column(Landroid/content/Context;)Landroid/widget/LinearLayout;
+
+    move-result-object p1
+
+    .line 276
+    invoke-virtual {p1, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 277
+    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->hairline(Landroid/content/Context;)Landroid/view/View;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
+    .line 278
+    return-object p1
 .end method

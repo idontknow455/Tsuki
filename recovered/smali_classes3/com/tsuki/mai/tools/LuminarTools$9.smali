@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/tsuki/mai/tools/LuminarTools;->checkbox(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;ZLjava/lang/Runnable;)Landroid/widget/TextView;
+    value = Lcom/tsuki/mai/tools/LuminarTools;->showPanel(Landroid/app/Activity;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -17,38 +17,11 @@
 .end annotation
 
 
-# instance fields
-.field final synthetic val$after:Ljava/lang/Runnable;
-
-.field final synthetic val$cb:Landroid/widget/TextView;
-
-.field final synthetic val$cur:[Z
-
-.field final synthetic val$key:Ljava/lang/String;
-
-.field final synthetic val$prefs:Landroid/content/SharedPreferences;
-
-
 # direct methods
-.method constructor <init>([ZLandroid/content/SharedPreferences;Ljava/lang/String;Landroid/widget/TextView;Ljava/lang/Runnable;)V
-    .registers 6
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
+.method constructor <init>()V
+    .registers 1
 
     .line 493
-    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$cur:[Z
-
-    iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$prefs:Landroid/content/SharedPreferences;
-
-    iput-object p3, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$key:Ljava/lang/String;
-
-    iput-object p4, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$cb:Landroid/widget/TextView;
-
-    iput-object p5, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$after:Ljava/lang/Runnable;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -57,88 +30,24 @@
 
 # virtual methods
 .method public onClick(Landroid/view/View;)V
-    .registers 5
+    .registers 2
 
     .line 495
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$cur:[Z
+    # getter for: Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
+    invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->access$000()Landroid/app/Dialog;
 
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$cur:[Z
+    move-result-object p1
 
-    const/4 v1, 0x0
+    if-eqz p1, :cond_d
 
-    aget-boolean v0, v0, v1
+    # getter for: Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
+    invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->access$000()Landroid/app/Dialog;
 
-    xor-int/lit8 v0, v0, 0x1
+    move-result-object p1
 
-    aput-boolean v0, p1, v1
+    invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
 
     .line 496
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$prefs:Landroid/content/SharedPreferences;
-
-    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    move-result-object p1
-
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$key:Ljava/lang/String;
-
-    iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$cur:[Z
-
-    aget-boolean v2, v2, v1
-
-    invoke-interface {p1, v0, v2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
-
-    move-result-object p1
-
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    .line 497
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$cb:Landroid/widget/TextView;
-
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$cur:[Z
-
-    aget-boolean v0, v0, v1
-
-    if-eqz v0, :cond_29
-
-    const-string v0, "\u2611"
-
-    goto :goto_2b
-
-    :cond_29
-    const-string v0, "\u2610"
-
-    :goto_2b
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 498
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$cb:Landroid/widget/TextView;
-
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$cur:[Z
-
-    aget-boolean v0, v0, v1
-
-    if-eqz v0, :cond_3a
-
-    const v0, -0x905701
-
-    goto :goto_3d
-
-    :cond_3a
-    const v0, -0x797267
-
-    :goto_3d
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTextColor(I)V
-
-    .line 499
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$after:Ljava/lang/Runnable;
-
-    if-eqz p1, :cond_49
-
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$9;->val$after:Ljava/lang/Runnable;
-
-    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
-
-    .line 500
-    :cond_49
+    :cond_d
     return-void
 .end method

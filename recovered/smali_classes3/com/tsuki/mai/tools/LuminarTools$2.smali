@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/tsuki/mai/tools/LuminarTools;->showPanel(Landroid/app/Activity;)V
+    value = Lcom/tsuki/mai/tools/LuminarTools;->showToolsList(Landroid/app/Activity;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -17,26 +17,11 @@
 .end annotation
 
 
-# instance fields
-.field final synthetic val$a:Landroid/app/Activity;
-
-.field final synthetic val$prefs:Landroid/content/SharedPreferences;
-
-
 # direct methods
-.method constructor <init>(Landroid/content/SharedPreferences;Landroid/app/Activity;)V
-    .registers 3
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
+.method constructor <init>()V
+    .registers 1
 
-    .line 314
-    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$2;->val$prefs:Landroid/content/SharedPreferences;
-
-    iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$2;->val$a:Landroid/app/Activity;
-
+    .line 228
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -47,25 +32,22 @@
 .method public onClick(Landroid/view/View;)V
     .registers 2
 
-    .line 316
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$2;->val$prefs:Landroid/content/SharedPreferences;
-
-    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    move-result-object p1
-
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+    .line 230
+    # getter for: Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
+    invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->access$000()Landroid/app/Dialog;
 
     move-result-object p1
 
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+    if-eqz p1, :cond_d
 
-    .line 317
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$2;->val$a:Landroid/app/Activity;
+    # getter for: Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
+    invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->access$000()Landroid/app/Dialog;
 
-    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->showPanel(Landroid/app/Activity;)V
-    invoke-static {p1}, Lcom/tsuki/mai/tools/LuminarTools;->access$000(Landroid/app/Activity;)V
+    move-result-object p1
 
-    .line 318
+    invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
+
+    .line 231
+    :cond_d
     return-void
 .end method

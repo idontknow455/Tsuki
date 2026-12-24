@@ -3,12 +3,12 @@
 .source "LuminarTools.java"
 
 # interfaces
-.implements Lcom/tsuki/mai/tools/LuminarTools$NumApply;
+.implements Landroid/view/View$OnClickListener;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/tsuki/mai/tools/LuminarTools;->showPanel(Landroid/app/Activity;)V
+    value = Lcom/tsuki/mai/tools/LuminarTools;->dropdown(Landroid/app/Activity;Landroid/content/SharedPreferences;Ljava/lang/String;[Ljava/lang/String;ILjava/lang/Runnable;)Landroid/widget/TextView;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,22 +20,42 @@
 # instance fields
 .field final synthetic val$a:Landroid/app/Activity;
 
-.field final synthetic val$status:Landroid/widget/TextView;
+.field final synthetic val$after:Ljava/lang/Runnable;
+
+.field final synthetic val$cur:[I
+
+.field final synthetic val$key:Ljava/lang/String;
+
+.field final synthetic val$opts:[Ljava/lang/String;
+
+.field final synthetic val$prefs:Landroid/content/SharedPreferences;
+
+.field final synthetic val$tv:Landroid/widget/TextView;
 
 
 # direct methods
-.method constructor <init>(Landroid/widget/TextView;Landroid/app/Activity;)V
-    .registers 3
+.method constructor <init>(Landroid/app/Activity;Ljava/lang/String;[Ljava/lang/String;[ILandroid/content/SharedPreferences;Landroid/widget/TextView;Ljava/lang/Runnable;)V
+    .registers 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()V"
         }
     .end annotation
 
-    .line 362
-    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$status:Landroid/widget/TextView;
+    .line 364
+    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$a:Landroid/app/Activity;
 
-    iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$a:Landroid/app/Activity;
+    iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$key:Ljava/lang/String;
+
+    iput-object p3, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$opts:[Ljava/lang/String;
+
+    iput-object p4, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$cur:[I
+
+    iput-object p5, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$prefs:Landroid/content/SharedPreferences;
+
+    iput-object p6, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$tv:Landroid/widget/TextView;
+
+    iput-object p7, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$after:Ljava/lang/Runnable;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -44,35 +64,48 @@
 
 
 # virtual methods
-.method public onValue(F)V
-    .registers 4
+.method public onClick(Landroid/view/View;)V
+    .registers 5
 
-    .line 364
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$status:Landroid/widget/TextView;
+    .line 366
+    new-instance p1, Landroid/app/AlertDialog$Builder;
 
-    iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$a:Landroid/app/Activity;
+    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$a:Landroid/app/Activity;
 
-    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->applyMotionBlur(Landroid/app/Activity;F)Ljava/lang/String;
-    invoke-static {v1, p1}, Lcom/tsuki/mai/tools/LuminarTools;->access$300(Landroid/app/Activity;F)Ljava/lang/String;
+    invoke-direct {p1, v0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
+
+    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$key:Ljava/lang/String;
+
+    .line 367
+    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->keyToTitle(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->access$200(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$opts:[Ljava/lang/String;
 
-    .line 365
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$status:Landroid/widget/TextView;
+    iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$cur:[I
 
-    const v0, -0x905701
+    const/4 v2, 0x0
 
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTextColor(I)V
+    aget v1, v1, v2
 
-    .line 366
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$5;->val$status:Landroid/widget/TextView;
+    new-instance v2, Lcom/tsuki/mai/tools/LuminarTools$5$1;
 
-    const/4 v0, 0x0
+    invoke-direct {v2, p0}, Lcom/tsuki/mai/tools/LuminarTools$5$1;-><init>(Lcom/tsuki/mai/tools/LuminarTools$5;)V
 
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setVisibility(I)V
+    .line 368
+    invoke-virtual {p1, v0, v1, v2}, Landroid/app/AlertDialog$Builder;->setSingleChoiceItems([Ljava/lang/CharSequence;ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
-    .line 367
+    move-result-object p1
+
+    .line 377
+    invoke-virtual {p1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
+
+    .line 378
     return-void
 .end method
