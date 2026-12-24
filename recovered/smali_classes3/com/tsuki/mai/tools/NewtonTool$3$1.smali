@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 246
+    .line 251
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$3$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$3;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$3$1;->val$et:Landroid/widget/EditText;
@@ -58,7 +58,7 @@
 .method public onClick(Landroid/content/DialogInterface;I)V
     .registers 4
 
-    .line 250
+    .line 255
     :try_start_0
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$3$1;->val$et:Landroid/widget/EditText;
 
@@ -80,10 +80,10 @@
     :try_end_12
     .catchall {:try_start_0 .. :try_end_12} :catchall_70
 
-    .line 253
+    .line 258
     nop
 
-    .line 254
+    .line 259
     iget-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$3$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$3;
 
     iget p2, p2, Lcom/tsuki/mai/tools/NewtonTool$3;->val$min:F
@@ -96,7 +96,7 @@
 
     iget p1, p1, Lcom/tsuki/mai/tools/NewtonTool$3;->val$min:F
 
-    .line 255
+    .line 260
     :cond_1f
     iget-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$3$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$3;
 
@@ -110,7 +110,7 @@
 
     iget p1, p1, Lcom/tsuki/mai/tools/NewtonTool$3;->val$max:F
 
-    .line 256
+    .line 261
     :cond_2b
     iget-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$3$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$3;
 
@@ -120,7 +120,7 @@
 
     aput p1, p2, v0
 
-    .line 257
+    .line 262
     iget-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$3$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$3;
 
     iget-object p2, p2, Lcom/tsuki/mai/tools/NewtonTool$3;->val$prefs:Landroid/content/SharedPreferences;
@@ -139,7 +139,7 @@
 
     invoke-interface {p2}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 258
+    .line 263
     iget-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$3$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$3;
 
     iget-object p2, p2, Lcom/tsuki/mai/tools/NewtonTool$3;->val$tv:Landroid/widget/TextView;
@@ -155,7 +155,7 @@
 
     invoke-virtual {p2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 259
+    .line 264
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -174,7 +174,7 @@
 
     if-eqz p1, :cond_6f
 
-    .line 260
+    .line 265
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$3$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$3;
 
     iget-object p1, p1, Lcom/tsuki/mai/tools/NewtonTool$3;->val$a:Landroid/app/Activity;
@@ -187,14 +187,14 @@
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->applyWorldPrefs(Landroid/app/Activity;Lcom/tsuki/mai/tools/PhysicsEngine;)V
     invoke-static {p1, p2}, Lcom/tsuki/mai/tools/NewtonTool;->access$200(Landroid/app/Activity;Lcom/tsuki/mai/tools/PhysicsEngine;)V
 
-    .line 262
+    .line 267
     :cond_6f
     return-void
 
-    .line 251
+    .line 256
     :catchall_70
     move-exception p1
 
-    .line 252
+    .line 257
     return-void
 .end method

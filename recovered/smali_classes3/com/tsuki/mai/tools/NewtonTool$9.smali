@@ -34,7 +34,7 @@
         }
     .end annotation
 
-    .line 364
+    .line 369
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$a:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$status:Landroid/widget/TextView;
@@ -51,7 +51,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 14
 
-    .line 366
+    .line 371
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$a:Landroid/app/Activity;
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$status:Landroid/widget/TextView;
@@ -59,7 +59,7 @@
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->ensureEngine(Landroid/app/Activity;Landroid/widget/TextView;)V
     invoke-static {p1, v0}, Lcom/tsuki/mai/tools/NewtonTool;->access$500(Landroid/app/Activity;Landroid/widget/TextView;)V
 
-    .line 367
+    .line 372
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -80,7 +80,7 @@
 
     goto/16 :goto_ab
 
-    .line 368
+    .line 373
     :cond_19
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
@@ -91,29 +91,29 @@
 
     move-result p1
 
-    .line 369
+    .line 374
     const/4 v0, 0x2
 
     if-ge p1, v0, :cond_34
 
-    .line 370
+    .line 375
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$status:Landroid/widget/TextView;
 
     const-string v0, "Need at least 2 bodies for a joint"
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 371
+    .line 376
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$status:Landroid/widget/TextView;
 
     const v0, -0x807768
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 372
+    .line 377
     return-void
 
-    .line 374
+    .line 379
     :cond_34
     iget-object v1, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$prefs:Landroid/content/SharedPreferences;
 
@@ -125,7 +125,7 @@
 
     move-result v1
 
-    .line 375
+    .line 380
     iget-object v2, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$prefs:Landroid/content/SharedPreferences;
 
     const-string v4, "damping"
@@ -134,7 +134,7 @@
 
     move-result v2
 
-    .line 376
+    .line 381
     iget-object v4, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$prefs:Landroid/content/SharedPreferences;
 
     const-string v5, "collide_connected"
@@ -145,7 +145,7 @@
 
     move-result v4
 
-    .line 377
+    .line 382
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -191,10 +191,10 @@
 
     move-result v2
 
-    .line 378
+    .line 383
     if-lez v2, :cond_94
 
-    .line 379
+    .line 384
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -213,7 +213,7 @@
 
     invoke-virtual {v5, v2, v3, v4}, Lcom/tsuki/mai/tools/PhysicsEngine;->setJointParam(ILjava/lang/String;[F)Z
 
-    .line 380
+    .line 385
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -227,7 +227,7 @@
 
     invoke-virtual {v3, v2, v1, v4}, Lcom/tsuki/mai/tools/PhysicsEngine;->setJointParam(ILjava/lang/String;[F)Z
 
-    .line 382
+    .line 387
     :cond_94
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
@@ -248,16 +248,16 @@
 
     invoke-virtual {v1, p1, v0}, Lcom/tsuki/mai/tools/PhysicsEngine;->dispatchCommand(Ljava/lang/String;[F)Z
 
-    .line 383
+    .line 388
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$9;->val$status:Landroid/widget/TextView;
 
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->refreshStatus(Landroid/widget/TextView;)V
     invoke-static {p1}, Lcom/tsuki/mai/tools/NewtonTool;->access$700(Landroid/widget/TextView;)V
 
-    .line 384
+    .line 389
     return-void
 
-    .line 367
+    .line 372
     :cond_ab
     :goto_ab
     return-void

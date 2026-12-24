@@ -33,7 +33,7 @@
         }
     .end annotation
 
-    .line 199
+    .line 204
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$1$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$1;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -46,7 +46,7 @@
 .method public onClick(Landroid/content/DialogInterface;I)V
     .registers 6
 
-    .line 201
+    .line 206
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$1$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$1;
 
     iget-object v0, v0, Lcom/tsuki/mai/tools/NewtonTool$1;->val$cur:[I
@@ -55,7 +55,7 @@
 
     aput p2, v0, v1
 
-    .line 202
+    .line 207
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$1$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$1;
 
     iget-object v0, v0, Lcom/tsuki/mai/tools/NewtonTool$1;->val$prefs:Landroid/content/SharedPreferences;
@@ -74,7 +74,7 @@
 
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 203
+    .line 208
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$1$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$1;
 
     iget-object v0, v0, Lcom/tsuki/mai/tools/NewtonTool$1;->val$tv:Landroid/widget/TextView;
@@ -105,10 +105,10 @@
 
     invoke-virtual {v0, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 204
+    .line 209
     invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
 
-    .line 205
+    .line 210
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$1$1;->this$0:Lcom/tsuki/mai/tools/NewtonTool$1;
 
     iget-object p1, p1, Lcom/tsuki/mai/tools/NewtonTool$1;->val$after:Ljava/lang/Runnable;
@@ -121,7 +121,7 @@
 
     invoke-interface {p1}, Ljava/lang/Runnable;->run()V
 
-    .line 206
+    .line 211
     :cond_4a
     return-void
 .end method

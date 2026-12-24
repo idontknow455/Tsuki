@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 476
+    .line 481
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$15;->val$a:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$15;->val$status:Landroid/widget/TextView;
@@ -47,7 +47,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 4
 
-    .line 478
+    .line 483
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$15;->val$a:Landroid/app/Activity;
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$15;->val$status:Landroid/widget/TextView;
@@ -55,7 +55,7 @@
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->ensureEngine(Landroid/app/Activity;Landroid/widget/TextView;)V
     invoke-static {p1, v0}, Lcom/tsuki/mai/tools/NewtonTool;->access$500(Landroid/app/Activity;Landroid/widget/TextView;)V
 
-    .line 479
+    .line 484
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -76,33 +76,33 @@
 
     goto :goto_40
 
-    .line 480
+    .line 485
     :cond_18
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/tsuki/mai/tools/PhysicsEngine;->redo()Z
+    invoke-virtual {p1}, Lcom/tsuki/mai/tools/PhysicsEngine;->undo()Z
 
     move-result p1
 
-    .line 481
+    .line 486
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$15;->val$status:Landroid/widget/TextView;
 
     if-eqz p1, :cond_27
 
-    const-string v1, "Redo"
+    const-string v1, "Undo"
 
     goto :goto_29
 
     :cond_27
-    const-string v1, "Nothing to redo"
+    const-string v1, "Nothing to undo"
 
     :goto_29
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 482
+    .line 487
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$15;->val$status:Landroid/widget/TextView;
 
     if-eqz p1, :cond_34
@@ -117,16 +117,16 @@
     :goto_37
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 483
+    .line 488
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$15;->val$status:Landroid/widget/TextView;
 
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->refreshStatus(Landroid/widget/TextView;)V
     invoke-static {p1}, Lcom/tsuki/mai/tools/NewtonTool;->access$700(Landroid/widget/TextView;)V
 
-    .line 484
+    .line 489
     return-void
 
-    .line 479
+    .line 484
     :cond_40
     :goto_40
     return-void

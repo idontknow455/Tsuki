@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 464
+    .line 455
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$a:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$status:Landroid/widget/TextView;
@@ -45,9 +45,9 @@
 
 # virtual methods
 .method public onClick(Landroid/view/View;)V
-    .registers 4
+    .registers 7
 
-    .line 466
+    .line 457
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$a:Landroid/app/Activity;
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$status:Landroid/widget/TextView;
@@ -55,13 +55,13 @@
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->ensureEngine(Landroid/app/Activity;Landroid/widget/TextView;)V
     invoke-static {p1, v0}, Lcom/tsuki/mai/tools/NewtonTool;->access$500(Landroid/app/Activity;Landroid/widget/TextView;)V
 
-    .line 467
+    .line 458
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
     move-result-object p1
 
-    if-eqz p1, :cond_40
+    if-eqz p1, :cond_bf
 
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
@@ -72,62 +72,213 @@
 
     move-result p1
 
-    if-nez p1, :cond_18
+    if-nez p1, :cond_19
 
-    goto :goto_40
+    goto/16 :goto_bf
+
+    .line 460
+    :cond_19
+    const p1, -0x9495
+
+    :try_start_1c
+    new-instance v0, Ljava/io/File;
+
+    iget-object v1, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$a:Landroid/app/Activity;
+
+    invoke-virtual {v1}, Landroid/app/Activity;->getFilesDir()Ljava/io/File;
+
+    move-result-object v1
+
+    const-string v2, "newton_scene.bin"
+
+    invoke-direct {v0, v1, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 461
+    new-instance v1, Ljava/io/FileInputStream;
+
+    invoke-direct {v1, v0}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
+
+    .line 462
+    invoke-virtual {v0}, Ljava/io/File;->length()J
+
+    move-result-wide v2
+
+    long-to-int v0, v2
+
+    new-array v2, v0, [B
+
+    .line 463
+    const/4 v3, 0x0
+
+    .line 464
+    :goto_36
+    if-ge v3, v0, :cond_43
+
+    .line 465
+    sub-int v4, v0, v3
+
+    invoke-virtual {v1, v2, v3, v4}, Ljava/io/FileInputStream;->read([BII)I
+
+    move-result v4
+
+    .line 466
+    if-gtz v4, :cond_41
+
+    goto :goto_43
+
+    .line 467
+    :cond_41
+    add-int/2addr v3, v4
 
     .line 468
-    :cond_18
+    goto :goto_36
+
+    .line 469
+    :cond_43
+    :goto_43
+    invoke-virtual {v1}, Ljava/io/FileInputStream;->close()V
+
+    .line 470
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
-    move-result-object p1
+    move-result-object v0
 
-    invoke-virtual {p1}, Lcom/tsuki/mai/tools/PhysicsEngine;->undo()Z
+    invoke-virtual {v0, v2}, Lcom/tsuki/mai/tools/PhysicsEngine;->load([B)Z
 
-    move-result p1
-
-    .line 469
-    iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$status:Landroid/widget/TextView;
-
-    if-eqz p1, :cond_27
-
-    const-string v1, "Undo"
-
-    goto :goto_29
-
-    :cond_27
-    const-string v1, "Nothing to undo"
-
-    :goto_29
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 470
-    iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$status:Landroid/widget/TextView;
-
-    if-eqz p1, :cond_34
-
-    const p1, -0x807768
-
-    goto :goto_37
-
-    :cond_34
-    const p1, -0x9495
-
-    :goto_37
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setTextColor(I)V
+    move-result v0
 
     .line 471
-    iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$status:Landroid/widget/TextView;
+    iget-object v1, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$status:Landroid/widget/TextView;
 
-    # invokes: Lcom/tsuki/mai/tools/NewtonTool;->refreshStatus(Landroid/widget/TextView;)V
-    invoke-static {p1}, Lcom/tsuki/mai/tools/NewtonTool;->access$700(Landroid/widget/TextView;)V
+    if-eqz v0, :cond_86
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "Loaded scene ("
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
+    invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Lcom/tsuki/mai/tools/PhysicsEngine;->bodyCount()I
+
+    move-result v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v3, " bodies, "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
+    invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Lcom/tsuki/mai/tools/PhysicsEngine;->jointCount()I
+
+    move-result v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v3, " joints)"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    goto :goto_88
+
+    :cond_86
+    const-string v2, "Load failed (bad magic/format)"
+
+    :goto_88
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 472
+    iget-object v1, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$status:Landroid/widget/TextView;
+
+    if-eqz v0, :cond_93
+
+    const v0, -0xa8265d
+
+    goto :goto_94
+
+    :cond_93
+    move v0, p1
+
+    :goto_94
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTextColor(I)V
+    :try_end_97
+    .catchall {:try_start_1c .. :try_end_97} :catchall_98
+
+    .line 476
+    goto :goto_be
+
+    .line 473
+    :catchall_98
+    move-exception v0
+
+    .line 474
+    iget-object v1, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$status:Landroid/widget/TextView;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "Load failed: "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 475
+    iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$14;->val$status:Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    .line 477
+    :goto_be
     return-void
 
-    .line 467
-    :cond_40
-    :goto_40
+    .line 458
+    :cond_bf
+    :goto_bf
     return-void
 .end method

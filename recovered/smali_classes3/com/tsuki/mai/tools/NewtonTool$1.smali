@@ -42,7 +42,7 @@
         }
     .end annotation
 
-    .line 197
+    .line 202
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$1;->val$a:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$1;->val$key:Ljava/lang/String;
@@ -67,7 +67,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 5
 
-    .line 199
+    .line 204
     new-instance p1, Landroid/app/AlertDialog$Builder;
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$1;->val$a:Landroid/app/Activity;
@@ -96,9 +96,9 @@
 
     move-result-object p1
 
-    .line 207
+    .line 212
     invoke-virtual {p1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
 
-    .line 208
+    .line 213
     return-void
 .end method

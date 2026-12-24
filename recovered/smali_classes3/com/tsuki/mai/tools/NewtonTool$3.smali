@@ -44,7 +44,7 @@
         }
     .end annotation
 
-    .line 239
+    .line 244
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$3;->val$a:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$3;->val$cur:[F
@@ -71,19 +71,19 @@
 .method public onClick(Landroid/view/View;)V
     .registers 4
 
-    .line 241
+    .line 246
     new-instance p1, Landroid/widget/EditText;
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$3;->val$a:Landroid/app/Activity;
 
     invoke-direct {p1, v0}, Landroid/widget/EditText;-><init>(Landroid/content/Context;)V
 
-    .line 242
+    .line 247
     const/16 v0, 0x3002
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setInputType(I)V
 
-    .line 243
+    .line 248
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$3;->val$cur:[F
 
     const/4 v1, 0x0
@@ -99,12 +99,12 @@
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setText(Ljava/lang/CharSequence;)V
 
-    .line 244
+    .line 249
     const v0, -0x13100c
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setTextColor(I)V
 
-    .line 245
+    .line 250
     new-instance v0, Landroid/app/AlertDialog$Builder;
 
     iget-object v1, p0, Lcom/tsuki/mai/tools/NewtonTool$3;->val$a:Landroid/app/Activity;
@@ -125,14 +125,14 @@
 
     invoke-direct {v1, p0, p1}, Lcom/tsuki/mai/tools/NewtonTool$3$1;-><init>(Lcom/tsuki/mai/tools/NewtonTool$3;Landroid/widget/EditText;)V
 
-    .line 246
+    .line 251
     const-string p1, "OK"
 
     invoke-virtual {v0, p1, v1}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
     move-result-object p1
 
-    .line 264
+    .line 269
     const-string v0, "Cancel"
 
     const/4 v1, 0x0
@@ -141,9 +141,9 @@
 
     move-result-object p1
 
-    .line 265
+    .line 270
     invoke-virtual {p1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
 
-    .line 266
+    .line 271
     return-void
 .end method

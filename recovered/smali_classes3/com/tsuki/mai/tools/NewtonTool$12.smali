@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 416
+    .line 417
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$a:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$status:Landroid/widget/TextView;
@@ -45,9 +45,9 @@
 
 # virtual methods
 .method public onClick(Landroid/view/View;)V
-    .registers 5
+    .registers 7
 
-    .line 418
+    .line 419
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$a:Landroid/app/Activity;
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$status:Landroid/widget/TextView;
@@ -55,13 +55,13 @@
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->ensureEngine(Landroid/app/Activity;Landroid/widget/TextView;)V
     invoke-static {p1, v0}, Lcom/tsuki/mai/tools/NewtonTool;->access$500(Landroid/app/Activity;Landroid/widget/TextView;)V
 
-    .line 419
+    .line 420
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
     move-result-object p1
 
-    if-eqz p1, :cond_8a
+    if-eqz p1, :cond_74
 
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
@@ -74,135 +74,114 @@
 
     if-nez p1, :cond_18
 
-    goto :goto_8a
+    goto :goto_74
 
     .line 421
     :cond_18
-    :try_start_18
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/tsuki/mai/tools/PhysicsEngine;->save()[B
+    invoke-virtual {p1}, Lcom/tsuki/mai/tools/PhysicsEngine;->exportCpp()Ljava/lang/String;
 
     move-result-object p1
 
     .line 422
-    new-instance v0, Ljava/io/File;
+    iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$a:Landroid/app/Activity;
+
+    const v1, -0x13100c
+
+    const/4 v2, 0x0
+
+    const/high16 v3, 0x41280000    # 10.5f
+
+    # invokes: Lcom/tsuki/mai/tools/NewtonTool;->text(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+    invoke-static {v0, p1, v3, v1, v2}, Lcom/tsuki/mai/tools/NewtonTool;->access$1000(Landroid/content/Context;Ljava/lang/String;FIZ)Landroid/widget/TextView;
+
+    move-result-object p1
+
+    .line 423
+    sget-object v0, Landroid/graphics/Typeface;->MONOSPACE:Landroid/graphics/Typeface;
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+
+    .line 424
+    iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$a:Landroid/app/Activity;
+
+    const/high16 v1, 0x41400000    # 12.0f
+
+    # invokes: Lcom/tsuki/mai/tools/NewtonTool;->dp(Landroid/content/Context;F)I
+    invoke-static {v0, v1}, Lcom/tsuki/mai/tools/NewtonTool;->access$1100(Landroid/content/Context;F)I
+
+    move-result v0
+
+    iget-object v2, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$a:Landroid/app/Activity;
+
+    # invokes: Lcom/tsuki/mai/tools/NewtonTool;->dp(Landroid/content/Context;F)I
+    invoke-static {v2, v1}, Lcom/tsuki/mai/tools/NewtonTool;->access$1100(Landroid/content/Context;F)I
+
+    move-result v2
+
+    iget-object v3, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$a:Landroid/app/Activity;
+
+    # invokes: Lcom/tsuki/mai/tools/NewtonTool;->dp(Landroid/content/Context;F)I
+    invoke-static {v3, v1}, Lcom/tsuki/mai/tools/NewtonTool;->access$1100(Landroid/content/Context;F)I
+
+    move-result v3
+
+    iget-object v4, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$a:Landroid/app/Activity;
+
+    # invokes: Lcom/tsuki/mai/tools/NewtonTool;->dp(Landroid/content/Context;F)I
+    invoke-static {v4, v1}, Lcom/tsuki/mai/tools/NewtonTool;->access$1100(Landroid/content/Context;F)I
+
+    move-result v1
+
+    invoke-virtual {p1, v0, v2, v3, v1}, Landroid/widget/TextView;->setPadding(IIII)V
+
+    .line 425
+    new-instance v0, Landroid/widget/ScrollView;
 
     iget-object v1, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$a:Landroid/app/Activity;
 
-    invoke-virtual {v1}, Landroid/app/Activity;->getFilesDir()Ljava/io/File;
-
-    move-result-object v1
-
-    const-string v2, "newton_scene.bin"
-
-    invoke-direct {v0, v1, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 423
-    new-instance v1, Ljava/io/FileOutputStream;
-
-    invoke-direct {v1, v0}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
-
-    .line 424
-    invoke-virtual {v1, p1}, Ljava/io/FileOutputStream;->write([B)V
-
-    .line 425
-    invoke-virtual {v1}, Ljava/io/FileOutputStream;->close()V
+    invoke-direct {v0, v1}, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
 
     .line 426
-    iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$status:Landroid/widget/TextView;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "Saved "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    array-length p1, p1
-
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    const-string v1, " bytes (magic 0xa1b2c3d4, stride 0x628)"
-
-    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v0, p1}, Landroid/widget/ScrollView;->addView(Landroid/view/View;)V
 
     .line 427
-    iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$status:Landroid/widget/TextView;
+    new-instance p1, Landroid/app/AlertDialog$Builder;
 
-    const v0, -0xa8265d
+    iget-object v1, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$a:Landroid/app/Activity;
 
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTextColor(I)V
-    :try_end_5f
-    .catchall {:try_start_18 .. :try_end_5f} :catchall_60
+    invoke-direct {p1, v1}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
 
-    .line 431
-    goto :goto_89
+    const-string v1, "Newton C++ export"
+
+    invoke-virtual {p1, v1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v0}, Landroid/app/AlertDialog$Builder;->setView(Landroid/view/View;)Landroid/app/AlertDialog$Builder;
+
+    move-result-object p1
 
     .line 428
-    :catchall_60
-    move-exception p1
+    const-string v0, "Close"
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, v0, v1}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
 
     .line 429
-    iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$status:Landroid/widget/TextView;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "Save failed: "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 430
-    iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$12;->val$status:Landroid/widget/TextView;
-
-    const v0, -0x9495
-
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTextColor(I)V
-
-    .line 432
-    :goto_89
     return-void
 
-    .line 419
-    :cond_8a
-    :goto_8a
+    .line 420
+    :cond_74
+    :goto_74
     return-void
 .end method

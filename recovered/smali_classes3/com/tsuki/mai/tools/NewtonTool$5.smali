@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 301
+    .line 306
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$5;->val$prefs:Landroid/content/SharedPreferences;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$5;->val$a:Landroid/app/Activity;
@@ -47,7 +47,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 3
 
-    .line 303
+    .line 308
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$5;->val$prefs:Landroid/content/SharedPreferences;
 
     invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
@@ -60,7 +60,7 @@
 
     invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 304
+    .line 309
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$5;->val$a:Landroid/app/Activity;
 
     const/4 v0, 0x0
@@ -68,6 +68,6 @@
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->showPanel(Landroid/app/Activity;Ljava/lang/String;)V
     invoke-static {p1, v0}, Lcom/tsuki/mai/tools/NewtonTool;->access$300(Landroid/app/Activity;Ljava/lang/String;)V
 
-    .line 305
+    .line 310
     return-void
 .end method

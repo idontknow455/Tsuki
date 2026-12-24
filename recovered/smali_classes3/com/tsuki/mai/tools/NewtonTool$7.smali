@@ -34,7 +34,7 @@
         }
     .end annotation
 
-    .line 331
+    .line 336
     iput-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$7;->val$a:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/NewtonTool$7;->val$status:Landroid/widget/TextView;
@@ -51,7 +51,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 12
 
-    .line 333
+    .line 338
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$7;->val$a:Landroid/app/Activity;
 
     iget-object v0, p0, Lcom/tsuki/mai/tools/NewtonTool$7;->val$status:Landroid/widget/TextView;
@@ -59,7 +59,7 @@
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->ensureEngine(Landroid/app/Activity;Landroid/widget/TextView;)V
     invoke-static {p1, v0}, Lcom/tsuki/mai/tools/NewtonTool;->access$500(Landroid/app/Activity;Landroid/widget/TextView;)V
 
-    .line 334
+    .line 339
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -80,7 +80,7 @@
 
     goto :goto_74
 
-    .line 335
+    .line 340
     :cond_18
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$7;->val$prefs:Landroid/content/SharedPreferences;
 
@@ -112,7 +112,7 @@
 
     move-result v8
 
-    .line 336
+    .line 341
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$7;->val$prefs:Landroid/content/SharedPreferences;
 
     const-string v0, "body_type"
@@ -123,7 +123,7 @@
 
     move-result p1
 
-    .line 337
+    .line 342
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -137,7 +137,7 @@
 
     move-result v3
 
-    .line 338
+    .line 343
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -155,11 +155,11 @@
 
     invoke-virtual/range {v2 .. v9}, Lcom/tsuki/mai/tools/PhysicsEngine;->createFixture(II[FFFFZ)I
 
-    .line 339
+    .line 344
     # setter for: Lcom/tsuki/mai/tools/NewtonTool;->lastBodyId:I
     invoke-static {v3}, Lcom/tsuki/mai/tools/NewtonTool;->access$602(I)I
 
-    .line 340
+    .line 345
     # getter for: Lcom/tsuki/mai/tools/NewtonTool;->engine:Lcom/tsuki/mai/tools/PhysicsEngine;
     invoke-static {}, Lcom/tsuki/mai/tools/NewtonTool;->access$100()Lcom/tsuki/mai/tools/PhysicsEngine;
 
@@ -179,16 +179,16 @@
 
     invoke-virtual {p1, v0, v1}, Lcom/tsuki/mai/tools/PhysicsEngine;->dispatchCommand(Ljava/lang/String;[F)Z
 
-    .line 341
+    .line 346
     iget-object p1, p0, Lcom/tsuki/mai/tools/NewtonTool$7;->val$status:Landroid/widget/TextView;
 
     # invokes: Lcom/tsuki/mai/tools/NewtonTool;->refreshStatus(Landroid/widget/TextView;)V
     invoke-static {p1}, Lcom/tsuki/mai/tools/NewtonTool;->access$700(Landroid/widget/TextView;)V
 
-    .line 342
+    .line 347
     return-void
 
-    .line 334
+    .line 339
     :cond_74
     :goto_74
     return-void
