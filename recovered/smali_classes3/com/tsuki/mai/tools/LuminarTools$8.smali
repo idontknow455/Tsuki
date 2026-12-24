@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 483
+    .line 485
     iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$8;->val$prefs:Landroid/content/SharedPreferences;
 
     iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$8;->val$a:Landroid/app/Activity;
@@ -47,7 +47,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 2
 
-    .line 485
+    .line 487
     iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$8;->val$prefs:Landroid/content/SharedPreferences;
 
     invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
@@ -60,12 +60,12 @@
 
     invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 486
+    .line 488
     iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$8;->val$a:Landroid/app/Activity;
 
     # invokes: Lcom/tsuki/mai/tools/LuminarTools;->showPanel(Landroid/app/Activity;)V
     invoke-static {p1}, Lcom/tsuki/mai/tools/LuminarTools;->access$100(Landroid/app/Activity;)V
 
-    .line 487
+    .line 489
     return-void
 .end method

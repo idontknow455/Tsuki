@@ -1,4 +1,4 @@
-.class Lcom/tsuki/mai/tools/LuminarTools$14$1;
+.class Lcom/tsuki/mai/tools/LuminarTools$15$1;
 .super Ljava/lang/Object;
 .source "LuminarTools.java"
 
@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/tsuki/mai/tools/LuminarTools$14;->run()V
+    value = Lcom/tsuki/mai/tools/LuminarTools$15;->run()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field final synthetic this$0:Lcom/tsuki/mai/tools/LuminarTools$14;
+.field final synthetic this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
 .field final synthetic val$fDurMs:J
 
@@ -34,7 +34,7 @@
 
 
 # direct methods
-.method constructor <init>(Lcom/tsuki/mai/tools/LuminarTools$14;Ljava/lang/String;II[JJI)V
+.method constructor <init>(Lcom/tsuki/mai/tools/LuminarTools$15;Ljava/lang/String;II[JJI)V
     .registers 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,20 +63,20 @@
         }
     .end annotation
 
-    .line 795
-    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$14;
+    .line 811
+    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
-    iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$finalMsg:Ljava/lang/String;
+    iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$finalMsg:Ljava/lang/String;
 
-    iput p3, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fcolor:I
+    iput p3, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fcolor:I
 
-    iput p4, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fFreezeCount:I
+    iput p4, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fFreezeCount:I
 
-    iput-object p5, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fFreezeTimes:[J
+    iput-object p5, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fFreezeTimes:[J
 
-    iput-wide p6, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fDurMs:J
+    iput-wide p6, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fDurMs:J
 
-    iput p8, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fSamples:I
+    iput p8, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fSamples:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -88,47 +88,47 @@
 .method public run()V
     .registers 8
 
-    .line 798
+    .line 814
     :try_start_0
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$finalMsg:Ljava/lang/String;
+    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$finalMsg:Ljava/lang/String;
 
-    .line 799
-    iget v1, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fcolor:I
+    .line 815
+    iget v1, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fcolor:I
 
-    .line 800
+    .line 816
     nop
 
-    .line 801
-    iget v2, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fFreezeCount:I
+    .line 817
+    iget v2, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fFreezeCount:I
 
     if-lez v2, :cond_5f
 
-    iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$14;
+    iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
-    iget v2, v2, Lcom/tsuki/mai/tools/LuminarTools$14;->val$detectMode:I
+    iget v2, v2, Lcom/tsuki/mai/tools/LuminarTools$15;->val$detectMode:I
 
     if-eqz v2, :cond_5f
 
-    .line 802
-    iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$14;
+    .line 818
+    iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
-    iget-object v2, v2, Lcom/tsuki/mai/tools/LuminarTools$14;->val$layerId:Ljava/lang/String;
+    iget-object v2, v2, Lcom/tsuki/mai/tools/LuminarTools$15;->val$layerId:Ljava/lang/String;
 
-    iget-object v3, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fFreezeTimes:[J
+    iget-object v3, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fFreezeTimes:[J
 
-    iget-wide v4, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fDurMs:J
+    iget-wide v4, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fDurMs:J
 
-    iget v6, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->val$fSamples:I
+    iget v6, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->val$fSamples:I
 
     # invokes: Lcom/tsuki/mai/tools/LuminarTools;->removeFreezeFrames(Ljava/lang/String;[JJI)I
-    invoke-static {v2, v3, v4, v5, v6}, Lcom/tsuki/mai/tools/LuminarTools;->access$1000(Ljava/lang/String;[JJI)I
+    invoke-static {v2, v3, v4, v5, v6}, Lcom/tsuki/mai/tools/LuminarTools;->access$1100(Ljava/lang/String;[JJI)I
 
     move-result v2
 
-    .line 803
+    .line 819
     if-lez v2, :cond_4c
 
-    .line 804
+    .line 820
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -173,12 +173,12 @@
 
     move-result-object v0
 
-    .line 805
+    .line 821
     const v1, -0xa8265d
 
     goto :goto_5f
 
-    .line 807
+    .line 823
     :cond_4c
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -198,26 +198,26 @@
 
     move-result-object v0
 
-    .line 810
+    .line 826
     :cond_5f
     :goto_5f
-    iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$14;
+    iget-object v2, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
-    iget-object v2, v2, Lcom/tsuki/mai/tools/LuminarTools$14;->val$status:Landroid/widget/TextView;
+    iget-object v2, v2, Lcom/tsuki/mai/tools/LuminarTools$15;->val$status:Landroid/widget/TextView;
 
     invoke-virtual {v2, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 811
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$14;
+    .line 827
+    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
-    iget-object v0, v0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$status:Landroid/widget/TextView;
+    iget-object v0, v0, Lcom/tsuki/mai/tools/LuminarTools$15;->val$status:Landroid/widget/TextView;
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 812
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$14$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$14;
+    .line 828
+    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$15$1;->this$0:Lcom/tsuki/mai/tools/LuminarTools$15;
 
-    iget-object v0, v0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$status:Landroid/widget/TextView;
+    iget-object v0, v0, Lcom/tsuki/mai/tools/LuminarTools$15;->val$status:Landroid/widget/TextView;
 
     const/4 v1, 0x0
 
@@ -225,14 +225,14 @@
     :try_end_75
     .catchall {:try_start_0 .. :try_end_75} :catchall_76
 
-    .line 814
+    .line 830
     goto :goto_77
 
-    .line 813
+    .line 829
     :catchall_76
     move-exception v0
 
-    .line 815
+    .line 831
     :goto_77
     return-void
 .end method
