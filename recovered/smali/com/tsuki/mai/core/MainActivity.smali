@@ -1208,8 +1208,6 @@
     sput-object v1, Lkg2B870dM;->ezDzCv6:Lj3Y7HY;
 
     :cond_d
-    invoke-static {p0}, Lcom/tsuki/mai/tools/LuminarTools;->ensureInstalled(Landroid/content/Context;)V
-
     sget-object v0, Lt1WXl4G;->whjgU:Lt1WXl4G;
 
     invoke-virtual {v0, p0}, Lt1WXl4G;->ul9uLJUM(Landroid/content/Context;)V

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/tsuki/mai/tools/LuminarTools;->showToolsList(Landroid/app/Activity;Ljava/util/List;)V
+    value = Lcom/tsuki/mai/tools/LuminarTools;->topBar(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -21,7 +21,7 @@
 .method constructor <init>()V
     .registers 1
 
-    .line 521
+    .line 414
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -32,7 +32,7 @@
 .method public onClick(Landroid/view/View;)V
     .registers 2
 
-    .line 523
+    .line 416
     # getter for: Lcom/tsuki/mai/tools/LuminarTools;->current:Landroid/app/Dialog;
     invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->access$100()Landroid/app/Dialog;
 
@@ -47,7 +47,7 @@
 
     invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
 
-    .line 524
+    .line 417
     :cond_d
     return-void
 .end method

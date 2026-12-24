@@ -30,7 +30,7 @@
 .method constructor <init>()V
     .registers 1
 
-    .line 286
+    .line 316
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -41,7 +41,7 @@
 .method public compare(Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;)I
     .registers 6
 
-    .line 288
+    .line 318
     iget-object v0, p1, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->id:Ljava/lang/String;
 
     const-string v1, "luminar"
@@ -50,7 +50,7 @@
 
     move-result v0
 
-    .line 289
+    .line 319
     xor-int/lit8 v0, v0, 0x1
 
     iget-object v2, p2, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->id:Ljava/lang/String;
@@ -59,7 +59,7 @@
 
     move-result v1
 
-    .line 290
+    .line 320
     xor-int/lit8 v1, v1, 0x1
 
     if-eq v0, v1, :cond_16
@@ -68,7 +68,7 @@
 
     return v0
 
-    .line 291
+    .line 321
     :cond_16
     iget-object p1, p1, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;->name:Ljava/lang/String;
 
@@ -94,7 +94,7 @@
         }
     .end annotation
 
-    .line 286
+    .line 316
     check-cast p1, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;
 
     check-cast p2, Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;

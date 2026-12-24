@@ -21,7 +21,7 @@
 .method constructor <init>()V
     .registers 1
 
-    .line 189
+    .line 218
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -32,9 +32,9 @@
 .method public run()V
     .registers 1
 
-    .line 191
+    .line 220
     invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->open()V
 
-    .line 192
+    .line 221
     return-void
 .end method
