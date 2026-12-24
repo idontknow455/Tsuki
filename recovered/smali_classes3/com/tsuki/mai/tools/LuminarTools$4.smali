@@ -3,12 +3,12 @@
 .source "LuminarTools.java"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lcom/tsuki/mai/tools/LuminarTools$NumApply;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/tsuki/mai/tools/LuminarTools;->showToolsList(Landroid/app/Activity;Ljava/util/List;)V
+    value = Lcom/tsuki/mai/tools/LuminarTools;->showPanel(Landroid/app/Activity;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field final synthetic val$activity:Landroid/app/Activity;
+.field final synthetic val$a:Landroid/app/Activity;
 
-.field final synthetic val$t:Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;
+.field final synthetic val$status:Landroid/widget/TextView;
 
 
 # direct methods
-.method constructor <init>(Landroid/app/Activity;Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;)V
+.method constructor <init>(Landroid/widget/TextView;Landroid/app/Activity;)V
     .registers 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -32,10 +32,10 @@
         }
     .end annotation
 
-    .line 460
-    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$activity:Landroid/app/Activity;
+    .line 350
+    iput-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$status:Landroid/widget/TextView;
 
-    iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$t:Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;
+    iput-object p2, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$a:Landroid/app/Activity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -44,17 +44,35 @@
 
 
 # virtual methods
-.method public onClick(Landroid/view/View;)V
-    .registers 3
+.method public onValue(F)V
+    .registers 4
 
-    .line 462
-    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$activity:Landroid/app/Activity;
+    .line 352
+    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$status:Landroid/widget/TextView;
 
-    iget-object v0, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$t:Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;
+    iget-object v1, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$a:Landroid/app/Activity;
 
-    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->showToolDetail(Landroid/app/Activity;Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;)V
-    invoke-static {p1, v0}, Lcom/tsuki/mai/tools/LuminarTools;->access$200(Landroid/app/Activity;Lcom/tsuki/mai/tools/LuminarTools$ToolInfo;)V
+    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->applySpeed(Landroid/app/Activity;F)Ljava/lang/String;
+    invoke-static {v1, p1}, Lcom/tsuki/mai/tools/LuminarTools;->access$200(Landroid/app/Activity;F)Ljava/lang/String;
 
-    .line 463
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 353
+    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$status:Landroid/widget/TextView;
+
+    const v0, -0x905701
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    .line 354
+    iget-object p1, p0, Lcom/tsuki/mai/tools/LuminarTools$4;->val$status:Landroid/widget/TextView;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setVisibility(I)V
+
+    .line 355
     return-void
 .end method
