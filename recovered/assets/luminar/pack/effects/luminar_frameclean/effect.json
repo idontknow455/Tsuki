@@ -1,0 +1,101 @@
+{
+  "id": "luminar_frameclean",
+  "name": "Luminar Frame Detect & Clean",
+  "category": "Gerak",
+  "description": "Detects duplicate and static frames and removes ghosting and judder.",
+  "params": [
+    {
+      "id": "sensitivity",
+      "label": "Frame Detect Sensitivity",
+      "type": "scalar",
+      "default": 0.55,
+      "min": 0,
+      "max": 1,
+      "displayScale": 100,
+      "decimals": 0,
+      "group": "Detect"
+    },
+    {
+      "id": "blend",
+      "label": "Duplicate Blend",
+      "type": "scalar",
+      "default": 0.75,
+      "min": 0,
+      "max": 1,
+      "displayScale": 100,
+      "decimals": 0,
+      "group": "Cleanup"
+    },
+    {
+      "id": "cleanup",
+      "label": "Static Cleanup",
+      "type": "scalar",
+      "default": 0.55,
+      "min": 0,
+      "max": 1,
+      "displayScale": 100,
+      "decimals": 0,
+      "group": "Cleanup"
+    },
+    {
+      "id": "motion",
+      "label": "Judder Smoothing",
+      "type": "scalar",
+      "default": 0.45,
+      "min": 0,
+      "max": 1,
+      "displayScale": 100,
+      "decimals": 0,
+      "group": "Cleanup"
+    }
+  ],
+  "presets": [
+    {
+      "id": "auto",
+      "label": "Auto Detect",
+      "values": {
+        "sensitivity": 0.55,
+        "blend": 0.75,
+        "cleanup": 0.55,
+        "motion": 0.45
+      }
+    },
+    {
+      "id": "strong",
+      "label": "Aggressive Dedupe",
+      "values": {
+        "sensitivity": 0.85,
+        "blend": 1.0,
+        "cleanup": 0.8,
+        "motion": 0.6
+      }
+    },
+    {
+      "id": "subtle",
+      "label": "Gentle Clean",
+      "values": {
+        "sensitivity": 0.3,
+        "blend": 0.45,
+        "cleanup": 0.3,
+        "motion": 0.25
+      }
+    }
+  ],
+  "newInstanceValues": {
+    "sensitivity": 0.55,
+    "blend": 0.75,
+    "cleanup": 0.55,
+    "motion": 0.45
+  },
+  "passes": [
+    {
+      "shader": "luminar_frameclean_pass0.frag"
+    }
+  ],
+  "thumbnailValues": {
+    "sensitivity": 0.55,
+    "blend": 0.75,
+    "cleanup": 0.55,
+    "motion": 0.45
+  }
+}
