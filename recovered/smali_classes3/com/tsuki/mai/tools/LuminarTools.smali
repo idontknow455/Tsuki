@@ -152,6 +152,17 @@
     return-void
 .end method
 
+.method static synthetic access$1000(Ljava/lang/String;[JJI)I
+    .registers 5
+
+    .line 65
+    invoke-static {p0, p1, p2, p3, p4}, Lcom/tsuki/mai/tools/LuminarTools;->removeFreezeFrames(Ljava/lang/String;[JJI)I
+
+    move-result p0
+
+    return p0
+.end method
+
 .method static synthetic access$200(Ljava/lang/String;)Ljava/lang/String;
     .registers 1
 
@@ -1588,6 +1599,415 @@
     return-void
 .end method
 
+.method private static removeFreezeFrames(Ljava/lang/String;[JJI)I
+    .registers 25
+
+    .line 823
+    move-object/from16 v1, p1
+
+    const-class v2, Ljava/lang/String;
+
+    .line 825
+    const/4 v3, 0x0
+
+    :try_start_5
+    invoke-static {}, Lcom/tsuki/mai/tools/LuminarTools;->bridge()Ljava/lang/Object;
+
+    move-result-object v4
+
+    .line 826
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-string v5, "getLayerInMs"
+
+    const/4 v6, 0x1
+
+    new-array v7, v6, [Ljava/lang/Class;
+
+    aput-object v2, v7, v3
+
+    invoke-virtual {v0, v5, v7}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    filled-new-array/range {p0 .. p0}, [Ljava/lang/Object;
+
+    move-result-object v5
+
+    invoke-virtual {v0, v4, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v7
+
+    .line 827
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-string v5, "getLayerMediaOffsetMs"
+
+    new-array v9, v6, [Ljava/lang/Class;
+
+    aput-object v2, v9, v3
+
+    invoke-virtual {v0, v5, v9}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    filled-new-array/range {p0 .. p0}, [Ljava/lang/Object;
+
+    move-result-object v5
+
+    invoke-virtual {v0, v4, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v9
+    :try_end_42
+    .catchall {:try_start_5 .. :try_end_42} :catchall_134
+
+    .line 828
+    nop
+
+    .line 830
+    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+
+    :try_start_45
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-string v5, "getLayer"
+
+    new-array v13, v6, [Ljava/lang/Class;
+
+    aput-object v2, v13, v3
+
+    invoke-virtual {v0, v5, v13}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    filled-new-array/range {p0 .. p0}, [Ljava/lang/Object;
+
+    move-result-object v5
+
+    invoke-virtual {v0, v4, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 831
+    instance-of v5, v0, Ljava/util/Map;
+
+    if-eqz v5, :cond_81
+
+    .line 832
+    check-cast v0, Ljava/util/Map;
+
+    const-string v5, "speed"
+
+    invoke-interface {v0, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 833
+    instance-of v5, v0, Ljava/lang/Number;
+
+    if-eqz v5, :cond_81
+
+    move-object v5, v0
+
+    check-cast v5, Ljava/lang/Number;
+
+    invoke-virtual {v5}, Ljava/lang/Number;->doubleValue()D
+
+    move-result-wide v13
+
+    const-wide v15, 0x3f1a36e2eb1c432dL    # 1.0E-4
+
+    cmpl-double v5, v13, v15
+
+    if-lez v5, :cond_81
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->doubleValue()D
+
+    move-result-wide v11
+    :try_end_81
+    .catchall {:try_start_45 .. :try_end_81} :catchall_82
+
+    .line 836
+    :cond_81
+    goto :goto_83
+
+    .line 835
+    :catchall_82
+    move-exception v0
+
+    .line 837
+    :goto_83
+    :try_start_83
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-string v5, "splitLayer"
+
+    const/4 v13, 0x2
+
+    new-array v13, v13, [Ljava/lang/Class;
+
+    aput-object v2, v13, v3
+
+    sget-object v14, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+
+    aput-object v14, v13, v6
+
+    invoke-virtual {v0, v5, v13}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v5
+
+    .line 838
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    const-string v13, "removeLayer"
+
+    new-array v14, v6, [Ljava/lang/Class;
+
+    aput-object v2, v14, v3
+
+    invoke-virtual {v0, v13, v14}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v2
+
+    .line 839
+    add-int/lit8 v0, p4, -0x1
+
+    invoke-static {v6, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    int-to-long v13, v0
+
+    div-long v13, p2, v13
+
+    move v15, v6
+
+    move-wide/from16 v16, v7
+
+    const-wide/16 v6, 0x1
+
+    invoke-static {v6, v7, v13, v14}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v13
+
+    .line 840
+    array-length v0, v1
+    :try_end_b7
+    .catchall {:try_start_83 .. :try_end_b7} :catchall_134
+
+    sub-int/2addr v0, v15
+
+    move v8, v3
+
+    move v3, v0
+
+    :goto_ba
+    if-ltz v3, :cond_133
+
+    .line 841
+    :try_start_bc
+    aget-wide v18, v1, v3
+
+    .line 842
+    sub-long v6, v18, v9
+
+    long-to-double v6, v6
+
+    div-double/2addr v6, v11
+
+    invoke-static {v6, v7}, Ljava/lang/Math;->round(D)J
+
+    move-result-wide v6
+
+    add-long v6, v16, v6
+
+    .line 843
+    long-to-double v0, v13
+
+    div-double/2addr v0, v11
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->round(D)J
+
+    move-result-wide v0
+
+    move-wide/from16 v18, v6
+
+    const-wide/16 v6, 0x1
+
+    invoke-static {v6, v7, v0, v1}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v0
+    :try_end_d6
+    .catchall {:try_start_bc .. :try_end_d6} :catchall_130
+
+    add-long v0, v18, v0
+
+    .line 845
+    :try_start_d8
+    invoke-static/range {v18 .. v19}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v15
+    :try_end_dc
+    .catchall {:try_start_d8 .. :try_end_dc} :catchall_126
+
+    move-object/from16 v6, p0
+
+    :try_start_de
+    filled-new-array {v6, v15}, [Ljava/lang/Object;
+
+    move-result-object v7
+
+    invoke-virtual {v5, v4, v7}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v7
+
+    .line 846
+    instance-of v15, v7, Ljava/lang/String;
+
+    if-eqz v15, :cond_129
+
+    move-object v15, v7
+
+    check-cast v15, Ljava/lang/String;
+
+    invoke-virtual {v15}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v15
+
+    if-eqz v15, :cond_f4
+
+    goto :goto_129
+
+    .line 847
+    :cond_f4
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    filled-new-array {v7, v0}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {v5, v4, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 848
+    instance-of v1, v0, Ljava/lang/String;
+
+    if-eqz v1, :cond_129
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_10d
+
+    goto :goto_129
+
+    .line 849
+    :cond_10d
+    filled-new-array {v7}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v4, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 850
+    instance-of v1, v0, Ljava/lang/Boolean;
+
+    if-eqz v1, :cond_123
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+    :try_end_11f
+    .catchall {:try_start_de .. :try_end_11f} :catchall_124
+
+    if-eqz v0, :cond_123
+
+    add-int/lit8 v8, v8, 0x1
+
+    .line 852
+    :cond_123
+    goto :goto_129
+
+    .line 851
+    :catchall_124
+    move-exception v0
+
+    goto :goto_129
+
+    :catchall_126
+    move-exception v0
+
+    move-object/from16 v6, p0
+
+    .line 840
+    :cond_129
+    :goto_129
+    add-int/lit8 v3, v3, -0x1
+
+    move-object/from16 v1, p1
+
+    const-wide/16 v6, 0x1
+
+    goto :goto_ba
+
+    .line 854
+    :catchall_130
+    move-exception v0
+
+    move v3, v8
+
+    goto :goto_135
+
+    .line 855
+    :cond_133
+    goto :goto_136
+
+    .line 854
+    :catchall_134
+    move-exception v0
+
+    :goto_135
+    move v8, v3
+
+    .line 856
+    :goto_136
+    return v8
+.end method
+
 .method private static resolveActivity()Landroid/app/Activity;
     .registers 5
 
@@ -1832,10 +2252,10 @@
     .line 680
     invoke-static {p1}, Lcom/tsuki/mai/tools/LuminarTools;->selectedLayer(Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v8
 
     .line 681
-    if-nez v1, :cond_49
+    if-nez v8, :cond_49
 
     .line 682
     const-string p1, "Select a layer in the timeline first"
@@ -1852,9 +2272,9 @@
     :cond_49
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v2
+    move-result-object v1
 
-    const-string v8, "getLayerMediaPath"
+    const-string v2, "getLayerMediaPath"
 
     const/4 v9, 0x1
 
@@ -1864,11 +2284,11 @@
 
     aput-object v10, v9, v0
 
-    invoke-virtual {v2, v8, v9}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v1, v2, v9}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v0
 
-    filled-new-array {v1}, [Ljava/lang/Object;
+    filled-new-array {v8}, [Ljava/lang/Object;
 
     move-result-object v1
 
@@ -1913,7 +2333,7 @@
 
     if-nez p1, :cond_7f
 
-    move-object v8, p2
+    move-object v9, p2
 
     goto :goto_8f
 
@@ -1923,30 +2343,30 @@
 
     new-instance v1, Lcom/tsuki/mai/tools/LuminarTools$14;
 
-    move-object v8, p2
+    move-object v9, p2
 
-    invoke-direct/range {v1 .. v8}, Lcom/tsuki/mai/tools/LuminarTools$14;-><init>(Ljava/lang/String;FFIZZLandroid/widget/TextView;)V
+    invoke-direct/range {v1 .. v9}, Lcom/tsuki/mai/tools/LuminarTools$14;-><init>(Ljava/lang/String;FFIZZLjava/lang/String;Landroid/widget/TextView;)V
 
     invoke-direct {p0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    .line 791
+    .line 818
     invoke-virtual {p0}, Ljava/lang/Thread;->start()V
 
-    .line 792
+    .line 819
     return-void
 
     .line 693
     :cond_8e
-    move-object v8, p2
+    move-object v9, p2
 
     .line 694
     :goto_8f
     const-string p1, "Selected layer has no video media file"
 
-    invoke-virtual {v8, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v9, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 695
-    invoke-virtual {v8, p0}, Landroid/widget/TextView;->setTextColor(I)V
+    invoke-virtual {v9, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
     .line 696
     return-void
@@ -1955,15 +2375,15 @@
     :catchall_98
     move-exception v0
 
-    move-object v8, p2
+    move-object v9, p2
 
     .line 689
     const-string p1, "Could not read layer media"
 
-    invoke-virtual {v8, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v9, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 690
-    invoke-virtual {v8, p0}, Landroid/widget/TextView;->setTextColor(I)V
+    invoke-virtual {v9, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
     .line 691
     return-void

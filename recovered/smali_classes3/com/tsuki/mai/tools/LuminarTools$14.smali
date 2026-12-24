@@ -22,6 +22,8 @@
 
 .field final synthetic val$guard:Z
 
+.field final synthetic val$layerId:Ljava/lang/String;
+
 .field final synthetic val$path:Ljava/lang/String;
 
 .field final synthetic val$rescue:Z
@@ -34,8 +36,8 @@
 
 
 # direct methods
-.method constructor <init>(Ljava/lang/String;FFIZZLandroid/widget/TextView;)V
-    .registers 8
+.method constructor <init>(Ljava/lang/String;FFIZZLjava/lang/String;Landroid/widget/TextView;)V
+    .registers 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()V"
@@ -55,7 +57,9 @@
 
     iput-boolean p6, p0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$guard:Z
 
-    iput-object p7, p0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$status:Landroid/widget/TextView;
+    iput-object p7, p0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$layerId:Ljava/lang/String;
+
+    iput-object p8, p0, Lcom/tsuki/mai/tools/LuminarTools$14;->val$status:Landroid/widget/TextView;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -65,7 +69,7 @@
 
 # virtual methods
 .method public run()V
-    .registers 23
+    .registers 32
 
     .line 701
     move-object/from16 v1, p0
@@ -73,605 +77,851 @@
     .line 702
     nop
 
-    .line 704
-    :try_start_3
-    new-instance v4, Landroid/media/MediaMetadataRetriever;
+    .line 703
+    const/4 v2, 0x0
 
-    invoke-direct {v4}, Landroid/media/MediaMetadataRetriever;-><init>()V
-    :try_end_8
-    .catchall {:try_start_3 .. :try_end_8} :catchall_18d
+    new-array v3, v2, [J
+
+    .line 704
+    nop
 
     .line 705
-    :try_start_8
-    iget-object v0, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$path:Ljava/lang/String;
-
-    invoke-virtual {v4, v0}, Landroid/media/MediaMetadataRetriever;->setDataSource(Ljava/lang/String;)V
-    :try_end_d
-    .catchall {:try_start_8 .. :try_end_d} :catchall_18a
+    nop
 
     .line 706
     nop
 
     .line 708
+    const-wide/16 v5, 0x3e8
+
+    const/16 v7, 0x18
+
+    const/4 v8, 0x0
+
+    :try_start_e
+    new-instance v9, Landroid/media/MediaMetadataRetriever;
+
+    invoke-direct {v9}, Landroid/media/MediaMetadataRetriever;-><init>()V
+    :try_end_13
+    .catchall {:try_start_e .. :try_end_13} :catchall_210
+
+    .line 709
+    :try_start_13
+    iget-object v0, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$path:Ljava/lang/String;
+
+    invoke-virtual {v9, v0}, Landroid/media/MediaMetadataRetriever;->setDataSource(Ljava/lang/String;)V
+    :try_end_18
+    .catchall {:try_start_13 .. :try_end_18} :catchall_208
+
+    .line 710
+    nop
+
+    .line 712
     const/16 v0, 0x9
 
-    const-wide/16 v5, 0x0
+    const-wide/16 v10, 0x0
 
-    :try_start_12
-    invoke-virtual {v4, v0}, Landroid/media/MediaMetadataRetriever;->extractMetadata(I)Ljava/lang/String;
+    :try_start_1d
+    invoke-virtual {v9, v0}, Landroid/media/MediaMetadataRetriever;->extractMetadata(I)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 709
-    if-eqz v0, :cond_1d
+    .line 713
+    if-eqz v0, :cond_28
 
     invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
-    move-result-wide v7
-    :try_end_1c
-    .catchall {:try_start_12 .. :try_end_1c} :catchall_1f
+    move-result-wide v12
+    :try_end_27
+    .catchall {:try_start_1d .. :try_end_27} :catchall_2a
 
-    goto :goto_1e
+    goto :goto_29
 
-    :cond_1d
-    move-wide v7, v5
+    :cond_28
+    move-wide v12, v10
 
-    .line 711
-    :goto_1e
-    goto :goto_21
+    .line 715
+    :goto_29
+    goto :goto_2c
 
-    .line 710
-    :catchall_1f
+    .line 714
+    :catchall_2a
     move-exception v0
-
-    move-wide v7, v5
-
-    .line 712
-    :goto_21
-    cmp-long v0, v7, v5
-
-    const-wide/16 v10, 0x3e8
-
-    if-gtz v0, :cond_29
 
     move-wide v12, v10
 
-    goto :goto_2a
-
-    :cond_29
-    move-wide v12, v7
-
-    .line 713
-    :goto_2a
-    nop
-
-    .line 714
-    :try_start_2b
-    new-instance v14, Ljava/util/ArrayList;
-
-    invoke-direct {v14}, Ljava/util/ArrayList;-><init>()V
-
-    .line 715
-    nop
-
     .line 716
-    const/4 v5, 0x0
+    :goto_2c
+    cmp-long v0, v12, v10
 
-    const/4 v6, 0x0
+    if-gtz v0, :cond_32
 
-    const/4 v7, 0x0
+    move-wide v15, v5
 
-    :goto_34
-    const/4 v0, 0x2
+    goto :goto_33
 
-    const/4 v8, 0x1
-
-    const/16 v9, 0x18
-
-    if-ge v5, v9, :cond_96
+    :cond_32
+    move-wide v15, v12
 
     .line 717
-    mul-long v16, v12, v10
-
-    int-to-long v2, v5
-
-    mul-long v16, v16, v2
-
-    const/16 v2, 0x17
-
-    invoke-static {v8, v2}, Ljava/lang/Math;->max(II)I
-
-    move-result v2
-
-    int-to-long v2, v2
-
-    div-long v16, v16, v2
-    :try_end_48
-    .catchall {:try_start_2b .. :try_end_48} :catchall_18a
+    :goto_33
+    nop
 
     .line 718
     nop
 
+    .line 719
+    :try_start_35
+    new-instance v10, Ljava/util/ArrayList;
+
+    invoke-direct {v10}, Ljava/util/ArrayList;-><init>()V
+    :try_end_3a
+    .catchall {:try_start_35 .. :try_end_3a} :catchall_201
+
     .line 720
-    :try_start_49
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
-    :try_end_4b
-    .catchall {:try_start_49 .. :try_end_4b} :catchall_71
-
-    const/16 v3, 0x1b
-
-    if-lt v2, v3, :cond_62
+    nop
 
     .line 721
-    const/16 v8, 0x40
+    move v11, v2
 
-    const/16 v9, 0x40
+    move v12, v11
 
-    move v2, v7
+    move v13, v12
 
-    const/4 v7, 0x2
+    :goto_3e
+    const/4 v0, 0x2
 
-    move v3, v2
+    const/4 v14, 0x1
 
-    move v2, v6
+    if-ge v11, v7, :cond_aa
 
-    move-wide/from16 v20, v16
+    .line 722
+    mul-long v17, v15, v5
 
-    move/from16 v16, v5
+    move-wide/from16 v20, v5
 
-    move-wide/from16 v5, v20
+    int-to-long v4, v11
 
-    :try_start_5d
-    invoke-virtual/range {v4 .. v9}, Landroid/media/MediaMetadataRetriever;->getScaledFrameAtTime(JIII)Landroid/graphics/Bitmap;
+    mul-long v17, v17, v4
 
-    move-result-object v0
+    const/16 v4, 0x17
 
-    goto :goto_6e
+    :try_start_4b
+    invoke-static {v14, v4}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    int-to-long v4, v4
+
+    div-long v17, v17, v4
+    :try_end_52
+    .catchall {:try_start_4b .. :try_end_52} :catchall_a5
 
     .line 723
-    :cond_62
-    move v2, v6
-
-    move v3, v7
-
-    move-wide/from16 v20, v16
-
-    move/from16 v16, v5
-
-    move-wide/from16 v5, v20
-
-    invoke-virtual {v4, v5, v6, v0}, Landroid/media/MediaMetadataRetriever;->getFrameAtTime(JI)Landroid/graphics/Bitmap;
-
-    move-result-object v0
-    :try_end_6e
-    .catchall {:try_start_5d .. :try_end_6e} :catchall_6f
-
-    .line 726
-    :goto_6e
-    goto :goto_77
+    nop
 
     .line 725
-    :catchall_6f
-    move-exception v0
+    :try_start_53
+    sget v4, Landroid/os/Build$VERSION;->SDK_INT:I
+    :try_end_55
+    .catchall {:try_start_53 .. :try_end_55} :catchall_7c
 
-    goto :goto_76
+    const/16 v5, 0x1b
 
-    :catchall_71
-    move-exception v0
+    if-lt v4, v5, :cond_6c
 
-    move/from16 v16, v5
+    .line 726
+    move v4, v13
 
-    move v2, v6
+    const/16 v13, 0x40
 
-    move v3, v7
+    const/16 v14, 0x40
 
-    :goto_76
-    const/4 v0, 0x0
+    move v5, v12
 
-    .line 727
-    :goto_77
-    if-eqz v0, :cond_91
+    const/4 v12, 0x2
+
+    move-object v6, v10
+
+    move-wide/from16 v29, v17
+
+    move/from16 v17, v11
+
+    move-wide/from16 v10, v29
+
+    :try_start_67
+    invoke-virtual/range {v9 .. v14}, Landroid/media/MediaMetadataRetriever;->getScaledFrameAtTime(JIII)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    goto :goto_79
 
     .line 728
-    if-nez v2, :cond_84
+    :cond_6c
+    move-object v6, v10
 
-    .line 729
-    :try_start_7b
-    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
+    move v5, v12
 
-    move-result v6
+    move v4, v13
+
+    move-wide/from16 v29, v17
+
+    move/from16 v17, v11
+
+    move-wide/from16 v10, v29
+
+    invoke-virtual {v9, v10, v11, v0}, Landroid/media/MediaMetadataRetriever;->getFrameAtTime(JI)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+    :try_end_79
+    .catchall {:try_start_67 .. :try_end_79} :catchall_7a
+
+    .line 731
+    :goto_79
+    goto :goto_83
 
     .line 730
-    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getHeight()I
+    :catchall_7a
+    move-exception v0
 
-    move-result v7
+    goto :goto_82
 
-    goto :goto_86
+    :catchall_7c
+    move-exception v0
 
-    .line 728
-    :cond_84
-    move v6, v2
+    move-object v6, v10
 
-    move v7, v3
+    move/from16 v17, v11
+
+    move v5, v12
+
+    move v4, v13
+
+    :goto_82
+    move-object v0, v8
 
     .line 732
-    :goto_86
-    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->toRgb(Landroid/graphics/Bitmap;)[I
-    invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->access$700(Landroid/graphics/Bitmap;)[I
-
-    move-result-object v2
-
-    invoke-interface {v14, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    :goto_83
+    if-eqz v0, :cond_9d
 
     .line 733
-    invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
+    if-nez v5, :cond_90
 
-    goto :goto_93
+    .line 734
+    :try_start_87
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
 
-    .line 727
-    :cond_91
-    move v6, v2
+    move-result v12
 
-    move v7, v3
-
-    .line 716
-    :goto_93
-    add-int/lit8 v5, v16, 0x1
-
-    goto :goto_34
-
-    .line 736
-    :cond_96
-    move v2, v6
-
-    move v3, v7
-
-    invoke-interface {v14}, Ljava/util/List;->size()I
-
-    move-result v5
-
-    if-ge v5, v0, :cond_a6
-
-    .line 737
-    const-string v0, "Could not decode frames from layer media"
-
-    .line 738
-    const v18, -0x9495
-
-    move-object v2, v0
-
-    goto/16 :goto_180
-
-    .line 740
-    :cond_a6
-    invoke-interface {v14}, Ljava/util/List;->size()I
-
-    move-result v0
-
-    .line 741
-    new-array v5, v0, [Z
-
-    .line 742
-    new-array v6, v0, [Z
-
-    .line 743
-    iget v7, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$sens:F
-
-    const/high16 v9, 0x3f800000    # 1.0f
-
-    sub-float/2addr v9, v7
-
-    const v7, 0x3f99999a    # 1.2f
-
-    mul-float/2addr v9, v7
-
-    const v7, 0x3e4ccccd    # 0.2f
-
-    add-float/2addr v9, v7
-
-    .line 744
-    iget v7, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$thresh:F
-
-    const/high16 v10, 0x42c80000    # 100.0f
-
-    div-float/2addr v7, v10
-
-    const/high16 v10, 0x42700000    # 60.0f
-
-    mul-float/2addr v7, v10
-
-    .line 745
-    nop
-
-    .line 746
-    move v10, v8
-
-    const/4 v11, 0x0
-
-    const/4 v12, 0x0
-
-    :goto_c7
-    if-ge v10, v0, :cond_11e
-
-    .line 747
-    invoke-interface {v14, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v13
-
-    check-cast v13, [I
-
-    add-int/lit8 v15, v10, -0x1
-
-    invoke-interface {v14, v15}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v17
-
-    move/from16 v19, v8
-
-    move-object/from16 v8, v17
-
-    check-cast v8, [I
-
-    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->mad([I[I)F
-    invoke-static {v13, v8}, Lcom/tsuki/mai/tools/LuminarTools;->access$800([I[I)F
-
-    move-result v8
-
-    .line 748
-    iget v13, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$detectMode:I
-
-    if-eqz v13, :cond_10d
-
-    cmpg-float v13, v8, v9
-
-    if-gtz v13, :cond_10d
-
-    .line 749
-    nop
-
-    .line 750
-    iget-boolean v13, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$rescue:Z
-
-    if-eqz v13, :cond_105
-
-    invoke-interface {v14, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v13
-
-    check-cast v13, [I
-
-    invoke-interface {v14, v15}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v15
-
-    check-cast v15, [I
-
-    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->blockMad([I[III)F
-    invoke-static {v13, v15, v2, v3}, Lcom/tsuki/mai/tools/LuminarTools;->access$900([I[III)F
+    .line 735
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v13
 
-    const/high16 v15, 0x40200000    # 2.5f
+    goto :goto_92
 
-    mul-float/2addr v15, v9
+    .line 733
+    :cond_90
+    move v13, v4
 
-    cmpl-float v13, v13, v15
+    move v12, v5
 
-    if-lez v13, :cond_105
+    .line 737
+    :goto_92
+    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->toRgb(Landroid/graphics/Bitmap;)[I
+    invoke-static {v0}, Lcom/tsuki/mai/tools/LuminarTools;->access$700(Landroid/graphics/Bitmap;)[I
 
-    const/4 v13, 0x0
+    move-result-object v4
 
-    goto :goto_107
+    invoke-interface {v6, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    .line 751
-    :cond_105
-    move/from16 v13, v19
+    .line 738
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
+    :try_end_9c
+    .catchall {:try_start_87 .. :try_end_9c} :catchall_a5
 
-    :goto_107
-    if-eqz v13, :cond_10d
+    goto :goto_9f
 
-    .line 752
-    aput-boolean v19, v5, v10
+    .line 732
+    :cond_9d
+    move v13, v4
 
-    .line 753
-    add-int/lit8 v11, v11, 0x1
+    move v12, v5
 
-    .line 756
-    :cond_10d
-    iget-boolean v13, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$guard:Z
+    .line 721
+    :goto_9f
+    add-int/lit8 v11, v17, 0x1
 
-    if-eqz v13, :cond_119
+    move-object v10, v6
 
-    cmpl-float v8, v8, v7
+    move-wide/from16 v5, v20
 
-    if-lez v8, :cond_119
+    goto :goto_3e
 
-    .line 757
-    aput-boolean v19, v6, v10
+    .line 776
+    :catchall_a5
+    move-exception v0
 
-    .line 758
-    add-int/lit8 v12, v12, 0x1
+    :goto_a6
+    move-object v8, v9
+
+    move-wide v5, v15
+
+    goto/16 :goto_218
+
+    .line 741
+    :cond_aa
+    move-wide/from16 v20, v5
+
+    move-object v6, v10
+
+    move v5, v12
+
+    move v4, v13
+
+    :try_start_af
+    invoke-interface {v6}, Ljava/util/List;->size()I
+
+    move-result v8
+    :try_end_b3
+    .catchall {:try_start_af .. :try_end_b3} :catchall_201
+
+    if-ge v8, v0, :cond_bd
+
+    .line 742
+    :try_start_b5
+    const-string v0, "Could not decode frames from layer media"
+    :try_end_b7
+    .catchall {:try_start_b5 .. :try_end_b7} :catchall_a5
+
+    .line 743
+    move-object v4, v0
+
+    const v19, -0x9495
+
+    goto/16 :goto_1e1
+
+    .line 745
+    :cond_bd
+    :try_start_bd
+    invoke-interface {v6}, Ljava/util/List;->size()I
+
+    move-result v8
 
     .line 746
-    :cond_119
-    add-int/lit8 v10, v10, 0x1
+    new-array v0, v8, [Z
 
-    move/from16 v8, v19
+    .line 747
+    new-array v10, v8, [Z
 
-    goto :goto_c7
+    .line 749
+    iget v11, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$sens:F
 
-    .line 761
-    :cond_11e
-    move/from16 v19, v8
+    const/high16 v12, 0x3f800000    # 1.0f
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    sub-float/2addr v12, v11
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    const v11, 0x4019999a    # 2.4f
 
-    const-string v3, "Cadence: "
+    mul-float/2addr v12, v11
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const v11, 0x3dcccccd    # 0.1f
 
-    move-result-object v2
+    add-float/2addr v12, v11
 
-    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    .line 750
+    iget v11, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$thresh:F
 
-    move-result-object v2
+    const/high16 v13, 0x42c80000    # 100.0f
 
-    const-string v3, " freeze frame"
+    sub-float/2addr v13, v11
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 751
+    nop
 
-    move-result-object v2
-    :try_end_135
-    .catchall {:try_start_7b .. :try_end_135} :catchall_18a
+    .line 752
+    new-array v11, v8, [J
+    :try_end_da
+    .catchall {:try_start_bd .. :try_end_da} :catchall_201
 
-    const-string v3, ""
+    .line 753
+    move/from16 v22, v2
 
-    const-string v5, "s"
+    move v7, v14
 
-    move/from16 v6, v19
+    :goto_dd
+    if-ge v7, v8, :cond_176
 
-    if-ne v11, v6, :cond_13f
+    .line 754
+    :try_start_df
+    invoke-interface {v6, v7}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-object v6, v3
+    move-result-object v23
 
-    goto :goto_140
+    move/from16 v24, v14
 
-    :cond_13f
-    move-object v6, v5
+    move-object/from16 v14, v23
 
-    :goto_140
-    :try_start_140
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    check-cast v14, [I
 
-    move-result-object v2
+    move-object/from16 v23, v0
 
-    const-string v6, " \u00b7 "
+    add-int/lit8 v0, v7, -0x1
 
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-interface {v6, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v25
+    :try_end_f1
+    .catchall {:try_start_df .. :try_end_f1} :catchall_16e
 
-    invoke-virtual {v2, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move-object/from16 v26, v3
 
-    move-result-object v2
+    :try_start_f3
+    move-object/from16 v3, v25
 
-    const-string v6, " scene cut"
+    check-cast v3, [I
 
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->mad([I[I)F
+    invoke-static {v14, v3}, Lcom/tsuki/mai/tools/LuminarTools;->access$800([I[I)F
 
-    move-result-object v2
+    move-result v3
 
-    .line 762
-    const/4 v6, 0x1
+    .line 755
+    iget v14, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$detectMode:I
 
-    if-ne v12, v6, :cond_158
+    if-eqz v14, :cond_146
 
-    goto :goto_159
+    cmpg-float v14, v3, v12
 
-    :cond_158
-    move-object v3, v5
+    if-gtz v14, :cond_146
 
-    :goto_159
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 756
+    nop
 
-    move-result-object v2
+    .line 757
+    iget-boolean v14, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$rescue:Z
 
-    const-string v3, " (over "
+    if-eqz v14, :cond_121
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-interface {v6, v7}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v14
 
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    check-cast v14, [I
+
+    invoke-interface {v6, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
-    const-string v2, " sampled frames)"
+    check-cast v0, [I
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    # invokes: Lcom/tsuki/mai/tools/LuminarTools;->blockMad([I[III)F
+    invoke-static {v14, v0, v5, v4}, Lcom/tsuki/mai/tools/LuminarTools;->access$900([I[III)F
 
-    move-result-object v0
+    move-result v0
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const/high16 v14, 0x40200000    # 2.5f
 
-    move-result-object v0
-    :try_end_171
-    .catchall {:try_start_140 .. :try_end_171} :catchall_18a
+    mul-float/2addr v14, v12
+
+    cmpl-float v0, v0, v14
+
+    if-lez v0, :cond_121
+
+    const/4 v0, 0x0
+
+    goto :goto_123
+
+    .line 758
+    :cond_121
+    move/from16 v0, v24
+
+    :goto_123
+    if-eqz v0, :cond_142
+
+    .line 759
+    aput-boolean v24, v23, v7
+
+    .line 760
+    add-int/lit8 v0, v2, 0x1
+
+    mul-long v27, v15, v20
+
+    move/from16 v25, v3
+
+    move v14, v4
+
+    int-to-long v3, v7
+
+    mul-long v27, v27, v3
+
+    add-int/lit8 v3, v8, -0x1
+
+    move/from16 v4, v24
+
+    invoke-static {v4, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v3
+
+    int-to-long v3, v3
+
+    div-long v27, v27, v3
+
+    div-long v27, v27, v20
+
+    aput-wide v27, v11, v2
+
+    move v2, v0
+
+    goto :goto_149
+
+    .line 758
+    :cond_142
+    move/from16 v25, v3
+
+    move v14, v4
+
+    goto :goto_149
+
+    .line 755
+    :cond_146
+    move/from16 v25, v3
+
+    move v14, v4
 
     .line 763
-    if-gtz v11, :cond_17a
+    :goto_149
+    iget-boolean v0, v1, Lcom/tsuki/mai/tools/LuminarTools$14;->val$guard:Z
 
-    if-lez v12, :cond_176
+    if-eqz v0, :cond_15a
 
-    goto :goto_17a
+    cmpl-float v0, v25, v13
 
+    if-lez v0, :cond_15a
+
+    .line 764
+    const/16 v24, 0x1
+
+    aput-boolean v24, v10, v7
+    :try_end_155
+    .catchall {:try_start_f3 .. :try_end_155} :catchall_168
+
+    .line 765
+    move/from16 v0, v22
+
+    add-int/lit8 v22, v0, 0x1
+
+    goto :goto_15e
+
+    .line 763
+    :cond_15a
+    move/from16 v0, v22
+
+    .line 753
+    move/from16 v22, v0
+
+    :goto_15e
+    add-int/lit8 v7, v7, 0x1
+
+    move v4, v14
+
+    move-object/from16 v0, v23
+
+    move-object/from16 v3, v26
+
+    const/4 v14, 0x1
+
+    goto/16 :goto_dd
+
+    .line 776
+    :catchall_168
+    move-exception v0
+
+    move-object v8, v9
+
+    move-wide v5, v15
+
+    move-object/from16 v3, v26
+
+    goto :goto_173
+
+    :catchall_16e
+    move-exception v0
+
+    move-object/from16 v26, v3
+
+    move-object v8, v9
+
+    move-wide v5, v15
+
+    :goto_173
+    const/4 v2, 0x0
+
+    goto/16 :goto_216
+
+    .line 768
     :cond_176
-    const v2, -0xa8265d
+    move-object/from16 v26, v3
 
-    goto :goto_17d
+    move/from16 v0, v22
 
-    :cond_17a
-    :goto_17a
-    const v2, -0x855d09
-
-    :goto_17d
-    move/from16 v18, v2
-
-    move-object v2, v0
+    :try_start_17a
+    new-array v3, v2, [J
+    :try_end_17c
+    .catchall {:try_start_17a .. :try_end_17c} :catchall_1f9
 
     .line 769
-    :goto_180
+    const/4 v4, 0x0
+
+    :try_start_17d
+    invoke-static {v11, v4, v3, v4, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    :try_end_180
+    .catchall {:try_start_17d .. :try_end_180} :catchall_1f6
+
+    .line 770
     nop
 
     .line 771
-    :try_start_181
-    invoke-virtual {v4}, Landroid/media/MediaMetadataRetriever;->release()V
-    :try_end_184
-    .catchall {:try_start_181 .. :try_end_184} :catchall_185
-
-    .line 773
-    :goto_184
-    goto :goto_187
+    nop
 
     .line 772
-    :catchall_185
+    :try_start_182
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "Cadence: "
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    const-string v5, " freeze frame"
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+    :try_end_197
+    .catchall {:try_start_182 .. :try_end_197} :catchall_1f2
+
+    const-string v5, ""
+
+    const-string v6, "s"
+
+    const/4 v7, 0x1
+
+    if-ne v2, v7, :cond_1a0
+
+    move-object v7, v5
+
+    goto :goto_1a1
+
+    :cond_1a0
+    move-object v7, v6
+
+    :goto_1a1
+    :try_start_1a1
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    const-string v7, " \u00b7 "
+
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    const-string v7, " scene cut"
+
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    .line 773
+    const/4 v7, 0x1
+
+    if-ne v0, v7, :cond_1b9
+
+    goto :goto_1ba
+
+    :cond_1b9
+    move-object v5, v6
+
+    :goto_1ba
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    const-string v5, " (over "
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    const-string v5, " sampled frames)"
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+    :try_end_1d2
+    .catchall {:try_start_1a1 .. :try_end_1d2} :catchall_1f2
+
+    .line 774
+    if-gtz v2, :cond_1db
+
+    if-lez v0, :cond_1d7
+
+    goto :goto_1db
+
+    :cond_1d7
+    const v0, -0xa8265d
+
+    goto :goto_1de
+
+    :cond_1db
+    :goto_1db
+    const v0, -0x855d09
+
+    :goto_1de
+    move/from16 v19, v0
+
+    move v7, v8
+
+    .line 780
+    :goto_1e1
+    nop
+
+    .line 782
+    :try_start_1e2
+    invoke-virtual {v9}, Landroid/media/MediaMetadataRetriever;->release()V
+    :try_end_1e5
+    .catchall {:try_start_1e2 .. :try_end_1e5} :catchall_1e6
+
+    .line 784
+    :goto_1e5
+    goto :goto_1e8
+
+    .line 783
+    :catchall_1e6
     move-exception v0
 
-    goto :goto_184
+    goto :goto_1e5
+
+    .line 787
+    :goto_1e8
+    move-object v5, v4
+
+    move v4, v2
+
+    move-object v2, v5
+
+    move-object v5, v3
+
+    move v8, v7
+
+    move-wide v6, v15
+
+    move/from16 v3, v19
+
+    goto/16 :goto_245
 
     .line 776
-    :goto_187
-    move/from16 v0, v18
-
-    goto :goto_1b6
-
-    .line 765
-    :catchall_18a
+    :catchall_1f2
     move-exception v0
 
-    move-object v3, v4
+    move v7, v8
 
-    goto :goto_18f
+    goto/16 :goto_a6
 
-    :catchall_18d
+    :catchall_1f6
     move-exception v0
 
-    const/4 v3, 0x0
+    move v2, v4
 
-    .line 766
-    :goto_18f
-    :try_start_18f
-    new-instance v2, Ljava/lang/StringBuilder;
+    goto :goto_205
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    :catchall_1f9
+    move-exception v0
 
-    const-string v4, "Cadence scan failed: "
+    const/4 v4, 0x0
 
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move v2, v4
 
-    move-result-object v2
+    move-object v8, v9
+
+    move-wide v5, v15
+
+    move-object/from16 v3, v26
+
+    goto :goto_216
+
+    :catchall_201
+    move-exception v0
+
+    move v4, v2
+
+    move-object/from16 v26, v3
+
+    :goto_205
+    move-object v8, v9
+
+    move-wide v5, v15
+
+    goto :goto_216
+
+    :catchall_208
+    move-exception v0
+
+    move v4, v2
+
+    move-object/from16 v26, v3
+
+    move-wide/from16 v20, v5
+
+    move-object v8, v9
+
+    goto :goto_216
+
+    :catchall_210
+    move-exception v0
+
+    move v4, v2
+
+    move-object/from16 v26, v3
+
+    move-wide/from16 v20, v5
+
+    :goto_216
+    const/16 v7, 0x18
+
+    .line 777
+    :goto_218
+    :try_start_218
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v9, "Cadence scan failed: "
+
+    invoke-virtual {v4, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -681,92 +931,116 @@
 
     move-result-object v0
 
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
-    :try_end_1aa
-    .catchall {:try_start_18f .. :try_end_1aa} :catchall_1ca
-
-    .line 767
-    nop
-
-    .line 769
-    if-eqz v3, :cond_1b3
-
-    .line 771
-    :try_start_1ad
-    invoke-virtual {v3}, Landroid/media/MediaMetadataRetriever;->release()V
-    :try_end_1b0
-    .catchall {:try_start_1ad .. :try_end_1b0} :catchall_1b1
-
-    .line 773
-    :goto_1b0
-    goto :goto_1b3
-
-    .line 772
-    :catchall_1b1
-    move-exception v0
-
-    goto :goto_1b0
-
-    .line 776
-    :cond_1b3
-    :goto_1b3
-    const v0, -0x9495
-
-    .line 777
-    :goto_1b6
-    nop
+    move-result-object v4
+    :try_end_233
+    .catchall {:try_start_218 .. :try_end_233} :catchall_25d
 
     .line 778
     nop
 
-    .line 779
-    new-instance v3, Landroid/os/Handler;
+    .line 780
+    if-eqz v8, :cond_23c
+
+    .line 782
+    :try_start_236
+    invoke-virtual {v8}, Landroid/media/MediaMetadataRetriever;->release()V
+    :try_end_239
+    .catchall {:try_start_236 .. :try_end_239} :catchall_23a
+
+    .line 784
+    :goto_239
+    goto :goto_23c
+
+    .line 783
+    :catchall_23a
+    move-exception v0
+
+    goto :goto_239
+
+    .line 787
+    :cond_23c
+    :goto_23c
+    move-object v8, v4
+
+    move v4, v2
+
+    move-object v2, v8
+
+    move v8, v7
+
+    move-wide v6, v5
+
+    move-object v5, v3
+
+    const v3, -0x9495
+
+    .line 788
+    :goto_245
+    nop
+
+    .line 789
+    nop
+
+    .line 790
+    nop
+
+    .line 791
+    nop
+
+    .line 792
+    nop
+
+    .line 793
+    nop
+
+    .line 794
+    new-instance v9, Landroid/os/Handler;
 
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
-    move-result-object v4
+    move-result-object v0
 
-    invoke-direct {v3, v4}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    invoke-direct {v9, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 780
-    new-instance v4, Lcom/tsuki/mai/tools/LuminarTools$14$1;
+    .line 795
+    new-instance v0, Lcom/tsuki/mai/tools/LuminarTools$14$1;
 
-    invoke-direct {v4, v1, v2, v0}, Lcom/tsuki/mai/tools/LuminarTools$14$1;-><init>(Lcom/tsuki/mai/tools/LuminarTools$14;Ljava/lang/String;I)V
+    invoke-direct/range {v0 .. v8}, Lcom/tsuki/mai/tools/LuminarTools$14$1;-><init>(Lcom/tsuki/mai/tools/LuminarTools$14;Ljava/lang/String;II[JJI)V
 
-    invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v9, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 790
+    .line 817
     return-void
 
-    .line 769
-    :catchall_1ca
+    .line 780
+    :catchall_25d
     move-exception v0
 
-    move-object v2, v0
+    move-object v1, v0
 
-    if-eqz v3, :cond_1d3
+    if-eqz v8, :cond_266
 
-    .line 771
-    :try_start_1ce
-    invoke-virtual {v3}, Landroid/media/MediaMetadataRetriever;->release()V
-    :try_end_1d1
-    .catchall {:try_start_1ce .. :try_end_1d1} :catchall_1d2
+    .line 782
+    :try_start_261
+    invoke-virtual {v8}, Landroid/media/MediaMetadataRetriever;->release()V
+    :try_end_264
+    .catchall {:try_start_261 .. :try_end_264} :catchall_265
 
-    .line 773
-    goto :goto_1d3
+    .line 784
+    goto :goto_266
 
-    .line 772
-    :catchall_1d2
+    .line 783
+    :catchall_265
     move-exception v0
 
-    .line 775
-    :cond_1d3
-    :goto_1d3
-    throw v2
+    .line 786
+    :cond_266
+    :goto_266
+    throw v1
 .end method
