@@ -36,12 +36,27 @@ public final class CadenceTest {
   }
 
   private static void sceneCutActionsAreDistinct() {
-    int w=8,h=8; float[] a=solid(w,h,0),b=solid(w,h,1); float t=.25f;
-    float[] snap=b.clone(),hold=solid(w,h,.1f),fade=blend(a,b,t);
+    int w=8,h=8; float[] a=solid(w,h,0),b=solid(w,h,1); Frames src=new Frames(new float[][]{a,b},w,h);
+    float[] snap=null,hold=null,fade=null,skip=null;
+    for(int action=0;action<4;action++) {
+      Pipeline.Config c=new Pipeline.Config(); c.timeMode=2;c.manual=.25f;c.guard=true;c.cutThreshold=38;c.cutAction=action;
+      Pipeline p=new Pipeline(new Engine((m,in,out)->java.util.Arrays.fill(out,0),4),c);
+      float[] value=p.render(src,0,1);
+      if(action==0)snap=value; else if(action==1)hold=value; else if(action==2)fade=value; else skip=value;
+    }
+    check(snap!=null && hold!=null && fade!=null && skip==null,"skip action must omit the frame");
     check(!java.util.Arrays.equals(snap,hold),"snap and hold must differ");
     check(!java.util.Arrays.equals(snap,fade),"snap and crossfade must differ");
     check(!java.util.Arrays.equals(hold,fade),"hold and crossfade must differ");
-    check(true,"skip is an explicit null frame decision in Pipeline.render");
+    check(Math.abs(snap[0]-1f)<1e-6 && Math.abs(hold[0])<1e-6,"snap uses new shot; hold keeps previous shot");
+    check(Math.abs(fade[0]-.25f)<1e-6,"crossfade uses the cut timestep");
+  }
+
+  private static void searchRangeIsHonoured() {
+    int w=16,h=16;
+    Frames f=new Frames(new float[][]{solid(w,h,0),solid(w,h,0),solid(w,h,0),solid(w,h,1)},w,h);
+    Cadence.Decision shortSearch=Cadence.resolve(f,0,1,.5,1,1f,5,false,w,h);
+    check(shortSearch.allCandidatesFrozen && shortSearch.frameB==0,"range=1 must hold when no unique frame is in window");
   }
 
   private static void timeModesAndPresetsAreDeterministic() {
@@ -64,6 +79,7 @@ public final class CadenceTest {
     particleRescueKeepsSmallMotion();
     sceneCutThresholdMatchesSpecification();
     sceneCutActionsAreDistinct();
+    searchRangeIsHonoured();
     timeModesAndPresetsAreDeterministic();
     System.out.println("PASS: cadence duplicate removal, particle rescue, scene cuts, cut actions, presets and time controls");
   }
