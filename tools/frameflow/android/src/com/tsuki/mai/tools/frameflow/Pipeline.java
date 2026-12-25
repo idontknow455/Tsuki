@@ -230,29 +230,35 @@ public final class Pipeline {
     for(int i=0;i<quality;i++) gaussianBlend(flow,w,h,.5f);
     gaussianBlend(flow,w,h,clamp(c.smoothing,0,100)/100f);
     float alpha=1f-clamp(c.fluidity,0,100)/100f*.9f;
-    if(previousFlow!=null && previousFlow.length==flow.length) {
+    int temporalLength=w*h*4;
+    if(previousFlow!=null && previousFlow.length==temporalLength) {
       for(int p=0;p<w*h;p++) for(int k=0;k<4;k++) {
-        int i=p*5+k; flow[i]=alpha*flow[i]+(1f-alpha)*previousFlow[i];
+        int fi=p*5+k,pi=p*4+k;
+        flow[fi]=alpha*flow[fi]+(1f-alpha)*previousFlow[pi];
       }
     }
-    if(previousFlow==null || previousFlow.length!=flow.length) previousFlow=new float[flow.length];
-    System.arraycopy(flow,0,previousFlow,0,flow.length);
+    if(previousFlow==null || previousFlow.length!=temporalLength) previousFlow=new float[temporalLength];
+    for(int p=0;p<w*h;p++) for(int k=0;k<4;k++) previousFlow[p*4+k]=flow[p*5+k];
     return engine.compositeFullres(a,b,w,h,flow,t);
   }
 
   private void gaussianBlend(float[] flow,int width,int height,float weight) {
     if(weight<=0) return;
-    if(gaussianScratch==null || gaussianScratch.length!=flow.length) gaussianScratch=new float[flow.length];
-    System.arraycopy(flow,0,gaussianScratch,0,flow.length);
-    for(int y=0;y<height;y++) for(int x=0;x<width;x++) for(int k=0;k<4;k++) {
-      float sum=0;
-      for(int dy=-1;dy<=1;dy++) for(int dx=-1;dx<=1;dx++) {
-        int xx=Math.max(0,Math.min(width-1,x+dx)), yy=Math.max(0,Math.min(height-1,y+dy));
-        float kernel=(2-Math.abs(dx))*(2-Math.abs(dy))/16f;
-        sum+=gaussianScratch[(yy*width+xx)*5+k]*kernel;
+    int pixels=width*height;
+    if(gaussianScratch==null || gaussianScratch.length!=pixels) gaussianScratch=new float[pixels];
+    // Process four flow planes one at a time; the mask logit is never smoothed.
+    for(int k=0;k<4;k++) {
+      for(int p=0;p<pixels;p++) gaussianScratch[p]=flow[p*5+k];
+      for(int y=0;y<height;y++) for(int x=0;x<width;x++) {
+        float sum=0;
+        for(int dy=-1;dy<=1;dy++) for(int dx=-1;dx<=1;dx++) {
+          int xx=Math.max(0,Math.min(width-1,x+dx)), yy=Math.max(0,Math.min(height-1,y+dy));
+          float kernel=(2-Math.abs(dx))*(2-Math.abs(dy))/16f;
+          sum+=gaussianScratch[yy*width+xx]*kernel;
+        }
+        int i=(y*width+x)*5+k;
+        flow[i]+=(sum-flow[i])*weight;
       }
-      int i=(y*width+x)*5+k;
-      flow[i]+=(sum-flow[i])*weight;
     }
   }
 
