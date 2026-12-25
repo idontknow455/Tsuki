@@ -173,21 +173,19 @@ public final class Pipeline {
       lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
       return previousOutput.clone();
     }
-    float[] ai=Engine.resize(pair.a,w,h,3,engine.S,engine.S);
-    float[] bi=Engine.resize(pair.b,w,h,3,engine.S,engine.S);
-    float[] flow=engine.flow(ai,bi,pair.t);
+    float[] flow=engine.flowTiled(pair.a,pair.b,w,h,pair.t);
     if(c.antiWarp) {
-      float[] reverse=engine.flow(bi,ai,1f-pair.t);
-      float[] reverseOutput=engine.composite(pair.b,pair.a,w,h,reverse,1f-pair.t);
+      float[] reverse=engine.flowTiled(pair.b,pair.a,w,h,1f-pair.t);
+      float[] reverseOutput=engine.compositeFullres(pair.b,pair.a,w,h,reverse,1f-pair.t);
       float[] forwardOutput=filteredComposite(pair.a,pair.b,w,h,flow,pair.t);
       float[] result=blend(forwardOutput,reverseOutput,clamp(c.shield,0,100)/100f);
-      if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur,engine.S);
+      if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur);
       previousOutput=result.clone(); previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"ifnet+anti-warp",false,false);
       return result;
     }
     float[] result=filteredComposite(pair.a,pair.b,w,h,flow,pair.t);
-    if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur,engine.S);
+    if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur);
     previousOutput=result.clone(); previousOutputIndex=outputFrame;
     lastInfo=new RenderInfo(a,b,removed,t,"ifnet",false,false);
     return result;
@@ -197,7 +195,7 @@ public final class Pipeline {
     int segments=level==2||level==4||level==8?level:1;
     float[] left=a,right=b; float local=t; int remaining=segments;
     while(remaining>1) {
-      float[] mid=engine.interpolate(left,right,w,h,.5f);
+      float[] mid=engine.interpolateTiled(left,right,w,h,.5f);
       remaining/=2;
       if(local<.5f) { right=mid; local*=2f; }
       else { left=mid; local=(local-.5f)*2f; }
@@ -207,38 +205,37 @@ public final class Pipeline {
 
   private float[] filteredComposite(float[] a,float[] b,int w,int h,float[] flow,float t) {
     int quality=Math.max(1,Math.min(3,c.pyramid));
-    for(int i=0;i<quality;i++) gaussianBlend(flow,engine.S,.5f);
-    gaussianBlend(flow,engine.S,clamp(c.smoothing,0,100)/100f);
+    for(int i=0;i<quality;i++) gaussianBlend(flow,w,h,.5f);
+    gaussianBlend(flow,w,h,clamp(c.smoothing,0,100)/100f);
     float alpha=1f-clamp(c.fluidity,0,100)/100f*.9f;
     if(previousFlow!=null && previousFlow.length==flow.length) {
-      for(int p=0;p<engine.S*engine.S;p++) for(int k=0;k<4;k++) {
+      for(int p=0;p<w*h;p++) for(int k=0;k<4;k++) {
         int i=p*5+k; flow[i]=alpha*flow[i]+(1f-alpha)*previousFlow[i];
       }
     }
     previousFlow=flow.clone();
-    return engine.composite(a,b,w,h,flow,t);
+    return engine.compositeFullres(a,b,w,h,flow,t);
   }
 
-  private static void gaussianBlend(float[] flow,int size,float weight) {
+  private static void gaussianBlend(float[] flow,int width,int height,float weight) {
     if(weight<=0) return;
     float[] original=flow.clone();
-    for(int y=0;y<size;y++) for(int x=0;x<size;x++) for(int k=0;k<4;k++) {
+    for(int y=0;y<height;y++) for(int x=0;x<width;x++) for(int k=0;k<4;k++) {
       float sum=0;
       for(int dy=-1;dy<=1;dy++) for(int dx=-1;dx<=1;dx++) {
-        int xx=Math.max(0,Math.min(size-1,x+dx)), yy=Math.max(0,Math.min(size-1,y+dy));
+        int xx=Math.max(0,Math.min(width-1,x+dx)), yy=Math.max(0,Math.min(height-1,y+dy));
         float kernel=(2-Math.abs(dx))*(2-Math.abs(dy))/16f;
-        sum+=original[(yy*size+xx)*5+k]*kernel;
+        sum+=original[(yy*width+xx)*5+k]*kernel;
       }
-      int i=(y*size+x)*5+k;
+      int i=(y*width+x)*5+k;
       flow[i]+= (sum-flow[i])*weight;
     }
   }
 
-  /** RSMB approximation: sample the final frame along the first IFNet flow vector. */
-  private static float[] rsmb(float[] image,int w,int h,float[] flow,float t,float amount,int modelSize) {
+  /** RSMB is a documented flow-based approximation; the compiled shader is unavailable. */
+  private static float[] rsmb(float[] image,int w,int h,float[] f,float t,float amount) {
     float strength=clamp(amount,0,100)/100f;
     int samples=Math.max(3,Math.min(9,3+Math.round(strength*6)));
-    float[] f=Engine.resize(flow,modelSize,modelSize,5,w,h);
     float[] out=new float[image.length];
     for(int y=0;y<h;y++) for(int x=0;x<w;x++) {
       int p=y*w+x; float sum0=0,sum1=0,sum2=0;
