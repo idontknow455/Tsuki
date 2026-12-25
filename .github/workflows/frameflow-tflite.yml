@@ -72,7 +72,7 @@ jobs:
             BUILD="/tmp/frameflow-native-$ABI"
             cmake -S tools/frameflow/native -B "$BUILD" \
               -DCMAKE_TOOLCHAIN_FILE="$ANDROID_HOME/ndk/27.2.12479018/build/cmake/android.toolchain.cmake" \
-              -DANDROID_ABI="$ABI" -DANDROID_PLATFORM=android-26 -DANDROID_STL=c++_shared \
+              -DANDROID_ABI="$ABI" -DANDROID_PLATFORM=android-26 -DANDROID_STL=c++_static \
               -DCMAKE_BUILD_TYPE=Release
             cmake --build "$BUILD" --config Release --parallel 2
             LIB=$(find "$BUILD" -name libframeflow_native.so -type f -print -quit)
