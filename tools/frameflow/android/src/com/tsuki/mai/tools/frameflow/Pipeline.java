@@ -113,7 +113,6 @@ public final class Pipeline {
     float t=(float)(pos-a);
     float[] A=source.frame(a);
     if(b==a || t<=1e-7f) {
-      previousFlow=null;
       previousOutput=A;
       previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,a,0,0f,"source",false,false);
@@ -123,7 +122,6 @@ public final class Pipeline {
     if(c.freeze!=0) {
       Cadence.Decision d=Cadence.resolve(source,a,b,pos,c.search,c.sensitivity,c.freeze,c.particle,w,h);
       if(d.allCandidatesFrozen) {
-        previousFlow=null;
         previousOutput=A;
         previousOutputIndex=outputFrame;
         lastInfo=new RenderInfo(a,a,d.removedDuplicates,0f,"freeze-hold",false,false);
@@ -158,19 +156,19 @@ public final class Pipeline {
       return previousOutput;
     }
     if(t<=1e-7f) {
-      previousFlow=null; previousOutput=A; previousOutputIndex=outputFrame;
+      previousOutput=A; previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"source",false,false);
       return previousOutput;
     }
 
     Pair pair=cascadePair(A,B,t,c.cascade,w,h,c.halfResolution);
     if(pair.t<=1e-7f) {
-      previousFlow=null; previousOutput=pair.a; previousOutputIndex=outputFrame;
+      previousOutput=pair.a; previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
       return previousOutput;
     }
     if(pair.t>=1f-1e-7f) {
-      previousFlow=null; previousOutput=pair.b; previousOutputIndex=outputFrame;
+      previousOutput=pair.b; previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
       return previousOutput;
     }
