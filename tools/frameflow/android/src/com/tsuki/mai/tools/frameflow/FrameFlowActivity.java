@@ -45,6 +45,9 @@ public final class FrameFlowActivity extends Activity {
   private Button openButton,renderButton,exportButton,cancelButton;
   private Video video;
   private TFLiteNet net;
+  private LiteRtNet liteRtNet;
+  private Engine.Net activeNet;
+  private String activeBackend="not loaded";
   private Engine engine;
   private int loadedSize=-1;
   private float maxFrame=1000;
@@ -88,6 +91,7 @@ public final class FrameFlowActivity extends Activity {
       config.keyframes=null;
       changed();
     }));
+    preset.setSelection(1);
 
     section(root,"Engine");
     check("Half-Resolution Flow Fallback","halfResolution",null);
@@ -323,16 +327,27 @@ public final class FrameFlowActivity extends Activity {
       try{
         int size=MODEL_SIZE;
         if(engine==null||loadedSize!=size){
-          if(net!=null)net.close();
-          net=new TFLiteNet(name->readAsset(name),size,Math.max(1,Runtime.getRuntime().availableProcessors()-1));
-          engine=new Engine(net,size);loadedSize=size;
+          if(net!=null){net.close();net=null;}
+          if(liteRtNet!=null){liteRtNet.close();liteRtNet=null;}
+          activeNet=null;
+          int threads=Math.max(1,Runtime.getRuntime().availableProcessors()-1);
+          try{
+            liteRtNet=new LiteRtNet(getAssets(),size,threads);
+            activeNet=liteRtNet;
+            activeBackend=liteRtNet.delegateName();
+          }catch(Throwable liteRtFailure){
+            liteRtNet=null;
+            net=new TFLiteNet(name->readAsset(name),size,threads);
+            activeNet=net;
+            activeBackend=net.delegateName();
+          }
+          engine=new Engine(activeNet,size);loadedSize=size;
         }
         Pipeline pipeline=new Pipeline(engine,settings);
         if(export){
           v.export(pipeline,settings,destination,cancel,pc->say("Exporting MP4 · "+pc+"%"));
           say(cancel.get()?"Export cancelled":"Export complete");
         }else{
-          long fpsRatio=1;
           int outputFrame=settings.timeMode==2?0:1;
           float[] rendered=pipeline.render(v,outputFrame,.5);
           if(rendered==null){
@@ -341,7 +356,7 @@ public final class FrameFlowActivity extends Activity {
           }
           Bitmap bitmap=v.bitmap(rendered);
           long elapsed=SystemClock.elapsedRealtime()-start;
-          String delegate=net.delegateName();
+          String delegate=activeBackend;
           ui.post(()->{
             preview.setImageBitmap(bitmap);
             setStatus("Preview complete · "+elapsed+" ms",delegate+" · 512 × 512 model tiles · "+(settings.halfResolution?"half-res flow":"full-res flow")+" · cadence "+(settings.freeze==0?"off":"v"+settings.freeze));
