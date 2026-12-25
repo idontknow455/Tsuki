@@ -34,7 +34,7 @@ final class Video implements Pipeline.Source {
   final float fps;
   final int videoTrack;
   private final long videoStartUs;
-  private final int width,height;
+  private final int width,height,codedWidth,codedHeight,rotationDegrees;
 
   Video(Context context,Uri uri) throws Exception {
     this.context=context.getApplicationContext(); this.uri=uri;
@@ -77,11 +77,21 @@ final class Video implements Pipeline.Source {
       int cropTop=format.containsKey("crop-top")?format.getInteger("crop-top"):0;
       int cropRight=format.containsKey("crop-right")?format.getInteger("crop-right"):codedWidth-1;
       int cropBottom=format.containsKey("crop-bottom")?format.getInteger("crop-bottom"):codedHeight-1;
-      width=(cropRight-cropLeft+1)&~1;
-      height=(cropBottom-cropTop+1)&~1;
-      if(width<2 || height<2) throw new IllegalArgumentException("Video dimensions are too small");
+      codedWidth=(cropRight-cropLeft+1)&~1;
+      codedHeight=(cropBottom-cropTop+1)&~1;
+      if(codedWidth<2 || codedHeight<2) throw new IllegalArgumentException("Video dimensions are too small");
+      int rotation=format.containsKey(MediaFormat.KEY_ROTATION)?format.getInteger(MediaFormat.KEY_ROTATION):0;
+      rotationDegrees=((rotation%360)+360)%360;
+      if(rotationDegrees!=0&&rotationDegrees!=90&&rotationDegrees!=180&&rotationDegrees!=270)
+        throw new IllegalArgumentException("Unsupported video rotation: "+rotationDegrees+" degrees");
+      width=(rotationDegrees==90||rotationDegrees==270)?codedHeight:codedWidth;
+      height=(rotationDegrees==90||rotationDegrees==270)?codedWidth:codedHeight;
       boolean fullRange=format.containsKey("color-range") && format.getInteger("color-range")==1;
-      decoder=new MediaCodecFrameReader(context,uri,track,framePtsUs,width,height,fullRange);
+      int colorStandard=format.containsKey(MediaFormat.KEY_COLOR_STANDARD)
+          ?format.getInteger(MediaFormat.KEY_COLOR_STANDARD):MediaFormat.COLOR_STANDARD_BT601_NTSC;
+      boolean bt709=colorStandard==MediaFormat.COLOR_STANDARD_BT709 ||
+          colorStandard==MediaFormat.COLOR_STANDARD_BT2020;
+      decoder=new MediaCodecFrameReader(context,uri,track,framePtsUs,codedWidth,codedHeight,fullRange,bt709);
     } finally { extractor.release(); }
   }
 
@@ -97,7 +107,17 @@ final class Video implements Pipeline.Source {
   long frameTimeUs(int index){return framePtsUs[Math.max(0,Math.min(framePtsUs.length-1,index))];}
 
   @Override public float[] frame(int index) {
-    return decoder.frame(index);
+    float[] source=decoder.frame(index);
+    if(rotationDegrees==0)return source;
+    float[] output=new float[width*height*3];
+    for(int y=0;y<codedHeight;y++)for(int x=0;x<codedWidth;x++) {
+      int dx,dy;
+      if(rotationDegrees==90){dx=codedHeight-1-y;dy=x;}
+      else if(rotationDegrees==180){dx=codedWidth-1-x;dy=codedHeight-1-y;}
+      else {dx=y;dy=codedWidth-1-x;}
+      System.arraycopy(source,(y*codedWidth+x)*3,output,(dy*width+dx)*3,3);
+    }
+    return output;
   }
 
   Bitmap bitmap(float[] rgb) {
