@@ -23,6 +23,7 @@ public final class Cadence {
   /** Mean absolute RGB difference in 8-bit intensity units (0..255). */
   public static float mad(float[] a, float[] b, int width, int height) {
     requireFrames(a,b,width,height);
+    if(NativeFrameOps.isAvailable()) return NativeFrameOps.mad(a,b,width,height);
     double sum=0;
     for(int i=0;i<a.length;i++) sum += Math.abs(a[i]-b[i]);
     return (float)(sum * (255.0 / a.length));
@@ -31,16 +32,20 @@ public final class Cadence {
   /** Maximum of the mean absolute differences over an 8-by-8 spatial grid. */
   public static float maxBlockMad(float[] a, float[] b, int width, int height) {
     requireFrames(a,b,width,height);
-    int bw=Math.max(1,width/8), bh=Math.max(1,height/8);
+    if(NativeFrameOps.isAvailable()) return NativeFrameOps.maxBlockMad(a,b,width,height);
     float maximum=0;
-    for(int y=0;y+bh<=height;y+=bh) {
-      for(int x=0;x+bw<=width;x+=bw) {
+    for(int by=0;by<8;by++) {
+      int y0=by*height/8, y1=(by+1)*height/8;
+      if(y1<=y0) continue;
+      for(int bx=0;bx<8;bx++) {
+        int x0=bx*width/8, x1=(bx+1)*width/8;
+        if(x1<=x0) continue;
         double sum=0;
-        for(int yy=y;yy<y+bh;yy++) {
-          int start=(yy*width+x)*3, end=(yy*width+x+bw)*3;
-          for(int i=start;i<end;i++) sum += Math.abs(a[i]-b[i]);
+        for(int y=y0;y<y1;y++) {
+          int start=(y*width+x0)*3, end=(y*width+x1)*3;
+          for(int i=start;i<end;i++) sum+=Math.abs(a[i]-b[i]);
         }
-        float d=(float)(sum*255.0/((bw*bh)*3));
+        float d=(float)(sum*255.0/((x1-x0)*(y1-y0)*3));
         if(d>maximum) maximum=d;
       }
     }
