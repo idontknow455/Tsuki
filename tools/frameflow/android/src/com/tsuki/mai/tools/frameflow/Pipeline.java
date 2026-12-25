@@ -62,10 +62,21 @@ public final class Pipeline {
   private float[] previousOutput;
   private int previousOutputIndex=Integer.MIN_VALUE;
   private RenderInfo lastInfo;
+  private final double[] keyframePrefix;
+  private final float keyframeTailSpeed;
 
   public Pipeline(Engine engine,Config config) {
     if(engine==null || config==null) throw new IllegalArgumentException("engine/config is null");
     this.engine=engine; this.c=config;
+    if(config.integrateKeyframes && config.keyframes!=null && config.keyframes.length>0) {
+      keyframePrefix=new double[config.keyframes.length+1];
+      for(int i=0;i<config.keyframes.length;i++)
+        keyframePrefix[i+1]=keyframePrefix[i]+clamp(config.keyframes[i],1f,800f)/100.0;
+      keyframeTailSpeed=clamp(config.keyframes[config.keyframes.length-1],1f,800f);
+    } else {
+      keyframePrefix=null;
+      keyframeTailSpeed=clamp(config.speed,1f,800f);
+    }
   }
 
   /** fpsRatio = sourceFPS / outputFPS. */
@@ -75,9 +86,10 @@ public final class Pipeline {
     double position;
     if(c.timeMode==2) position=c.manual;
     else if(c.timeMode==1) {
-      if(c.integrateKeyframes && c.keyframes!=null && c.keyframes.length>0) {
-        position=0;
-        for(int i=0;i<outputFrame;i++) position += fpsRatio*clamp(c.keyframes[Math.min(i,c.keyframes.length-1)],1f,800f)/100.0;
+      if(keyframePrefix!=null) {
+        int count=Math.min(outputFrame,keyframePrefix.length-1);
+        position=fpsRatio*keyframePrefix[count];
+        if(outputFrame>count) position+=(outputFrame-count)*fpsRatio*keyframeTailSpeed/100.0;
       } else position=outputFrame*fpsRatio*clamp(c.speed,1f,800f)/100.0;
     } else position=outputFrame*fpsRatio;
     return position+c.offset;
