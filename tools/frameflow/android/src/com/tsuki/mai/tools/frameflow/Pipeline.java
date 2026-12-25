@@ -120,7 +120,7 @@ public final class Pipeline {
     }
     int removed=0;
     if(c.freeze!=0) {
-      Cadence.Decision d=Cadence.resolve(source,a,b,pos,c.search,c.sensitivity,c.freeze,c.particle,w,h);
+      Cadence.Decision d=Cadence.resolve(source,A,a,b,pos,c.search,c.sensitivity,c.freeze,c.particle,w,h);
       if(d.allCandidatesFrozen) {
         previousOutput=A;
         previousOutputIndex=outputFrame;
