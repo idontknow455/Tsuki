@@ -32,7 +32,7 @@ import java.util.function.IntConsumer;
 /** FrameFlow editor screen: complete control surface backed by Pipeline and the real IFNet models. */
 public final class FrameFlowActivity extends Activity {
   private static final int PICK_VIDEO=7401, CREATE_VIDEO=7402;
-  private static final int FULL_MODEL_SIZE=512, HALF_MODEL_SIZE=256;
+  private static final int MODEL_SIZE=512;
   private final Pipeline.Config config=Pipeline.Config.preset(0);
   private final Handler ui=new Handler(Looper.getMainLooper());
   private final ExecutorService worker=Executors.newSingleThreadExecutor();
@@ -317,15 +317,14 @@ public final class FrameFlowActivity extends Activity {
     if(export&&config.timeMode==2){setStatus("Manual mode is preview-only","Select Auto or Speed % to export a moving video.");return;}
     final Video v=video;final Pipeline.Config settings=snapshot();
     busy=true;cancel.set(false);syncUi();
-    setStatus(export?"Preparing MP4 export":"Rendering preview", "Loading "+(settings.halfResolution?"256":"512")+" × "+(settings.halfResolution?"256":"512")+" IFNet models…");
+    setStatus(export?"Preparing MP4 export":"Rendering preview", "Fixed 512 × 512 IFNet tiles · "+(settings.halfResolution?"half-resolution flow":"full-resolution flow")+"…");
     worker.execute(()->{
       long start=SystemClock.elapsedRealtime();
       try{
-        int size=settings.halfResolution?HALF_MODEL_SIZE:FULL_MODEL_SIZE;
+        int size=MODEL_SIZE;
         if(engine==null||loadedSize!=size){
           if(net!=null)net.close();
-          String folder=settings.halfResolution?"frameflow/half":"frameflow";
-          net=new TFLiteNet(name->readAsset(name),size,Math.max(1,Runtime.getRuntime().availableProcessors()-1),folder);
+          net=new TFLiteNet(name->readAsset(name),size,Math.max(1,Runtime.getRuntime().availableProcessors()-1));
           engine=new Engine(net,size);loadedSize=size;
         }
         Pipeline pipeline=new Pipeline(engine,settings);
@@ -345,7 +344,7 @@ public final class FrameFlowActivity extends Activity {
           String delegate=net.delegateName();
           ui.post(()->{
             preview.setImageBitmap(bitmap);
-            setStatus("Preview complete · "+elapsed+" ms",delegate+" · "+size+" × "+size+" flow · cadence "+(settings.freeze==0?"off":"v"+settings.freeze));
+            setStatus("Preview complete · "+elapsed+" ms",delegate+" · 512 × 512 model tiles · "+(settings.halfResolution?"half-res flow":"full-res flow")+" · cadence "+(settings.freeze==0?"off":"v"+settings.freeze));
             busy=false;syncUi();
           });
           return;
