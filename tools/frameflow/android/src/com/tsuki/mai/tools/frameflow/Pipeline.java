@@ -131,6 +131,7 @@ public final class Pipeline {
       return previousOutput;
     }
     int removed=0;
+    float[] resolvedB=null;
     if(c.freeze!=0) {
       Cadence.Decision d=Cadence.resolve(source,A,a,b,pos,c.search,c.sensitivity,c.freeze,c.particle,w,h);
       if(d.allCandidatesFrozen) {
@@ -139,9 +140,9 @@ public final class Pipeline {
         lastInfo=new RenderInfo(a,a,d.removedDuplicates,0f,"freeze-hold",false,false);
         return previousOutput;
       }
-      b=d.frameB; t=d.timestep; removed=d.removedDuplicates;
+      b=d.frameB; t=d.timestep; removed=d.removedDuplicates; resolvedB=d.frameBData;
     }
-    float[] B=source.frame(b);
+    float[] B=resolvedB!=null?resolvedB:source.frame(b);
     boolean cut=c.guard && Cadence.isSceneCut(A,B,w,h,c.cutThreshold);
     if(cut) {
       previousFlow=null;
