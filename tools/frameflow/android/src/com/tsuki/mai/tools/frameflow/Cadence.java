@@ -15,8 +15,9 @@ public final class Cadence {
     public final float timestep;
     public final int removedDuplicates;
     public final boolean allCandidatesFrozen;
-    Decision(int a, int b, float t, int removed, boolean all) {
-      frameA=a; frameB=b; timestep=t; removedDuplicates=removed; allCandidatesFrozen=all;
+    public final float[] frameBData;
+    Decision(int a,int b,float t,int removed,boolean all,float[] frameData) {
+      frameA=a;frameB=b;timestep=t;removedDuplicates=removed;allCandidatesFrozen=all;frameBData=frameData;
     }
   }
 
@@ -85,11 +86,11 @@ public final class Cadence {
       int searchRange,float sensitivity,int freezeMode,boolean particleRescue,int width,int height) {
     if(source==null)throw new IllegalArgumentException("source is null");
     if(a<0||b<a||b>=source.count())throw new IllegalArgumentException("invalid cadence frame range");
-    if(freezeMode==0||b==a)return new Decision(a,b,(float)(sourcePosition-a),0,false);
+    if(freezeMode==0||b==a)return new Decision(a,b,(float)(sourcePosition-a),0,false,null);
     boolean v4=freezeMode==4;
     float[] candidate=source.frame(b);
     if(!isFrozen(first,candidate,width,height,sensitivity,v4,particleRescue))
-      return new Decision(a,b,(float)(sourcePosition-a),0,false);
+      return new Decision(a,b,(float)(sourcePosition-a),0,false,candidate);
     int range=searchRange==0?4:Math.max(1,Math.min(16,searchRange));
     int end=Math.min(source.count()-1,b+range);
     int previousIndex=b,removed=1;
@@ -99,13 +100,13 @@ public final class Cadence {
       float[] next=source.frame(nextIndex);
       if(!isFrozen(previous,next,width,height,sensitivity,v4,particleRescue)) {
         float t=(float)((sourcePosition-a)/(double)(nextIndex-a));
-        return new Decision(a,nextIndex,clamp(t,0f,1f),removed,false);
+        return new Decision(a,nextIndex,clamp(t,0f,1f),removed,false,next);
       }
       previousIndex=nextIndex;
       previous=next;
       removed++;
     }
-    return new Decision(a,a,0f,removed,true);
+    return new Decision(a,a,0f,removed,true,null);
   }
 
   private static void requireFrames(float[] a,float[] b,int w,int h) {
