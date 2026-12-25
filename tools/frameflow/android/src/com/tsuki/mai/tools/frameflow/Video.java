@@ -9,7 +9,6 @@ import android.media.MediaCodec;
 import android.media.MediaCodecInfo;
 import android.media.MediaExtractor;
 import android.media.MediaFormat;
-import android.media.MediaMetadataRetriever;
 import android.media.MediaMuxer;
 import android.net.Uri;
 import android.os.ParcelFileDescriptor;
@@ -19,25 +18,19 @@ import java.nio.ByteBuffer;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.function.IntConsumer;
 
 /**
  * Timestamp-indexed frame source and H.264 MP4 writer with AAC passthrough.
- * MediaMetadataRetriever is asked for frames at exact indexed extractor PTS values;
- * it is not asked to guess timestamps from a rounded nominal frame rate.
+ * MediaCodec decodes indexed extractor PTS values sequentially to YUV420 Images.
  */
 final class Video implements Pipeline.Source {
   private final Context context;
   private final Uri uri;
-  private final MediaMetadataRetriever retriever = new MediaMetadataRetriever();
+  private final MediaCodecFrameReader decoder;
   private final long[] framePtsUs;
-  private final Map<Integer,float[]> cache = new LinkedHashMap<Integer,float[]>(4,.75f,true);
-  private long cacheBytes=0;
-  private static final long MAX_CACHE_BYTES=16L*1024L*1024L;
   final float fps;
   final int videoTrack;
   private final long videoStartUs;
@@ -45,7 +38,6 @@ final class Video implements Pipeline.Source {
 
   Video(Context context,Uri uri) throws Exception {
     this.context=context.getApplicationContext(); this.uri=uri;
-    retriever.setDataSource(context,uri);
     MediaExtractor extractor=new MediaExtractor();
     try {
       extractor.setDataSource(context,uri,null);
@@ -79,12 +71,17 @@ final class Video implements Pipeline.Source {
       videoStartUs=framePtsUs[0];
       double totalDuration=framePtsUs.length>1 ? framePtsUs[framePtsUs.length-1]-videoStartUs : 33333;
       fps=framePtsUs.length>1 ? (float)((framePtsUs.length-1)*1_000_000.0/Math.max(1,totalDuration)) : readNominalFps(format);
-      Bitmap first=retriever.getFrameAtTime(videoStartUs,MediaMetadataRetriever.OPTION_CLOSEST);
-      if(first==null) throw new IllegalArgumentException("Cannot decode the first video frame");
-      width=first.getWidth() & ~1;
-      height=first.getHeight() & ~1;
-      first.recycle();
+      int codedWidth=format.getInteger(MediaFormat.KEY_WIDTH);
+      int codedHeight=format.getInteger(MediaFormat.KEY_HEIGHT);
+      int cropLeft=format.containsKey("crop-left")?format.getInteger("crop-left"):0;
+      int cropTop=format.containsKey("crop-top")?format.getInteger("crop-top"):0;
+      int cropRight=format.containsKey("crop-right")?format.getInteger("crop-right"):codedWidth-1;
+      int cropBottom=format.containsKey("crop-bottom")?format.getInteger("crop-bottom"):codedHeight-1;
+      width=(cropRight-cropLeft+1)&~1;
+      height=(cropBottom-cropTop+1)&~1;
       if(width<2 || height<2) throw new IllegalArgumentException("Video dimensions are too small");
+      boolean fullRange=format.containsKey("color-range") && format.getInteger("color-range")==1;
+      decoder=new MediaCodecFrameReader(context,uri,track,framePtsUs,width,height,fullRange);
     } finally { extractor.release(); }
   }
 
@@ -99,39 +96,8 @@ final class Video implements Pipeline.Source {
   @Override public int height(){return height;}
   long frameTimeUs(int index){return framePtsUs[Math.max(0,Math.min(framePtsUs.length-1,index))];}
 
-  @Override public synchronized float[] frame(int index) {
-    if(index<0 || index>=framePtsUs.length) throw new IndexOutOfBoundsException("frame "+index);
-    float[] cached=cache.get(index); if(cached!=null) return cached;
-    Bitmap bitmap=retriever.getFrameAtTime(framePtsUs[index],MediaMetadataRetriever.OPTION_CLOSEST);
-    if(bitmap==null) throw new IllegalStateException("Cannot decode indexed frame "+index+" at "+framePtsUs[index]+" us");
-    Bitmap normalized=bitmap;
-    if(bitmap.getWidth()!=width || bitmap.getHeight()!=height) {
-      normalized=Bitmap.createScaledBitmap(bitmap,width,height,true);
-      if(normalized!=bitmap) bitmap.recycle();
-    }
-    int[] pixels=new int[width*height];
-    normalized.getPixels(pixels,0,width,0,0,width,height);
-    float[] rgb=new float[pixels.length*3];
-    for(int i=0;i<pixels.length;i++) {
-      int p=pixels[i],j=i*3;
-      rgb[j]=((p>>>16)&255)/255f;
-      rgb[j+1]=((p>>>8)&255)/255f;
-      rgb[j+2]=(p&255)/255f;
-    }
-    normalized.recycle();
-    long bytes=(long)rgb.length*4;
-    if(bytes<=MAX_CACHE_BYTES) {
-      float[] previous=cache.put(index,rgb);
-      if(previous!=null) cacheBytes-=(long)previous.length*4;
-      cacheBytes+=bytes;
-      java.util.Iterator<Map.Entry<Integer,float[]>> it=cache.entrySet().iterator();
-      while(cacheBytes>MAX_CACHE_BYTES && it.hasNext()) {
-        Map.Entry<Integer,float[]> entry=it.next();
-        cacheBytes-=(long)entry.getValue().length*4;
-        it.remove();
-      }
-    }
-    return rgb;
+  @Override public float[] frame(int index) {
+    return decoder.frame(index);
   }
 
   Bitmap bitmap(float[] rgb) {
@@ -328,7 +294,6 @@ final class Video implements Pipeline.Source {
   }
 
   void release() {
-    try { retriever.release(); } catch (java.io.IOException ignored) { }
-    synchronized(this) { cache.clear(); cacheBytes=0; }
+    decoder.release();
   }
 }
