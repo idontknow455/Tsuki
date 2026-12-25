@@ -65,7 +65,9 @@ public final class CadenceTest {
 
   private static void particleRescueKeepsSmallMotion() {
     int w=16,h=16; float[] a=solid(w,h,0),b=a.clone();
-    int p=(4*w+4)*3; b[p]=1;b[p+1]=1;b[p+2]=1;
+    int p=(4*w+4)*3, q=(4*w+5)*3;
+    b[p]=1;b[p+1]=1;b[p+2]=1;
+    b[q]=1;b[q+1]=1;b[q+2]=1;
     check(Cadence.isFrozen(a,b,w,h,0f,false,false),"without rescue the small change is below global MAD threshold");
     check(!Cadence.isFrozen(a,b,w,h,0f,false,true),"8x8 particle rescue must preserve local motion");
     check(Cadence.isFrozen(a,b,w,h,0f,true,true),"v4 disables particle rescue");
