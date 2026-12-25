@@ -40,6 +40,6 @@ jobs:
         working-directory: tools/frameflow
         run: |
           mkdir -p /tmp/frameflow-classes
-          javac -Xlint:all -d /tmp/frameflow-classes android/src/com/tsuki/mai/tools/frameflow/Engine.java android/src/com/tsuki/mai/tools/frameflow/EngineTest.java android/src/com/tsuki/mai/tools/frameflow/TFLiteNet.java android/src/com/tsuki/mai/tools/frameflow/Cadence.java android/src/com/tsuki/mai/tools/frameflow/Pipeline.java android/src/com/tsuki/mai/tools/frameflow/CadenceTest.java
+          javac -Xlint:all -d /tmp/frameflow-classes android/src/com/tsuki/mai/tools/frameflow/Engine.java android/src/com/tsuki/mai/tools/frameflow/EngineTest.java android/src/com/tsuki/mai/tools/frameflow/TFLiteNet.java android/src/com/tsuki/mai/tools/frameflow/NativeFrameOps.java android/src/com/tsuki/mai/tools/frameflow/Cadence.java android/src/com/tsuki/mai/tools/frameflow/Pipeline.java android/src/com/tsuki/mai/tools/frameflow/CadenceTest.java
           java -cp /tmp/frameflow-classes com.tsuki.mai.tools.frameflow.EngineTest
           java -cp /tmp/frameflow-classes com.tsuki.mai.tools.frameflow.CadenceTest
