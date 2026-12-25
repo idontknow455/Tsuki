@@ -248,7 +248,7 @@ public final class FrameFlowActivity extends Activity {
     EditText input=new EditText(this);input.setSingleLine(false);input.setMinLines(2);input.setInputType(InputType.TYPE_CLASS_TEXT|InputType.TYPE_TEXT_FLAG_MULTI_LINE);
     input.setText(formatKeyframes(config.keyframes));
     new AlertDialog.Builder(this).setTitle("Speed keyframes (%)")
-      .setMessage("Enter comma-separated speed percentages, one per output frame. Values are clamped to 1–800.")
+      .setMessage("Enter semicolon-separated speed percentages; use a decimal comma if needed. Values are clamped to 1–800.")
       .setView(input).setNegativeButton("Cancel",null).setPositiveButton("Apply",(d,w)->{
         try{float[] parsed=parseKeyframes(input.getText().toString());if(parsed.length==0)throw new IllegalArgumentException("Enter at least one value");config.keyframes=parsed;config.integrateKeyframes=true;changed();}
         catch(Exception e){new AlertDialog.Builder(this).setMessage("Invalid keyframes: "+e.getMessage()).setPositiveButton("OK",null).show();}
@@ -256,15 +256,24 @@ public final class FrameFlowActivity extends Activity {
   }
   private static float[] parseKeyframes(String csv){
     if(csv==null||csv.trim().isEmpty())return new float[0];
-    String[] parts=csv.trim().replace(';',',').split(",");
+    String input=csv.trim().replace('\n',';');
+    String[] parts;
+    if(input.indexOf(';')>=0) parts=input.split(";");
+    else if(input.matches("\\d+,[0-9]{1,2}")) parts=new String[]{input};
+    else parts=input.split(",");
     float[] result=new float[parts.length];
-    for(int i=0;i<parts.length;i++)result[i]=Math.max(1f,Math.min(800f,Float.parseFloat(parts[i].trim().replace(',','.'))));
+    for(int i=0;i<parts.length;i++){
+      String value=parts[i].trim().replace(',','.');
+      float speed=Float.parseFloat(value);
+      if(Float.isNaN(speed)||Float.isInfinite(speed))throw new IllegalArgumentException("speed must be finite");
+      result[i]=Math.max(1f,Math.min(800f,speed));
+    }
     return result;
   }
   private static String formatKeyframes(float[] values){
     if(values==null||values.length==0)return "";
     StringBuilder b=new StringBuilder();
-    for(int i=0;i<values.length;i++){if(i>0)b.append(", ");b.append(String.format(Locale.US,"%.1f",values[i]));}
+    for(int i=0;i<values.length;i++){if(i>0)b.append("; ");b.append(String.format(Locale.GERMANY,"%.1f",values[i]));}
     return b.toString();
   }
 
