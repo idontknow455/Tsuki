@@ -362,9 +362,13 @@ public final class FrameFlowActivity extends Activity {
 
   @Override protected void onDestroy(){
     ui.removeCallbacks(debouncedPreview);
+    final TFLiteNet closingNet=net;
+    final Video closingVideo=video;
+    if(!worker.isShutdown()) worker.execute(()->{
+      if(closingNet!=null)closingNet.close();
+      if(closingVideo!=null)closingVideo.release();
+    });
     worker.shutdown();
-    if(net!=null){TFLiteNet n=net;worker.execute(n::close);}
-    if(video!=null){Video v=video;worker.execute(v::release);}
     super.onDestroy();
   }
 }
