@@ -7,6 +7,9 @@ on:
       - 'recovered/assets/luminar/flow_v11_26_fp16.bin'
       - '.github/workflows/frameflow-core.yml'
   workflow_dispatch:
+concurrency:
+  group: frameflow-core-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   core:
     runs-on: ubuntu-latest
@@ -37,5 +40,6 @@ jobs:
         working-directory: tools/frameflow
         run: |
           mkdir -p /tmp/frameflow-classes
-          javac -Xlint:all -d /tmp/frameflow-classes android/src/com/tsuki/mai/tools/frameflow/Engine.java android/src/com/tsuki/mai/tools/frameflow/EngineTest.java android/src/com/tsuki/mai/tools/frameflow/TFLiteNet.java
+          javac -Xlint:all -d /tmp/frameflow-classes android/src/com/tsuki/mai/tools/frameflow/Engine.java android/src/com/tsuki/mai/tools/frameflow/EngineTest.java android/src/com/tsuki/mai/tools/frameflow/TFLiteNet.java android/src/com/tsuki/mai/tools/frameflow/Cadence.java android/src/com/tsuki/mai/tools/frameflow/Pipeline.java android/src/com/tsuki/mai/tools/frameflow/CadenceTest.java
           java -cp /tmp/frameflow-classes com.tsuki.mai.tools.frameflow.EngineTest
+          java -cp /tmp/frameflow-classes com.tsuki.mai.tools.frameflow.CadenceTest
