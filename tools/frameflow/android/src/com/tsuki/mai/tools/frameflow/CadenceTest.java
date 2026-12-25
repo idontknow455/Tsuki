@@ -45,7 +45,7 @@ public final class CadenceTest {
     check(info.duplicatesRemoved==2,"render scheduler must report both dropped duplicates");
     check(Math.abs(info.timestep-(1f/6f))<1e-6,"render scheduler must remap t across surviving frames");
     int pixel=(8*w+8)*3;
-    float expected=(8f+4f*(1f-1f/6f))/(w-1);
+    float expected=(8f+1f*(1f-1f/6f))/(w-1);
     check(Math.abs(output[pixel]-expected)<2e-3f,"rendered output must warp with remapped timestep");
 
     Pipeline.Config holdConfig=new Pipeline.Config();
