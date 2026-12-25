@@ -18,6 +18,8 @@ public final class NativeFrameOps {
       float[] flow,int flowOffset,float multiplier,int width,int height);
   private static native void nativeComposite(float[] output,float[] image0,float[] image1,
       int width,int height,float[] flow,int modelSize,float timestep);
+  private static native void nativeCompositeFullres(float[] output,float[] image0,float[] image1,
+      int width,int height,float[] flow,float timestep);
 
   public static float mad(float[] a,float[] b,int w,int h){
     return nativeMad(a,b,w,h);
@@ -32,5 +34,9 @@ public final class NativeFrameOps {
   public static void composite(float[] output,float[] image0,float[] image1,
       int width,int height,float[] flow,int modelSize,float timestep){
     nativeComposite(output,image0,image1,width,height,flow,modelSize,timestep);
+  }
+  public static void compositeFullres(float[] output,float[] image0,float[] image1,
+      int width,int height,float[] flow,float timestep){
+    nativeCompositeFullres(output,image0,image1,width,height,flow,timestep);
   }
 }
