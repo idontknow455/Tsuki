@@ -63,25 +63,37 @@ public final class Pipeline {
   private float[] previousOutput;
   private int previousOutputIndex=Integer.MIN_VALUE;
   private RenderInfo lastInfo;
-  private final double[] keyframePrefix;
-  private final float keyframeTailSpeed;
+  private double[] keyframePrefix;
+  private float keyframeTailSpeed;
+  private float[] cachedKeyframes;
+  private boolean cachedIntegrateKeyframes;
 
   public Pipeline(Engine engine,Config config) {
     if(engine==null || config==null) throw new IllegalArgumentException("engine/config is null");
     this.engine=engine; this.c=config;
-    if(config.integrateKeyframes && config.keyframes!=null && config.keyframes.length>0) {
-      keyframePrefix=new double[config.keyframes.length+1];
-      for(int i=0;i<config.keyframes.length;i++)
-        keyframePrefix[i+1]=keyframePrefix[i]+clamp(config.keyframes[i],1f,800f)/100.0;
-      keyframeTailSpeed=clamp(config.keyframes[config.keyframes.length-1],1f,800f);
+    refreshKeyframePrefix();
+  }
+
+  private void refreshKeyframePrefix() {
+    if(cachedKeyframes==c.keyframes && cachedIntegrateKeyframes==c.integrateKeyframes && keyframePrefix!=null ||
+       cachedKeyframes==c.keyframes && cachedIntegrateKeyframes==c.integrateKeyframes && keyframePrefix==null &&
+       (!c.integrateKeyframes || c.keyframes==null || c.keyframes.length==0)) return;
+    cachedKeyframes=c.keyframes;
+    cachedIntegrateKeyframes=c.integrateKeyframes;
+    if(c.integrateKeyframes && c.keyframes!=null && c.keyframes.length>0) {
+      keyframePrefix=new double[c.keyframes.length+1];
+      for(int i=0;i<c.keyframes.length;i++)
+        keyframePrefix[i+1]=keyframePrefix[i]+clamp(c.keyframes[i],1f,800f)/100.0;
+      keyframeTailSpeed=clamp(c.keyframes[c.keyframes.length-1],1f,800f);
     } else {
       keyframePrefix=null;
-      keyframeTailSpeed=clamp(config.speed,1f,800f);
+      keyframeTailSpeed=clamp(c.speed,1f,800f);
     }
   }
 
   /** fpsRatio = sourceFPS / outputFPS. */
   public double sourcePosition(int outputFrame,double fpsRatio) {
+    refreshKeyframePrefix();
     if(outputFrame<0 || !(fpsRatio>0) || Double.isNaN(fpsRatio) || Double.isInfinite(fpsRatio))
       throw new IllegalArgumentException("invalid output frame or FPS ratio");
     double position;
