@@ -1,0 +1,239 @@
+package com.tsuki.mai.tools.frameflow;
+
+import java.util.Arrays;
+
+/** Frame scheduling, cadence removal, cuts and the IFNet post pipeline. */
+public final class Pipeline {
+  public interface Source extends Cadence.Source {
+    int width();
+    int height();
+  }
+
+  public static final class Config {
+    // timeMode: 0 Auto, 1 Speed %, 2 Manual Source Frame.
+    public int timeMode=0, offset=0, freeze=0, search=0, cutAction=0, cascade=1, pyramid=1;
+    public float speed=100f, manual=0f, blur=0f, sensitivity=1f, cutThreshold=38f;
+    public float shield=30f, fluidity=50f, smoothing=0f;
+    public boolean particle=false, guard=false, antiWarp=false, integrateKeyframes=false;
+    public float[] keyframes;
+
+    public static Config preset(int preset) {
+      Config c=new Config();
+      switch(preset) {
+        case 0: // Default (Manual)
+          c.timeMode=2; c.freeze=0; c.sensitivity=1f; c.search=0; c.particle=false; c.guard=false;
+          break;
+        case 1: // Real-Life Footage
+          c.timeMode=0; c.freeze=0; c.guard=false;
+          break;
+        case 2: // Real-Life + Scene Cuts
+          c.timeMode=0; c.freeze=0; c.guard=true;
+          break;
+        case 3: // Anime Dedupe
+          c.timeMode=0; c.freeze=5; c.sensitivity=1f; c.search=0; c.particle=false; c.guard=false; c.fluidity=0;
+          break;
+        case 4: // Anime Dedupe + Scene Cuts
+          c.timeMode=0; c.freeze=5; c.sensitivity=1f; c.search=0; c.particle=false; c.guard=true; c.fluidity=0;
+          break;
+        default: throw new IllegalArgumentException("preset must be 0..4");
+      }
+      return c;
+    }
+  }
+
+  private static final class Pair {
+    final float[] a,b; final float t;
+    Pair(float[] a,float[] b,float t){this.a=a;this.b=b;this.t=t;}
+  }
+
+  public static final class RenderInfo {
+    public final int sourceA,sourceB,duplicatesRemoved;
+    public final float timestep;
+    public final String action;
+    public final boolean sceneCut, skipped;
+    RenderInfo(int a,int b,int removed,float t,String action,boolean cut,boolean skip){
+      sourceA=a;sourceB=b;duplicatesRemoved=removed;timestep=t;this.action=action;sceneCut=cut;skipped=skip;
+    }
+  }
+
+  private final Engine engine;
+  private final Config c;
+  private float[] previousFlow;
+  private float[] previousOutput;
+  private int previousOutputIndex=Integer.MIN_VALUE;
+  private RenderInfo lastInfo;
+
+  public Pipeline(Engine engine,Config config) {
+    if(engine==null || config==null) throw new IllegalArgumentException("engine/config is null");
+    this.engine=engine; this.c=config;
+  }
+
+  /** fpsRatio = sourceFPS / outputFPS. */
+  public double sourcePosition(int outputFrame,double fpsRatio) {
+    if(outputFrame<0 || !(fpsRatio>0) || Double.isNaN(fpsRatio) || Double.isInfinite(fpsRatio))
+      throw new IllegalArgumentException("invalid output frame or FPS ratio");
+    double position;
+    if(c.timeMode==2) position=c.manual;
+    else if(c.timeMode==1) {
+      if(c.integrateKeyframes && c.keyframes!=null && c.keyframes.length>0) {
+        position=0;
+        for(int i=0;i<outputFrame;i++) position += fpsRatio*clamp(c.keyframes[Math.min(i,c.keyframes.length-1)],1f,800f)/100.0;
+      } else position=outputFrame*fpsRatio*clamp(c.speed,1f,800f)/100.0;
+    } else position=outputFrame*fpsRatio;
+    return position+c.offset;
+  }
+
+  public RenderInfo lastRenderInfo(){return lastInfo;}
+  public void resetTemporalState(){previousFlow=null;previousOutput=null;previousOutputIndex=Integer.MIN_VALUE;}
+
+  /**
+   * Returns null only for Cut Action=Skip Interpolation. Callers must omit that output
+   * sample and keep timestamps based on the output-frame index, not the count written.
+   */
+  public float[] render(Source source,int outputFrame,double fpsRatio) {
+    if(source==null || source.count()<1) throw new IllegalArgumentException("empty video source");
+    int n=source.count(),w=source.width(),h=source.height();
+    if(outputFrame!=previousOutputIndex+1) previousFlow=null;
+    double pos=Math.max(0,Math.min(n-1,sourcePosition(outputFrame,fpsRatio)));
+    int a=(int)Math.floor(pos), b=Math.min(n-1,a+1);
+    float t=(float)(pos-a);
+    float[] A=source.frame(a);
+    if(b==a || t<=1e-7f) {
+      previousFlow=null;
+      previousOutput=A.clone();
+      previousOutputIndex=outputFrame;
+      lastInfo=new RenderInfo(a,a,0,0f,"source",false,false);
+      return previousOutput.clone();
+    }
+    int removed=0;
+    if(c.freeze!=0) {
+      Cadence.Decision d=Cadence.resolve(source,a,b,pos,c.search,c.sensitivity,c.freeze,c.particle,w,h);
+      if(d.allCandidatesFrozen) {
+        previousFlow=null;
+        previousOutput=A.clone();
+        previousOutputIndex=outputFrame;
+        lastInfo=new RenderInfo(a,a,d.removedDuplicates,0f,"freeze-hold",false,false);
+        return previousOutput.clone();
+      }
+      b=d.frameB; t=d.timestep; removed=d.removedDuplicates;
+    }
+    float[] B=source.frame(b);
+    boolean cut=c.guard && Cadence.isSceneCut(A,B,w,h,c.cutThreshold);
+    if(cut) {
+      previousFlow=null;
+      if(c.cutAction==1) {
+        float[] held=previousOutput==null?A.clone():previousOutput.clone();
+        previousOutput=held.clone(); previousOutputIndex=outputFrame;
+        lastInfo=new RenderInfo(a,b,removed,t,"hold-previous",true,false);
+        return held;
+      }
+      if(c.cutAction==2) {
+        float[] fade=blend(A,B,t);
+        previousOutput=fade.clone(); previousOutputIndex=outputFrame;
+        lastInfo=new RenderInfo(a,b,removed,t,"cross-fade",true,false);
+        return fade;
+      }
+      if(c.cutAction==3) {
+        previousOutputIndex=outputFrame;
+        lastInfo=new RenderInfo(a,b,removed,t,"skip",true,true);
+        return null;
+      }
+      previousOutput=B.clone();
+      previousOutputIndex=outputFrame;
+      lastInfo=new RenderInfo(a,b,removed,t,"snap-clean",true,false);
+      return previousOutput.clone();
+    }
+    if(t<=1e-7f) {
+      previousFlow=null; previousOutput=A.clone(); previousOutputIndex=outputFrame;
+      lastInfo=new RenderInfo(a,b,removed,t,"source",false,false);
+      return previousOutput.clone();
+    }
+
+    Pair pair=cascadePair(A,B,t,c.cascade,w,h);
+    float[] ai=Engine.resize(pair.a,w,h,3,engine.S,engine.S);
+    float[] bi=Engine.resize(pair.b,w,h,3,engine.S,engine.S);
+    float[] flow=engine.flow(ai,bi,pair.t);
+    if(c.antiWarp) {
+      float[] reverse=engine.flow(bi,ai,1f-pair.t);
+      float[] reverseOutput=engine.composite(pair.b,pair.a,w,h,reverse,1f-pair.t);
+      float[] forwardOutput=filteredComposite(pair.a,pair.b,w,h,flow,pair.t);
+      float[] result=blend(forwardOutput,reverseOutput,clamp(c.shield,0,100)/100f);
+      if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur,engine.S);
+      previousOutput=result.clone(); previousOutputIndex=outputFrame;
+      lastInfo=new RenderInfo(a,b,removed,t,"ifnet+anti-warp",false,false);
+      return result;
+    }
+    float[] result=filteredComposite(pair.a,pair.b,w,h,flow,pair.t);
+    if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur,engine.S);
+    previousOutput=result.clone(); previousOutputIndex=outputFrame;
+    lastInfo=new RenderInfo(a,b,removed,t,"ifnet",false,false);
+    return result;
+  }
+
+  private Pair cascadePair(float[] a,float[] b,float t,int level,int w,int h) {
+    int segments=level==2||level==4||level==8?level:1;
+    float[] left=a,right=b; float local=t; int remaining=segments;
+    while(remaining>1) {
+      float[] mid=engine.interpolate(left,right,w,h,.5f);
+      remaining/=2;
+      if(local<.5f) { right=mid; local*=2f; }
+      else { left=mid; local=(local-.5f)*2f; }
+    }
+    return new Pair(left,right,clamp(local,0f,1f));
+  }
+
+  private float[] filteredComposite(float[] a,float[] b,int w,int h,float[] flow,float t) {
+    int quality=Math.max(1,Math.min(3,c.pyramid));
+    for(int i=0;i<quality;i++) gaussianBlend(flow,engine.S,.5f);
+    gaussianBlend(flow,engine.S,clamp(c.smoothing,0,100)/100f);
+    float alpha=1f-clamp(c.fluidity,0,100)/100f*.9f;
+    if(previousFlow!=null && previousFlow.length==flow.length) {
+      for(int p=0;p<engine.S*engine.S;p++) for(int k=0;k<4;k++) {
+        int i=p*5+k; flow[i]=alpha*flow[i]+(1f-alpha)*previousFlow[i];
+      }
+    }
+    previousFlow=flow.clone();
+    return engine.composite(a,b,w,h,flow,t);
+  }
+
+  private static void gaussianBlend(float[] flow,int size,float weight) {
+    if(weight<=0) return;
+    float[] original=flow.clone();
+    for(int y=0;y<size;y++) for(int x=0;x<size;x++) for(int k=0;k<4;k++) {
+      float sum=0;
+      for(int dy=-1;dy<=1;dy++) for(int dx=-1;dx<=1;dx++) {
+        int xx=Math.max(0,Math.min(size-1,x+dx)), yy=Math.max(0,Math.min(size-1,y+dy));
+        float kernel=(2-Math.abs(dx))*(2-Math.abs(dy))/16f;
+        sum+=original[(yy*size+xx)*5+k]*kernel;
+      }
+      int i=(y*size+x)*5+k;
+      flow[i]+= (sum-flow[i])*weight;
+    }
+  }
+
+  /** RSMB approximation: sample the final frame along the first IFNet flow vector. */
+  private static float[] rsmb(float[] image,int w,int h,float[] flow,float t,float amount,int modelSize) {
+    float strength=clamp(amount,0,100)/100f;
+    int samples=Math.max(3,Math.min(9,3+Math.round(strength*6)));
+    float[] f=Engine.resize(flow,modelSize,modelSize,5,w,h);
+    float[] out=new float[image.length];
+    for(int y=0;y<h;y++) for(int x=0;x<w;x++) {
+      int p=y*w+x; float sum[] = new float[3];
+      for(int i=0;i<samples;i++) {
+        float d=((float)i/(samples-1)-.5f)*strength;
+        float sx=x+f[p*5]*d, sy=y+f[p*5+1]*d;
+        for(int k=0;k<3;k++) sum[k]+=Engine.sample(image,w,h,3,k,sx,sy);
+      }
+      for(int k=0;k<3;k++) out[p*3+k]=clamp(image[p*3+k]*(1-strength*.5f)+(sum[k]/samples)*(strength*.5f),0,1);
+    }
+    return out;
+  }
+
+  private static float[] blend(float[] a,float[] b,float t) {
+    if(a.length!=b.length) throw new IllegalArgumentException("blend frames differ");
+    float[] out=new float[a.length];
+    for(int i=0;i<out.length;i++) out[i]=a[i]+(b[i]-a[i])*t;
+    return out;
+  }
+  private static float clamp(float v,float lo,float hi){return Math.max(lo,Math.min(hi,v));}
+}
