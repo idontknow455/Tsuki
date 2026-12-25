@@ -14,7 +14,7 @@ public final class Pipeline {
     public int timeMode=0, offset=0, freeze=0, search=0, cutAction=0, cascade=1, pyramid=1;
     public float speed=100f, manual=0f, blur=0f, sensitivity=1f, cutThreshold=38f;
     public float shield=30f, fluidity=50f, smoothing=0f;
-    public boolean particle=false, guard=false, antiWarp=false, integrateKeyframes=false;
+    public boolean particle=false, guard=false, antiWarp=false, integrateKeyframes=false, halfResolution=false;
     public float[] keyframes;
 
     public static Config preset(int preset) {
@@ -84,6 +84,7 @@ public final class Pipeline {
   }
 
   public RenderInfo lastRenderInfo(){return lastInfo;}
+  public boolean isManualMode(){return c.timeMode==2;}
   public void resetTemporalState(){previousFlow=null;previousOutput=null;previousOutputIndex=Integer.MIN_VALUE;}
 
   /**
