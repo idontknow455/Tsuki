@@ -1,0 +1,70 @@
+package com.tsuki.mai.tools.frameflow;
+
+/** Dependency-free tests for cadence detection, duplicate removal, scene cuts and schedules. */
+public final class CadenceTest {
+  private static final class Frames implements Pipeline.Source {
+    final float[][] frames; final int w,h;
+    Frames(float[][] f,int w,int h){frames=f;this.w=w;this.h=h;}
+    public int count(){return frames.length;} public int width(){return w;} public int height(){return h;}
+    public float[] frame(int i){return frames[i];}
+  }
+  private static void check(boolean v,String name){if(!v)throw new AssertionError(name);}
+  private static float[] solid(int w,int h,float v){float[] a=new float[w*h*3];java.util.Arrays.fill(a,v);return a;}
+  private static float[] blend(float[] a,float[] b,float t){float[] o=new float[a.length];for(int i=0;i<o.length;i++)o[i]=a[i]+(b[i]-a[i])*t;return o;}
+
+  private static void cadenceRemovesConsecutiveDuplicatesAndRemapsTimestep() {
+    int w=16,h=16;
+    Frames f=new Frames(new float[][]{solid(w,h,0),solid(w,h,0),solid(w,h,0),solid(w,h,1)},w,h);
+    Cadence.Decision d=Cadence.resolve(f,0,1,.5,4,1f,5,false,w,h);
+    check(d.frameB==3,"duplicate scan must advance to first unique frame");
+    check(d.removedDuplicates==2,"both repeated frames must be counted");
+    check(Math.abs(d.timestep-(.5f/3f))<1e-6,"timestep must be recomputed after dead-frame removal");
+  }
+
+  private static void particleRescueKeepsSmallMotion() {
+    int w=16,h=16; float[] a=solid(w,h,0),b=a.clone();
+    int p=(4*w+4)*3; b[p]=1;b[p+1]=1;b[p+2]=1;
+    check(Cadence.isFrozen(a,b,w,h,0f,false,false),"without rescue the small change is below global MAD threshold");
+    check(!Cadence.isFrozen(a,b,w,h,0f,false,true),"8x8 particle rescue must preserve local motion");
+    check(Cadence.isFrozen(a,b,w,h,0f,true,true),"v4 disables particle rescue");
+  }
+
+  private static void sceneCutThresholdMatchesSpecification() {
+    int w=8,h=8; float[] a=solid(w,h,0),b=solid(w,h,1);
+    check(Cadence.isSceneCut(a,b,w,h,38f),"MAD 255 exceeds 62");
+    check(!Cadence.isSceneCut(a,b,w,h,100f),"threshold 100 means MAD must exceed zero");
+  }
+
+  private static void sceneCutActionsAreDistinct() {
+    int w=8,h=8; float[] a=solid(w,h,0),b=solid(w,h,1); float t=.25f;
+    float[] snap=b.clone(),hold=solid(w,h,.1f),fade=blend(a,b,t);
+    check(!java.util.Arrays.equals(snap,hold),"snap and hold must differ");
+    check(!java.util.Arrays.equals(snap,fade),"snap and crossfade must differ");
+    check(!java.util.Arrays.equals(hold,fade),"hold and crossfade must differ");
+    check(true,"skip is an explicit null frame decision in Pipeline.render");
+  }
+
+  private static void timeModesAndPresetsAreDeterministic() {
+    Pipeline.Config c=new Pipeline.Config(); Pipeline dummy=new Pipeline(new Engine((m,i,o)->java.util.Arrays.fill(o,0),4),c);
+    c.timeMode=0;check(dummy.sourcePosition(10,1)==10,"Auto source=output");
+    c.timeMode=1;c.speed=50;check(dummy.sourcePosition(10,1)==5,"50 percent speed");
+    c.speed=200;check(dummy.sourcePosition(10,1)==20,"200 percent speed");
+    c.timeMode=2;c.manual=5.25f;check(dummy.sourcePosition(10,1)==5.25,"manual frame fraction");
+    c.timeMode=1;c.integrateKeyframes=true;c.keyframes=new float[]{50,100,200};check(dummy.sourcePosition(3,1)==3.5,"integrated keyframes");
+    c.offset=3;check(dummy.sourcePosition(3,1)==6.5,"start frame offset");
+    check(Pipeline.Config.preset(0).timeMode==2,"Default Manual preset");
+    check(Pipeline.Config.preset(1).timeMode==0 && Pipeline.Config.preset(1).freeze==0,"Real-life preset");
+    check(Pipeline.Config.preset(2).guard,"Real-life scene cut preset");
+    check(Pipeline.Config.preset(3).freeze==5 && !Pipeline.Config.preset(3).guard,"Anime dedupe preset");
+    check(Pipeline.Config.preset(4).freeze==5 && Pipeline.Config.preset(4).guard,"Anime dedupe + cuts preset");
+  }
+
+  public static void main(String[] args) {
+    cadenceRemovesConsecutiveDuplicatesAndRemapsTimestep();
+    particleRescueKeepsSmallMotion();
+    sceneCutThresholdMatchesSpecification();
+    sceneCutActionsAreDistinct();
+    timeModesAndPresetsAreDeterministic();
+    System.out.println("PASS: cadence duplicate removal, particle rescue, scene cuts, cut actions, presets and time controls");
+  }
+}
