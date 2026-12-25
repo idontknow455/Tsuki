@@ -83,15 +83,15 @@ public final class FrameFlowActivity extends Activity {
     details=text("Engine not loaded · choose a video",12,android.graphics.Color.rgb(105,101,95),false);
     statusCard.addView(status);addTop(statusCard,details,5);root.addView(statusCard);
 
-    String[] presets={"Choose preset","Default (Manual)","Real-Life Footage","Real-Life + Scene Cuts","Anime Dedupe","Anime Dedupe + Scene Cuts"};
+    String[] presets={"Current Settings","Default (Manual)","Real-Life Footage","Real-Life + Scene Cuts","Anime Dedupe","Anime Dedupe + Scene Cuts"};
     labelOn(root,"Preset");Spinner preset=spinner(root,presets);
+    preset.setSelection(0,false);
     preset.setOnItemSelectedListener(pick(i->{
       if(i==0)return;
       copyConfig(Pipeline.Config.preset(i-1),config);
       config.keyframes=null;
       changed();
     }));
-    preset.setSelection(1);
 
     section(root,"Engine");
     check("Half-Resolution Flow Fallback","halfResolution",null);
