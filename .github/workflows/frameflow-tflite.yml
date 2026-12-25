@@ -86,7 +86,7 @@ jobs:
       - name: Build Suki and inject FrameFlow DEX
         run: |
           java -jar apktool.jar b recovered -o /tmp/Suki_unsigned.apk
-          (cd /tmp && zip -q /tmp/Suki_unsigned.apk classes4.dex)
+          (cd /tmp && zip -0 -q /tmp/Suki_unsigned.apk classes4.dex)
       - name: Sign FrameFlow preview APK
         run: java -jar uber-apk-signer.jar --apks /tmp/Suki_unsigned.apk --out /tmp/signed_out
       - uses: actions/upload-artifact@v4
