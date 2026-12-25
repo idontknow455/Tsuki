@@ -4,7 +4,7 @@ on:
     branches: [frameflow-integration]
     paths:
       - 'tools/frameflow/**'
-      - 'recovered/assets/luminar/flow_v11_26_fp16.bin'
+      - 'recovered/assets/frameflow/flow_fp16.bin'
       - '.github/workflows/frameflow-tflite.yml'
   workflow_dispatch:
 concurrency:
@@ -28,19 +28,19 @@ jobs:
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.3.1
       - name: Build the 118-tensor manifest from Suki's packed weights
         env:
-          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/frameflow/flow_fp16.bin
         run: |
           python tools/frameflow/tools/build_manifest.py "$FRAMEFLOW_PACKED_WEIGHTS" tools/frameflow/models/flow_fp16/manifest.json
       - name: Export 256px models and verify five seeded pairs
         env:
-          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/frameflow/flow_fp16.bin
         working-directory: tools/frameflow
         run: |
           python android/tools/export_tflite.py . /tmp/frameflow-parity 256
           python android/tools/verify_parity.py . /tmp/frameflow-parity 256
       - name: Export production 512px models
         env:
-          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/frameflow/flow_fp16.bin
         working-directory: tools/frameflow
         run: python android/tools/export_tflite.py . /tmp/frameflow-production 512
       - uses: actions/upload-artifact@v4
@@ -64,7 +64,7 @@ jobs:
           cp /tmp/frameflow-production/*.tflite recovered/assets/frameflow/
           cp /tmp/frameflow-parity/*.tflite recovered/assets/frameflow/half/
           # The packed FP16 blob is a build input; the app uses the exported TFLite models.
-          rm -rf recovered/assets/luminar
+          rm -f recovered/assets/frameflow/flow_fp16.bin
           rm -f recovered/lib/arm64-v8a/libluminar_net.so recovered/lib/armeabi-v7a/libluminar_net.so
           rm -f recovered/lib/arm64-v8a/libnewton_physics.so recovered/lib/armeabi-v7a/libnewton_physics.so
           mkdir -p recovered/lib/arm64-v8a recovered/lib/armeabi-v7a
