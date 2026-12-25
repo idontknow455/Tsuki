@@ -148,7 +148,7 @@ public final class FrameFlowActivity extends Activity {
   private void addTop(LinearLayout parent,View child,int top){
     LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2);p.topMargin=dp(top);parent.addView(child,p);
   }
-  private LinearLayout.LayoutParams weighted(){return new LinearLayout.LayoutParams(0,-2,1f);}
+  private LinearLayout.LayoutParams weighted(){return new LinearLayout.LayoutParams(-1,-2);}
   private Button button(String title,Runnable action){
     Button b=new Button(this);b.setText(title);b.setAllCaps(false);b.setOnClickListener(v->action.run());return b;
   }
