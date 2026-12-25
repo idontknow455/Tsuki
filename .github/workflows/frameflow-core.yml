@@ -4,7 +4,7 @@ on:
     branches: [frameflow-integration]
     paths:
       - 'tools/frameflow/**'
-      - 'recovered/assets/luminar/flow_v11_26_fp16.bin'
+      - 'recovered/assets/frameflow/flow_fp16.bin'
       - '.github/workflows/frameflow-core.yml'
   workflow_dispatch:
 concurrency:
@@ -28,12 +28,12 @@ jobs:
           python -m pip install -r tools/frameflow/requirements.txt
       - name: Rebuild manifest from Suki's packed FP16 weights
         env:
-          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/frameflow/flow_fp16.bin
         run: |
           python tools/frameflow/tools/build_manifest.py "$FRAMEFLOW_PACKED_WEIGHTS" tools/frameflow/models/flow_fp16/manifest.json
       - name: Python reference tests
         env:
-          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/frameflow/flow_fp16.bin
         working-directory: tools/frameflow
         run: pytest -q
       - name: Java IFNet contract test
