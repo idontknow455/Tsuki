@@ -18,8 +18,8 @@ public final class TFLiteNet implements Engine.Net, AutoCloseable {
   }
 
   private final Object[] interpreters = new Object[6];
-  private final ByteBuffer[] inputs = new ByteBuffer[6];
-  private final ByteBuffer[] outputs = new ByteBuffer[6];
+  private ByteBuffer inputBuffer;
+  private ByteBuffer outputBuffer;
   private final Method runMethod;
   private final Method closeMethod;
   private final int size;
@@ -43,6 +43,7 @@ public final class TFLiteNet implements Engine.Net, AutoCloseable {
     Method outputTensor = interpreterClass.getMethod("getOutputTensor", int.class);
 
     boolean allXnnpack = true;
+    int maxInputBytes = 0, maxOutputBytes = 0;
     try {
       for (int i = 0; i < 6; i++) {
         String name = i == 0 ? "encode.tflite" : "block" + (i - 1) + ".tflite";
@@ -72,9 +73,11 @@ public final class TFLiteNet implements Engine.Net, AutoCloseable {
         if (inBytes != size * size * inC * 4 || outBytes != size * size * outC * 4) {
           throw new IllegalStateException(name + ": expected float32 I/O byte sizes, got " + inBytes + "/" + outBytes);
         }
-        inputs[i] = ByteBuffer.allocateDirect(inBytes).order(ByteOrder.nativeOrder());
-        outputs[i] = ByteBuffer.allocateDirect(outBytes).order(ByteOrder.nativeOrder());
+        maxInputBytes = Math.max(maxInputBytes, inBytes);
+        maxOutputBytes = Math.max(maxOutputBytes, outBytes);
       }
+      inputBuffer = ByteBuffer.allocateDirect(maxInputBytes).order(ByteOrder.nativeOrder());
+      outputBuffer = ByteBuffer.allocateDirect(maxOutputBytes).order(ByteOrder.nativeOrder());
     } catch (Throwable failure) {
       closeQuietly();
       if (failure instanceof Exception) throw (Exception) failure;
@@ -111,8 +114,10 @@ public final class TFLiteNet implements Engine.Net, AutoCloseable {
     if (in == null || in.length != expectedIn || out == null || out.length != expectedOut) {
       throw new IllegalArgumentException("model " + model + " I/O array size mismatch");
     }
-    ByteBuffer ib = inputs[slot], ob = outputs[slot];
+    ByteBuffer ib = inputBuffer, ob = outputBuffer;
     ib.clear(); ob.clear();
+    ib.limit(in.length * 4);
+    ob.limit(out.length * 4);
     ib.asFloatBuffer().put(in);
     try {
       runMethod.invoke(interpreters[slot], ib, ob);
@@ -128,10 +133,10 @@ public final class TFLiteNet implements Engine.Net, AutoCloseable {
       if (interpreters[i] != null) {
         try { closeMethod.invoke(interpreters[i]); } catch (Throwable ignored) { }
         interpreters[i] = null;
-        inputs[i] = null;
-        outputs[i] = null;
       }
     }
+    inputBuffer = null;
+    outputBuffer = null;
   }
 
   private void closeQuietly() {
