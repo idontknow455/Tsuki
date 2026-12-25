@@ -52,6 +52,7 @@
         <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-3666250555789548~5874476843"/>
         <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION" android:value="true"/>
         <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING" android:value="true"/>
+        <activity android:exported="false" android:name="com.tsuki.mai.tools.frameflow.FrameFlowActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Tsuki"/>
         <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTask" android:name="com.tsuki.mai.MainActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Tsuki">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
