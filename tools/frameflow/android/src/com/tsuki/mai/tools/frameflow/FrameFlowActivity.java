@@ -60,7 +60,7 @@ public final class FrameFlowActivity extends Activity {
     restoreSettings();
     buildUi();
     syncUi();
-    setStatus("FrameFlow ready","Android IFNet · 118 FP16 source tensors · TFLite");
+    setStatus("FrameFlow ready","IFNet · 118 source tensors · LiteRT / XNNPACK fallback");
   }
 
   private int dp(float value){return (int)(value*getResources().getDisplayMetrics().density+.5f);}
@@ -120,9 +120,9 @@ public final class FrameFlowActivity extends Activity {
     check("Anti-Warp Ensemble","antiWarp",null);
     slider("Anti-Warp Shield %","shield",0,100,1,()->config.antiWarp);
     slider("Motion Fluidity %","fluidity",0,100,1,null);
-    choice("Flow Pyramid Quality","pyramid",new int[]{1,2,3},"Low","Medium","High");
+    choice("Flow Smoothing Quality","pyramid",new int[]{1,2,3},"Low","Medium","High");
     slider("Flow Smoothing %","smoothing",0,100,1,null);
-    slider("Motion Blur (RSMB)","blur",0,100,1,null);
+    slider("Flow-Based Motion Blur","blur",0,100,1,null);
 
     preview=new ImageView(this);preview.setAdjustViewBounds(true);preview.setScaleType(ImageView.ScaleType.FIT_CENTER);
     preview.setBackgroundColor(android.graphics.Color.rgb(28,28,28));
