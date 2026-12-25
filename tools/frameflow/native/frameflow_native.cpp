@@ -48,21 +48,16 @@ Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeMaxBlockMad(JNIEnv* env,
     if(b)env->ReleasePrimitiveArrayCritical(bb,b,JNI_ABORT);
     return 0;
   }
+  int bw=std::max(1,w/8),bh=std::max(1,h/8);
   double maximum=0.0;
-  for(int by=0;by<8;by++) {
-    int y0=by*h/8,y1=(by+1)*h/8;
-    if(y1<=y0) continue;
-    for(int bx=0;bx<8;bx++) {
-      int x0=bx*w/8,x1=(bx+1)*w/8;
-      if(x1<=x0) continue;
-      double sum=0.0;
-      for(int y=y0;y<y1;y++) {
-        int begin=(y*w+x0)*3,end=(y*w+x1)*3;
-        for(int i=begin;i<end;i++) sum+=std::fabs(a[i]-b[i]);
-      }
-      double d=sum*(255.0/double((x1-x0)*(y1-y0)*3));
-      if(d>maximum) maximum=d;
+  for(int y=0;y+bh<=h;y+=bh) for(int x=0;x+bw<=w;x+=bw) {
+    double sum=0.0;
+    for(int yy=y;yy<y+bh;yy++) {
+      int begin=(yy*w+x)*3,end=(yy*w+x+bw)*3;
+      for(int i=begin;i<end;i++) sum+=std::fabs(a[i]-b[i]);
     }
+    double d=sum*(255.0/double(bw*bh*3));
+    if(d>maximum) maximum=d;
   }
   env->ReleasePrimitiveArrayCritical(aa,a,JNI_ABORT);
   env->ReleasePrimitiveArrayCritical(bb,b,JNI_ABORT);
