@@ -57,6 +57,32 @@ public final class CadenceTest {
     check(holdPipeline.lastRenderInfo().action.equals("freeze-hold"),"all-frozen decision must be observable");
   }
 
+  private static void temporalFlowSurvivesExactSourceFrames() {
+    int w=16,h=16;
+    Frames source=new Frames(new float[][]{solid(w,h,0f),solid(w,h,.5f),solid(w,h,1f)},w,h);
+    Pipeline.Config config=new Pipeline.Config();
+    config.timeMode=0; config.fluidity=100f; config.freeze=0;
+    Engine engine=new Engine((model,in,out)->{
+      java.util.Arrays.fill(out,0f);
+      if(model>=0)for(int p=0;p<out.length/13;p++) {
+        out[p*13]=2f; out[p*13+2]=2f; out[p*13+4]=-20f;
+      }
+    },4);
+    Pipeline pipeline=new Pipeline(engine,config);
+    pipeline.render(source,1,.5); // output position 0.5: interpolated frame establishes prev_flow
+    try {
+      java.lang.reflect.Field field=Pipeline.class.getDeclaredField("previousFlow");
+      field.setAccessible(true);
+      float[] before=(float[])field.get(pipeline);
+      check(before!=null && before.length==w*h*4,"flow history stored as four channels");
+      pipeline.render(source,2,.5); // output position 1.0: exact source frame
+      float[] after=(float[])field.get(pipeline);
+      check(after==before,"exact source frame must not clear temporal flow history");
+    } catch(ReflectiveOperationException e) {
+      throw new AssertionError(e);
+    }
+  }
+
   private static void sensitivityChangesFreezeDecision() {
     int w=16,h=16; float[] a=solid(w,h,0),b=solid(w,h,0.003f);
     check(Cadence.isFrozen(a,b,w,h,0.0f,false,false),"low sensitivity must classify sub-threshold noise as frozen");
@@ -121,6 +147,7 @@ public final class CadenceTest {
   public static void main(String[] args) {
     cadenceRemovesConsecutiveDuplicatesAndRemapsTimestep();
     pipelineActuallyRemovesDeadFrames();
+    temporalFlowSurvivesExactSourceFrames();
     sensitivityChangesFreezeDecision();
     particleRescueKeepsSmallMotion();
     sceneCutThresholdMatchesSpecification();
