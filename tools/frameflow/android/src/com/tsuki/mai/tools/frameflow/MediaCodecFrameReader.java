@@ -90,8 +90,13 @@ final class MediaCodecFrameReader {
       inputEos=true;
     } else {
       long pts=extractor.getSampleTime();
-      int flags=extractor.getSampleFlags();
-      decoder.queueInputBuffer(inputIndex,0,size,pts,flags);
+      int sampleFlags=extractor.getSampleFlags();
+      if((sampleFlags&MediaExtractor.SAMPLE_FLAG_ENCRYPTED)!=0)
+        throw new IllegalArgumentException("Encrypted video tracks are not supported by FrameFlow");
+      int codecFlags=0;
+      if((sampleFlags&MediaExtractor.SAMPLE_FLAG_PARTIAL_FRAME)!=0)
+        codecFlags|=MediaCodec.BUFFER_FLAG_PARTIAL_FRAME;
+      decoder.queueInputBuffer(inputIndex,0,size,pts,codecFlags);
       if(!extractor.advance()) {
         // End-of-stream is queued after the last sample on the next input request.
       }
