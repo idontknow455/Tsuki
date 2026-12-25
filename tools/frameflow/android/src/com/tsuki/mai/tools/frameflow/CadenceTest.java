@@ -23,11 +23,20 @@ public final class CadenceTest {
 
   private static void pipelineActuallyRemovesDeadFrames() {
     int w=16,h=16;
-    float[] zero=solid(w,h,0), unique=solid(w,h,1);
+    float[] zero=solid(w,h,0), unique=new float[w*h*3];
+    for(int y=0;y<h;y++)for(int x=0;x<w;x++) {
+      float v=x/(float)(w-1); int p=(y*w+x)*3;
+      unique[p]=v; unique[p+1]=v; unique[p+2]=v;
+    }
     Frames src=new Frames(new float[][]{zero,zero,zero,unique},w,h);
     Pipeline.Config c=new Pipeline.Config();
-    c.timeMode=2; c.manual=.5f; c.freeze=5; c.sensitivity=1f; c.search=4;
-    Engine engine=new Engine((model,in,out)->java.util.Arrays.fill(out,0f),4);
+    c.timeMode=2; c.manual=.5f; c.freeze=5; c.sensitivity=1f; c.search=4; c.fluidity=0; c.smoothing=0;
+    Engine engine=new Engine((model,in,out)->{
+      java.util.Arrays.fill(out,0f);
+      if(model>=0)for(int p=0;p<out.length/13;p++){
+        out[p*13]=1f; out[p*13+2]=1f; out[p*13+4]=-20f;
+      }
+    },4);
     Pipeline pipeline=new Pipeline(engine,c);
     float[] output=pipeline.render(src,0,1);
     Pipeline.RenderInfo info=pipeline.lastRenderInfo();
@@ -35,7 +44,9 @@ public final class CadenceTest {
     check(info.sourceA==0 && info.sourceB==3,"render scheduler must select the first distinct frame");
     check(info.duplicatesRemoved==2,"render scheduler must report both dropped duplicates");
     check(Math.abs(info.timestep-(1f/6f))<1e-6,"render scheduler must remap t across surviving frames");
-    check(Math.abs(output[0]-(1f/6f))<1e-4,"rendered midpoint must use the remapped timestep");
+    int pixel=(8*w+8)*3;
+    float expected=(8f+4f*(1f-1f/6f))/(w-1);
+    check(Math.abs(output[pixel]-expected)<2e-3f,"rendered output must warp with remapped timestep");
 
     Pipeline.Config holdConfig=new Pipeline.Config();
     holdConfig.timeMode=2; holdConfig.manual=.5f; holdConfig.freeze=5; holdConfig.sensitivity=1f; holdConfig.search=4;
