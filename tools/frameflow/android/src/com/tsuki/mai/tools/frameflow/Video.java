@@ -280,6 +280,8 @@ final class Video implements Pipeline.Source {
 
   private long mapSourceFrameToOutputTime(Pipeline pipeline,double fpsRatio,int total,float outFps,double sourceFrame) {
     if(pipeline.isManualMode()) return -1;
+    double selectedSourceStart=pipeline.sourcePosition(0,fpsRatio);
+    if(sourceFrame+1e-6<selectedSourceStart) return -1;
     int lo=0,hi=total-1;
     while(lo<hi) {
       int mid=(lo+hi)>>>1;
