@@ -220,7 +220,7 @@ final class Video implements Pipeline.Source {
         }
       }
       if(encoded==0 || !muxerStarted) throw new IllegalStateException("No video frames were encoded");
-      long outputDurationUs=lastVideoPts+(long)(1_000_000.0/outputFps);
+      long outputDurationUs=(long)(total*1_000_000.0/outputFps);
       if(audioOutTrack>=0 && audioSourceTrack>=0 && audioExtractor!=null) {
         audioExtractor.seekTo(videoStartUs,MediaExtractor.SEEK_TO_CLOSEST_SYNC);
         long lastAudioPts=-1;
