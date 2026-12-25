@@ -162,7 +162,7 @@ public final class Pipeline {
       return previousOutput.clone();
     }
 
-    Pair pair=cascadePair(A,B,t,c.cascade,w,h);
+    Pair pair=cascadePair(A,B,t,c.cascade,w,h,c.halfResolution);
     if(pair.t<=1e-7f) {
       previousFlow=null; previousOutput=pair.a.clone(); previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
@@ -173,9 +173,9 @@ public final class Pipeline {
       lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
       return previousOutput.clone();
     }
-    float[] flow=engine.flowTiled(pair.a,pair.b,w,h,pair.t);
+    float[] flow=flowAtScale(pair.a,pair.b,w,h,pair.t,c.halfResolution);
     if(c.antiWarp) {
-      float[] reverse=engine.flowTiled(pair.b,pair.a,w,h,1f-pair.t);
+      float[] reverse=flowAtScale(pair.b,pair.a,w,h,1f-pair.t,c.halfResolution);
       float[] reverseOutput=engine.compositeFullres(pair.b,pair.a,w,h,reverse,1f-pair.t);
       float[] forwardOutput=filteredComposite(pair.a,pair.b,w,h,flow,pair.t);
       float[] result=blend(forwardOutput,reverseOutput,clamp(c.shield,0,100)/100f);
@@ -191,11 +191,32 @@ public final class Pipeline {
     return result;
   }
 
-  private Pair cascadePair(float[] a,float[] b,float t,int level,int w,int h) {
+  /** Half-resolution mode runs the same fixed 512 models on a 2x downscaled image. */
+  private float[] flowAtScale(float[] a,float[] b,int w,int h,float t,boolean halfResolution) {
+    if(!halfResolution) return engine.flowTiled(a,b,w,h,t);
+    int sw=Math.max(1,w/2),sh=Math.max(1,h/2);
+    float[] smallA=Engine.resize(a,w,h,3,sw,sh);
+    float[] smallB=Engine.resize(b,w,h,3,sw,sh);
+    float[] smallFlow=engine.flowTiled(smallA,smallB,sw,sh,t);
+    float[] fullFlow=Engine.resize(smallFlow,sw,sh,5,w,h);
+    float scaleX=(float)w/sw,scaleY=(float)h/sh;
+    for(int p=0;p<w*h;p++) {
+      int i=p*5;
+      fullFlow[i]*=scaleX; fullFlow[i+2]*=scaleX;
+      fullFlow[i+1]*=scaleY; fullFlow[i+3]*=scaleY;
+    }
+    return fullFlow;
+  }
+
+  private float[] interpolateAtScale(float[] a,float[] b,int w,int h,float t,boolean halfResolution) {
+    return engine.compositeFullres(a,b,w,h,flowAtScale(a,b,w,h,t,halfResolution),t);
+  }
+
+  private Pair cascadePair(float[] a,float[] b,float t,int level,int w,int h,boolean halfResolution) {
     int segments=level==2||level==4||level==8?level:1;
     float[] left=a,right=b; float local=t; int remaining=segments;
     while(remaining>1) {
-      float[] mid=engine.interpolateTiled(left,right,w,h,.5f);
+      float[] mid=interpolateAtScale(left,right,w,h,.5f,halfResolution);
       remaining/=2;
       if(local<.5f) { right=mid; local*=2f; }
       else { left=mid; local=(local-.5f)*2f; }
