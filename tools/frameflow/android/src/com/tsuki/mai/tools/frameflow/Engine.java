@@ -71,7 +71,8 @@ public final class Engine {
   /** Tile origins are distributed evenly so the final tile never leaves an uncovered strip. */
   private int[] tileOrigins(int length) {
     if(length<=S) return new int[]{0};
-    int intervals=Math.max(1,(int)Math.ceil((length-S)/(double)(S-64)));
+    int stride=Math.max(1,S-Math.min(64,Math.max(1,S/4)));
+    int intervals=Math.max(1,(int)Math.ceil((length-S)/(double)stride));
     int[] out=new int[intervals+1];
     for(int i=0;i<=intervals;i++) out[i]=(int)Math.round(i*(length-S)/(double)intervals);
     return out;
