@@ -4,7 +4,7 @@ package com.tsuki.mai.tools.frameflow;
 public final class Engine {
   public interface Net { void run(int model, float[] in, float[] out); }
   public final int S; private final Net net;
-  private final float[] enc0,enc1,timePlane,flowState,featureState,input15,input28,blockOutput;
+  private final float[] enc0,enc1,timePlane,flowState,featureState,input15,input28,blockOutput,tileImage0,tileImage1;
   public Engine(Net net,int size){
     if(net==null)throw new IllegalArgumentException("net is null");
     if(size<4||(size&3)!=0)throw new IllegalArgumentException("size must be >=4 and divisible by 4");
@@ -12,7 +12,7 @@ public final class Engine {
     int pixels=size*size;
     enc0=new float[pixels*4]; enc1=new float[pixels*4];
     timePlane=new float[pixels]; flowState=new float[pixels*5]; featureState=new float[pixels*8];
-    input15=new float[pixels*15]; input28=new float[pixels*28]; blockOutput=new float[pixels*13];
+    input15=new float[pixels*15]; input28=new float[pixels*28]; blockOutput=new float[pixels*13];\n    tileImage0=new float[pixels*3]; tileImage1=new float[pixels*3];
   }
   private static void requireLength(float[] a,int n,String name){if(a==null||a.length!=n)throw new IllegalArgumentException(name+" length "+(a==null?-1:a.length)+", expected "+n);}
   static float sample(float[] a,int w,int h,int c,int k,float x,float y){x=Math.max(0f,Math.min(w-1f,x));y=Math.max(0f,Math.min(h-1f,y));int x0=(int)x,y0=(int)y,x1=Math.min(w-1,x0+1),y1=Math.min(h-1,y0+1);float fx=x-x0,fy=y-y0;float p=a[(y0*w+x0)*c+k],q=a[(y0*w+x1)*c+k],r=a[(y1*w+x0)*c+k],s=a[(y1*w+x1)*c+k];return(p+(q-p)*fx)*(1f-fy)+(r+(s-r)*fx)*fy;}
@@ -78,8 +78,7 @@ public final class Engine {
     return out;
   }
 
-  private float[] extractTile(float[] image,int width,int height,int x0,int y0) {
-    float[] tile=new float[S*S*3];
+  private void extractTile(float[] image,float[] tile,int width,int height,int x0,int y0) {
     for(int y=0;y<S;y++) {
       int sy=Math.max(0,Math.min(height-1,y0+y));
       for(int x=0;x<S;x++) {
@@ -87,7 +86,6 @@ public final class Engine {
         System.arraycopy(image,(sy*width+sx)*3,tile,(y*S+x)*3,3);
       }
     }
-    return tile;
   }
 
   /**
@@ -103,9 +101,9 @@ public final class Engine {
     float[] weights=new float[pixels];
     for(int yi=0;yi<ys.length;yi++) for(int xi=0;xi<xs.length;xi++) {
       int x0=xs[xi],y0=ys[yi];
-      float[] a=extractTile(img0,width,height,x0,y0);
-      float[] b=extractTile(img1,width,height,x0,y0);
-      float[] local=flowInternal(a,b,t);
+      extractTile(img0,tileImage0,width,height,x0,y0);
+      extractTile(img1,tileImage1,width,height,x0,y0);
+      float[] local=flowInternal(tileImage0,tileImage1,t);
       int overlapL=xi==0?0:xs[xi-1]+S-x0;
       int overlapR=xi==xs.length-1?0:x0+S-xs[xi+1];
       int overlapT=yi==0?0:ys[yi-1]+S-y0;
