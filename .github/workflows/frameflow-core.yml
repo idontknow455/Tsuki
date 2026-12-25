@@ -1,0 +1,23 @@
+name: FrameFlow core validation
+on:
+  push:
+    branches: [frameflow-integration]
+    paths:
+      - 'tools/frameflow/**'
+      - '.github/workflows/frameflow-core.yml'
+  workflow_dispatch:
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Java IFNet contract test
+        working-directory: tools/frameflow
+        run: |
+          mkdir -p /tmp/frameflow-classes
+          javac -Xlint:all -d /tmp/frameflow-classes android/src/com/tsuki/mai/tools/frameflow/Engine.java android/src/com/tsuki/mai/tools/frameflow/EngineTest.java
+          java -cp /tmp/frameflow-classes com.tsuki.mai.tools.frameflow.EngineTest
