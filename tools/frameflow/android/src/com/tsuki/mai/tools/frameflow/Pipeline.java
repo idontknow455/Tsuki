@@ -59,6 +59,7 @@ public final class Pipeline {
   private final Engine engine;
   private final Config c;
   private float[] previousFlow;
+  private float[] gaussianScratch;
   private float[] previousOutput;
   private int previousOutputIndex=Integer.MIN_VALUE;
   private RenderInfo lastInfo;
@@ -113,20 +114,20 @@ public final class Pipeline {
     float[] A=source.frame(a);
     if(b==a || t<=1e-7f) {
       previousFlow=null;
-      previousOutput=A.clone();
+      previousOutput=A;
       previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,a,0,0f,"source",false,false);
-      return previousOutput.clone();
+      return previousOutput;
     }
     int removed=0;
     if(c.freeze!=0) {
       Cadence.Decision d=Cadence.resolve(source,a,b,pos,c.search,c.sensitivity,c.freeze,c.particle,w,h);
       if(d.allCandidatesFrozen) {
         previousFlow=null;
-        previousOutput=A.clone();
+        previousOutput=A;
         previousOutputIndex=outputFrame;
         lastInfo=new RenderInfo(a,a,d.removedDuplicates,0f,"freeze-hold",false,false);
-        return previousOutput.clone();
+        return previousOutput;
       }
       b=d.frameB; t=d.timestep; removed=d.removedDuplicates;
     }
@@ -135,14 +136,14 @@ public final class Pipeline {
     if(cut) {
       previousFlow=null;
       if(c.cutAction==1) {
-        float[] held=previousOutput==null?A.clone():previousOutput.clone();
-        previousOutput=held.clone(); previousOutputIndex=outputFrame;
+        float[] held=previousOutput==null?A:previousOutput;
+        previousOutput=held; previousOutputIndex=outputFrame;
         lastInfo=new RenderInfo(a,b,removed,t,"hold-previous",true,false);
         return held;
       }
       if(c.cutAction==2) {
         float[] fade=blend(A,B,t);
-        previousOutput=fade.clone(); previousOutputIndex=outputFrame;
+        previousOutput=fade; previousOutputIndex=outputFrame;
         lastInfo=new RenderInfo(a,b,removed,t,"cross-fade",true,false);
         return fade;
       }
@@ -151,27 +152,27 @@ public final class Pipeline {
         lastInfo=new RenderInfo(a,b,removed,t,"skip",true,true);
         return null;
       }
-      previousOutput=B.clone();
+      previousOutput=B;
       previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"snap-clean",true,false);
-      return previousOutput.clone();
+      return previousOutput;
     }
     if(t<=1e-7f) {
-      previousFlow=null; previousOutput=A.clone(); previousOutputIndex=outputFrame;
+      previousFlow=null; previousOutput=A; previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"source",false,false);
-      return previousOutput.clone();
+      return previousOutput;
     }
 
     Pair pair=cascadePair(A,B,t,c.cascade,w,h,c.halfResolution);
     if(pair.t<=1e-7f) {
-      previousFlow=null; previousOutput=pair.a.clone(); previousOutputIndex=outputFrame;
+      previousFlow=null; previousOutput=pair.a; previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
-      return previousOutput.clone();
+      return previousOutput;
     }
     if(pair.t>=1f-1e-7f) {
-      previousFlow=null; previousOutput=pair.b.clone(); previousOutputIndex=outputFrame;
+      previousFlow=null; previousOutput=pair.b; previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
-      return previousOutput.clone();
+      return previousOutput;
     }
     float[] flow=flowAtScale(pair.a,pair.b,w,h,pair.t,c.halfResolution);
     if(c.antiWarp) {
@@ -180,13 +181,13 @@ public final class Pipeline {
       float[] forwardOutput=filteredComposite(pair.a,pair.b,w,h,flow,pair.t);
       float[] result=blend(forwardOutput,reverseOutput,clamp(c.shield,0,100)/100f);
       if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur);
-      previousOutput=result.clone(); previousOutputIndex=outputFrame;
+      previousOutput=result; previousOutputIndex=outputFrame;
       lastInfo=new RenderInfo(a,b,removed,t,"ifnet+anti-warp",false,false);
       return result;
     }
     float[] result=filteredComposite(pair.a,pair.b,w,h,flow,pair.t);
     if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur);
-    previousOutput=result.clone(); previousOutputIndex=outputFrame;
+    previousOutput=result; previousOutputIndex=outputFrame;
     lastInfo=new RenderInfo(a,b,removed,t,"ifnet",false,false);
     return result;
   }
@@ -234,22 +235,24 @@ public final class Pipeline {
         int i=p*5+k; flow[i]=alpha*flow[i]+(1f-alpha)*previousFlow[i];
       }
     }
-    previousFlow=flow.clone();
+    if(previousFlow==null || previousFlow.length!=flow.length) previousFlow=new float[flow.length];
+    System.arraycopy(flow,0,previousFlow,0,flow.length);
     return engine.compositeFullres(a,b,w,h,flow,t);
   }
 
-  private static void gaussianBlend(float[] flow,int width,int height,float weight) {
+  private void gaussianBlend(float[] flow,int width,int height,float weight) {
     if(weight<=0) return;
-    float[] original=flow.clone();
+    if(gaussianScratch==null || gaussianScratch.length!=flow.length) gaussianScratch=new float[flow.length];
+    System.arraycopy(flow,0,gaussianScratch,0,flow.length);
     for(int y=0;y<height;y++) for(int x=0;x<width;x++) for(int k=0;k<4;k++) {
       float sum=0;
       for(int dy=-1;dy<=1;dy++) for(int dx=-1;dx<=1;dx++) {
         int xx=Math.max(0,Math.min(width-1,x+dx)), yy=Math.max(0,Math.min(height-1,y+dy));
         float kernel=(2-Math.abs(dx))*(2-Math.abs(dy))/16f;
-        sum+=original[(yy*width+xx)*5+k]*kernel;
+        sum+=gaussianScratch[(yy*width+xx)*5+k]*kernel;
       }
       int i=(y*width+x)*5+k;
-      flow[i]+= (sum-flow[i])*weight;
+      flow[i]+=(sum-flow[i])*weight;
     }
   }
 
