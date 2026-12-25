@@ -1,0 +1,44 @@
+name: FrameFlow TFLite export and parity
+on:
+  push:
+    branches: [frameflow-integration]
+    paths:
+      - 'tools/frameflow/**'
+      - 'recovered/assets/luminar/flow_v11_26_fp16.bin'
+      - '.github/workflows/frameflow-tflite.yml'
+  workflow_dispatch:
+jobs:
+  parity-and-export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install TensorFlow and CPU PyTorch
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy==1.26.4 tensorflow-cpu==2.16.2
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.3.1
+      - name: Build the 118-tensor manifest from Suki's packed weights
+        env:
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+        run: |
+          python tools/frameflow/tools/build_manifest.py "$FRAMEFLOW_PACKED_WEIGHTS" tools/frameflow/models/flow_fp16/manifest.json
+      - name: Export 256px models and verify five seeded pairs
+        env:
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+        working-directory: tools/frameflow
+        run: |
+          python android/tools/export_tflite.py . /tmp/frameflow-parity 256
+          python android/tools/verify_parity.py . /tmp/frameflow-parity 256
+      - name: Export production 512px models
+        env:
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+        working-directory: tools/frameflow
+        run: python android/tools/export_tflite.py . /tmp/frameflow-production 512
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frameflow-tflite-models-512
+          path: /tmp/frameflow-production/*.tflite
+          if-no-files-found: error
