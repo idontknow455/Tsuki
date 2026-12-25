@@ -168,6 +168,7 @@ public final class FrameFlowActivity extends Activity {
         Bitmap[] frames = decodePair(uri);
         Bitmap a = letterbox(frames[0], MODEL_SIZE, MODEL_SIZE);
         Bitmap b = letterbox(frames[1], MODEL_SIZE, MODEL_SIZE);
+        frames[0].recycle(); frames[1].recycle();
         float[] fa = toFloatRgb(a), fb = toFloatRgb(b);
         float[] output = engine.interpolate(fa, fb, MODEL_SIZE, MODEL_SIZE, .5f);
         Bitmap result = fromFloatRgb(output, MODEL_SIZE, MODEL_SIZE);
@@ -259,11 +260,11 @@ public final class FrameFlowActivity extends Activity {
   }
 
   @Override protected void onDestroy() {
-    worker.shutdownNow();
-    if (net != null) {
+    if (net != null && !worker.isShutdown()) {
       final TFLiteNet close = net;
       worker.execute(close::close);
     }
+    worker.shutdown();
     super.onDestroy();
   }
 }
