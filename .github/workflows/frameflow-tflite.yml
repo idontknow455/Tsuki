@@ -57,7 +57,7 @@ jobs:
           set +o pipefail
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses
           set -o pipefail
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0"
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0" "ndk;27.2.12479018" "cmake;3.22.1"
       - name: Copy FrameFlow model assets into Suki
         run: |
           mkdir -p recovered/assets/frameflow/half
@@ -67,10 +67,22 @@ jobs:
           rm -rf recovered/assets/luminar
           rm -f recovered/lib/arm64-v8a/libluminar_net.so recovered/lib/armeabi-v7a/libluminar_net.so
           rm -f recovered/lib/arm64-v8a/libnewton_physics.so recovered/lib/armeabi-v7a/libnewton_physics.so
+          mkdir -p recovered/lib/arm64-v8a recovered/lib/armeabi-v7a
+          for ABI in arm64-v8a armeabi-v7a; do
+            BUILD="/tmp/frameflow-native-$ABI"
+            cmake -S tools/frameflow/native -B "$BUILD" \
+              -DCMAKE_TOOLCHAIN_FILE="$ANDROID_HOME/ndk/27.2.12479018/build/cmake/android.toolchain.cmake" \
+              -DANDROID_ABI="$ABI" -DANDROID_PLATFORM=android-26 -DANDROID_STL=c++_shared \
+              -DCMAKE_BUILD_TYPE=Release
+            cmake --build "$BUILD" --config Release --parallel 2
+            LIB=$(find "$BUILD" -name libframeflow_native.so -type f -print -quit)
+            test -s "$LIB"
+            cp "$LIB" "recovered/lib/$ABI/libframeflow_native.so"
+          done
       - name: Compile FrameFlow Java and create classes4.dex
         run: |
           mkdir -p /tmp/frameflow-classes /tmp/frameflow-dex
-          find tools/frameflow/android/src -name '*.java' -print > /tmp/frameflow-sources.txt
+          find tools/frameflow/android/src -name '*.java' ! -name '*Test.java' -print > /tmp/frameflow-sources.txt
           javac --release 8 -Xlint:all \
             -classpath "$ANDROID_HOME/platforms/android-35/android.jar" \
             -d /tmp/frameflow-classes @/tmp/frameflow-sources.txt
