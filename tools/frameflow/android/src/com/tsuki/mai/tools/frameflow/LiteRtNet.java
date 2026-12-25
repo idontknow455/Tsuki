@@ -71,11 +71,14 @@ public final class LiteRtNet implements Engine.Net, AutoCloseable {
     Class<?> acceleratorClass=Class.forName(PKG+"Accelerator");
     @SuppressWarnings({"rawtypes","unchecked"})
     Enum<?> accelerator=Enum.valueOf((Class)acceleratorClass,acceleratorName);
-    Set<?> acceleratorSet=Collections.unmodifiableSet(EnumSet.of(accelerator));
+    @SuppressWarnings({"rawtypes","unchecked"})
+    EnumSet acceleratorSet=EnumSet.noneOf((Class)acceleratorClass);
+    acceleratorSet.add(accelerator);
+    Set<?> immutableAcceleratorSet=Collections.unmodifiableSet(acceleratorSet);
 
     Class<?> optionsClass=Class.forName(PKG+"CompiledModel$Options");
     Constructor<?> optionsCtor=optionsClass.getConstructor(Set.class);
-    Object options=optionsCtor.newInstance(acceleratorSet);
+    Object options=optionsCtor.newInstance(immutableAcceleratorSet);
     if("GPU".equals(acceleratorName)) {
       Class<?> gpuClass=Class.forName(PKG+"CompiledModel$GpuOptions");
       Object gpuOptions=gpuClass.getConstructor().newInstance();
