@@ -4772,32 +4772,20 @@
 
     invoke-direct {v3, p0}, Lcom/tsuki/mai/tools/LuminarTools$3;-><init>(Landroid/app/Activity;)V
 
-    const-string v4, "Luminar Speed"
+    const-string v4, "FrameFlow"
 
     const-string v5, "Frame interpolation \u00b7 motion blur \u00b7 cadence"
 
-    invoke-static {p0, v9, v4, v5, v3}, Lcom/tsuki/mai/tools/LuminarTools;->toolRow(Landroid/app/Activity;ILjava/lang/String;Ljava/lang/String;Landroid/view/View$OnClickListener;)Landroid/view/View;
+    const/4 v12, 0x3
+
+    invoke-static {p0, v12, v4, v5, v3}, Lcom/tsuki/mai/tools/LuminarTools;->toolRow(Landroid/app/Activity;ILjava/lang/String;Ljava/lang/String;Landroid/view/View$OnClickListener;)Landroid/view/View;
 
     move-result-object v3
 
     invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 311
-    new-instance v3, Lcom/tsuki/mai/tools/LuminarTools$4;
-
-    invoke-direct {v3, p0}, Lcom/tsuki/mai/tools/LuminarTools$4;-><init>(Landroid/app/Activity;)V
-
-    const/4 v4, 0x2
-
-    const-string v5, "Newton"
-
-    const-string v7, "2D rigid-body physics \u00b7 joints \u00b7 undo/redo"
-
-    invoke-static {p0, v4, v5, v7, v3}, Lcom/tsuki/mai/tools/LuminarTools;->toolRow(Landroid/app/Activity;ILjava/lang/String;Ljava/lang/String;Landroid/view/View$OnClickListener;)Landroid/view/View;
-
-    move-result-object v3
-
-    invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+    # Newton tool row removed for FrameFlow integration.
 
     .line 317
     new-instance v3, Landroid/widget/FrameLayout$LayoutParams;
