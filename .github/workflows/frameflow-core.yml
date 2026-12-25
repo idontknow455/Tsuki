@@ -4,6 +4,7 @@ on:
     branches: [frameflow-integration]
     paths:
       - 'tools/frameflow/**'
+      - 'recovered/assets/luminar/flow_v11_26_fp16.bin'
       - '.github/workflows/frameflow-core.yml'
   workflow_dispatch:
 jobs:
@@ -11,10 +12,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
+      - name: Install reference test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r tools/frameflow/requirements.txt
+      - name: Rebuild manifest from Suki's packed FP16 weights
+        env:
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+        run: |
+          python tools/frameflow/tools/build_manifest.py "$FRAMEFLOW_PACKED_WEIGHTS" tools/frameflow/models/flow_fp16/manifest.json
+      - name: Python reference tests
+        env:
+          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/luminar/flow_v11_26_fp16.bin
+        working-directory: tools/frameflow
+        run: pytest -q
       - name: Java IFNet contract test
         working-directory: tools/frameflow
         run: |
