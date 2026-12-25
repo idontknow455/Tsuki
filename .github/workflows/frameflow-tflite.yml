@@ -60,10 +60,11 @@ jobs:
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0"
       - name: Copy FrameFlow model assets into Suki
         run: |
-          mkdir -p recovered/assets/frameflow
+          mkdir -p recovered/assets/frameflow/half
           cp /tmp/frameflow-production/*.tflite recovered/assets/frameflow/
+          cp /tmp/frameflow-parity/*.tflite recovered/assets/frameflow/half/
           # The packed FP16 blob is a build input; the app uses the exported TFLite models.
-          rm -f recovered/assets/luminar/flow_v11_26_fp16.bin
+          rm -rf recovered/assets/luminar
           rm -f recovered/lib/arm64-v8a/libluminar_net.so recovered/lib/armeabi-v7a/libluminar_net.so
           rm -f recovered/lib/arm64-v8a/libnewton_physics.so recovered/lib/armeabi-v7a/libnewton_physics.so
       - name: Compile FrameFlow Java and create classes4.dex
