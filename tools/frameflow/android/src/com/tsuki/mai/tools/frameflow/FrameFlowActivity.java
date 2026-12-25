@@ -3,269 +3,368 @@ package com.tsuki.mai.tools.frameflow;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.Color;
-import android.graphics.Paint;
-import android.media.MediaMetadataRetriever;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
-import android.view.Gravity;
+import android.os.SystemClock;
 import android.view.View;
-import android.widget.Button;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.ScrollView;
-import android.widget.TextView;
+import android.widget.*;
+import android.text.InputType;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+import java.lang.reflect.Field;
+import java.util.function.BooleanSupplier;
+import java.util.function.IntConsumer;
 
-/** Real TFLite model preview screen. No export control is exposed until MP4 export is implemented. */
+/** FrameFlow editor screen: complete control surface backed by Pipeline and the real IFNet models. */
 public final class FrameFlowActivity extends Activity {
-  private static final int PICK_VIDEO = 7401;
-  private static final int MODEL_SIZE = 512;
-  private final Handler main = new Handler(Looper.getMainLooper());
-  private final ExecutorService worker = Executors.newSingleThreadExecutor();
-  private Uri selectedVideo;
-  private TextView status;
-  private TextView details;
+  private static final int PICK_VIDEO=7401, CREATE_VIDEO=7402;
+  private static final int FULL_MODEL_SIZE=512, HALF_MODEL_SIZE=256;
+  private final Pipeline.Config config=Pipeline.Config.preset(0);
+  private final Handler ui=new Handler(Looper.getMainLooper());
+  private final ExecutorService worker=Executors.newSingleThreadExecutor();
+  private final AtomicBoolean cancel=new AtomicBoolean();
+  private final List<Runnable> sync=new ArrayList<>();
+  private SharedPreferences prefs;
+  private LinearLayout card;
+  private TextView status,details;
   private ImageView preview;
-  private Button openButton;
-  private Button renderButton;
+  private Button openButton,renderButton,exportButton,cancelButton;
+  private Video video;
   private TFLiteNet net;
   private Engine engine;
+  private int loadedSize=-1;
+  private float maxFrame=1000;
   private boolean busy;
+  private final Runnable debouncedPreview=()->run(false,null);
 
   @Override protected void onCreate(Bundle state) {
     super.onCreate(state);
+    prefs=getSharedPreferences("frameflow",MODE_PRIVATE);
+    restoreSettings();
     buildUi();
-    setStatus("Model not loaded", "Select a video to render an actual interpolated preview.");
+    syncUi();
+    setStatus("FrameFlow ready","Android IFNet · 118 FP16 source tensors · TFLite");
   }
 
-  private int dp(float n) { return (int)(n * getResources().getDisplayMetrics().density + .5f); }
-
-  private TextView text(String value, float size, int color, boolean bold) {
-    TextView t = new TextView(this);
-    t.setText(value); t.setTextSize(size); t.setTextColor(color);
-    if (bold) t.setTypeface(android.graphics.Typeface.DEFAULT, android.graphics.Typeface.BOLD);
-    return t;
+  private int dp(float value){return (int)(value*getResources().getDisplayMetrics().density+.5f);}
+  private TextView text(String value,float size,int color,boolean bold){
+    TextView v=new TextView(this);v.setText(value);v.setTextSize(size);v.setTextColor(color);
+    if(bold)v.setTypeface(android.graphics.Typeface.DEFAULT,android.graphics.Typeface.BOLD);
+    return v;
   }
 
   private void buildUi() {
-    ScrollView scroll = new ScrollView(this);
-    LinearLayout root = new LinearLayout(this);
-    root.setOrientation(LinearLayout.VERTICAL);
-    root.setPadding(dp(18), dp(18), dp(18), dp(22));
-    root.setBackgroundColor(Color.rgb(246, 244, 240));
-    scroll.addView(root);
-    setContentView(scroll);
+    ScrollView scroll=new ScrollView(this);
+    LinearLayout root=new LinearLayout(this);root.setOrientation(LinearLayout.VERTICAL);
+    root.setPadding(dp(18),dp(18),dp(18),dp(24));root.setFitsSystemWindows(true);
+    root.setBackgroundColor(android.graphics.Color.rgb(246,244,240));scroll.addView(root);setContentView(scroll);
+    root.addView(text("FrameFlow",24,android.graphics.Color.rgb(30,29,27),true));
+    TextView subtitle=text("Neural frame interpolation · video retiming",13,android.graphics.Color.rgb(105,101,95),false);
+    LinearLayout.LayoutParams sub=new LinearLayout.LayoutParams(-1,-2);sub.topMargin=dp(3);sub.bottomMargin=dp(12);root.addView(subtitle,sub);
 
-    TextView title = text("FrameFlow", 24, Color.rgb(30, 29, 27), true);
-    root.addView(title);
-    TextView subtitle = text("Neural frame interpolation · video retiming", 13, Color.rgb(105, 101, 95), false);
-    LinearLayout.LayoutParams sub = new LinearLayout.LayoutParams(-1, -2);
-    sub.topMargin = dp(4); sub.bottomMargin = dp(16); root.addView(subtitle, sub);
+    LinearLayout statusCard=card();status=text("Ready",14,android.graphics.Color.rgb(35,83,70),true);
+    details=text("Engine not loaded · choose a video",12,android.graphics.Color.rgb(105,101,95),false);
+    statusCard.addView(status);addTop(statusCard,details,5);root.addView(statusCard);
 
-    LinearLayout statusCard = card();
-    status = text("Preparing engine", 14, Color.rgb(35, 83, 70), true);
-    details = text("512 × 512 · FP16 weights · TFLite", 12, Color.rgb(105, 101, 95), false);
-    statusCard.addView(status); addTop(statusCard, details, 5);
-    root.addView(statusCard);
+    String[] presets={"Choose preset","Default (Manual)","Real-Life Footage","Real-Life + Scene Cuts","Anime Dedupe","Anime Dedupe + Scene Cuts"};
+    labelOn(root,"Preset");Spinner preset=spinner(root,presets);
+    preset.setOnItemSelectedListener(pick(i->{
+      if(i==0)return;
+      copyConfig(Pipeline.Config.preset(i-1),config);
+      config.keyframes=null;
+      changed();
+    }));
 
-    LinearLayout actions = card();
-    openButton = button("Open Video");
-    renderButton = button("Render Preview");
-    renderButton.setEnabled(false);
-    actions.addView(openButton, weighted());
-    LinearLayout.LayoutParams right = weighted(); right.leftMargin = dp(8);
-    actions.addView(renderButton, right);
-    openButton.setOnClickListener(v -> openVideo());
-    renderButton.setOnClickListener(v -> renderPreview());
-    LinearLayout.LayoutParams actLp = new LinearLayout.LayoutParams(-1, -2);
-    actLp.topMargin = dp(12); root.addView(actions, actLp);
+    section(root,"Engine");
+    check("Half-Resolution Flow Fallback","halfResolution",null);
+    TextView engineNote=text("Full flow: 512 × 512. Half flow: 256 × 256 with flow scaled back to the source frame.",11,
+      android.graphics.Color.rgb(105,101,95),false);card.addView(engineNote);
 
-    preview = new ImageView(this);
-    preview.setAdjustViewBounds(true);
-    preview.setScaleType(ImageView.ScaleType.FIT_CENTER);
-    preview.setBackgroundColor(Color.rgb(28, 28, 28));
-    LinearLayout.LayoutParams imageLp = new LinearLayout.LayoutParams(-1, dp(300));
-    imageLp.topMargin = dp(12); root.addView(preview, imageLp);
+    section(root,"Time Control");
+    choice("Time Control Mode","timeMode",new int[]{0,1,2},"Auto","Speed %","Manual Source Frame");
+    slider("Speed %","speed",1,800,10,()->config.timeMode==1);
+    slider("Manual Source Frame","manual",0,-1,100,()->config.timeMode==2);
+    slider("Start Frame Offset","offset",0,300,1,null);
+    check("Integrate Keyframed Speed","integrateKeyframes",()->config.timeMode==1);
+    button(card,"Edit Speed Keyframes",this::editKeyframes);
 
-    TextView note = text("Preview renders the midpoint between two decoded source frames. Full video export and the remaining pipeline controls are not enabled in this integration build.", 12, Color.rgb(105, 101, 95), false);
-    LinearLayout.LayoutParams noteLp = new LinearLayout.LayoutParams(-1, -2);
-    noteLp.topMargin = dp(12); root.addView(note, noteLp);
+    section(root,"Cadence and Scene Cuts");
+    choice("Freeze-Frame Detection","freeze",new int[]{0,5,4},"Off","v5","v4");
+    slider("Detection Sensitivity","sensitivity",0,1,100,()->config.freeze!=0);
+    slider("Search Range (0 = Auto)","search",0,16,1,()->config.freeze!=0);
+    check("Particle 1s Rescue","particle",()->config.freeze==5);
+    check("Auto Scene-Cut Guard","guard",null);
+    slider("Scene-Cut Threshold","cutThreshold",0,100,10,()->config.guard);
+    choice("On Scene Cut","cutAction",new int[]{0,1,2,3},"Snap Clean (No Morph)","Hold Previous Frame","Cross-Fade","Skip Interpolation");
+
+    section(root,"Motion and Quality");
+    choice("Cascade Mode","cascade",new int[]{1,2,4,8},"Direct","2x","4x","8x");
+    check("Anti-Warp Ensemble","antiWarp",null);
+    slider("Anti-Warp Shield %","shield",0,100,1,()->config.antiWarp);
+    slider("Motion Fluidity %","fluidity",0,100,1,null);
+    choice("Flow Pyramid Quality","pyramid",new int[]{1,2,3},"Low","Medium","High");
+    slider("Flow Smoothing %","smoothing",0,100,1,null);
+    slider("Motion Blur (RSMB)","blur",0,100,1,null);
+
+    preview=new ImageView(this);preview.setAdjustViewBounds(true);preview.setScaleType(ImageView.ScaleType.FIT_CENTER);
+    preview.setBackgroundColor(android.graphics.Color.rgb(28,28,28));
+    LinearLayout.LayoutParams imageLp=new LinearLayout.LayoutParams(-1,dp(260));imageLp.topMargin=dp(12);root.addView(preview,imageLp);
+
+    LinearLayout actions=card();
+    openButton=button("Open Video",this::openVideo);
+    renderButton=button("Render Preview",()->run(false,null));
+    exportButton=button("Export MP4",this::createOutput);
+    cancelButton=button("Cancel",()->cancel.set(true));
+    actions.addView(openButton,weighted());
+    LinearLayout.LayoutParams lp=weighted();lp.topMargin=dp(6);actions.addView(renderButton,lp);
+    LinearLayout.LayoutParams lp2=weighted();lp2.topMargin=dp(6);actions.addView(exportButton,lp2);
+    LinearLayout.LayoutParams lp3=weighted();lp3.topMargin=dp(6);actions.addView(cancelButton,lp3);
+    LinearLayout.LayoutParams actionLp=new LinearLayout.LayoutParams(-1,-2);actionLp.topMargin=dp(12);root.addView(actions,actionLp);
+    syncUi();
   }
 
-  private LinearLayout card() {
-    LinearLayout c = new LinearLayout(this);
-    c.setOrientation(LinearLayout.VERTICAL);
-    c.setPadding(dp(14), dp(13), dp(14), dp(13));
-    c.setBackgroundColor(Color.WHITE);
-    return c;
+  private LinearLayout card(){
+    LinearLayout c=new LinearLayout(this);c.setOrientation(LinearLayout.VERTICAL);
+    c.setPadding(dp(13),dp(12),dp(13),dp(12));c.setBackgroundColor(android.graphics.Color.WHITE);return c;
+  }
+  private void addTop(LinearLayout parent,View child,int top){
+    LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2);p.topMargin=dp(top);parent.addView(child,p);
+  }
+  private LinearLayout.LayoutParams weighted(){return new LinearLayout.LayoutParams(0,-2,1f);}
+  private Button button(String title,Runnable action){
+    Button b=new Button(this);b.setText(title);b.setAllCaps(false);b.setOnClickListener(v->action.run());return b;
+  }
+  private void button(LinearLayout parent,String title,Runnable action){parent.addView(button(title,action));}
+  private Spinner spinner(LinearLayout parent,String[] choices){
+    Spinner s=new Spinner(this);s.setAdapter(new ArrayAdapter<>(this,android.R.layout.simple_spinner_dropdown_item,choices));parent.addView(s);return s;
+  }
+  private void labelOn(LinearLayout parent,String title){TextView l=text(title,12,android.graphics.Color.rgb(105,101,95),true);addTop(parent,l,10);}
+  private void section(LinearLayout root,String title){
+    LinearLayout body=new LinearLayout(this);body.setOrientation(LinearLayout.VERTICAL);
+    body.setPadding(dp(12),dp(8),dp(12),dp(10));body.setBackgroundColor(android.graphics.Color.WHITE);
+    TextView heading=text(title,15,android.graphics.Color.rgb(35,35,35),true);
+    Button toggle=button(title+"  ▾",()->body.setVisibility(body.getVisibility()==View.GONE?View.VISIBLE:View.GONE));
+    root.addView(toggle);root.addView(body);card=body;
+  }
+  private AdapterView.OnItemSelectedListener pick(IntConsumer action){
+    return new AdapterView.OnItemSelectedListener(){
+      @Override public void onItemSelected(AdapterView<?> p,View v,int position,long id){action.accept(position);}
+      @Override public void onNothingSelected(AdapterView<?> p){}
+    };
+  }
+  private TextView label(String title){TextView v=text(title,12,android.graphics.Color.rgb(70,68,64),false);addTop(card,v,7);return v;}
+  private void choice(String title,String name,int[] values,String... choices){
+    label(title);Spinner s=spinner(card,choices);
+    s.setOnItemSelectedListener(pick(i->{if(i>=0&&i<values.length)update(name,values[i]);}));
+    sync.add(()->{for(int i=0;i<values.length;i++)if(values[i]==get(config,name)){if(s.getSelectedItemPosition()!=i)s.setSelection(i);break;}
+      if(name.equals("cutAction"))s.setEnabled(config.guard);});
+  }
+  private void check(String title,String name,BooleanSupplier enabled){
+    CheckBox b=new CheckBox(this);b.setText(title);card.addView(b);
+    b.setOnCheckedChangeListener((v,checked)->update(name,checked?1:0));
+    sync.add(()->{boolean value=get(config,name)!=0;if(b.isChecked()!=value)b.setChecked(value);b.setEnabled(enabled==null||enabled.getAsBoolean());});
+  }
+  private void slider(String title,String name,float min,float max,int scale,BooleanSupplier enabled){
+    TextView l=label(title);SeekBar seek=new SeekBar(this);card.addView(seek);
+    seek.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){
+      @Override public void onProgressChanged(SeekBar b,int p,boolean fromUser){if(fromUser)update(name,min+(float)p/scale);}
+      @Override public void onStartTrackingTouch(SeekBar b){}
+      @Override public void onStopTrackingTouch(SeekBar b){}
+    });
+    sync.add(()->{
+      float upper=max<0?maxFrame:max;
+      int seekMax=Math.max(0,Math.round((upper-min)*scale));
+      if(seek.getMax()!=seekMax)seek.setMax(seekMax);
+      int p=Math.max(0,Math.min(seekMax,Math.round((get(config,name)-min)*scale)));
+      if(seek.getProgress()!=p)seek.setProgress(p);
+      seek.setEnabled(enabled==null||enabled.getAsBoolean());
+      String format=scale==100?"%.2f":scale==10?"%.1f":"%.0f";
+      l.setText(title+": "+String.format(Locale.GERMANY,format,get(config,name)));
+    });
   }
 
-  private void addTop(LinearLayout parent, View child, int top) {
-    LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(-1, -2);
-    p.topMargin = dp(top); parent.addView(child, p);
+  private void restoreSettings(){
+    for(Field f:Pipeline.Config.class.getFields()){
+      if(f.getType()==float[].class)continue;
+      if(prefs.contains(f.getName()))set(f.getName(),prefs.getFloat(f.getName(),get(config,f.getName())));
+    }
+    String saved=prefs.getString("keyframes_csv",null);
+    if(saved!=null)config.keyframes=parseKeyframes(saved);
+  }
+  private void saveSettings(){
+    SharedPreferences.Editor e=prefs.edit();
+    for(Field f:Pipeline.Config.class.getFields())if(f.getType()!=float[].class)e.putFloat(f.getName(),get(config,f.getName()));
+    e.putString("keyframes_csv",formatKeyframes(config.keyframes));e.apply();
+  }
+  private float get(Pipeline.Config from,String name){
+    try{
+      Object value=Pipeline.Config.class.getField(name).get(from);
+      if(value instanceof Boolean)return (Boolean)value?1f:0f;
+      if(value instanceof Number)return ((Number)value).floatValue();
+      return 0f;
+    }catch(ReflectiveOperationException e){throw new AssertionError(e);}
+  }
+  private void set(String name,float value){
+    try{
+      Field f=Pipeline.Config.class.getField(name);
+      if(f.getType()==int.class)f.setInt(config,Math.round(value));
+      else if(f.getType()==float.class)f.setFloat(config,value);
+      else if(f.getType()==boolean.class)f.setBoolean(config,value!=0);
+    }catch(ReflectiveOperationException e){throw new AssertionError(e);}
+  }
+  private void copyConfig(Pipeline.Config from,Pipeline.Config to){
+    try{
+      for(Field f:Pipeline.Config.class.getFields()){
+        Object value=f.get(from);
+        if(f.getType()==float[].class)value=value==null?null:((float[])value).clone();
+        f.set(to,value);
+      }
+    }catch(ReflectiveOperationException e){throw new AssertionError(e);}
+  }
+  private void update(String name,float value){if(get(config,name)!=value){set(name,value);changed();}}
+  private void changed(){
+    saveSettings();syncUi();ui.removeCallbacks(debouncedPreview);
+    if(video!=null&&!busy)ui.postDelayed(debouncedPreview,80);
+  }
+  private void syncUi(){for(Runnable r:sync)r.run();if(openButton!=null){openButton.setEnabled(!busy);renderButton.setEnabled(video!=null&&!busy);exportButton.setEnabled(video!=null&&!busy&&config.timeMode!=2);cancelButton.setEnabled(busy);}}
+  private void setStatus(String title,String description){if(status!=null)status.setText(title);if(details!=null)details.setText(description);}
+  private void say(String message){ui.post(()->{setStatus(message,details==null?"":String.valueOf(details.getText()));});}
+
+  private void editKeyframes(){
+    EditText input=new EditText(this);input.setSingleLine(false);input.setMinLines(2);input.setInputType(InputType.TYPE_CLASS_TEXT|InputType.TYPE_TEXT_FLAG_MULTI_LINE);
+    input.setText(formatKeyframes(config.keyframes));
+    new AlertDialog.Builder(this).setTitle("Speed keyframes (%)")
+      .setMessage("Enter comma-separated speed percentages, one per output frame. Values are clamped to 1–800.")
+      .setView(input).setNegativeButton("Cancel",null).setPositiveButton("Apply",(d,w)->{
+        try{float[] parsed=parseKeyframes(input.getText().toString());if(parsed.length==0)throw new IllegalArgumentException("Enter at least one value");config.keyframes=parsed;config.integrateKeyframes=true;changed();}
+        catch(Exception e){new AlertDialog.Builder(this).setMessage("Invalid keyframes: "+e.getMessage()).setPositiveButton("OK",null).show();}
+      }).show();
+  }
+  private static float[] parseKeyframes(String csv){
+    if(csv==null||csv.trim().isEmpty())return new float[0];
+    String[] parts=csv.trim().replace(';',',').split(",");
+    float[] result=new float[parts.length];
+    for(int i=0;i<parts.length;i++)result[i]=Math.max(1f,Math.min(800f,Float.parseFloat(parts[i].trim().replace(',','.'))));
+    return result;
+  }
+  private static String formatKeyframes(float[] values){
+    if(values==null||values.length==0)return "";
+    StringBuilder b=new StringBuilder();
+    for(int i=0;i<values.length;i++){if(i>0)b.append(", ");b.append(String.format(Locale.US,"%.1f",values[i]));}
+    return b.toString();
   }
 
-  private Button button(String label) {
-    Button b = new Button(this);
-    b.setText(label);
-    b.setAllCaps(false);
-    return b;
+  private void openVideo(){
+    if(busy)return;
+    Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT);intent.addCategory(Intent.CATEGORY_OPENABLE);intent.setType("video/*");
+    intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION|Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION);
+    startActivityForResult(intent,PICK_VIDEO);
   }
-
-  private LinearLayout.LayoutParams weighted() {
-    return new LinearLayout.LayoutParams(0, -2, 1f);
+  private void createOutput(){
+    if(video==null||busy||config.timeMode==2)return;
+    Intent intent=new Intent(Intent.ACTION_CREATE_DOCUMENT);intent.addCategory(Intent.CATEGORY_OPENABLE);
+    intent.setType("video/mp4");intent.putExtra(Intent.EXTRA_TITLE,"frameflow.mp4");startActivityForResult(intent,CREATE_VIDEO);
   }
-
-  private void setStatus(String headline, String description) {
-    if (status != null) status.setText(headline);
-    if (details != null) details.setText(description);
-  }
-
-  private void openVideo() {
-    if (busy) return;
-    Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
-    i.addCategory(Intent.CATEGORY_OPENABLE);
-    i.setType("video/*");
-    i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION);
-    startActivityForResult(i, PICK_VIDEO);
-  }
-
-  @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-    super.onActivityResult(requestCode, resultCode, data);
-    if (requestCode != PICK_VIDEO || resultCode != RESULT_OK || data == null || data.getData() == null) return;
-    selectedVideo = data.getData();
-    try { getContentResolver().takePersistableUriPermission(selectedVideo, Intent.FLAG_GRANT_READ_URI_PERMISSION); }
-    catch (Throwable ignored) { }
-    renderButton.setEnabled(true);
-    setStatus("Video selected", "Tap Render Preview to run the six TFLite models.");
-  }
-
-  private void renderPreview() {
-    if (selectedVideo == null || busy) return;
-    busy = true;
-    openButton.setEnabled(false); renderButton.setEnabled(false);
-    setStatus("Loading models", "Validating encoder + five full-resolution IFNet blocks…");
-    final Uri uri = selectedVideo;
-    worker.execute(() -> {
-      long start = System.nanoTime();
-      try {
-        if (net == null) {
-          net = new TFLiteNet(name -> readAsset(name), MODEL_SIZE,
-              Math.max(1, Runtime.getRuntime().availableProcessors() - 1));
-          engine = new Engine(net, MODEL_SIZE);
-        }
-        Bitmap[] frames = decodePair(uri);
-        Bitmap a = letterbox(frames[0], MODEL_SIZE, MODEL_SIZE);
-        Bitmap b = letterbox(frames[1], MODEL_SIZE, MODEL_SIZE);
-        frames[0].recycle(); frames[1].recycle();
-        float[] fa = toFloatRgb(a), fb = toFloatRgb(b);
-        float[] output = engine.interpolate(fa, fb, MODEL_SIZE, MODEL_SIZE, .5f);
-        Bitmap result = fromFloatRgb(output, MODEL_SIZE, MODEL_SIZE);
-        long elapsed = (System.nanoTime() - start) / 1000000L;
-        main.post(() -> {
-          preview.setImageBitmap(result);
-          setStatus("Preview complete · " + elapsed + " ms", net.delegateName() + " · 512 × 512 · midpoint t=0.50");
-          busy = false; openButton.setEnabled(true); renderButton.setEnabled(true);
-        });
-      } catch (Throwable error) {
-        String message = error.getClass().getSimpleName() + ": " + String.valueOf(error.getMessage());
-        main.post(() -> {
-          setStatus("Preview failed", message);
-          busy = false; openButton.setEnabled(true); renderButton.setEnabled(selectedVideo != null);
-          new AlertDialog.Builder(this).setTitle("FrameFlow preview failed").setMessage(message).setPositiveButton("OK", null).show();
-        });
+  @Override protected void onActivityResult(int request,int result,Intent data){
+    super.onActivityResult(request,result,data);
+    if(result!=RESULT_OK||data==null||data.getData()==null)return;
+    Uri uri=data.getData();
+    if(request==CREATE_VIDEO){run(true,uri);return;}
+    if(request!=PICK_VIDEO)return;
+    try{getContentResolver().takePersistableUriPermission(uri,Intent.FLAG_GRANT_READ_URI_PERMISSION);}catch(Throwable ignored){}
+    busy=true;syncUi();setStatus("Indexing video timestamps","Building exact frame PTS list…");
+    worker.execute(()->{
+      try{
+        Video loaded=new Video(this,uri);
+        Video old=video;video=loaded;maxFrame=loaded.count()-1;
+        if(old!=null)old.release();
+        ui.post(()->{busy=false;syncUi();setStatus("Video ready",loaded.count()+" frames · "+loaded.width()+" × "+loaded.height()+" · "+String.format(Locale.GERMANY,"%.3f FPS",loaded.fps));changed();});
+      }catch(Throwable e){
+        String message=e.getClass().getSimpleName()+": "+e.getMessage();
+        ui.post(()->{busy=false;syncUi();setStatus("Video open failed",message);});
       }
     });
   }
 
-  private ByteBuffer readAsset(String path) throws IOException {
-    try (InputStream in = getAssets().open(path); ByteArrayOutputStream out = new ByteArrayOutputStream()) {
-      byte[] block = new byte[65536];
-      int count;
-      while ((count = in.read(block)) != -1) out.write(block, 0, count);
-      byte[] bytes = out.toByteArray();
-      ByteBuffer result = ByteBuffer.allocateDirect(bytes.length).order(ByteOrder.nativeOrder());
-      result.put(bytes); result.position(0);
-      return result;
+  private Pipeline.Config snapshot(){
+    Pipeline.Config out=new Pipeline.Config();copyConfig(config,out);return out;
+  }
+  private void run(boolean export,Uri destination){
+    if(video==null||busy)return;
+    if(export&&config.timeMode==2){setStatus("Manual mode is preview-only","Select Auto or Speed % to export a moving video.");return;}
+    final Video v=video;final Pipeline.Config settings=snapshot();
+    busy=true;cancel.set(false);syncUi();
+    setStatus(export?"Preparing MP4 export":"Rendering preview", "Loading "+(settings.halfResolution?"256":"512")+" × "+(settings.halfResolution?"256":"512")+" IFNet models…");
+    worker.execute(()->{
+      long start=SystemClock.elapsedRealtime();
+      try{
+        int size=settings.halfResolution?HALF_MODEL_SIZE:FULL_MODEL_SIZE;
+        if(engine==null||loadedSize!=size){
+          if(net!=null)net.close();
+          String folder=settings.halfResolution?"frameflow/half":"frameflow";
+          net=new TFLiteNet(name->readAsset(name),size,Math.max(1,Runtime.getRuntime().availableProcessors()-1),folder);
+          engine=new Engine(net,size);loadedSize=size;
+        }
+        Pipeline pipeline=new Pipeline(engine,settings);
+        if(export){
+          v.export(pipeline,settings,destination,cancel,pc->say("Exporting MP4 · "+pc+"%"));
+          say(cancel.get()?"Export cancelled":"Export complete");
+        }else{
+          long fpsRatio=1;
+          int outputFrame=settings.timeMode==2?0:1;
+          float[] rendered=pipeline.render(v,outputFrame,.5);
+          if(rendered==null){
+            ui.post(()->{setStatus("Preview skipped","Scene-cut action is set to Skip Interpolation.");busy=false;syncUi();});
+            return;
+          }
+          Bitmap bitmap=v.bitmap(rendered);
+          long elapsed=SystemClock.elapsedRealtime()-start;
+          String delegate=net.delegateName();
+          ui.post(()->{
+            preview.setImageBitmap(bitmap);
+            setStatus("Preview complete · "+elapsed+" ms",delegate+" · "+size+" × "+size+" flow · cadence "+(settings.freeze==0?"off":"v"+settings.freeze));
+            busy=false;syncUi();
+          });
+          return;
+        }
+      }catch(Throwable e){
+        String message=e.getClass().getSimpleName()+": "+String.valueOf(e.getMessage());
+        ui.post(()->setStatus("FrameFlow error",message));
+      }finally{
+        ui.post(()->{busy=false;syncUi();});
+      }
+    });
+  }
+
+  private ByteBuffer readAsset(String name)throws IOException{
+    try(InputStream input=getAssets().open(name);ByteArrayOutputStream output=new ByteArrayOutputStream()){
+      byte[] buffer=new byte[65536];int n;
+      while((n=input.read(buffer))!=-1)output.write(buffer,0,n);
+      byte[] bytes=output.toByteArray();
+      ByteBuffer result=ByteBuffer.allocateDirect(bytes.length).order(ByteOrder.nativeOrder());
+      result.put(bytes);result.position(0);return result;
     }
   }
 
-  private Bitmap[] decodePair(Uri uri) throws Exception {
-    MediaMetadataRetriever retriever = new MediaMetadataRetriever();
-    try {
-      retriever.setDataSource(this, uri);
-      String fpsText = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_CAPTURE_FRAMERATE);
-      float fps = 30f;
-      try { if (fpsText != null) fps = Float.parseFloat(fpsText); } catch (NumberFormatException ignored) { }
-      if (!(fps > 0f && fps <= 240f)) fps = 30f;
-      long stepUs = Math.max(1L, (long)(1000000f / fps));
-      Bitmap first = retriever.getFrameAtTime(0L, MediaMetadataRetriever.OPTION_CLOSEST);
-      Bitmap second = retriever.getFrameAtTime(stepUs, MediaMetadataRetriever.OPTION_CLOSEST);
-      if (first == null || second == null) throw new IllegalStateException("Could not decode two adjacent video frames");
-      return new Bitmap[]{first, second};
-    } finally { retriever.release(); }
-  }
-
-  private Bitmap letterbox(Bitmap source, int width, int height) {
-    float scale = Math.min(width / (float)source.getWidth(), height / (float)source.getHeight());
-    int w = Math.max(1, Math.round(source.getWidth() * scale));
-    int h = Math.max(1, Math.round(source.getHeight() * scale));
-    Bitmap scaled = Bitmap.createScaledBitmap(source, w, h, true);
-    Bitmap out = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888);
-    Canvas canvas = new Canvas(out);
-    canvas.drawColor(Color.BLACK);
-    Paint paint = new Paint(Paint.FILTER_BITMAP_FLAG);
-    canvas.drawBitmap(scaled, (width - w) / 2f, (height - h) / 2f, paint);
-    if (scaled != source) scaled.recycle();
-    return out;
-  }
-
-  private float[] toFloatRgb(Bitmap bitmap) {
-    int width = bitmap.getWidth(), height = bitmap.getHeight();
-    int[] pixels = new int[width * height];
-    bitmap.getPixels(pixels, 0, width, 0, 0, width, height);
-    float[] out = new float[pixels.length * 3];
-    for (int i = 0; i < pixels.length; i++) {
-      int p = pixels[i], j = i * 3;
-      out[j] = ((p >>> 16) & 255) / 255f;
-      out[j + 1] = ((p >>> 8) & 255) / 255f;
-      out[j + 2] = (p & 255) / 255f;
-    }
-    return out;
-  }
-
-  private Bitmap fromFloatRgb(float[] rgb, int width, int height) {
-    int[] pixels = new int[width * height];
-    for (int i = 0; i < pixels.length; i++) {
-      int j = i * 3;
-      int r = Math.max(0, Math.min(255, Math.round(rgb[j] * 255f)));
-      int g = Math.max(0, Math.min(255, Math.round(rgb[j + 1] * 255f)));
-      int b = Math.max(0, Math.min(255, Math.round(rgb[j + 2] * 255f)));
-      pixels[i] = Color.rgb(r, g, b);
-    }
-    Bitmap bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888);
-    bitmap.setPixels(pixels, 0, width, 0, 0, width, height);
-    return bitmap;
-  }
-
-  @Override protected void onDestroy() {
-    if (net != null && !worker.isShutdown()) {
-      final TFLiteNet close = net;
-      worker.execute(close::close);
-    }
+  @Override protected void onDestroy(){
+    ui.removeCallbacks(debouncedPreview);
     worker.shutdown();
+    if(net!=null){TFLiteNet n=net;worker.execute(n::close);}
+    if(video!=null){Video v=video;worker.execute(v::release);}
     super.onDestroy();
   }
 }
