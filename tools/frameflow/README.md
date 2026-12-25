@@ -1,43 +1,65 @@
-# FrameFlow integration core
+# FrameFlow integration
 
-Corrected pure-Java IFNet execution core and regression test for Suki's Android port.
+FrameFlow is integrated in the editor's Tools list. The row launches
+`FrameFlowActivity` through `FrameFlowPlugin.open()`; the manifest registers
+the Activity. All edits are on `frameflow-integration`, not `main`.
 
-## Contract
+## IFNet contract
+
 - Encoder: 3-channel RGB to 4-channel full-resolution feature map.
 - Block 0 input: `[f0,f1,img0,img1,t]` (15 channels).
-- Blocks 1-4 input: `[f0,f1,flow(4),mask(1),feat(8),warped0(3),warped1(3),t]` (28 channels).
+- Blocks 1–4 input: `[f0,f1,flow(4),mask(1),feat(8),warped0(3),warped1(3),t]` (28 channels).
 - All five blocks receive full-resolution input and return full-resolution 13-channel output.
 - Block outputs replace prior flow/mask/feature state; they are not pyramid residuals.
 - Flow is in pixels and is multiplied by `t` / `1-t` only when warping.
 
-## Model storage
-Suki already contains the exact 118 FP16 tensors in one packed file at
-`recovered/assets/frameflow/flow_fp16.bin`. The file offsets, sizes and
-checksums were verified against the supplied FrameFlow manifest (118/118). The
-FrameFlow integration must reuse this blob rather than duplicate the weights.
+## Model storage and runtimes
 
-## Test
-```sh
-javac -Xlint:all -d out android/src/com/tsuki/mai/tools/frameflow/Engine.java android/src/com/tsuki/mai/tools/frameflow/EngineTest.java
-java -cp out com.tsuki.mai.tools.frameflow.EngineTest
-```
+Suki's original 118 FP16 tensors are reused from
+`recovered/assets/frameflow/flow_fp16.bin`. The build exports six production
+512px TFLite models and checks five seeded inputs against the reference before
+building the APK. The packed source blob is not copied into the APK.
 
-This is the corrected inference core, not yet the integrated plugin or a signed APK.
-
+Runtime selection probes LiteRT GPU, NPU, then CPU. If the bundled LiteRT runtime
+cannot load and run all six models, the app falls back to TFLite CPU/XNNPACK.
+Both use the same 512px models. Full-resolution mode uses overlapping 512px
+source tiles with feathered flow blending; half-resolution mode downsamples the
+source by 2x and scales the flow vectors back to source-pixel units.
 
 ## Cadence / dead-frame removal
 
-The Android Cadence implementation uses adjacent-frame MAD (0..255), not a first-frame comparison. It follows the reference thresholds:
-- freeze threshold = `(1 - sensitivity) * 2.4 + 0.1`
-- v4 applies sensitivity × 0.85 and disables particle rescue
-- v5 particle rescue uses the maximum MAD across an 8×8 grid, threshold × 2.5
-- search range 0 means four frames ahead; other values are bounded to 1..16
-- when duplicates are removed, the interpolation timestep is recomputed over the surviving A..B2 interval; if the search window contains only duplicates, A is held.
+Cadence compares adjacent frames using RGB MAD (0..255), not every frame against
+the first frame. It uses the reference thresholds:
+- Freeze threshold: `(1 - sensitivity) * 2.4 + 0.1`.
+- v4 applies sensitivity × 0.85 and disables particle rescue.
+- v5 particle rescue uses maximum block MAD over an 8×8 grid and threshold × 2.5.
+- Search range 0 scans four frames ahead; other values are bounded to 1..16.
+- Duplicate candidates are skipped, the interpolation timestep is recomputed for
+  the surviving pair, and the already-decoded distinct frame is reused by IFNet.
+- If the search window contains only duplicates, the source frame is held.
 
-Scene-cut actions are deliberately distinct: Snap Clean emits the new shot frame, Hold Previous emits the last completed output frame, Cross-Fade blends A/B by t, and Skip returns a null output sample for the exporter to omit.
+Scene-cut actions are distinct: Snap Clean emits the new shot, Hold Previous emits
+the last completed output, Cross-Fade blends the cut pair, and Skip omits that
+output sample while retaining the output timeline.
 
-## Pipeline controls
+## Pipeline / editor
 
-The Java pipeline now contains Auto / Speed / Manual source scheduling, optional integrated per-output keyframe speeds, start offset, cadence, cuts, 2x/4x/8x recursive bisection, anti-warp, flow pyramid/smoothing, temporal flow EMA and approximate RSMB.
+The editor exposes Auto, Speed %, Manual Source Frame, start offset, integrated
+speed keyframes, cadence v4/v5, particle rescue, scene-cut guard/actions,
+2x/4x/8x cascade, half-resolution fallback, anti-warp shield, flow smoothing,
+motion fluidity, and flow-based motion blur. Manual source-frame mode is
+preview-only; export requires Auto or Speed %.
 
-The currently shipped preview Activity still needs to be upgraded to expose and use every pipeline setting and to use timestamp-accurate MediaCodec video I/O. Do not claim those parts complete until its integration and device tests pass.
+Video frames are indexed by extractor presentation timestamps and decoded
+sequentially with MediaCodec to YUV420. The exporter writes H.264 MP4 and passes
+through AAC audio with timestamps mapped to the selected source schedule.
+Motion blur is a flow-based approximation, not the unavailable original RSMB
+shader.
+
+## Validation
+
+The JVM CI checks the IFNet tensor contract, cadence/dead-frame decisions,
+rendered output remapping, scene-cut actions, time modes, presets, keyframes,
+and tile coverage. The Android build compiles the Activity, MediaCodec reader,
+LiteRT/TFLite adapters, and JNI kernels, then injects the DEX and signs a preview
+APK. Hardware delegate selection and export quality still require device tests.
