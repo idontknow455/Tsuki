@@ -322,15 +322,8 @@ final class Video implements Pipeline.Source {
     return Math.max(0,(long)(outputFrame*1_000_000.0/outFps));
   }
 
-  private static boolean configManual(Pipeline pipeline) {
-    // Manual mode is intentionally preview-only; Pipeline returns a constant source position.
-    try {
-      java.lang.reflect.Field f=Pipeline.class.getDeclaredField("c");
-      f.setAccessible(true);
-      Pipeline.Config config=(Pipeline.Config)f.get(pipeline);
-      return config.timeMode==2;
-    } catch(Throwable ignored) { return false; }
+  void release() {
+    try { retriever.release(); } catch (java.io.IOException ignored) { }
+    synchronized(this) { cache.clear(); cacheBytes=0; }
   }
-
-  void release() { retriever.release(); cache.clear(); cacheBytes=0; }
 }
