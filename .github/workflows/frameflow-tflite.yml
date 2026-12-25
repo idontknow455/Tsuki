@@ -31,18 +31,13 @@ jobs:
           FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/frameflow/flow_fp16.bin
         run: |
           python tools/frameflow/tools/build_manifest.py "$FRAMEFLOW_PACKED_WEIGHTS" tools/frameflow/models/flow_fp16/manifest.json
-      - name: Export 256px models and verify five seeded pairs
+      - name: Export production 512px models and verify five seeded pairs
         env:
           FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/frameflow/flow_fp16.bin
         working-directory: tools/frameflow
         run: |
-          python android/tools/export_tflite.py . /tmp/frameflow-parity 256
-          python android/tools/verify_parity.py . /tmp/frameflow-parity 256
-      - name: Export production 512px models
-        env:
-          FRAMEFLOW_PACKED_WEIGHTS: ${{ github.workspace }}/recovered/assets/frameflow/flow_fp16.bin
-        working-directory: tools/frameflow
-        run: python android/tools/export_tflite.py . /tmp/frameflow-production 512
+          python android/tools/export_tflite.py . /tmp/frameflow-production 512
+          python android/tools/verify_parity.py . /tmp/frameflow-production 512
       - uses: actions/upload-artifact@v4
         with:
           name: frameflow-tflite-models-512
