@@ -37,7 +37,7 @@ final class Video implements Pipeline.Source {
   private final long[] framePtsUs;
   private final Map<Integer,float[]> cache = new LinkedHashMap<Integer,float[]>(4,.75f,true);
   private long cacheBytes=0;
-  private static final long MAX_CACHE_BYTES=64L*1024L*1024L;
+  private static final long MAX_CACHE_BYTES=16L*1024L*1024L;
   final float fps;
   final int videoTrack;
   private final long videoStartUs;
@@ -119,12 +119,17 @@ final class Video implements Pipeline.Source {
       rgb[j+2]=(p&255)/255f;
     }
     normalized.recycle();
-    cache.put(index,rgb); cacheBytes+=(long)rgb.length*4;
-    java.util.Iterator<Map.Entry<Integer,float[]>> it=cache.entrySet().iterator();
-    while(cacheBytes>MAX_CACHE_BYTES && cache.size()>1 && it.hasNext()) {
-      Map.Entry<Integer,float[]> entry=it.next();
-      cacheBytes-=(long)entry.getValue().length*4;
-      it.remove();
+    long bytes=(long)rgb.length*4;
+    if(bytes<=MAX_CACHE_BYTES) {
+      float[] previous=cache.put(index,rgb);
+      if(previous!=null) cacheBytes-=(long)previous.length*4;
+      cacheBytes+=bytes;
+      java.util.Iterator<Map.Entry<Integer,float[]>> it=cache.entrySet().iterator();
+      while(cacheBytes>MAX_CACHE_BYTES && it.hasNext()) {
+        Map.Entry<Integer,float[]> entry=it.next();
+        cacheBytes-=(long)entry.getValue().length*4;
+        it.remove();
+      }
     }
     return rgb;
   }
