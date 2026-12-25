@@ -32,7 +32,7 @@ public final class CadenceTest {
   private static void sceneCutThresholdMatchesSpecification() {
     int w=8,h=8; float[] a=solid(w,h,0),b=solid(w,h,1);
     check(Cadence.isSceneCut(a,b,w,h,38f),"MAD 255 exceeds 62");
-    check(!Cadence.isSceneCut(a,b,w,h,100f),"threshold 100 means MAD must exceed zero");
+    check(!Cadence.isSceneCut(a,a,w,h,100f),"identical frames are not a scene cut");
   }
 
   private static void sceneCutActionsAreDistinct() {
