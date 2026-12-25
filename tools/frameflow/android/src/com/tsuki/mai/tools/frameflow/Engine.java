@@ -141,6 +141,10 @@ public final class Engine {
     requireLength(flow,width*height*5,"fullres flow");
     if(!(t>=0f&&t<=1f)||Float.isNaN(t)) throw new IllegalArgumentException("timestep must be 0..1");
     float[] out=new float[width*height*3];
+    if(NativeFrameOps.isAvailable()) {
+      NativeFrameOps.compositeFullres(out,img0,img1,width,height,flow,t);
+      return out;
+    }
     for(int y=0;y<height;y++) for(int x=0;x<width;x++) {
       int p=y*width+x,fi=p*5;
       float mask=(float)(1.0/(1.0+Math.exp(-Math.max(-80,Math.min(80,flow[fi+4])))));
