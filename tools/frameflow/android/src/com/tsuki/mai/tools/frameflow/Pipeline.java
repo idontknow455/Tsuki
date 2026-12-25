@@ -151,6 +151,16 @@ public final class Pipeline {
     }
 
     Pair pair=cascadePair(A,B,t,c.cascade,w,h);
+    if(pair.t<=1e-7f) {
+      previousFlow=null; previousOutput=pair.a.clone(); previousOutputIndex=outputFrame;
+      lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
+      return previousOutput.clone();
+    }
+    if(pair.t>=1f-1e-7f) {
+      previousFlow=null; previousOutput=pair.b.clone(); previousOutputIndex=outputFrame;
+      lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
+      return previousOutput.clone();
+    }
     float[] ai=Engine.resize(pair.a,w,h,3,engine.S,engine.S);
     float[] bi=Engine.resize(pair.b,w,h,3,engine.S,engine.S);
     float[] flow=engine.flow(ai,bi,pair.t);
@@ -219,13 +229,18 @@ public final class Pipeline {
     float[] f=Engine.resize(flow,modelSize,modelSize,5,w,h);
     float[] out=new float[image.length];
     for(int y=0;y<h;y++) for(int x=0;x<w;x++) {
-      int p=y*w+x; float sum[] = new float[3];
+      int p=y*w+x; float sum0=0,sum1=0,sum2=0;
       for(int i=0;i<samples;i++) {
         float d=((float)i/(samples-1)-.5f)*strength;
         float sx=x+f[p*5]*d, sy=y+f[p*5+1]*d;
-        for(int k=0;k<3;k++) sum[k]+=Engine.sample(image,w,h,3,k,sx,sy);
+        sum0+=Engine.sample(image,w,h,3,0,sx,sy);
+        sum1+=Engine.sample(image,w,h,3,1,sx,sy);
+        sum2+=Engine.sample(image,w,h,3,2,sx,sy);
       }
-      for(int k=0;k<3;k++) out[p*3+k]=clamp(image[p*3+k]*(1-strength*.5f)+(sum[k]/samples)*(strength*.5f),0,1);
+      float mix=strength*.5f;
+      out[p*3]=clamp(image[p*3]*(1-mix)+(sum0/samples)*mix,0,1);
+      out[p*3+1]=clamp(image[p*3+1]*(1-mix)+(sum1/samples)*mix,0,1);
+      out[p*3+2]=clamp(image[p*3+2]*(1-mix)+(sum2/samples)*mix,0,1);
     }
     return out;
   }
