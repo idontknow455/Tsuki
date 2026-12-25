@@ -24,8 +24,8 @@ bool valid_pair(JNIEnv* e,jfloatArray a,jfloatArray b,int w,int h){
 extern "C" JNIEXPORT jfloat JNICALL
 Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeMad(JNIEnv* env,jclass,jfloatArray aa,jfloatArray bb,jint w,jint h){
   if(!valid_pair(env,aa,bb,w,h)) return 0;
-  jfloat* a=env->GetPrimitiveArrayCritical(aa,nullptr);
-  jfloat* b=env->GetPrimitiveArrayCritical(bb,nullptr);
+  jfloat* a=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(aa,nullptr));
+  jfloat* b=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(bb,nullptr));
   if(!a||!b){
     if(a)env->ReleasePrimitiveArrayCritical(aa,a,JNI_ABORT);
     if(b)env->ReleasePrimitiveArrayCritical(bb,b,JNI_ABORT);
@@ -41,8 +41,8 @@ Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeMad(JNIEnv* env,jclass,j
 extern "C" JNIEXPORT jfloat JNICALL
 Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeMaxBlockMad(JNIEnv* env,jclass,jfloatArray aa,jfloatArray bb,jint w,jint h){
   if(!valid_pair(env,aa,bb,w,h)) return 0;
-  jfloat* a=env->GetPrimitiveArrayCritical(aa,nullptr);
-  jfloat* b=env->GetPrimitiveArrayCritical(bb,nullptr);
+  jfloat* a=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(aa,nullptr));
+  jfloat* b=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(bb,nullptr));
   if(!a||!b){
     if(a)env->ReleasePrimitiveArrayCritical(aa,a,JNI_ABORT);
     if(b)env->ReleasePrimitiveArrayCritical(bb,b,JNI_ABORT);
@@ -80,9 +80,9 @@ Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeWarpImage(JNIEnv* env,jc
   if(env->GetArrayLength(dstA)<n*28||env->GetArrayLength(imageA)!=n*3||env->GetArrayLength(flowA)!=n*5){
     env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"),"warp array shape mismatch");return;
   }
-  jfloat* dst=env->GetPrimitiveArrayCritical(dstA,nullptr);
-  jfloat* image=env->GetPrimitiveArrayCritical(imageA,nullptr);
-  jfloat* flow=env->GetPrimitiveArrayCritical(flowA,nullptr);
+  jfloat* dst=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(dstA,nullptr));
+  jfloat* image=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(imageA,nullptr));
+  jfloat* flow=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(flowA,nullptr));
   if(!dst||!image||!flow){
     if(dst)env->ReleasePrimitiveArrayCritical(dstA,dst,0);
     if(image)env->ReleasePrimitiveArrayCritical(imageA,image,JNI_ABORT);
@@ -109,10 +109,10 @@ Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeComposite(JNIEnv* env,jc
      env->GetArrayLength(bA)!=w*h*3||env->GetArrayLength(flowA)!=s*s*5){
     env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"),"composite array shape mismatch");return;
   }
-  jfloat* out=env->GetPrimitiveArrayCritical(outA,nullptr);
-  jfloat* a=env->GetPrimitiveArrayCritical(aA,nullptr);
-  jfloat* b=env->GetPrimitiveArrayCritical(bA,nullptr);
-  jfloat* f=env->GetPrimitiveArrayCritical(flowA,nullptr);
+  jfloat* out=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(outA,nullptr));
+  jfloat* a=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(aA,nullptr));
+  jfloat* b=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(bA,nullptr));
+  jfloat* f=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(flowA,nullptr));
   if(!out||!a||!b||!f){
     if(out)env->ReleasePrimitiveArrayCritical(outA,out,0);
     if(a)env->ReleasePrimitiveArrayCritical(aA,a,JNI_ABORT);
