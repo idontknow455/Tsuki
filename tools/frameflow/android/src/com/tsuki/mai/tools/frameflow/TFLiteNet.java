@@ -24,12 +24,20 @@ public final class TFLiteNet implements Engine.Net, AutoCloseable {
   private final Method closeMethod;
   private final int size;
   private final String delegate;
+  private final String assetFolder;
 
   public TFLiteNet(ModelSource source, int size, int threads) throws Exception {
+    this(source, size, threads, "frameflow");
+  }
+
+  public TFLiteNet(ModelSource source, int size, int threads, String assetFolder) throws Exception {
     if (source == null) throw new IllegalArgumentException("model source is null");
     if (size < 64 || (size & 3) != 0) throw new IllegalArgumentException("model size must be >=64 and divisible by 4");
     if (threads < 1) throw new IllegalArgumentException("threads must be >=1");
+    if (assetFolder == null || assetFolder.trim().isEmpty() || assetFolder.contains(".."))
+      throw new IllegalArgumentException("invalid model asset folder");
     this.size = size;
+    this.assetFolder = assetFolder.replaceAll("/+$", "");
 
     Class<?> interpreterClass = Class.forName("org.tensorflow.lite.Interpreter");
     Class<?> optionsClass = Class.forName("org.tensorflow.lite.Interpreter$Options");
@@ -47,7 +55,7 @@ public final class TFLiteNet implements Engine.Net, AutoCloseable {
     try {
       for (int i = 0; i < 6; i++) {
         String name = i == 0 ? "encode.tflite" : "block" + (i - 1) + ".tflite";
-        ByteBuffer model = source.open("frameflow/" + name);
+        ByteBuffer model = source.open(this.assetFolder + "/" + name);
         if (model == null || !model.hasRemaining()) throw new IOException("empty model asset: " + name);
         model.order(ByteOrder.nativeOrder());
 
