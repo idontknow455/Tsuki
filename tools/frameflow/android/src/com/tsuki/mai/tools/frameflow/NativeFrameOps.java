@@ -5,9 +5,36 @@ public final class NativeFrameOps {
   private static final boolean AVAILABLE;
   static {
     boolean loaded=false;
-    try { System.loadLibrary("frameflow_native"); loaded=true; }
-    catch (Throwable ignored) { loaded=false; }
+    try {
+      System.loadLibrary("frameflow_native");
+      verifyKernels();
+      loaded=true;
+    } catch (Throwable ignored) {
+      loaded=false;
+    }
     AVAILABLE=loaded;
+  }
+
+  private static void verifyKernels() {
+    final int w=8,h=8,pixels=w*h;
+    float[] zero=new float[pixels*3],one=new float[pixels*3];
+    java.util.Arrays.fill(one,1f);
+    if(Math.abs(nativeMad(zero,one,w,h)-255f)>1e-3f)
+      throw new UnsatisfiedLinkError("FrameFlow native MAD self-test failed");
+    if(Math.abs(nativeMaxBlockMad(zero,one,w,h)-255f)>1e-3f)
+      throw new UnsatisfiedLinkError("FrameFlow native block MAD self-test failed");
+    float[] flow=new float[pixels*5];
+    float[] scratch=new float[pixels*28];
+    nativeWarpImage(scratch,0,one,flow,0,1f,w,h);
+    for(int i=0;i<pixels;i++)if(Math.abs(scratch[i*28]-1f)>1e-4f)
+      throw new UnsatisfiedLinkError("FrameFlow native warp self-test failed");
+    float[] output=new float[pixels*3];
+    nativeComposite(output,zero,one,w,h,flow,8,.5f);
+    for(float value:output)if(Math.abs(value-.5f)>1e-4f)
+      throw new UnsatisfiedLinkError("FrameFlow native model composite self-test failed");
+    nativeCompositeFullres(output,zero,one,w,h,flow,.5f);
+    for(float value:output)if(Math.abs(value-.5f)>1e-4f)
+      throw new UnsatisfiedLinkError("FrameFlow native full-resolution composite self-test failed");
   }
   private NativeFrameOps() {}
   public static boolean isAvailable(){return AVAILABLE;}
