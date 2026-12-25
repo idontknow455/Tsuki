@@ -135,3 +135,41 @@ Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeComposite(JNIEnv* env,jc
   env->ReleasePrimitiveArrayCritical(bA,b,JNI_ABORT);
   env->ReleasePrimitiveArrayCritical(flowA,f,JNI_ABORT);
 }
+
+extern "C" JNIEXPORT void JNICALL
+Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeCompositeFullres(JNIEnv* env,jclass,
+  jfloatArray outA,jfloatArray aA,jfloatArray bA,jint w,jint h,jfloatArray flowA,jfloat t){
+  if(!outA||!aA||!bA||!flowA||w<=0||h<=0||!(t>=0.0f&&t<=1.0f)){
+    env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"),"invalid full-resolution composite arguments");return;
+  }
+  const jsize pixels=w*h;
+  if(env->GetArrayLength(outA)!=pixels*3||env->GetArrayLength(aA)!=pixels*3||
+     env->GetArrayLength(bA)!=pixels*3||env->GetArrayLength(flowA)!=pixels*5){
+    env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"),"full-resolution composite shape mismatch");return;
+  }
+  jfloat* out=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(outA,nullptr));
+  jfloat* a=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(aA,nullptr));
+  jfloat* b=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(bA,nullptr));
+  jfloat* f=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(flowA,nullptr));
+  if(!out||!a||!b||!f){
+    if(out)env->ReleasePrimitiveArrayCritical(outA,out,0);
+    if(a)env->ReleasePrimitiveArrayCritical(aA,a,JNI_ABORT);
+    if(b)env->ReleasePrimitiveArrayCritical(bA,b,JNI_ABORT);
+    if(f)env->ReleasePrimitiveArrayCritical(flowA,f,JNI_ABORT);
+    return;
+  }
+  for(int p=0;p<pixels;p++){
+    int x=p%w,y=p/w,fi=p*5;
+    float mask=1.0f/(1.0f+std::exp(-clampf(f[fi+4],-80.0f,80.0f)));
+    float ax=x+f[fi]*t, ay=y+f[fi+1]*t;
+    float bx=x+f[fi+2]*(1.0f-t), by=y+f[fi+3]*(1.0f-t);
+    for(int k=0;k<3;k++){
+      float av=sample(a,w,h,3,k,ax,ay),bv=sample(b,w,h,3,k,bx,by);
+      out[p*3+k]=clampf(av*mask+bv*(1.0f-mask),0.0f,1.0f);
+    }
+  }
+  env->ReleasePrimitiveArrayCritical(outA,out,0);
+  env->ReleasePrimitiveArrayCritical(aA,a,JNI_ABORT);
+  env->ReleasePrimitiveArrayCritical(bA,b,JNI_ABORT);
+  env->ReleasePrimitiveArrayCritical(flowA,f,JNI_ABORT);
+}
