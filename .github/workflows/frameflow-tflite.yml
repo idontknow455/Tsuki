@@ -7,9 +7,15 @@ on:
       - 'recovered/assets/luminar/flow_v11_26_fp16.bin'
       - '.github/workflows/frameflow-tflite.yml'
   workflow_dispatch:
+concurrency:
+  group: frameflow-tflite-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   parity-and-export:
     runs-on: ubuntu-latest
+    env:
+      ANDROID_HOME: /usr/local/lib/android/sdk
+      ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,13 +52,18 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
-      - name: Install Android platform and D8
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - name: Accept Android SDK licenses and install platform/D8
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0"
       - name: Copy FrameFlow model assets into Suki
         run: |
           mkdir -p recovered/assets/frameflow
           cp /tmp/frameflow-production/*.tflite recovered/assets/frameflow/
+          # The packed FP16 blob is a build input; the app uses the exported TFLite models.
+          rm -f recovered/assets/luminar/flow_v11_26_fp16.bin
+          rm -f recovered/lib/arm64-v8a/libluminar_net.so recovered/lib/armeabi-v7a/libluminar_net.so
+          rm -f recovered/lib/arm64-v8a/libnewton_physics.so recovered/lib/armeabi-v7a/libnewton_physics.so
       - name: Compile FrameFlow Java and create classes4.dex
         run: |
           mkdir -p /tmp/frameflow-classes /tmp/frameflow-dex
