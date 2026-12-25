@@ -12,7 +12,7 @@ Corrected pure-Java IFNet execution core and regression test for Suki's Android 
 
 ## Model storage
 Suki already contains the exact 118 FP16 tensors in one packed file at
-`recovered/assets/luminar/flow_v11_26_fp16.bin`. The file offsets, sizes and
+`recovered/assets/frameflow/flow_fp16.bin`. The file offsets, sizes and
 checksums were verified against the supplied FrameFlow manifest (118/118). The
 FrameFlow integration must reuse this blob rather than duplicate the weights.
 
