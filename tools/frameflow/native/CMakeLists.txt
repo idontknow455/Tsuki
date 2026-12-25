@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(frameflow_native LANGUAGES CXX)
+add_library(frameflow_native SHARED frameflow_native.cpp)
+target_compile_features(frameflow_native PRIVATE cxx_std_17)
+target_compile_options(frameflow_native PRIVATE -O3 -ffast-math -fno-math-errno -fvisibility=hidden)
+find_library(log-lib log)
+target_link_libraries(frameflow_native ${log-lib})
