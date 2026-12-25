@@ -2,6 +2,7 @@ package com.tsuki.mai.tools.frameflow;
 
 import android.content.Context;
 import android.graphics.Rect;
+import android.graphics.ImageFormat;
 import android.media.Image;
 import android.media.MediaCodec;
 import android.media.MediaCodecInfo;
@@ -24,7 +25,7 @@ final class MediaCodecFrameReader {
   private final int track;
   private final long[] framePts;
   private final int width,height;
-  private final boolean fullRange;
+  private final boolean fullRange,bt709;
   private final Map<Integer,byte[]> cache=new LinkedHashMap<Integer,byte[]>(8,.75f,true);
   private long cacheBytes;
   private int pendingIndex=-1;
@@ -35,11 +36,11 @@ final class MediaCodecFrameReader {
   private int decodedThrough=-1;
   private final MediaCodec.BufferInfo info=new MediaCodec.BufferInfo();
 
-  MediaCodecFrameReader(Context context,Uri uri,int track,long[] framePts,int width,int height,boolean fullRange){
+  MediaCodecFrameReader(Context context,Uri uri,int track,long[] framePts,int width,int height,boolean fullRange,boolean bt709){
     if(context==null||uri==null||framePts==null||framePts.length==0||track<0||width<2||height<2)
       throw new IllegalArgumentException("invalid MediaCodec decoder arguments");
     this.context=context.getApplicationContext();this.uri=uri;this.track=track;
-    this.framePts=framePts;this.width=width;this.height=height;this.fullRange=fullRange;
+    this.framePts=framePts;this.width=width;this.height=height;this.fullRange=fullRange;this.bt709=bt709;
   }
 
   synchronized float[] frame(int index) {
@@ -145,6 +146,8 @@ final class MediaCodecFrameReader {
   }
 
   private byte[] toRgb(Image image) {
+    if(image.getFormat()!=ImageFormat.YUV_420_888)
+      throw new IllegalStateException("Unsupported decoder image format: "+image.getFormat()+" (expected YUV_420_888)");
     Image.Plane[] planes=image.getPlanes();
     if(planes==null||planes.length<3)throw new IllegalStateException("Expected three YUV420 planes");
     Rect crop=image.getCropRect();
@@ -165,9 +168,11 @@ final class MediaCodecFrameReader {
         float cb=uu-128f,cr=vv-128f;
         float rr,gg,bb;
         if(fullRange) {
-          rr=yf+1.402f*cr; gg=yf-.344136f*cb-.714136f*cr; bb=yf+1.772f*cb;
+          if(bt709){rr=yf+1.5748f*cr;gg=yf-.1873f*cb-.4681f*cr;bb=yf+1.8556f*cb;}
+          else {rr=yf+1.402f*cr;gg=yf-.344136f*cb-.714136f*cr;bb=yf+1.772f*cb;}
         } else {
-          rr=yf+1.596027f*cr; gg=yf-.391762f*cb-.812968f*cr; bb=yf+2.017232f*cb;
+          if(bt709){rr=yf+1.7927f*cr;gg=yf-.2132f*cb-.5329f*cr;bb=yf+2.1124f*cb;}
+          else {rr=yf+1.596027f*cr;gg=yf-.391762f*cb-.812968f*cr;bb=yf+2.017232f*cb;}
         }
         int p=(row*width+col)*3;
         rgb[p]=(byte)clamp255(rr);rgb[p+1]=(byte)clamp255(gg);rgb[p+2]=(byte)clamp255(bb);
