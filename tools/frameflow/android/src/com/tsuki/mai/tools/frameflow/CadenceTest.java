@@ -21,6 +21,37 @@ public final class CadenceTest {
     check(Math.abs(d.timestep-(.5f/3f))<1e-6,"timestep must be recomputed after dead-frame removal");
   }
 
+  private static void pipelineActuallyRemovesDeadFrames() {
+    int w=16,h=16;
+    float[] zero=solid(w,h,0), unique=solid(w,h,1);
+    Frames src=new Frames(new float[][]{zero,zero,zero,unique},w,h);
+    Pipeline.Config c=new Pipeline.Config();
+    c.timeMode=2; c.manual=.5f; c.freeze=5; c.sensitivity=1f; c.search=4;
+    Engine engine=new Engine((model,in,out)->java.util.Arrays.fill(out,0f),4);
+    Pipeline pipeline=new Pipeline(engine,c);
+    float[] output=pipeline.render(src,0,1);
+    Pipeline.RenderInfo info=pipeline.lastRenderInfo();
+    check(output!=null,"dedupe render must produce a frame");
+    check(info.sourceA==0 && info.sourceB==3,"render scheduler must select the first distinct frame");
+    check(info.duplicatesRemoved==2,"render scheduler must report both dropped duplicates");
+    check(Math.abs(info.timestep-(1f/6f))<1e-6,"render scheduler must remap t across surviving frames");
+    check(Math.abs(output[0]-(1f/6f))<1e-4,"rendered midpoint must use the remapped timestep");
+
+    Pipeline.Config holdConfig=new Pipeline.Config();
+    holdConfig.timeMode=2; holdConfig.manual=.5f; holdConfig.freeze=5; holdConfig.sensitivity=1f; holdConfig.search=4;
+    Frames allFrozen=new Frames(new float[][]{zero,zero,zero,zero},w,h);
+    Pipeline holdPipeline=new Pipeline(new Engine((model,in,out)->java.util.Arrays.fill(out,0f),4),holdConfig);
+    float[] held=holdPipeline.render(allFrozen,0,1);
+    check(java.util.Arrays.equals(held,zero),"all-frozen search window must hold A rather than invent motion");
+    check(holdPipeline.lastRenderInfo().action.equals("freeze-hold"),"all-frozen decision must be observable");
+  }
+
+  private static void sensitivityChangesFreezeDecision() {
+    int w=16,h=16; float[] a=solid(w,h,0),b=solid(w,h,0.003f);
+    check(Cadence.isFrozen(a,b,w,h,0.0f,false,false),"low sensitivity must classify sub-threshold noise as frozen");
+    check(!Cadence.isFrozen(a,b,w,h,1.0f,false,false),"full sensitivity must retain the same small change");
+  }
+
   private static void particleRescueKeepsSmallMotion() {
     int w=16,h=16; float[] a=solid(w,h,0),b=a.clone();
     int p=(4*w+4)*3; b[p]=1;b[p+1]=1;b[p+2]=1;
@@ -76,11 +107,13 @@ public final class CadenceTest {
 
   public static void main(String[] args) {
     cadenceRemovesConsecutiveDuplicatesAndRemapsTimestep();
+    pipelineActuallyRemovesDeadFrames();
+    sensitivityChangesFreezeDecision();
     particleRescueKeepsSmallMotion();
     sceneCutThresholdMatchesSpecification();
     sceneCutActionsAreDistinct();
     searchRangeIsHonoured();
     timeModesAndPresetsAreDeterministic();
-    System.out.println("PASS: cadence duplicate removal, particle rescue, scene cuts, cut actions, presets and time controls");
+    System.out.println("PASS: cadence schedule, dead-frame removal, sensitivity, particle rescue, scene cuts, cut actions, presets and time controls");
   }
 }
