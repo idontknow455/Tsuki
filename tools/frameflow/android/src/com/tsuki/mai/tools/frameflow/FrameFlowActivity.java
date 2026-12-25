@@ -21,6 +21,7 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 
 import java.io.ByteArrayOutputStream;
+import java.io.IOException;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
@@ -189,7 +190,7 @@ public final class FrameFlowActivity extends Activity {
     });
   }
 
-  private ByteBuffer readAsset(String path) throws Exception {
+  private ByteBuffer readAsset(String path) throws IOException {
     try (InputStream in = getAssets().open(path); ByteArrayOutputStream out = new ByteArrayOutputStream()) {
       byte[] block = new byte[65536];
       int count;
