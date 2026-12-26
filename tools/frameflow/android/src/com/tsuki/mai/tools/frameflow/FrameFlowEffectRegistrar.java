@@ -44,37 +44,71 @@ public final class FrameFlowEffectRegistrar {
         registered=true;
         return;
       }
-      Object base=byId.get("twitch");
-      if(!specClass.isInstance(base))base=byId.get("gaussian_blur");
-      if(!specClass.isInstance(base))throw new IllegalStateException("No native effect descriptor is available");
+      Object temporal=enumValue("rNQUL1DZ","TEMPORAL");
+      Object base=null;
+      Object simulationBase=null;
+      // Prefer a real temporal descriptor, and prefer one already categorized
+      // as Simulation so the new card inherits compatible catalogue metadata.
+      for(Object item:all) {
+        if(!specClass.isInstance(item))continue;
+        Object kind=field(item,"qLct9R1Ik");
+        if(kind!=temporal)continue;
+        if(base==null)base=item;
+        if("Simulasi".equals(field(item,"ezDzCv6"))) {
+          simulationBase=item;
+          break;
+        }
+      }
+      if(simulationBase!=null)base=simulationBase;
+      if(base==null) {
+        base=byId.get("twitch");
+        if(!specClass.isInstance(base))base=byId.get("gaussian_blur");
+      }
+      if(!specClass.isInstance(base))
+        throw new IllegalStateException("No native effect descriptor is available");
 
       Constructor<?> constructor=null;
       for(Constructor<?> candidate:specClass.getDeclaredConstructors()) {
         Class<?>[] p=candidate.getParameterTypes();
-        if(p.length==27&&p[0]==String.class&&p[1]==String.class&&p[2]==String.class&&
-            p[8]==float.class&&p[17].getName().equals("rNQUL1DZ")&&p[22]==int.class) {
+        if(p.length==27 && p[0]==String.class && p[1]==String.class &&
+            p[2]==String.class && p[3]==List.class && p[4]==List.class &&
+            p[5]==Map.class && p[6]==Map.class && p[8]==float.class &&
+            p[17].getName().equals("rNQUL1DZ") && p[19]==boolean.class &&
+            p[22]==int.class && p[24]==boolean.class) {
           constructor=candidate;
           break;
         }
       }
-      if(constructor==null)throw new NoSuchMethodException("Temporal effect descriptor constructor not found");
+      if(constructor==null)
+        throw new NoSuchMethodException("Native effect descriptor constructor signature not found");
       constructor.setAccessible(true);
 
-      Object temporal=enumValue("rNQUL1DZ","TEMPORAL");
-      List<Object> emptyList=new ArrayList<>();
-      Map<Object,Object> emptyMap=new LinkedHashMap<>();
-      Set<Object> emptySet=new LinkedHashSet<>();
       Object[] args=new Object[]{
-        "frameflow","FrameFlow","Gerak",
-        emptyList,emptyList,emptyMap,emptyMap,
-        field(base,"pCMOplmOO"),field(base,"ADIKda"),field(base,"AAWjF6fH"),
+        "frameflow","FrameFlow","Simulasi",
+        field(base,"ul9uLJUM"),
+        field(base,"l844Z"),
+        field(base,"UgSSdblux"),
+        field(base,"HFMOOd6dn"),
+        field(base,"pCMOplmOO"),
+        field(base,"ADIKda"),
+        field(base,"AAWjF6fH"),
         field(base,"QVd7WzeM"),
-        emptyList,emptyList,emptyList,
-        field(base,"wZgCypW"),emptyList,field(base,"VqSO4Lt"),
-        temporal,emptyList,
-        Boolean.FALSE,field(base,"O6GpiiET"),field(base,"v1apS"),
-        field(base,"LjzdkTaiR"),field(base,"kYyJL6z"),
-        Boolean.FALSE,emptySet,field(base,"efpUr")
+        field(base,"ETXmI"),
+        field(base,"yzolvGg"),
+        field(base,"LyrUgTu"),
+        field(base,"wZgCypW"),
+        field(base,"K9OlLG"),
+        field(base,"VqSO4Lt"),
+        temporal,
+        field(base,"rj2oTU"),
+        field(base,"rGxYDgGQl"),
+        field(base,"O6GpiiET"),
+        field(base,"v1apS"),
+        field(base,"LjzdkTaiR"),
+        field(base,"kYyJL6z"),
+        field(base,"u7AVZt5"),
+        field(base,"nccOKIk2y"),
+        field(base,"efpUr")
       };
       Object spec=constructor.newInstance(args);
       all.add(spec);
