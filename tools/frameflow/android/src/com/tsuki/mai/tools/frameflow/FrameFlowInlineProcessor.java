@@ -84,7 +84,7 @@ public final class FrameFlowInlineProcessor {
 
   private static Pipeline.Config config(Map<String,Float> values) {
     Pipeline.Config c=Pipeline.Config.preset(1);
-    c.timeMode=clampInt(value(values,"timeMode",0),0,1);
+    c.timeMode=value(values,"autoMode",1)>=0.5f?0:1;
     c.speed=clamp(value(values,"speed",100),10,800);
     c.offset=clampInt(value(values,"offset",0),0,300);
     int freeze=clampInt(value(values,"freeze",0),0,2);
