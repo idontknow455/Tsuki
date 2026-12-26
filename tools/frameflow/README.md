@@ -1,8 +1,12 @@
 # FrameFlow integration
 
-FrameFlow is integrated in the editor's Tools list. The row launches
-`FrameFlowActivity` through `FrameFlowPlugin.open()`; the manifest registers
-the Activity. All edits are on `frameflow-integration`, not `main`.
+FrameFlow is a native effect in Effects → Simulation. Its controls are
+rendered by Tsuki's existing effect-parameter panel; there is no separate
+FrameFlow settings Activity. Effect parameter changes are debounced and sent
+to the background IFNet video renderer. The rendered video replaces the
+selected layer's media while the FrameFlow effect row remains attached, so
+the same native controls can be adjusted and rendered again. All edits are on
+`frameflow-integration`, not `main`.
 
 ## IFNet contract
 
