@@ -526,7 +526,7 @@
 .end method
 
 .method public final ezDzCv6(Ljava/lang/String;LObpsH;ILjava/util/LinkedHashMap;)LHyAptSK;
-    .locals 4
+    .locals 5
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -543,6 +543,8 @@
     return-object v1
 
     :cond_0
+    iget-object v4, p2, LObpsH;->f6rOkeW:Ljava/lang/String;
+
     new-instance v0, LHyAptSK;
 
     iget-object v2, p2, LObpsH;->f6rOkeW:Ljava/lang/String;
@@ -587,11 +589,9 @@
 
     invoke-virtual {p0, p1, p4}, LjAL4kp1Rj;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object v1, p2, LObpsH;->f6rOkeW:Ljava/lang/String;
+    const-string v1, "frameflow"
 
-    const-string v2, "frameflow"
-
-    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -604,7 +604,7 @@
 .end method
 
 .method public final f6rOkeW(Ljava/lang/String;LObpsH;)LHyAptSK;
-    .locals 4
+    .locals 5
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -621,6 +621,8 @@
     return-object v1
 
     :cond_0
+    iget-object v4, p2, LObpsH;->f6rOkeW:Ljava/lang/String;
+
     new-instance v0, LHyAptSK;
 
     iget-object v2, p2, LObpsH;->f6rOkeW:Ljava/lang/String;
@@ -649,11 +651,9 @@
 
     invoke-virtual {p0, p1, p2}, LjAL4kp1Rj;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object v1, p2, LObpsH;->f6rOkeW:Ljava/lang/String;
+    const-string v1, "frameflow"
 
-    const-string v2, "frameflow"
-
-    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
