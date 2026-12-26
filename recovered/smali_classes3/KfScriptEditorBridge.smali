@@ -2232,6 +2232,8 @@
 .method private static findEffectSpec(Ljava/lang/String;)LObpsH;
     .locals 4
 
+    invoke-static {}, Lcom/tsuki/mai/tools/frameflow/FrameFlowEffectRegistrar;->register()V
+
     .line 1930
     invoke-static {p0}, LX5eGk7w;->whjgU(Ljava/lang/String;)LObpsH;
 
@@ -12344,6 +12346,8 @@
 
 .method public listEffectCatalog()Ljava/util/List;
     .locals 11
+
+    invoke-static {}, Lcom/tsuki/mai/tools/frameflow/FrameFlowEffectRegistrar;->register()V
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
