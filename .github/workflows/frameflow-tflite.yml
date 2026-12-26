@@ -6,6 +6,7 @@ on:
       - 'tools/frameflow/**'
       - 'recovered/assets/frameflow/flow_fp16.bin'
       - 'recovered/smali/LeA3oG.smali'
+      - 'recovered/smali_classes3/KfScriptEditorBridge.smali'
       - '.github/workflows/frameflow-tflite.yml'
   workflow_dispatch:
 concurrency:
