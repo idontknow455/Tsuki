@@ -125,6 +125,9 @@ final class MediaCodecFrameReader {
         int frameIndex=nearestFrame(info.presentationTimeUs);
         byte[] rgb=toRgb(image);
         decodedThrough=Math.max(decodedThrough,frameIndex);
+        // An oversized earlier frame is no longer needed once decoding passes it:
+        // the caller would already have consumed it if it were the requested index.
+        if(pendingIndex>=0&&frameIndex>pendingIndex){pendingIndex=-1;pendingFrame=null;}
         if(rgb.length<=CACHE_LIMIT)putCache(frameIndex,rgb);
         else {pendingIndex=frameIndex;pendingFrame=rgb;}
       }
@@ -153,6 +156,7 @@ final class MediaCodecFrameReader {
     Rect crop=image.getCropRect();
     if(crop.width()<width||crop.height()<height)throw new IllegalStateException("Decoder crop is smaller than indexed video size");
     ByteBuffer y=planes[0].getBuffer(),u=planes[1].getBuffer(),v=planes[2].getBuffer();
+    int yBase=y.position(),uBase=u.position(),vBase=v.position();
     int yRow=planes[0].getRowStride(),yPix=planes[0].getPixelStride();
     int uRow=planes[1].getRowStride(),uPix=planes[1].getPixelStride();
     int vRow=planes[2].getRowStride(),vPix=planes[2].getPixelStride();
@@ -161,9 +165,9 @@ final class MediaCodecFrameReader {
       int sy=crop.top+row;
       for(int col=0;col<width;col++) {
         int sx=crop.left+col;
-        int yy=y.get(sy*yRow+sx*yPix)&255;
-        int uu=u.get((sy>>1)*uRow+(sx>>1)*uPix)&255;
-        int vv=v.get((sy>>1)*vRow+(sx>>1)*vPix)&255;
+        int yy=y.get(yBase+sy*yRow+sx*yPix)&255;
+        int uu=u.get(uBase+(sy>>1)*uRow+(sx>>1)*uPix)&255;
+        int vv=v.get(vBase+(sy>>1)*vRow+(sx>>1)*vPix)&255;
         float yf=fullRange?yy:(yy-16f)*1.164383f;
         float cb=uu-128f,cr=vv-128f;
         float rr,gg,bb;
