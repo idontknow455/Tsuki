@@ -17,6 +17,7 @@ public final class FrameFlowLayerCommit {
   private FrameFlowLayerCommit() {}
 
   public static void handle(Activity activity,int resultCode,Intent data) {
+    FrameFlowPlugin.onEditorResult();
     if(activity==null)return;
     String layerId=data==null?null:data.getStringExtra(FrameFlowActivity.EXTRA_LAYER_ID);
     if(resultCode!=Activity.RESULT_OK) {
@@ -105,9 +106,14 @@ public final class FrameFlowLayerCommit {
       invokeStatic(bridgeClass,"notifyEditorMutated",new Class<?>[0],new Object[0]);
       Toast.makeText(activity,"FrameFlow applied to the selected layer.",Toast.LENGTH_LONG).show();
     } catch(Throwable error) {
+      removeFrameFlowMarker(layerId);
       Throwable cause=error.getCause()==null?error:error.getCause();
       Toast.makeText(activity,"FrameFlow output was created, but the layer could not be updated: "+cause.getClass().getSimpleName(),Toast.LENGTH_LONG).show();
     }
+  }
+
+  public static void cancelEffect(String layerId) {
+    if(layerId!=null&&!layerId.trim().isEmpty())removeFrameFlowMarker(layerId);
   }
 
   private static void removeFrameFlowMarker(String layerId) {

@@ -14,6 +14,7 @@ import java.util.Map;
 /** Opens the full temporal FrameFlow processor for a video layer selected in Effects. */
 public final class FrameFlowPlugin {
   private static final int REQUEST_APPLY=0xF10;
+  private static boolean launchPending;
 
   private FrameFlowPlugin() {}
 
@@ -24,17 +25,28 @@ public final class FrameFlowPlugin {
 
   public static void openForLayer(String layerId) {
     if(layerId==null||layerId.trim().isEmpty())return;
+    synchronized(FrameFlowPlugin.class) {
+      if(launchPending)return;
+      launchPending=true;
+    }
+    Activity activity=null;
     try {
       Class<?> bridgeClass=Class.forName("KfScriptEditorBridge");
       Field instanceField=bridgeClass.getDeclaredField("INSTANCE");
       instanceField.setAccessible(true);
       Object bridge=instanceField.get(null);
-      Activity activity=(Activity)bridgeClass.getMethod("getActivity").invoke(bridge);
-      if(activity==null||activity.isFinishing())return;
+      activity=(Activity)bridgeClass.getMethod("getActivity").invoke(bridge);
+      if(activity==null||activity.isFinishing()) {
+        resetPending();
+        com.tsuki.mai.tools.frameflow.FrameFlowLayerCommit.cancelEffect(layerId);
+        return;
+      }
 
       String path=(String)bridgeClass.getMethod("getLayerMediaPath",String.class).invoke(bridge,layerId);
       if(path==null||path.trim().isEmpty()) {
+        com.tsuki.mai.tools.frameflow.FrameFlowLayerCommit.cancelEffect(layerId);
         toast(activity,"FrameFlow requires a video layer.");
+        resetPending();
         return;
       }
       Object layer=bridgeClass.getMethod("getLayer",String.class).invoke(bridge,layerId);
@@ -42,7 +54,9 @@ public final class FrameFlowPlugin {
         Object rawType=((Map<?,?>)layer).get("type");
         String type=rawType==null?"":rawType.toString().toLowerCase(Locale.ROOT);
         if(!type.isEmpty()&&!type.contains("video")) {
+          com.tsuki.mai.tools.frameflow.FrameFlowLayerCommit.cancelEffect(layerId);
           toast(activity,"FrameFlow only processes video layers.");
+          resetPending();
           return;
         }
       }
@@ -65,7 +79,8 @@ public final class FrameFlowPlugin {
       intent.putExtra(FrameFlowActivity.EXTRA_SOURCE_DURATION_MS,selectedRange);
       activity.runOnUiThread(()->activity.startActivityForResult(intent,REQUEST_APPLY));
     } catch(Throwable error) {
-      Activity activity=null;
+      com.tsuki.mai.tools.frameflow.FrameFlowLayerCommit.cancelEffect(layerId);
+      resetPending();
       try {
         Class<?> bridgeClass=Class.forName("KfScriptEditorBridge");
         Field f=bridgeClass.getDeclaredField("INSTANCE");f.setAccessible(true);
@@ -75,6 +90,10 @@ public final class FrameFlowPlugin {
       if(activity!=null)toast(activity,"Could not open FrameFlow: "+error.getClass().getSimpleName());
     }
   }
+
+  public static synchronized void onEditorResult() { launchPending=false; }
+
+  private static synchronized void resetPending() { launchPending=false; }
 
   private static long number(Object value) {
     return value instanceof Number?((Number)value).longValue():0L;

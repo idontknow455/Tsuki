@@ -2,7 +2,14 @@ package com.tsuki.mai.tools.frameflow;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
-import java.util.Collections;
+import android.util.Log;
+
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -48,9 +55,9 @@ public final class FrameFlowEffectRegistrar {
       if(constructor==null)throw new NoSuchMethodException("Temporal effect descriptor constructor not found");
       constructor.setAccessible(true);
       Object temporal=enumValue("rNQUL1DZ","TEMPORAL");
-      List<Object> emptyList=Collections.emptyList();
-      Map<Object,Object> emptyMap=Collections.emptyMap();
-      Set<Object> emptySet=Collections.emptySet();
+      List<Object> emptyList=new ArrayList<>();
+      Map<Object,Object> emptyMap=new LinkedHashMap<>();
+      Set<Object> emptySet=new LinkedHashSet<>();
       Object[] args=new Object[]{
         "frameflow","FrameFlow","Gerak",
         emptyList,emptyList,emptyMap,emptyMap,
@@ -68,7 +75,7 @@ public final class FrameFlowEffectRegistrar {
       byId.put("frameflow",spec);
       registered=true;
     } catch(Throwable error) {
-      throw new IllegalStateException("FrameFlow could not register in Effects",error);
+      Log.e("FrameFlow","Could not register the temporal effect in Effects",error);
     }
   }
 

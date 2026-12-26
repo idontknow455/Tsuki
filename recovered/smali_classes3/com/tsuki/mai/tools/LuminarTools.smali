@@ -4768,21 +4768,7 @@
     invoke-virtual {v2, v4, v5, v3, v7}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
     .line 306
-    new-instance v3, Lcom/tsuki/mai/tools/LuminarTools$3;
-
-    invoke-direct {v3, p0}, Lcom/tsuki/mai/tools/LuminarTools$3;-><init>(Landroid/app/Activity;)V
-
-    const-string v4, "FrameFlow"
-
-    const-string v5, "Frame interpolation \u00b7 motion blur \u00b7 cadence"
-
-    const/4 v12, 0x3
-
-    invoke-static {p0, v12, v4, v5, v3}, Lcom/tsuki/mai/tools/LuminarTools;->toolRow(Landroid/app/Activity;ILjava/lang/String;Ljava/lang/String;Landroid/view/View$OnClickListener;)Landroid/view/View;
-
-    move-result-object v3
-
-    invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+    # FrameFlow is exposed only through the Effects catalog, not the Tools list.
 
     .line 311
     # Newton tool row removed for FrameFlow integration.
