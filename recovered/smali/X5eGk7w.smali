@@ -4233,14 +4233,14 @@
     :cond_2
     sput-object v2, LX5eGk7w;->qLct9R1Ik:Ljava/util/LinkedHashMap;
 
+    # Register FrameFlow before the browser builds its category/search indexes.
+    invoke-static {}, Lcom/tsuki/mai/tools/frameflow/FrameFlowEffectRegistrar;->register()V
+
     sget-object v0, LX5eGk7w;->VqSO4Lt:Ljava/util/ArrayList;
 
     sget-object v1, LX5eGk7w;->f6rOkeW:Ljava/util/List;
 
     invoke-static {v0, v2, v1}, Lcom/tsuki/mai/effects/loader/SuiteRegistrar;->onCatalogReady(Ljava/util/ArrayList;Ljava/util/Map;Ljava/util/List;)V
-
-    # Register FrameFlow only after the native catalogue map and list are complete.
-    invoke-static {}, Lcom/tsuki/mai/tools/frameflow/FrameFlowEffectRegistrar;->register()V
 
     return-void
 .end method
