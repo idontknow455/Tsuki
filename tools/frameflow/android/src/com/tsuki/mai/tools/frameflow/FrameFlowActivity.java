@@ -74,6 +74,8 @@ public final class FrameFlowActivity extends Activity {
   @Override protected void onCreate(Bundle state) {
     super.onCreate(state);
     prefs=getSharedPreferences("frameflow",MODE_PRIVATE);
+    // Mobile-safe first-run default; a saved user preference still takes precedence.
+    config.halfResolution=true;
     restoreSettings();
     Intent launch=getIntent();
     String source=launch==null?null:launch.getStringExtra(EXTRA_SOURCE_URI);
