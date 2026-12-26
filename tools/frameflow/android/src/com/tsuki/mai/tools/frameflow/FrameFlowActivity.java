@@ -46,6 +46,7 @@ public final class FrameFlowActivity extends Activity {
   public static final String EXTRA_OUTPUT_DURATION_MS="frameflow.output_duration_ms";
   private final Pipeline.Config config=Pipeline.Config.preset(0);
   private final Handler ui=new Handler(Looper.getMainLooper());
+  private final Runnable saveSettingsDebounced=this::saveSettings;
   // Keep heavy decode/inference work below UI scheduling priority.
   private final ExecutorService worker=Executors.newSingleThreadExecutor(task->new Thread(()->{
     android.os.Process.setThreadPriority(android.os.Process.THREAD_PRIORITY_BACKGROUND);
@@ -219,9 +220,22 @@ public final class FrameFlowActivity extends Activity {
   private void slider(String title,String name,float min,float max,int scale,BooleanSupplier enabled){
     TextView l=label(title);SeekBar seek=new SeekBar(this);card.addView(seek);
     seek.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){
-      @Override public void onProgressChanged(SeekBar b,int p,boolean fromUser){if(fromUser)update(name,min+(float)p/scale);}
+      @Override public void onProgressChanged(SeekBar b,int p,boolean fromUser){
+        if(!fromUser)return;
+        float value=min+(float)p/scale;
+        if(get(config,name)!=value){
+          set(name,value);
+          String format=scale==100?"%.2f":scale==10?"%.1f":"%.0f";
+          l.setText(title+": "+String.format(Locale.GERMANY,format,value));
+          ui.removeCallbacks(saveSettingsDebounced);
+          ui.postDelayed(saveSettingsDebounced,250);
+        }
+      }
       @Override public void onStartTrackingTouch(SeekBar b){}
-      @Override public void onStopTrackingTouch(SeekBar b){}
+      @Override public void onStopTrackingTouch(SeekBar b){
+        ui.removeCallbacks(saveSettingsDebounced);
+        saveSettings();
+      }
     });
     sync.add(()->{
       float upper=max<0?maxFrame:max;
@@ -460,6 +474,7 @@ public final class FrameFlowActivity extends Activity {
   }
 
   @Override protected void onDestroy(){
+    ui.removeCallbacks(saveSettingsDebounced);
     cancel.set(true);
     if(!worker.isShutdown()) worker.execute(()->{
       if(net!=null){net.close();net=null;}
