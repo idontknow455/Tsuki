@@ -20,6 +20,17 @@ jobs:
           distribution: temurin
           java-version: '21'
 
+      - name: Setup Android Build Tools
+        run: |
+          SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          BT="$SDK/build-tools/35.0.0"
+          if [ ! -d "$BT" ]; then
+            yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" "build-tools;35.0.0" >/dev/null
+          fi
+          echo "$BT" >> "$GITHUB_PATH"
+          "$BT/zipalign" -h | head -1
+          "$BT/apksigner" version
+
       - name: Download apktool 2.11.1
         run: |
           set -euo pipefail
@@ -42,9 +53,12 @@ jobs:
         run: |
           set -euo pipefail
           SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
-          APKSIGNER=$(find "$SDK/build-tools" -name apksigner -type f | sort -V | tail -n 1)
-          ZIPALIGN=$(find "$SDK/build-tools" -name zipalign -type f | sort -V | tail -n 1)
+          BT="$SDK/build-tools/35.0.0"
+          ZIPALIGN="$BT/zipalign"
+          APKSIGNER="$BT/apksigner"
+
           "$ZIPALIGN" -f -p 4 dist/Tsuki-nogate.apk dist/Tsuki-aligned.apk
+
           if [ -n "${KEYSTORE_B64:-}" ]; then
             echo "$KEYSTORE_B64" | base64 -d > dist/keystore.jks
             KS_PASS="${KEYSTORE_PASS:-android}"
@@ -58,6 +72,7 @@ jobs:
             ALIAS=d
             KS=dist/debug.jks
           fi
+
           "$APKSIGNER" sign --ks "$KS" --ks-pass "pass:$KS_PASS" --key-pass "pass:$K_PASS" --ks-key-alias "$ALIAS" --out dist/Tsuki-nogate-signed.apk dist/Tsuki-aligned.apk
           "$APKSIGNER" verify --verbose --print-certs dist/Tsuki-nogate-signed.apk
 
