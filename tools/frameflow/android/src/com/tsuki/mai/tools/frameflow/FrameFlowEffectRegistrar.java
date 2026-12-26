@@ -47,7 +47,7 @@ public final class FrameFlowEffectRegistrar {
       Constructor<?> constructor=null;
       for(Constructor<?> candidate:specClass.getDeclaredConstructors()) {
         Class<?>[] p=candidate.getParameterTypes();
-        if(p.length==27&&p[0]==String.class&&p[1]==String.class&&p[2]==String.class&&p[26]==int.class) {
+        if(p.length==27&&p[0]==String.class&&p[1]==String.class&&p[2]==String.class&&p[8]==float.class&&p[17].getName().equals("rNQUL1DZ")&&p[22]==int.class) {
           constructor=candidate;
           break;
         }
