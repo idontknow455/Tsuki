@@ -24,8 +24,6 @@
 .method static constructor <clinit>()V
     .locals 0
 
-    # Native tsuki_guard registration still targets the old package name.
-    # Do not load it here or class initialization throws UnsatisfiedLinkError.
     return-void
 .end method
 

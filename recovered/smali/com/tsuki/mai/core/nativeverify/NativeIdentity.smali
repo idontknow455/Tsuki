@@ -11,30 +11,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->f6rOkeW:Lcom/tsuki/mai/core/nativeverify/NativeIdentity;
-
-    :try_start_0
-    const-string v0, "tsuki_identity"
-
-    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :catchall_0
-    const/4 v0, 0x0
-
-    :goto_0
-    sput-boolean v0, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->whjgU:Z
+    .locals 0
 
     return-void
 .end method
