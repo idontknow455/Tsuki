@@ -677,11 +677,7 @@
 
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance p1, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;
-    invoke-direct {p1}, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;-><init>()V
-    invoke-virtual {p1, v3}, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->ezDzCv6(Landroid/content/Context;)Ljava/lang/String;
-
-    move-result-object v3
+    const-string v3, "0"
 
     sget-boolean v4, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->whjgU:Z
 
