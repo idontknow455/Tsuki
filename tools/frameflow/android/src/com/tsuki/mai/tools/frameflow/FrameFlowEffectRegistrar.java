@@ -2,7 +2,6 @@ package com.tsuki.mai.tools.frameflow;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
-import java.lang.reflect.Modifier;
 import android.util.Log;
 
 import java.util.ArrayList;
@@ -24,64 +23,30 @@ public final class FrameFlowEffectRegistrar {
   public static synchronized void register() {
     if(registered)return;
     try {
+      // These are the real catalogue fields in X5eGk7w. This method is called
+      // after its static initializer has populated both structures.
       Class<?> catalog=Class.forName("LX5eGk7w");
       Class<?> specClass=Class.forName("ObpsH");
-
+      Field byIdField=catalog.getDeclaredField("qLct9R1Ik");
       Field allField=catalog.getDeclaredField("VqSO4Lt");
+      byIdField.setAccessible(true);
       allField.setAccessible(true);
-      Object rawAll=allField.get(null);
-      if(!(rawAll instanceof List))throw new IllegalStateException("Effects catalogue list is not ready");
+
       @SuppressWarnings("unchecked")
-      List<Object> all=(List<Object>)rawAll;
+      Map<String,Object> byId=(Map<String,Object>)byIdField.get(null);
+      @SuppressWarnings("unchecked")
+      List<Object> all=(List<Object>)allField.get(null);
+      if(byId==null||all==null)throw new IllegalStateException("Effects catalogue is not initialized");
 
-      // Find the obfuscated ID map by its values, not by a guessed field name.
-      Map<String,Object> byId=null;
-      for(Field candidate:catalog.getDeclaredFields()) {
-        if(!Modifier.isStatic(candidate.getModifiers()) ||
-            !Map.class.isAssignableFrom(candidate.getType()))continue;
-        candidate.setAccessible(true);
-        Object value=candidate.get(null);
-        if(!(value instanceof Map))continue;
-        Map<?,?> possible=(Map<?,?>)value;
-        boolean containsSpecs=false;
-        for(Object item:possible.values()) {
-          if(specClass.isInstance(item)){containsSpecs=true;break;}
-        }
-        if(containsSpecs) {
-          @SuppressWarnings("unchecked")
-          Map<String,Object> typed=(Map<String,Object>)possible;
-          byId=typed;
-          break;
-        }
+      Object existing=byId.get("frameflow");
+      if(existing!=null) {
+        if(!all.contains(existing))all.add(existing);
+        registered=true;
+        return;
       }
-
-      if(byId!=null) {
-        Object existing=byId.get("frameflow");
-        if(existing!=null) {
-          if(!all.contains(existing))all.add(existing);
-          registered=true;
-          return;
-        }
-      }
-      for(Object item:all) {
-        if(specClass.isInstance(item) && "frameflow".equals(field(item,"f6rOkeW"))) {
-          if(byId!=null)byId.put("frameflow",item);
-          registered=true;
-          return;
-        }
-      }
-
-      Object base=null;
-      if(byId!=null) {
-        base=byId.get("twitch");
-        if(!specClass.isInstance(base))base=byId.get("gaussian_blur");
-      }
-      if(!specClass.isInstance(base)) {
-        for(Object item:all) {
-          if(specClass.isInstance(item)){base=item;break;}
-        }
-      }
-      if(base==null)throw new IllegalStateException("No native effect descriptor is available");
+      Object base=byId.get("twitch");
+      if(!specClass.isInstance(base))base=byId.get("gaussian_blur");
+      if(!specClass.isInstance(base))throw new IllegalStateException("No native effect descriptor is available");
 
       Constructor<?> constructor=null;
       for(Constructor<?> candidate:specClass.getDeclaredConstructors()) {
@@ -94,12 +59,13 @@ public final class FrameFlowEffectRegistrar {
       }
       if(constructor==null)throw new NoSuchMethodException("Temporal effect descriptor constructor not found");
       constructor.setAccessible(true);
+
       Object temporal=enumValue("rNQUL1DZ","TEMPORAL");
       List<Object> emptyList=new ArrayList<>();
       Map<Object,Object> emptyMap=new LinkedHashMap<>();
       Set<Object> emptySet=new LinkedHashSet<>();
       Object[] args=new Object[]{
-        "frameflow","FrameFlow","Temporal",
+        "frameflow","FrameFlow","Gerak",
         emptyList,emptyList,emptyMap,emptyMap,
         field(base,"pCMOplmOO"),field(base,"ADIKda"),field(base,"AAWjF6fH"),
         field(base,"QVd7WzeM"),
@@ -112,7 +78,7 @@ public final class FrameFlowEffectRegistrar {
       };
       Object spec=constructor.newInstance(args);
       all.add(spec);
-      if(byId!=null)byId.put("frameflow",spec);
+      byId.put("frameflow",spec);
       registered=true;
     } catch(Throwable error) {
       Log.e("FrameFlow","Could not register the temporal effect in Effects",error);
