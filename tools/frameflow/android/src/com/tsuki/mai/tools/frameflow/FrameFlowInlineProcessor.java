@@ -70,12 +70,16 @@ public final class FrameFlowInlineProcessor {
       File finalOutput=output;
       File finalThumbnail=thumbnailFile;
       activity.runOnUiThread(()->{
-        if(cancel.get()||activity.isFinishing()) {
-          finalOutput.delete();
-          finalThumbnail.delete();
-          return;
+        try {
+          if(cancel.get()||activity.isFinishing()) {
+            finalOutput.delete();
+            finalThumbnail.delete();
+            return;
+          }
+          FrameFlowLayerCommit.applyInline(activity,result);
+        } finally {
+          com.tsuki.mai.tools.FrameFlowPlugin.onInlineFinished(layerId,cancel);
         }
-        FrameFlowLayerCommit.applyInline(activity,result);
       });
     } finally {
       if(video!=null)video.release();
