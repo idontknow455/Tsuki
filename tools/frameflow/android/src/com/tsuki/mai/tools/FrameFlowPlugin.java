@@ -77,7 +77,8 @@ public final class FrameFlowPlugin {
       intent.putExtra(FrameFlowActivity.EXTRA_SOURCE_URI,path);
       intent.putExtra(FrameFlowActivity.EXTRA_SOURCE_OFFSET_MS,selectedOffset);
       intent.putExtra(FrameFlowActivity.EXTRA_SOURCE_DURATION_MS,selectedRange);
-      activity.runOnUiThread(()->activity.startActivityForResult(intent,REQUEST_APPLY));
+      final Activity targetActivity=activity;
+      targetActivity.runOnUiThread(()->targetActivity.startActivityForResult(intent,REQUEST_APPLY));
     } catch(Throwable error) {
       com.tsuki.mai.tools.frameflow.FrameFlowLayerCommit.cancelEffect(layerId);
       resetPending();
