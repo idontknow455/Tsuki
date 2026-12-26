@@ -209,10 +209,14 @@ public final class Pipeline {
     }
   }
 
-  /** Half-resolution mode runs the same fixed 512 models on a 2x downscaled image. */
-  private float[] flowAtScale(float[] a,float[] b,int w,int h,float t,boolean halfResolution) {
-    if(!halfResolution) return engine.flowTiled(a,b,w,h,t);
-    int sw=Math.max(1,w/2),sh=Math.max(1,h/2);
+  /**
+   * Fast mode fits the long side into one model tile, so a frame costs one pass instead of
+   * one pass per tile (15 at 1080p). The flow is then upscaled and applied at full resolution.
+   */
+  private float[] flowAtScale(float[] a,float[] b,int w,int h,float t,boolean fast) {
+    float scale=fast?Math.min(1f,engine.S/(float)Math.max(w,h)):1f;
+    if(scale>=1f) return engine.flowTiled(a,b,w,h,t);
+    int sw=Math.max(1,Math.round(w*scale)),sh=Math.max(1,Math.round(h*scale));
     float[] smallA=Engine.resize(a,w,h,3,sw,sh);
     float[] smallB=Engine.resize(b,w,h,3,sw,sh);
     float[] smallFlow=engine.flowTiled(smallA,smallB,sw,sh,t);

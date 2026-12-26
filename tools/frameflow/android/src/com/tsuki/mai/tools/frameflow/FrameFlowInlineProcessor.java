@@ -27,7 +27,6 @@ public final class FrameFlowInlineProcessor {
       long durationMs,Map<String,Float> values,AtomicBoolean cancel)throws Exception {
     if(activity==null||layerId==null||source==null)throw new IllegalArgumentException("FrameFlow target is missing");
     Pipeline.Config config=config(values);
-    if(config.timeMode==2)throw new IllegalArgumentException("Choose Auto or Speed % for a video effect");
     Uri uri=Uri.parse(source);
     if(uri.getScheme()==null)uri=Uri.fromFile(new File(source));
 
@@ -35,7 +34,9 @@ public final class FrameFlowInlineProcessor {
     File output=null,thumbnailFile=null;
     try {
       video=new Video(activity,uri,Math.max(0,offsetMs),Math.max(0,durationMs));
+      notify(activity,"FrameFlow: loading models…");
       ensureEngine(activity);
+      notify(activity,"FrameFlow: rendering on "+delegate+". Stay in the editor.");
       Pipeline pipeline=new Pipeline(engine,config);
       File directory=new File(activity.getFilesDir(),"frameflow");
       if(!directory.isDirectory()&&!directory.mkdirs())throw new IOException("Could not create FrameFlow output folder");
@@ -43,7 +44,15 @@ public final class FrameFlowInlineProcessor {
       String run=Long.toString(android.os.SystemClock.elapsedRealtime());
       output=new File(directory,safe+"-"+run+".mp4");
       thumbnailFile=new File(directory,safe+"-"+run+".jpg");
-      video.exportToFile(pipeline,config,output,cancel,percent->{});
+      int[] shown={0};
+      long[] shownAt={android.os.SystemClock.elapsedRealtime()};
+      video.exportToFile(pipeline,config,output,cancel,percent->{
+        long now=android.os.SystemClock.elapsedRealtime();
+        if(!cancel.get()&&percent<100&&percent>shown[0]&&(percent>=shown[0]+10||now-shownAt[0]>=8000)) {
+          shown[0]=percent;shownAt[0]=now;
+          notify(activity,"FrameFlow: "+percent+"%");
+        }
+      });
       if(cancel.get()) {
         output.delete();
         return;
@@ -88,21 +97,28 @@ public final class FrameFlowInlineProcessor {
 
   private static Pipeline.Config config(Map<String,Float> values) {
     Pipeline.Config c=Pipeline.Config.preset(1);
-    c.timeMode=value(values,"autoMode",1)>=0.5f?0:1;
     c.speed=clamp(value(values,"speed",100),10,800);
+    c.timeMode=Math.abs(c.speed-100f)<0.5f?0:1;
     c.offset=clampInt(value(values,"offset",0),0,300);
-    int freeze=clampInt(value(values,"freeze",0),0,2);
+    int freeze=clampInt(value(values,"freeze",1),0,2);
     c.freeze=freeze==1?5:(freeze==2?4:0);
-    c.sensitivity=clamp(value(values,"sensitivity",1),0,1);
+    c.sensitivity=clamp(value(values,"sensitivity",0.9f),0,1);
     c.search=clampInt(value(values,"search",0),0,16);
     c.particle=value(values,"particle",0)>=0.5f;
-    c.guard=value(values,"guard",0)>=0.5f;
+    c.guard=value(values,"guard",1)>=0.5f;
     c.cutThreshold=clamp(value(values,"cutThreshold",38),0,100);
     c.cutAction=clampInt(value(values,"cutAction",0),0,2);
-    c.halfResolution=value(values,"halfResolution",0)>=0.5f;
+    c.halfResolution=value(values,"quality",0)<0.5f;
     c.integrateKeyframes=false;
     c.keyframes=null;
     return c;
+  }
+
+  private static volatile String delegate="";
+
+  private static void notify(Activity activity,String text) {
+    activity.runOnUiThread(()->android.widget.Toast.makeText(activity,text,
+        android.widget.Toast.LENGTH_SHORT).show());
   }
 
   private static synchronized void ensureEngine(Activity activity)throws Exception {
@@ -110,14 +126,17 @@ public final class FrameFlowInlineProcessor {
     int threads=Math.max(1,Math.min(4,Runtime.getRuntime().availableProcessors()-1));
     Throwable last=null;
     try {
-      net=new LiteRtNet(activity.getAssets(),MODEL_SIZE,threads);
+      LiteRtNet liteRt=new LiteRtNet(activity.getAssets(),MODEL_SIZE,threads);
+      net=liteRt;delegate=liteRt.delegateName();
     } catch(Throwable liteRtFailure) {
       last=liteRtFailure;
       try {
-        net=new TFLiteNet(name->readAsset(activity,name),MODEL_SIZE,threads);
+        TFLiteNet tfLite=new TFLiteNet(name->readAsset(activity,name),MODEL_SIZE,threads);
+        net=tfLite;delegate=tfLite.delegateName();
       } catch(Throwable tfliteFailure) {
         if(last!=null)tfliteFailure.addSuppressed(last);
-        throw new IllegalStateException("FrameFlow could not initialize its six neural models",tfliteFailure);
+        throw new IllegalStateException("Models did not load: "+liteRtFailure.getClass().getSimpleName()
+            +": "+liteRtFailure.getMessage());
       }
     }
     engine=new Engine(net,MODEL_SIZE);

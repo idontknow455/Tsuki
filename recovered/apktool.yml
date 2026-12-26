@@ -116,6 +116,12 @@ doNotCompress:
 - META-INF/services/dn1CUU
 - META-INF/services/t0Rqvn
 - assets/depth/depth_fast.tflite
+- assets/frameflow/encode.tflite
+- assets/frameflow/block0.tflite
+- assets/frameflow/block1.tflite
+- assets/frameflow/block2.tflite
+- assets/frameflow/block3.tflite
+- assets/frameflow/block4.tflite
 - assets/depth/depth_model.tflite
 - assets/dexopt/baseline.prof
 - assets/dexopt/baseline.profm

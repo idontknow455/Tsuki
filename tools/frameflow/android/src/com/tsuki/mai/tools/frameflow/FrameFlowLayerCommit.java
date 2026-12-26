@@ -200,6 +200,8 @@ public final class FrameFlowLayerCommit {
       if(index<0)throw new IllegalStateException("Could not find target layer in timeline");
       layers.set(index,replacement);
       invokeStatic(bridgeClass,"syncLayerMapState",new Class<?>[]{layerClass},new Object[]{replacement});
+      // Drops cached preview frames so the new video is actually shown.
+      invokeStatic(bridgeClass,"notifyEditorMutated",new Class<?>[0],new Object[0]);
       Toast.makeText(activity,"FrameFlow updated.",Toast.LENGTH_SHORT).show();
     } catch(Throwable error) {
       Throwable cause=error.getCause()==null?error:error.getCause();

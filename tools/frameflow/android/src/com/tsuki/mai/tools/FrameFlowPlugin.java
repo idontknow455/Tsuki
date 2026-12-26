@@ -30,7 +30,7 @@ public final class FrameFlowPlugin {
   private static final ConcurrentHashMap<String,AtomicBoolean> RUNNING=new ConcurrentHashMap<>();
   private static final ScheduledExecutorService WORKER=Executors.newSingleThreadScheduledExecutor(r->{
     Thread t=new Thread(()->{
-      android.os.Process.setThreadPriority(android.os.Process.THREAD_PRIORITY_BACKGROUND);
+      android.os.Process.setThreadPriority(android.os.Process.THREAD_PRIORITY_DEFAULT);
       r.run();
     },"FrameFlow-Render");
     t.setDaemon(true);

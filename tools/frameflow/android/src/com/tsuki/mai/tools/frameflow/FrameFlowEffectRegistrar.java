@@ -58,19 +58,21 @@ public final class FrameFlowEffectRegistrar {
 
       List<Object> params=new ArrayList<>();
       Map<String,Object> values=new LinkedHashMap<>();
-      addBool(params,values,"autoMode","Auto Speed Mode",1,"Time Control");
-      add(params,values,"speed","Speed (%)",100,10,800,1,0,"Time Control");
+      add(params,values,"speed","Speed % (below 100 = slow motion)",100,10,800,1,0,"Time Control");
       add(params,values,"offset","Start Frame Offset",0,0,300,1,0,"Time Control");
 
-      add(params,values,"freeze","Freeze Mode (0 Off, 1 v5, 2 v4)",0,0,2,1,0,"Cadence and Scene Cuts");
-      add(params,values,"sensitivity","Detection Sensitivity",1,0,1,100,2,"Cadence and Scene Cuts");
-      add(params,values,"search","Search Range (0 = Auto)",0,0,16,1,0,"Cadence and Scene Cuts");
-      addBool(params,values,"particle","Particle 1s Rescue",0,"Cadence and Scene Cuts");
-      addBool(params,values,"guard","Auto Scene-Cut Guard",0,"Cadence and Scene Cuts");
-      add(params,values,"cutThreshold","Scene-Cut Threshold",38,0,100,1,0,"Cadence and Scene Cuts");
-      add(params,values,"cutAction","Cut Action (0 Snap, 1 Hold, 2 Fade)",0,0,2,1,0,"Cadence and Scene Cuts");
+      addChoice(params,values,"freeze","Freeze-Frame Detection",1,"Freeze Frame and Cuts",
+          "Off","Global Freeze-Frame (v5)","Global Freeze-Frame (v4)");
+      add(params,values,"sensitivity","Detection Sensitivity",0.9f,0,1,100,2,"Freeze Frame and Cuts");
+      add(params,values,"search","Search Range (0 = Auto)",0,0,16,1,0,"Freeze Frame and Cuts");
+      addBool(params,values,"particle","Particle 1s Rescue",0,"Freeze Frame and Cuts");
+      addBool(params,values,"guard","Auto Scene-Cut Guard",1,"Freeze Frame and Cuts");
+      add(params,values,"cutThreshold","Scene-Cut Threshold",38,0,100,1,0,"Freeze Frame and Cuts");
+      addChoice(params,values,"cutAction","On Scene Cut",0,"Freeze Frame and Cuts",
+          "Snap Clean (No Morph)","Hold Previous","Cross-Fade");
 
-      addBool(params,values,"halfResolution","Fast Mode (half-resolution flow)",0,"Flow Quality");
+      addChoice(params,values,"quality","Flow Quality",0,"Performance",
+          "Fast (recommended)","Full Resolution (very slow)");
 
       Constructor<?> constructor=null;
       for(Constructor<?> c:specClass.getDeclaredConstructors()) {
@@ -108,6 +110,22 @@ public final class FrameFlowEffectRegistrar {
     } catch(Throwable error) {
       Log.e("FrameFlow","Native effect registration failed: "+error.getClass().getSimpleName()+": "+error.getMessage(),error);
     }
+  }
+
+  /** A dropdown. The stored value is the index of the selected label. */
+  private static void addChoice(List<Object> params,Map<String,Object> defaults,String id,
+      String label,int value,String group,String... options)throws Exception {
+    Class<?> parameterClass=Class.forName("uPO8W");
+    Class<?> kindClass=Class.forName("wecL2D87");
+    @SuppressWarnings({"rawtypes","unchecked"})
+    Object choice=Enum.valueOf((Class)kindClass,"CHOICE");
+    Constructor<?> ctor=parameterClass.getConstructor(
+        String.class,String.class,float.class,float.class,float.class,float.class,
+        kindClass,String.class,List.class,int.class,boolean.class,String.class,
+        boolean.class,String.class,Set.class);
+    params.add(ctor.newInstance(id,label,(float)value,0f,(float)(options.length-1),1f,choice,group,
+        java.util.Arrays.asList(options),0,false,null,false,null,Collections.emptySet()));
+    defaults.put(id,Float.valueOf(value));
   }
 
   private static void addBool(List<Object> params,Map<String,Object> defaults,
