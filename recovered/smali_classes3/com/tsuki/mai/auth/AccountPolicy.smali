@@ -941,24 +941,9 @@
 .end method
 
 .method public isVerifiedForApp()Z
-    .locals 2
-
-    .line 194
-    invoke-virtual {p0}, Lcom/tsuki/mai/auth/AccountPolicy;->getGateState()Lcom/tsuki/mai/auth/AccountPolicy$GateState;
-
-    move-result-object v0
-
-    sget-object v1, Lcom/tsuki/mai/auth/AccountPolicy$GateState;->VERIFIED:Lcom/tsuki/mai/auth/AccountPolicy$GateState;
-
-    if-ne v0, v1, :cond_0
+    .registers 2
 
     const/4 v0, 0x1
 
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
     return v0
 .end method

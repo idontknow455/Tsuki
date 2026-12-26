@@ -425,96 +425,11 @@
 .end method
 
 .method public static checkFeatureOrNotify(Landroid/content/Context;Ljava/lang/String;)Z
-    .locals 3
+    .locals 1
 
-    .line 117
-    invoke-static {p1}, Lcom/tsuki/mai/auth/AccountPolicyManager;->isFeatureAllowed(Ljava/lang/String;)Z
+    const/4 v0, 0x1
 
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const/4 p0, 0x1
-
-    return p0
-
-    .line 118
-    :cond_0
-    sget-object v0, Lcom/tsuki/mai/auth/AccountPolicyManager;->instance:Lcom/tsuki/mai/auth/AccountPolicyManager;
-
-    .line 119
-    if-eqz v0, :cond_1
-
-    iget-object v0, v0, Lcom/tsuki/mai/auth/AccountPolicyManager;->currentPolicy:Lcom/tsuki/mai/auth/AccountPolicy;
-
-    goto :goto_0
-
-    :cond_1
-    const/4 v0, 0x0
-
-    .line 120
-    :goto_0
-    if-eqz v0, :cond_2
-
-    .line 121
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "Feature \'"
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    const-string v2, "\' is currently restricted on your account."
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Lcom/tsuki/mai/auth/AccountPolicy;->getDisplayMessage(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    goto :goto_1
-
-    .line 122
-    :cond_2
-    const-string v0, "Please verify your Telegram account before using this feature."
-
-    .line 123
-    :goto_1
-    if-eqz p0, :cond_3
-
-    .line 124
-    new-instance v1, Landroid/os/Handler;
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v2
-
-    invoke-direct {v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    new-instance v2, Lcom/tsuki/mai/auth/AccountPolicyManager$5;
-
-    invoke-direct {v2, p0, p1, v0}, Lcom/tsuki/mai/auth/AccountPolicyManager$5;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {v1, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    .line 132
-    :cond_3
-    const/4 p0, 0x0
-
-    return p0
+    return v0
 .end method
 
 .method private static extractBanReason(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
