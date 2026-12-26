@@ -671,14 +671,15 @@
     :catchall_6
     :cond_9
     :goto_5
-    if-nez p1, :cond_ni_null_ezfix
+    sget-object p1, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->f6rOkeW:Lcom/tsuki/mai/core/nativeverify/NativeIdentity;
+
+    iget-object v3, p0, LLFDtkYYx;->QVd7WzeM:Landroid/content/Context;
+
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     invoke-virtual {p1, v3}, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->ezDzCv6(Landroid/content/Context;)Ljava/lang/String;
+
     move-result-object v3
-    if-nez v3, :cond_ni_null_ezfix
-    goto :cond_ni_done_ezfix
-    :cond_ni_null_ezfix
-    const-string v3, "0"
-    :cond_ni_done_ezfix
 
     sget-boolean v4, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->whjgU:Z
 
