@@ -105,7 +105,7 @@ public final class FrameFlowLayerCommit {
       layers.set(index,replacement);
 
       invokeStatic(bridgeClass,"syncLayerMapState",new Class<?>[]{layerClass},new Object[]{replacement});
-      invokeStatic(bridgeClass,"notifyEditorMutated",new Class<?>[0],new Object[0]);
+      removeFrameFlowMarker(layerId);
       Toast.makeText(activity,"FrameFlow applied to the selected layer.",Toast.LENGTH_LONG).show();
     } catch(Throwable error) {
       removeFrameFlowMarker(layerId);
