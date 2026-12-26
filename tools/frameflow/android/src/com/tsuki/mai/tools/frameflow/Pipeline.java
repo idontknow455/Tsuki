@@ -14,8 +14,7 @@ public final class Pipeline {
     public int timeMode=0, offset=0, freeze=0, search=0, cutAction=0, cascade=1, pyramid=1;
     public float speed=100f, manual=0f, blur=0f, sensitivity=1f, cutThreshold=38f;
     public float shield=30f, fluidity=50f, smoothing=0f;
-    // Mobile-safe default; full-resolution flow remains available in the editor.
-    public boolean particle=false, guard=false, antiWarp=false, integrateKeyframes=false, halfResolution=true;
+    public boolean particle=false, guard=false, antiWarp=false, integrateKeyframes=false, halfResolution=false;
     public float[] keyframes;
 
     public static Config preset(int preset) {
