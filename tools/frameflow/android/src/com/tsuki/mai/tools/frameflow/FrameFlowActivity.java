@@ -298,6 +298,7 @@ public final class FrameFlowActivity extends Activity {
     Uri uri=data.getData();
     if(request==CREATE_VIDEO){run(true,uri);return;}
     if(request!=PICK_VIDEO)return;
+    if(preview!=null)preview.setImageDrawable(null);
     try{getContentResolver().takePersistableUriPermission(uri,Intent.FLAG_GRANT_READ_URI_PERMISSION);}catch(Throwable ignored){}
     busy=true;syncUi();setStatus("Indexing video timestamps","Building exact frame PTS list…");
     worker.execute(()->{
