@@ -73,12 +73,12 @@ final class Video implements Pipeline.Source {
       videoStartUs=framePtsUs[0];
       double totalDuration=framePtsUs.length>1 ? framePtsUs[framePtsUs.length-1]-videoStartUs : 33333;
       fps=framePtsUs.length>1 ? (float)((framePtsUs.length-1)*1_000_000.0/Math.max(1,totalDuration)) : readNominalFps(format);
-      int codedWidth=format.getInteger(MediaFormat.KEY_WIDTH);
-      int codedHeight=format.getInteger(MediaFormat.KEY_HEIGHT);
+      int rawWidth=format.getInteger(MediaFormat.KEY_WIDTH);
+      int rawHeight=format.getInteger(MediaFormat.KEY_HEIGHT);
       int cropLeft=format.containsKey("crop-left")?format.getInteger("crop-left"):0;
       int cropTop=format.containsKey("crop-top")?format.getInteger("crop-top"):0;
-      int cropRight=format.containsKey("crop-right")?format.getInteger("crop-right"):codedWidth-1;
-      int cropBottom=format.containsKey("crop-bottom")?format.getInteger("crop-bottom"):codedHeight-1;
+      int cropRight=format.containsKey("crop-right")?format.getInteger("crop-right"):rawWidth-1;
+      int cropBottom=format.containsKey("crop-bottom")?format.getInteger("crop-bottom"):rawHeight-1;
       codedWidth=(cropRight-cropLeft+1)&~1;
       codedHeight=(cropBottom-cropTop+1)&~1;
       if(codedWidth<2 || codedHeight<2) throw new IllegalArgumentException("Video dimensions are too small");
