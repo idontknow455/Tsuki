@@ -46,7 +46,11 @@ public final class FrameFlowActivity extends Activity {
   public static final String EXTRA_OUTPUT_DURATION_MS="frameflow.output_duration_ms";
   private final Pipeline.Config config=Pipeline.Config.preset(0);
   private final Handler ui=new Handler(Looper.getMainLooper());
-  private final ExecutorService worker=Executors.newSingleThreadExecutor();
+  // Keep heavy decode/inference work below UI scheduling priority.
+  private final ExecutorService worker=Executors.newSingleThreadExecutor(task->new Thread(()->{
+    android.os.Process.setThreadPriority(android.os.Process.THREAD_PRIORITY_BACKGROUND);
+    task.run();
+  },"FrameFlow-Worker"));
   private final AtomicBoolean cancel=new AtomicBoolean();
   private final List<Runnable> sync=new ArrayList<>();
   private SharedPreferences prefs;
@@ -66,7 +70,6 @@ public final class FrameFlowActivity extends Activity {
   private int loadedSize=-1;
   private float maxFrame=1000;
   private boolean busy;
-  private final Runnable debouncedPreview=()->run(false,null);
 
   @Override protected void onCreate(Bundle state) {
     super.onCreate(state);
@@ -270,8 +273,10 @@ public final class FrameFlowActivity extends Activity {
   }
   private void update(String name,float value){if(get(config,name)!=value){set(name,value);changed();}}
   private void changed(){
-    saveSettings();syncUi();ui.removeCallbacks(debouncedPreview);
-    if(video!=null&&!busy)ui.postDelayed(debouncedPreview,80);
+    // Settings edits never start neural inference implicitly. Preview is explicit
+    // so dragging a slider cannot queue repeated 512px model runs on the UI path.
+    saveSettings();
+    syncUi();
   }
   private void syncUi(){for(Runnable r:sync)r.run();if(openButton!=null){openButton.setEnabled(!busy);renderButton.setEnabled(video!=null&&!busy);exportButton.setEnabled(video!=null&&!busy&&config.timeMode!=2);cancelButton.setEnabled(busy);}}
   private void setStatus(String title,String description){if(status!=null)status.setText(title);if(details!=null)details.setText(description);}
@@ -378,7 +383,7 @@ public final class FrameFlowActivity extends Activity {
           if(net!=null){net.close();net=null;}
           if(liteRtNet!=null){liteRtNet.close();liteRtNet=null;}
           activeNet=null;
-          int threads=Math.max(1,Runtime.getRuntime().availableProcessors()-1);
+          int threads=Math.max(1,Math.min(2,Runtime.getRuntime().availableProcessors()-1));
           try{
             liteRtNet=new LiteRtNet(getAssets(),size,threads);
             activeNet=liteRtNet;
@@ -453,7 +458,6 @@ public final class FrameFlowActivity extends Activity {
   }
 
   @Override protected void onDestroy(){
-    ui.removeCallbacks(debouncedPreview);
     cancel.set(true);
     if(!worker.isShutdown()) worker.execute(()->{
       if(net!=null){net.close();net=null;}
