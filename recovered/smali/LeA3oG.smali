@@ -201,6 +201,17 @@
 
     invoke-interface {p0, p2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    const-string v0, "frameflow"
+
+    invoke-static {v0, p3}, LkpF3wsvz;->efpUr(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_frameflow_params_done
+
+    invoke-static {p2}, Lcom/tsuki/mai/tools/FrameFlowPlugin;->onParamsChanged(Ljava/lang/String;)V
+
+    :cond_frameflow_params_done
     return-void
 .end method
 
@@ -597,7 +608,7 @@
 
     if-eqz v1, :cond_frameflow_effect_inserted
 
-    invoke-static {p1}, Lcom/tsuki/mai/tools/FrameFlowPlugin;->openForLayer(Ljava/lang/String;)V
+    invoke-static {p1}, Lcom/tsuki/mai/tools/FrameFlowPlugin;->onEffectAdded(Ljava/lang/String;)V
 
     :cond_frameflow_effect_inserted
     return-object v0
@@ -659,7 +670,7 @@
 
     if-eqz v1, :cond_frameflow_effect_appended
 
-    invoke-static {p1}, Lcom/tsuki/mai/tools/FrameFlowPlugin;->openForLayer(Ljava/lang/String;)V
+    invoke-static {p1}, Lcom/tsuki/mai/tools/FrameFlowPlugin;->onEffectAdded(Ljava/lang/String;)V
 
     :cond_frameflow_effect_appended
     return-object v0
@@ -775,6 +786,17 @@
 
     invoke-virtual {p0, p1, v1}, LjAL4kp1Rj;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    const-string v2, "frameflow"
+
+    invoke-static {v2, p2}, LkpF3wsvz;->efpUr(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_frameflow_removed
+
+    invoke-static {p1}, Lcom/tsuki/mai/tools/FrameFlowPlugin;->onEffectRemoved(Ljava/lang/String;)V
+
+    :cond_frameflow_removed
     return-void
 .end method
 
