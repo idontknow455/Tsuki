@@ -43,8 +43,8 @@ def deconv(x, i, shuffle=False):
         # Map PyTorch PixelShuffle CRD channels to TensorFlow depth_to_space DCR order.
         order = [c*4+j for j in range(4) for c in range(13)]
         kernel, bias = kernel[:,:,order,:], bias[order]
-    shape = tf.shape(x)
-    out_shape = tf.stack([shape[0], shape[1]*2, shape[2]*2, len(bias)])
+    # Static shape: dynamic shape ops would stop the GPU delegate from taking the graph.
+    out_shape = [1, x.shape[1]*2, x.shape[2]*2, len(bias)]
     y = tf.nn.conv2d_transpose(x, kernel, out_shape, strides=[1,2,2,1], padding='SAME')
     y = tf.nn.bias_add(y, bias)
     return tf.nn.depth_to_space(y, 2) if shuffle else y
@@ -55,16 +55,30 @@ def encode(x):
     x = act(conv(x,4,1))
     return deconv(x,6)
 
-def block(base):
+def resize(x, h, w):
+    return tf.compat.v1.image.resize_bilinear(x, [h, w], half_pixel_centers=True)
+
+def block(base, scale, has_flow):
     def run(x):
+        h, w, channels = x.shape[1], x.shape[2], x.shape[3]
+        if scale != 1:
+            x = resize(x, h//scale, w//scale)
+            if has_flow:  # the last 4 channels are flow, measured in pixels
+                x = x * tf.constant([1.0]*(channels-4) + [1.0/scale]*4)
         x = act(conv(x,base,2))
         x = act(conv(x,base+2,2))
         for i in range(8):
             x = act(conv(x,base+4+2*i)+x)
-        return deconv(x,base+20,True)
+        x = deconv(x,base+20,True)
+        if scale != 1:
+            x = resize(x, h, w) * tf.constant([float(scale)]*4 + [1.0]*9)
+        return x
     return run
 
-models=[('encode',encode,3,4)] + [(f'block{i}',block(base),15 if i==0 else 28,13)
+SCALES = (16, 8, 4, 2, 1)
+if S % 64:
+    raise SystemExit('SIZE must be divisible by 64')
+models=[('encode',encode,3,4)] + [(f'block{i}',block(base,SCALES[i],i>0),15 if i==0 else 28,13)
     for i,base in enumerate((8,30,52,74,96))]
 for name,fn,cin,cout in models:
     spec=[tf.TensorSpec([1,S,S,cin],tf.float32,name='input')]

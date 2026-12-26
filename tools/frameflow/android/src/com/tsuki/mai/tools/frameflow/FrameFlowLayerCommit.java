@@ -16,23 +16,29 @@ import java.util.UUID;
 
 /** Replaces the selected timeline layer's source with the fully rendered FrameFlow video. */
 public final class FrameFlowLayerCommit {
+  public static final String EXTRA_LAYER_ID="frameflow.layer_id";
+  public static final String EXTRA_OUTPUT_PATH="frameflow.output_path";
+  public static final String EXTRA_THUMBNAIL_PATH="frameflow.thumbnail_path";
+  public static final String EXTRA_OUTPUT_WIDTH="frameflow.output_width";
+  public static final String EXTRA_OUTPUT_HEIGHT="frameflow.output_height";
+  public static final String EXTRA_OUTPUT_DURATION_MS="frameflow.output_duration_ms";
   private FrameFlowLayerCommit() {}
 
   public static void handle(Activity activity,int resultCode,Intent data) {
     FrameFlowPlugin.onEditorResult();
     if(activity==null)return;
-    String layerId=data==null?null:data.getStringExtra(FrameFlowActivity.EXTRA_LAYER_ID);
+    String layerId=data==null?null:data.getStringExtra(EXTRA_LAYER_ID);
     if(resultCode!=Activity.RESULT_OK) {
       if(layerId!=null)removeFrameFlowMarker(layerId);
       return;
     }
     try {
       if(layerId==null||layerId.trim().isEmpty())throw new IllegalArgumentException("Missing target layer");
-      String outputPath=data.getStringExtra(FrameFlowActivity.EXTRA_OUTPUT_PATH);
-      String thumbnailPath=data.getStringExtra(FrameFlowActivity.EXTRA_THUMBNAIL_PATH);
-      int width=data.getIntExtra(FrameFlowActivity.EXTRA_OUTPUT_WIDTH,0);
-      int height=data.getIntExtra(FrameFlowActivity.EXTRA_OUTPUT_HEIGHT,0);
-      long duration=data.getLongExtra(FrameFlowActivity.EXTRA_OUTPUT_DURATION_MS,0);
+      String outputPath=data.getStringExtra(EXTRA_OUTPUT_PATH);
+      String thumbnailPath=data.getStringExtra(EXTRA_THUMBNAIL_PATH);
+      int width=data.getIntExtra(EXTRA_OUTPUT_WIDTH,0);
+      int height=data.getIntExtra(EXTRA_OUTPUT_HEIGHT,0);
+      long duration=data.getLongExtra(EXTRA_OUTPUT_DURATION_MS,0);
       File output=new File(outputPath==null?"":outputPath);
       File thumbnail=new File(thumbnailPath==null?"":thumbnailPath);
       if(!output.isFile()||output.length()<=0)throw new IllegalStateException("Rendered FrameFlow video is missing");
@@ -117,14 +123,14 @@ public final class FrameFlowLayerCommit {
   /** Commits an inline render while keeping the FrameFlow effect row and its settings. */
   public static void applyInline(Activity activity,Intent data) {
     if(activity==null||data==null)return;
-    String layerId=data.getStringExtra(FrameFlowActivity.EXTRA_LAYER_ID);
+    String layerId=data.getStringExtra(EXTRA_LAYER_ID);
     try {
       if(layerId==null||layerId.trim().isEmpty())throw new IllegalArgumentException("Missing target layer");
-      String outputPath=data.getStringExtra(FrameFlowActivity.EXTRA_OUTPUT_PATH);
-      String thumbnailPath=data.getStringExtra(FrameFlowActivity.EXTRA_THUMBNAIL_PATH);
-      int width=data.getIntExtra(FrameFlowActivity.EXTRA_OUTPUT_WIDTH,0);
-      int height=data.getIntExtra(FrameFlowActivity.EXTRA_OUTPUT_HEIGHT,0);
-      long duration=data.getLongExtra(FrameFlowActivity.EXTRA_OUTPUT_DURATION_MS,0);
+      String outputPath=data.getStringExtra(EXTRA_OUTPUT_PATH);
+      String thumbnailPath=data.getStringExtra(EXTRA_THUMBNAIL_PATH);
+      int width=data.getIntExtra(EXTRA_OUTPUT_WIDTH,0);
+      int height=data.getIntExtra(EXTRA_OUTPUT_HEIGHT,0);
+      long duration=data.getLongExtra(EXTRA_OUTPUT_DURATION_MS,0);
       File output=new File(outputPath==null?"":outputPath);
       File thumbnail=new File(thumbnailPath==null?"":thumbnailPath);
       if(!output.isFile()||output.length()<=0)throw new IllegalStateException("Rendered FrameFlow video is missing");

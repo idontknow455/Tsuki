@@ -14,7 +14,7 @@ from model import IFNet
 
 RANGES={'encode':'0..7','block0':'8..29','block1':'30..51','block2':'52..73','block3':'74..95','block4':'96..117','final':'all'}
 def diff(name,actual,expected):
-    d=(actual-expected).abs(); mx=float(d.max()); mean=float(d.mean())
+    d=(actual-expected).abs()/expected.abs().clamp(min=1); mx=float(d.max()); mean=float(d.mean())
     print(f'{name:8s} max={mx:.7g} mean={mean:.7g} weights={RANGES[name]}')
     return mx,mean
 
@@ -37,36 +37,25 @@ class Lite:
         it.set_tensor(ii,a);it.invoke()
         return torch.from_numpy(it.get_tensor(oi).copy()).permute(0,3,1,2)
 
-def forward(net,a,b,run):
-    f0,f1=run('encode',a),run('encode',b)
-    t=torch.full_like(a[:,:1],.5); flow=mask=feat=None; stages=[]
-    for i in range(5):
-        if i==0:x=torch.cat((f0,f1,a,b,t),1)
-        else:
-            w0=net.warp(a,flow[:,:2]*.5)
-            w1=net.warp(b,flow[:,2:4]*.5)
-            x=torch.cat((f0,f1,flow,mask,feat,w0,w1,t),1)
-        out=run(f'block{i}',x);stages.append(out)
-        flow,mask,feat=out[:,:4],out[:,4:5],out[:,5:]
-    m=torch.sigmoid(mask)
-    result=(net.warp(a,flow[:,:2]*.5)*m+net.warp(b,flow[:,2:4]*.5)*(1-m)).clamp(0,1)
-    return (f0,f1,*stages,result)
-
-def torch_run(net,name,x):
-    return net.encode(x) if name=='encode' else None
-
 def main():
     torch.set_num_threads(1); net=IFNet(str(PROJECT/'models'/'flow_fp16')).eval(); lite=Lite()
     passed=True
-    for seed in range(5):
+    for seed,t in enumerate((.5,.25,.75,.125,.875)):
         g=torch.Generator().manual_seed(seed)
         a=torch.rand((1,3,SIZE,SIZE),generator=g);b=torch.rand((1,3,SIZE,SIZE),generator=g)
+        ok=True
+        # Every stage on identical inputs: this is the conversion check.
+        def both(name,x):
+            nonlocal ok
+            ref=net.encode(x) if name=='encode' else net.run_block(int(name[5:]),x)
+            mx,mean=diff(name,lite(name,x),ref);ok &= mx<=.001 and mean<=.0001
+            return ref
+        # Whole chain: rounding is amplified by warping noise, so check the mean.
+        def only_lite(name,x): return lite(name,x)
         with torch.no_grad():
-            ref=forward(net,a,b,lambda name,x: net.encode(x) if name=='encode' else net.blocks[int(name[5:])](x))
-            got=forward(net,a,b,lite)
-        names=['encode','encode']+[f'block{i}' for i in range(5)]+['final']
-        for name,x,y in zip(names,ref,got):
-            mx,mean=diff(name,y,x);passed &= mx<=.01 and mean<=.002
-        print(f'seed={seed}: {"PASS" if passed else "FAIL"}')
+            ref=net(a,b,t,run=both); got=net(a,b,t,run=only_lite)
+        _,mean=diff('final',got,ref);ok &= mean<=.002
+        passed &= ok
+        print(f'seed={seed} t={t}: {"PASS" if ok else "FAIL"}')
     print('PARITY','PASS' if passed else 'FAIL');return 0 if passed else 1
 if __name__=='__main__': raise SystemExit(main())

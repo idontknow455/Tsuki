@@ -50,6 +50,10 @@ public final class TFLiteNet implements Engine.Net, AutoCloseable {
     Method inputTensor = interpreterClass.getMethod("getInputTensor", int.class);
     Method outputTensor = interpreterClass.getMethod("getOutputTensor", int.class);
 
+    Class<?> tensorClass = Class.forName("org.tensorflow.lite.Tensor");
+    Method shapeMethod = tensorClass.getMethod("shape");
+    Method numBytesMethod = tensorClass.getMethod("numBytes");
+
     boolean allXnnpack = true;
     int maxInputBytes = 0, maxOutputBytes = 0;
     try {
@@ -72,10 +76,10 @@ public final class TFLiteNet implements Engine.Net, AutoCloseable {
         Object outTensor = outputTensor.invoke(interpreter, 0);
         int inC = i == 0 ? 3 : (i == 1 ? 15 : 28);
         int outC = i == 0 ? 4 : 13;
-        int[] inShape = (int[]) inTensor.getClass().getMethod("shape").invoke(inTensor);
-        int[] outShape = (int[]) outTensor.getClass().getMethod("shape").invoke(outTensor);
-        int inBytes = (int) inTensor.getClass().getMethod("numBytes").invoke(inTensor);
-        int outBytes = (int) outTensor.getClass().getMethod("numBytes").invoke(outTensor);
+        int[] inShape = (int[]) shapeMethod.invoke(inTensor);
+        int[] outShape = (int[]) shapeMethod.invoke(outTensor);
+        int inBytes = (int) numBytesMethod.invoke(inTensor);
+        int outBytes = (int) numBytesMethod.invoke(outTensor);
         checkShape(name + " input", inShape, size, inC);
         checkShape(name + " output", outShape, size, outC);
         if (inBytes != size * size * inC * 4 || outBytes != size * size * outC * 4) {

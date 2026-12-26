@@ -103,27 +103,40 @@ class IFNet(nn.Module):
         vgrid[:, 0] = 2.0 * vgrid[:, 0] / max(W - 1, 1) - 1.0
         vgrid[:, 1] = 2.0 * vgrid[:, 1] / max(H - 1, 1) - 1.0
         return F.grid_sample(img, vgrid.permute(0, 2, 3, 1), mode='bilinear', padding_mode='border', align_corners=True)
-    def forward(self, img0, img1, timestep=0.5):
+    # Coarse-to-fine scales, one per block (RIFE 4.25 layout).
+    SCALES = (16, 8, 4, 2, 1)
+
+    def run_block(self, i, x):
+        """Run block i at its own scale. For i > 0 the last 4 channels of x are the current flow."""
+        s, size = self.SCALES[i], x.shape[-2:]
+        if s != 1:
+            x = F.interpolate(x, scale_factor=1.0 / s, mode='bilinear', align_corners=False)
+            if i > 0:
+                x = torch.cat((x[:, :-4], x[:, -4:] / s), dim=1)
+        out = self.blocks[i](x)
+        if s != 1:
+            out = F.interpolate(out, size=size, mode='bilinear', align_corners=False)
+            out = torch.cat((out[:, :4] * s, out[:, 4:]), dim=1)
+        return out
+
+    def forward(self, img0, img1, timestep=0.5, run=None):
         if not (0.0 <= float(timestep) <= 1.0):
             raise ValueError('timestep must be in [0,1]')
-        f0, f1 = self.encode(img0), self.encode(img1)
-        N, _, H, W = img0.shape
-        t = torch.full((N, 1, H, W), float(timestep), device=img0.device, dtype=img0.dtype)
-        flow = mask = feat = None
-        for i, block in enumerate(self.blocks):
+        encode = self.encode if run is None else (lambda x: run('encode', x))
+        block = self.run_block if run is None else (lambda i, x: run(f'block{i}', x))
+        f0, f1 = encode(img0), encode(img1)
+        t = torch.full_like(img0[:, :1], float(timestep))
+        flow = mask = feat = w0 = w1 = None
+        for i in range(5):
             if i == 0:
-                x = torch.cat((f0, f1, img0, img1, t), dim=1)
+                x = torch.cat((img0, img1, f0, f1, t), dim=1)
             else:
-                w0 = self.warp(img0, flow[:, :2] * timestep)
-                w1 = self.warp(img1, flow[:, 2:4] * (1.0 - timestep))
-                x = torch.cat((f0, f1, flow, mask, feat, w0, w1, t), dim=1)
-            if x.shape[1] != (15 if i == 0 else 28) or x.shape[-2:] != (H, W):
-                raise RuntimeError(f'block {i} input contract violated: {tuple(x.shape)}')
-            out = block(x)
-            if out.shape[1] != 13 or out.shape[-2:] != (H, W):
-                raise RuntimeError(f'block {i} output contract violated: {tuple(out.shape)}')
-            flow, mask, feat = out[:, :4], out[:, 4:5], out[:, 5:]
+                x = torch.cat((w0, w1, self.warp(f0, flow[:, :2]), self.warp(f1, flow[:, 2:4]),
+                               t, mask, feat, flow), dim=1)
+            out = block(i, x)
+            # The network predicts a flow correction at every level; timestep is already baked in.
+            flow = out[:, :4] if flow is None else flow + out[:, :4]
+            mask, feat = out[:, 4:5], out[:, 5:]
+            w0, w1 = self.warp(img0, flow[:, :2]), self.warp(img1, flow[:, 2:4])
         m = torch.sigmoid(mask)
-        w0 = self.warp(img0, flow[:, :2] * timestep)
-        w1 = self.warp(img1, flow[:, 2:4] * (1.0 - timestep))
         return (w0 * m + w1 * (1.0 - m)).clamp(0, 1)

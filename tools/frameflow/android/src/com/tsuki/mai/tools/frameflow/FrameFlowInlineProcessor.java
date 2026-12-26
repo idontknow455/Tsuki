@@ -61,12 +61,12 @@ public final class FrameFlowInlineProcessor {
         return;
       }
       Intent result=new Intent();
-      result.putExtra(FrameFlowActivity.EXTRA_LAYER_ID,layerId);
-      result.putExtra(FrameFlowActivity.EXTRA_OUTPUT_PATH,output.getAbsolutePath());
-      result.putExtra(FrameFlowActivity.EXTRA_THUMBNAIL_PATH,thumbnailFile.getAbsolutePath());
-      result.putExtra(FrameFlowActivity.EXTRA_OUTPUT_WIDTH,video.width());
-      result.putExtra(FrameFlowActivity.EXTRA_OUTPUT_HEIGHT,video.height());
-      result.putExtra(FrameFlowActivity.EXTRA_OUTPUT_DURATION_MS,outDuration);
+      result.putExtra(FrameFlowLayerCommit.EXTRA_LAYER_ID,layerId);
+      result.putExtra(FrameFlowLayerCommit.EXTRA_OUTPUT_PATH,output.getAbsolutePath());
+      result.putExtra(FrameFlowLayerCommit.EXTRA_THUMBNAIL_PATH,thumbnailFile.getAbsolutePath());
+      result.putExtra(FrameFlowLayerCommit.EXTRA_OUTPUT_WIDTH,video.width());
+      result.putExtra(FrameFlowLayerCommit.EXTRA_OUTPUT_HEIGHT,video.height());
+      result.putExtra(FrameFlowLayerCommit.EXTRA_OUTPUT_DURATION_MS,outDuration);
       File finalOutput=output;
       File finalThumbnail=thumbnailFile;
       activity.runOnUiThread(()->{
@@ -99,15 +99,7 @@ public final class FrameFlowInlineProcessor {
     c.guard=value(values,"guard",0)>=0.5f;
     c.cutThreshold=clamp(value(values,"cutThreshold",38),0,100);
     c.cutAction=clampInt(value(values,"cutAction",0),0,2);
-    int cascade=clampInt(value(values,"cascade",0),0,3);
-    c.cascade=1<<cascade;
-    c.pyramid=clampInt(value(values,"pyramid",1),1,3);
-    c.halfResolution=value(values,"halfResolution",1)>=0.5f;
-    c.smoothing=clamp(value(values,"smoothing",0),0,100);
-    c.blur=clamp(value(values,"blur",0),0,100);
-    c.antiWarp=value(values,"antiWarp",0)>=0.5f;
-    c.shield=clamp(value(values,"shield",30),0,100);
-    c.fluidity=clamp(value(values,"fluidity",50),0,100);
+    c.halfResolution=value(values,"halfResolution",0)>=0.5f;
     c.integrateKeyframes=false;
     c.keyframes=null;
     return c;
@@ -115,7 +107,7 @@ public final class FrameFlowInlineProcessor {
 
   private static synchronized void ensureEngine(Activity activity)throws Exception {
     if(engine!=null&&net!=null)return;
-    int threads=Math.max(1,Math.min(2,Runtime.getRuntime().availableProcessors()-1));
+    int threads=Math.max(1,Math.min(4,Runtime.getRuntime().availableProcessors()-1));
     Throwable last=null;
     try {
       net=new LiteRtNet(activity.getAssets(),MODEL_SIZE,threads);

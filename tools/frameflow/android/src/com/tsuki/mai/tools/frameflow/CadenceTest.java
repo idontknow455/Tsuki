@@ -30,11 +30,12 @@ public final class CadenceTest {
     }
     Frames src=new Frames(new float[][]{zero,zero,zero,unique},w,h);
     Pipeline.Config c=new Pipeline.Config();
-    c.timeMode=2; c.manual=.5f; c.freeze=5; c.sensitivity=1f; c.search=4; c.fluidity=0; c.smoothing=0;
+    c.timeMode=2; c.manual=.5f; c.freeze=5; c.sensitivity=1f; c.search=4;
     Engine engine=new Engine((model,in,out)->{
       java.util.Arrays.fill(out,0f);
+      // Block 0 reports the timestep it was given as the flow toward image1.
       if(model>=0)for(int p=0;p<out.length/13;p++){
-        out[p*13]=1f; out[p*13+2]=1f; out[p*13+4]=-20f;
+        out[p*13+2]=model==0?in[p*15+14]:0f; out[p*13+4]=-20f;
       }
     },4);
     Pipeline pipeline=new Pipeline(engine,c);
@@ -45,8 +46,8 @@ public final class CadenceTest {
     check(info.duplicatesRemoved==2,"render scheduler must report both dropped duplicates");
     check(Math.abs(info.timestep-(1f/6f))<1e-6,"render scheduler must remap t across surviving frames");
     int pixel=(8*w+8)*3;
-    float expected=(8f+1f*(1f-1f/6f))/(w-1);
-    check(Math.abs(output[pixel]-expected)<2e-3f,"rendered output must warp with remapped timestep");
+    float expected=(8f+1f/6f)/(w-1);
+    check(Math.abs(output[pixel]-expected)<2e-3f,"network must receive the remapped timestep");
 
     Pipeline.Config holdConfig=new Pipeline.Config();
     holdConfig.timeMode=2; holdConfig.manual=.5f; holdConfig.freeze=5; holdConfig.sensitivity=1f; holdConfig.search=4;
@@ -57,30 +58,28 @@ public final class CadenceTest {
     check(holdPipeline.lastRenderInfo().action.equals("freeze-hold"),"all-frozen decision must be observable");
   }
 
-  private static void temporalFlowSurvivesExactSourceFrames() {
+  /** Footage "on twos" (A A B B C C): motion must advance steadily and never go backwards. */
+  private static void duplicatedDrawingsAdvanceSteadily() {
     int w=16,h=16;
-    Frames source=new Frames(new float[][]{solid(w,h,0f),solid(w,h,.5f),solid(w,h,1f)},w,h);
-    Pipeline.Config config=new Pipeline.Config();
-    config.timeMode=0; config.fluidity=100f; config.freeze=0;
-    Engine engine=new Engine((model,in,out)->{
-      java.util.Arrays.fill(out,0f);
-      if(model>=0)for(int p=0;p<out.length/13;p++) {
-        out[p*13]=2f; out[p*13+2]=2f; out[p*13+4]=-20f;
+    float[] a=solid(w,h,0),b=solid(w,h,.5f),d=solid(w,h,1);
+    Frames src=new Frames(new float[][]{a,a,b,b,d,d},w,h);
+    for(float speed:new float[]{100f,200f}) {
+      Pipeline.Config c=new Pipeline.Config(); c.timeMode=1; c.speed=speed; c.freeze=5;
+      Pipeline p=new Pipeline(new Engine((m,in,out)->java.util.Arrays.fill(out,0),4),c);
+      for(int frame=0;;frame++) {
+        double pos=p.sourcePosition(frame,.5);
+        if(pos>=4) break;
+        p.render(src,frame,.5);
+        Pipeline.RenderInfo i=p.lastRenderInfo();
+        double shown=i.sourceA+i.timestep*(i.sourceB-i.sourceA);
+        check(Math.abs(shown-pos)<1e-5,"on-twos timing at source position "+pos+" got "+shown);
+        check(i.sourceA%2==0 && i.sourceB%2==0,"only the first copy of each drawing is used");
       }
-    },4);
-    Pipeline pipeline=new Pipeline(engine,config);
-    pipeline.render(source,1,.5); // output position 0.5: interpolated frame establishes prev_flow
-    try {
-      java.lang.reflect.Field field=Pipeline.class.getDeclaredField("previousFlow");
-      field.setAccessible(true);
-      float[] before=(float[])field.get(pipeline);
-      check(before!=null && before.length==w*h*4,"flow history stored as four channels");
-      pipeline.render(source,2,.5); // output position 1.0: exact source frame
-      float[] after=(float[])field.get(pipeline);
-      check(after==before,"exact source frame must not clear temporal flow history");
-    } catch(ReflectiveOperationException e) {
-      throw new AssertionError(e);
     }
+    Pipeline.Config c=new Pipeline.Config(); c.timeMode=2; c.manual=3f; c.freeze=5;
+    Pipeline p=new Pipeline(new Engine((m,in,out)->java.util.Arrays.fill(out,0),4),c);
+    p.render(src,0,1);
+    check(p.lastRenderInfo().sourceA==2 && p.lastRenderInfo().sourceB==4,"seeking into a run finds its start");
   }
 
   private static void sensitivityChangesFreezeDecision() {
@@ -147,7 +146,7 @@ public final class CadenceTest {
   public static void main(String[] args) {
     cadenceRemovesConsecutiveDuplicatesAndRemapsTimestep();
     pipelineActuallyRemovesDeadFrames();
-    temporalFlowSurvivesExactSourceFrames();
+    duplicatedDrawingsAdvanceSteadily();
     sensitivityChangesFreezeDecision();
     particleRescueKeepsSmallMotion();
     sceneCutThresholdMatchesSpecification();

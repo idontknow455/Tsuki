@@ -11,10 +11,9 @@ public final class Pipeline {
 
   public static final class Config {
     // timeMode: 0 Auto, 1 Speed %, 2 Manual Source Frame.
-    public int timeMode=0, offset=0, freeze=0, search=0, cutAction=0, cascade=1, pyramid=1;
-    public float speed=100f, manual=0f, blur=0f, sensitivity=1f, cutThreshold=38f;
-    public float shield=30f, fluidity=50f, smoothing=0f;
-    public boolean particle=false, guard=false, antiWarp=false, integrateKeyframes=false, halfResolution=false;
+    public int timeMode=0, offset=0, freeze=0, search=0, cutAction=0;
+    public float speed=100f, manual=0f, sensitivity=1f, cutThreshold=38f;
+    public boolean particle=false, guard=false, integrateKeyframes=false, halfResolution=false;
     public float[] keyframes;
 
     public static Config preset(int preset) {
@@ -30,20 +29,15 @@ public final class Pipeline {
           c.timeMode=0; c.freeze=0; c.guard=true;
           break;
         case 3: // Anime Dedupe
-          c.timeMode=0; c.freeze=5; c.sensitivity=1f; c.search=0; c.particle=false; c.guard=false; c.fluidity=0;
+          c.timeMode=0; c.freeze=5; c.sensitivity=1f; c.search=0; c.particle=false; c.guard=false;
           break;
         case 4: // Anime Dedupe + Scene Cuts
-          c.timeMode=0; c.freeze=5; c.sensitivity=1f; c.search=0; c.particle=false; c.guard=true; c.fluidity=0;
+          c.timeMode=0; c.freeze=5; c.sensitivity=1f; c.search=0; c.particle=false; c.guard=true;
           break;
         default: throw new IllegalArgumentException("preset must be 0..4");
       }
       return c;
     }
-  }
-
-  private static final class Pair {
-    final float[] a,b; final float t;
-    Pair(float[] a,float[] b,float t){this.a=a;this.b=b;this.t=t;}
   }
 
   public static final class RenderInfo {
@@ -58,9 +52,11 @@ public final class Pipeline {
 
   private final Engine engine;
   private final Config c;
-  private float[] previousFlow;
-  private float[] gaussianScratch;
   private float[] previousOutput;
+  // Current run of duplicate frames [runStart, runEnd): runEnd is the next distinct frame.
+  private int runStart=-1,runEnd=-1;
+  private boolean runHeld;
+  private float[] runFirst,runNext;
   private int previousOutputIndex=Integer.MIN_VALUE;
   private RenderInfo lastInfo;
   private double[] keyframePrefix;
@@ -110,7 +106,7 @@ public final class Pipeline {
 
   public RenderInfo lastRenderInfo(){return lastInfo;}
   public boolean isManualMode(){return c.timeMode==2;}
-  public void resetTemporalState(){previousFlow=null;previousOutput=null;previousOutputIndex=Integer.MIN_VALUE;}
+  public void resetTemporalState(){previousOutput=null;previousOutputIndex=Integer.MIN_VALUE;runStart=runEnd=-1;runFirst=runNext=null;}
 
   /**
    * Returns null only for Cut Action=Skip Interpolation. Callers must omit that output
@@ -119,33 +115,33 @@ public final class Pipeline {
   public float[] render(Source source,int outputFrame,double fpsRatio) {
     if(source==null || source.count()<1) throw new IllegalArgumentException("empty video source");
     int n=source.count(),w=source.width(),h=source.height();
-    if(outputFrame!=previousOutputIndex+1) previousFlow=null;
     double pos=Math.max(0,Math.min(n-1,sourcePosition(outputFrame,fpsRatio)));
     int a=(int)Math.floor(pos), b=Math.min(n-1,a+1);
     float t=(float)(pos-a);
-    float[] A=source.frame(a);
+    int removed=0;
+    float[] A,B=null;
+    if(c.freeze!=0) {
+      // Time every output frame from the FIRST copy of a duplicated drawing, including
+      // positions that land exactly on a later copy. Otherwise motion jumps backwards.
+      findRun(source,a);
+      A=runFirst; a=runStart; removed=runEnd-runStart-1;
+      if(runHeld) {
+        previousOutput=A; previousOutputIndex=outputFrame;
+        lastInfo=new RenderInfo(a,a,removed,0f,"freeze-hold",false,false);
+        return A;
+      }
+      b=runEnd; B=runNext;
+      t=(float)((pos-a)/(b-a));
+    } else A=source.frame(a);
     if(b==a || t<=1e-7f) {
       previousOutput=A;
       previousOutputIndex=outputFrame;
-      lastInfo=new RenderInfo(a,a,0,0f,"source",false,false);
+      lastInfo=new RenderInfo(a,a,removed,0f,"source",false,false);
       return previousOutput;
     }
-    int removed=0;
-    float[] resolvedB=null;
-    if(c.freeze!=0) {
-      Cadence.Decision d=Cadence.resolve(source,A,a,b,pos,c.search,c.sensitivity,c.freeze,c.particle,w,h);
-      if(d.allCandidatesFrozen) {
-        previousOutput=A;
-        previousOutputIndex=outputFrame;
-        lastInfo=new RenderInfo(a,a,d.removedDuplicates,0f,"freeze-hold",false,false);
-        return previousOutput;
-      }
-      b=d.frameB; t=d.timestep; removed=d.removedDuplicates; resolvedB=d.frameBData;
-    }
-    float[] B=resolvedB!=null?resolvedB:source.frame(b);
+    if(B==null) B=source.frame(b);
     boolean cut=c.guard && Cadence.isSceneCut(A,B,w,h,c.cutThreshold);
     if(cut) {
-      previousFlow=null;
       if(c.cutAction==1) {
         float[] held=previousOutput==null?A:previousOutput;
         previousOutput=held; previousOutputIndex=outputFrame;
@@ -168,39 +164,49 @@ public final class Pipeline {
       lastInfo=new RenderInfo(a,b,removed,t,"snap-clean",true,false);
       return previousOutput;
     }
-    if(t<=1e-7f) {
-      previousOutput=A; previousOutputIndex=outputFrame;
-      lastInfo=new RenderInfo(a,b,removed,t,"source",false,false);
-      return previousOutput;
-    }
-
-    Pair pair=cascadePair(A,B,t,c.cascade,w,h,c.halfResolution);
-    if(pair.t<=1e-7f) {
-      previousOutput=pair.a; previousOutputIndex=outputFrame;
-      lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
-      return previousOutput;
-    }
-    if(pair.t>=1f-1e-7f) {
-      previousOutput=pair.b; previousOutputIndex=outputFrame;
-      lastInfo=new RenderInfo(a,b,removed,t,"cascade-source",false,false);
-      return previousOutput;
-    }
-    float[] flow=flowAtScale(pair.a,pair.b,w,h,pair.t,c.halfResolution);
-    if(c.antiWarp) {
-      float[] reverse=flowAtScale(pair.b,pair.a,w,h,1f-pair.t,c.halfResolution);
-      float[] reverseOutput=engine.compositeFullres(pair.b,pair.a,w,h,reverse,1f-pair.t);
-      float[] forwardOutput=filteredComposite(pair.a,pair.b,w,h,flow,pair.t);
-      float[] result=blend(forwardOutput,reverseOutput,clamp(c.shield,0,100)/100f);
-      if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur);
-      previousOutput=result; previousOutputIndex=outputFrame;
-      lastInfo=new RenderInfo(a,b,removed,t,"ifnet+anti-warp",false,false);
-      return result;
-    }
-    float[] result=filteredComposite(pair.a,pair.b,w,h,flow,pair.t);
-    if(c.blur>0) result=rsmb(result,w,h,flow,pair.t,c.blur);
+    float[] result=engine.compositeFullres(A,B,w,h,flowAtScale(A,B,w,h,t,c.halfResolution));
     previousOutput=result; previousOutputIndex=outputFrame;
     lastInfo=new RenderInfo(a,b,removed,t,"ifnet",false,false);
     return result;
+  }
+
+  private boolean duplicate(float[] x,float[] y,int w,int h) {
+    return Cadence.isFrozen(x,y,w,h,c.sensitivity,c.freeze==4,c.particle);
+  }
+
+  /** Finds the duplicate run containing source frame a, reading forward whenever possible. */
+  private void findRun(Source source,int a) {
+    if(runStart>=0 && a>=runStart && a<runEnd) return;
+    int n=source.count(),w=source.width(),h=source.height();
+    int range=c.search==0?4:Math.max(1,Math.min(16,c.search));
+    int start; float[] first;
+    if(runStart>=0 && a>=runEnd && runEnd<n) {
+      start=runEnd; first=runNext!=null?runNext:source.frame(start);
+    } else {
+      start=a; first=source.frame(a);
+      while(start>0 && a-start<range) {
+        float[] before=source.frame(start-1);
+        if(!duplicate(before,first,w,h)) break;
+        first=before; start--;
+      }
+    }
+    while(true) {
+      float[] previous=first,next=null;
+      int end=start+1; boolean frozen=false;
+      while(end<n) {
+        next=source.frame(end);
+        frozen=duplicate(previous,next,w,h);
+        if(!frozen || end-start>range) break;
+        previous=next; end++;
+      }
+      if(end>a) {
+        runStart=start; runEnd=end; runFirst=first;
+        runNext=end<n?next:null;
+        runHeld=end>=n || frozen;
+        return;
+      }
+      start=end; first=next;
+    }
   }
 
   /** Half-resolution mode runs the same fixed 512 models on a 2x downscaled image. */
@@ -218,81 +224,6 @@ public final class Pipeline {
       fullFlow[i+1]*=scaleY; fullFlow[i+3]*=scaleY;
     }
     return fullFlow;
-  }
-
-  private float[] interpolateAtScale(float[] a,float[] b,int w,int h,float t,boolean halfResolution) {
-    return engine.compositeFullres(a,b,w,h,flowAtScale(a,b,w,h,t,halfResolution),t);
-  }
-
-  private Pair cascadePair(float[] a,float[] b,float t,int level,int w,int h,boolean halfResolution) {
-    int segments=level==2||level==4||level==8?level:1;
-    float[] left=a,right=b; float local=t; int remaining=segments;
-    while(remaining>1) {
-      float[] mid=interpolateAtScale(left,right,w,h,.5f,halfResolution);
-      remaining/=2;
-      if(local<.5f) { right=mid; local*=2f; }
-      else { left=mid; local=(local-.5f)*2f; }
-    }
-    return new Pair(left,right,clamp(local,0f,1f));
-  }
-
-  private float[] filteredComposite(float[] a,float[] b,int w,int h,float[] flow,float t) {
-    int quality=Math.max(1,Math.min(3,c.pyramid));
-    for(int i=0;i<quality;i++) gaussianBlend(flow,w,h,.5f);
-    gaussianBlend(flow,w,h,clamp(c.smoothing,0,100)/100f);
-    float alpha=1f-clamp(c.fluidity,0,100)/100f*.9f;
-    int temporalLength=w*h*4;
-    if(previousFlow!=null && previousFlow.length==temporalLength) {
-      for(int p=0;p<w*h;p++) for(int k=0;k<4;k++) {
-        int fi=p*5+k,pi=p*4+k;
-        flow[fi]=alpha*flow[fi]+(1f-alpha)*previousFlow[pi];
-      }
-    }
-    if(previousFlow==null || previousFlow.length!=temporalLength) previousFlow=new float[temporalLength];
-    for(int p=0;p<w*h;p++) for(int k=0;k<4;k++) previousFlow[p*4+k]=flow[p*5+k];
-    return engine.compositeFullres(a,b,w,h,flow,t);
-  }
-
-  private void gaussianBlend(float[] flow,int width,int height,float weight) {
-    if(weight<=0) return;
-    int pixels=width*height;
-    if(gaussianScratch==null || gaussianScratch.length!=pixels) gaussianScratch=new float[pixels];
-    // Process four flow planes one at a time; the mask logit is never smoothed.
-    for(int k=0;k<4;k++) {
-      for(int p=0;p<pixels;p++) gaussianScratch[p]=flow[p*5+k];
-      for(int y=0;y<height;y++) for(int x=0;x<width;x++) {
-        float sum=0;
-        for(int dy=-1;dy<=1;dy++) for(int dx=-1;dx<=1;dx++) {
-          int xx=Math.max(0,Math.min(width-1,x+dx)), yy=Math.max(0,Math.min(height-1,y+dy));
-          float kernel=(2-Math.abs(dx))*(2-Math.abs(dy))/16f;
-          sum+=gaussianScratch[yy*width+xx]*kernel;
-        }
-        int i=(y*width+x)*5+k;
-        flow[i]+=(sum-flow[i])*weight;
-      }
-    }
-  }
-
-  /** RSMB is a documented flow-based approximation; the compiled shader is unavailable. */
-  private static float[] rsmb(float[] image,int w,int h,float[] f,float t,float amount) {
-    float strength=clamp(amount,0,100)/100f;
-    int samples=Math.max(3,Math.min(9,3+Math.round(strength*6)));
-    float[] out=new float[image.length];
-    for(int y=0;y<h;y++) for(int x=0;x<w;x++) {
-      int p=y*w+x; float sum0=0,sum1=0,sum2=0;
-      for(int i=0;i<samples;i++) {
-        float d=((float)i/(samples-1)-.5f)*strength;
-        float sx=x+f[p*5]*d, sy=y+f[p*5+1]*d;
-        sum0+=Engine.sample(image,w,h,3,0,sx,sy);
-        sum1+=Engine.sample(image,w,h,3,1,sx,sy);
-        sum2+=Engine.sample(image,w,h,3,2,sx,sy);
-      }
-      float mix=strength*.5f;
-      out[p*3]=clamp(image[p*3]*(1-mix)+(sum0/samples)*mix,0,1);
-      out[p*3+1]=clamp(image[p*3+1]*(1-mix)+(sum1/samples)*mix,0,1);
-      out[p*3+2]=clamp(image[p*3+2]*(1-mix)+(sum2/samples)*mix,0,1);
-    }
-    return out;
   }
 
   private static float[] blend(float[] a,float[] b,float t) {

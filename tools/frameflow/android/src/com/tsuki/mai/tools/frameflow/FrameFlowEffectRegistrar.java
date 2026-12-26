@@ -39,14 +39,21 @@ public final class FrameFlowEffectRegistrar {
       }
 
       Object temporal=enumValue("rNQUL1DZ","TEMPORAL");
+      // Borrow only scalar metadata, from the plainest effect in the catalogue. The first
+      // "Simulasi" entry is the particle system, whose presets and colours leaked into the panel.
       Object base=null;
+      int fewest=Integer.MAX_VALUE;
       for(Object item:all) {
-        if(specClass.isInstance(item) && "Simulasi".equals(field(item,"ezDzCv6"))) {
-          base=item;
-          break;
+        if(!specClass.isInstance(item))continue;
+        int extras=0;
+        for(Field f:specClass.getDeclaredFields()) {
+          if(java.lang.reflect.Modifier.isStatic(f.getModifiers()))continue;
+          f.setAccessible(true);
+          Object v=f.get(item);
+          if(v instanceof java.util.Collection)extras+=((java.util.Collection<?>)v).size();
         }
+        if(extras<fewest){fewest=extras;base=item;}
       }
-      if(base==null && !all.isEmpty())base=all.get(0);
       if(!specClass.isInstance(base))throw new IllegalStateException("No native effect metadata template exists");
 
       List<Object> params=new ArrayList<>();
@@ -61,16 +68,9 @@ public final class FrameFlowEffectRegistrar {
       addBool(params,values,"particle","Particle 1s Rescue",0,"Cadence and Scene Cuts");
       addBool(params,values,"guard","Auto Scene-Cut Guard",0,"Cadence and Scene Cuts");
       add(params,values,"cutThreshold","Scene-Cut Threshold",38,0,100,1,0,"Cadence and Scene Cuts");
-      add(params,values,"cutAction","Cut Action (0 Interpolate, 1 Hold, 2 Skip)",0,0,2,1,0,"Cadence and Scene Cuts");
+      add(params,values,"cutAction","Cut Action (0 Snap, 1 Hold, 2 Fade)",0,0,2,1,0,"Cadence and Scene Cuts");
 
-      add(params,values,"cascade","Interpolation Cascade (0–3)",0,0,3,1,0,"Flow Quality");
-      add(params,values,"pyramid","Flow Refinement Passes",1,1,3,1,0,"Flow Quality");
-      addBool(params,values,"halfResolution","Half-Resolution Flow",1,"Flow Quality");
-      add(params,values,"smoothing","Flow Smoothing",0,0,100,1,0,"Flow Quality");
-      add(params,values,"blur","Motion Blur",0,0,100,1,0,"Flow Quality");
-      addBool(params,values,"antiWarp","Anti-Warp Protection",0,"Flow Quality");
-      add(params,values,"shield","Anti-Warp Shield",30,0,100,1,0,"Flow Quality");
-      add(params,values,"fluidity","Fluidity",50,0,100,1,0,"Flow Quality");
+      addBool(params,values,"halfResolution","Fast Mode (half-resolution flow)",0,"Flow Quality");
 
       Constructor<?> constructor=null;
       for(Constructor<?> c:specClass.getDeclaredConstructors()) {
@@ -93,11 +93,12 @@ public final class FrameFlowEffectRegistrar {
         params,noShaders,values,values,
         field(base,"pCMOplmOO"),field(base,"ADIKda"),field(base,"AAWjF6fH"),
         field(base,"QVd7WzeM"),
-        field(base,"ETXmI"),field(base,"yzolvGg"),field(base,"LyrUgTu"),
-        field(base,"wZgCypW"),field(base,"K9OlLG"),field(base,"VqSO4Lt"),
-        temporal,field(base,"rj2oTU"),field(base,"rGxYDgGQl"),
+        // No presets, colour pickers or layer pickers belong to FrameFlow.
+        Collections.emptyList(),Collections.emptyList(),Collections.emptyList(),
+        field(base,"wZgCypW"),Collections.emptyList(),field(base,"VqSO4Lt"),
+        temporal,Collections.emptyList(),field(base,"rGxYDgGQl"),
         field(base,"O6GpiiET"),field(base,"v1apS"),field(base,"LjzdkTaiR"),
-        field(base,"kYyJL6z"),field(base,"u7AVZt5"),field(base,"nccOKIk2y"),
+        field(base,"kYyJL6z"),field(base,"u7AVZt5"),Collections.emptySet(),
         field(base,"efpUr")
       };
       Object spec=constructor.newInstance(args);

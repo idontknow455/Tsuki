@@ -22,7 +22,7 @@ public final class LiteRtNet implements Engine.Net, AutoCloseable {
   private static final String PKG="com.google.ai.edge.litert.";
   private static final int MODEL_SIZE=512;
   private final Object[] models=new Object[6];
-  private Object input3,input15,input28,output4,output13;
+  private final Object[] inputs=new Object[6],outputs=new Object[6];
   private Method tensorWriteFloat,tensorReadFloat,tensorDestroy,modelRun,modelDestroy;
   private final String backendName;
   private final int size;
@@ -50,6 +50,7 @@ public final class LiteRtNet implements Engine.Net, AutoCloseable {
         break;
       } catch(Throwable failure) {
         last=unwrap(failure);
+        android.util.Log.w("FrameFlow",candidate+" unavailable",last);
         cleanup();
       }
     }
@@ -92,36 +93,26 @@ public final class LiteRtNet implements Engine.Net, AutoCloseable {
 
     Class<?> modelClass=Class.forName(PKG+"CompiledModel");
     Object companion=modelClass.getField("Companion").get(null);
-    Method create=companion.getClass().getMethod("create",AssetManager.class,String.class,optionsClass,
-        Class.forName(PKG+"Environment"));
+    Method create=companion.getClass().getMethod("create",AssetManager.class,String.class,optionsClass);
 
     for(int i=0;i<6;i++) {
       String asset=i==0?"frameflow/encode.tflite":"frameflow/block"+(i-1)+".tflite";
-      models[i]=create.invoke(companion,assets,asset,options,null);
+      models[i]=create.invoke(companion,assets,asset,options);
     }
 
-    Class<?> typeClass=Class.forName(PKG+"TensorBufferType");
-    Object hostMemory=typeClass.getField("HostMemory").get(null);
-    int hostType=((Number)typeClass.getMethod("getValue").invoke(hostMemory)).intValue();
     Method createInputs=modelClass.getMethod("createInputBuffers",int.class);
     Method createOutputs=modelClass.getMethod("createOutputBuffers",int.class);
 
-    input3=oneBuffer(createInputs.invoke(models[0],hostType),"encoder input");
-    input15=oneBuffer(createInputs.invoke(models[1],hostType),"block0 input");
-    input28=oneBuffer(createInputs.invoke(models[2],hostType),"later block input");
-    output4=oneBuffer(createOutputs.invoke(models[0],hostType),"encoder output");
-    output13=oneBuffer(createOutputs.invoke(models[1],hostType),"IFNet block output");
-
     int pixels=size*size;
     for(int i=0;i<6;i++) {
+      // Buffer requirements can differ per compiled model on GPU/NPU, so never share them.
+      inputs[i]=oneBuffer(createInputs.invoke(models[i],0),"model input");
+      outputs[i]=oneBuffer(createOutputs.invoke(models[i],0),"model output");
       int inChannels=i==0?3:(i==1?15:28);
       int outChannels=i==0?4:13;
-      Object inBuffer=i==0?input3:(i==1?input15:input28);
-      Object outBuffer=i==0?output4:output13;
-      float[] probe=new float[pixels*inChannels];
-      tensorWriteFloat.invoke(inBuffer,(Object)probe);
-      modelRun.invoke(models[i],Collections.singletonList(inBuffer),Collections.singletonList(outBuffer));
-      float[] result=(float[])tensorReadFloat.invoke(outBuffer);
+      tensorWriteFloat.invoke(inputs[i],(Object)new float[pixels*inChannels]);
+      modelRun.invoke(models[i],Collections.singletonList(inputs[i]),Collections.singletonList(outputs[i]));
+      float[] result=(float[])tensorReadFloat.invoke(outputs[i]);
       if(result==null||result.length!=pixels*outChannels)
         throw new IllegalStateException("LiteRT model "+i+" returned an incorrect output length");
       for(float value:result)if(Float.isNaN(value)||Float.isInfinite(value))
@@ -147,8 +138,8 @@ public final class LiteRtNet implements Engine.Net, AutoCloseable {
     int pixels=size*size;
     if(in==null||in.length!=pixels*inChannels||out==null||out.length!=pixels*outChannels)
       throw new IllegalArgumentException("LiteRT model "+model+" I/O size mismatch");
-    Object input=slot==0?input3:(slot==1?input15:input28);
-    Object output=slot==0?output4:output13;
+    Object input=inputs[slot];
+    Object output=outputs[slot];
     try {
       tensorWriteFloat.invoke(input,(Object)in);
       modelRun.invoke(models[slot],Collections.singletonList(input),Collections.singletonList(output));
@@ -164,11 +155,10 @@ public final class LiteRtNet implements Engine.Net, AutoCloseable {
   @Override public synchronized void close(){cleanup();}
 
   private void cleanup() {
-    destroyBuffer(input3); input3=null;
-    destroyBuffer(input15); input15=null;
-    destroyBuffer(input28); input28=null;
-    destroyBuffer(output4); output4=null;
-    destroyBuffer(output13); output13=null;
+    for(int i=0;i<models.length;i++) {
+      destroyBuffer(inputs[i]); inputs[i]=null;
+      destroyBuffer(outputs[i]); outputs[i]=null;
+    }
     for(int i=0;i<models.length;i++) {
       destroyModel(models[i]); models[i]=null;
     }

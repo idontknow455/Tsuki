@@ -66,80 +66,32 @@ Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeMaxBlockMad(JNIEnv* env,
 
 extern "C" JNIEXPORT void JNICALL
 Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeWarpImage(JNIEnv* env,jclass,
-  jfloatArray dstA,jint dstOffset,jfloatArray imageA,jfloatArray flowA,jint flowOffset,
-  jfloat multiplier,jint w,jint h){
-  if(!dstA||!imageA||!flowA||w<=0||h<=0||dstOffset<0||dstOffset+3>28||flowOffset<0||flowOffset>2){
+  jfloatArray dstA,jfloatArray imageA,jint c,jfloatArray flowA,jint flowOffset,jint w,jint h){
+  if(!dstA||!imageA||!flowA||w<=0||h<=0||c<=0||flowOffset<0||flowOffset>2){
     env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"),"invalid warp arguments");return;
   }
   const jsize n=w*h;
-  if(env->GetArrayLength(dstA)<n*28||env->GetArrayLength(imageA)!=n*3||env->GetArrayLength(flowA)!=n*5){
+  if(env->GetArrayLength(dstA)!=n*c||env->GetArrayLength(imageA)!=n*c||env->GetArrayLength(flowA)!=n*5){
     env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"),"warp array shape mismatch");return;
   }
   jfloat* dst=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(dstA,nullptr));
   jfloat* image=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(imageA,nullptr));
   jfloat* flow=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(flowA,nullptr));
-  if(!dst||!image||!flow){
-    if(dst)env->ReleasePrimitiveArrayCritical(dstA,dst,0);
-    if(image)env->ReleasePrimitiveArrayCritical(imageA,image,JNI_ABORT);
-    if(flow)env->ReleasePrimitiveArrayCritical(flowA,flow,JNI_ABORT);
-    return;
-  }
-  for(int y=0;y<h;y++)for(int x=0;x<w;x++){
-    int p=y*w+x; float sx=x+flow[p*5+flowOffset]*multiplier;
-    float sy=y+flow[p*5+flowOffset+1]*multiplier;
-    for(int k=0;k<3;k++)dst[p*28+dstOffset+k]=sample(image,w,h,3,k,sx,sy);
-  }
-  env->ReleasePrimitiveArrayCritical(dstA,dst,0);
-  env->ReleasePrimitiveArrayCritical(imageA,image,JNI_ABORT);
-  env->ReleasePrimitiveArrayCritical(flowA,flow,JNI_ABORT);
-}
-
-extern "C" JNIEXPORT void JNICALL
-Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeComposite(JNIEnv* env,jclass,
-  jfloatArray outA,jfloatArray aA,jfloatArray bA,jint w,jint h,jfloatArray flowA,jint s,jfloat t){
-  if(!outA||!aA||!bA||!flowA||w<=0||h<=0||s<=0||!(t>=0.0f&&t<=1.0f)){
-    env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"),"invalid composite arguments");return;
-  }
-  if(env->GetArrayLength(outA)!=w*h*3||env->GetArrayLength(aA)!=w*h*3||
-     env->GetArrayLength(bA)!=w*h*3||env->GetArrayLength(flowA)!=s*s*5){
-    env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"),"composite array shape mismatch");return;
-  }
-  jfloat* out=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(outA,nullptr));
-  jfloat* a=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(aA,nullptr));
-  jfloat* b=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(bA,nullptr));
-  jfloat* f=static_cast<jfloat*>(env->GetPrimitiveArrayCritical(flowA,nullptr));
-  if(!out||!a||!b||!f){
-    if(out)env->ReleasePrimitiveArrayCritical(outA,out,0);
-    if(a)env->ReleasePrimitiveArrayCritical(aA,a,JNI_ABORT);
-    if(b)env->ReleasePrimitiveArrayCritical(bA,b,JNI_ABORT);
-    if(f)env->ReleasePrimitiveArrayCritical(flowA,f,JNI_ABORT);
-    return;
-  }
-  float sx=float(w)/s,sy=float(h)/s;
-  for(int y=0;y<h;y++)for(int x=0;x<w;x++){
-    int p=y*w+x;
-    float gx=(x+0.5f)*s/w-0.5f,gy=(y+0.5f)*s/h-0.5f;
-    float fx0=sample(f,s,s,5,0,gx,gy),fy0=sample(f,s,s,5,1,gx,gy);
-    float fx1=sample(f,s,s,5,2,gx,gy),fy1=sample(f,s,s,5,3,gx,gy);
-    float logit=sample(f,s,s,5,4,gx,gy);
-    float mask=1.0f/(1.0f+std::exp(-clampf(logit,-80.0f,80.0f)));
-    float ax=x+fx0*t*sx,ay=y+fy0*t*sy;
-    float bx=x+fx1*(1.0f-t)*sx,by=y+fy1*(1.0f-t)*sy;
-    for(int k=0;k<3;k++){
-      float av=sample(a,w,h,3,k,ax,ay),bv=sample(b,w,h,3,k,bx,by);
-      out[p*3+k]=clampf(av*mask+bv*(1.0f-mask),0.0f,1.0f);
+  if(dst&&image&&flow){
+    for(int y=0;y<h;y++)for(int x=0;x<w;x++){
+      int p=y*w+x; float sx=x+flow[p*5+flowOffset], sy=y+flow[p*5+flowOffset+1];
+      for(int k=0;k<c;k++)dst[p*c+k]=sample(image,w,h,c,k,sx,sy);
     }
   }
-  env->ReleasePrimitiveArrayCritical(outA,out,0);
-  env->ReleasePrimitiveArrayCritical(aA,a,JNI_ABORT);
-  env->ReleasePrimitiveArrayCritical(bA,b,JNI_ABORT);
-  env->ReleasePrimitiveArrayCritical(flowA,f,JNI_ABORT);
+  if(flow)env->ReleasePrimitiveArrayCritical(flowA,flow,JNI_ABORT);
+  if(image)env->ReleasePrimitiveArrayCritical(imageA,image,JNI_ABORT);
+  if(dst)env->ReleasePrimitiveArrayCritical(dstA,dst,0);
 }
 
 extern "C" JNIEXPORT void JNICALL
 Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeCompositeFullres(JNIEnv* env,jclass,
-  jfloatArray outA,jfloatArray aA,jfloatArray bA,jint w,jint h,jfloatArray flowA,jfloat t){
-  if(!outA||!aA||!bA||!flowA||w<=0||h<=0||!(t>=0.0f&&t<=1.0f)){
+  jfloatArray outA,jfloatArray aA,jfloatArray bA,jint w,jint h,jfloatArray flowA){
+  if(!outA||!aA||!bA||!flowA||w<=0||h<=0){
     env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"),"invalid full-resolution composite arguments");return;
   }
   const jsize pixels=w*h;
@@ -161,8 +113,8 @@ Java_com_tsuki_mai_tools_frameflow_NativeFrameOps_nativeCompositeFullres(JNIEnv*
   for(int p=0;p<pixels;p++){
     int x=p%w,y=p/w,fi=p*5;
     float mask=1.0f/(1.0f+std::exp(-clampf(f[fi+4],-80.0f,80.0f)));
-    float ax=x+f[fi]*t, ay=y+f[fi+1]*t;
-    float bx=x+f[fi+2]*(1.0f-t), by=y+f[fi+3]*(1.0f-t);
+    float ax=x+f[fi], ay=y+f[fi+1];
+    float bx=x+f[fi+2], by=y+f[fi+3];
     for(int k=0;k<3;k++){
       float av=sample(a,w,h,3,k,ax,ay),bv=sample(b,w,h,3,k,bx,by);
       out[p*3+k]=clampf(av*mask+bv*(1.0f-mask),0.0f,1.0f);

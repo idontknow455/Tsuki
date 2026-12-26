@@ -8,14 +8,14 @@ selected layer's media while the FrameFlow effect row remains attached, so
 the same native controls can be adjusted and rendered again. All edits are on
 `frameflow-integration`, not `main`.
 
-## IFNet contract
+## IFNet contract (RIFE 4.25 layout)
 
 - Encoder: 3-channel RGB to 4-channel full-resolution feature map.
-- Block 0 input: `[f0,f1,img0,img1,t]` (15 channels).
-- Blocks 1–4 input: `[f0,f1,flow(4),mask(1),feat(8),warped0(3),warped1(3),t]` (28 channels).
-- All five blocks receive full-resolution input and return full-resolution 13-channel output.
-- Block outputs replace prior flow/mask/feature state; they are not pyramid residuals.
-- Flow is in pixels and is multiplied by `t` / `1-t` only when warping.
+- Block 0 input: `[img0,img1,f0,f1,t]` (15 channels).
+- Blocks 1-4 input: `[warped0(3),warped1(3),wf0(4),wf1(4),t,mask(1),feat(8),flow(4)]` (28 channels).
+- Blocks run at scales 16, 8, 4, 2, 1. The resize is inside each TFLite model, so tensors stay 512x512.
+- Block 0 predicts the flow; blocks 1-4 add corrections to it.
+- t is a network input. The flow is never multiplied by t again.
 
 ## Model storage and runtimes
 
@@ -27,7 +27,7 @@ building the APK. The packed source blob is not copied into the APK.
 Runtime selection probes LiteRT GPU, NPU, then CPU. If the bundled LiteRT runtime
 cannot load and run all six models, the app falls back to TFLite CPU/XNNPACK.
 Both use the same 512px models. Full-resolution mode uses overlapping 512px
-source tiles with feathered flow blending; half-resolution mode downsamples the
+source tiles with feathered flow blending; fast mode downsamples the
 source by 2x and scales the flow vectors back to source-pixel units.
 
 ## Cadence / dead-frame removal
@@ -48,22 +48,19 @@ output sample while retaining the output timeline.
 
 ## Pipeline / editor
 
-The editor exposes Auto, Speed %, Manual Source Frame, start offset, integrated
-speed keyframes, cadence v4/v5, particle rescue, scene-cut guard/actions,
-2x/4x/8x cascade, half-resolution fallback, anti-warp shield, flow smoothing,
-motion fluidity, and flow-based motion blur. Manual source-frame mode is
-preview-only; export requires Auto or Speed %.
+The panel exposes Auto, Speed %, start offset, cadence v4/v5, detection
+sensitivity, search range, particle rescue, scene-cut guard/threshold/action and
+fast (half-resolution flow) mode. The network's flow is used as predicted, with
+no smoothing or blending with earlier frames.
 
 Video frames are indexed by extractor presentation timestamps and decoded
 sequentially with MediaCodec to YUV420. The exporter writes H.264 MP4 and passes
 through AAC audio with timestamps mapped to the selected source schedule.
-Motion blur is a flow-based approximation, not the unavailable original RSMB
-shader.
 
 ## Validation
 
-The JVM CI checks the IFNet tensor contract, cadence/dead-frame decisions,
+The JVM CI checks the IFNet tensor contract, cadence/dead-frame decisions, interpolation of known motion,
 rendered output remapping, scene-cut actions, time modes, presets, keyframes,
-and tile coverage. The Android build compiles the Activity, MediaCodec reader,
+and tile coverage. The Android build compiles the MediaCodec reader,
 LiteRT/TFLite adapters, and JNI kernels, then injects the DEX and signs a preview
 APK. Hardware delegate selection and export quality still require device tests.

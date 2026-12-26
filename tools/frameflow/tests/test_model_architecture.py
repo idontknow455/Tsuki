@@ -35,6 +35,20 @@ def test_full_resolution_reference_forward_and_authoritative_channel_order():
     for h in hooks: h.remove()
     assert out.shape == a.shape
     assert [x[1] for x in observed] == [15, 28, 28, 28, 28]
-    assert [x[-2:] for x in observed] == [(64, 64)] * 5
+    assert [x[-2:] for x in observed] == [(4, 4), (8, 8), (16, 16), (32, 32), (64, 64)]
     assert torch.isfinite(out).all()
     assert float(out.min()) >= 0 and float(out.max()) <= 1
+
+def test_interpolates_known_motion():
+    """Guards the wiring itself: parity alone cannot tell a wrong graph from a right one."""
+    torch.set_num_threads(1)
+    net = IFNet(str(ROOT / "models" / "flow_fp16")).eval()
+    g = torch.Generator().manual_seed(0)
+    big = torch.nn.functional.avg_pool2d(torch.rand(1, 3, 300, 300, generator=g), 7, 1, 3)
+    big = (big - big.min()) / (big.max() - big.min())
+    crop = lambda dx, dy: big[:, :, 20 + dy:276 + dy, 20 + dx:276 + dx]
+    a, b, middle = crop(0, 0), crop(-16, -8), crop(-8, -4)
+    with torch.no_grad():
+        out = net(a, b, 0.5)
+    mse = ((out - middle)[:, :, 32:-32, 32:-32] ** 2).mean()
+    assert float(-10 * torch.log10(mse)) > 30
