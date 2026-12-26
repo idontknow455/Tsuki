@@ -51,24 +51,24 @@ public final class FrameFlowEffectRegistrar {
 
       List<Object> params=new ArrayList<>();
       Map<String,Object> values=new LinkedHashMap<>();
-      add(params,values,"timeMode","Time Control Mode",0,0,1,1,0,"Time Control");
+      addBool(params,values,"autoMode","Auto Speed Mode",1,"Time Control");
       add(params,values,"speed","Speed (%)",100,10,800,1,0,"Time Control");
       add(params,values,"offset","Start Frame Offset",0,0,300,1,0,"Time Control");
 
-      add(params,values,"freeze","Freeze-Frame Detection",0,0,2,1,0,"Cadence and Scene Cuts");
+      add(params,values,"freeze","Freeze Mode (0 Off, 1 v5, 2 v4)",0,0,2,1,0,"Cadence and Scene Cuts");
       add(params,values,"sensitivity","Detection Sensitivity",1,0,1,100,2,"Cadence and Scene Cuts");
       add(params,values,"search","Search Range (0 = Auto)",0,0,16,1,0,"Cadence and Scene Cuts");
-      add(params,values,"particle","Particle 1s Rescue",0,0,1,1,0,"Cadence and Scene Cuts");
-      add(params,values,"guard","Auto Scene-Cut Guard",0,0,1,1,0,"Cadence and Scene Cuts");
+      addBool(params,values,"particle","Particle 1s Rescue",0,"Cadence and Scene Cuts");
+      addBool(params,values,"guard","Auto Scene-Cut Guard",0,"Cadence and Scene Cuts");
       add(params,values,"cutThreshold","Scene-Cut Threshold",38,0,100,1,0,"Cadence and Scene Cuts");
-      add(params,values,"cutAction","Scene-Cut Action",0,0,2,1,0,"Cadence and Scene Cuts");
+      add(params,values,"cutAction","Cut Action (0 Interpolate, 1 Hold, 2 Skip)",0,0,2,1,0,"Cadence and Scene Cuts");
 
-      add(params,values,"cascade","Interpolation Cascade",0,0,3,1,0,"Flow Quality");
-      add(params,values,"pyramid","Flow Refinement",1,1,3,1,0,"Flow Quality");
-      add(params,values,"halfResolution","Half-Resolution Flow",1,0,1,1,0,"Flow Quality");
+      add(params,values,"cascade","Interpolation Cascade (0–3)",0,0,3,1,0,"Flow Quality");
+      add(params,values,"pyramid","Flow Refinement Passes",1,1,3,1,0,"Flow Quality");
+      addBool(params,values,"halfResolution","Half-Resolution Flow",1,"Flow Quality");
       add(params,values,"smoothing","Flow Smoothing",0,0,100,1,0,"Flow Quality");
       add(params,values,"blur","Motion Blur",0,0,100,1,0,"Flow Quality");
-      add(params,values,"antiWarp","Anti-Warp Protection",0,0,1,1,0,"Flow Quality");
+      addBool(params,values,"antiWarp","Anti-Warp Protection",0,"Flow Quality");
       add(params,values,"shield","Anti-Warp Shield",30,0,100,1,0,"Flow Quality");
       add(params,values,"fluidity","Fluidity",50,0,100,1,0,"Flow Quality");
 
@@ -107,6 +107,22 @@ public final class FrameFlowEffectRegistrar {
     } catch(Throwable error) {
       Log.e("FrameFlow","Native effect registration failed: "+error.getClass().getSimpleName()+": "+error.getMessage(),error);
     }
+  }
+
+  private static void addBool(List<Object> params,Map<String,Object> defaults,
+      String id,String label,float value,String group)throws Exception {
+    Class<?> parameterClass=Class.forName("uPO8W");
+    Class<?> kindClass=Class.forName("wecL2D87");
+    @SuppressWarnings({"rawtypes","unchecked"})
+    Object bool=Enum.valueOf((Class)kindClass,"BOOL");
+    Constructor<?> ctor=parameterClass.getConstructor(
+        String.class,String.class,float.class,float.class,float.class,float.class,
+        kindClass,String.class,List.class,int.class,boolean.class,String.class,
+        boolean.class,String.class,Set.class);
+    Object spec=ctor.newInstance(id,label,value,0f,1f,1f,bool,group,
+        Collections.emptyList(),0,false,null,false,null,Collections.emptySet());
+    params.add(spec);
+    defaults.put(id,Float.valueOf(value));
   }
 
   private static void add(List<Object> params,Map<String,Object> defaults,String id,String label,
