@@ -58,14 +58,15 @@ public final class FrameFlowEffectRegistrar {
 
       List<Object> params=new ArrayList<>();
       Map<String,Object> values=new LinkedHashMap<>();
+      addBool(params,values,"render","Render (turn on to apply)",0,"Apply");
       add(params,values,"speed","Speed % (below 100 = slow motion)",100,10,800,1,0,"Time Control");
       add(params,values,"offset","Start Frame Offset",0,0,300,1,0,"Time Control");
 
       addChoice(params,values,"freeze","Freeze-Frame Detection",1,"Freeze Frame and Cuts",
           "Off","Global Freeze-Frame (v5)","Global Freeze-Frame (v4)");
-      add(params,values,"sensitivity","Detection Sensitivity",0.9f,0,1,100,2,"Freeze Frame and Cuts");
+      add(params,values,"sensitivity","Detection Sensitivity",1,0,1.6f,100,2,"Freeze Frame and Cuts");
       add(params,values,"search","Search Range (0 = Auto)",0,0,16,1,0,"Freeze Frame and Cuts");
-      addBool(params,values,"particle","Particle 1s Rescue",0,"Freeze Frame and Cuts");
+      addBool(params,values,"particle","Particle 1s Rescue",1,"Freeze Frame and Cuts");
       addBool(params,values,"guard","Auto Scene-Cut Guard",1,"Freeze Frame and Cuts");
       add(params,values,"cutThreshold","Scene-Cut Threshold",38,0,100,1,0,"Freeze Frame and Cuts");
       addChoice(params,values,"cutAction","On Scene Cut",0,"Freeze Frame and Cuts",

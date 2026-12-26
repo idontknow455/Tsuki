@@ -18,7 +18,7 @@ public final class Engine {
   }
   private static void requireLength(float[] a,int n,String name){if(a==null||a.length!=n)throw new IllegalArgumentException(name+" length "+(a==null?-1:a.length)+", expected "+n);}
   static float sample(float[] a,int w,int h,int c,int k,float x,float y){x=Math.max(0f,Math.min(w-1f,x));y=Math.max(0f,Math.min(h-1f,y));int x0=(int)x,y0=(int)y,x1=Math.min(w-1,x0+1),y1=Math.min(h-1,y0+1);float fx=x-x0,fy=y-y0;float p=a[(y0*w+x0)*c+k],q=a[(y0*w+x1)*c+k],r=a[(y1*w+x0)*c+k],s=a[(y1*w+x1)*c+k];return(p+(q-p)*fx)*(1f-fy)+(r+(s-r)*fx)*fy;}
-  public static float[] resize(float[] a,int w,int h,int c,int W,int H){if(w<=0||h<=0||W<=0||H<=0||c<=0)throw new IllegalArgumentException("invalid resize dimensions");requireLength(a,w*h*c,"resize source");float[] out=new float[W*H*c];for(int y=0;y<H;y++)for(int x=0;x<W;x++)for(int k=0;k<c;k++){float sx=(x+.5f)*w/W-.5f,sy=(y+.5f)*h/H-.5f;out[(y*W+x)*c+k]=sample(a,w,h,c,k,sx,sy);}return out;}
+  public static float[] resize(float[] a,int w,int h,int c,int W,int H){if(w<=0||h<=0||W<=0||H<=0||c<=0)throw new IllegalArgumentException("invalid resize dimensions");requireLength(a,w*h*c,"resize source");float[] out=new float[W*H*c];java.util.stream.IntStream.range(0,H).parallel().forEach(y->{for(int x=0;x<W;x++)for(int k=0;k<c;k++){float sx=(x+.5f)*w/W-.5f,sy=(y+.5f)*h/H-.5f;out[(y*W+x)*c+k]=sample(a,w,h,c,k,sx,sy);}});return out;}
   private static void copy(float[] dst,int dc,int at,float[] src,int sc,int from,int n,int pixels){for(int p=0;p<pixels;p++)System.arraycopy(src,p*sc+from,dst,p*dc+at,n);}
   /** Backward warp of a C-channel image by the flow pair starting at channel f (0 or 2). */
   private void warp(float[] dst,float[] img,int c,int f){

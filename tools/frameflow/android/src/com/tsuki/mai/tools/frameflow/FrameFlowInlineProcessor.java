@@ -44,6 +44,8 @@ public final class FrameFlowInlineProcessor {
       String run=Long.toString(android.os.SystemClock.elapsedRealtime());
       output=new File(directory,safe+"-"+run+".mp4");
       thumbnailFile=new File(directory,safe+"-"+run+".jpg");
+      modelNanos.set(0);
+      long renderStart=System.nanoTime();
       int[] shown={0};
       long[] shownAt={android.os.SystemClock.elapsedRealtime()};
       video.exportToFile(pipeline,config,output,cancel,percent->{
@@ -57,6 +59,8 @@ public final class FrameFlowInlineProcessor {
         output.delete();
         return;
       }
+      notify(activity,"FrameFlow timing: total "+(System.nanoTime()-renderStart)/1000000000L
+          +"s, AI model "+modelNanos.get()/1000000000L+"s, "+delegate);
       long outDuration=video.outputDurationMs(pipeline,config);
       Bitmap thumbnail=video.bitmap(video.frame(0));
       try(FileOutputStream stream=new FileOutputStream(thumbnailFile)) {
@@ -69,6 +73,7 @@ public final class FrameFlowInlineProcessor {
         thumbnailFile.delete();
         return;
       }
+      com.tsuki.mai.tools.FrameFlowPlugin.rememberOrigin(activity,output.getAbsolutePath(),source,offsetMs,durationMs);
       Intent result=new Intent();
       result.putExtra(FrameFlowLayerCommit.EXTRA_LAYER_ID,layerId);
       result.putExtra(FrameFlowLayerCommit.EXTRA_OUTPUT_PATH,output.getAbsolutePath());
@@ -102,9 +107,11 @@ public final class FrameFlowInlineProcessor {
     c.offset=clampInt(value(values,"offset",0),0,300);
     int freeze=clampInt(value(values,"freeze",1),0,2);
     c.freeze=freeze==1?5:(freeze==2?4:0);
-    c.sensitivity=clamp(value(values,"sensitivity",0.9f),0,1);
+    // Higher means more frames count as duplicates. 1.0 allows a mean difference of 1.5 out of 255.
+    float allowed=clamp(value(values,"sensitivity",1),0,1.6f)*1.5f;
+    c.sensitivity=clamp(1f-(allowed-0.1f)/2.4f,0,1);
     c.search=clampInt(value(values,"search",0),0,16);
-    c.particle=value(values,"particle",0)>=0.5f;
+    c.particle=value(values,"particle",1)>=0.5f;
     c.guard=value(values,"guard",1)>=0.5f;
     c.cutThreshold=clamp(value(values,"cutThreshold",38),0,100);
     c.cutAction=clampInt(value(values,"cutAction",0),0,2);
@@ -115,6 +122,7 @@ public final class FrameFlowInlineProcessor {
   }
 
   private static volatile String delegate="";
+  private static final java.util.concurrent.atomic.AtomicLong modelNanos=new java.util.concurrent.atomic.AtomicLong();
 
   private static void notify(Activity activity,String text) {
     activity.runOnUiThread(()->android.widget.Toast.makeText(activity,text,
@@ -139,7 +147,12 @@ public final class FrameFlowInlineProcessor {
             +": "+liteRtFailure.getMessage());
       }
     }
-    engine=new Engine(net,MODEL_SIZE);
+    Engine.Net inner=net;
+    engine=new Engine((model,in,out)->{
+      long start=System.nanoTime();
+      inner.run(model,in,out);
+      modelNanos.addAndGet(System.nanoTime()-start);
+    },MODEL_SIZE);
   }
 
   private static ByteBuffer readAsset(Activity activity,String name)throws IOException {

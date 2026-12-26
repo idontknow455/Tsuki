@@ -164,6 +164,12 @@ public final class Pipeline {
       lastInfo=new RenderInfo(a,b,removed,t,"snap-clean",true,false);
       return previousOutput;
     }
+    // Pixel-identical frames have no motion to estimate.
+    if(Arrays.equals(A,B)) {
+      previousOutput=A; previousOutputIndex=outputFrame;
+      lastInfo=new RenderInfo(a,b,removed,t,"identical",false,false);
+      return A;
+    }
     float[] result=engine.compositeFullres(A,B,w,h,flowAtScale(A,B,w,h,t,c.halfResolution));
     previousOutput=result; previousOutputIndex=outputFrame;
     lastInfo=new RenderInfo(a,b,removed,t,"ifnet",false,false);

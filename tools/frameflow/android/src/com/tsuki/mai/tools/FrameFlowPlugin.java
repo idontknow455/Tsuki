@@ -25,7 +25,6 @@ import java.util.concurrent.atomic.AtomicBoolean;
  */
 public final class FrameFlowPlugin {
   private static final String PREFS="frameflow-inline";
-  private static final ConcurrentHashMap<String,Session> SESSIONS=new ConcurrentHashMap<>();
   private static final ConcurrentHashMap<String,ScheduledFuture<?>> PENDING=new ConcurrentHashMap<>();
   private static final ConcurrentHashMap<String,AtomicBoolean> RUNNING=new ConcurrentHashMap<>();
   private static final ScheduledExecutorService WORKER=Executors.newSingleThreadScheduledExecutor(r->{
@@ -39,22 +38,17 @@ public final class FrameFlowPlugin {
 
   private FrameFlowPlugin(){}
 
-  /** Called after FrameFlow is inserted into a selected layer's native effect stack. */
+  /** Inserting the effect renders nothing; the Render switch does. */
   public static void onEffectAdded(String layerId) {
-    if(layerId==null||layerId.trim().isEmpty())return;
-    try {
-      Session session=sessionFor(layerId,true);
-      schedule(layerId,session,350);
-    } catch(Throwable error) {
-      report(layerId,"FrameFlow needs a video layer: "+message(error));
-    }
+    Activity activity=editorActivity();
+    if(activity!=null)toast(activity,"FrameFlow added. Set the options, then turn Render on.");
   }
 
   /** Called after Tsuki changes any native FrameFlow slider. */
   public static void onParamsChanged(String layerId) {
     if(layerId==null||layerId.trim().isEmpty())return;
     try {
-      Session session=sessionFor(layerId,false);
+      Session session=sessionFor(layerId);
       schedule(layerId,session,850);
     } catch(Throwable error) {
       report(layerId,"FrameFlow could not read the selected video: "+message(error));
@@ -73,12 +67,6 @@ public final class FrameFlowPlugin {
     if(pending!=null)pending.cancel(false);
     AtomicBoolean running=RUNNING.remove(layerId);
     if(running!=null)running.set(true);
-    SESSIONS.remove(layerId);
-    Activity activity=editorActivity();
-    if(activity!=null) {
-      SharedPreferences prefs=activity.getSharedPreferences(PREFS,Activity.MODE_PRIVATE);
-      prefs.edit().remove("source."+layerId).remove("offset."+layerId).remove("duration."+layerId).apply();
-    }
   }
 
   /** Legacy Tools entry now points users to the native effect instead of opening another form. */
@@ -109,6 +97,8 @@ public final class FrameFlowPlugin {
     if(activity==null||activity.isFinishing())return;
     try {
       Map<String,Float> values=effectParams(layerId);
+      Float on=values.get("render");
+      if(on==null||on<0.5f) { RUNNING.remove(layerId,cancel); return; }
       FrameFlowInlineProcessor.process(activity,layerId,session.source,session.offsetMs,
           session.durationMs,values,cancel);
     } catch(Throwable error) {
@@ -127,46 +117,38 @@ public final class FrameFlowPlugin {
     return (Map<String,Float>)result;
   }
 
-  private static Session sessionFor(String layerId,boolean create)throws Exception {
-    Session existing=SESSIONS.get(layerId);
-    if(existing!=null)return existing;
+  /**
+   * Always reads the layer's current clip. Nothing is remembered by layer id, because a reused
+   * or copied id would put one clip's video onto another. A FrameFlow output maps back to the
+   * clip it was rendered from, so changing an option does not process the result twice.
+   */
+  private static Session sessionFor(String layerId)throws Exception {
     Activity activity=editorActivity();
     if(activity==null||activity.isFinishing())throw new IllegalStateException("Editor is not ready");
-    SharedPreferences prefs=activity.getSharedPreferences(PREFS,Activity.MODE_PRIVATE);
-    String source=prefs.getString("source."+layerId,null);
-    long offset=prefs.getLong("offset."+layerId,-1L);
-    long duration=prefs.getLong("duration."+layerId,-1L);
-    if(source==null||offset<0||duration<0) {
-      Class<?> bridgeClass=Class.forName("KfScriptEditorBridge");
-      Object bridge=bridgeInstance(bridgeClass);
-      Object layer=bridgeClass.getMethod("getLayer",String.class).invoke(bridge,layerId);
-      if(layer instanceof Map) {
-        Object rawType=((Map<?,?>)layer).get("type");
-        String type=rawType==null?"":rawType.toString().toLowerCase(Locale.ROOT);
-        if(!type.isEmpty()&&!type.contains("video"))
-          throw new IllegalArgumentException("FrameFlow only processes video layers");
-      }
-      source=(String)bridgeClass.getMethod("getLayerMediaPath",String.class).invoke(bridge,layerId);
-      if(source==null||source.trim().isEmpty())throw new IllegalArgumentException("The selected layer has no video source");
-      long layerIn=number(bridgeClass.getMethod("getLayerInMs",String.class).invoke(bridge,layerId));
-      long layerOut=number(bridgeClass.getMethod("getLayerOutMs",String.class).invoke(bridge,layerId));
-      long mediaOffset=number(bridgeClass.getMethod("getLayerMediaOffsetMs",String.class).invoke(bridge,layerId));
-      long mediaDuration=number(bridgeClass.getMethod("getLayerMediaDurationMs",String.class).invoke(bridge,layerId));
-      long clipDuration=layerOut>layerIn?layerOut-layerIn:0;
-      if(mediaDuration>mediaOffset) {
-        long remaining=mediaDuration-mediaOffset;
-        clipDuration=clipDuration>0?Math.min(clipDuration,remaining):remaining;
-      }
-      offset=Math.max(0,mediaOffset);
-      duration=Math.max(0,clipDuration);
-      if(create) {
-        prefs.edit().putString("source."+layerId,source)
-            .putLong("offset."+layerId,offset).putLong("duration."+layerId,duration).apply();
-      }
+    Class<?> bridgeClass=Class.forName("KfScriptEditorBridge");
+    Object bridge=bridgeInstance(bridgeClass);
+    String source=(String)bridgeClass.getMethod("getLayerMediaPath",String.class).invoke(bridge,layerId);
+    if(source==null||source.trim().isEmpty())throw new IllegalArgumentException("The selected layer has no video source");
+    String origin=activity.getSharedPreferences(PREFS,Activity.MODE_PRIVATE).getString("origin."+source,null);
+    if(origin!=null) {
+      String[] parts=origin.split("\\|",3);
+      return new Session(parts[2],Long.parseLong(parts[0]),Long.parseLong(parts[1]));
     }
-    Session loaded=new Session(source,offset,duration);
-    SESSIONS.put(layerId,loaded);
-    return loaded;
+    long layerIn=number(bridgeClass.getMethod("getLayerInMs",String.class).invoke(bridge,layerId));
+    long layerOut=number(bridgeClass.getMethod("getLayerOutMs",String.class).invoke(bridge,layerId));
+    long offset=Math.max(0,number(bridgeClass.getMethod("getLayerMediaOffsetMs",String.class).invoke(bridge,layerId)));
+    long mediaDuration=number(bridgeClass.getMethod("getLayerMediaDurationMs",String.class).invoke(bridge,layerId));
+    long duration=layerOut>layerIn?layerOut-layerIn:0;
+    if(mediaDuration>offset) {
+      long remaining=mediaDuration-offset;
+      duration=duration>0?Math.min(duration,remaining):remaining;
+    }
+    return new Session(source,offset,duration);
+  }
+
+  public static void rememberOrigin(Activity activity,String output,String source,long offsetMs,long durationMs) {
+    activity.getSharedPreferences(PREFS,Activity.MODE_PRIVATE).edit()
+        .putString("origin."+output,offsetMs+"|"+durationMs+"|"+source).apply();
   }
 
   private static Object bridgeInstance(Class<?> bridgeClass)throws Exception {
