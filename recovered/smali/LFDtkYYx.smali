@@ -677,7 +677,14 @@
 
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    sget-object v3, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->f6rOkeW:Lcom/tsuki/mai/core/nativeverify/NativeIdentity;
+    if-nez v3, :cond_ni_null_ezfix
+    invoke-virtual {v3, v3}, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->ezDzCv6(Landroid/content/Context;)Ljava/lang/String;
+    move-result-object v3
+    if-nez v3, :cond_ni_done_ezfix
+    :cond_ni_null_ezfix
     const-string v3, "0"
+    :cond_ni_done_ezfix
 
     sget-boolean v4, Lcom/tsuki/mai/core/nativeverify/NativeIdentity;->whjgU:Z
 
