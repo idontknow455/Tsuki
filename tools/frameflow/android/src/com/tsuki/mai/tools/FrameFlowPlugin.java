@@ -61,6 +61,11 @@ public final class FrameFlowPlugin {
     }
   }
 
+  /** Called after the UI-thread inline commit or cancellation callback completes. */
+  public static void onInlineFinished(String layerId,AtomicBoolean token) {
+    if(layerId!=null&&token!=null)RUNNING.remove(layerId,token);
+  }
+
   /** Called when the user removes FrameFlow from the effect stack. */
   public static void onEffectRemoved(String layerId) {
     if(layerId==null)return;
@@ -108,7 +113,6 @@ public final class FrameFlowPlugin {
           session.durationMs,values,cancel);
     } catch(Throwable error) {
       if(!cancel.get())report(layerId,"FrameFlow render failed: "+message(error));
-    } finally {
       RUNNING.remove(layerId,cancel);
     }
   }
