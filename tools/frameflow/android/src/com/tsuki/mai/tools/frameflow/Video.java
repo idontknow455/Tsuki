@@ -35,6 +35,8 @@ final class Video implements Pipeline.Source {
   final int videoTrack;
   private final long videoStartUs;
   private final int width,height,codedWidth,codedHeight,rotationDegrees;
+  private int[] bitmapPixels;
+  private Bitmap reusableBitmap;
 
   Video(Context context,Uri uri) throws Exception {
     this.context=context.getApplicationContext(); this.uri=uri;
@@ -120,18 +122,23 @@ final class Video implements Pipeline.Source {
     return output;
   }
 
-  Bitmap bitmap(float[] rgb) {
+  synchronized Bitmap bitmap(float[] rgb) {
     if(rgb==null) return null;
     if(rgb.length!=width*height*3) throw new IllegalArgumentException("output frame has wrong size");
-    int[] pixels=new int[width*height];
-    for(int i=0;i<pixels.length;i++) {
+    int pixelCount=width*height;
+    if(bitmapPixels==null||bitmapPixels.length!=pixelCount)bitmapPixels=new int[pixelCount];
+    if(reusableBitmap==null||reusableBitmap.isRecycled()||
+        reusableBitmap.getWidth()!=width||reusableBitmap.getHeight()!=height)
+      reusableBitmap=Bitmap.createBitmap(width,height,Bitmap.Config.ARGB_8888);
+    for(int i=0;i<pixelCount;i++) {
       int j=i*3;
       int r=Math.max(0,Math.min(255,Math.round(rgb[j]*255)));
       int g=Math.max(0,Math.min(255,Math.round(rgb[j+1]*255)));
       int b=Math.max(0,Math.min(255,Math.round(rgb[j+2]*255)));
-      pixels[i]=Color.rgb(r,g,b);
+      bitmapPixels[i]=Color.rgb(r,g,b);
     }
-    return Bitmap.createBitmap(pixels,width,height,Bitmap.Config.ARGB_8888);
+    reusableBitmap.setPixels(bitmapPixels,0,width,0,0,width,height);
+    return reusableBitmap;
   }
 
   void export(Pipeline pipeline,Pipeline.Config config,Uri destination,AtomicBoolean cancel,IntConsumer progress) throws Exception {
@@ -186,7 +193,7 @@ final class Video implements Pipeline.Source {
           Bitmap frame=bitmap(rgb);
           Canvas canvas=inputSurface.lockCanvas(null);
           try {canvas.drawBitmap(frame,null,new Rect(0,0,width,height),null);}
-          finally {inputSurface.unlockCanvasAndPost(canvas);frame.recycle();}
+          finally {inputSurface.unlockCanvasAndPost(canvas);}
           long pts=(long)(outFrame*1_000_000.0/outputFps);
           submittedPts.addLast(pts);
           submitted++;
@@ -317,5 +324,9 @@ final class Video implements Pipeline.Source {
 
   void release() {
     decoder.release();
+    synchronized(this) {
+      if(reusableBitmap!=null&&!reusableBitmap.isRecycled())reusableBitmap.recycle();
+      reusableBitmap=null;bitmapPixels=null;
+    }
   }
 }
