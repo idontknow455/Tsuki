@@ -4239,6 +4239,9 @@
 
     invoke-static {v0, v2, v1}, Lcom/tsuki/mai/effects/loader/SuiteRegistrar;->onCatalogReady(Ljava/util/ArrayList;Ljava/util/Map;Ljava/util/List;)V
 
+    # Register FrameFlow only after the native catalogue map and list are complete.
+    invoke-static {}, Lcom/tsuki/mai/tools/frameflow/FrameFlowEffectRegistrar;->register()V
+
     return-void
 .end method
 
