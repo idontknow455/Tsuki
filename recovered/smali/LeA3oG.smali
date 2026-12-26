@@ -587,6 +587,19 @@
 
     invoke-virtual {p0, p1, p4}, LjAL4kp1Rj;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    iget-object v1, p2, LObpsH;->f6rOkeW:Ljava/lang/String;
+
+    const-string v2, "frameflow"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_frameflow_effect_inserted
+
+    invoke-static {p1}, Lcom/tsuki/mai/tools/FrameFlowPlugin;->openForLayer(Ljava/lang/String;)V
+
+    :cond_frameflow_effect_inserted
     return-object v0
 .end method
 
@@ -636,6 +649,19 @@
 
     invoke-virtual {p0, p1, p2}, LjAL4kp1Rj;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    iget-object v1, p2, LObpsH;->f6rOkeW:Ljava/lang/String;
+
+    const-string v2, "frameflow"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_frameflow_effect_appended
+
+    invoke-static {p1}, Lcom/tsuki/mai/tools/FrameFlowPlugin;->openForLayer(Ljava/lang/String;)V
+
+    :cond_frameflow_effect_appended
     return-object v0
 .end method
 

@@ -72,7 +72,10 @@ final class MediaCodecFrameReader {
   private void reset(int target) throws Exception {
     closeCodec();
     extractor=new MediaExtractor();
-    extractor.setDataSource(context,uri,null);
+    String scheme=uri.getScheme();
+    if(scheme==null)extractor.setDataSource(uri.toString());
+    else if("file".equalsIgnoreCase(scheme))extractor.setDataSource(uri.getPath());
+    else extractor.setDataSource(context,uri,null);
     extractor.selectTrack(track);
     extractor.seekTo(framePts[target],MediaExtractor.SEEK_TO_PREVIOUS_SYNC);
     MediaFormat format=extractor.getTrackFormat(track);

@@ -45,6 +45,15 @@
 
     invoke-super {p0, p1, p2, p3}, Lcom/tsuki/mai/TsukiMainBase;->onActivityResult(IILandroid/content/Intent;)V
 
+    const/16 v0, 0xf10
+
+    if-ne p1, v0, :cond_frameflow_skip
+
+    invoke-static {p0, p2, p3}, Lcom/tsuki/mai/tools/frameflow/FrameFlowLayerCommit;->handle(Landroid/app/Activity;ILandroid/content/Intent;)V
+
+    return-void
+
+    :cond_frameflow_skip
     invoke-static {p0, p1, p2, p3}, LKfScriptEditorBridge;->onActivityResult(Landroid/app/Activity;IILandroid/content/Intent;)Z
 
     move-result v0
@@ -130,6 +139,8 @@
     invoke-super/range {p0 .. p1}, Lcom/tsuki/mai/TsukiMainBase;->onCreate(Landroid/os/Bundle;)V
 
     invoke-static {v1}, LKfScriptEditorBridge;->bindActivity(Landroid/app/Activity;)V
+
+    invoke-static {}, Lcom/tsuki/mai/tools/frameflow/FrameFlowEffectRegistrar;->register()V
 
     invoke-virtual {v1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 

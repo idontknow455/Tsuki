@@ -15,6 +15,8 @@ import android.widget.*;
 import android.text.InputType;
 
 import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
@@ -33,6 +35,15 @@ import java.util.function.IntConsumer;
 public final class FrameFlowActivity extends Activity {
   private static final int PICK_VIDEO=7401, CREATE_VIDEO=7402;
   private static final int MODEL_SIZE=512;
+  public static final String EXTRA_SOURCE_URI="frameflow.source_uri";
+  public static final String EXTRA_LAYER_ID="frameflow.layer_id";
+  public static final String EXTRA_SOURCE_OFFSET_MS="frameflow.source_offset_ms";
+  public static final String EXTRA_SOURCE_DURATION_MS="frameflow.source_duration_ms";
+  public static final String EXTRA_OUTPUT_PATH="frameflow.output_path";
+  public static final String EXTRA_THUMBNAIL_PATH="frameflow.thumbnail_path";
+  public static final String EXTRA_OUTPUT_WIDTH="frameflow.output_width";
+  public static final String EXTRA_OUTPUT_HEIGHT="frameflow.output_height";
+  public static final String EXTRA_OUTPUT_DURATION_MS="frameflow.output_duration_ms";
   private final Pipeline.Config config=Pipeline.Config.preset(0);
   private final Handler ui=new Handler(Looper.getMainLooper());
   private final ExecutorService worker=Executors.newSingleThreadExecutor();
@@ -44,6 +55,9 @@ public final class FrameFlowActivity extends Activity {
   private ImageView preview;
   private Button openButton,renderButton,exportButton,cancelButton;
   private Video video;
+  private boolean editorMode;
+  private String editorLayerId;
+  private long sourceOffsetMs,sourceDurationMs;
   private TFLiteNet net;
   private LiteRtNet liteRtNet;
   private Engine.Net activeNet;
@@ -58,9 +72,24 @@ public final class FrameFlowActivity extends Activity {
     super.onCreate(state);
     prefs=getSharedPreferences("frameflow",MODE_PRIVATE);
     restoreSettings();
+    Intent launch=getIntent();
+    String source=launch==null?null:launch.getStringExtra(EXTRA_SOURCE_URI);
+    editorLayerId=launch==null?null:launch.getStringExtra(EXTRA_LAYER_ID);
+    editorMode=source!=null&&!source.trim().isEmpty()&&editorLayerId!=null&&!editorLayerId.trim().isEmpty();
+    sourceOffsetMs=launch==null?0:Math.max(0,launch.getLongExtra(EXTRA_SOURCE_OFFSET_MS,0));
+    sourceDurationMs=launch==null?0:Math.max(0,launch.getLongExtra(EXTRA_SOURCE_DURATION_MS,0));
     buildUi();
+    if(editorMode) {
+      if(openButton!=null)openButton.setText("Change Source");
+      if(exportButton!=null)exportButton.setText("Apply to Layer");
+      setResult(RESULT_CANCELED,new Intent().putExtra(EXTRA_LAYER_ID,editorLayerId));
+      Uri sourceUri=Uri.parse(source);
+      if(sourceUri.getScheme()==null)sourceUri=Uri.fromFile(new File(source));
+      loadVideo(sourceUri,false,sourceOffsetMs,sourceDurationMs);
+    } else {
+      setStatus("FrameFlow ready","IFNet · 118 source tensors · LiteRT / XNNPACK fallback");
+    }
     syncUi();
-    setStatus("FrameFlow ready","IFNet · 118 source tensors · LiteRT / XNNPACK fallback");
   }
 
   private int dp(float value){return (int)(value*getResources().getDisplayMetrics().density+.5f);}
@@ -289,6 +318,13 @@ public final class FrameFlowActivity extends Activity {
   }
   private void createOutput(){
     if(video==null||busy||config.timeMode==2)return;
+    if(editorMode) {
+      File directory=new File(getFilesDir(),"frameflow");
+      if(!directory.exists()&&!directory.mkdirs()){setStatus("Cannot create output folder",directory.getAbsolutePath());return;}
+      File destination=new File(directory,"frameflow_"+System.currentTimeMillis()+".mp4");
+      run(true,null,destination);
+      return;
+    }
     Intent intent=new Intent(Intent.ACTION_CREATE_DOCUMENT);intent.addCategory(Intent.CATEGORY_OPENABLE);
     intent.setType("video/mp4");intent.putExtra(Intent.EXTRA_TITLE,"frameflow.mp4");startActivityForResult(intent,CREATE_VIDEO);
   }
@@ -298,12 +334,21 @@ public final class FrameFlowActivity extends Activity {
     Uri uri=data.getData();
     if(request==CREATE_VIDEO){run(true,uri);return;}
     if(request!=PICK_VIDEO)return;
+    loadVideo(uri,true,0,0);
+  }
+
+  private void loadVideo(Uri uri,boolean persistPermission,long offsetMs,long durationMs){
+    if(uri==null||busy)return;
     if(preview!=null)preview.setImageDrawable(null);
-    try{getContentResolver().takePersistableUriPermission(uri,Intent.FLAG_GRANT_READ_URI_PERMISSION);}catch(Throwable ignored){}
-    busy=true;syncUi();setStatus("Indexing video timestamps","Building exact frame PTS list…");
+    if(persistPermission) {
+      try{getContentResolver().takePersistableUriPermission(uri,Intent.FLAG_GRANT_READ_URI_PERMISSION);}catch(Throwable ignored){}
+    }
+    sourceOffsetMs=Math.max(0,offsetMs);
+    sourceDurationMs=Math.max(0,durationMs);
+    busy=true;syncUi();setStatus("Indexing video timestamps","Building exact frame PTS list for the selected clip range…");
     worker.execute(()->{
       try{
-        Video loaded=new Video(this,uri);
+        Video loaded=new Video(this,uri,sourceOffsetMs,sourceDurationMs);
         Video old=video;video=loaded;maxFrame=loaded.count()-1;
         if(old!=null)old.release();
         ui.post(()->{busy=false;syncUi();setStatus("Video ready",loaded.count()+" frames · "+loaded.width()+" × "+loaded.height()+" · "+String.format(Locale.GERMANY,"%.3f FPS",loaded.fps));changed();});
@@ -317,7 +362,9 @@ public final class FrameFlowActivity extends Activity {
   private Pipeline.Config snapshot(){
     Pipeline.Config out=new Pipeline.Config();copyConfig(config,out);return out;
   }
-  private void run(boolean export,Uri destination){
+  private void run(boolean export,Uri destination){run(export,destination,null);}
+
+  private void run(boolean export,Uri destination,File fileDestination){
     if(video==null||busy)return;
     if(export&&config.timeMode==2){setStatus("Manual mode is preview-only","Select Auto or Speed % to export a moving video.");return;}
     final Video v=video;final Pipeline.Config settings=snapshot();
@@ -346,8 +393,28 @@ public final class FrameFlowActivity extends Activity {
         }
         Pipeline pipeline=new Pipeline(engine,settings);
         if(export){
-          v.export(pipeline,settings,destination,cancel,pc->say("Exporting MP4 · "+pc+"%"));
-          say(cancel.get()?"Export cancelled":"Export complete");
+          if(fileDestination!=null)v.exportToFile(pipeline,settings,fileDestination,cancel,pc->say("Exporting MP4 · "+pc+"%"));
+          else v.export(pipeline,settings,destination,cancel,pc->say("Exporting MP4 · "+pc+"%"));
+          if(editorMode&&fileDestination!=null&&!cancel.get()){
+            long durationMs=v.outputDurationMs(pipeline,settings);
+            Bitmap thumbnail=v.bitmap(v.frame(0));
+            File thumbnailFile=new File(fileDestination.getParentFile(),fileDestination.getName()+".jpg");
+            try(FileOutputStream output=new FileOutputStream(thumbnailFile)){
+              if(!thumbnail.compress(Bitmap.CompressFormat.JPEG,88,output))throw new IOException("Could not encode the FrameFlow thumbnail");
+              output.flush();
+            }
+            Intent result=new Intent();
+            result.putExtra(EXTRA_LAYER_ID,editorLayerId);
+            result.putExtra(EXTRA_OUTPUT_PATH,fileDestination.getAbsolutePath());
+            result.putExtra(EXTRA_THUMBNAIL_PATH,thumbnailFile.getAbsolutePath());
+            result.putExtra(EXTRA_OUTPUT_WIDTH,v.width());
+            result.putExtra(EXTRA_OUTPUT_HEIGHT,v.height());
+            result.putExtra(EXTRA_OUTPUT_DURATION_MS,durationMs);
+            ui.post(()->{setResult(RESULT_OK,result);finish();});
+          } else {
+            if(cancel.get()&&fileDestination!=null)fileDestination.delete();
+            say(cancel.get()?"Export cancelled":"Export complete");
+          }
         }else{
           int outputFrame=settings.timeMode==2?0:1;
           float[] rendered=pipeline.render(v,outputFrame,.5);
@@ -367,6 +434,7 @@ public final class FrameFlowActivity extends Activity {
         }
       }catch(Throwable e){
         String message=e.getClass().getSimpleName()+": "+String.valueOf(e.getMessage());
+        if(fileDestination!=null)fileDestination.delete();
         ui.post(()->setStatus("FrameFlow error",message));
       }finally{
         ui.post(()->{busy=false;syncUi();});

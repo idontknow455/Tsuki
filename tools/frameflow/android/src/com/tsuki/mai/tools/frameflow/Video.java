@@ -14,6 +14,9 @@ import android.net.Uri;
 import android.os.ParcelFileDescriptor;
 import android.view.Surface;
 
+import java.io.File;
+import java.io.IOException;
+
 import java.nio.ByteBuffer;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -38,11 +41,13 @@ final class Video implements Pipeline.Source {
   private int[] bitmapPixels;
   private Bitmap reusableBitmap;
 
-  Video(Context context,Uri uri) throws Exception {
+  Video(Context context,Uri uri) throws Exception { this(context,uri,0,0); }
+
+  Video(Context context,Uri uri,long sourceOffsetMs,long sourceDurationMs) throws Exception {
     this.context=context.getApplicationContext(); this.uri=uri;
     MediaExtractor extractor=new MediaExtractor();
     try {
-      extractor.setDataSource(context,uri,null);
+      setExtractorSource(extractor,context,uri);
       int track=-1; MediaFormat format=null;
       for(int i=0;i<extractor.getTrackCount();i++) {
         MediaFormat f=extractor.getTrackFormat(i);
@@ -67,9 +72,13 @@ final class Video implements Pipeline.Source {
       List<Long> unique=new ArrayList<>(times.size());
       long last=Long.MIN_VALUE;
       for(Long pts:times) if(pts>last){unique.add(pts);last=pts;}
-      if(unique.isEmpty()) throw new IllegalArgumentException("Video contains no unique presentation timestamps");
-      framePtsUs=new long[unique.size()];
-      for(int i=0;i<unique.size();i++) framePtsUs[i]=unique.get(i);
+      long rangeStartUs=Math.max(0,sourceOffsetMs)*1000L;
+      long rangeEndUs=sourceDurationMs>0?rangeStartUs+sourceDurationMs*1000L:Long.MAX_VALUE;
+      List<Long> selected=new ArrayList<>(unique.size());
+      for(Long pts:unique) if(pts>=rangeStartUs&&pts<rangeEndUs)selected.add(pts);
+      if(selected.isEmpty()) throw new IllegalArgumentException("The selected layer trim does not contain any decodable video frames");
+      framePtsUs=new long[selected.size()];
+      for(int i=0;i<selected.size();i++) framePtsUs[i]=selected.get(i);
       videoStartUs=framePtsUs[0];
       double totalDuration=framePtsUs.length>1 ? framePtsUs[framePtsUs.length-1]-videoStartUs : 33333;
       fps=framePtsUs.length>1 ? (float)((framePtsUs.length-1)*1_000_000.0/Math.max(1,totalDuration)) : readNominalFps(format);
@@ -95,6 +104,13 @@ final class Video implements Pipeline.Source {
           colorStandard==MediaFormat.COLOR_STANDARD_BT2020;
       decoder=new MediaCodecFrameReader(context,uri,track,framePtsUs,codedWidth,codedHeight,fullRange,bt709);
     } finally { extractor.release(); }
+  }
+
+  private static void setExtractorSource(MediaExtractor extractor,Context context,Uri uri) throws IOException {
+    String scheme=uri.getScheme();
+    if(scheme==null)extractor.setDataSource(uri.toString());
+    else if("file".equalsIgnoreCase(scheme))extractor.setDataSource(uri.getPath());
+    else extractor.setDataSource(context,uri,null);
   }
 
   private static float readNominalFps(MediaFormat format) {
@@ -142,6 +158,22 @@ final class Video implements Pipeline.Source {
   }
 
   void export(Pipeline pipeline,Pipeline.Config config,Uri destination,AtomicBoolean cancel,IntConsumer progress) throws Exception {
+    exportInternal(pipeline,config,destination,null,cancel,progress);
+  }
+
+  void exportToFile(Pipeline pipeline,Pipeline.Config config,File destination,AtomicBoolean cancel,IntConsumer progress) throws Exception {
+    if(destination==null)throw new IllegalArgumentException("Output file is required");
+    exportInternal(pipeline,config,null,destination,cancel,progress);
+  }
+
+  long outputDurationMs(Pipeline pipeline,Pipeline.Config config) {
+    if(config.timeMode==2)throw new IllegalStateException("Manual mode has no output duration");
+    float outputFps=Math.max(1f,Math.min(240f,fps*2f));
+    int total=outputCount(pipeline,fps/outputFps);
+    return Math.max(1L,Math.round(total*1000.0/outputFps));
+  }
+
+  private void exportInternal(Pipeline pipeline,Pipeline.Config config,Uri destination,File outputFile,AtomicBoolean cancel,IntConsumer progress) throws Exception {
     if(config.timeMode==2) throw new IllegalStateException("Manual Source Frame is preview-only. Choose Auto or Speed % to export a video.");
     final float outputFps=Math.max(1f,Math.min(240f,fps*2f));
     final double fpsRatio=fps/outputFps;
@@ -151,7 +183,7 @@ final class Video implements Pipeline.Source {
     MediaExtractor audioExtractor=new MediaExtractor();
     int audioSourceTrack=-1; MediaFormat audioFormat=null; long audioStartUs=videoStartUs;
     try {
-      audioExtractor.setDataSource(context,uri,null);
+      setExtractorSource(audioExtractor,context,uri);
       for(int i=0;i<audioExtractor.getTrackCount();i++) {
         MediaFormat f=audioExtractor.getTrackFormat(i);
         String mime=f.getString(MediaFormat.KEY_MIME);
@@ -175,12 +207,22 @@ final class Video implements Pipeline.Source {
 
     MediaCodec encoder=MediaCodec.createEncoderByType("video/avc");
     MediaMuxer muxer=null; Surface inputSurface=null; boolean muxerStarted=false;
-    try(ParcelFileDescriptor descriptor=context.getContentResolver().openFileDescriptor(destination,"rwt")) {
-      if(descriptor==null) throw new IllegalStateException("Could not open output document");
+    ParcelFileDescriptor descriptor=null;
+    try {
+      if(outputFile==null){
+        descriptor=context.getContentResolver().openFileDescriptor(destination,"rwt");
+        if(descriptor==null)throw new IllegalStateException("Could not open output document");
+      }else{
+        File parent=outputFile.getParentFile();
+        if(parent!=null&&!parent.exists()&&!parent.mkdirs())throw new IOException("Could not create output directory");
+        if(outputFile.exists()&&!outputFile.delete())throw new IOException("Could not replace existing output file");
+      }
       encoder.configure(videoFormat,null,null,MediaCodec.CONFIGURE_FLAG_ENCODE);
       inputSurface=encoder.createInputSurface();
       encoder.start();
-      muxer=new MediaMuxer(descriptor.getFileDescriptor(),MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4);
+      muxer=outputFile==null
+          ?new MediaMuxer(descriptor.getFileDescriptor(),MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4)
+          :new MediaMuxer(outputFile.getAbsolutePath(),MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4);
       MediaCodec.BufferInfo info=new MediaCodec.BufferInfo();
       int videoOutTrack=-1,audioOutTrack=-1;
       ArrayDeque<Long> submittedPts=new ArrayDeque<>();
@@ -278,6 +320,7 @@ final class Video implements Pipeline.Source {
       try{encoder.stop();}catch(Throwable ignored){}
       encoder.release();
       if(muxer!=null){if(muxerStarted){try{muxer.stop();}catch(Throwable ignored){}}muxer.release();}
+      if(descriptor!=null)try{descriptor.close();}catch(IOException ignored){}
       audioExtractor.release();
     }
   }
