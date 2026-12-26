@@ -1,4 +1,4 @@
-.class public final Lcom/tsuki/mai/core/nativeverify/NativeIdentity;
+﻿.class public final Lcom/tsuki/mai/core/nativeverify/NativeIdentity;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
@@ -212,3 +212,4 @@
 
     return-object v1
 .end method
+
