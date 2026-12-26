@@ -51,11 +51,9 @@ public final class FrameFlowEffectRegistrar {
 
       List<Object> params=new ArrayList<>();
       Map<String,Object> values=new LinkedHashMap<>();
-      add(params,values,"timeMode","Time Control Mode",0,0,2,1,0,"Time Control");
+      add(params,values,"timeMode","Time Control Mode",0,0,1,1,0,"Time Control");
       add(params,values,"speed","Speed (%)",100,10,800,1,0,"Time Control");
-      add(params,values,"manual","Manual Source Frame",0,0,50000,1,0,"Time Control");
       add(params,values,"offset","Start Frame Offset",0,0,300,1,0,"Time Control");
-      add(params,values,"integrateKeyframes","Integrate Keyframed Speed",0,0,1,1,0,"Time Control");
 
       add(params,values,"freeze","Freeze-Frame Detection",0,0,2,1,0,"Cadence and Scene Cuts");
       add(params,values,"sensitivity","Detection Sensitivity",1,0,1,100,2,"Cadence and Scene Cuts");
