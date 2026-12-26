@@ -46,41 +46,33 @@ public final class FrameFlowEffectRegistrar {
       }
       Object temporal=enumValue("rNQUL1DZ","TEMPORAL");
       Object base=null;
-      Object simulationBase=null;
-      // Prefer a real temporal descriptor, and prefer one already categorized
-      // as Simulation so the new card inherits compatible catalogue metadata.
+      // Copy metadata from an existing Simulation effect (Depth Map, etc.),
+      // then override only the identifier, title, category and render kind.
       for(Object item:all) {
-        if(!specClass.isInstance(item))continue;
-        Object kind=field(item,"qLct9R1Ik");
-        if(kind!=temporal)continue;
-        if(base==null)base=item;
-        if("Simulasi".equals(field(item,"ezDzCv6"))) {
-          simulationBase=item;
+        if(specClass.isInstance(item) && "Simulasi".equals(field(item,"ezDzCv6"))) {
+          base=item;
           break;
         }
       }
-      if(simulationBase!=null)base=simulationBase;
-      if(base==null) {
-        base=byId.get("twitch");
-        if(!specClass.isInstance(base))base=byId.get("gaussian_blur");
-      }
+      if(base==null && !all.isEmpty())base=all.get(0);
       if(!specClass.isInstance(base))
         throw new IllegalStateException("No native effect descriptor is available");
 
+      // The app has one real 27-argument constructor plus a synthetic
+      // default-arguments overload. Select the real constructor by arity
+      // and its first three String fields; the remaining argument objects
+      // are copied from the same descriptor so their runtime types match.
       Constructor<?> constructor=null;
       for(Constructor<?> candidate:specClass.getDeclaredConstructors()) {
         Class<?>[] p=candidate.getParameterTypes();
-        if(p.length==27 && p[0]==String.class && p[1]==String.class &&
-            p[2]==String.class && p[3]==List.class && p[4]==List.class &&
-            p[5]==Map.class && p[6]==Map.class && p[8]==float.class &&
-            p[17].getName().equals("rNQUL1DZ") && p[19]==boolean.class &&
-            p[22]==int.class && p[24]==boolean.class) {
+        if(p.length==27 && p[0]==String.class &&
+            p[1]==String.class && p[2]==String.class) {
           constructor=candidate;
           break;
         }
       }
       if(constructor==null)
-        throw new NoSuchMethodException("Native effect descriptor constructor signature not found");
+        throw new NoSuchMethodException("27-argument native effect constructor not found");
       constructor.setAccessible(true);
 
       Object[] args=new Object[]{
@@ -115,7 +107,7 @@ public final class FrameFlowEffectRegistrar {
       byId.put("frameflow",spec);
       registered=true;
     } catch(Throwable error) {
-      Log.e("FrameFlow","Could not register the temporal effect in Effects",error);
+      Log.e("FrameFlow","Could not register the temporal effect in Effects: "+error.getClass().getName()+": "+error.getMessage(),error);
     }
   }
 
