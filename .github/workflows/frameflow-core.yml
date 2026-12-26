@@ -5,6 +5,7 @@ on:
     paths:
       - 'tools/frameflow/**'
       - 'recovered/assets/frameflow/flow_fp16.bin'
+      - 'recovered/smali/LeA3oG.smali'
       - '.github/workflows/frameflow-core.yml'
   workflow_dispatch:
 concurrency:
