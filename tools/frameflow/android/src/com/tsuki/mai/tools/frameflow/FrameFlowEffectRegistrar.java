@@ -1,37 +1,30 @@
 package com.tsuki.mai.tools.frameflow;
 
+import android.util.Log;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
-import android.util.Log;
-
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.List;
-import java.util.Map;
-import java.util.Set;
 
-/** Registers FrameFlow in Tsuki's real Effects catalog as a full temporal effect. */
+/** Registers FrameFlow with Tsuki's native effect parameter UI. */
 public final class FrameFlowEffectRegistrar {
   private static volatile boolean registered;
-
   private FrameFlowEffectRegistrar() {}
 
   public static synchronized void register() {
     if(registered)return;
     try {
-      // These are the real catalogue fields in X5eGk7w. This method is called
-      // after its static initializer has populated both structures.
       Class<?> catalog=Class.forName("X5eGk7w");
       Class<?> specClass=Class.forName("ObpsH");
       Field byIdField=catalog.getDeclaredField("qLct9R1Ik");
       Field allField=catalog.getDeclaredField("VqSO4Lt");
       byIdField.setAccessible(true);
       allField.setAccessible(true);
-
       @SuppressWarnings("unchecked")
       Map<String,Object> byId=(Map<String,Object>)byIdField.get(null);
       @SuppressWarnings("unchecked")
@@ -44,10 +37,9 @@ public final class FrameFlowEffectRegistrar {
         registered=true;
         return;
       }
+
       Object temporal=enumValue("rNQUL1DZ","TEMPORAL");
       Object base=null;
-      // Copy metadata from an existing Simulation effect (Depth Map, etc.),
-      // then override only the identifier, title, category and render kind.
       for(Object item:all) {
         if(specClass.isInstance(item) && "Simulasi".equals(field(item,"ezDzCv6"))) {
           base=item;
@@ -55,51 +47,59 @@ public final class FrameFlowEffectRegistrar {
         }
       }
       if(base==null && !all.isEmpty())base=all.get(0);
-      if(!specClass.isInstance(base))
-        throw new IllegalStateException("No native effect descriptor is available");
+      if(!specClass.isInstance(base))throw new IllegalStateException("No native effect metadata template exists");
 
-      // The app has one real 27-argument constructor plus a synthetic
-      // default-arguments overload. Select the real constructor by arity
-      // and its first three String fields; the remaining argument objects
-      // are copied from the same descriptor so their runtime types match.
+      List<Object> params=new ArrayList<>();
+      Map<String,Object> values=new LinkedHashMap<>();
+      add(params,values,"timeMode","Time Control Mode",0,0,2,1,0,"Time Control");
+      add(params,values,"speed","Speed (%)",100,10,800,1,0,"Time Control");
+      add(params,values,"manual","Manual Source Frame",0,0,50000,1,0,"Time Control");
+      add(params,values,"offset","Start Frame Offset",0,0,300,1,0,"Time Control");
+      add(params,values,"integrateKeyframes","Integrate Keyframed Speed",0,0,1,1,0,"Time Control");
+
+      add(params,values,"freeze","Freeze-Frame Detection",0,0,2,1,0,"Cadence and Scene Cuts");
+      add(params,values,"sensitivity","Detection Sensitivity",1,0,1,100,2,"Cadence and Scene Cuts");
+      add(params,values,"search","Search Range (0 = Auto)",0,0,16,1,0,"Cadence and Scene Cuts");
+      add(params,values,"particle","Particle 1s Rescue",0,0,1,1,0,"Cadence and Scene Cuts");
+      add(params,values,"guard","Auto Scene-Cut Guard",0,0,1,1,0,"Cadence and Scene Cuts");
+      add(params,values,"cutThreshold","Scene-Cut Threshold",38,0,100,1,0,"Cadence and Scene Cuts");
+      add(params,values,"cutAction","Scene-Cut Action",0,0,2,1,0,"Cadence and Scene Cuts");
+
+      add(params,values,"cascade","Interpolation Cascade",0,0,3,1,0,"Flow Quality");
+      add(params,values,"pyramid","Flow Refinement",1,1,3,1,0,"Flow Quality");
+      add(params,values,"halfResolution","Half-Resolution Flow",1,0,1,1,0,"Flow Quality");
+      add(params,values,"smoothing","Flow Smoothing",0,0,100,1,0,"Flow Quality");
+      add(params,values,"blur","Motion Blur",0,0,100,1,0,"Flow Quality");
+      add(params,values,"antiWarp","Anti-Warp Protection",0,0,1,1,0,"Flow Quality");
+      add(params,values,"shield","Anti-Warp Shield",30,0,100,1,0,"Flow Quality");
+      add(params,values,"fluidity","Fluidity",50,0,100,1,0,"Flow Quality");
+
       Constructor<?> constructor=null;
-      for(Constructor<?> candidate:specClass.getDeclaredConstructors()) {
-        Class<?>[] p=candidate.getParameterTypes();
-        if(p.length==27 && p[0]==String.class &&
-            p[1]==String.class && p[2]==String.class) {
-          constructor=candidate;
+      for(Constructor<?> c:specClass.getDeclaredConstructors()) {
+        Class<?>[] p=c.getParameterTypes();
+        if(p.length==27 && p[0]==String.class && p[1]==String.class &&
+            p[2]==String.class && p[3]==List.class && p[4]==List.class &&
+            p[5]==Map.class && p[6]==Map.class && p[17].getName().equals("rNQUL1DZ")) {
+          constructor=c;
           break;
         }
       }
-      if(constructor==null)
-        throw new NoSuchMethodException("27-argument native effect constructor not found");
+      if(constructor==null)throw new NoSuchMethodException("Native effect descriptor constructor not found");
       constructor.setAccessible(true);
 
+      // Keep the app's native temporal-effect metadata, but supply FrameFlow's
+      // own controls, values and no unrelated particle/shader controls.
+      List<Object> noShaders=new ArrayList<>();
       Object[] args=new Object[]{
         "frameflow","FrameFlow","Simulasi",
-        field(base,"ul9uLJUM"),
-        field(base,"l844Z"),
-        field(base,"UgSSdblux"),
-        field(base,"HFMOOd6dn"),
-        field(base,"pCMOplmOO"),
-        field(base,"ADIKda"),
-        field(base,"AAWjF6fH"),
+        params,noShaders,values,values,
+        field(base,"pCMOplmOO"),field(base,"ADIKda"),field(base,"AAWjF6fH"),
         field(base,"QVd7WzeM"),
-        field(base,"ETXmI"),
-        field(base,"yzolvGg"),
-        field(base,"LyrUgTu"),
-        field(base,"wZgCypW"),
-        field(base,"K9OlLG"),
-        field(base,"VqSO4Lt"),
-        temporal,
-        field(base,"rj2oTU"),
-        field(base,"rGxYDgGQl"),
-        field(base,"O6GpiiET"),
-        field(base,"v1apS"),
-        field(base,"LjzdkTaiR"),
-        field(base,"kYyJL6z"),
-        field(base,"u7AVZt5"),
-        field(base,"nccOKIk2y"),
+        field(base,"ETXmI"),field(base,"yzolvGg"),field(base,"LyrUgTu"),
+        field(base,"wZgCypW"),field(base,"K9OlLG"),field(base,"VqSO4Lt"),
+        temporal,field(base,"rj2oTU"),field(base,"rGxYDgGQl"),
+        field(base,"O6GpiiET"),field(base,"v1apS"),field(base,"LjzdkTaiR"),
+        field(base,"kYyJL6z"),field(base,"u7AVZt5"),field(base,"nccOKIk2y"),
         field(base,"efpUr")
       };
       Object spec=constructor.newInstance(args);
@@ -107,18 +107,34 @@ public final class FrameFlowEffectRegistrar {
       byId.put("frameflow",spec);
       registered=true;
     } catch(Throwable error) {
-      Log.e("FrameFlow","Could not register the temporal effect in Effects: "+error.getClass().getName()+": "+error.getMessage(),error);
+      Log.e("FrameFlow","Native effect registration failed: "+error.getClass().getSimpleName()+": "+error.getMessage(),error);
     }
   }
 
-  private static Object field(Object target,String name) throws Exception {
-    Field field=target.getClass().getDeclaredField(name);
-    field.setAccessible(true);
-    return field.get(target);
+  private static void add(List<Object> params,Map<String,Object> defaults,String id,String label,
+      float value,float min,float max,float scale,int decimals,String group)throws Exception {
+    Class<?> parameterClass=Class.forName("uPO8W");
+    Class<?> kindClass=Class.forName("wecL2D87");
+    @SuppressWarnings({"rawtypes","unchecked"})
+    Object scalar=Enum.valueOf((Class)kindClass,"SCALAR");
+    Constructor<?> ctor=parameterClass.getConstructor(
+        String.class,String.class,float.class,float.class,float.class,float.class,
+        kindClass,String.class,List.class,int.class,boolean.class,String.class,
+        boolean.class,String.class,Set.class);
+    Object spec=ctor.newInstance(id,label,value,min,max,scale,scalar,group,
+        Collections.emptyList(),decimals,false,null,false,null,Collections.emptySet());
+    params.add(spec);
+    defaults.put(id,Float.valueOf(value));
   }
 
-  @SuppressWarnings({"unchecked","rawtypes"})
-  private static Object enumValue(String className,String value) throws Exception {
+  private static Object field(Object target,String name)throws Exception {
+    Field f=target.getClass().getDeclaredField(name);
+    f.setAccessible(true);
+    return f.get(target);
+  }
+
+  @SuppressWarnings({"rawtypes","unchecked"})
+  private static Object enumValue(String className,String value)throws Exception {
     Class<?> type=Class.forName(className);
     return Enum.valueOf((Class)type,value);
   }
