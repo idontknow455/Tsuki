@@ -25,7 +25,7 @@ public final class FrameFlowEffectRegistrar {
     try {
       // These are the real catalogue fields in X5eGk7w. This method is called
       // after its static initializer has populated both structures.
-      Class<?> catalog=Class.forName("LX5eGk7w");
+      Class<?> catalog=Class.forName("X5eGk7w");
       Class<?> specClass=Class.forName("ObpsH");
       Field byIdField=catalog.getDeclaredField("qLct9R1Ik");
       Field allField=catalog.getDeclaredField("VqSO4Lt");
