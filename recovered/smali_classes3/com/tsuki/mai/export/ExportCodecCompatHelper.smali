@@ -329,7 +329,7 @@
 
     if-gt p2, p1, :cond_0
 
-    const/16 p0, 0x200
+    const/16 p0, 0x2000
 
     return p0
 
@@ -347,7 +347,7 @@
     return p0
 
     :cond_1
-    const/16 p0, 0x800
+    const/16 p0, 0x2000
 
     return p0
 
@@ -1015,6 +1015,16 @@
     const-string p5, "bitrate"
 
     invoke-virtual {p0, p5, p4}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
+
+    if-nez p6, :no_qp_cap
+
+    const-string p4, "video-qp-max"
+
+    const/16 v0, 0x1c
+
+    invoke-virtual {p0, p4, v0}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
+
+    :no_qp_cap
 
     const-string p4, "frame-rate"
 
@@ -2013,7 +2023,7 @@
 
     mul-double/2addr v6, v9
 
-    const-wide v9, 0x3fc47ae147ae147bL    # 0.16
+    const-wide v9, 0x3fe0000000000000L    # 0.5
 
     mul-double/2addr v6, v9
 

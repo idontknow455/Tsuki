@@ -6,6 +6,7 @@ on:
       - 'tools/frameflow/**'
       - 'recovered/assets/frameflow/flow_fp16.bin'
       - 'recovered/smali/LeA3oG.smali'
+      - 'recovered/smali_classes3/**'
       - 'recovered/smali/X5eGk7w.smali'
       - 'recovered/smali_classes3/KfScriptEditorBridge.smali'
       - '.github/workflows/frameflow-tflite.yml'
@@ -97,7 +98,7 @@ jobs:
           curl -fsSL -o uber-apk-signer.jar https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
       - name: Build Suki and inject FrameFlow DEX
         run: |
-          java -jar apktool.jar b recovered -o /tmp/Suki_unsigned.apk
+          java -jar apktool.jar b -f recovered -o /tmp/Suki_unsigned.apk
           (cd /tmp && zip -0 -q /tmp/Suki_unsigned.apk classes4.dex)
       - name: Sign FrameFlow preview APK
         run: java -jar uber-apk-signer.jar --apks /tmp/Suki_unsigned.apk --out /tmp/signed_out
