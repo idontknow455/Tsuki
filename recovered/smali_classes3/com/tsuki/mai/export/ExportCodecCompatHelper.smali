@@ -1068,7 +1068,7 @@
     :cond_1
     const-string p4, "bitrate-mode"
 
-    invoke-virtual {p0, p4, p5}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
+    invoke-virtual {p0, p4, v0}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
 
     :goto_0
     sget p4, Landroid/os/Build$VERSION;->SDK_INT:I

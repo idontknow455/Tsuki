@@ -41,7 +41,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p dist
-          java -jar apktool.jar b recovered -o dist/Tsuki-nogate.apk
+          java -jar apktool.jar b -f recovered -o dist/Tsuki-nogate.apk
           ls -lh dist
 
       - name: Align and sign APK
