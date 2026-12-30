@@ -287,7 +287,7 @@
 
     array-length v3, v0
 
-    const-string v4, "the file is larger than 2 MB"
+    const-string v4, "the file is larger than 128 MB"
 
     const-string v5, "zip.too_large"
 
@@ -297,7 +297,7 @@
 
     const/4 v7, 0x0
 
-    const/high16 v9, 0x200000
+    const/high16 v9, 0x8000000
 
     if-le v3, v9, :cond_0
 
@@ -427,7 +427,7 @@
     :cond_3
     add-int/2addr v5, v12
 
-    const/16 v13, 0x40
+    const/16 v13, 0x7fff
 
     if-le v5, v13, :cond_4
 
@@ -438,7 +438,7 @@
 
     const-string v5, "zip.too_many_entries"
 
-    const-string v9, "more than 64 entries"
+    const-string v9, "too many zip entries"
 
     invoke-direct {v3, v5, v9, v6, v7}, LrZajfrK;-><init>(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)V
 
@@ -500,7 +500,7 @@
 
     add-long v18, v18, v10
 
-    const-wide/32 v10, 0x800000
+    const-wide/32 v10, 0x20000000
 
     cmp-long v10, v18, v10
 
@@ -513,7 +513,7 @@
 
     const-string v5, "zip.too_large_extracted"
 
-    const-string v9, "more than 8 MB when extracted"
+    const-string v9, "too much extracted data"
 
     invoke-direct {v3, v5, v9, v6, v7}, LrZajfrK;-><init>(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)V
 
@@ -1921,7 +1921,7 @@
     goto :goto_27
 
     :cond_2d
-    const-wide v3, 0x407f400000000000L    # 500.0
+    const-wide v3, 0x40dd4c0000000000L    # 30000.0
 
     cmpl-double v0, v6, v3
 
@@ -1943,7 +1943,7 @@
 
     invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v4, " ms (limit 500 ms)"
+    const-string v4, " ms (limit 30000 ms)"
 
     invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

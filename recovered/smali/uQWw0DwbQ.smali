@@ -234,13 +234,13 @@
 
     move-result v1
 
-    const/16 v5, 0x28
+    const/16 v5, 0x7fff
 
     if-le v1, v5, :cond_3
 
     const-string v1, "param.count"
 
-    const-string v5, "more than 40 parameters"
+    const-string v5, "too many parameters"
 
     invoke-static {v1, v5, v3, v10, v4}, Lx81uH1X;->rj2oTU(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/util/ArrayList;)V
 
@@ -1504,7 +1504,7 @@
     goto :goto_1d
 
     :cond_3d
-    const/16 v12, 0x8
+    const/16 v12, 0x7fff
 
     :goto_1d
     invoke-virtual/range {v23 .. v23}, Ljava/util/ArrayList;->isEmpty()Z
@@ -1526,7 +1526,7 @@
 
     if-le v0, v12, :cond_3f
 
-    const-string v0, "more than 8 passes"
+    const-string v0, "too many passes"
 
     invoke-static {v2, v0, v3, v12, v4}, Lx81uH1X;->rj2oTU(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/util/ArrayList;)V
 
@@ -1904,7 +1904,7 @@
 
     move-result v1
 
-    const/16 v2, 0x40
+    const/16 v2, 0x7fff
 
     const/16 v7, 0xc
 
@@ -1914,7 +1914,7 @@
 
     const-string v1, "zip.too_many_entries"
 
-    const-string v2, "more than 64 entries"
+    const-string v2, "too many zip entries"
 
     invoke-static {v1, v2, v8, v7, v0}, Lx81uH1X;->rj2oTU(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/util/ArrayList;)V
 
@@ -1949,7 +1949,7 @@
     goto :goto_0
 
     :cond_1
-    const-wide/32 v9, 0x800000
+    const-wide/32 v9, 0x20000000
 
     cmp-long v1, v2, v9
 
@@ -1957,7 +1957,7 @@
 
     const-string v1, "zip.too_large_extracted"
 
-    const-string v2, "more than 8 MB when extracted"
+    const-string v2, "too much extracted data"
 
     invoke-static {v1, v2, v8, v7, v0}, Lx81uH1X;->rj2oTU(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/util/ArrayList;)V
 
