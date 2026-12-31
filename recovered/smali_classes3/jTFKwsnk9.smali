@@ -416,7 +416,7 @@
 
     if-eqz v6, :cond_a
 
-    const-string v0, "Impor file .kfpack untuk menambahkan shader dan efek kustom ke Tsuki, atau pindai folder Unduhan dan Telegram."
+    const-string v0, "Impor file .kfpack untuk menambahkan shader dan efek kustom ke Tsuki, atau pindai folder Unduhan."
 
     goto :goto_6
 

@@ -592,7 +592,7 @@
 
     invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    const-string v1, "telegram_url"
+    const-string v1, "channel_url"
 
     iget-object v2, p0, LlavxrMEB;->iAaOLnv:Ljava/lang/String;
 

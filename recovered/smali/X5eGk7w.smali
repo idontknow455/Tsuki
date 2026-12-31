@@ -49,6 +49,8 @@
 
     const-string v11, "Expression Controls"
 
+    const-string v12, "Sapphire"
+
     const-string v0, "Blur"
 
     const-string v1, "Warna"
@@ -69,7 +71,7 @@
 
     const-string v9, "Transisi"
 
-    filled-new-array/range {v0 .. v11}, [Ljava/lang/String;
+    filled-new-array/range {v0 .. v12}, [Ljava/lang/String;
 
     move-result-object v0
 
@@ -4186,6 +4188,8 @@
     move-result-object v0
 
     sput-object v0, LX5eGk7w;->VqSO4Lt:Ljava/util/ArrayList;
+
+    invoke-static {v0}, Lcom/tsuki/mai/sapphire/BuiltinSapphire;->install(Ljava/util/ArrayList;)V
 
     invoke-static {v0, v4}, LvughN;->nRQYckxJL(Ljava/lang/Iterable;I)I
 

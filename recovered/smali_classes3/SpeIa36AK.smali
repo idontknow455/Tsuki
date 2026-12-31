@@ -413,7 +413,7 @@
 
     move-result-object v14
 
-    const-string v15, "telegram_url"
+    const-string v15, "channel_url"
 
     invoke-virtual {v0, v15, v1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

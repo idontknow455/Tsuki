@@ -34,12 +34,12 @@
 
     if-eqz p1, :cond_0
 
-    const-string v0, "Memindai Unduhan & Telegram..."
+    const-string v0, "Memindai Unduhan..."
 
     goto :goto_0
 
     :cond_0
-    const-string v0, "Scanning Downloads & Telegram..."
+    const-string v0, "Scanning Downloads..."
 
     :goto_0
     iget-object v1, p0, Lj2Itpibbdl;->VjuiSz15:Landroid/app/Activity;

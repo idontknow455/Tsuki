@@ -109,7 +109,7 @@ Supported `@icon` names:
 1. Save the code as a UTF-8 `.js` file, for example `My Tool.js`.
 2. In Tsuki, open **Settings, Scripts** (or tap the `+` button on the editor side rail):
    - **Install from file:** pick the `.js` file with the Android file picker.
-   - **Scan Downloads and Telegram:** scans `Download`, `Download/Telegram`, and `Telegram Documents` automatically.
+   - **Scan Downloads:** scans the `Download` folder automatically.
 3. Open a project, tap the `</>` tab at the screen edge, and pick your script.
 
 Test on a duplicate project first. If something goes wrong, one Undo tap reverts the script's action, and Tsuki shows the error with its line number: `Error (line N): ...`.

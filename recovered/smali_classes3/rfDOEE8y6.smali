@@ -891,12 +891,12 @@
     :goto_7
     if-eqz v22, :cond_a
 
-    const-string v1, "Pindai folder Unduhan & Telegram untuk file .kfpack"
+    const-string v1, "Pindai folder Unduhan untuk file .kfpack"
 
     goto :goto_8
 
     :cond_a
-    const-string v1, "Scan Downloads and Telegram folders for .kfpack suites"
+    const-string v1, "Scan Downloads folder for .kfpack suites"
 
     :goto_8
     const/high16 v6, 0x42380000    # 46.0f

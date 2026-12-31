@@ -321,29 +321,10 @@
     return-object p0
 
     :pswitch_0
-    :try_start_5
-    new-instance v0, Landroid/content/Intent;
+sget-object p0, LRHta768t;->f6rOkeW:LRHta768t;
+return-object p0
 
-    const-string v1, "android.intent.action.VIEW"
-
-    const-string v2, "https://discord.gg/NUcyZ7UhK3"
-
-    invoke-static {v2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
-    move-result-object v2
-
-    invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
-
-    invoke-virtual {p0, v0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_3
-
-    :catchall_3
-    sget-object p0, LRHta768t;->f6rOkeW:LRHta768t;
-
-    return-object p0
-
-    :pswitch_1
+:pswitch_1
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const-string v0, "tsuki_settings"

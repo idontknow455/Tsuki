@@ -1,0 +1,605 @@
+{
+  "schema": 1,
+  "repo": "Tsuki-repo (recovered apktool source tree)",
+  "build": {
+    "sourceOfTruth": "recovered/",
+    "localCommand": "java -jar apktool.jar b recovered -o Suki_unsigned.apk",
+    "ciWorkflow": ".github/workflows/build.yml",
+    "ciArtifact": "Suki-apk",
+    "apktoolVersion": "2.11.1",
+    "notes": [
+      "recovered/build contains tracked apktool intermediates; restore them after local builds so stale binaries are not committed."
+    ]
+  },
+  "smaliMap": {
+    "smali/X5eGk7w.smali": {
+      "role": "Effect catalog + category registry",
+      "details": [
+        "<clinit> builds category list (includes 'Sapphire' at index 12)",
+        "VqSO4Lt:ArrayList holds registered effect instances",
+        "whjgU:List built-in effect ids",
+        "BuiltinSapphire.install(VqSO4Lt) called at end of <clinit>",
+        "f6rOkeW(Z)LRq51cP; and whjgU(String)LObpsH; lookup helpers"
+      ],
+      "fields": [
+        "VqSO4Lt",
+        "f6rOkeW",
+        "whjgU",
+        "qLct9R1Ik"
+      ]
+    },
+    "smali/uQWw0DwbQ.smali": {
+      "role": "Plugin/built-in pack parser + validator",
+      "details": [
+        "ul9uLJUM(List)LBwRocq; parses a pack from (name,bytes) entries (GSvX4M34i)",
+        "whjgU(...) parses effect JSON (params, colors, points, presets, thumbnail values, passes)",
+        "validates manifest, effect schema, shader size/loops/uniforms via mQDkU",
+        "categories list includes 'Sapphire'"
+      ]
+    },
+    "smali_classes2/BwRocq.smali": {
+      "role": "Parse result wrapper returned by uQWw0DwbQ.ul9uLJUM; carries error/effects lists (ADIKda/AAWjF6fH etc.)"
+    },
+    "smali/GSvX4M34i.smali": {
+      "role": "Simple (entryName:String, bytes:[B) pair used to feed pack zip entries into parser"
+    },
+    "smali/BoPifn.smali": {
+      "role": "One parsed plugin effect; constructor(u4c2o5s, String, ArrayList, ObpsH). Built-in effects appended from parser result to X5eGk7w.VqSO4Lt"
+    },
+    "smali/ObpsH.smali": {
+      "role": "Effect definition interface/type (built-in definitions in X5eGk7w and parsed packs)"
+    },
+    "smali/mQDkU.smali": {
+      "role": "Static GLSL shader checker used by pack parser",
+      "rules": [
+        "max shader size 0x8000 bytes (32768)",
+        "comments stripped before checks",
+        "#version / #extension forbidden (api 1)",
+        "requires void main( and gl_FragColor",
+        "while/do forbidden",
+        "all for-loop headers must use constant bounds, constant non-zero step, <=256 iterations; int loops need whole-number constants",
+        "uniforms: built-ins uTexture/uInput/uOriginal/uPrev=sampler2D, uTexelSize/uSrcTexelSize=vec2, uTime/uLayerDuration/uPyramidScale/uHeadroom=float, uLayerRect=vec4; parameter uniforms must be float; forbidden: uEffectBackdrop,uLut,uSpectrum,uMap,uLayerToLocal,uLocalToUv,uLayerMask,uUseLayerMask"
+      ]
+    },
+    "smali/com/tsuki/mai/sapphire/BuiltinSapphire.smali": {
+      "role": "GENERATED built-in Sapphire payload loader (do not hand-edit)",
+      "details": [
+        "decodePack0/1/2 decode base64 chunks (24000 chars per const-string) with android.util.Base64",
+        "install(ArrayList) calls installPack for each pack inside try/catch(Throwable)",
+        "installPack feeds GSvX4M34i entries to uQWw0DwbQ.ul9uLJUM, appends BoPifn effect list to X5eGk7w.VqSO4Lt"
+      ],
+      "generator": "tools/sapphire/build_payload.py"
+    }
+  },
+  "sapphireBuiltin": {
+    "generator": "tools/sapphire/",
+    "generatorCmd": "python tools/sapphire/build_payload.py (then rebuild APK)",
+    "packFormat": {
+      "format": 1,
+      "api": 1,
+      "manifest": "manifest.json",
+      "effectFiles": "effects/<id>/effect.json + passN.frag",
+      "packCapacityEntries": 60,
+      "licence": "CC0-1.0"
+    },
+    "category": "Sapphire",
+    "effectCount": 40,
+    "paramCount": 701,
+    "packs": [
+      {
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "effects": 18
+      },
+      {
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "effects": 19
+      },
+      {
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "effects": 3
+      }
+    ],
+    "effects": [
+      {
+        "id": "s_shake",
+        "name": "S_Shake",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 42,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_time_slice",
+        "name": "S_TimeSlice",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 4,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_hotspots",
+        "name": "S_Hotspots",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 7,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
+        "id": "s_blur",
+        "name": "S_Blur",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 11,
+        "passes": 2,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_blur_directional",
+        "name": "S_BlurDirectional",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 16,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_blur_chroma",
+        "name": "S_BlurChroma",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 10,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_blur_motion",
+        "name": "S_BlurMotion",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 17,
+        "passes": 1,
+        "colors": 0,
+        "points": 3
+      },
+      {
+        "id": "s_soft_focus",
+        "name": "S_SoftFocus",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 8,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_diffuse",
+        "name": "S_Diffuse",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 5,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_sharpen",
+        "name": "S_Sharpen",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 14,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_glow",
+        "name": "S_Glow",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 31,
+        "passes": 1,
+        "colors": 2,
+        "points": 0
+      },
+      {
+        "id": "s_glow_edges",
+        "name": "S_GlowEdges",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 24,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
+        "id": "s_rays",
+        "name": "S_Rays",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 39,
+        "passes": 2,
+        "colors": 2,
+        "points": 4
+      },
+      {
+        "id": "s_streaks",
+        "name": "S_Streaks",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 24,
+        "passes": 2,
+        "colors": 1,
+        "points": 3
+      },
+      {
+        "id": "s_light_leak",
+        "name": "S_LightLeak",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 94,
+        "passes": 2,
+        "colors": 10,
+        "points": 4
+      },
+      {
+        "id": "s_distort",
+        "name": "S_Distort",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 8,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_distort_chroma",
+        "name": "S_DistortChroma",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 20,
+        "passes": 1,
+        "colors": 3,
+        "points": 1
+      },
+      {
+        "id": "s_warp_waves",
+        "name": "S_WarpWaves",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 10,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_warp_transform",
+        "name": "S_WarpTransform",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 14,
+        "passes": 1,
+        "colors": 0,
+        "points": 3
+      },
+      {
+        "id": "s_warp_polar",
+        "name": "S_WarpPolar",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 11,
+        "passes": 1,
+        "colors": 0,
+        "points": 2
+      },
+      {
+        "id": "s_warp_vortex",
+        "name": "S_WarpVortex",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 10,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_kaleido_polar",
+        "name": "S_KaleidoPolar",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 10,
+        "passes": 1,
+        "colors": 0,
+        "points": 2
+      },
+      {
+        "id": "s_tile_scramble",
+        "name": "S_TileScramble",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 13,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_mosaic",
+        "name": "S_Mosaic",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 6,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_posterize",
+        "name": "S_Posterize",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 11,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_halftone",
+        "name": "S_HalfTone",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 15,
+        "passes": 1,
+        "colors": 2,
+        "points": 1
+      },
+      {
+        "id": "s_halftone_color",
+        "name": "S_HalfToneColor",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 16,
+        "passes": 1,
+        "colors": 0,
+        "points": 4
+      },
+      {
+        "id": "s_edge_detect",
+        "name": "S_EdgeDetect",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 9,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_scan_lines",
+        "name": "S_ScanLines",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 17,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
+        "id": "s_vignette",
+        "name": "S_Vignette",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 17,
+        "passes": 1,
+        "colors": 1,
+        "points": 1
+      },
+      {
+        "id": "s_grain",
+        "name": "S_Grain",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 14,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
+        "id": "s_caustics",
+        "name": "S_Caustics",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 22,
+        "passes": 1,
+        "colors": 2,
+        "points": 1
+      },
+      {
+        "id": "s_sparkles",
+        "name": "S_Sparkles",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 28,
+        "passes": 1,
+        "colors": 1,
+        "points": 3
+      },
+      {
+        "id": "s_hue_sat_bright",
+        "name": "S_HueSatBright",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 8,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
+        "id": "s_tint",
+        "name": "S_Tint",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 9,
+        "passes": 1,
+        "colors": 2,
+        "points": 0
+      },
+      {
+        "id": "s_monochrome",
+        "name": "S_Monochrome",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 5,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_threshold",
+        "name": "S_Threshold",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 9,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
+        "id": "s_gamma",
+        "name": "S_Gamma",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 16,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_invert",
+        "name": "S_Invert",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 16,
+        "passes": 1,
+        "colors": 2,
+        "points": 0
+      },
+      {
+        "id": "s_film_effect",
+        "name": "S_FilmEffect",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 41,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      }
+    ],
+    "designRules": [
+      "Real documented Boris FX Sapphire AE parameter labels/defaults/ranges/options; checked against tools/sapphire/sapphire_docs.json by sapphire_lib.check_effect",
+      "Host-only controls (Mocha/masks/mattes/layer pickers/preset buttons/overlay Show widgets/opacity mode) intentionally omitted, not faked",
+      "2D params expanded to paired scalar params + points entry",
+      "Colours expanded to scalar channels + colors entry",
+      "Parameter IDs and option order are stable (projects keyframe by ID/index)",
+      "Shaders are GLSL ES 1.00, mobile-optimised, bounded loops, premultiplied alpha at pass boundaries",
+      "S_TimeSlice uses a documented spatial slit-scan approximation because SHADER-mode plugins have no temporal frame access"
+    ]
+  },
+  "removedIntegrations": {
+    "telegram": {
+      "summary": "Entire com.tsuki.mai.auth package (57 smali files: AccountPolicyManager + inner classes, AccountPolicy, TelegramGateOverlay + 26 inners, AuthConfig, SecureAuthStore, ProfileSheetAction, FirebaseAuthRestClient, ...) deleted and replaced by a minimal stub AccountPolicyManager.",
+      "stubMethods": [
+        "checkFeatureOrNotify(Context,String)Z -> true",
+        "isFeatureAllowed(String)Z -> true",
+        "isProUnlocked()Z -> true",
+        "onActivityCreate(Activity)V -> no-op",
+        "onActivityResume(Activity)V -> no-op"
+      ],
+      "externalCallSites": [
+        "smali/lw0.smali",
+        "smali/OI9BOFd.smali",
+        "smali/nz7Qygf.smali",
+        "smali/PtUQhzTIf.smali",
+        "smali_classes2/mFRjVOUR.smali",
+        "smali_classes3/KfSuiteUi.smali",
+        "smali_classes3/YRGtOdXc.smali"
+      ],
+      "uiAndStrings": [
+        "PtUQhzTIf profile sheet: removed Telegram and Member ID rows",
+        "res/values/strings.xml + public.xml: removed tsuki_telegram_bot and tsuki_worker_url",
+        "removed Telegram mentions from Downloads scanner status strings (j2Itpibbdl, rfDOEE8y6, jTFKwsnk9) and JS guide asset",
+        "lavxrMEB/SpeIa36AK: config key telegram_url renamed channel_url (host-only field unused)"
+      ],
+      "discord": [
+        "XYyjqFp pswitch_0 (Discord invite URL https://discord.gg/NUcyZ7UhK3) replaced with no-op"
+      ]
+    },
+    "forcedUpdate": {
+      "summary": "GitHub-hosted remote update config fetch and update/maintenance dialog enforcement disabled; app no longer checks minimum_version/minimum_build and never shows the update-required/maintenance gate.",
+      "changes": [
+        "YRGtOdXc.c3kDDFvK3(Activity,lavxrMEB) -> no-op (previously scheduled update/maintenance check)",
+        "YRGtOdXc.w0KhwPmH4(Activity,lavxrMEB,int) -> no-op, former 1800-line update dialog (incl. Telegram channel button) removed",
+        "YRGtOdXc.sJLpDVHI(MainActivity): removed initial config evaluation and background remote-config fetch",
+        "hVmNpvfJju.run() :pswitch_4 (version comparison + update dialog invocation) -> return-void",
+        "smali_classes3/tQz9ze64.smali deleted (only used by removed update dialog)",
+        "nxVuPiezEV/lavxrMEB/SpeIa36AK classes retained (harmless config holder/parser) but nothing gates on them"
+      ]
+    }
+  },
+  "verification": [
+    "python tools/sapphire/build_payload.py: 40 effects, 701 params, all shaders compile (glslang) and pass pack_core.validate_effect + docs check_effect",
+    "Replica of mQDkU static shader rules on all 44 shader files in 3 packs: 0 errors",
+    "Uniform replica: 1009 uniform declarations vs 701 params/built-ins: 0 unbound/mistyped/forbidden",
+    "Local apktool 2.11.1 build succeeds; APK dex scan has no telegram/kagedrop/discord URL byte strings",
+    "No Android device/emulator available: runtime rendering not exercised"
+  ]
+}

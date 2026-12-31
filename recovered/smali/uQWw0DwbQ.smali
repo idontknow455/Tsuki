@@ -17,7 +17,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 9
+    .locals 10
 
     const-string v0, "png"
 
@@ -41,6 +41,8 @@
 
     const-string v8, "Transisi"
 
+    const-string v9, "Sapphire"
+
     const-string v1, "Blur"
 
     const-string v2, "Warna"
@@ -53,7 +55,7 @@
 
     const-string v6, "Generator"
 
-    filled-new-array/range {v1 .. v8}, [Ljava/lang/String;
+    filled-new-array/range {v1 .. v9}, [Ljava/lang/String;
 
     move-result-object v0
 

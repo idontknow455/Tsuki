@@ -739,46 +739,6 @@
 
     invoke-static/range {v19 .. v26}, LmkhcLAB;->K9OlLG(Ljava/lang/String;Ljava/lang/String;JLOeH2scV0n;LA9wpCYS;II)V
 
-    const-string v19, "Telegram"
-
-    invoke-static {}, Lcom/tsuki/mai/auth/AccountPolicyManager;->getProfileTelegramSummary()Ljava/lang/String;
-
-    move-result-object v20
-
-    sget-wide v21, LXcKdE5p6S;->LjzdkTaiR:J
-
-    new-instance v0, Lcom/tsuki/mai/auth/ProfileSheetAction;
-
-    invoke-direct {v0, v15}, Lcom/tsuki/mai/auth/ProfileSheetAction;-><init>(Landroid/content/Context;)V
-
-    const/16 v25, 0x0
-
-    const/16 v26, 0x0
-
-    move-object/from16 v23, v0
-
-    move-object/from16 v24, v1
-
-    invoke-static/range {v19 .. v26}, LmkhcLAB;->K9OlLG(Ljava/lang/String;Ljava/lang/String;JLOeH2scV0n;LA9wpCYS;II)V
-
-    const-string v19, "Member ID"
-
-    invoke-static {}, Lcom/tsuki/mai/auth/AccountPolicyManager;->getProfileMemberSummary()Ljava/lang/String;
-
-    move-result-object v20
-
-    sget-wide v21, LXcKdE5p6S;->BeCsUfuE:J
-
-    new-instance v0, Lcom/tsuki/mai/auth/ProfileSheetAction;
-
-    invoke-direct {v0, v15}, Lcom/tsuki/mai/auth/ProfileSheetAction;-><init>(Landroid/content/Context;)V
-
-    move-object/from16 v23, v0
-
-    move-object/from16 v24, v1
-
-    invoke-static/range {v19 .. v26}, LmkhcLAB;->K9OlLG(Ljava/lang/String;Ljava/lang/String;JLOeH2scV0n;LA9wpCYS;II)V
-
     goto :goto_16
 
     :cond_13
