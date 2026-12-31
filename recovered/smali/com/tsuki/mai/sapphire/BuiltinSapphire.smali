@@ -100,7 +100,7 @@
     :loop_entries
     invoke-virtual {v2}, Ljava/util/zip/ZipInputStream;->getNextEntry()Ljava/util/zip/ZipEntry;
     move-result-object v3
-    if-nez v3, :done_entries
+    if-eqz v3, :done_entries
 
     invoke-virtual {v3}, Ljava/util/zip/ZipEntry;->isDirectory()Z
     move-result v4
@@ -134,11 +134,15 @@
 
     invoke-static {v0}, LuQWw0DwbQ;->ul9uLJUM(Ljava/util/List;)LBwRocq;
     move-result-object v0
-    if-nez v0, :ret
-    iget-object v1, v0, LBwRocq;->ADIKda:Ljava/lang/Object;
-    if-nez v1, :ret
-    iget-object v1, v0, LBwRocq;->AAWjF6fH:Ljava/lang/Object;
-    if-nez v1, :ret
+    if-eqz v0, :ret
+    iget-object v1, v0, LBwRocq;->QVd7WzeM:Ljava/lang/Object;
+    instance-of v2, v1, Ljava/util/List;
+    if-eqz v2, :ret
+    check-cast v1, Ljava/util/List;
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+    move-result v2
+    if-eqz v2, :ret
+    iget-object v1, v0, LBwRocq;->ETXmI:Ljava/lang/Object;
     instance-of v2, v1, Ljava/util/List;
     if-eqz v2, :ret
     check-cast v1, Ljava/util/List;
@@ -154,7 +158,7 @@
     if-eqz v3, :next_fx
     check-cast v2, LBoPifn;
     iget-object v2, v2, LBoPifn;->whjgU:LObpsH;
-    if-nez v2, :next_fx
+    if-eqz v2, :next_fx
     invoke-virtual {p0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
     :next_fx
     add-int/lit8 v0, v0, 0x1
