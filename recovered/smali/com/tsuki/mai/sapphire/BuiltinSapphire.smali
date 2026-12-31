@@ -142,7 +142,7 @@
     invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
     move-result v2
     if-eqz v2, :ret
-    iget-object v1, v0, LBwRocq;->ETXmI:Ljava/lang/Object;
+    iget-object v1, v0, LBwRocq;->AAWjF6fH:Ljava/lang/Object;
     instance-of v2, v1, Ljava/util/List;
     if-eqz v2, :ret
     check-cast v1, Ljava/util/List;

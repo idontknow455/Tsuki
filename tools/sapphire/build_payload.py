@@ -237,7 +237,7 @@ def build_helper(packs):
     lines.append('    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z')
     lines.append('    move-result v2')
     lines.append('    if-eqz v2, :ret')
-    lines.append('    iget-object v1, v0, LBwRocq;->ETXmI:Ljava/lang/Object;')
+    lines.append('    iget-object v1, v0, LBwRocq;->AAWjF6fH:Ljava/lang/Object;')
     lines.append('    instance-of v2, v1, Ljava/util/List;')
     lines.append('    if-eqz v2, :ret')
     lines.append('    check-cast v1, Ljava/util/List;')
