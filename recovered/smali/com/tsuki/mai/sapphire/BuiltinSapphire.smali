@@ -112,7 +112,8 @@
     invoke-virtual {v2, v1}, Ljava/util/zip/ZipInputStream;->read([B)I
     move-result v5
     if-lez v5, :done_read
-    invoke-virtual {v4, v1, v5}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+    const/4 v6, 0x0
+    invoke-virtual {v4, v1, v6, v5}, Ljava/io/ByteArrayOutputStream;->write([BII)V
     goto :loop_read
 
     :done_read
