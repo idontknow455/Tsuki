@@ -20,7 +20,10 @@ jobs:
       - name: Generate and validate built-in Sapphire effects
         run: python3 tools/sapphire/build_payload.py
       - name: Build
-        run: java -jar apktool.jar b recovered -o Suki_unsigned.apk
+        run: |
+          # Tracked recovered/build dex files are stale intermediates; force a clean smali compile.
+          rm -rf recovered/build
+          java -jar apktool.jar b recovered -o Suki_unsigned.apk
       - name: Sign
         run: java -jar uber-apk-signer.jar --apks Suki_unsigned.apk --out signed_out
       - uses: actions/upload-artifact@v4

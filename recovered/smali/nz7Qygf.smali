@@ -133,29 +133,23 @@
 .end method
 
 .method public static f6rOkeW()LzB4Pml1Uz;
-    .locals 1
-
-    sget-object v0, Lnz7Qygf;->f6rOkeW:LbW8tfPp;
-
-    invoke-virtual {v0}, LbW8tfPp;->getValue()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Boolean;
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
+    .locals 3
 
     sget-object v0, Lnz7Qygf;->UgSSdblux:LzB4Pml1Uz;
 
-    return-object v0
+    if-nez v0, :cond_0
+
+    new-instance v0, LzB4Pml1Uz;
+
+    const-string v1, "tsuki_pro_receipt"
+
+    const-string v2, "tsuki_pro_signature"
+
+    invoke-direct {v0, v1, v2}, LzB4Pml1Uz;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lnz7Qygf;->UgSSdblux:LzB4Pml1Uz;
 
     :cond_0
-    const/4 v0, 0x0
-
     return-object v0
 .end method
 

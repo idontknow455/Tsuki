@@ -25,13 +25,16 @@ ORDER = [
     # blur + sharpen
     's_blur', 's_blur_directional', 's_blur_chroma', 's_blur_motion', 's_soft_focus', 's_diffuse', 's_sharpen',
     # light
-    's_glow', 's_glow_edges', 's_rays', 's_streaks', 's_light_leak',
+    's_glow', 's_glow_aura', 's_glow_edges', 's_rays', 's_edge_rays', 's_streaks', 's_light_leak',
     # distort / warp
-    's_distort', 's_distort_chroma', 's_warp_waves', 's_warp_transform', 's_warp_polar', 's_warp_vortex',
-    's_kaleido_polar', 's_tile_scramble', 's_mosaic',
+    's_distort', 's_distort_chroma', 's_warp_waves', 's_warp_transform', 's_warp_bubble', 's_warp_chroma',
+    's_warp_polar', 's_warp_vortex', 's_kaleido_polar', 's_tile_scramble', 's_mosaic',
     # stylize
-    's_posterize', 's_halftone', 's_halftone_color', 's_edge_detect', 's_scan_lines', 's_vignette', 's_grain',
-    's_caustics', 's_sparkles',
+    's_posterize', 's_halftone', 's_halftone_color', 's_edge_detect', 's_edge_colorize', 's_emboss',
+    's_scan_lines', 's_vignette', 's_grain', 's_flicker', 's_caustics', 's_sparkles',
+    's_psyko_blobs', 's_psyko_stripes', 's_texture_plasma',
+    # damage / film + video artefacts
+    's_film_damage', 's_tv_damage',
     # colour
     's_hue_sat_bright', 's_tint', 's_monochrome', 's_threshold', 's_gamma', 's_invert', 's_film_effect',
 ]
@@ -39,7 +42,7 @@ ORDER = [
 MODULES = [
     ('fx_shake', 'build'), ('fx_timeslice', 'build'), ('fx_hotspots', 'build'),
     ('fx_blurs', 'ALL'), ('fx_light', 'ALL'), ('fx_warp', 'ALL'), ('fx_stylize', 'ALL'),
-    ('fx_color', 'ALL'), ('fx_lightleak', 'ALL'),
+    ('fx_color', 'ALL'), ('fx_lightleak', 'ALL'), ('fx_extra', 'ALL'), ('fx_damage', 'ALL'),
 ]
 
 PACK_CAPACITY = 60      # plugin format cap is 64 entries (manifest counts as one)

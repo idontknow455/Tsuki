@@ -1,4 +1,17 @@
-﻿"""Sapphire built-in: S_TimeSlice (single-frame temporal approximation)."""
+﻿"""Sapphire built-in: S_TimeSlice (single-frame spatial approximation).
+
+Real Sapphire TimeSlice re-renders the layer at a different frame for every
+slice. API-1 pass shaders only see the current frame (uPrev is the pass input,
+not the previous frame), so Tsuki cannot fetch neighbouring frames. This
+version keeps the exact slice geometry of the effect (equal metric-width slices
+along Slice Direction) and approximates the temporal offset of each slice with
+a bounded, edge-clamped displacement along the slice lines:
+- slices always stay glued to the frame (no holes / transparent seams);
+- Frame Offset slides every slice along the slice lines, with a soft limit so
+  extreme offsets do not tear the image apart;
+- Interp Frames interpolates fractional frame references (e.g. above 64 slices
+  or fractional Frame Offset) instead of snapping to the nearest frame.
+"""
 from pack_core import make_effect
 from sapphire_lib import S, B, check_effect
 
@@ -15,58 +28,45 @@ uniform vec2 uTexelSize;
 varying vec2 vTex;
 {UNIFORMS}
 
-vec4 fetchWrap(vec2 uv) {
-    if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) return vec4(0.0);
-    return texture2D(uTexture, uv);
-}
-
-vec2 sliceOffset(float rel, vec2 acrossAxis, vec2 alongAxis, float n) {
-    // No temporal history is available to API-1 shaders, so each time slice is
-    // represented as a slit-scan sample displaced along the slice. The relative
-    // frame number is the displacement phase.
-    float shift = rel * (0.25 / max(n, 1.0));
-    return alongAxis * shift;
-}
+const float PIXEL_SHIFT = 0.012;   // per-frame displacement along the slice lines, in frame heights
+const float SAMPLE_CAP = 64.0;     // above this many slices the frame references are spread out
 
 void main() {
-    vec4 orig = texture2D(uTexture, vTex);
-    vec2 aspectV = vec2(uTexelSize.y / uTexelSize.x, 1.0);
-    float aspect = aspectV.x;
+    float aspect = max(uTexelSize.y / max(uTexelSize.x, 0.000001), 0.000001);
     float ang = radians(uSliceDirection);
-    // At 0 degrees slices are vertical (left->right across X); at 90 horizontal (top->bottom).
-    vec2 A = vec2(cos(ang), sin(ang));
-    vec2 T = vec2(-A.y, A.x);
-    vec2 p = (vTex - 0.5) * aspectV;
-    vec2 Au = vec2(A.x / aspect, A.y);
-    vec2 Tu = vec2(T.x / aspect, T.y);
+    vec2 A = vec2(cos(ang), sin(ang));   // slice order direction (0 = left->right, 90 = top->bottom)
+    vec2 T = vec2(-A.y, A.x);            // along the slice lines
+    vec2 P = (vTex - 0.5) * vec2(aspect, 1.0);
+    float halfSpan = max(0.5 * (abs(A.x) * aspect + abs(A.y)), 0.0001);
+    float t01 = clamp(dot(P, A) / (2.0 * halfSpan) + 0.5, 0.0, 0.999999);
     float N = max(uSliceNumber, 1.0);
-    float halfW = 0.5 * (abs(Au.x) + abs(Au.y));
-    float t01 = clamp(dot(vTex - 0.5, Au) / (2.0 * max(halfW, 0.0001)) + 0.5, 0.0, 0.99999);
-    float cell = t01 * N;
-    float n = floor(cell);
-    float f = fract(cell);
-    float rel = (n - 0.5 * (N - 1.0)) + uFrameOffset;
-    vec4 c = vec4(0.0);
+    float n = floor(t01 * N);
+
+    // Spread frame references when there are more slices than the 64-sample
+    // budget, and softly limit very large Frame Offset values.
+    float spread = min(1.0, SAMPLE_CAP / N);
+    float limit = max(1.25 * min(N, SAMPLE_CAP), 2.0);
+    float off = limit * 0.63661977 * atan(uFrameOffset * 1.57079633 / limit);
+    float relFrames = (n - 0.5 * (N - 1.0)) * spread + off;
+    float frames;
     if (uInterpFrames > 0.5) {
-        float cf = cell - 0.5 * (N - 1.0) + uFrameOffset;
-        float f0 = floor(cf);
-        float t = fract(cf);
-        vec2 o0 = sliceOffset(f0, Au, Tu, N);
-        vec2 o1 = sliceOffset(f0 + 1.0, Au, Tu, N);
-        vec2 uv = vTex + mix(o0, o1, t);
-        c = fetchWrap(uv);
+        frames = relFrames;
     } else {
-        vec2 o = sliceOffset(rel, Au, Tu, N);
-        c = fetchWrap(vTex + o);
+        frames = floor(relFrames + 0.5);
     }
-    gl_FragColor = c * orig.a > 0.0 ? c : c; // pass through premultiplied sampling
+
+    vec2 suv = vTex + vec2(T.x / aspect, T.y) * (frames * PIXEL_SHIFT);
+    vec2 halfTex = 0.5 * uTexelSize;
+    vec2 uv = clamp(suv, halfTex, vec2(1.0) - halfTex);
+    gl_FragColor = texture2D(uTexture, uv);
 }
 """
-# Keep alpha from the sampled slice; fall back to origin alpha when the sample went outside.
-SHADER = SHADER.replace(
-    "    gl_FragColor = c * orig.a > 0.0 ? c : c; // pass through premultiplied sampling",
-    "    if (c.a <= 0.0001) c = orig;\n    gl_FragColor = c;"
-)
+
+PRESETS = [
+    {'id': 'classic', 'label': 'Classic 12', 'values': {'sliceDirection': 90, 'sliceNumber': 12, 'frameOffset': 0}},
+    {'id': 'helix', 'label': 'Helix Sweep', 'values': {'sliceDirection': 90, 'sliceNumber': 24, 'frameOffset': 6}},
+    {'id': 'vertical', 'label': 'Vertical Slices', 'values': {'sliceDirection': 0, 'sliceNumber': 16, 'frameOffset': 4}},
+]
 
 
 def build():
@@ -74,7 +74,7 @@ def build():
     if errs:
         raise SystemExit('S_TimeSlice docs mismatch:\n  ' + '\n  '.join(errs))
     return make_effect(
-        's_time_slice', 'S_TimeSlice', 'Sapphire', params=PARAMS, shaders=[SHADER],
+        's_time_slice', 'S_TimeSlice', 'Sapphire', params=PARAMS, shaders=[SHADER], presets=PRESETS,
         newInstanceValues={'sliceNumber': 12, 'frameOffset': 0},
         thumbnailValues={'sliceNumber': 12, 'frameOffset': 4},
         thumbnailStyle='split',

@@ -8,8 +8,11 @@
     "ciArtifact": "Suki-apk",
     "apktoolVersion": "2.11.1",
     "notes": [
-      "recovered/build contains tracked apktool intermediates; restore them after local builds so stale binaries are not committed."
-    ]
+      "recovered/build contains tracked apktool intermediates; restore them after local builds so stale binaries are not committed.",
+      "recovered/build/apk/classes*.dex are stale (still contain removed Telegram/auth/discord strings) and apktool reuses them incrementally; always delete recovered/build before building. The CI workflow does rm -rf recovered/build.",
+      "tools/sapphire/build, tools/sapphire/__pycache__ and tools/sapphire/glslang are local build artifacts/tools and are gitignored."
+    ],
+    "cleanBuildRequired": true
   },
   "smaliMap": {
     "smali/X5eGk7w.smali": {
@@ -83,59 +86,32 @@
       "licence": "CC0-1.0"
     },
     "category": "Sapphire",
-    "effectCount": 40,
-    "paramCount": 701,
+    "effectCount": 52,
+    "paramCount": 1110,
     "packs": [
       {
         "pack": 1,
         "manifestId": "tsuki.sapphire.builtin1",
-        "effects": 18
+        "effects": 17,
+        "passes": 25,
+        "zipBytes": 63033
       },
       {
         "pack": 2,
         "manifestId": "tsuki.sapphire.builtin2",
-        "effects": 19
+        "effects": 19,
+        "passes": 19,
+        "zipBytes": 48402
       },
       {
         "pack": 3,
         "manifestId": "tsuki.sapphire.builtin3",
-        "effects": 3
+        "effects": 16,
+        "passes": 18,
+        "zipBytes": 54561
       }
     ],
     "effects": [
-      {
-        "id": "s_shake",
-        "name": "S_Shake",
-        "category": "Sapphire",
-        "pack": 1,
-        "manifestId": "tsuki.sapphire.builtin1",
-        "params": 42,
-        "passes": 1,
-        "colors": 0,
-        "points": 0
-      },
-      {
-        "id": "s_time_slice",
-        "name": "S_TimeSlice",
-        "category": "Sapphire",
-        "pack": 1,
-        "manifestId": "tsuki.sapphire.builtin1",
-        "params": 4,
-        "passes": 1,
-        "colors": 0,
-        "points": 0
-      },
-      {
-        "id": "s_hotspots",
-        "name": "S_Hotspots",
-        "category": "Sapphire",
-        "pack": 1,
-        "manifestId": "tsuki.sapphire.builtin1",
-        "params": 7,
-        "passes": 1,
-        "colors": 1,
-        "points": 0
-      },
       {
         "id": "s_blur",
         "name": "S_Blur",
@@ -144,6 +120,17 @@
         "manifestId": "tsuki.sapphire.builtin1",
         "params": 11,
         "passes": 2,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_blur_chroma",
+        "name": "S_BlurChroma",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 10,
+        "passes": 1,
         "colors": 0,
         "points": 1
       },
@@ -159,17 +146,6 @@
         "points": 0
       },
       {
-        "id": "s_blur_chroma",
-        "name": "S_BlurChroma",
-        "category": "Sapphire",
-        "pack": 1,
-        "manifestId": "tsuki.sapphire.builtin1",
-        "params": 10,
-        "passes": 1,
-        "colors": 0,
-        "points": 1
-      },
-      {
         "id": "s_blur_motion",
         "name": "S_BlurMotion",
         "category": "Sapphire",
@@ -179,17 +155,6 @@
         "passes": 1,
         "colors": 0,
         "points": 3
-      },
-      {
-        "id": "s_soft_focus",
-        "name": "S_SoftFocus",
-        "category": "Sapphire",
-        "pack": 1,
-        "manifestId": "tsuki.sapphire.builtin1",
-        "params": 8,
-        "passes": 1,
-        "colors": 0,
-        "points": 1
       },
       {
         "id": "s_diffuse",
@@ -203,15 +168,15 @@
         "points": 1
       },
       {
-        "id": "s_sharpen",
-        "name": "S_Sharpen",
+        "id": "s_edge_rays",
+        "name": "S_EdgeRays",
         "category": "Sapphire",
         "pack": 1,
         "manifestId": "tsuki.sapphire.builtin1",
-        "params": 14,
-        "passes": 1,
-        "colors": 0,
-        "points": 0
+        "params": 37,
+        "passes": 2,
+        "colors": 1,
+        "points": 4
       },
       {
         "id": "s_glow",
@@ -221,6 +186,17 @@
         "manifestId": "tsuki.sapphire.builtin1",
         "params": 31,
         "passes": 1,
+        "colors": 2,
+        "points": 0
+      },
+      {
+        "id": "s_glow_aura",
+        "name": "S_GlowAura",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 31,
+        "passes": 4,
         "colors": 2,
         "points": 0
       },
@@ -236,26 +212,15 @@
         "points": 0
       },
       {
-        "id": "s_rays",
-        "name": "S_Rays",
+        "id": "s_hotspots",
+        "name": "S_Hotspots",
         "category": "Sapphire",
         "pack": 1,
         "manifestId": "tsuki.sapphire.builtin1",
-        "params": 39,
-        "passes": 2,
-        "colors": 2,
-        "points": 4
-      },
-      {
-        "id": "s_streaks",
-        "name": "S_Streaks",
-        "category": "Sapphire",
-        "pack": 1,
-        "manifestId": "tsuki.sapphire.builtin1",
-        "params": 24,
-        "passes": 2,
+        "params": 7,
+        "passes": 1,
         "colors": 1,
-        "points": 3
+        "points": 0
       },
       {
         "id": "s_light_leak",
@@ -269,8 +234,41 @@
         "points": 4
       },
       {
-        "id": "s_distort",
-        "name": "S_Distort",
+        "id": "s_rays",
+        "name": "S_Rays",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 39,
+        "passes": 2,
+        "colors": 2,
+        "points": 4
+      },
+      {
+        "id": "s_shake",
+        "name": "S_Shake",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 42,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_sharpen",
+        "name": "S_Sharpen",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 14,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_soft_focus",
+        "name": "S_SoftFocus",
         "category": "Sapphire",
         "pack": 1,
         "manifestId": "tsuki.sapphire.builtin1",
@@ -280,103 +278,81 @@
         "points": 1
       },
       {
-        "id": "s_distort_chroma",
-        "name": "S_DistortChroma",
+        "id": "s_streaks",
+        "name": "S_Streaks",
         "category": "Sapphire",
         "pack": 1,
         "manifestId": "tsuki.sapphire.builtin1",
+        "params": 24,
+        "passes": 2,
+        "colors": 1,
+        "points": 3
+      },
+      {
+        "id": "s_time_slice",
+        "name": "S_TimeSlice",
+        "category": "Sapphire",
+        "pack": 1,
+        "manifestId": "tsuki.sapphire.builtin1",
+        "params": 4,
+        "passes": 1,
+        "colors": 0,
+        "points": 0
+      },
+      {
+        "id": "s_distort",
+        "name": "S_Distort",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 8,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_distort_chroma",
+        "name": "S_DistortChroma",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
         "params": 20,
         "passes": 1,
         "colors": 3,
         "points": 1
       },
       {
-        "id": "s_warp_waves",
-        "name": "S_WarpWaves",
+        "id": "s_edge_colorize",
+        "name": "S_EdgeColorize",
         "category": "Sapphire",
-        "pack": 1,
-        "manifestId": "tsuki.sapphire.builtin1",
-        "params": 10,
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 19,
+        "passes": 1,
+        "colors": 5,
+        "points": 0
+      },
+      {
+        "id": "s_edge_detect",
+        "name": "S_EdgeDetect",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 9,
         "passes": 1,
         "colors": 0,
         "points": 0
       },
       {
-        "id": "s_warp_transform",
-        "name": "S_WarpTransform",
-        "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 14,
-        "passes": 1,
-        "colors": 0,
-        "points": 3
-      },
-      {
-        "id": "s_warp_polar",
-        "name": "S_WarpPolar",
-        "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 11,
-        "passes": 1,
-        "colors": 0,
-        "points": 2
-      },
-      {
-        "id": "s_warp_vortex",
-        "name": "S_WarpVortex",
+        "id": "s_emboss",
+        "name": "S_Emboss",
         "category": "Sapphire",
         "pack": 2,
         "manifestId": "tsuki.sapphire.builtin2",
         "params": 10,
         "passes": 1,
-        "colors": 0,
+        "colors": 1,
         "points": 1
-      },
-      {
-        "id": "s_kaleido_polar",
-        "name": "S_KaleidoPolar",
-        "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 10,
-        "passes": 1,
-        "colors": 0,
-        "points": 2
-      },
-      {
-        "id": "s_tile_scramble",
-        "name": "S_TileScramble",
-        "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 13,
-        "passes": 1,
-        "colors": 0,
-        "points": 1
-      },
-      {
-        "id": "s_mosaic",
-        "name": "S_Mosaic",
-        "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 6,
-        "passes": 1,
-        "colors": 0,
-        "points": 1
-      },
-      {
-        "id": "s_posterize",
-        "name": "S_Posterize",
-        "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 11,
-        "passes": 1,
-        "colors": 0,
-        "points": 0
       },
       {
         "id": "s_halftone",
@@ -401,12 +377,34 @@
         "points": 4
       },
       {
-        "id": "s_edge_detect",
-        "name": "S_EdgeDetect",
+        "id": "s_kaleido_polar",
+        "name": "S_KaleidoPolar",
         "category": "Sapphire",
         "pack": 2,
         "manifestId": "tsuki.sapphire.builtin2",
-        "params": 9,
+        "params": 10,
+        "passes": 1,
+        "colors": 0,
+        "points": 2
+      },
+      {
+        "id": "s_mosaic",
+        "name": "S_Mosaic",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 6,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_posterize",
+        "name": "S_Posterize",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 11,
         "passes": 1,
         "colors": 0,
         "points": 0
@@ -423,6 +421,17 @@
         "points": 0
       },
       {
+        "id": "s_tile_scramble",
+        "name": "S_TileScramble",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 13,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
         "id": "s_vignette",
         "name": "S_Vignette",
         "category": "Sapphire",
@@ -434,80 +443,113 @@
         "points": 1
       },
       {
-        "id": "s_grain",
-        "name": "S_Grain",
+        "id": "s_warp_bubble",
+        "name": "S_WarpBubble",
         "category": "Sapphire",
         "pack": 2,
         "manifestId": "tsuki.sapphire.builtin2",
         "params": 14,
         "passes": 1,
-        "colors": 1,
+        "colors": 0,
+        "points": 2
+      },
+      {
+        "id": "s_warp_chroma",
+        "name": "S_WarpChroma",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 26,
+        "passes": 1,
+        "colors": 3,
+        "points": 3
+      },
+      {
+        "id": "s_warp_polar",
+        "name": "S_WarpPolar",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 11,
+        "passes": 1,
+        "colors": 0,
+        "points": 2
+      },
+      {
+        "id": "s_warp_transform",
+        "name": "S_WarpTransform",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 14,
+        "passes": 1,
+        "colors": 0,
+        "points": 3
+      },
+      {
+        "id": "s_warp_vortex",
+        "name": "S_WarpVortex",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 10,
+        "passes": 1,
+        "colors": 0,
+        "points": 1
+      },
+      {
+        "id": "s_warp_waves",
+        "name": "S_WarpWaves",
+        "category": "Sapphire",
+        "pack": 2,
+        "manifestId": "tsuki.sapphire.builtin2",
+        "params": 10,
+        "passes": 1,
+        "colors": 0,
         "points": 0
       },
       {
         "id": "s_caustics",
         "name": "S_Caustics",
         "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
         "params": 22,
         "passes": 1,
         "colors": 2,
         "points": 1
       },
       {
-        "id": "s_sparkles",
-        "name": "S_Sparkles",
+        "id": "s_film_damage",
+        "name": "S_FilmDamage",
         "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 28,
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 104,
         "passes": 1,
-        "colors": 1,
-        "points": 3
-      },
-      {
-        "id": "s_hue_sat_bright",
-        "name": "S_HueSatBright",
-        "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 8,
-        "passes": 1,
-        "colors": 1,
+        "colors": 7,
         "points": 0
       },
       {
-        "id": "s_tint",
-        "name": "S_Tint",
+        "id": "s_film_effect",
+        "name": "S_FilmEffect",
         "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 9,
-        "passes": 1,
-        "colors": 2,
-        "points": 0
-      },
-      {
-        "id": "s_monochrome",
-        "name": "S_Monochrome",
-        "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 5,
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 41,
         "passes": 1,
         "colors": 0,
         "points": 0
       },
       {
-        "id": "s_threshold",
-        "name": "S_Threshold",
+        "id": "s_flicker",
+        "name": "S_Flicker",
         "category": "Sapphire",
-        "pack": 2,
-        "manifestId": "tsuki.sapphire.builtin2",
-        "params": 9,
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 14,
         "passes": 1,
-        "colors": 1,
+        "colors": 0,
         "points": 0
       },
       {
@@ -522,6 +564,28 @@
         "points": 0
       },
       {
+        "id": "s_grain",
+        "name": "S_Grain",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 14,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
+        "id": "s_hue_sat_bright",
+        "name": "S_HueSatBright",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 8,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
         "id": "s_invert",
         "name": "S_Invert",
         "category": "Sapphire",
@@ -533,15 +597,92 @@
         "points": 0
       },
       {
-        "id": "s_film_effect",
-        "name": "S_FilmEffect",
+        "id": "s_monochrome",
+        "name": "S_Monochrome",
         "category": "Sapphire",
         "pack": 3,
         "manifestId": "tsuki.sapphire.builtin3",
-        "params": 41,
+        "params": 5,
         "passes": 1,
         "colors": 0,
         "points": 0
+      },
+      {
+        "id": "s_psyko_blobs",
+        "name": "S_PsykoBlobs",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 28,
+        "passes": 1,
+        "colors": 1,
+        "points": 1
+      },
+      {
+        "id": "s_psyko_stripes",
+        "name": "S_PsykoStripes",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 24,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
+        "id": "s_sparkles",
+        "name": "S_Sparkles",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 28,
+        "passes": 1,
+        "colors": 1,
+        "points": 3
+      },
+      {
+        "id": "s_texture_plasma",
+        "name": "S_TexturePlasma",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 28,
+        "passes": 2,
+        "colors": 2,
+        "points": 2
+      },
+      {
+        "id": "s_threshold",
+        "name": "S_Threshold",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 9,
+        "passes": 1,
+        "colors": 1,
+        "points": 0
+      },
+      {
+        "id": "s_tint",
+        "name": "S_Tint",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 9,
+        "passes": 1,
+        "colors": 2,
+        "points": 0
+      },
+      {
+        "id": "s_tv_damage",
+        "name": "S_TVDamage",
+        "category": "Sapphire",
+        "pack": 3,
+        "manifestId": "tsuki.sapphire.builtin3",
+        "params": 74,
+        "passes": 2,
+        "colors": 2,
+        "points": 1
       }
     ],
     "designRules": [
@@ -551,8 +692,130 @@
       "Colours expanded to scalar channels + colors entry",
       "Parameter IDs and option order are stable (projects keyframe by ID/index)",
       "Shaders are GLSL ES 1.00, mobile-optimised, bounded loops, premultiplied alpha at pass boundaries",
-      "S_TimeSlice uses a documented spatial slit-scan approximation because SHADER-mode plugins have no temporal frame access"
-    ]
+      "S_TimeSlice uses a documented spatial slit-scan approximation because SHADER-mode plugins have no temporal frame access",
+      "S_Shake follows the measured Kfx noise/wave/wrap/motion-blur model; parameter IDs/order/defaults unchanged",
+      "S_TimeSlice rewritten (metric bands, frame-height displacement, spread cap, atan frame offset, Interp Frames, classic/helix/vertical presets); still spatial slit-scan only"
+    ],
+    "passCount": 62,
+    "deferredEffects": [
+      {
+        "id": "s_math_ops",
+        "name": "S_MathOps",
+        "reason": "Requires a second layer input (SourceB); single-input built-in effect model does not support it."
+      }
+    ],
+    "newEffects": [
+      {
+        "id": "s_emboss",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_edge_colorize",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_flicker",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_glow_aura",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_psyko_blobs",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_psyko_stripes",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_texture_plasma",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_warp_bubble",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_warp_chroma",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_edge_rays",
+        "module": "fx_extra"
+      },
+      {
+        "id": "s_film_damage",
+        "module": "fx_damage",
+        "params": 104,
+        "passes": 1
+      },
+      {
+        "id": "s_tv_damage",
+        "module": "fx_damage",
+        "params": 74,
+        "passes": 2
+      }
+    ],
+    "modules": [
+      "fx_shake",
+      "fx_timeslice",
+      "fx_hotspots",
+      "fx_blurs",
+      "fx_light",
+      "fx_warp",
+      "fx_stylize",
+      "fx_color",
+      "fx_lightleak",
+      "fx_extra",
+      "fx_damage"
+    ],
+    "loaderFixes": [
+      {
+        "commit": "1f0f9bd",
+        "summary": "Fix Sapphire pack byte stream write invocation (GSvX4M34i entry bytes)"
+      },
+      {
+        "commit": "98344d8",
+        "summary": "Fix built-in Sapphire effect pack registration (installPack entry list)"
+      },
+      {
+        "commit": "fd9320a",
+        "summary": "Read Sapphire parsed-effects list from correct result field (BwRocq)"
+      }
+    ],
+    "chunkSizeChars": 24000,
+    "premiumUnlock": {
+      "summary": "All Tsuki Pro checks resolve unlocked locally without Play Billing or Google Play receipts.",
+      "patches": [
+        "smali_classes3/com/tsuki/mai/auth/AccountPolicyManager.smali: isProUnlocked/isFeatureAllowed/checkFeatureOrNotify -> true; onActivityCreate/onActivityResume -> no-op",
+        "smali/nz7Qygf.smali: f6rOkeW/ezDzCv6 StateFlows initial TRUE; ezDzCv6() ORs AccountPolicyManager.isProUnlocked(); f6rOkeW() lazily returns non-null zB4Pml1Uz(tsuki_pro_receipt, tsuki_pro_signature); l844Z/ul9uLJUM/whjgU no-op",
+        "smali/v4DeuRv.smali: f6rOkeW(String,String)Z receipt signature check -> true",
+        "smali/ucfY3hUbt.smali: efpUr(String)Z receipt JSON/package/purchase-state check -> true"
+      ],
+      "nonGates": [
+        "XL0Roipkb.RIG_LOCKED / RIG_LOCKED strings are shape-follow manual-rig status messages, not Pro gates"
+      ]
+    },
+    "knownLimitations": [
+      "S_TimeSlice is a spatial slit-scan approximation (single pass-input texture; uPrev is not the previous frame)",
+      "S_MathOps deferred (needs second layer SourceB, unsupported by single-input effect model)",
+      "S_Shake motion blur uses fixed 1/30 s shutter because shaders have no fps uniform",
+      "Built-in temporal framework exists but plugin effects are not hooked into it (invasive smali patch, untestable without device)"
+    ],
+    "effectRewrites": {
+      "s_shake": {
+        "params": 42,
+        "passes": 1,
+        "model": "Kfx measured model: Catmull-Rom 1D value noise per axis, comp-pixel X/Y displacement, Tilt degrees, Zoom, sin wave, Twitchy/Jumpy modes, Wrap No/Tile/Reflect, 30fps 8-sample straight-line motion blur, RGB channel amplitudes/phases, multichannel bypass; premultiplied alpha"
+      },
+      "s_time_slice": {
+        "params": 4,
+        "passes": 1,
+        "model": "Metric slice bands along Slice Direction, frame-height-unit displacement, spread cap min(1, 64/N), soft-limited Frame Offset via atan, Interp Frames, edge-clamped sampling, premultiplied pass-through, presets classic/helix/vertical; spatial approximation only"
+      }
+    }
   },
   "removedIntegrations": {
     "telegram": {
@@ -596,10 +859,37 @@
     }
   },
   "verification": [
-    "python tools/sapphire/build_payload.py: 40 effects, 701 params, all shaders compile (glslang) and pass pack_core.validate_effect + docs check_effect",
-    "Replica of mQDkU static shader rules on all 44 shader files in 3 packs: 0 errors",
-    "Uniform replica: 1009 uniform declarations vs 701 params/built-ins: 0 unbound/mistyped/forbidden",
-    "Local apktool 2.11.1 build succeeds; APK dex scan has no telegram/kagedrop/discord URL byte strings",
-    "No Android device/emulator available: runtime rendering not exercised"
-  ]
+    "python tools/sapphire/build_payload.py: 52 effects, 1110 params, 62 passes, 3 packs (17/19/16), all shaders compile (glslang) and pass pack_core.validate_effect + sapphire_lib.check_effect",
+    "Replica of mQDkU static shader rules on all 62 shader files in 3 packs: 0 errors",
+    "Uniform binding replica: 1714 uniform declarations across 62 shaders: 0 unbound/mistyped/forbidden",
+    "Local apktool 2.11.1 build succeeds; APK dex scan has no telegram/kagedrop/discord URL byte strings; base64 payload round-trip matches generated kfplug zips",
+    "AFPHairRig.js: node --check passes; mocked-kf harness passes Apply/bones/keyframes/presets/remove/guards assertions",
+    "No Android device/emulator available: runtime rendering, UI flows and on-device script execution not exercised"
+  ],
+  "tsukiScripts": {
+    "guide": "recovered/assets/guides/TSUKI_SCRIPTS_JS_GUIDE_EN.md",
+    "scripts": [
+      {
+        "file": "tools/scripts/AFPHairRig.js",
+        "name": "AFP Hair Rig",
+        "short": "HairR",
+        "icon": "tune",
+        "version": "3.51",
+        "sourcePort": "AFPHairRig_03_51.jsx (Anthony Possobon)",
+        "api": "documented kf API only (IIFE, Rhino ES6, no browser/Node/Java APIs, panel.show() last, panel.onExpand status, prefixed storage keys)",
+        "behaviour": "Null bone chain (<layer>-<n>_HR_Bone) + baked per-frame rotation/x/y keyframes for main wave and sub wave; AE controls at default-compatible labels; storage presets; confirm before overwriting keys, renaming duplicates, or removing rig",
+        "adaptationLimits": [
+          "No PuppetPins/mesh access",
+          "No expressions (baked keyframes at bake rate, default 24 fps)",
+          "No ScriptUI windows (panel instead)",
+          "No cross-comp layer pickers"
+        ],
+        "storageKeys": [
+          "afphairrig_cfg_v1",
+          "afphairrig_presets_v1"
+        ],
+        "tests": "node --check tools/scripts/AFPHairRig.js; sapphire-work/test_hairrig.js mocked-kf harness"
+      }
+    ]
+  }
 }

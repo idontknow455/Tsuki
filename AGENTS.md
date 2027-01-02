@@ -9,10 +9,12 @@
 
 ## Build / verify
 
-Local (Windows, Python available):
+Local (Windows, Python available). Delete `recovered\build` first: apktool 2.11 incrementally reuses tracked `build/apk/classes*.dex` when a smali folder looks unchanged, and those tracked dex files are stale (they still contain removed Telegram/auth/discord strings). The workflow does `rm -rf recovered/build` before building for the same reason. Restore `recovered/build` afterwards (`git checkout -- recovered/build`).
 
 ```powershell
+Remove-Item -Recurse -Force recovered\build
 java -jar ..\sapphire-work\apktool.jar b recovered -o ..\sapphire-work\Suki_unsigned.apk
+git checkout -- recovered\build
 ```
 
 (Any apktool 2.11.1 jar works; CI uses the official one.)
@@ -32,8 +34,11 @@ There is no Android device/emulator in this environment. Verify with:
   1. Edit the relevant `fx_*.py` (and `ORDER` in `build_payload.py` if adding).
   2. Run `python tools\sapphire\build_payload.py`; it must report `all shaders compile and pass plugin validation`, then writes `recovered/smali/com/tsuki/mai/sapphire/BuiltinSapphire.smali`.
   3. Delete generated `tools/sapphire/build/` and `tools/sapphire/__pycache__/` (untracked artifacts), rebuild the APK.
-- Payload model: the 40 effects (701 params) are split into 3 packs (`tsuki.sapphire.builtin1..3`) mirroring `.kfplug` plugin zips (manifest + `effects/<id>/effect.json` + `passN.frag`), embedded as chunked base64 `const-string`s.
-- Runtime install: `X5eGk7w.<clinit>` appends `"Sapphire"` to the category list and calls `BuiltinSapphire.install(X5eGk7w.VqSO4Lt)` after catalog init. `BuiltinSapphire` decodes each pack and feeds `GSvX4M34i` entries to `uQWw0DwbQ.ul9uLJUM(List)`; parsed `BoPifn` effects are appended to `VqSO4Lt`. All failures are swallowed silently (do not crash the app on payload errors).
+- Payload model: the 52 effects (1110 params, 62 shader passes) are split into 3 packs (`tsuki.sapphire.builtin1..3`, 17/19/16 effects) mirroring `.kfplug` plugin zips (manifest + `effects/<id>/effect.json` + `passN.frag`), embedded as chunked base64 `const-string`s (24000 chars per literal).
+- Runtime install: `X5eGk7w.<clinit>` appends `"Sapphire"` to the category list and calls `BuiltinSapphire.install(X5eGk7w.VqSO4Lt)` after catalog init. `BuiltinSapphire` decodes each pack and writes each zip entry's bytes as a `GSvX4M34i` `(name, bytes)` pair into a `List`; `installPack` calls `uQWw0DwbQ.ul9uLJUM(List)`, reads the parsed effects from the correct `BwRocq` result field, and appends `BoPifn` effects to `VqSO4Lt`. Loader fixes live in commits `1f0f9bd`, `98344d8`, `fd9320a`; all failures are swallowed silently (do not crash the app on payload errors).
+- Effect modules: `fx_shake`, `fx_timeslice`, `fx_hotspots`, `fx_blurs`, `fx_light`, `fx_warp`, `fx_stylize`, `fx_color`, `fx_lightleak`, `fx_extra` (S_Emboss, S_EdgeColorize, S_Flicker, S_GlowAura, S_PsykoBlobs, S_PsykoStripes, S_TexturePlasma, S_WarpBubble, S_WarpChroma, S_EdgeRays), `fx_damage` (S_FilmDamage 104 params, S_TVDamage 74 params / 2 passes). `S_MathOps` is deferred: it needs a second layer input (`SourceB`), which the single-input built-in effect model does not support.
+- `S_Shake` (42 params, 1 pass) follows the measured Kfx model: per-axis Catmull-Rom 1D value noise, comp-pixel X/Y displacement, Tilt degrees, Zoom, wave `sin(2*pi*Frequency*WaveFreq*tt)`, Twitchy/Jumpy modes, Wrap No/Tile/Reflect, 30 fps straight-line motion blur (8 samples; engine exposes no fps uniform), RGB channel amplitudes/phases, multichannel bypass. Parameter IDs/order are unchanged.
+- `S_TimeSlice` (4 params, 1 pass) uses metric slice bands along Slice Direction, frame-height-unit displacement, spread cap `min(1, 64/N)`, soft-limited Frame Offset via `atan`, Interp Frames, edge-clamped sampling, premultiplied pass-through, presets `classic`/`helix`/`vertical`. It remains a documented spatial slit-scan approximation (see limitation below).
 - Accuracy rules:
   - Labels, defaults, ranges, popup options/order and colour defaults must match the official docs (`sapphire_docs.json`); `sapphire_lib.check_effect` enforces this.
   - Host-only controls (Mocha/masks/mattes/layer pickers/preset buttons/overlay `Show ...` widgets/opacity mode) are omitted instead of faked (see `IGNORE_PARAMS` / `IGNORE_RE` in `sapphire_lib.py`).
@@ -46,6 +51,22 @@ There is no Android device/emulator in this environment. Verify with:
   - Every `for` header must be `init; cond; step` with constant start and constant bound matching `^([A-Za-z_]\w*)\s*(<=|<|>=|>|!=)\s*([-+]?(?:\d+\.?\d*|\.\d+))$`; no identifier bounds (write `i < 16`, never `i < N`); step `++`/`--`/`+= const`/`-= const` (non-zero); <=256 iterations; int loops need whole-number constants.
   - Built-in uniforms: `uTexture/uInput/uOriginal/uPrev` sampler2D, `uTexelSize/uSrcTexelSize` vec2, `uTime/uLayerDuration/uPyramidScale/uHeadroom` float, `uLayerRect` vec4. Parameter uniforms must be `float`. Forbidden: `uEffectBackdrop`, `uLut`, `uSpectrum`, `uMap`, `uLayerToLocal`, `uLocalToUv`, `uLayerMask`, `uUseLayerMask`. Unknown `u*` only warns in-app, but keep the payload clean (0 unbound).
 - Plugin engine limits were raised in commit `8d7a828`; category list lives in `X5eGk7w.<clinit>` and `uQWw0DwbQ.<clinit>`.
+
+## Premium unlock (Tsuki Pro)
+
+- All Pro checks resolve unlocked without relying on Google Play:
+  - `smali_classes3/com/tsuki/mai/auth/AccountPolicyManager.smali`: `isProUnlocked` / `isFeatureAllowed` / `checkFeatureOrNotify` return `true`; lifecycle hooks are no-ops.
+  - `smali/nz7Qygf.smali`: `f6rOkeW` StateFlow starts `true`; `ezDzCv6()` ORs in `AccountPolicyManager.isProUnlocked()`; `f6rOkeW()` always returns a non-null `zB4Pml1Uz` (lazily creates one with `"tsuki_pro_receipt"` / `"tsuki_pro_signature"` if `UgSSdblux` is null), so the pre-export path in `XOotBw.HFMOOd6dn` never raises `PRO_REQUIRED` from a missing license.
+  - `smali/v4DeuRv.smali`: `f6rOkeW(String,String)Z` (RSA receipt check) returns `true`.
+  - `smali/ucfY3hUbt.smali`: `efpUr(String)Z` (receipt JSON/package/purchase-state check) returns `true`.
+- `XL0Roipkb.RIG_LOCKED` and `RIG_LOCKED` strings in `FOLpGrtA`, `iKjF9NS`, `LBc4srNz`, `NuJAJB`, `PEq6RW8`, `reWT2Wwam`, `s6ywdNNGm`, `XuN3CnSN` are shape-follow / manual-rig status messages ("Following is paused while this shape has a manual rig."), **not** Pro gates — do not patch them.
+- Keep these stubs/overrides in place; do not reintroduce Play Billing or signature gates.
+
+## Tsuki scripts
+
+- `tools/scripts/AFPHairRig.js` is the Tsuki `.js` port of the After Effects `AFPHairRig_03_51.jsx` hair rig (metadata header, IIFE, Rhino ES6, only documented `kf` API from `recovered/assets/guides/TSUKI_SCRIPTS_JS_GUIDE_EN.md`). Install it in Tsuki via Settings -> Scripts -> Install from file (or copy to the device Download folder and use Scan Downloads).
+- Adaptation: AE PuppetPins / expressions / ScriptUI windows / cross-comp layer pickers are not part of the `kf` API, so the port uses a null bone chain (`<layer>-<n>_HR_Bone`, parented chain, `Null Size`, `Bone Count`, `Hair Length`) and bakes the AE wave math into per-frame `rotation`/`x`/`y` keyframes at the chosen bake rate (default 24 fps, clamped to the layer range). It exposes the AE controls (Amplitude, Frequency, Delay, FallOff start/end, Offset, Layer Spacing, Offset Random, RandomSeed, reverse order, SubAmp/SubFreq/SubDelay/SubWaveDirection/SubFallOff/Sub Offset/Sub Spacing/Sub Offset Random, output mode, animate-layer toggle, rig enable, duplicate-name rename) plus storage-backed presets (`afphairrig_presets_v1`, `afphairrig_cfg_v1`). Overwriting existing keys, renaming duplicates and removing a rig all ask confirmation first.
+- Testing without a device: `node --check tools/scripts/AFPHairRig.js` plus the mocked-`kf` harness in `sapphire-work/test_hairrig.js` (panel, apply, bone chain, keyframes, presets, remove, empty-selection guard).
 
 ## Removed Telegram and forced-update integration - do not reintroduce
 
@@ -63,5 +84,6 @@ There is no Android device/emulator in this environment. Verify with:
 
 ## Current state / limitations
 
-- Verified: generator validation, local apktool build, dex string scan, payload base64 round-trip. Not verified: runtime rendering/UI on a device (none available).
-- Keep final delivery files present: `AGENTS.md`, `docs/engine-map.md`, `docs/engine-map.json`, plus `tools/sapphire/`.
+- Verified: generator validation (52 effects / 1110 params / 62 passes), GLSL compile with glslang on all 62 shaders, static `mQDkU`-rule replica (0 errors), local apktool build, dex string scan, payload base64 round-trip, mocked-`kf` execution of `tools/scripts/AFPHairRig.js`. Not verified: runtime rendering/UI on a device (none available).
+- Known limitations: `S_TimeSlice` is single-frame spatial (no neighbouring-frame access); `S_MathOps` is deferred (single-input model); `S_Shake` motion blur uses a fixed 1/30 s shutter (no fps uniform); `AFPHairRig.js` cannot use PuppetPins, expressions, ScriptUI or cross-comp layer pickers (not in `kf` API) and bakes keyframes instead.
+- Keep final delivery files present: `AGENTS.md`, `docs/engine-map.md`, `docs/engine-map.json`, `tools/sapphire/`, `tools/scripts/AFPHairRig.js`.
